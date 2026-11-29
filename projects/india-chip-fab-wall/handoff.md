@@ -9,7 +9,7 @@
   defence systems" (C38), "80% of volume on 28 nm and older" (replaced by C32), the "50-millisecond" sag (replaced by
   SEMI F47 200 ms, C34), the Lok Sabha "FY 2029–30" PDF (wrong file), "₹1.26 lakh crore" (PIB: about ₹1.25, C40). And
   the draft title's "Zero Phone Chips" is false (Micron Sanand memory for mobile devices, C05).
-- **Step 3 plan v1** in `plan.md`; independent plan review → `review_plan_v1.md`.
+- **Step 3 plan v2** in `plan.md` (v1 + the independent review's 21 findings, `review_plan_v1.md`). Key fix: light sets how many passes each layer needs (cost), not a hard wall; DUV multi-patterning reached 7 nm.
 - **Waiting for the owner (Gate 1):** title, thumbnail Test & Compare pair, the SEMI F47 bridge.
 
 ## Next steps, in order
