@@ -1,0 +1,24 @@
+# Handoff · india-chip-fab-wall
+
+## Where it stands (29 NOV 2026)
+- **Step 2 research done:** the Gemini dossier (83 pages) and `handoff/from_gemini.md` pulled from Drive and read as
+  leads; primary sources opened by us (PIB ×15, ASML ×2, ZEISS, Intel, US Commerce BIS, Lok Sabha USQ 5316, ThePrint,
+  Mint, ET, Tom's Hardware, Counterpoint, SEMI F47 via Advanced Energy). `research/landscape.md`, `search_terms.md`,
+  `claims.csv` (42 rows).
+- **Gemini leads that failed (never re-add):** the WEF "wafers leaving the factory door" quote (C37), "99.5% of US
+  defence systems" (C38), "80% of volume on 28 nm and older" (replaced by C32), the "50-millisecond" sag (replaced by
+  SEMI F47 200 ms, C34), the Lok Sabha "FY 2029–30" PDF (wrong file), "₹1.26 lakh crore" (PIB: about ₹1.25, C40). And
+  the draft title's "Zero Phone Chips" is false (Micron Sanand memory for mobile devices, C05).
+- **Step 3 plan v1** in `plan.md`; independent plan review → `review_plan_v1.md`.
+- **Waiting for the owner (Gate 1):** title, thumbnail Test & Compare pair, the SEMI F47 bridge.
+
+## Next steps, in order
+1. Owner approves the plan and promise → lock §2 of `plan.md` and `youtube/metadata.json` title_history.
+2. Blender heroes H1–H3: four 640 px test stills, then `blender-render.yml` (≤ 15 shards). Footage requests
+   (`/source-media`): PIB galleries (Micron Sanand, FSA signing, foundation stone, SCL 2025 visit), ISRO launches,
+   Dholera aerials, an Indian home tube light. Official India map only.
+3. Step 4 `/fact-check` at max: every `unverified` row (C04, C15, C25, C29, C33, C35, C36, C41, C42) and the
+   [to source] items in `plan.md` (processor birthplace, amber lithography light, no anchor buyer, Indian hands at
+   Dholera, a blink's duration, a second SEMI F47 source, the rupee rate for OUR CALCULATION rows).
+4. Narration: the opening first through the promise check.
+5. Mid-roll ask and bridge are drafted in `plan.md` §7; no release day or time anywhere.
