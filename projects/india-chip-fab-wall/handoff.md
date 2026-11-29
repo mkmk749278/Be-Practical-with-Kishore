@@ -10,7 +10,7 @@
   SEMI F47 200 ms, C34), the Lok Sabha "FY 2029–30" PDF (wrong file), "₹1.26 lakh crore" (PIB: about ₹1.25, C40). And
   the draft title's "Zero Phone Chips" is false (Micron Sanand memory for mobile devices, C05).
 - **Step 3 plan v2** in `plan.md` (v1 + the independent review's 21 findings, `review_plan_v1.md`). Key fix: light sets how many passes each layer needs (cost), not a hard wall; DUV multi-patterning reached 7 nm.
-- **Waiting for the owner (Gate 1):** title, thumbnail Test & Compare pair, the SEMI F47 bridge.
+- **Gate 1 locks (owner, 29 NOV):** title "India's ₹91,000 Cr Chip Fab. Why Only 28 nm?"; T&C "28 NM WALL" vs "WHY NOT THIS?"; bridge on SEMI F47 (a fifth of a second). Recorded in `plan.md` §0.
 
 ## Next steps, in order
 1. Owner approves the plan and promise → lock §2 of `plan.md` and `youtube/metadata.json` title_history.

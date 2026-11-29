@@ -5,6 +5,12 @@ Research: `research/landscape.md`, `research/search_terms.md`, `claims.csv` (42 
 claims, 9 to source, 2 Gemini leads found wrong and barred). Facts marked **[to source]** are found at step 4, before a
 line of narration uses them. Runtime about 12:00.
 
+## 0. Owner's locks (29 NOV 2026, Gate 1)
+1. **Title:** "India's ₹91,000 Cr Chip Fab. Why Only 28 nm?"
+2. **Test & Compare:** main "28 NM WALL" (wafer in a gloved hand, violet wall) against challenger 1 "WHY NOT THIS?"
+   (the open phone).
+3. **The bridge:** SEMI F47, "half voltage for a fifth of a second", in place of "50 milliseconds".
+
 ## 1. Angles (chosen: C)
 - A · **The money:** ₹2 lakh crore of subsidies, is it worth it? Our older "$10 Billion Chip Gamble" did it; Think
   School and Zerodha own it. Kept as ch.4's turn.
