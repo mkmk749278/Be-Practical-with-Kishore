@@ -1,5 +1,7 @@
-# Narration · india-chip-fab-wall · v1 (for the owner's approval)
+# Narration · india-chip-fab-wall · v1, APPROVED by the owner (29 NOV 2026, about 1:00 PM IST)
 
+
+The owner records in the ElevenLabs app (Akash, Eleven v4, Stability Creative 0.0, similarity 50%). The app caps a take at 10 minutes and the text runs about 12, so **two takes split at the chapter break before the mid-roll ask**: `vo_block1.txt` (cold open → "It just pays for every stroke.") and `vo_block2.txt` ("If you want the next machine opened up like this…" → "Stay practical."). Takes go to Drive `Creator/English/india-chip-fab-wall/vo/raw/`.
 **Locked package (owner, 29 NOV 2026):** title **India's ₹91,000 Cr Chip Fab. Why Only 28 nm?**; thumbnail **28 NM WALL**
 (a 300 mm wafer in a gloved hand, a wall of violet light behind it); Test & Compare challenger **WHY NOT THIS?** (an open
 phone, its processor glowing). The bridge is built on SEMI F47 ("half voltage for a fifth of a second").
