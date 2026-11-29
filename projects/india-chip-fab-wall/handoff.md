@@ -12,6 +12,14 @@
 - **Step 3 plan v2** in `plan.md` (v1 + the independent review's 21 findings, `review_plan_v1.md`). Key fix: light sets how many passes each layer needs (cost), not a hard wall; DUV multi-patterning reached 7 nm.
 - **Gate 1 locks (owner, 29 NOV):** title "India's ₹91,000 Cr Chip Fab. Why Only 28 nm?"; T&C "28 NM WALL" vs "WHY NOT THIS?"; bridge on SEMI F47 (a fifth of a second). Recorded in `plan.md` §0.
 
+- **Plan approved (owner, 29 NOV).** Narration v1 written: `vo.txt` (1,779 words, 9,899 characters, one take),
+  `narration.md` (promise check, creative pass). `spoken_english_check.py` and `claims_check.py` pass (52 rows; cut
+  and wrong leads in `claims_cut.csv`). New pronunciation rows: A-S-M-L, T-S-M-C, P-S-M-C, S-M-I-C, S-C-L, I-B-S, A-I,
+  Dholera, Zeiss, Dimensity.
+- **Gemini `fact-check` handoff sent 29 NOV, about 12:15 PM IST** (owner: Gemini instead of a Claude checker; the
+  request also carries the narration review). Next: `scripts/gemini_handoff.sh pull india-chip-fab-wall` →
+  `review/gemini_fact-check_check.md` → fixes → narration to the owner for approval.
+
 ## Next steps, in order
 1. Owner approves the plan and promise → lock §2 of `plan.md` and `youtube/metadata.json` title_history.
 2. Blender heroes H1–H3: four 640 px test stills, then `blender-render.yml` (≤ 15 shards). Footage requests
