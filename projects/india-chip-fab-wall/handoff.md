@@ -1,4 +1,4 @@
-# Handoff · india-chip-fab-wall (session closed 29 NOV 2026, about 12:50 PM IST)
+# Handoff · india-chip-fab-wall (session closed 29 NOV 2026, about 1:15 PM IST)
 
 **Title (locked):** India's ₹91,000 Cr Chip Fab. Why Only 28 nm? · Test & Compare "28 NM WALL" vs "WHY NOT THIS?"
 · playlist "Practical India | Hard Truths, Simply Explained".
@@ -14,6 +14,31 @@
 - **A first join on the RAW takes exists** (superseded once the enhanced takes are in): `assets/vo/semi_vo_master.wav`
   (Drive `vo/semi_vo_master.*`), `vo/timing.json`, `vo/words.json`, `vo/captions.en.srt`, `vo/lock.json`,
   `vo/pauses.json`. Redo it on the enhanced takes (below); the method is fixed.
+
+## Asset requests out (29 NOV, about 1:15 PM IST; owner's order: Gemini, then Termux, then Antigravity)
+Prompts were given to the owner in chat; results land in Drive. **When the owner says "assets are in Drive", do this:**
+1. **Gemini** (asset hunt) → Drive `handoff/from_gemini_assets.md`, or an email `[GEMINI-RESULT] india-chip-fab-wall
+   assets`. It asks for: two Pexels data-centre rack clips to replace B13; a title check of B01–B12 (skylines, logos,
+   text, watermarks; B10 radar 32067530 vs warship 31432660); real Indian people at work per chapter (PIB/ISRO/Tata:
+   Micron Sanand cleanroom, SCL Mohali fab, Dholera crews or the FSA signing, ISRO control room 23 AUG 2023, Tata
+   staff at PSMC); any licensable 1989 fire image (else a labelled ILLUSTRATION); the Survey of India map and its
+   terms plus each unit's town; the 8 document exhibits' direct URLs and pages; an openable SEMI F47 source; one line
+   of mood and tempo per chapter for music. Check each point (§13.3): `review/gemini_assets_check.md`.
+2. **Termux** (owner's phone) → Drive `footage/pexels/` (`pexels_<name>_<ID>.mp4` + `pexels_fetched.csv`) and
+   `footage/stills/` (S03–S09). Clips requested: cleanroom_robotics 32386615, circuit_board_macro 3866849,
+   phone_teardown_bench 6755162, motherboard_soc 6208729, salt_flat_aerial 41119400, industrial_crane 7066701,
+   brush_strokes_ink 8706221, car_dashboard 36079508, hospital_equipment 3197670, rotating_radar 32067530,
+   naval_warship 31432660, tube_light_flicker 9945022, tube_light_lowangle 9945033, grid_dusk_towers 39138250,
+   transmission_towers 4609537; B13 datacenter_racks follows once Gemini names it. Pull with `scripts/gdrive_pull.sh`,
+   check every `pexels_fetched.csv` title against its beat, contact sheets (look at every file), normalise to
+   1920×1080 60 fps muted H.264 into `assets/media/clips/`, stills into `assets/media/photos/`, and log every item in
+   `media_manifest.csv` with its licence and credit (S01–S09 credit lines from `footage/broll_manifest.md`).
+   A still of only a few KB is a rate-limit page: ask for a re-run.
+3. **Antigravity** (home laptop) → branch `antigravity/chip-hero-lookdev`, a draft PR "india-chip-fab-wall: hero
+   look-dev" touching only `scripts/blender/chip_hero.py`, stills in Drive `renders/lookdev/` with seconds per frame.
+   Review it before anything merges: the four test frames against the photoreal floor (§10.3) and the thumbnail at
+   168×94 (`scripts/thumb_feed.py`), every camera one way, shot names and frame ranges unchanged, no media in git.
+   It never merges and never starts Actions or Modal. Never work on its branch at the same time.
 
 ## Next steps, in order
 1. **Audio on the enhanced takes** (the recipe that worked on the raw takes; ~10 minutes):
