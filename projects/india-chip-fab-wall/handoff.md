@@ -1,30 +1,61 @@
-# Handoff · india-chip-fab-wall
+# Handoff · india-chip-fab-wall (session closed 29 NOV 2026, about 12:50 PM IST)
 
-## Where it stands (29 NOV 2026)
-- **Step 2 research done:** the Gemini dossier (83 pages) and `handoff/from_gemini.md` pulled from Drive and read as
-  leads; primary sources opened by us (PIB ×15, ASML ×2, ZEISS, Intel, US Commerce BIS, Lok Sabha USQ 5316, ThePrint,
-  Mint, ET, Tom's Hardware, Counterpoint, SEMI F47 via Advanced Energy). `research/landscape.md`, `search_terms.md`,
-  `claims.csv` (42 rows).
-- **Gemini leads that failed (never re-add):** the WEF "wafers leaving the factory door" quote (C37), "99.5% of US
-  defence systems" (C38), "80% of volume on 28 nm and older" (replaced by C32), the "50-millisecond" sag (replaced by
-  SEMI F47 200 ms, C34), the Lok Sabha "FY 2029–30" PDF (wrong file), "₹1.26 lakh crore" (PIB: about ₹1.25, C40). And
-  the draft title's "Zero Phone Chips" is false (Micron Sanand memory for mobile devices, C05).
-- **Step 3 plan v2** in `plan.md` (v1 + the independent review's 21 findings, `review_plan_v1.md`). Key fix: light sets how many passes each layer needs (cost), not a hard wall; DUV multi-patterning reached 7 nm.
-- **Gate 1 locks (owner, 29 NOV):** title "India's ₹91,000 Cr Chip Fab. Why Only 28 nm?"; T&C "28 NM WALL" vs "WHY NOT THIS?"; bridge on SEMI F47 (a fifth of a second). Recorded in `plan.md` §0.
+**Title (locked):** India's ₹91,000 Cr Chip Fab. Why Only 28 nm? · Test & Compare "28 NM WALL" vs "WHY NOT THIS?"
+· playlist "Practical India | Hard Truths, Simply Explained".
 
-- **Plan approved (owner, 29 NOV).** Narration v1 written: `vo.txt` (1,779 words, 9,899 characters, one take),
-  `narration.md` (promise check, creative pass). `spoken_english_check.py` and `claims_check.py` pass (52 rows; cut
-  and wrong leads in `claims_cut.csv`). New pronunciation rows: A-S-M-L, T-S-M-C, P-S-M-C, S-M-I-C, S-C-L, I-B-S, A-I,
-  Dholera, Zeiss, Dimensity.
-- **Gemini fact-check + narration review: APPROVED** (52/52 rows, 29 NOV 12:02 IST); checked in `review/gemini_fact-check_check.md`, five source upgrades applied, `claims_check.py` passes. **Narration APPROVED by the owner (29 NOV, about 1:00 PM IST); he records in the ElevenLabs app**, two takes: `vo_block1.txt` (5,711 characters, about 7 min) and `vo_block2.txt` (4,187, about 5 min), split before the mid-roll ask. Takes → Drive `vo/raw/`. Then: Resemble Enhance (`modal-enhance`), `vo_take_check.py`, `vo_rejoin.py`, Gemini `audio-audit`, one MP3 to the owner. In parallel: Blender heroes H1–H3 and footage requests.
+## Where it stands
+- **Done and approved:** research (`research/`), plan v2 (`plan.md`, owner's Gate 1 locks in §0), narration v1
+  (`narration.md`, `vo.txt`; owner approved 29 NOV), facts (`claims.csv`, 52 rows, `claims_check.py` passes; Gemini
+  fact-check APPROVED and checked in `review/gemini_fact-check_check.md`; cut leads in `claims_cut.csv`).
+- **Takes recorded by the owner** in the ElevenLabs app: `semi_b01.mp3` (5:52, block 1) and `semi_b02.mp3` (4:23,
+  block 2), in Drive `vo/raw/` and `vo/`. Gemini listened to both: every word right, no re-records (owner, 29 NOV).
+- **Resemble Enhance started** (owner, 29 NOV): `modal-enhance` workflow, slug `india-chip-fab-wall`, nfe 64,
+  lambd 0.1 → Drive `vo/enhanced/semi_b01.wav`, `semi_b02.wav`. Check the run in Actions first thing.
+- **A first join on the RAW takes exists** (superseded once the enhanced takes are in): `assets/vo/semi_vo_master.wav`
+  (Drive `vo/semi_vo_master.*`), `vo/timing.json`, `vo/words.json`, `vo/captions.en.srt`, `vo/lock.json`,
+  `vo/pauses.json`. Redo it on the enhanced takes (below); the method is fixed.
 
 ## Next steps, in order
-1. Owner approves the plan and promise → lock §2 of `plan.md` and `youtube/metadata.json` title_history.
-2. Blender heroes H1–H3: four 640 px test stills, then `blender-render.yml` (≤ 15 shards). Footage requests
-   (`/source-media`): PIB galleries (Micron Sanand, FSA signing, foundation stone, SCL 2025 visit), ISRO launches,
-   Dholera aerials, an Indian home tube light. Official India map only.
-3. Step 4 `/fact-check` at max: every `unverified` row (C04, C15, C25, C29, C33, C35, C36, C41, C42) and the
-   [to source] items in `plan.md` (processor birthplace, amber lithography light, no anchor buyer, Indian hands at
-   Dholera, a blink's duration, a second SEMI F47 source, the rupee rate for OUR CALCULATION rows).
-4. Narration: the opening first through the promise check.
-5. Mid-roll ask and bridge are drafted in `plan.md` §7; no release day or time anywhere.
+1. **Audio on the enhanced takes** (the recipe that worked on the raw takes; ~10 minutes):
+   - Compare raw vs enhanced (artefacts, sibilance, loudness, pause floor), then `vo_take_check.py`.
+   - `scripts/vo_rejoin.py <b01_enh> <b02_enh> --gaps 3.5 --out assets/vo/semi_join.wav`
+   - Planned pauses with room tone (not digital zero), each lengthened to its target: after "…the sky over Mohali
+     turned red." → 3.0 s; after "…fifty thousand times every second." → 3.0 s; the take join after "It just pays
+     for every stroke." → 3.5 s; after "…when the voltage drops, right?" → 2.5 s (the inline numpy step in this
+     session; `vo/pauses.json` has the raw-take cut points).
+   - Master: `aresample=192000,volume=+10.85dB,alimiter=limit=0.83:attack=0.5:release=40:level=false,aresample=48000`
+     gave −14.0 LUFS / −1.6 dBTP on the raw join (loudnorm alone stopped at −14.9 to −15.1: the peaks). Re-tune the
+     gain for the enhanced takes.
+   - `scripts/vo_lock.py projects/india-chip-fab-wall --audio <master.wav> --fps 60 --outro 4` with **anchors**
+     (the aligner drifted one sentence across the long pauses; `--anchor` is new in `vo_lock.py`), re-measured on
+     the new file with `silencedetect=n=-38dB:d=1.2`: `"Fifteen fire engines.@…" "The mirrors come from@…"
+     "Its tallest bump@…" "Which machines?@…" "So I will not guess.@…" "A thick brush can write@…"
+     "If you want the next machine@…" "A chip tool feels@…"`. On the raw join: 128.4, 331.56, 340.0, 348.35, 351.11,
+     352.76, 360.38, 584.69. Target: `timing.md` flags only the one-word lines ("Five.", "No.").
+   - `words.json` from `timing.json`; upload the master to Drive `vo/` and `vo-render/`; send the owner one MP3.
+2. **Footage (the owner's Termux line, sent in chat 29 NOV):** Pexels refuses the container (403) and we have no
+   Pexels key. B01–B13 from Gemini's `footage/broll_manifest.md` (Drive) land in Drive `footage/pexels/`; check
+   `pexels_fetched.csv` titles (B13 "close-up of a CPU" is not data-centre racks: replace it), contact sheets, then
+   1920×1080 60 fps muted H.264 into `assets/media/clips/` (1080p, not the manifest's 720p, so the 4K master holds).
+   Wikimedia stills S01–S09: S01 and S02 are in `assets/stills/` with their licence from the API; S03–S09 hit a 429
+   rate limit, fetch them slowly (one every 10 s). Log every item in `media_manifest.csv`.
+3. **Blender heroes** (`scripts/blender/chip_hero.py`, shots `wafer` H1, `thumb`, `euv` H2, `duv` H3): first 640 px
+   tests showed the haze far too dense (fixed to 0.03) and a dark, flat wafer; still to do: a brighter rainbow sheen on
+   the die grid (more key on the wafer, a stronger thin film), check `euv` and `duv` stills, then
+   `blender-render.yml` (≤ 15 shards, step 2, `--w 2560 --h 1440`). **Renders later (owner, 29 NOV).**
+   The thumbnail's gloved hand is replaced by an edge-grip stand (a hand from primitives reads as fake); confirm
+   with the owner.
+4. **Remotion** (`remotion/`): base copied from phwr-700 (Film, kit, common, timing, fonts, brand). Before scenes:
+   remove the `noise2D` drift in `parts/kit.tsx` `Cam` (owner: zero ping-pong; every move one way) and write
+   `theme.ts` from this film's art direction (amber bay light, violet only for the depicted light; not Gemini's
+   `#0d1117…` tokens, which are not our brand). Then `word_map.md`, scenes by chapter, `Root.tsx`, stills at every
+   cue, `tsc`, `claims_check.py`, `smooth_audit.py`. `sync_audit.py` and `stillness_audit.py` named in Gemini's spec do
+   not exist; use `smooth_audit.py` and the shot-word audit of §9.4.
+5. **Music and sound** (§12), the mix to −14 LUFS, then the 720p r01 cut on `remotion-render.yml` (≤ 15 runners),
+   Gemini `cut-audit`; no 4K before the owner approves the cut.
+
+## Notes
+- The one wording point the owner may want in a re-take: "The smartphone in your pocket was India's top export" →
+  "Phones like the one in your pocket…" (left as approved).
+- Gemini's licence clearance of B01–B13 and S01–S09 is the owner's instruction (29 NOV); the Commons API still
+  returns each file's licence, so log it as it comes.
