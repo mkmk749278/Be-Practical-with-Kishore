@@ -1,0 +1,1962 @@
+[
+ {
+  "line": 1,
+  "start": 0.0,
+  "end": 6.713,
+  "te": "This is what India's first big chip factory will make, and it stops at a wall called twenty eight nanometres.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.524,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "start": 7.114,
+  "end": 11.772,
+  "te": "The chip that thinks inside the newest phone in your hand is printed far finer than that.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.524,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "start": 12.307,
+  "end": 12.973,
+  "te": "Not in India.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 1.53,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "start": 13.403,
+  "end": 18.262,
+  "te": "India has approved more than one lakh sixty four thousand crore rupees of chip plants.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 5,
+  "start": 18.608,
+  "end": 19.175,
+  "te": "Twelve of them.",
+  "en": "",
+  "speech_vs_text": 0.73,
+  "boundary_margin": 0.601,
+  "confidence": "high"
+ },
+ {
+  "line": 6,
+  "start": 19.595,
+  "end": 23.3,
+  "te": "And not one, I promise you, is built to print that chip.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.165,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "start": 23.74,
+  "end": 24.981,
+  "te": "Pull one hair from your head.",
+  "en": "",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.165,
+  "confidence": "high"
+ },
+ {
+  "line": 8,
+  "start": 25.433,
+  "end": 27.794,
+  "te": "It is about eighty thousand nanometres wide.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.205,
+  "confidence": "high"
+ },
+ {
+  "line": 9,
+  "start": 28.165,
+  "end": 31.66,
+  "te": "So we are talking about lines thousands of times thinner than your hair.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.459,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "start": 32.082,
+  "end": 34.407,
+  "te": "You might ask me, Kishore, is it money?",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.459,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "start": 34.782,
+  "end": 35.463,
+  "te": "Is it talent?",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.644,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "start": 35.763,
+  "end": 36.414,
+  "te": "Both matter.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.464,
+  "confidence": "high"
+ },
+ {
+  "line": 13,
+  "start": 36.757,
+  "end": 39.363,
+  "te": "But under both sits one fact of physics.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.169,
+  "confidence": "high"
+ },
+ {
+  "line": 14,
+  "start": 39.721,
+  "end": 40.948,
+  "te": "The colour of light.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.169,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "start": 41.347,
+  "end": 45.194,
+  "te": "By the end, you'll see the one machine in the world that makes the finer colour.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.169,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "start": 45.552,
+  "end": 48.915,
+  "te": "And you'll see why the old light is not the end of India's story.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.238,
+  "confidence": "high"
+ },
+ {
+  "line": 17,
+  "start": 49.359,
+  "end": 50.95,
+  "te": "So where did all that money go?",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.922,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "start": 51.384,
+  "end": 54.374,
+  "te": "Let's open your phone and follow it, chip by chip.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.128,
+  "confidence": "high"
+ },
+ {
+  "line": 19,
+  "start": 54.786,
+  "end": 57.207,
+  "te": "Of the twelve plants, one prints silicon.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.128,
+  "confidence": "high"
+ },
+ {
+  "line": 20,
+  "start": 57.644,
+  "end": 60.593,
+  "te": "Two make special chips for power and for displays.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.746,
+  "confidence": "high"
+ },
+ {
+  "line": 21,
+  "start": 60.896,
+  "end": 62.476,
+  "te": "Nine are packaging plants.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.708,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "start": 62.743,
+  "end": 69.591,
+  "te": "They take wafers made elsewhere, cut them, test them, and seal them into the small black chips you see on a circuit board.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.708,
+  "confidence": "high"
+ },
+ {
+  "line": 23,
+  "start": 69.922,
+  "end": 70.921,
+  "te": "How many are running today?",
+  "en": "",
+  "speech_vs_text": 0.7,
+  "boundary_margin": 1.716,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "start": 71.373,
+  "end": 71.588,
+  "te": "Five.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.19,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "start": 72.016,
+  "end": 74.156,
+  "te": "And all five are packaging plants.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.19,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "start": 74.502,
+  "end": 75.138,
+  "te": "Is that nothing?",
+  "en": "",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 0.812,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "start": 75.499,
+  "end": 75.764,
+  "te": "No.",
+  "en": "",
+  "speech_vs_text": 2.06,
+  "boundary_margin": 1.801,
+  "confidence": "check"
+ },
+ {
+  "line": 28,
+  "start": 76.078,
+  "end": 84.214,
+  "te": "In Sanand, Gujarat, Micron's plant now packs memory chips, and the government says that memory is meant for data centres and mobile phones.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.743,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "start": 84.483,
+  "end": 87.352,
+  "te": "So some of the chips in your phone can now be packed in India.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.743,
+  "confidence": "high"
+ },
+ {
+  "line": 30,
+  "start": 87.706,
+  "end": 89.735,
+  "te": "But the brain of your phone is different.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.081,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "start": 89.994,
+  "end": 96.894,
+  "te": "MediaTek's flagship processor, the Dimensity nine thousand four hundred, is built on T-S-M-C's three nanometre process.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.081,
+  "confidence": "high"
+ },
+ {
+  "line": 32,
+  "start": 97.169,
+  "end": 100.424,
+  "te": "And the one plant among the twelve that prints silicon, at Dholera?",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.237,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "start": 100.743,
+  "end": 102.482,
+  "te": "It tops out at twenty eight.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.183,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "start": 102.853,
+  "end": 105.641,
+  "te": "Now, some of you are thinking, we have been here before.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.183,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "start": 106.027,
+  "end": 106.525,
+  "te": "You are right.",
+  "en": "",
+  "speech_vs_text": 0.7,
+  "boundary_margin": 0.975,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "start": 106.773,
+  "end": 111.824,
+  "te": "In the nineteen eighties, a government chip plant at Mohali, in Punjab, was climbing fast.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.214,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "start": 112.117,
+  "end": 116.054,
+  "te": "Its engineers were only one generation behind the best fabs in the world.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.214,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "start": 116.34,
+  "end": 117.779,
+  "te": "Taiwan's T-S-M-C had barely begun.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.091,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "start": 118.014,
+  "end": 122.288,
+  "te": "Then came the night of the seventh of February, nineteen eighty nine.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.091,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "start": 122.619,
+  "end": 125.507,
+  "te": "At eleven forty, the sky over Mohali turned red.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 2.647,
+  "confidence": "high"
+ },
+ {
+  "line": 41,
+  "start": 125.935,
+  "end": 127.274,
+  "te": "Fifteen fire engines.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "start": 127.594,
+  "end": 129.472,
+  "te": "By morning, the plant was burnt out.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "start": 129.866,
+  "end": 132.713,
+  "te": "The damage was put at seventy five crore rupees.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 1.237,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "start": 133.057,
+  "end": 134.252,
+  "te": "When did it make chips again?",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "start": 134.642,
+  "end": 136.321,
+  "te": "Only in nineteen ninety eight.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.313,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "start": 136.617,
+  "end": 138.451,
+  "te": "By then, the world had moved on.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.204,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "start": 138.789,
+  "end": 141.838,
+  "te": "That plant, S-C-L Mohali, still works today.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.204,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "start": 142.268,
+  "end": 142.848,
+  "te": "Hold on to that.",
+  "en": "",
+  "speech_vs_text": 0.75,
+  "boundary_margin": 0.516,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "start": 143.199,
+  "end": 144.121,
+  "te": "We will come back to it.",
+  "en": "",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 0.64,
+  "confidence": "high"
+ },
+ {
+  "line": 50,
+  "start": 144.415,
+  "end": 148.116,
+  "te": "Now let me take you to Dholera, on the flat salt land of Gujarat.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.565,
+  "confidence": "high"
+ },
+ {
+  "line": 51,
+  "start": 148.5,
+  "end": 150.974,
+  "te": "Ninety one thousand five hundred crore rupees.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.565,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "start": 151.307,
+  "end": 154.108,
+  "te": "Fifty thousand wafers a month, once it is full.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.261,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "start": 154.54,
+  "end": 159.761,
+  "te": "Tata says it will start with ninety and fifty five nanometres, then move to twenty eight.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.261,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "start": 160.14,
+  "end": 163.661,
+  "te": "Its partner from Taiwan, P-S-M-C, calls that normal.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.045,
+  "confidence": "check"
+ },
+ {
+  "line": 55,
+  "start": 164.063,
+  "end": 167.076,
+  "te": "Start with the older nodes, it says, and go step by step.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.045,
+  "confidence": "check"
+ },
+ {
+  "line": 56,
+  "start": 167.5,
+  "end": 172.05,
+  "te": "The minister now says commercial production should begin in the middle of twenty twenty eight.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.365,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "start": 172.389,
+  "end": 176.918,
+  "te": "More than two hundred Tata staff have already gone to Taiwan to learn how to run it.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.602,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "start": 177.25,
+  "end": 181.513,
+  "te": "And there is one more thing a fab needs, every second, for years.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.418,
+  "confidence": "high"
+ },
+ {
+  "line": 59,
+  "start": 181.875,
+  "end": 182.733,
+  "te": "Steady power.",
+  "en": "",
+  "speech_vs_text": 1.21,
+  "boundary_margin": 0.418,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "start": 183.099,
+  "end": 183.926,
+  "te": "Remember that too.",
+  "en": "",
+  "speech_vs_text": 0.7,
+  "boundary_margin": 0.242,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "start": 184.303,
+  "end": 187.046,
+  "te": "In the late nineteen eighties, the gap was one step.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.242,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "start": 187.563,
+  "end": 189.617,
+  "te": "Today, it is a different kind of light.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.305,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "start": 190.036,
+  "end": 192.383,
+  "te": "So why can't Dholera simply print finer?",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.251,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "start": 192.794,
+  "end": 194.773,
+  "te": "Imagine you are standing in a photo studio.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.251,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "start": 195.289,
+  "end": 196.534,
+  "te": "A chip is a photograph.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.395,
+  "confidence": "high"
+ },
+ {
+  "line": 66,
+  "start": 197.041,
+  "end": 201.073,
+  "te": "Light shines through a pattern of the circuit, and a lens makes the picture small.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.133,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "start": 201.404,
+  "end": 206.56,
+  "te": "Then it falls on a wafer, coated with a chemical that changes wherever the light lands.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.133,
+  "confidence": "high"
+ },
+ {
+  "line": 68,
+  "start": 206.899,
+  "end": 208.403,
+  "te": "But light is like a paint brush.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.838,
+  "confidence": "high"
+ },
+ {
+  "line": 69,
+  "start": 208.877,
+  "end": 211.108,
+  "te": "Can you draw a line much thinner than your brush?",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 70,
+  "start": 211.509,
+  "end": 212.057,
+  "te": "You cannot.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 2.931,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "start": 212.417,
+  "end": 217.283,
+  "te": "Dholera's kind of machine uses ultraviolet light, a colour your eyes cannot see.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.35,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "start": 217.654,
+  "end": 220.734,
+  "te": "Its wavelength is one hundred and ninety three nanometres.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.35,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "start": 221.094,
+  "end": 224.732,
+  "te": "It even shines through a thin film of water to make the picture sharp.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.095,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "start": 225.02,
+  "end": 230.925,
+  "te": "In one pass, the best of these machines draws lines as fine as about thirty eight nanometres.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.095,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "start": 231.345,
+  "end": 234.928,
+  "te": "You might ask me, Kishore, then how is twenty eight even possible?",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.352,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "start": 235.442,
+  "end": 236.213,
+  "te": "Here is the secret.",
+  "en": "",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 1.798,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "start": 236.63,
+  "end": 239.473,
+  "te": "Twenty eight nanometres is a name, not a ruler.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.204,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "start": 239.843,
+  "end": 245.79,
+  "te": "Intel itself says the industry stopped matching these names to the real size of the transistor many years ago.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.204,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "start": 246.137,
+  "end": 249.45,
+  "te": "Think of the name as a generation, like the model year on your car.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.735,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "start": 249.876,
+  "end": 251.599,
+  "te": "So what about the newest phone chips?",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.314,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "start": 251.978,
+  "end": 255.175,
+  "te": "With the same thick brush, you go over the same layer again.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.314,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "start": 255.602,
+  "end": 256.315,
+  "te": "Two strokes.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 2.045,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "start": 256.702,
+  "end": 257.515,
+  "te": "Three strokes.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "start": 257.845,
+  "end": 258.098,
+  "te": "Four.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 5.985,
+  "confidence": "high"
+ },
+ {
+  "line": 85,
+  "start": 258.531,
+  "end": 264.08,
+  "te": "T-S-M-C and Intel have both made seven nanometre chips this way, without the newest machine.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.375,
+  "confidence": "high"
+ },
+ {
+  "line": 86,
+  "start": 264.455,
+  "end": 266.789,
+  "te": "But every extra stroke takes more time.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.375,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "start": 267.155,
+  "end": 268.207,
+  "te": "It costs more money.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.409,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "start": 268.532,
+  "end": 271.841,
+  "te": "And every stroke is one more chance to spoil the wafer.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.11,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "start": 272.243,
+  "end": 273.715,
+  "te": "Or you change the brush.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.11,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "start": 274.129,
+  "end": 278.116,
+  "te": "The newest chips in your phone are printed with extreme ultraviolet light.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.804,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "start": 278.456,
+  "end": 280.227,
+  "te": "Thirteen point five nanometres.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.804,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "start": 280.521,
+  "end": 283.321,
+  "te": "About fourteen times finer than Dholera's light.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "start": 283.702,
+  "end": 284.722,
+  "te": "Who makes this machine?",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "start": 285.038,
+  "end": 286.624,
+  "te": "Only one company in the world.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.56,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "start": 287.088,
+  "end": 289.28,
+  "te": "A-S-M-L, from the Netherlands.",
+  "en": "",
+  "speech_vs_text": 1.33,
+  "boundary_margin": 0.248,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "start": 289.645,
+  "end": 290.683,
+  "te": "And here is the trouble.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.248,
+  "confidence": "high"
+ },
+ {
+  "line": 97,
+  "start": 291.008,
+  "end": 292.972,
+  "te": "This light is swallowed by air.",
+  "en": "",
+  "speech_vs_text": 1.22,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "start": 293.361,
+  "end": 294.659,
+  "te": "It is swallowed by glass.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "start": 294.93,
+  "end": 296.524,
+  "te": "So there can be no lens at all.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.786,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "start": 296.841,
+  "end": 301.533,
+  "te": "The whole machine is a vacuum, and every turn of the light is made by a mirror.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.786,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "start": 301.909,
+  "end": 303.519,
+  "te": "How do you even make such light?",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 1.388,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "start": 303.893,
+  "end": 304.709,
+  "te": "Picture this with me.",
+  "en": "",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 0.046,
+  "confidence": "check"
+ },
+ {
+  "line": 103,
+  "start": 304.953,
+  "end": 308.089,
+  "te": "A tiny drop of melted tin falls through the vacuum.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.046,
+  "confidence": "check"
+ },
+ {
+  "line": 104,
+  "start": 308.661,
+  "end": 310.151,
+  "te": "A laser hits it twice.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.196,
+  "confidence": "high"
+ },
+ {
+  "line": 105,
+  "start": 310.568,
+  "end": 312.058,
+  "te": "The first shot spreads it out.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.196,
+  "confidence": "high"
+ },
+ {
+  "line": 106,
+  "start": 312.561,
+  "end": 317.845,
+  "te": "The second turns it into a plasma about two lakh twenty thousand degrees hot.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.209,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "start": 318.302,
+  "end": 321.554,
+  "te": "That is nearly forty times hotter than the surface of the sun.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.272,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "start": 322.094,
+  "end": 326.002,
+  "te": "And the machine does this up to fifty thousand times every second.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.31,
+  "confidence": "high"
+ },
+ {
+  "line": 109,
+  "start": 326.538,
+  "end": 329.373,
+  "te": "The mirrors come from the German optics maker Zeiss.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.31,
+  "confidence": "high"
+ },
+ {
+  "line": 110,
+  "start": 329.816,
+  "end": 334.412,
+  "te": "Imagine you blow one of them up to the size of Germany, which is about the size of Rajasthan.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.455,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "start": 334.977,
+  "end": 337.861,
+  "te": "Its tallest bump would be a tenth of a millimetre.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.34,
+  "confidence": "high"
+ },
+ {
+  "line": 112,
+  "start": 338.365,
+  "end": 342.832,
+  "te": "In May this year, A-S-M-L signed an agreement with Tata to support Dholera.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.34,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "start": 343.334,
+  "end": 344.045,
+  "te": "Which machines?",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 3.581,
+  "confidence": "high"
+ },
+ {
+  "line": 114,
+  "start": 344.449,
+  "end": 345.752,
+  "te": "That has not been made public.",
+  "en": "",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 115,
+  "start": 346.1,
+  "end": 347.299,
+  "te": "So I will not guess.",
+  "en": "",
+  "speech_vs_text": 1.24,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 116,
+  "start": 347.738,
+  "end": 349.856,
+  "te": "A thick brush can write small letters.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 117,
+  "start": 350.227,
+  "end": 351.852,
+  "te": "It just pays for every stroke.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 2.196,
+  "confidence": "high"
+ },
+ {
+  "line": 118,
+  "start": 355.362,
+  "end": 360.206,
+  "te": "If you want the next machine opened up like this, the physics and the rupees, subscribe.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 119,
+  "start": 360.662,
+  "end": 361.193,
+  "te": "On the T-V?",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 120,
+  "start": 361.644,
+  "end": 363.223,
+  "te": "Just press Subscribe with your remote.",
+  "en": "",
+  "speech_vs_text": 0.77,
+  "boundary_margin": 0.396,
+  "confidence": "high"
+ },
+ {
+  "line": 121,
+  "start": 363.695,
+  "end": 364.552,
+  "te": "Fine, you say.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.396,
+  "confidence": "high"
+ },
+ {
+  "line": 122,
+  "start": 365.014,
+  "end": 366.253,
+  "te": "Then buy the finer brush.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.482,
+  "confidence": "high"
+ },
+ {
+  "line": 123,
+  "start": 366.734,
+  "end": 369.624,
+  "te": "If you have the money, build the best fab at once.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.49,
+  "confidence": "high"
+ },
+ {
+  "line": 124,
+  "start": 370.191,
+  "end": 372.091,
+  "te": "Let's look at the bill, line by line.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.263,
+  "confidence": "high"
+ },
+ {
+  "line": 125,
+  "start": 372.632,
+  "end": 380.215,
+  "te": "One estimate, by the research firm I-B-S, puts a two nanometre fab of Dholera's size at about twenty eight billion dollars.",
+  "en": "",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.263,
+  "confidence": "high"
+ },
+ {
+  "line": 126,
+  "start": 380.723,
+  "end": 382.662,
+  "te": "Dholera costs about eleven billion.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 127,
+  "start": 383.135,
+  "end": 387.247,
+  "te": "So one fab at the very edge is about two and a half Dholeras.",
+  "en": "",
+  "speech_vs_text": 1.23,
+  "boundary_margin": 0.375,
+  "confidence": "high"
+ },
+ {
+  "line": 128,
+  "start": 387.745,
+  "end": 390.166,
+  "te": "And what does each wafer from such a fab cost?",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.375,
+  "confidence": "high"
+ },
+ {
+  "line": 129,
+  "start": 390.622,
+  "end": 392.915,
+  "te": "About thirty thousand dollars, by one report.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 130,
+  "start": 393.501,
+  "end": 396.231,
+  "te": "Would you learn your trade on wafers that cost that much?",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 131,
+  "start": 396.757,
+  "end": 398.272,
+  "te": "Then there is the road China took.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.307,
+  "confidence": "high"
+ },
+ {
+  "line": 132,
+  "start": 398.875,
+  "end": 405.952,
+  "te": "Without the newest machine, China's S-M-I-C made seven nanometre phone chips with the old light, stroke after stroke.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.198,
+  "confidence": "high"
+ },
+ {
+  "line": 133,
+  "start": 406.469,
+  "end": 409.246,
+  "te": "Engineers who took those chips apart said it works.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.182,
+  "confidence": "high"
+ },
+ {
+  "line": 134,
+  "start": 409.713,
+  "end": 414.237,
+  "te": "But it takes longer to make each wafer, and fewer chips probably come out good.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.182,
+  "confidence": "high"
+ },
+ {
+  "line": 135,
+  "start": 414.868,
+  "end": 417.601,
+  "te": "It is a road you take when you have no other road.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.283,
+  "confidence": "high"
+ },
+ {
+  "line": 136,
+  "start": 418.164,
+  "end": 421.007,
+  "te": "And some say India should not take any road at all.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.353,
+  "confidence": "high"
+ },
+ {
+  "line": 137,
+  "start": 421.597,
+  "end": 425.967,
+  "te": "In twenty twenty four, the former R-B-I governor, Raghuram Rajan, gave a warning.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.261,
+  "confidence": "high"
+ },
+ {
+  "line": 138,
+  "start": 426.557,
+  "end": 431.448,
+  "te": "With every nation chasing chips, he said, it would be a ruinous race to get into now.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.147,
+  "confidence": "high"
+ },
+ {
+  "line": 139,
+  "start": 431.991,
+  "end": 438.238,
+  "te": "He also said chip making is not a labour intensive industry, when jobs are our most important challenge.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.147,
+  "confidence": "high"
+ },
+ {
+  "line": 140,
+  "start": 438.813,
+  "end": 440.057,
+  "te": "That is a fair warning.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.218,
+  "confidence": "high"
+ },
+ {
+  "line": 141,
+  "start": 440.439,
+  "end": 441.557,
+  "te": "You and I should hear it.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.374,
+  "confidence": "high"
+ },
+ {
+  "line": 142,
+  "start": 442.196,
+  "end": 444.275,
+  "te": "But notice what P-S-M-C advised.",
+  "en": "",
+  "speech_vs_text": 1.23,
+  "boundary_margin": 0.374,
+  "confidence": "high"
+ },
+ {
+  "line": 143,
+  "start": 444.622,
+  "end": 446.161,
+  "te": "Begin with the older nodes.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.387,
+  "confidence": "high"
+ },
+ {
+  "line": 144,
+  "start": 446.428,
+  "end": 447.452,
+  "te": "Go step by step.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.357,
+  "confidence": "high"
+ },
+ {
+  "line": 145,
+  "start": 448.046,
+  "end": 451.375,
+  "te": "So Dholera starts where every mistake costs you less.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.202,
+  "confidence": "high"
+ },
+ {
+  "line": 146,
+  "start": 451.902,
+  "end": 453.744,
+  "te": "So is the old light useless?",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.202,
+  "confidence": "high"
+ },
+ {
+  "line": 147,
+  "start": 454.346,
+  "end": 457.136,
+  "te": "Here is what surprised me, and it may surprise you.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.781,
+  "confidence": "high"
+ },
+ {
+  "line": 148,
+  "start": 457.642,
+  "end": 461.21,
+  "te": "The United States Commerce Department surveyed its own chip industry.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.509,
+  "confidence": "high"
+ },
+ {
+  "line": 149,
+  "start": 461.709,
+  "end": 469.803,
+  "te": "It found that most chips in defence, aerospace, medical, industrial and automotive use are larger than ninety nanometres.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.509,
+  "confidence": "high"
+ },
+ {
+  "line": 150,
+  "start": 470.246,
+  "end": 471.532,
+  "te": "Larger than ninety.",
+  "en": "",
+  "speech_vs_text": 1.25,
+  "boundary_margin": 1.157,
+  "confidence": "high"
+ },
+ {
+  "line": 151,
+  "start": 472.1,
+  "end": 473.295,
+  "te": "And where does Dholera open?",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 152,
+  "start": 473.763,
+  "end": 474.442,
+  "te": "At ninety.",
+  "en": "",
+  "speech_vs_text": 1.32,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 153,
+  "start": 475.019,
+  "end": 476.169,
+  "te": "Think about the car you drive.",
+  "en": "",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 154,
+  "start": 476.54,
+  "end": 477.811,
+  "te": "The machines in your hospital.",
+  "en": "",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 155,
+  "start": 478.107,
+  "end": 479.537,
+  "te": "The radar on a navy ship.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 156,
+  "start": 479.973,
+  "end": 482.345,
+  "te": "Do most of their chips need the thinnest brush?",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 157,
+  "start": 482.805,
+  "end": 483.064,
+  "te": "No.",
+  "en": "",
+  "speech_vs_text": 2.01,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 158,
+  "start": 483.583,
+  "end": 486.53,
+  "te": "And India has been printing chips like these all along.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 1.146,
+  "confidence": "high"
+ },
+ {
+  "line": 159,
+  "start": 487.028,
+  "end": 489.838,
+  "te": "Do you remember S-C-L Mohali, the plant that burned?",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.487,
+  "confidence": "high"
+ },
+ {
+  "line": 160,
+  "start": 490.332,
+  "end": 493.488,
+  "te": "Its Vikram processor flies in Isro's launch vehicles.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.487,
+  "confidence": "high"
+ },
+ {
+  "line": 161,
+  "start": 493.965,
+  "end": 494.456,
+  "te": "There is more.",
+  "en": "",
+  "speech_vs_text": 0.69,
+  "boundary_margin": 1.791,
+  "confidence": "check"
+ },
+ {
+  "line": 162,
+  "start": 494.903,
+  "end": 499.586,
+  "te": "When Chandrayaan three's lander went to the moon, it carried an Indian made camera chip.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.479,
+  "confidence": "high"
+ },
+ {
+  "line": 163,
+  "start": 499.981,
+  "end": 505.136,
+  "te": "And Aditya L one, watching the sun, uses radiation hardened chips developed at Mohali.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.479,
+  "confidence": "high"
+ },
+ {
+  "line": 164,
+  "start": 505.64,
+  "end": 511.033,
+  "te": "Industry estimates say nearly one in five of the world's chip design engineers works in India.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.095,
+  "confidence": "high"
+ },
+ {
+  "line": 165,
+  "start": 511.325,
+  "end": 517.829,
+  "te": "And the second phase of the mission, one lakh twenty seven thousand five hundred crore rupees, puts chip design first.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.095,
+  "confidence": "high"
+ },
+ {
+  "line": 166,
+  "start": 518.206,
+  "end": 520.578,
+  "te": "Now the honest part, because you deserve it.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.3,
+  "confidence": "high"
+ },
+ {
+  "line": 167,
+  "start": 520.953,
+  "end": 526.188,
+  "te": "Tata says Dholera will make power management chips, microcontrollers and display drivers.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.442,
+  "confidence": "high"
+ },
+ {
+  "line": 168,
+  "start": 526.68,
+  "end": 527.802,
+  "te": "Who has signed to buy them?",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.442,
+  "confidence": "high"
+ },
+ {
+  "line": 169,
+  "start": 528.138,
+  "end": 531.226,
+  "te": "Its first partners have signed memoranda of understanding.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.581,
+  "confidence": "high"
+ },
+ {
+  "line": 170,
+  "start": 531.635,
+  "end": 533.665,
+  "te": "Those are promises, not wafers.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.46,
+  "confidence": "high"
+ },
+ {
+  "line": 171,
+  "start": 534.005,
+  "end": 536.087,
+  "te": "So what does this mean for you and me?",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.46,
+  "confidence": "high"
+ },
+ {
+  "line": 172,
+  "start": 536.464,
+  "end": 538.334,
+  "te": "India already puts the phone together.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.326,
+  "confidence": "high"
+ },
+ {
+  "line": 173,
+  "start": 538.695,
+  "end": 542.709,
+  "te": "The smartphone in your pocket was India's top export in twenty twenty five.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.191,
+  "confidence": "high"
+ },
+ {
+  "line": 174,
+  "start": 543.104,
+  "end": 544.778,
+  "te": "India now packs the memory.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.191,
+  "confidence": "high"
+ },
+ {
+  "line": 175,
+  "start": 545.118,
+  "end": 551.142,
+  "te": "And from twenty twenty eight, if the promise holds, India prints the chips that do not need the thinnest light.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.551,
+  "confidence": "high"
+ },
+ {
+  "line": 176,
+  "start": 551.467,
+  "end": 554.069,
+  "te": "Most of the letters you and I need are not small.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.072,
+  "confidence": "high"
+ },
+ {
+  "line": 177,
+  "start": 554.475,
+  "end": 558.853,
+  "te": "T-S-M-C is already printing at two nanometres.",
+  "en": "",
+  "speech_vs_text": 1.59,
+  "boundary_margin": 0.072,
+  "confidence": "check"
+ },
+ {
+  "line": 178,
+  "start": 559.181,
+  "end": 561.083,
+  "te": "Dholera will start at ninety.",
+  "en": "",
+  "speech_vs_text": 1.23,
+  "boundary_margin": 0.164,
+  "confidence": "high"
+ },
+ {
+  "line": 179,
+  "start": 561.467,
+  "end": 564.278,
+  "te": "That is the honest measure, so you can judge for yourself.",
+  "en": "",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.587,
+  "confidence": "high"
+ },
+ {
+  "line": 180,
+  "start": 564.714,
+  "end": 570.627,
+  "te": "The date for you to watch is the middle of twenty twenty eight, the first commercial wafer out of Dholera's door.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.497,
+  "confidence": "high"
+ },
+ {
+  "line": 181,
+  "start": 571.015,
+  "end": 572.855,
+  "te": "Count wafers, not crores.",
+  "en": "",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.197,
+  "confidence": "high"
+ },
+ {
+  "line": 182,
+  "start": 573.224,
+  "end": 573.865,
+  "te": "One last thing.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.197,
+  "confidence": "high"
+ },
+ {
+  "line": 183,
+  "start": 574.276,
+  "end": 577.168,
+  "te": "You have seen your tube light blink when the voltage drops, right?",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 184,
+  "start": 577.507,
+  "end": 579.449,
+  "te": "A chip tool feels that same drop.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.32,
+  "confidence": "high"
+ },
+ {
+  "line": 185,
+  "start": 579.827,
+  "end": 582.18,
+  "te": "Only, it cannot shrug it off like you can.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.32,
+  "confidence": "high"
+ },
+ {
+  "line": 186,
+  "start": 582.479,
+  "end": 589.125,
+  "te": "The industry's own standard asks these tools to ride through a drop to half voltage for just a fifth of a second.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.126,
+  "confidence": "high"
+ },
+ {
+  "line": 187,
+  "start": 589.524,
+  "end": 592.119,
+  "te": "Beyond that, the standard no longer protects them.",
+  "en": "",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.126,
+  "confidence": "high"
+ },
+ {
+  "line": 188,
+  "start": 592.519,
+  "end": 597.146,
+  "te": "Now picture India's grid at seven in the evening, when you switch on your fans and lights.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.012,
+  "confidence": "check"
+ },
+ {
+  "line": 189,
+  "start": 597.435,
+  "end": 602.897,
+  "te": "The sun goes down, the solar power falls away, and the new A-I data centres keep drawing.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.012,
+  "confidence": "check"
+ },
+ {
+  "line": 190,
+  "start": 603.341,
+  "end": 604.685,
+  "te": "Who keeps your lights on then?",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.177,
+  "confidence": "high"
+ },
+ {
+  "line": 191,
+  "start": 605.019,
+  "end": 606.261,
+  "te": "That is our next film.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 2.147,
+  "confidence": "high"
+ },
+ {
+  "line": 192,
+  "start": 606.614,
+  "end": 608.858,
+  "te": "If you want to see it when it comes, subscribe.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.267,
+  "confidence": "high"
+ },
+ {
+  "line": 193,
+  "start": 609.257,
+  "end": 610.333,
+  "te": "And tell me in the comments.",
+  "en": "",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 0.267,
+  "confidence": "high"
+ },
+ {
+  "line": 194,
+  "start": 610.654,
+  "end": 614.408,
+  "te": "Would you build the next fab beside a power plant, or beside a port?",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.501,
+  "confidence": "high"
+ },
+ {
+  "line": 195,
+  "start": 614.737,
+  "end": 616.569,
+  "te": "This is Be Practical with Kishore.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.501,
+  "confidence": "high"
+ },
+ {
+  "line": 196,
+  "start": 617.021,
+  "end": 617.84,
+  "te": "Stay practical.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ }
+]

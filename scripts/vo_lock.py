@@ -41,6 +41,10 @@ def main() -> None:
     ap.add_argument("--fps", type=int, default=60)
     ap.add_argument("--approved", default="", help="who approved and when, e.g. 'owner, 2026-11-06'")
     ap.add_argument("--outro", type=float, default=0.0, help="seconds of picture after the voice (end card); the mix pads to match")
+    ap.add_argument("--anchor", action="append", default=[], metavar="PREFIX@SECONDS",
+                    help="the sentence starting with PREFIX starts at about SECONDS (e.g. a take join): the aligner "
+                         "runs separately on each side, so one long pause can't pull sentences across it "
+                         "(india-chip-fab-wall, 2026-11-29: the 3.5 s join drifted one sentence)")
     a = ap.parse_args()
     film, fps = a.film, a.fps
     out = film / "vo"
@@ -50,7 +54,20 @@ def main() -> None:
 
     total = dur(a.audio)
     gaps = [(x, y if y is not None else total) for x, y in silences(a.audio, -35, 0.08)]
-    spans = align(total, [g for g in gaps if g[1] - g[0] >= 0.15], [{"te": s, "en": ""} for s in sents], 0.35)
+    usable = [g for g in gaps if g[1] - g[0] >= 0.15]
+    cuts = []  # (sentence index, time)
+    for an in a.anchor:
+        pre, t = an.rsplit("@", 1)
+        idx = next((i for i, s in enumerate(sents) if s.startswith(pre)), None)
+        if idx is None:
+            sys.exit(f"anchor prefix not found: {pre}")
+        cuts.append((idx, float(t)))
+    bounds = [(0, 0.0)] + sorted(cuts) + [(len(sents), total)]
+    spans = []
+    for (i0, t0), (i1, t1) in zip(bounds, bounds[1:]):
+        seg = [(max(x, t0) - t0, min(y, t1) - t0) for x, y in usable if y > t0 and x < t1]
+        for ss, se, ratio, margin in align(t1 - t0, seg, [{"te": s, "en": ""} for s in sents[i0:i1]], 0.35):
+            spans.append((ss + t0, se + t0, ratio, margin))
 
     timing = {"fps": fps, "audio": a.audio.name, "sentences": [], "words": [], "chapters": []}
     ci = 0
