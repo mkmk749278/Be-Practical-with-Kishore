@@ -16,9 +16,7 @@
   `narration.md` (promise check, creative pass). `spoken_english_check.py` and `claims_check.py` pass (52 rows; cut
   and wrong leads in `claims_cut.csv`). New pronunciation rows: A-S-M-L, T-S-M-C, P-S-M-C, S-M-I-C, S-C-L, I-B-S, A-I,
   Dholera, Zeiss, Dimensity.
-- **Gemini `fact-check` handoff sent 29 NOV, about 12:15 PM IST** (owner: Gemini instead of a Claude checker; the
-  request also carries the narration review). Next: `scripts/gemini_handoff.sh pull india-chip-fab-wall` →
-  `review/gemini_fact-check_check.md` → fixes → narration to the owner for approval.
+- **Gemini fact-check + narration review: APPROVED** (52/52 rows, 29 NOV 12:02 IST); checked in `review/gemini_fact-check_check.md`, five source upgrades applied, `claims_check.py` passes. **Next: the owner approves the narration**, then audio (one take, 9,899 characters).
 
 ## Next steps, in order
 1. Owner approves the plan and promise → lock §2 of `plan.md` and `youtube/metadata.json` title_history.

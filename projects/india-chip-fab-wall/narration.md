@@ -5,9 +5,9 @@
 phone, its processor glowing). The bridge is built on SEMI F47 ("half voltage for a fifth of a second").
 
 **Gates:** `spoken_english_check.py` passed (1,779 words, 196 sentences, average 9.1 words, 13% questions, "you" 3.1 per
-100 words, rare words 0.7%). `claims_check.py` passed (52 rows: 28 confirmed, 20 attributed claims, 4 OUR CALCULATION;
+100 words, rare words 0.7%). `claims_check.py` passed (52 rows: 29 confirmed, 19 attributed claims, 4 OUR CALCULATION;
 cut and wrong leads moved to `claims_cut.csv`). Independent fact-check and narration review: Gemini first pass
-(`fact-check` handoff, 29 NOV), checked by us before the owner's approval.
+(`fact-check` handoff, 29 NOV): APPROVED, 52/52 rows OK, viewers 9.3/10 watch to the end; every point checked by us in `review/gemini_fact-check_check.md`.
 
 **Length:** about 12 minutes at 150 words a minute with pauses; 9,899 characters, so **one take** (under 10,000).
 
