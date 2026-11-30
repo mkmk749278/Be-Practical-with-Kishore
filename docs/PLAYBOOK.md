@@ -598,6 +598,9 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
   filtered in code and confirmed on each page, every asset in `media_manifest.csv` (ID, URL, owner, licence, what it
   literally shows, where used). No stock clip more than twice; Indian faces, places and money in every stand-in.
   Licence-clean finds go in `library/` (`scripts/library.py add`).
+- **Confirm every span on frames grabbed at exact seconds** (`ffmpeg -ss T -i … -frames:v 1`), never only on an
+  `fps=` contact sheet. *Why (30 NOV, india-chip-fab-wall):* the sheet's labels drifted by seconds and a first cut
+  showed Tata's Jagiroad, Assam site as Dholera; its own burned caption gave it away.
 
 ---
 
@@ -619,6 +622,10 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
   vehicle, crash or door slam on a diagram; never a sound on the emotional word. *Why (27 NOV, phwr-700 r3):* a rail
   recording under the tube-draw diagram, crashes on a 1 kg weight and on "doctor"; the old −6 to −8 dB cue levels put
   transients above the voice.
+- **Freesound for real recordings:** CC0 only, the licence read on each sound's own page; fetch about one page every
+  10 s (faster gets 403 or empty pages); previews are `cdn.freesound.org/previews/<id/1000>/<id>_<user>-hq.mp3`; trim
+  each hit to its measured onset. A by-ear pass from Gemini picks the music and the sounds; it can only hear files under
+  10 MB that are shared with its account (send 96–128 kbps proxies).
 - **Music from our own Lyria 3.5 library** (owner, 2026-11-04/05): Drive `Music-Library/` (`practical`, `bharat`,
   `blueprint`, `forensic`; any may be used), catalog `config/music_library.csv`, pulled with `scripts/music_pull.sh`.
   Tracks arrive loud: set levels in the mix. Manifest line: "Generated with Google Lyria 3.5 (Gemini API); Google claims
