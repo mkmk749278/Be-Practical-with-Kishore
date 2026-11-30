@@ -4,7 +4,7 @@ import {Block, Calendar, Fire, MAPS, MapPins, Nodes, Page, PL, Steps} from '../p
 import {ChapterCard} from '../parts/kit';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {clip, cnt, CR, draw, lab, pre, shot, tag} from './common';
+import {clip, cnt, CR, draw, lab, photo, pre, shot, tag} from './common';
 
 // Chapter 2 "One step behind, once" (S33–S61), word_map.md. The tick is silent from S38 to S59.
 const S = s0;
@@ -33,17 +33,17 @@ export const p2: Part = {
 		)),
 		// S45: by then the world had moved on: its stair rises out of frame
 		draw(S(45), 'steps-away', (d, l) => <Steps climbA={-200} climbB={-150} awayAt={at(w0(45, 'moved'), S(45), l)} />, 'ILLUSTRATION'),
-		// S46–S48: SCL Mohali still works today (its engineers in the amber bay); hold on to that
-		clip(S(46), 'SCL_team', CR.ndtv),
-		clip(pre(S(47)), 'SCL_people', CR.ndtv),
+		// S46–S48: SCL Mohali still works today (real cleanroom & lithography photos, replacing NDTV broadcast)
+		photo(S(46), 'amber_litho_cleanroom.jpg', CR.ucl, 'cover'),
+		photo(pre(S(47)), 'cleanroom_pd.jpg', CR.doeCleanroom, 'cover'),
 		// S49: Dholera, on the flat salt land of Gujarat
 		shot(S(49), 'map-dholera2', (d, l) => (
 			<MapPins cam={[MAPS.wide, MAPS.gujarat]} camA={0} camB={Math.max(30, at(w0(49, 'gujarat'), S(49), l))} pins={[{at: PL.dholera, from: at(w0(49, 'dholera'), S(49), l), label: 'DHOLERA', sub: 'FLAT SALT LAND · GUJARAT', side: 'left'}]} />
 		), {tag: MAPTAG}),
 		clip(pre(w0(49, 'flat')), 'DHO_flat', CR.tata),
-		// S50–S51: ₹91,526 crore; fifty thousand wafers a month (the site, cranes at work)
+		// S50–S51: ₹91,526 crore; fifty thousand wafers a month (clean Tata Electronics Dholera footage, zero watermark)
 		draw(S(50), 'block-dholera', (d, l) => <Block text="₹91,526 CR" at={at(S(50), S(50), l)} sub="TATA–PSMC FAB · DHOLERA" />),
-		clip(S(51), 'DHO_aerial', CR.dt),
+		clip(S(51), 'DHO_site', CR.tata),
 		// S52: 90, then 55, then 28
 		draw(S(52), 'nodes', (d, l) => <Nodes at={[at(w0(52, 'ninety'), S(52), l), at(w0(52, 'fifty five'), S(52), l), at(w0(52, 'twenty eight'), S(52), l)]} />),
 		// S53–S54: PSMC's words, verbatim (C08)
@@ -60,7 +60,7 @@ export const p2: Part = {
 		draw(pre(w0(55, 'middle')), 'calendar-28', (d, l) => <Calendar years={['2026', '2027', 'MID-2028']} at={at(w0(55, 'middle'), pre(w0(55, 'middle')), l)} per={14} sub="COMMERCIAL PRODUCTION (MINISTER)" />),
 		// S56: two hundred Tata staff to Taiwan (Tata Electronics' own people)
 		clip(S(56), 'TATA_staff', CR.tata),
-		clip(pre(w0(57, 'fab')), 'cleanroom', CR.px, 4, 'ILLUSTRATIVE FOOTAGE'),
+		photo(pre(w0(57, 'fab')), 'cleanroom_pd.jpg', CR.doeCleanroom, 'cover'),
 		// S57–S59: what a fab needs every second, for years: steady power
 		clip(pre(w0(58, 'steady')), 'pylon_below', CR.px),
 		// S60–S61: then the gap was a step; now a different kind of light

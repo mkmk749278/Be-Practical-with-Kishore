@@ -1,7 +1,7 @@
 // Drawings for ch.3 "The colour of light" (word_map.md S62–S116): the photo studio, the brush, the two beams, the
 // name plate, the EUV light path, the sun, the mirror the size of Rajasthan. Violet is only ever the scanner's light.
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import {C, F} from '../theme';
 import {Tab} from './drawings';
 import {RAJASTHAN} from './geo';
@@ -286,26 +286,37 @@ export const Sun: React.FC<{at?: number}> = ({at = 0}) => {
 	const p = tw(f, at, at + 60, 0, 1, ez.sweep);
 	return (
 		<AbsoluteFill>
-			<svg width={1920} height={1080}>
+			<div
+				style={{
+					position: 'absolute',
+					left: 260,
+					top: 260,
+					width: 520,
+					height: 520,
+					borderRadius: '50%',
+					overflow: 'hidden',
+					boxShadow: '0 0 60px rgba(255,130,30,0.45)',
+				}}
+			>
+				<Img
+					src={staticFile('assets/media/photos/nasa_sdo_sun.jpg')}
+					style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 44%', transform: 'scale(1.16)'}}
+				/>
+			</div>
+			<svg width={1920} height={1080} style={{position: 'absolute'}}>
 				<defs>
-					<radialGradient id="sun">
-						<stop offset="0" stopColor="#fff1c4" />
-						<stop offset="0.7" stopColor="#ffb53a" />
-						<stop offset="1" stopColor="#c4581d" />
-					</radialGradient>
 					<radialGradient id="plasma">
 						<stop offset="0" stopColor="#ffffff" />
 						<stop offset="0.5" stopColor="#d8ccff" />
 						<stop offset="1" stopColor={C.violet} stopOpacity={0} />
 					</radialGradient>
 				</defs>
-				<circle cx={520} cy={520} r={260} fill="url(#sun)" />
 				{/* the bars: the sun's surface, one unit; the plasma, forty */}
 				<rect x={980} y={860 - 16} width={40} height={16} fill={C.accent} />
 				<rect x={1100} y={860 - 640 * p} width={40} height={640 * p} fill="#e9e2ff" style={{filter: glow(C.violet, 20)}} />
 				<circle cx={1120} cy={860 - 640 * p - 50} r={60 * p} fill="url(#plasma)" />
 			</svg>
-			<Tab text="THE SUN'S SURFACE" x={300} y={820} at={0} size={44} />
+			<Tab text="THE SUN'S SURFACE · NASA SDO" x={250} y={820} at={0} size={42} />
 			{f >= at + 40 ? <Tab text="PLASMA · ~40× HOTTER" x={1170} y={160} at={at + 40} size={56} color={C.accent} /> : null}
 		</AbsoluteFill>
 	);

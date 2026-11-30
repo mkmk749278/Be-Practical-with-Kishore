@@ -228,13 +228,14 @@ export const Count: React.FC<{a: number; b: number; from: number; to: number; x:
  * The steel inspection plate with its drafting grid: the one physical base every drawing sits on (§9.3).
  * Brushed steel from seeded turbulence, a warm overhead light pool, a slight fixed tilt for the whole film.
  */
-export const Plate: React.FC<{children?: React.ReactNode; dur: number; seed?: string; from?: [number, number, number]; to?: [number, number, number]; light?: string}> = ({
+export const Plate: React.FC<{children?: React.ReactNode; dur: number; seed?: string; from?: [number, number, number]; to?: [number, number, number]; light?: string; bg?: string}> = ({
 	children,
 	dur,
 	seed = 'plate',
 	from = [1.02, 0, 0],
 	to = [1.09, -20, 0],
 	light = 'rgba(255,181,58,0.16)', // bay amber overhead pool
+	bg = 'wafer_macro_real.jpg',
 }) => (
 	<AbsoluteFill style={{background: '#100e0c'}}>
 		<Cam dur={dur} from={from} to={to} seed={seed}>
@@ -269,6 +270,12 @@ export const Plate: React.FC<{children?: React.ReactNode; dur: number; seed?: st
 						</g>
 					))}
 				</svg>
+				{bg && bg !== 'none' ? (
+					<Img
+						src={staticFile(`assets/media/photos/${bg}`)}
+						style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', opacity: 0.22, filter: 'contrast(1.1) saturate(0.75) brightness(0.85)'}}
+					/>
+				) : null}
 				{children}
 			</AbsoluteFill>
 		</Cam>

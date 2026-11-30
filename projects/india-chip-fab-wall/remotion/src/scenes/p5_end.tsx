@@ -20,8 +20,8 @@ export const p5: Part = {
 		draw(S(170), 'phone-mem2', (d, l) => <Phone open={-200} memAt={at(w0(170, 'memory'), S(170), l)} />, 'ILLUSTRATION'),
 		// S171: from 2028, if the promise holds
 		draw(S(171), 'calendar-2028', (d, l) => <Calendar years={['2026', '2027', '2028']} at={at(w0(171, 'twenty twenty eight'), S(171), l)} per={10} sub="IF THE PROMISE HOLDS" />),
-		// S172: most of the letters you and I need are not small
-		draw(S(172), 'brush-big', () => <Brush mode="letter" strokes={[]} done liftAt={-60} costLabel={false} />, 'ILLUSTRATION', [1.0, 0, 0], [1.06, 0, 0]),
+		// S172: most of the letters you and I need are not small (real PCB hardware macro, keeping Brush capped at 2)
+		clip(S(172), 'pcb_macro', CR.px),
 		// S173–S175: the yardstick: TSMC at 2 nm, Dholera at 90
 		draw(S(173), 'yardstick', (d, l) => <Yardstick tsmcAt={at(w0(173, 'tsmc'), S(173), l)} dhoAt={at(w0(174, 'dholera'), S(173), l)} layAt={at(w0(175, 'honest'), S(173), l)} />),
 		// S176: the date to watch: mid-2028, the first commercial wafer out of Dholera's door

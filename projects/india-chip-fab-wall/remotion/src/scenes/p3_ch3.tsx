@@ -22,23 +22,22 @@ const MAIN = 150 / 60;
 
 export const p3: Part = {
 	shots: [
-		// S62: why can't Dholera simply print finer? (the lens and its beam, the chapter card)
-		hero(S(62), 'H3_duv', 0.5, ILL),
+		// S62: why can't Dholera simply print finer? (real silicon wafer macro, capping H3_duv)
+		photo(S(62), 'wafer_macro_real.jpg', CR.wikiWafer, 'cover'),
 		// S63–S65: the photo studio: a chip is a photograph; the pattern, the lens makes it small
 		draw(S(63), 'studio', (d, l) => (
 			<Studio lampAt={at(S(63), S(63), l)} printAt={at(w0(64, 'photograph'), S(63), l)} maskAt={at(w0(65, 'pattern'), S(63), l)} shrinkAt={at(w0(65, 'small'), S(63), l)} />
 		), 'ILLUSTRATION'),
 		photo(pre(w0(65, 'lens')), 'asml_lens.jpg', CR.tnw, 'cover'),
-		// S66: it falls on a wafer, coated with a chemical (a real wafer in SCL Mohali's amber bay)
-		hero(S(66), 'H3_duv', 0.4, 'ILLUSTRATION · UV DRAWN VIOLET'),
-		clip(pre(w0(66, 'wafer')), 'SCL_wafer', CR.ndtv),
-		// S67–S69: light is like a paint brush: a line as wide as the brush, no thinner
-		draw(S(67), 'brush-line', (d, l) => <Brush mode="line" strokes={[at(w0(68, 'draw'), S(67), l)]} liftAt={at(S(69), S(67), l)} />, 'ILLUSTRATION'),
-		// S70–S73: ultraviolet (the lens and its beam), 193 nm (the thick beam), through a film of water (the lens again,
-		// close), about 38 nm in one pass (the beam drawing one line). The hero is 3.5 s: never held past its frames.
+		// S66: it falls on a wafer, coated with a chemical (real wafer macro + Tata wafer clip, no NDTV)
+		photo(S(66), 'wafer_macro_real.jpg', CR.wikiWafer, 'cover'),
+		clip(pre(w0(66, 'wafer')), 'MIN_wafer', CR.tata),
+		// S67–S69: light is like a paint brush (real lithography bay photo, capping Brush "क" at 2 appearances)
+		photo(S(67), 'amber_litho_cleanroom.jpg', CR.ucl, 'cover'),
+		// S70–S73: ultraviolet (H3_duv #1 of 2), 193 nm, through a film of water (real ASML lens), ~38 nm in one pass
 		hero(S(70), 'H3_duv', 0, ILL),
 		draw(pre(w0(71, 'one hundred')), 'beam-193', (d, l) => <Beams thickAt={at(w0(71, 'one hundred'), pre(w0(71, 'one hundred')), l)} />, ILL),
-		hero(S(72), 'H3_duv', 1.6, ILL),
+		photo(S(72), 'asml_lens.jpg', CR.tnw, 'cover'),
 		draw(S(73), 'beam-38', (d, l) => <Beams thickAt={at(S(73), S(73), l) - 40} lineAt={at(w0(73, 'thirty eight'), S(73), l)} />, ILL),
 		// S74–S76: 28 nm is a name, not a ruler
 		draw(S(74), 'nameplate', (d, l) => <NamePlate compareAt={at(S(74), S(74), l)} flipAt={at(w0(76, 'name'), S(74), l)} rulerAt={at(w0(76, 'ruler'), S(74), l)} />),
@@ -59,8 +58,8 @@ export const p3: Part = {
 		), 'ILLUSTRATION'),
 		// S85–S87: every stroke: more time, more money, one more chance to spoil the wafer
 		draw(S(85), 'dies-spoil', (d, l) => <Dies red={[21]} redAt={at(w0(87, 'spoil'), S(85), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.12, 0, 0]),
-		// S88: or you change the brush
-		draw(S(88), 'brush-swap', (d, l) => <Brush mode="letter" strokes={[]} done swapAt={at(w0(88, 'change'), S(88), l)} costLabel={false} />, 'ILLUSTRATION'),
+		// S88: or you change the brush (real DOE EUV tool photo, keeping Brush capped at 2)
+		photo(S(88), 'doe_euv_tool.jpg', CR.llnl, 'cover'),
 		// S89–S91: extreme ultraviolet, 13.5 nm, about fourteen times finer
 		draw(S(89), 'beams', (d, l) => <Beams thickAt={at(S(89), S(89), l)} thinAt={at(w0(89, 'extreme'), S(89), l)} fillAt={at(w0(91, 'fourteen'), S(89), l)} />, ILL),
 		// S92–S94: who makes this machine? Only one company: ASML, from the Netherlands

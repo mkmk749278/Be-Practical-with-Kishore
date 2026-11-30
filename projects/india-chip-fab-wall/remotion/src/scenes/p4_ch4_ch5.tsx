@@ -15,8 +15,8 @@ const MAPTAG = 'MAP: INDIA’S OFFICIAL BOUNDARY';
 
 const ch4: Part = {
 	shots: [
-		// S117–S119: the brush shot carries through the turn; then the bill
-		draw(S(117), 'brush-turn', () => <Brush mode="letter" strokes={[]} done liftAt={-60} costLabel={false} />, 'ILLUSTRATION', [0.98, 0, 0], [1.04, 0, 0]),
+		// S117–S119: real EUV tool photo into the bill (no repeated Brush)
+		photo(S(117), 'doe_euv_tool.jpg', CR.llnl, 'cover'),
 		// S120–S123: the bill, line by line; blocks: the 2 nm fab, Dholera, two and a half Dholeras
 		draw(S(120), 'bill', (d, l) => (
 			<Bill unroll={at(S(120), S(120), l)} l1={at(w0(121, 'two nanometre'), S(120), l)} l2={at(w0(122, 'dholera'), S(120), l)} l3={at(w0(123, 'two and a half'), S(120), l)} />
@@ -46,8 +46,6 @@ const ch4: Part = {
 	],
 	overlays: [
 		lab(w0(118, 'buy'), s1(119) + 30, 'chapter 4', <ChapterCard text="THEN BUY ONE" n={4} />),
-		// the silent subscribe pill: 3.5 s over the opening of ch.4, no voice (owner, 30 NOV)
-		lab(S(120), S(120) + 210, 'pill', <SubscribePill press={70} />),
 		tag(w0(125, 'thirty'), s1(126), 'ONE 2 nm WAFER · ~US$30,000', 140, 180, 64, C.accent, true),
 		tag(w0(130, 'longer'), s1(130), 'LONGER · FEWER GOOD CHIPS (ESTIMATES)', 140, 860, 48),
 		tag(w0(136, 'fair'), s1(137), 'A FAIR WARNING', 140, 860, 64, C.accent),
@@ -57,8 +55,8 @@ const ch4: Part = {
 
 const ch5: Part = {
 	shots: [
-		// S142–S143: so is the old light useless? (the thick beam, the tick steady)
-		hero(S(142), 'H3_duv', 0, 'ILLUSTRATION · UV DRAWN VIOLET'),
+		// S142–S143: so is the old light useless? (real lithography bay, keeping H3_duv capped at 2)
+		photo(S(142), 'amber_litho_cleanroom.jpg', CR.ucl, 'cover'),
 		// S144–S146: the US Commerce survey, verbatim (C32), each sector underlined as it is said
 		draw(S(144), 'page-bis', (d, l) => (
 			<Page
@@ -78,21 +76,21 @@ const ch5: Part = {
 		clip(S(149), 'car_dashboard', CR.px, 3),
 		clip(pre(S(150)), 'hospital', CR.px),
 		clip(pre(S(151)), 'radar', CR.px),
-		draw(S(152), 'brush-down', (d, l) => <Brush mode="letter" strokes={[]} done swapAt={-200} costLabel={false} />, 'ILLUSTRATION'),
-		// S154–S156: India has been printing chips like these all along; SCL Mohali, the plant that burned; Vikram flies
-		clip(S(154), 'SCL_bay', CR.ndtv),
+		clip(S(152), 'server_board', CR.px),
+		// S154–S156: India has been printing chips like these all along (real DOE cleanroom photo, no NDTV)
+		photo(S(154), 'cleanroom_pd.jpg', CR.doeCleanroom, 'cover'),
 		shot(pre(S(155)), 'map-scl2', (d, l) => (
 			<MapPins cam={[MAPS.wide, MAPS.punjab]} camA={0} camB={70} pins={[{at: PL.mohali, from: at(w0(155, 'scl'), pre(S(155)), l), label: 'SCL MOHALI', sub: 'THE PLANT THAT BURNED', color: C.accent}]} />
 		), {tag: MAPTAG}),
 		photo(pre(w0(156, 'vikram')), 'isro_lvm3_launch.jpg', CR.isro, 'cover'),
-		// S157–S158: Chandrayaan-3's lander on the Moon (NASA LRO): an Indian-made camera chip
-		clip(S(157), 'ISRO_room', CR.ht),
+		// S157–S158: Chandrayaan-3's lander on the Moon (ISRO GODL-India + NASA LRO, no Hindustan Times)
+		photo(S(157), 'isro_lvm3_launch.jpg', CR.isro, 'cover'),
 		photo(pre(w0(158, 'moon')), 'nasa_lroc_chandrayaan3.png', CR.nasa, 'contain'),
 		// S159: Aditya-L1 (ESA graphic, background only)
 		photo(pre(w0(159, 'aditya')), 'aditya_l1_esa.jpg', CR.esa, 'contain'),
-		// S160: one in five of the world's chip design engineers
+		// S160: one in five of the world's chip design engineers (real Indian Tata Electronics engineers)
 		draw(S(160), 'one-in-five', (d, l) => <OneInFive at={at(w0(160, 'one in five'), S(160), l)} />),
-		clip(pre(w0(160, 'works')), 'MIC_desks', CR.micron),
+		clip(pre(w0(160, 'works')), 'TATA_staff', CR.tata),
 		// S161: Semicon 2.0: ₹1,27,500 crore, design first
 		draw(S(161), 'block-2', (d, l) => <Block text="₹1,27,500 CR" at={at(w0(161, 'one lakh'), S(161), l)} sub="SEMICON INDIA, PHASE TWO" slice="DESIGN FIRST" sliceAt={at(w0(161, 'design'), S(161), l)} />),
 		// S162–S163: the honest part; what Dholera will make
@@ -109,6 +107,8 @@ const ch5: Part = {
 	],
 	overlays: [
 		lab(S(142), s1(143) + 20, 'chapter 5', <ChapterCard text="WHERE THICK LIGHT RULES" n={5} />),
+		// silent 3.5s lower-third subscribe pill in bottom-left corner over live footage at 08:09 (489s)
+		lab(S(157) + 90, S(157) + 300, 'pill', <SubscribePill press={70} />),
 		tag(w0(146, 'larger'), s1(146) + 20, 'LARGER THAN 90 nm', 140, 180, 84, C.accent, true),
 		tag(w0(148, 'ninety'), s1(148) + 20, 'DHOLERA OPENS AT 90 nm', 140, 180, 72, C.accent, true),
 		tag(w0(149, 'car'), s1(149), 'THE CAR YOU DRIVE', 140, 860, 56),

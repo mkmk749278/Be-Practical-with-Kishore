@@ -14,27 +14,22 @@ const at = (word: number, start: number, l: number) => word - start + l;
 
 const open: Part = {
 	shots: [
-		// S0: the first frame is the thumbnail's subject: the patterned wafer in the amber bay, the crane down begins
-		hero(S(0), 'H1_wafer', 0),
-		// "a wall": the thumbnail plate, the violet wall of light behind the upright wafer
-		shot(pre(w0(0, 'a wall')), 'H1_thumb', (d) => <Photo src="h1_thumb.png" dur={d} fit="cover" from={[1.0, 0, 0]} to={[1.08, -30, 0]} />, {tag: 'ILLUSTRATION · UV DRAWN VIOLET'}),
-		// S1–S2: the phone on the bench, its back lifting; the processor that thinks, printed far finer; not in India
-		draw(S(1), 'phone-open', (d, l) => (
-			<Phone open={at(S(1), S(1), l)} procAt={at(w0(1, 'thinks'), S(1), l)} procTag={at(w0(1, 'printed'), S(1), l)} coolAt={at(w0(2, 'not'), S(1), l)} memTag="" />
-		), 'ILLUSTRATION'),
-		// S3: the money, one block
-		draw(S(3), 'block-164', (d, l) => <Block text="₹1,64,000+ CR" at={at(w0(3, 'one lakh'), S(3), l)} sub="APPROVED FOR CHIP PLANTS" />, undefined, [1.0, 0, 0], [1.06, 0, 0]),
-		// S4–S5: twelve plants light one by one; the 3 nm processor slides in, none reaches it
-		draw(pre(S(4)), 'plants-12', (d, l) => (
-			<Plants countA={at(w0(4, 'twelve'), pre(S(4)), l)} countB={at(s1(4), pre(S(4)), l) + 20} chipAt={at(w0(5, 'that chip'), pre(S(4)), l)} />
-		)),
-		// S6–S8: one hair across the die grid; the camera dives along it to lines thousands of times thinner
-		draw(S(6), 'hair', (d, l) => <Hair hairAt={at(w0(6, 'hair'), S(6), l)} numAt={at(w0(7, 'eighty'), S(6), l)} diveAt={at(w0(8, 'thousands'), S(6), l)} />, 'ILLUSTRATION · OUR CALCULATION'),
-		// S9: money (a stack of notes) → S10 talent (a researcher at a microscope under amber light)
-		draw(S(9), 'notes', (d, l) => <Notes at={at(w0(9, 'money'), S(9), l)} />, undefined, [1.0, 60, 40], [1.08, 20, 40]),
+		// S0: reality by 0:00 — high-res lithography cleanroom, then Tata Electronics Dholera plant
+		photo(S(0), 'amber_litho_cleanroom.jpg', CR.ucl, 'cover'),
+		clip(pre(w0(0, 'a wall')), 'DHO_site', CR.tata),
+		// S1–S2: real smartphone hardware B-roll instead of cartoon phone
+		clip(S(1), 'phone_solder', CR.px, 2, 'ILLUSTRATIVE FOOTAGE'),
+		// S3: ₹1,64,000+ CR callout over real DOE cleanroom photography
+		draw(S(3), 'block-164', (d, l) => <Block text="₹1,64,000+ CR" at={at(w0(3, 'one lakh'), S(3), l)} sub="APPROVED FOR CHIP PLANTS" />, undefined, [1.0, 0, 0], [1.06, 0, 0], 'cleanroom_pd.jpg'),
+		// S4–S5: real Indian fab engineers instead of flat house icons
+		clip(pre(S(4)), 'TATA_staff', CR.tata),
+		// S6–S8: 1 tight graphic beat (hair vs 28 nm) over real silicon-wafer macro photography
+		draw(S(6), 'hair', (d, l) => <Hair hairAt={at(w0(6, 'hair'), S(6), l)} numAt={at(w0(7, 'eighty'), S(6), l)} diveAt={at(w0(8, 'thousands'), S(6), l)} />, 'ILLUSTRATION · OUR CALCULATION', undefined, undefined, 'wafer_macro_real.jpg'),
+		// S9: real PCB hardware macro instead of fake note rectangle → S10 researcher under amber light
+		clip(S(9), 'pcb_macro', CR.px),
 		photo(pre(S(10)), 'amber_litho_cleanroom.jpg', CR.ucl, 'cover'),
-		// S12–S13: under both, one fact of physics: the lens from below, the violet beam on
-		hero(pre(w0(12, 'under')), 'H3_duv', 0),
+		// S12–S13: real silicon wafer macro (keeping H3_duv capped at 2 appearances later in film)
+		photo(pre(w0(12, 'under')), 'wafer_macro_real.jpg', CR.wikiWafer, 'cover'),
 		// S14: the one machine in the world that makes the finer colour (the real tool) → S15 the old light lifts off
 		photo(pre(S(14)), 'doe_euv_tool.jpg', CR.llnl, 'cover'),
 		photo(pre(w0(15, 'old light')), 'isro_lvm3_launch.jpg', CR.isro, 'cover'),
@@ -69,8 +64,8 @@ const ch1: Part = {
 		draw(S(22), 'plants-run', (d, l) => (
 			<Plants sortAt={-200} rowAt={[-200, -200, -200]} runAt={at(w0(23, 'five'), S(22), l)} packAt={at(w0(24, 'packaging'), S(22), l)} />
 		)),
-		// S25–S26: is that nothing? No. (Micron India's people)
-		clip(S(25), 'MIC_staff', CR.micron),
+		// S25–S26: is that nothing? No. (real Indian Tata Electronics staff)
+		clip(S(25), 'TATA_staff', CR.tata),
 		// S27: Sanand, Gujarat → data centres → mobile phones
 		shot(S(27), 'map-sanand', (d, l) => (
 			<MapPins cam={[MAPS.wide, MAPS.gujarat]} camA={0} camB={Math.max(30, at(w0(27, 'gujarat'), S(27), l))} reveal={0} pins={[{at: PL.sanand, from: at(w0(27, 'sanand'), S(27), l), label: 'SANAND', sub: 'GUJARAT · MICRON'}]} />

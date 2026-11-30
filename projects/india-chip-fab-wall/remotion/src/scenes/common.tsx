@@ -22,6 +22,9 @@ export const CR = {
 	dt: 'VIDEO: DHOLERATIMES',
 	ht: 'VIDEO: HINDUSTAN TIMES',
 	micron: 'VIDEO: MICRON TECHNOLOGY',
+	wikiWafer: 'PHOTO: WIKIMEDIA · CC BY 2.0',
+	doeCleanroom: 'PHOTO: FERMILAB / U.S. DOE · PUBLIC DOMAIN',
+	sdo: 'IMAGE: NASA/SDO · PUBLIC DOMAIN',
 } as const;
 
 /** a shot with an optional honesty tag and credit */
@@ -55,9 +58,9 @@ export const insert = (at: number, name: string, credit: string, aspect = 16 / 9
 	shot(at, name, (d) => <Insert name={name} dur={d} aspect={aspect} startAt={startAt} height={height} />, {credit});
 
 /** a drawing on the plate; `el` gets the shot's length and lead so it can turn word frames into its own */
-export const draw = (at: number, name: string, el: (dur: number, lead: number) => React.ReactNode, tag?: string, from?: [number, number, number], to?: [number, number, number]) =>
+export const draw = (at: number, name: string, el: (dur: number, lead: number) => React.ReactNode, tag?: string, from?: [number, number, number], to?: [number, number, number], bg?: string) =>
 	shot(at, name, (d, l) => (
-		<Plate dur={d} seed={name} from={from} to={to}>
+		<Plate dur={d} seed={name} from={from} to={to} bg={bg}>
 			{el(d, l)}
 		</Plate>
 	), {tag});
@@ -144,35 +147,35 @@ export const SubscribePill: React.FC<{press: number}> = ({press}) => {
 		<div
 			style={{
 				position: 'absolute',
-				left: '50%',
-				bottom: 320,
-				transform: `translate(-50%, ${(1 - p) * 60}px)`,
+				left: 80,
+				bottom: 130,
+				transform: `translateY(${(1 - p) * 32}px)`,
 				opacity: p,
 				display: 'flex',
 				alignItems: 'center',
-				gap: 28,
-				padding: '18px 22px 18px 18px',
+				gap: 16,
+				padding: '10px 14px 10px 12px',
 				borderRadius: 999,
 				background: 'rgba(13,17,23,0.92)',
 				border: '2px solid rgba(238,243,248,0.16)',
-				boxShadow: '0 24px 70px rgba(0,0,0,0.6)',
+				boxShadow: '0 16px 40px rgba(0,0,0,0.6)',
 			}}
 		>
-			<Img src={staticFile('brand/logo_square.png')} style={{width: 96, height: 96, borderRadius: 999}} />
-			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 46, color: C.ink, letterSpacing: 1, whiteSpace: 'nowrap'}}>BE PRACTICAL WITH KISHORE</div>
+			<Img src={staticFile('brand/logo_square.png')} style={{width: 52, height: 52, borderRadius: 999}} />
+			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 28, color: C.ink, letterSpacing: 0.8, whiteSpace: 'nowrap'}}>BE PRACTICAL WITH KISHORE</div>
 			<div
 				style={{
 					fontFamily: F.label,
 					fontWeight: 800,
-					fontSize: 46,
-					letterSpacing: 2,
-					padding: '16px 34px',
+					fontSize: 28,
+					letterSpacing: 1.5,
+					padding: '10px 22px',
 					borderRadius: 999,
 					whiteSpace: 'nowrap',
 					color: pr > 0.5 ? C.ink : '#0d1117',
 					background: pr > 0.5 ? '#ff3b3b' : C.ink,
 					transform: `scale(${tap})`,
-					boxShadow: `0 0 ${20 + 24 * glow}px rgba(255,59,59,${0.25 + 0.35 * glow * pr})`,
+					boxShadow: `0 0 ${14 + 18 * glow}px rgba(255,59,59,${0.25 + 0.35 * glow * pr})`,
 				}}
 			>
 				SUBSCRIBE
