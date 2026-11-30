@@ -68,12 +68,62 @@ for i, k in ((81, 2), (82, 3), (83, 4)):
 # the twelve plants light one by one (S4), softer
 a, b = w0(4, "twelve"), s1(4) + 20
 for i in range(12):
-    cues.append({"at": round((a + (b - a) * i / 12) / FPS, 3), "file": "assets/sfx/tick.wav", "gain_db": -30, "lowpass": 1100, "motif": "plant lights"})
+    cues.append({"at": round((a + (b - a) * i / 12) / FPS, 3), "file": "assets/sfx/fs_switch.mp3", "gain_db": -30, "highpass": 400, "motif": "plant lights (switch clicks, Gemini)"})
 # the falter: the bridge, after "A chip tool feels that same drop."
 cues.append({"at": round(s1(180) / FPS + 0.15, 3), "file": "assets/sfx/tick_falter.wav", "gain_db": -24, "motif": "the tick falters"})
 
+# ---- foley (Gemini's by-ear list, 30 NOV, review/gemini_second-opinion.md; every Freesound page opened by us: CC0).
+# Hits trimmed to the single clean onset we measured in each file. Gains: a cue's peak in dBFS before the master
+# (the voice peaks at -3); fitted by measure in the mix (PLAYBOOK §12: at least 4 dB under the voice's local level).
+F = "assets/sfx/"
+fol = []
+
+
+def cue(at, f, g, **k):
+    fol.append({"at": at, "file": F + f, "gain_db": g, "foley": True, **k})
+
+
+# the phone's back cover lifts (S1, S17)
+cue("s:1", "fs_unclip.mp3", -20, trim=[3.13, 3.5], highpass=300)
+cue("w:17:open", "fs_unclip.mp3", -20, trim=[4.85, 5.22], highpass=300)
+# the 1989 fire: crackle (when the file is in), engines far off, the grey morning wind; the tick stays silent
+cue("w:39:turned-0.2", "fs_fire.mp3", -28, to="s:42", trim=[2.0, 27.0], lowpass=3000, fade_out=1.5)
+cue("w:40:fifteen-1.2", "fs_siren.mp3", -30, to="s:42", lowpass=1800, fade_out=1.5)
+cue("w:41:morning-0.3", "room_coldwind.wav", -30, to="s:43", bandpass=[120, 2500], fade_out=1.5)
+# the calendar's leaves (S44: 1989 to 1998; S55; S171; S176), each a page turn
+def flips(word_frame, per, k):
+    for j in range(1, k + 1):
+        cue(round((word_frame + per * (j - 1)) / FPS, 3), "fs_pageturn.mp3", -26, trim=[0.05, 0.6], highpass=300)
+flips(w0(44, "nineteen"), max(4, round((w0(44, "eight") - w0(44, "nineteen")) / 9)), 9)
+flips(w0(55, "middle"), 14, 2)
+flips(w0(171, "twenty twenty eight"), 10, 2)
+flips(w0(176, "middle"), 12, 1)
+# Dholera's salt land at dawn
+cue("w:49:dholera-0.5", "room_saltwind.wav", -30, to="s:50+1", bandpass=[100, 3000], fade_out=2.0)
+# each document laid on the bench: a paper slide, six takes so no two sound alike
+for (anchor, t) in zip(["s:53", "s:77", "s:111", "s:132", "s:144", "s:164"], [0.15, 1.92, 3.99, 5.77, 6.87, 8.46]):
+    cue(anchor, "fs_paperslide.mp3", -24, trim=[t - 0.02, t + 0.9], highpass=250)
+# the ruler slides away ("not a ruler")
+cue("w:76:ruler", "fs_objslide.mp3", -22, trim=[11.3, 12.1], highpass=200)
+# the brush: the one line (S68), then the four strokes (S80–S83), low-passed so it reads as a thick brush
+for (anchor, t) in zip(["w:68:draw", "w:80:again", "w:81:two", "w:82:three", "w:83:four"], [2.98, 7.54, 10.31, 12.01, 12.76]):
+    cue(anchor, "fs_pencil.mp3", -22, trim=[t - 0.03, t + 0.55], lowpass=4000)
+cue("w:88:change", "fs_pendown.mp3", -24, highpass=200)  # the thick brush laid down
+# the EUV source: the laser's two pulses on the picture's own frames, the plasma's bloom out of the one silence
+cue("w:104:first", "fs_spark.mp3", -21)
+cue("w:105:second", "fs_spark.mp3", -17)
+cue("w:105:second+0.05", "fs_ignition.mp3", -19, trim=[0.15, 2.6], lowpass=2500, fade_out=0.8)
+# the tube light flickers on (the bridge), its buzz carries the pause
+cue("s:178", "fs_tubeflicker.mp3", -22, trim=[17.6, 26.0], fade_out=1.0)
+# the voltage dip: a motor's hum sagging (the power-down tail)
+cue("w:182:half", "fs_vacuum.mp3", -24, trim=[8.8, 10.6], lowpass=500)
+# 7 PM: the town at dusk, a fan spinning up, a light switch
+cue("s:184", "room_city.wav", -32, to="s:186", fade_out=1.5)
+cue("w:184:fans", "fs_fan.mp3", -30, trim=[11.0, 16.0], fade_out=1.0)
+cue("w:184:lights", "fs_switch.mp3", -26)
+
 p = Path("sound/sfx.json")
 d = json.load(open(p)) if p.exists() else {"_why": "Every visual event has a sound (PLAYBOOK §12); the motif from sound/make_cues.py, the rest from the Gemini by-ear list, verified by us.", "cues": []}
-d["cues"] = [c for c in d["cues"] if "motif" not in c] + sorted(cues, key=lambda c: c["at"])
+d["cues"] = [c for c in d["cues"] if "motif" not in c and "foley" not in c] + sorted(cues, key=lambda c: c["at"]) + fol
 json.dump(d, open(p, "w"), indent=1)
-print(len(cues), "motif cues")
+print(len(cues), "motif cues,", len(fol), "foley cues")
