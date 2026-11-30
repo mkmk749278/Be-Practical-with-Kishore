@@ -511,7 +511,7 @@ export const Block: React.FC<{text: string; at?: number; sub?: string; slice?: s
 				<div style={{width: 900, height: 380, background: 'linear-gradient(135deg,#d0a45b,#8a6331)', boxShadow: '0 60px 80px rgba(0,0,0,0.6)', border: '4px solid #f0c983', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F.mono, fontWeight: 700, fontSize: 104, color: '#1a120a'}}>
 					{text}
 				</div>
-				{slice ? <div style={{position: 'absolute', left: 0, top: 0, width: 300, height: 380, background: `rgba(255,181,58,${0.5 * sl})`, borderRight: `6px solid rgba(26,18,10,${sl})`}} /> : null}
+				{slice ? <div style={{position: 'absolute', left: 0, top: 0, width: 300, height: 380, background: `rgba(255,181,58,${0.18 * sl})`, border: `6px solid rgba(255,181,58,${sl})`, boxSizing: 'border-box'}} /> : null}
 			</div>
 			{sub ? <Tab text={sub} x={960} y={830} at={at + 12} size={48} align="center" /> : null}
 			{slice && f >= sliceAt ? <Tab text={slice} x={440} y={210} at={sliceAt} size={56} color={C.accent} /> : null}
