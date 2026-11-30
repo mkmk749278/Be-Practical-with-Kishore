@@ -17,6 +17,11 @@ export const CR = {
 	isro: 'PHOTO: ISRO · GODL-INDIA',
 	nasa: 'IMAGE: NASA/GSFC/ASU',
 	esa: 'IMAGE: ESA · CC BY-SA 3.0 IGO',
+	ndtv: 'VIDEO: NDTV',
+	tata: 'VIDEO: TATA ELECTRONICS',
+	dt: 'VIDEO: DHOLERATIMES',
+	ht: 'VIDEO: HINDUSTAN TIMES',
+	micron: 'VIDEO: MICRON TECHNOLOGY',
 } as const;
 
 /** a shot with an optional honesty tag and credit */
