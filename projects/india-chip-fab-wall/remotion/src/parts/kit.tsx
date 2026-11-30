@@ -234,25 +234,25 @@ export const Plate: React.FC<{children?: React.ReactNode; dur: number; seed?: st
 	seed = 'plate',
 	from = [1.02, 0, 0],
 	to = [1.09, -20, 0],
-	light = 'rgba(190,210,230,0.16)',
+	light = 'rgba(255,181,58,0.16)', // bay amber overhead pool
 }) => (
-	<AbsoluteFill style={{background: '#0d1116'}}>
+	<AbsoluteFill style={{background: '#100e0c'}}>
 		<Cam dur={dur} from={from} to={to} seed={seed}>
 			<AbsoluteFill style={{transform: 'perspective(2400px) rotateX(8deg) scale(1.0)', transformOrigin: '50% 55%'}}>
 				<svg width="1920" height="1080" style={{position: 'absolute'}}>
 					<defs>
 						<filter id="brush">
 							<feTurbulence type="fractalNoise" baseFrequency="0.003 0.22" numOctaves={2} seed={7} />
-							<feColorMatrix type="matrix" values="0 0 0 0 0.16  0 0 0 0 0.18  0 0 0 0 0.21  0 0 0 0.28 0" />
+							<feColorMatrix type="matrix" values="0 0 0 0 0.21  0 0 0 0 0.19  0 0 0 0 0.16  0 0 0 0.28 0" />
 						</filter>
 						<pattern id="g1" width="40" height="40" patternUnits="userSpaceOnUse">
-							<path d="M40 0H0V40" fill="none" stroke="#5b6b7c" strokeOpacity="0.16" strokeWidth="1" />
+							<path d="M40 0H0V40" fill="none" stroke="#6b6458" strokeOpacity="0.16" strokeWidth="1" />
 						</pattern>
 						<pattern id="g2" width="200" height="200" patternUnits="userSpaceOnUse">
-							<path d="M200 0H0V200" fill="none" stroke="#7d91a6" strokeOpacity="0.28" strokeWidth="1.6" />
+							<path d="M200 0H0V200" fill="none" stroke="#8a7f6d" strokeOpacity="0.26" strokeWidth="1.6" />
 						</pattern>
 					</defs>
-					<rect width="1920" height="1080" fill="#1a1f25" />
+					<rect width="1920" height="1080" fill="#1f1c19" />
 					<rect width="1920" height="1080" filter="url(#brush)" />
 					<rect width="1920" height="1080" fill="url(#g1)" />
 					<rect width="1920" height="1080" fill="url(#g2)" />

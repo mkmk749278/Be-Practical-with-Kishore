@@ -9,12 +9,14 @@ import {s0, w0} from '../timing';
 export const pre = (f: number): number => f - 9;
 
 export const CR = {
-	npcil: 'VIDEO: NPCIL',
-	fd: 'ARCHIVE: FILMS DIVISION',
-	fd80: 'ARCHIVE: FILMS DIVISION · 1980',
-	fdTH: 'ARCHIVE: FILMS DIVISION · VIA THE HINDU',
-	pk: 'TV NEWS · 1983',
-	px: 'VIDEO: PIXABAY',
+	px: 'VIDEO: PEXELS',
+	ucl: 'PHOTO: UCL MAPS · CC BY 2.0',
+	tnw: 'PHOTO: THE NEXT WEB · CC BY-SA 2.0',
+	streetcar: 'PHOTO: 4300STREETCAR · CC BY 4.0',
+	llnl: 'PHOTO: LLNL',
+	isro: 'PHOTO: ISRO · GODL-INDIA',
+	nasa: 'IMAGE: NASA/GSFC/ASU',
+	esa: 'IMAGE: ESA · CC BY-SA 3.0 IGO',
 } as const;
 
 /** a shot with an optional honesty tag and credit */
