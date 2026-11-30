@@ -11,9 +11,20 @@
   block 2), in Drive `vo/raw/` and `vo/`. Gemini listened to both: every word right, no re-records (owner, 29 NOV).
 - **Resemble Enhance started** (owner, 29 NOV): `modal-enhance` workflow, slug `india-chip-fab-wall`, nfe 64,
   lambd 0.1 → Drive `vo/enhanced/semi_b01.wav`, `semi_b02.wav`. Check the run in Actions first thing.
-- **A first join on the RAW takes exists** (superseded once the enhanced takes are in): `assets/vo/semi_vo_master.wav`
+- **A first join on the RAW takes exists**, mid-roll ask trimmed 30 NOV (superseded once the enhanced takes are in): `assets/vo/semi_vo_master.wav`
   (Drive `vo/semi_vo_master.*`), `vo/timing.json`, `vo/words.json`, `vo/captions.en.srt`, `vo/lock.json`,
   `vo/pauses.json`. Redo it on the enhanced takes (below); the method is fixed.
+
+## Mid-roll ask cut (30 NOV 2026, owner)
+Studio retention on phwr-700 showed a 6–8% cliff at the mid-roll TV-remote ask, with no recovery, so the ask is gone
+(PLAYBOOK §15.6): the three sentences "If you want the next machine… Just press Subscribe with your remote." are out
+of `vo.txt`, `vo_block2.txt`, `narration.md` and `plan.md`. **No re-record:** 11.08 s was trimmed from the master
+(357.54 → 368.60 s of the old file, 20 ms equal-power crossfade in room tone, no click: largest step at the join
+−61 dBFS), leaving a 0.6 s turn from "…pays for every stroke." to "Fine, you say." (`vo/midroll_cut.json`). Loudness
+unchanged, −14.0 LUFS / −1.6 dBTP. Re-locked: 613.96 s, 193 sentences, lock `a95ab6e6bc66`; every cue matches the old
+lock (shifted −11.06 s after the cut) within 21 ms. The untrimmed master is in Drive `vo/superseded/`.
+No subscribe slate or TV remote in Remotion (none was built); at most a silent 3.5 s pill over live footage at the
+ch.3→4 turn (plan §7).
 
 ## Asset requests out (29 NOV, about 1:15 PM IST; owner's order: Gemini, then Termux, then Antigravity)
 Prompts were given to the owner in chat; results land in Drive. **When the owner says "assets are in Drive", do this:**
@@ -41,29 +52,25 @@ Prompts were given to the owner in chat; results land in Drive. **When the owner
    It never merges and never starts Actions or Modal. Never work on its branch at the same time.
 
 ## Next steps, in order
-1. **Audio on the enhanced takes** (the recipe that worked on the raw takes; ~10 minutes):
-   - Compare raw vs enhanced (artefacts, sibilance, loudness, pause floor), then `vo_take_check.py`.
-   - `scripts/vo_rejoin.py <b01_enh> <b02_enh> --gaps 3.5 --out assets/vo/semi_join.wav`
-   - Planned pauses with room tone (not digital zero), each lengthened to its target: after "…the sky over Mohali
-     turned red." → 3.0 s; after "…fifty thousand times every second." → 3.0 s; the take join after "It just pays
-     for every stroke." → 3.5 s; after "…when the voltage drops, right?" → 2.5 s (the inline numpy step in this
-     session; `vo/pauses.json` has the raw-take cut points).
-   - Master: `aresample=192000,volume=+10.85dB,alimiter=limit=0.83:attack=0.5:release=40:level=false,aresample=48000`
-     gave −14.0 LUFS / −1.6 dBTP on the raw join (loudnorm alone stopped at −14.9 to −15.1: the peaks). Re-tune the
-     gain for the enhanced takes.
-   - `scripts/vo_lock.py projects/india-chip-fab-wall --audio <master.wav> --fps 60 --outro 4` with **anchors**
-     (the aligner drifted one sentence across the long pauses; `--anchor` is new in `vo_lock.py`), re-measured on
-     the new file with `silencedetect=n=-38dB:d=1.2`: `"Fifteen fire engines.@…" "The mirrors come from@…"
-     "Its tallest bump@…" "Which machines?@…" "So I will not guess.@…" "A thick brush can write@…"
-     "If you want the next machine@…" "A chip tool feels@…"`. On the raw join: 128.4, 331.56, 340.0, 348.35, 351.11,
-     352.76, 360.38, 584.69. Target: `timing.md` flags only the one-word lines ("Five.", "No.").
-   - `words.json` from `timing.json`; upload the master to Drive `vo/` and `vo-render/`; send the owner one MP3.
-2. **Footage (the owner's Termux line, sent in chat 29 NOV):** Pexels refuses the container (403) and we have no
-   Pexels key. B01–B13 from Gemini's `footage/broll_manifest.md` (Drive) land in Drive `footage/pexels/`; check
-   `pexels_fetched.csv` titles (B13 "close-up of a CPU" is not data-centre racks: replace it), contact sheets, then
-   1920×1080 60 fps muted H.264 into `assets/media/clips/` (1080p, not the manifest's 720p, so the 4K master holds).
-   Wikimedia stills S01–S09: S01 and S02 are in `assets/stills/` with their licence from the API; S03–S09 hit a 429
-   rate limit, fetch them slowly (one every 10 s). Log every item in `media_manifest.csv`.
+1. **Audio on the enhanced takes: DONE 30 NOV, waiting for the owner's listen.** `assets/vo/semi_enh_master.wav`
+   (Drive `vo/` + `vo-render/`, MP3 for the owner). Recipe as run: the ask cut off the head of `semi_b02_enh.wav` at
+   8.29 s (30 ms before "Fine"), `vo_rejoin.py … --gaps 0.6 --sr 48000`, room-tone pauses (looped from each pause's
+   own quiet, 20 ms crossfades) to 3.0 s after "turned red.", 3.0 s after "every second.", 2.5 s after "voltage drops,
+   right?" (`vo/pauses.json`), then `volume=+10.2dB` + the same limiter → −13.9 LUFS / −1.6 dBTP. No de-esser: the
+   enhanced takes are only 0.5 dB brighter in 5–10 kHz than the approved raw master; `deesser` dulled them 9 dB.
+   Enhance lowered the noise floor 2–4 dB. `vo_take_check.py` OK. Locked 614.01 s, 193 sentences, lock
+   `2a9df94b7c60`, 11 anchors (`Fifteen fire engines.@128.59`, `The mirrors come from@331.82`, `Its tallest
+   bump@340.26`, `Which machines?@348.61`, `So I will not guess.@351.37`, `A thick brush can write@353.02`, `Fine, you
+   say.@357.69`, `So one fab at the very edge@376.89`, `Most of the letters@545.46`, `T-S-M-C is already@548.47`, `A chip
+   tool feels@573.66`); every sentence start is within 100 ms of a measured speech onset. If the owner prefers the raw
+   voice, `semi_vo_master.wav` (lock `a95ab6e6bc66`) is the trimmed raw master; re-run `vo_lock.py` on it.
+2. **Footage, first pass DONE 30 NOV** (`review/footage_check.md`): 6 clips kept and normalised, 9 rejected, S03–S09
+   kept with Commons licences, `media_manifest.csv` started (13 rows). **Waiting on the owner's Termux runs** (the lines
+   are in `review/footage_check.md`): when Drive `footage/pexels/` has the new files and `search/` has the thumbnails,
+   check each on a contact sheet (aspect: reject 9:16), normalise, log, then write the `termux_fetch_to_drive.sh` line
+   with time ranges for the people-at-work clips. Still needed: S01, S02 again (Commons, one every 10 s); real Dholera
+   ground footage (the salt-flat clip is rejected). Note: `termux_pexels_to_drive.sh` rewrites `pexels_fetched.csv` on
+   every run, so the B13 run erased the first run's titles; keep each run's CSV (fix the script to append).
 3. **Blender heroes** (`scripts/blender/chip_hero.py`, shots `wafer` H1, `thumb`, `euv` H2, `duv` H3): first 640 px
    tests showed the haze far too dense (fixed to 0.03) and a dark, flat wafer; still to do: a brighter rainbow sheen on
    the die grid (more key on the wafer, a stronger thin film), check `euv` and `duv` stills, then

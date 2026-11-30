@@ -1,783 +1,771 @@
 1
-00:00:00,000 --> 00:00:06,955
+00:00:00,000 --> 00:00:06,968
 This is what India's first big chip factory will make, and it stops at a wall called twenty eight nanometres.
 
 2
-00:00:07,108 --> 00:00:12,099
+00:00:07,108 --> 00:00:12,118
 The chip that thinks inside the newest phone in your hand is printed far finer than that.
 
 3
-00:00:12,297 --> 00:00:13,216
+00:00:12,297 --> 00:00:13,231
 Not in India.
 
 4
-00:00:13,394 --> 00:00:18,507
+00:00:13,391 --> 00:00:18,508
 India has approved more than one lakh sixty four thousand crore rupees of chip plants.
 
 5
-00:00:18,607 --> 00:00:19,465
+00:00:18,601 --> 00:00:19,465
 Twelve of them.
 
 6
-00:00:19,583 --> 00:00:23,513
+00:00:19,581 --> 00:00:23,519
 And not one, I promise you, is built to print that chip.
 
 7
-00:00:23,739 --> 00:00:25,286
+00:00:23,739 --> 00:00:25,287
 Pull one hair from your head.
 
 8
-00:00:25,423 --> 00:00:28,084
+00:00:25,426 --> 00:00:28,084
 It is about eighty thousand nanometres wide.
 
 9
-00:00:28,162 --> 00:00:31,894
+00:00:28,162 --> 00:00:31,977
 So we are talking about lines thousands of times thinner than your hair.
 
 10
-00:00:32,076 --> 00:00:34,620
+00:00:32,075 --> 00:00:34,627
 You might ask me, Kishore, is it money?
 
 11
-00:00:34,771 --> 00:00:35,676
+00:00:34,768 --> 00:00:35,673
 Is it talent?
 
 12
-00:00:35,752 --> 00:00:36,668
+00:00:35,749 --> 00:00:36,698
 Both matter.
 
 13
-00:00:36,747 --> 00:00:39,601
+00:00:36,748 --> 00:00:39,603
 But under both sits one fact of physics.
 
 14
-00:00:39,713 --> 00:00:41,180
+00:00:39,716 --> 00:00:41,183
 The colour of light.
 
 15
-00:00:41,326 --> 00:00:45,447
+00:00:41,322 --> 00:00:45,467
 By the end, you'll see the one machine in the world that makes the finer colour.
 
 16
-00:00:45,548 --> 00:00:49,181
+00:00:45,544 --> 00:00:49,217
 And you'll see why the old light is not the end of India's story.
 
 17
-00:00:49,347 --> 00:00:51,187
+00:00:49,346 --> 00:00:51,193
 So where did all that money go?
 
 18
-00:00:51,381 --> 00:00:54,582
+00:00:51,380 --> 00:00:54,581
 Let's open your phone and follow it, chip by chip.
 
 19
-00:00:54,779 --> 00:00:57,481
+00:00:54,776 --> 00:00:57,493
 Of the twelve plants, one prints silicon.
 
 20
-00:00:57,631 --> 00:01:00,834
+00:00:57,635 --> 00:01:00,838
 Two make special chips for power and for displays.
 
 21
-00:01:00,889 --> 00:01:02,714
+00:01:00,887 --> 00:01:02,710
 Nine are packaging plants.
 
 22
-00:01:02,738 --> 00:01:09,797
+00:01:02,735 --> 00:01:09,794
 They take wafers made elsewhere, cut them, test them, and seal them into the small black chips you see on a circuit board.
 
 23
-00:01:09,877 --> 00:01:11,150
+00:01:09,887 --> 00:01:11,167
 How many are running today?
 
 24
-00:01:11,270 --> 00:01:11,936
+00:01:11,275 --> 00:01:11,946
 Five.
 
 25
-00:01:12,013 --> 00:01:14,429
+00:01:12,010 --> 00:01:14,429
 And all five are packaging plants.
 
 26
-00:01:14,481 --> 00:01:15,353
+00:01:14,481 --> 00:01:15,362
 Is that nothing?
 
 27
-00:01:15,492 --> 00:01:15,989
+00:01:15,492 --> 00:01:16,007
 No.
 
 28
-00:01:16,067 --> 00:01:24,469
+00:01:16,068 --> 00:01:24,466
 In Sanand, Gujarat, Micron's plant now packs memory chips, and the government says that memory is meant for data centres and mobile phones.
 
 29
-00:01:24,469 --> 00:01:27,593
+00:01:24,466 --> 00:01:27,602
 So some of the chips in your phone can now be packed in India.
 
 30
-00:01:27,680 --> 00:01:29,943
+00:01:27,680 --> 00:01:29,951
 But the brain of your phone is different.
 
 31
-00:01:29,988 --> 00:01:37,154
+00:01:29,991 --> 00:01:37,156
 MediaTek's flagship processor, the Dimensity nine thousand four hundred, is built on T-S-M-C's three nanometre process.
 
 32
-00:01:37,166 --> 00:01:40,648
+00:01:37,164 --> 00:01:40,653
 And the one plant among the twelve that prints silicon, at Dholera?
 
 33
-00:01:40,727 --> 00:01:42,706
+00:01:40,725 --> 00:01:42,705
 It tops out at twenty eight.
 
 34
-00:01:42,848 --> 00:01:45,895
+00:01:42,847 --> 00:01:45,897
 Now, some of you are thinking, we have been here before.
 
 35
-00:01:46,010 --> 00:01:46,748
+00:01:46,011 --> 00:01:46,767
 You are right.
 
 36
-00:01:46,771 --> 00:01:52,102
+00:01:46,770 --> 00:01:52,102
 In the nineteen eighties, a government chip plant at Mohali, in Punjab, was climbing fast.
 
 37
-00:01:52,114 --> 00:01:56,261
+00:01:52,115 --> 00:01:56,257
 Its engineers were only one generation behind the best fabs in the world.
 
 38
-00:01:56,337 --> 00:01:58,935
+00:01:56,334 --> 00:01:58,965
 Taiwan's T-S-M-C had barely begun.
 
 39
-00:01:59,015 --> 00:02:02,563
+00:01:59,008 --> 00:02:02,568
 Then came the night of the seventh of February, nineteen eighty nine.
 
 40
-00:02:02,604 --> 00:02:05,821
+00:02:02,604 --> 00:02:05,845
 At eleven forty, the sky over Mohali turned red.
 
 41
-00:02:08,415 --> 00:02:10,093
+00:02:08,595 --> 00:02:10,271
 Fifteen fire engines.
 
 42
-00:02:10,157 --> 00:02:12,354
+00:02:10,325 --> 00:02:12,527
 By morning, the plant was burnt out.
 
 43
-00:02:12,430 --> 00:02:15,550
+00:02:12,604 --> 00:02:15,724
 The damage was put at seventy five crore rupees.
 
 44
-00:02:15,621 --> 00:02:17,043
+00:02:15,790 --> 00:02:17,222
 When did it make chips again?
 
 45
-00:02:17,202 --> 00:02:19,102
+00:02:17,370 --> 00:02:19,284
 Only in nineteen ninety eight.
 
 46
-00:02:19,178 --> 00:02:21,272
+00:02:19,346 --> 00:02:21,449
 By then, the world had moved on.
 
 47
-00:02:21,349 --> 00:02:24,660
+00:02:21,518 --> 00:02:24,835
 That plant, S-C-L Mohali, still works today.
 
 48
-00:02:24,788 --> 00:02:25,723
+00:02:24,963 --> 00:02:25,895
 Hold on to that.
 
 49
-00:02:25,763 --> 00:02:26,901
+00:02:25,935 --> 00:02:27,077
 We will come back to it.
 
 50
-00:02:26,980 --> 00:02:31,013
+00:02:27,153 --> 00:02:31,199
 Now let me take you to Dholera, on the flat salt land of Gujarat.
 
 51
-00:02:31,062 --> 00:02:33,814
+00:02:31,231 --> 00:02:33,986
 Ninety one thousand five hundred crore rupees.
 
 52
-00:02:33,814 --> 00:02:36,967
+00:02:33,986 --> 00:02:37,144
 Fifty thousand wafers a month, once it is full.
 
 53
-00:02:37,111 --> 00:02:42,548
+00:02:37,276 --> 00:02:42,730
 Tata says it will start with ninety and fifty five nanometres, then move to twenty eight.
 
 54
-00:02:42,705 --> 00:02:46,495
+00:02:42,873 --> 00:02:46,678
 Its partner from Taiwan, P-S-M-C, calls that normal.
 
 55
-00:02:46,620 --> 00:02:49,970
+00:02:46,787 --> 00:02:50,140
 Start with the older nodes, it says, and go step by step.
 
 56
-00:02:50,067 --> 00:02:54,861
+00:02:50,238 --> 00:02:55,030
 The minister now says commercial production should begin in the middle of twenty twenty eight.
 
 57
-00:02:54,957 --> 00:02:59,702
+00:02:55,125 --> 00:02:59,882
 More than two hundred Tata staff have already gone to Taiwan to learn how to run it.
 
 58
-00:02:59,818 --> 00:03:04,326
+00:02:59,990 --> 00:03:04,501
 And there is one more thing a fab needs, every second, for years.
 
 59
-00:03:04,408 --> 00:03:05,544
+00:03:04,575 --> 00:03:05,732
 Steady power.
 
 60
-00:03:05,665 --> 00:03:06,749
+00:03:05,834 --> 00:03:06,922
 Remember that too.
 
 61
-00:03:06,870 --> 00:03:09,956
+00:03:07,043 --> 00:03:10,128
 In the late nineteen eighties, the gap was one step.
 
 62
-00:03:10,125 --> 00:03:12,396
+00:03:10,304 --> 00:03:12,588
 Today, it is a different kind of light.
 
 63
-00:03:12,601 --> 00:03:15,196
+00:03:12,768 --> 00:03:15,401
 So why can't Dholera simply print finer?
 
 64
-00:03:15,357 --> 00:03:17,651
+00:03:15,527 --> 00:03:17,822
 Imagine you are standing in a photo studio.
 
 65
-00:03:17,853 --> 00:03:19,505
+00:03:18,024 --> 00:03:19,675
 A chip is a photograph.
 
 66
-00:03:19,604 --> 00:03:23,884
+00:03:19,774 --> 00:03:24,063
 Light shines through a pattern of the circuit, and a lens makes the picture small.
 
 67
-00:03:23,969 --> 00:03:29,380
+00:03:24,139 --> 00:03:29,554
 Then it falls on a wafer, coated with a chemical that changes wherever the light lands.
 
 68
-00:03:29,462 --> 00:03:31,307
+00:03:29,622 --> 00:03:31,476
 But light is like a paint brush.
 
 69
-00:03:31,436 --> 00:03:33,982
+00:03:31,604 --> 00:03:34,155
 Can you draw a line much thinner than your brush?
 
 70
-00:03:34,071 --> 00:03:34,847
+00:03:34,239 --> 00:03:35,016
 You cannot.
 
 71
-00:03:34,982 --> 00:03:40,132
+00:03:35,152 --> 00:03:40,318
 Dholera's kind of machine uses ultraviolet light, a colour your eyes cannot see.
 
 72
-00:03:40,219 --> 00:03:43,588
+00:03:40,389 --> 00:03:43,764
 Its wavelength is one hundred and ninety three nanometres.
 
 73
-00:03:43,660 --> 00:03:47,510
+00:03:43,828 --> 00:03:47,684
 It even shines through a thin film of water to make the picture sharp.
 
 74
-00:03:47,590 --> 00:03:53,772
+00:03:47,761 --> 00:03:53,957
 In one pass, the best of these machines draws lines as fine as about thirty eight nanometres.
 
 75
-00:03:53,913 --> 00:03:57,770
+00:03:54,085 --> 00:03:57,941
 You might ask me, Kishore, then how is twenty eight even possible?
 
 76
-00:03:57,953 --> 00:03:59,099
+00:03:58,112 --> 00:03:59,273
 Here is the secret.
 
 77
-00:03:59,198 --> 00:04:02,311
+00:03:59,371 --> 00:04:02,486
 Twenty eight nanometres is a name, not a ruler.
 
 78
-00:04:02,412 --> 00:04:08,604
+00:04:02,581 --> 00:04:08,775
 Intel itself says the industry stopped matching these names to the real size of the transistor many years ago.
 
 79
-00:04:08,708 --> 00:04:12,259
+00:04:08,878 --> 00:04:12,441
 Think of the name as a generation, like the model year on your car.
 
 80
-00:04:12,441 --> 00:04:14,432
+00:04:12,606 --> 00:04:14,602
 So what about the newest phone chips?
 
 81
-00:04:14,540 --> 00:04:18,005
+00:04:14,710 --> 00:04:18,178
 With the same thick brush, you go over the same layer again.
 
 82
-00:04:18,172 --> 00:04:19,144
+00:04:18,342 --> 00:04:19,313
 Two strokes.
 
 83
-00:04:19,266 --> 00:04:20,349
+00:04:19,435 --> 00:04:20,510
 Three strokes.
 
 84
-00:04:20,361 --> 00:04:20,920
+00:04:20,510 --> 00:04:21,092
 Four.
 
 85
-00:04:21,102 --> 00:04:26,900
+00:04:21,271 --> 00:04:27,085
 T-S-M-C and Intel have both made seven nanometre chips this way, without the newest machine.
 
 86
-00:04:27,010 --> 00:04:29,607
+00:04:27,181 --> 00:04:29,785
 But every extra stroke takes more time.
 
 87
-00:04:29,711 --> 00:04:31,031
+00:04:29,881 --> 00:04:31,199
 It costs more money.
 
 88
-00:04:31,096 --> 00:04:34,636
+00:04:31,263 --> 00:04:34,820
 And every stroke is one more chance to spoil the wafer.
 
 89
-00:04:34,803 --> 00:04:36,590
+00:04:34,976 --> 00:04:36,758
 Or you change the brush.
 
 90
-00:04:36,694 --> 00:04:40,907
+00:04:36,865 --> 00:04:41,082
 The newest chips in your phone are printed with extreme ultraviolet light.
 
 91
-00:04:41,024 --> 00:04:43,036
+00:04:41,196 --> 00:04:43,212
 Thirteen point five nanometres.
 
 92
-00:04:43,080 --> 00:04:46,106
+00:04:43,252 --> 00:04:46,280
 About fourteen times finer than Dholera's light.
 
 93
-00:04:46,221 --> 00:04:47,511
+00:04:46,392 --> 00:04:47,683
 Who makes this machine?
 
 94
-00:04:47,603 --> 00:04:49,501
+00:04:47,776 --> 00:04:49,676
 Only one company in the world.
 
 95
-00:04:49,656 --> 00:04:52,089
+00:04:49,825 --> 00:04:52,280
 A-S-M-L, from the Netherlands.
 
 96
-00:04:52,206 --> 00:04:53,481
+00:04:52,377 --> 00:04:53,659
 And here is the trouble.
 
 97
-00:04:53,569 --> 00:04:55,785
+00:04:53,737 --> 00:04:55,965
 This light is swallowed by air.
 
 98
-00:04:55,924 --> 00:04:57,478
+00:04:56,092 --> 00:04:57,655
 It is swallowed by glass.
 
 99
-00:04:57,486 --> 00:04:59,353
+00:04:57,655 --> 00:04:59,524
 So there can be no lens at all.
 
 100
-00:04:59,405 --> 00:05:04,336
+00:04:59,573 --> 00:05:04,508
 The whole machine is a vacuum, and every turn of the light is made by a mirror.
 
 101
-00:05:04,443 --> 00:05:06,316
+00:05:04,609 --> 00:05:06,492
 How do you even make such light?
 
 102
-00:05:06,463 --> 00:05:07,508
+00:05:06,632 --> 00:05:07,685
 Picture this with me.
 
 103
-00:05:07,516 --> 00:05:10,982
+00:05:07,685 --> 00:05:11,160
 A tiny drop of melted tin falls through the vacuum.
 
 104
-00:05:11,216 --> 00:05:12,969
+00:05:11,387 --> 00:05:13,146
 A laser hits it twice.
 
 105
-00:05:13,132 --> 00:05:14,947
+00:05:13,302 --> 00:05:15,118
 The first shot spreads it out.
 
 106
-00:05:15,115 --> 00:05:20,630
+00:05:15,281 --> 00:05:20,803
 The second turns it into a plasma about two lakh twenty thousand degrees hot.
 
 107
-00:05:20,672 --> 00:05:24,388
+00:05:20,829 --> 00:05:24,564
 That is nearly forty times hotter than the surface of the sun.
 
 108
-00:05:24,664 --> 00:05:28,851
+00:05:24,835 --> 00:05:29,026
 And the machine does this up to fifty thousand times every second.
 
 109
-00:05:31,567 --> 00:05:34,685
+00:05:31,820 --> 00:05:34,934
 The mirrors come from the German optics maker Zeiss.
 
 110
-00:05:34,852 --> 00:05:39,728
+00:05:35,102 --> 00:05:39,981
 Imagine you blow one of them up to the size of Germany, which is about the size of Rajasthan.
 
 111
-00:05:40,002 --> 00:05:43,128
+00:05:40,260 --> 00:05:43,379
 Its tallest bump would be a tenth of a millimetre.
 
 112
-00:05:43,401 --> 00:05:48,107
+00:05:43,646 --> 00:05:48,367
 In May this year, A-S-M-L signed an agreement with Tata to support Dholera.
 
 113
-00:05:48,350 --> 00:05:49,311
+00:05:48,610 --> 00:05:49,559
 Which machines?
 
 114
-00:05:49,464 --> 00:05:51,110
+00:05:49,714 --> 00:05:51,369
 That has not been made public.
 
 115
-00:05:51,110 --> 00:05:52,595
+00:05:51,370 --> 00:05:52,841
 So I will not guess.
 
 116
-00:05:52,760 --> 00:05:55,163
+00:05:53,020 --> 00:05:55,416
 A thick brush can write small letters.
 
 117
-00:05:55,256 --> 00:05:57,132
+00:05:55,502 --> 00:05:57,386
 It just pays for every stroke.
 
 118
-00:06:00,385 --> 00:06:05,560
-If you want the next machine opened up like this, the physics and the rupees, subscribe.
-
-119
-00:06:05,637 --> 00:06:06,446
-On the T-V?
-
-120
-00:06:06,653 --> 00:06:08,477
-Just press Subscribe with your remote.
-
-121
-00:06:08,685 --> 00:06:10,046
+00:05:57,690 --> 00:05:59,006
 Fine, you say.
 
-122
-00:06:10,046 --> 00:06:11,619
+119
+00:05:59,006 --> 00:06:00,582
 Then buy the finer brush.
 
-123
-00:06:11,725 --> 00:06:14,929
+120
+00:06:00,687 --> 00:06:03,893
 If you have the money, build the best fab at once.
 
-124
-00:06:15,222 --> 00:06:17,392
+121
+00:06:04,181 --> 00:06:06,364
 Let's look at the bill, line by line.
 
-125
-00:06:17,664 --> 00:06:25,476
+122
+00:06:06,626 --> 00:06:14,443
 One estimate, by the research firm I-B-S, puts a two nanometre fab of Dholera's size at about twenty eight billion dollars.
 
-126
-00:06:25,749 --> 00:06:27,967
+123
+00:06:14,709 --> 00:06:16,929
 Dholera costs about eleven billion.
 
-127
-00:06:28,002 --> 00:06:32,542
+124
+00:06:17,125 --> 00:06:21,508
 So one fab at the very edge is about two and a half Dholeras.
 
-128
-00:06:32,770 --> 00:06:35,417
+125
+00:06:21,730 --> 00:06:24,392
 And what does each wafer from such a fab cost?
 
-129
-00:06:35,653 --> 00:06:38,252
+126
+00:06:24,610 --> 00:06:27,229
 About thirty thousand dollars, by one report.
 
-130
-00:06:38,527 --> 00:06:41,524
+127
+00:06:27,487 --> 00:06:30,492
 Would you learn your trade on wafers that cost that much?
 
-131
-00:06:41,781 --> 00:06:43,714
+128
+00:06:30,741 --> 00:06:32,679
 Then there is the road China took.
 
-132
-00:06:43,904 --> 00:06:51,199
+129
+00:06:32,862 --> 00:06:40,161
 Without the newest machine, China's S-M-I-C made seven nanometre phone chips with the old light, stroke after stroke.
 
-133
-00:06:51,495 --> 00:06:54,502
+130
+00:06:40,456 --> 00:06:43,525
 Engineers who took those chips apart said it works.
 
-134
-00:06:54,743 --> 00:06:59,569
+131
+00:06:43,703 --> 00:06:48,532
 But it takes longer to make each wafer, and fewer chips probably come out good.
 
-135
-00:06:59,895 --> 00:07:02,849
+132
+00:06:48,854 --> 00:06:51,806
 It is a road you take when you have no other road.
 
-136
-00:07:03,189 --> 00:07:06,279
+133
+00:06:52,149 --> 00:06:55,238
 And some say India should not take any road at all.
 
-137
-00:07:06,628 --> 00:07:11,256
+134
+00:06:55,582 --> 00:07:00,342
 In twenty twenty four, the former R-B-I governor, Raghuram Rajan, gave a warning.
 
-138
-00:07:11,588 --> 00:07:16,748
+135
+00:07:00,548 --> 00:07:05,714
 With every nation chasing chips, he said, it would be a ruinous race to get into now.
 
-139
-00:07:16,998 --> 00:07:23,523
+136
+00:07:05,957 --> 00:07:12,491
 He also said chip making is not a labour intensive industry, when jobs are our most important challenge.
 
-140
-00:07:23,846 --> 00:07:25,351
+137
+00:07:12,807 --> 00:07:14,325
 That is a fair warning.
 
-141
-00:07:25,461 --> 00:07:26,935
+138
+00:07:14,421 --> 00:07:15,895
 You and I should hear it.
 
-142
-00:07:27,226 --> 00:07:29,524
+139
+00:07:16,184 --> 00:07:18,494
 But notice what P-S-M-C advised.
 
-143
-00:07:29,646 --> 00:07:31,452
+140
+00:07:18,602 --> 00:07:20,414
 Begin with the older nodes.
 
-144
-00:07:31,452 --> 00:07:32,915
+141
+00:07:20,414 --> 00:07:21,876
 Go step by step.
 
-145
-00:07:33,067 --> 00:07:36,655
+142
+00:07:22,027 --> 00:07:25,623
 So Dholera starts where every mistake costs you less.
 
-146
-00:07:36,917 --> 00:07:39,085
+143
+00:07:25,879 --> 00:07:28,047
 So is the old light useless?
 
-147
-00:07:39,334 --> 00:07:42,450
+144
+00:07:28,293 --> 00:07:31,371
 Here is what surprised me, and it may surprise you.
 
-148
-00:07:42,673 --> 00:07:46,495
+145
+00:07:31,631 --> 00:07:35,477
 The United States Commerce Department surveyed its own chip industry.
 
-149
-00:07:46,735 --> 00:07:55,267
+146
+00:07:35,693 --> 00:07:44,038
 It found that most chips in defence, aerospace, medical, industrial and automotive use are larger than ninety nanometres.
 
-150
-00:07:55,267 --> 00:07:56,821
+147
+00:07:44,226 --> 00:07:45,781
 Larger than ninety.
 
-151
-00:07:57,132 --> 00:07:58,546
+148
+00:07:46,092 --> 00:07:47,509
 And where does Dholera open?
 
-152
-00:07:58,794 --> 00:07:59,716
+149
+00:07:47,684 --> 00:07:48,678
 At ninety.
 
-153
-00:08:00,018 --> 00:08:01,568
+150
+00:07:48,978 --> 00:07:50,530
 Think about the car you drive.
 
-154
-00:08:01,568 --> 00:08:03,131
+151
+00:07:50,530 --> 00:07:52,047
 The machines in your hospital.
 
-155
-00:08:03,133 --> 00:08:04,779
+152
+00:07:52,095 --> 00:07:53,746
 The radar on a navy ship.
 
-156
-00:08:05,001 --> 00:08:07,638
+153
+00:07:53,963 --> 00:07:56,605
 Do most of their chips need the thinnest brush?
 
-157
-00:08:07,830 --> 00:08:08,317
+154
+00:07:56,789 --> 00:07:57,283
 No.
 
-158
-00:08:08,617 --> 00:08:11,828
+155
+00:07:57,580 --> 00:08:00,789
 And India has been printing chips like these all along.
 
-159
-00:08:12,059 --> 00:08:15,114
+156
+00:08:01,019 --> 00:08:04,089
 Do you remember S-C-L Mohali, the plant that burned?
 
-160
-00:08:15,363 --> 00:08:18,782
+157
+00:08:04,324 --> 00:08:07,747
 Its Vikram processor flies in Isro's launch vehicles.
 
-161
-00:08:18,991 --> 00:08:19,722
+158
+00:08:07,952 --> 00:08:08,676
 There is more.
 
-162
-00:08:19,742 --> 00:08:24,851
+159
+00:08:08,700 --> 00:08:13,812
 When Chandrayaan three's lander went to the moon, it carried an Indian made camera chip.
 
-163
-00:08:25,000 --> 00:08:30,432
+160
+00:08:13,959 --> 00:08:19,401
 And Aditya L one, watching the sun, uses radiation hardened chips developed at Mohali.
 
-164
-00:08:30,670 --> 00:08:36,330
+161
+00:08:19,627 --> 00:08:25,300
 Industry estimates say nearly one in five of the world's chip design engineers works in India.
 
-165
-00:08:36,357 --> 00:08:43,076
+162
+00:08:25,321 --> 00:08:32,044
 And the second phase of the mission, one lakh twenty seven thousand five hundred crore rupees, puts chip design first.
 
-166
-00:08:43,233 --> 00:08:45,826
+163
+00:08:32,192 --> 00:08:34,785
 Now the honest part, because you deserve it.
 
-167
-00:08:45,988 --> 00:08:51,502
+164
+00:08:34,940 --> 00:08:40,465
 Tata says Dholera will make power management chips, microcontrollers and display drivers.
 
-168
-00:08:51,671 --> 00:08:53,074
+165
+00:08:40,636 --> 00:08:42,039
 Who has signed to buy them?
 
-169
-00:08:53,167 --> 00:08:56,471
+166
+00:08:42,125 --> 00:08:45,435
 Its first partners have signed memoranda of understanding.
 
-170
-00:08:56,661 --> 00:08:58,922
+167
+00:08:45,620 --> 00:08:47,886
 Those are promises, not wafers.
 
-171
-00:08:59,027 --> 00:09:01,347
+168
+00:08:47,990 --> 00:08:50,314
 So what does this mean for you and me?
 
-172
-00:09:01,494 --> 00:09:03,624
+169
+00:08:50,455 --> 00:08:52,591
 India already puts the phone together.
 
-173
-00:09:03,731 --> 00:09:08,054
+170
+00:08:52,689 --> 00:08:57,015
 The smartphone in your pocket was India's top export in twenty twenty five.
 
-174
-00:09:08,135 --> 00:09:10,091
+171
+00:08:57,097 --> 00:08:59,051
 India now packs the memory.
 
-175
-00:09:10,143 --> 00:09:16,389
+172
+00:08:59,103 --> 00:09:05,361
 And from twenty twenty eight, if the promise holds, India prints the chips that do not need the thinnest light.
 
-176
-00:09:16,496 --> 00:09:19,368
+173
+00:09:05,461 --> 00:09:08,332
 Most of the letters you and I need are not small.
 
-177
-00:09:19,496 --> 00:09:24,127
+174
+00:09:08,470 --> 00:09:13,089
 T-S-M-C is already printing at two nanometres.
 
-178
-00:09:24,210 --> 00:09:26,424
+175
+00:09:13,172 --> 00:09:15,344
 Dholera will start at ninety.
 
-179
-00:09:26,491 --> 00:09:29,663
+176
+00:09:15,447 --> 00:09:18,699
 That is the honest measure, so you can judge for yourself.
 
-180
-00:09:29,745 --> 00:09:35,912
+177
+00:09:18,702 --> 00:09:24,883
 The date for you to watch is the middle of twenty twenty eight, the first commercial wafer out of Dholera's door.
 
-181
-00:09:36,039 --> 00:09:38,154
+178
+00:09:25,010 --> 00:09:27,119
 Count wafers, not crores.
 
-182
-00:09:38,257 --> 00:09:39,178
+179
+00:09:27,217 --> 00:09:28,141
 One last thing.
 
-183
-00:09:39,307 --> 00:09:42,415
+180
+00:09:28,268 --> 00:09:31,381
 You have seen your tube light blink when the voltage drops, right?
 
-184
-00:09:44,696 --> 00:09:46,974
+181
+00:09:33,662 --> 00:09:35,946
 A chip tool feels that same drop.
 
-185
-00:09:47,020 --> 00:09:49,620
+182
+00:09:35,989 --> 00:09:38,598
 Only, it cannot shrug it off like you can.
 
-186
-00:09:49,674 --> 00:09:56,654
+183
+00:09:38,639 --> 00:09:45,631
 The industry's own standard asks these tools to ride through a drop to half voltage for just a fifth of a second.
 
-187
-00:09:56,710 --> 00:09:59,601
+184
+00:09:45,676 --> 00:09:48,576
 Beyond that, the standard no longer protects them.
 
-188
-00:09:59,712 --> 00:10:04,583
+185
+00:09:48,682 --> 00:09:53,555
 Now picture India's grid at seven in the evening, when you switch on your fans and lights.
 
-189
-00:10:04,623 --> 00:10:10,381
+186
+00:09:53,594 --> 00:09:59,358
 The sun goes down, the solar power falls away, and the new A-I data centres keep drawing.
 
-190
-00:10:10,474 --> 00:10:12,114
+187
+00:09:59,447 --> 00:10:01,094
 Who keeps your lights on then?
 
-191
-00:10:12,205 --> 00:10:13,740
+188
+00:10:01,174 --> 00:10:02,714
 That is our next film.
 
-192
-00:10:13,805 --> 00:10:16,345
+189
+00:10:02,773 --> 00:10:05,318
 If you want to see it when it comes, subscribe.
 
-193
-00:10:16,439 --> 00:10:17,771
+190
+00:10:05,409 --> 00:10:06,747
 And tell me in the comments.
 
-194
-00:10:17,840 --> 00:10:21,820
+191
+00:10:06,811 --> 00:10:10,799
 Would you build the next fab beside a power plant, or beside a port?
 
-195
-00:10:21,929 --> 00:10:24,051
+192
+00:10:10,897 --> 00:10:13,023
 This is Be Practical with Kishore.
 
-196
-00:10:24,189 --> 00:10:25,037
+193
+00:10:13,157 --> 00:10:14,006
 Stay practical.

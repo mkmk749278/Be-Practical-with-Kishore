@@ -1,7 +1,7 @@
 # Narration · india-chip-fab-wall · v1, APPROVED by the owner (29 NOV 2026, about 1:00 PM IST)
 
 
-The owner records in the ElevenLabs app (Akash, Eleven v4, Stability Creative 0.0, similarity 50%). The app caps a take at 10 minutes and the text runs about 12, so **two takes split at the chapter break before the mid-roll ask**: `vo_block1.txt` (cold open → "It just pays for every stroke.") and `vo_block2.txt` ("If you want the next machine opened up like this…" → "Stay practical."). Takes go to Drive `Creator/English/india-chip-fab-wall/vo/raw/`.
+The owner records in the ElevenLabs app (Akash, Eleven v4, Stability Creative 0.0, similarity 50%). The app caps a take at 10 minutes and the text runs about 12, so **two takes split at the chapter break after the saying**: `vo_block1.txt` (cold open → "It just pays for every stroke.") and `vo_block2.txt` ("Fine, you say." → "Stay practical."; the take was recorded opening with a mid-roll subscribe ask, trimmed out of the audio on 30 NOV). Takes go to Drive `Creator/English/india-chip-fab-wall/vo/raw/`.
 **Locked package (owner, 29 NOV 2026):** title **India's ₹91,000 Cr Chip Fab. Why Only 28 nm?**; thumbnail **28 NM WALL**
 (a 300 mm wafer in a gloved hand, a wall of violet light behind it); Test & Compare challenger **WHY NOT THIS?** (an open
 phone, its processor glowing). The bridge is built on SEMI F47 ("half voltage for a fifth of a second").
@@ -30,11 +30,11 @@ cut and wrong leads moved to `claims_cut.csv`). Independent fact-check and narra
 | A picture in words per chapter | the phone opened chip by chip · the red sky over Mohali · the brush that needs four strokes, the tin drop, the mirror the size of Rajasthan · two and a half Dholeras on the salt flat · the car, the hospital, the navy ship · the tube light blinking |
 | Someone in a moment | SCL's engineers and the fire night; Tata's 200 staff in Taiwan; Rajan's warning; the machine as the character in ch.3 |
 | Plants and payoffs | "Hold on to that. We will come back to it" (SCL) → ch.5 Vikram and Chandrayaan; "Steady power. Remember that too" → the bridge; the brush (ch.3) → "most of the letters you and I need are not small" (landing); "ninety" (ch.2) → "where does Dholera open? At ninety" (ch.5) |
-| Room for the picture (voice stops 2–6 s) | after "the sky over Mohali turned red"; after "fifty thousand times every second"; after "A thick brush can write small letters. It just pays for every stroke."; on the tube light blink |
+| Room for the picture (voice stops 2–6 s) | after "the sky over Mohali turned red"; after "fifty thousand times every second"; after "A thick brush can write small letters. It just pays for every stroke." (0.6 s chapter turn since the mid-roll ask was cut, 30 NOV); on the tube light blink |
 | The line they will repeat | "Twenty eight nanometres is a name, not a ruler" · "A thick brush can write small letters. It just pays for every stroke." · "Count wafers, not crores." |
 | Flattest half-minute rewritten | ch.4's bill: the wafer price turned into the viewer's question ("Would you learn your trade on wafers that cost that much?") |
 | Objection ledger | packaging plants (ch.1) · "India had a lead" (ch.2) · "28 nm isn't 28 nm" and "DUV made 7 nm" (ch.3) · China's road and Rajan (ch.4) · "outdated" and "who buys" (ch.5). Pinned comment: why PSMC and not TSMC; why India can't simply build its own scanner |
-| Subscribe asks | none before 6:05; one at the chapter break after the saying; one in the bridge with its reason (the grid film); no day or time promised |
+| Subscribe asks | none mid-video; end-screen bridge only (no full-screen mid-roll slate); the bridge ask carries its reason (the grid film); no day or time promised. *Why (owner, 30 NOV 2026):* Studio retention on the reactor film showed a 6–8% cliff with no recovery at the mid-roll TV-remote ask |
 
 ## The narration, exactly as it will be voiced
 
@@ -88,10 +88,7 @@ The mirrors come from the German optics maker Zeiss. Imagine you blow one of the
 In May this year, A-S-M-L signed an agreement with Tata to support Dholera. Which machines? That has not been made public. So I will not guess.
 A thick brush can write small letters. It just pays for every stroke.
 
-## Mid-roll ask (≈6:05)
-If you want the next machine opened up like this, the physics and the rupees, subscribe. On the T-V? Just press Subscribe with your remote.
-
-## 4 · Then buy one (≈6:15)
+## 4 · Then buy one (≈6:00)
 Fine, you say. Then buy the finer brush. If you have the money, build the best fab at once.
 Let's look at the bill, line by line.
 One estimate, by the research firm I-B-S, puts a two nanometre fab of Dholera's size at about twenty eight billion dollars. Dholera costs about eleven billion. So one fab at the very edge is about two and a half Dholeras.

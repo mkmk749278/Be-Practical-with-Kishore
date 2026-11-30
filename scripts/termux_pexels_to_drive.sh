@@ -26,7 +26,9 @@ if ! rclone listremotes | grep -q "^creator:$"; then
   rclone config create creator drive scope=drive root_folder_id="$CREATOR_FOLDER_ID" || { echo "rclone sign-in failed" >&2; exit 3; }
 fi
 UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36"
-echo "file,id,name,page_title,width,source_url" > pexels_fetched.csv
+# Append, never overwrite: a second run for the same film keeps the first run's titles (india-chip-fab-wall, 30 NOV 2026:
+# the B13 re-run erased B01–B12's titles).
+[[ -s pexels_fetched.csv ]] || echo "file,id,name,page_title,width,source_url" > pexels_fetched.csv
 n=0; ok=0
 for entry in "$@"; do
   n=$((n + 1)); id="${entry%%:*}"; name="${entry#*:}"; f="pexels_${name}_${id}.mp4"
