@@ -22,6 +22,12 @@ def fps_of(p):
     return float(a) / float(b)
 
 
+def src_h(p):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=height",
+                        "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout.strip()
+    return int(r or 0)
+
+
 def make(film, row, force):
     name, src, t0, t1, crop = row[0], row[1], float(row[2]), float(row[3]), (row[4] if len(row) > 4 else "").strip()
     out = film / "assets/media/clips" / f"{name}.mp4"
@@ -40,8 +46,13 @@ def make(film, row, force):
         vf.append("scale=1920:1080:flags=lanczos,setsar=1")
     fr = fps_of(srcp)
     if abs(60 / fr - round(60 / fr)) > 1e-3:
-        # interpolate before the upscale (crop first): same motion, a fraction of the pixels for small archive sources
-        vf.insert(len(vf) - 1, "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
+        mi = "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        if vertical or src_h(srcp) <= 1080:
+            # interpolate before the upscale (crop first): same motion, a fraction of the pixels for small sources
+            vf.insert(len(vf) - 1, mi)
+        else:
+            # 4K sources: scale down first, then interpolate at 1080p (30 NOV: at 4K one clip took over 10 minutes)
+            vf.append(mi)
     else:
         vf.append("fps=60")
     out.parent.mkdir(parents=True, exist_ok=True)
