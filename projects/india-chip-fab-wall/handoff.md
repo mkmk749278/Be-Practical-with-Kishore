@@ -64,12 +64,13 @@ Prompts were given to the owner in chat; results land in Drive. **When the owner
    say.@357.69`, `So one fab at the very edge@376.89`, `Most of the letters@545.46`, `T-S-M-C is already@548.47`, `A chip
    tool feels@573.66`); every sentence start is within 100 ms of a measured speech onset. If the owner prefers the raw
    voice, `semi_vo_master.wav` (lock `a95ab6e6bc66`) is the trimmed raw master; re-run `vo_lock.py` on it.
-2. **Footage (the owner's Termux line, sent in chat 29 NOV):** Pexels refuses the container (403) and we have no
-   Pexels key. B01–B13 from Gemini's `footage/broll_manifest.md` (Drive) land in Drive `footage/pexels/`; check
-   `pexels_fetched.csv` titles (B13 "close-up of a CPU" is not data-centre racks: replace it), contact sheets, then
-   1920×1080 60 fps muted H.264 into `assets/media/clips/` (1080p, not the manifest's 720p, so the 4K master holds).
-   Wikimedia stills S01–S09: S01 and S02 are in `assets/stills/` with their licence from the API; S03–S09 hit a 429
-   rate limit, fetch them slowly (one every 10 s). Log every item in `media_manifest.csv`.
+2. **Footage, first pass DONE 30 NOV** (`review/footage_check.md`): 6 clips kept and normalised, 9 rejected, S03–S09
+   kept with Commons licences, `media_manifest.csv` started (13 rows). **Waiting on the owner's Termux runs** (the lines
+   are in `review/footage_check.md`): when Drive `footage/pexels/` has the new files and `search/` has the thumbnails,
+   check each on a contact sheet (aspect: reject 9:16), normalise, log, then write the `termux_fetch_to_drive.sh` line
+   with time ranges for the people-at-work clips. Still needed: S01, S02 again (Commons, one every 10 s); real Dholera
+   ground footage (the salt-flat clip is rejected). Note: `termux_pexels_to_drive.sh` rewrites `pexels_fetched.csv` on
+   every run, so the B13 run erased the first run's titles; keep each run's CSV (fix the script to append).
 3. **Blender heroes** (`scripts/blender/chip_hero.py`, shots `wafer` H1, `thumb`, `euv` H2, `duv` H3): first 640 px
    tests showed the haze far too dense (fixed to 0.03) and a dark, flat wafer; still to do: a brighter rainbow sheen on
    the die grid (more key on the wafer, a stronger thin film), check `euv` and `duv` stills, then
