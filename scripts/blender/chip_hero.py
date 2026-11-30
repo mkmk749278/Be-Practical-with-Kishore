@@ -334,8 +334,10 @@ def bay(sc, cam, chuck=True):
     """The amber lithography bay: brushed stainless cleanroom bench, vacuum chuck, overhead amber light strips
     for wafer reflection, cleanroom bulkhead background, cool steel rim fill, thin haze."""
     world_hdri(sc, "machine_shop_02", 0.11, rot=0.7, color=AMBER_SOFT, bg_strength=0.04)
-    bench_m = pbr("bench", "metal_plate_02", 0.75, tint=(0.46, 0.47, 0.50), rough=(0.22, 0.45), metal=0.92,
-                  nor=0.30, grime=0.18)
+    # one large brushed plate (3 m a tile, so no panel seams cross the frame; 30 NOV: at 0.75 m the seams and grime
+    # read as stained floor tiles under the amber light)
+    bench_m = pbr("bench", "metal_plate_02", 3.0, tint=(0.46, 0.47, 0.50), rough=(0.22, 0.40), metal=0.92,
+                  nor=0.15, grime=0.05)
     bench = box("bench", (0, 0.15, -0.045), (2.4, 1.8, 0.06), bench_m, bevel=0.004)
     steel_m = pbr("bay_steel", "metal_plate_02", 1.2, tint=(0.30, 0.31, 0.35), rough=(0.28, 0.55), metal=0.88,
                   nor=0.35, grime=0.25)
