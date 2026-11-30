@@ -1,1 +1,13 @@
-{}
+{
+ "car_dashboard": 11.2,
+ "cleanroom": 11.95,
+ "dc_racks": 9.217,
+ "dusk_lines": 31.067,
+ "hospital": 6.533,
+ "pcb_macro": 19.733,
+ "phone_solder": 35.85,
+ "pylon_below": 13.45,
+ "radar": 19.25,
+ "server_board": 11.933,
+ "tube_light": 7.133
+}
