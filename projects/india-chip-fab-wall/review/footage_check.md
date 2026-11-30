@@ -36,3 +36,22 @@ Pexels: 7140928 datacenter_racks, 7141174 processor_leds, 33893537 warehouse_con
 31971852 pylon_below, 7030718 phone_repair_solder, 6755160 repair_young_man, 3826741 calligraphy_ink, 7235105
 brush_strokes_close, 10527007 ink_on_paper. YouTube search (thumbnails only): ISRO control room at touchdown, SCL Mohali,
 Micron Sanand, Tata Dholera construction, Kaynes Sanand.
+
+## Second Termux run (30 NOV 2026, owner)
+`pexels_fetched.csv` came back with every title "Just a moment..." (Pexels' bot check), so titles were not confirmed by
+the script; every clip was checked on our own four-frame sheet instead.
+| Clip | Verdict |
+|---|---|
+| datacenter_racks 7140928 | KEEP: server racks, green LEDs, no logo → `dc_racks` (S27 data centres, S185) |
+| processor_leds 7141174 | KEEP: inside a server, heatsinks and LEDs → `server_board` (bridge only; not a phone) |
+| power_lines_sunset 6136604 | KEEP: one pylon against a sunset → `dusk_lines` (S184–S185) |
+| pylon_below 31971852 | KEEP: a lattice pylon from below → `pylon_below` (S58, S186–S188) |
+| phone_repair_solder 7030718 | KEEP: a phone board on a repair jig, soldering → `phone_solder` (S129) |
+| warehouse_construction 33893537 | REJECT: a steel warehouse in green English farmland; reads as abroad, not Dholera |
+| repair_young_man 6755160 | REJECT: no beat for it (S160 needs India's design engineers, not a stand-in) |
+| calligraphy_ink 3826741 | REJECT: English pen lettering with readable text, not a thick brush |
+| brush_strokes_close 7235105, ink_on_paper 10527007 | REJECT: vertical 9:16 |
+
+**The brush set piece (S67–S69, S79–S84, S115–S116) is drawn in Remotion:** a thick brush writing "क" in four
+strokes on paper laid on the bench. Normalised clips: `media/clips.tsv` (11 clips, `tools/prep_clips.py`).
+**YouTube:** the search returned titles only (no thumbnails); the picks and the fetch line are in `handoff.md`.

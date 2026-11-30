@@ -1,0 +1,123 @@
+import React from 'react';
+import type {Part} from '../Film';
+import {Block, MAPS, MapPins, Nodes, Page, PL} from '../parts/drawings';
+import {Brush} from '../parts/drawings2';
+import {Bill, OneInFive, Road, ThreeChips, Wafer} from '../parts/drawings3';
+import {ChapterCard} from '../parts/kit';
+import {C} from '../theme';
+import {s0, s1, w0} from '../timing';
+import {clip, CR, draw, hero, lab, photo, pre, shot, SubscribePill, tag} from './common';
+
+// Chapter 4 "Then buy one" (S117–S141) and chapter 5 "Where thick light rules" (S142–S166), word_map.md.
+const S = s0;
+const at = (word: number, start: number, l: number) => word - start + l;
+const MAPTAG = 'MAP: INDIA’S OFFICIAL BOUNDARY';
+
+const ch4: Part = {
+	shots: [
+		// S117–S119: the brush shot carries through the turn; then the bill
+		draw(S(117), 'brush-turn', () => <Brush mode="letter" strokes={[]} done liftAt={-60} costLabel={false} />, 'ILLUSTRATION', [0.98, 0, 0], [1.04, 0, 0]),
+		// S120–S123: the bill, line by line; blocks: the 2 nm fab, Dholera, two and a half Dholeras
+		draw(S(120), 'bill', (d, l) => (
+			<Bill unroll={at(S(120), S(120), l)} l1={at(w0(121, 'two nanometre'), S(120), l)} l2={at(w0(122, 'dholera'), S(120), l)} l3={at(w0(123, 'two and a half'), S(120), l)} />
+		), 'OUR CALCULATION · ESTIMATE: IBS'),
+		// S124–S126: what each wafer costs; would you learn your trade on it?
+		draw(S(124), 'wafer-price', (d, l) => <Wafer dark={[61]} darkAt={at(w0(126, 'learn'), S(124), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.08, 0, 0]),
+		// S127–S131: the road China took; stroke after stroke; the road you take when you have no other
+		draw(S(127), 'road', (d, l) => <Road forkAt={at(S(127), S(127), l)} smicAt={at(w0(128, 'smic'), S(127), l)} closeAt={at(w0(131, 'no other'), S(127), l)} />, 'ILLUSTRATION'),
+		clip(pre(w0(129, 'apart')), 'phone_solder', CR.px, 2, 'ILLUSTRATIVE FOOTAGE'),
+		draw(S(130), 'wafer-yield', (d, l) => <Wafer dark={[12, 33, 47, 70, 88, 101]} darkAt={at(w0(130, 'fewer'), S(130), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.08, 0, 0]),
+		draw(S(131), 'road-close', (d, l) => <Road forkAt={-200} smicAt={-200} closeAt={at(w0(131, 'no other'), S(131), l)} />, 'ILLUSTRATION'),
+		// S132–S137: Raghuram Rajan's warning, verbatim (C36); a fair warning
+		draw(S(132), 'page-rajan', (d, l) => (
+			<Page
+				source="BUSINESS TODAY · RAGHURAM RAJAN · MARCH 2024"
+				head="“A ruinous race”"
+				lines={['“…with every nation trying to pursue the same,', 'it would be a ruinous race to get into now …', 'Chip manufacturing is certainly not a labor', 'intensive industry, when jobs are our most', 'important challenge.”']}
+				hi={[
+					[1, at(w0(134, 'ruinous'), S(132), l)],
+					[3, at(w0(135, 'labour'), S(132), l)],
+				]}
+			/>
+		)),
+		// S138–S141: PSMC: begin with the older nodes, step by step; where every mistake costs you less
+		draw(S(138), 'nodes-psmc', (d, l) => <Nodes at={[at(w0(139, 'older'), S(138), l), at(w0(140, 'step'), S(138), l), at(w0(140, 'step'), S(138), l) + 20]} />),
+		draw(S(141), 'wafer-less', (d, l) => <Wafer r={260} dark={[40]} darkAt={at(w0(141, 'mistake'), S(141), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.06, 0, 0]),
+	],
+	overlays: [
+		lab(w0(118, 'buy'), s1(119) + 30, 'chapter 4', <ChapterCard text="THEN BUY ONE" n={4} />),
+		// the silent subscribe pill: 3.5 s over the opening of ch.4, no voice (owner, 30 NOV)
+		lab(S(120), S(120) + 210, 'pill', <SubscribePill press={70} />),
+		tag(w0(125, 'thirty'), s1(126), 'ONE 2 nm WAFER · ~US$30,000', 140, 180, 64, C.accent, true),
+		tag(w0(130, 'longer'), s1(130), 'LONGER · FEWER GOOD CHIPS (ESTIMATES)', 140, 860, 48),
+		tag(w0(136, 'fair'), s1(137), 'A FAIR WARNING', 140, 860, 64, C.accent),
+		tag(w0(141, 'less'), s1(141) + 20, 'WHERE MISTAKES COST LESS', 140, 860, 60, C.accent),
+	],
+};
+
+const ch5: Part = {
+	shots: [
+		// S142–S143: so is the old light useless? (the thick beam, the tick steady)
+		hero(S(142), 'H3_duv', 2.0, 'ILLUSTRATION · UV DRAWN VIOLET'),
+		// S144–S146: the US Commerce survey, verbatim (C32), each sector underlined as it is said
+		draw(S(144), 'page-bis', (d, l) => (
+			<Page
+				source="US DEPARTMENT OF COMMERCE · BIS · 2023"
+				head="Mature chips"
+				lines={['“…most chips in the defense, aerospace, medical,', 'industrial, and automotive sectors relying on', 'chips with feature sizes larger than 90 nanometers.”']}
+				hi={[
+					[0, at(w0(145, 'defence'), S(144), l)],
+					[1, at(w0(145, 'automotive'), S(144), l)],
+					[2, at(w0(146, 'ninety'), S(144), l)],
+				]}
+			/>
+		)),
+		// S147–S148: and where does Dholera open? At ninety.
+		draw(S(147), 'nodes-90', (d, l) => <Nodes at={[-200, -200, -200]} only90={at(w0(148, 'ninety'), S(147), l)} />),
+		// S149–S153: the car, the hospital, the radar
+		clip(S(149), 'car_dashboard', CR.px, 3),
+		clip(pre(S(150)), 'hospital', CR.px),
+		clip(pre(S(151)), 'radar', CR.px),
+		draw(S(152), 'brush-down', (d, l) => <Brush mode="letter" strokes={[]} done swapAt={-200} costLabel={false} />, 'ILLUSTRATION'),
+		// S154–S156: India has been printing chips like these all along; SCL Mohali, the plant that burned; Vikram flies
+		shot(S(154), 'map-scl2', (d, l) => (
+			<MapPins cam={[MAPS.wide, MAPS.punjab]} camA={0} camB={70} pins={[{at: PL.mohali, from: at(w0(155, 'scl'), S(154), l), label: 'SCL MOHALI', sub: 'THE PLANT THAT BURNED', color: C.accent}]} />
+		), {tag: MAPTAG}),
+		photo(pre(w0(156, 'vikram')), 'isro_lvm3_launch.jpg', CR.isro, 'cover'),
+		// S157–S158: Chandrayaan-3's lander on the Moon (NASA LRO): an Indian-made camera chip
+		photo(pre(w0(158, 'chandrayaan')), 'nasa_lroc_chandrayaan3.png', CR.nasa, 'contain'),
+		// S159: Aditya-L1 (ESA graphic, background only)
+		photo(pre(w0(159, 'aditya')), 'aditya_l1_esa.jpg', CR.esa, 'contain'),
+		// S160: one in five of the world's chip design engineers
+		draw(S(160), 'one-in-five', (d, l) => <OneInFive at={at(w0(160, 'one in five'), S(160), l)} />),
+		// S161: Semicon 2.0: ₹1,27,500 crore, design first
+		draw(S(161), 'block-2', (d, l) => <Block text="₹1,27,500 CR" at={at(w0(161, 'one lakh'), S(161), l)} sub="SEMICON INDIA, PHASE TWO" slice="DESIGN FIRST" sliceAt={at(w0(161, 'design'), S(161), l)} />),
+		// S162–S163: the honest part; what Dholera will make
+		draw(S(162), 'three-chips', (d, l) => <ThreeChips at={[at(w0(163, 'power'), S(162), l), at(w0(163, 'microcontrollers'), S(162), l), at(w0(163, 'display'), S(162), l)]} />),
+		// S164–S166: who has signed to buy them? MoUs: promises, not wafers (C54)
+		draw(S(164), 'page-mou', (d, l) => (
+			<Page
+				source="AUTOCAR PROFESSIONAL · SEMICON INDIA 2026"
+				head="Tata Electronics: seven MoUs"
+				lines={['“…has announced seven Memorandums of', 'Understanding (MoUs) at Semicon India 2026 …', 'laying the groundwork to manufacture', 'Nexperia’s MOSFET portfolio”']}
+				hi={[[1, at(w0(165, 'memoranda'), S(164), l)]]}
+			/>
+		)),
+	],
+	overlays: [
+		lab(S(142), s1(143) + 20, 'chapter 5', <ChapterCard text="WHERE THICK LIGHT RULES" n={5} />),
+		tag(w0(146, 'larger'), s1(146) + 20, 'LARGER THAN 90 nm', 140, 180, 84, C.accent, true),
+		tag(w0(148, 'ninety'), s1(148) + 20, 'DHOLERA OPENS AT 90 nm', 140, 180, 72, C.accent, true),
+		tag(w0(149, 'car'), s1(149), 'THE CAR YOU DRIVE', 140, 860, 56),
+		tag(w0(150, 'hospital'), s1(150), 'YOUR HOSPITAL', 140, 860, 56),
+		tag(w0(151, 'radar'), s1(151), 'A NAVY RADAR', 140, 860, 56),
+		tag(w0(152, 'thinnest'), s1(153) + 10, 'THE THINNEST BRUSH? NO.', 140, 180, 64, C.accent),
+		tag(w0(156, 'vikram'), s1(156) + 10, 'VIKRAM PROCESSOR · SCL MOHALI, PUNJAB', 140, 860, 50, C.accent),
+		tag(w0(158, 'camera'), s1(158), 'INDIAN-MADE CAMERA CHIP', 140, 860, 56, C.accent),
+		tag(w0(159, 'radiation'), s1(159), 'RADIATION-HARDENED CHIPS · DEVELOPED AT MOHALI', 140, 860, 46),
+		tag(w0(162, 'honest'), s1(162) + 10, 'THE HONEST PART', 140, 180, 72, C.ink),
+		tag(w0(166, 'promises'), s1(166) + 20, 'PROMISES, NOT WAFERS', 140, 860, 72, C.accent),
+	],
+};
+
+export const p4: Part = {shots: [...ch4.shots, ...ch5.shots], overlays: [...ch4.overlays, ...ch5.overlays]};
