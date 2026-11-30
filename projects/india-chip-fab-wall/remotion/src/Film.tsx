@@ -75,7 +75,7 @@ export const Film: React.FC<{parts: Part[]; from?: number; to?: number; audio?: 
 				),
 			)}
 			<Atmos />
-			{audio ? <Audio src={staticFile('assets/vo/phwr_vo_full.wav')} startFrom={from} /> : null}
+			{audio ? <Audio src={staticFile('assets/vo/' + AUDIO)} startFrom={from} /> : null}
 		</AbsoluteFill>
 	);
 };
