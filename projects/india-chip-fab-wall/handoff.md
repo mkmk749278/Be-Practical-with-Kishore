@@ -1,4 +1,22 @@
-# Handoff · india-chip-fab-wall (session closed 29 NOV 2026, about 1:15 PM IST)
+# Handoff · india-chip-fab-wall (updated 30 NOV 2026, about 10:15 AM IST)
+
+## 30 NOV, this session
+- **Audio APPROVED by the owner (30 NOV):** the enhanced master `semi_enh_master.wav`, lock `2a9df94b7c60`, 614.01 s.
+  `remotion/src/Film.tsx` now plays `assets/vo/<timing.audio>`.
+- **PR #35 (Antigravity hero look-dev) reviewed and merged:** 10 test stills in Drive `renders/lookdev/` checked on a
+  sheet: the wafer has a crisp die grid and sheen, the thumbnail reads at 168×94 with the bottom-right plain, H3's lens,
+  water film and stage read, every camera one way, shot names and frame ranges unchanged, only `chip_hero.py` touched.
+  Notes for the render pass: the bench texture in `wafer` reads as stained tile (try a cleaner brushed plate); `euv`
+  is a frontal ring composition, more abstract than the rest (fine as ILLUSTRATION · SIMPLIFIED). About 5 min/frame at
+  720p on 8 threads: plan the GitHub shards from that. **PR #14** (Modal Blender path guard) closed: main already guards
+  the path (`tools/modal/blender.py` line 19) and Blender renders run on GitHub runners now.
+- **Remotion base fixed:** `Cam` has no noise drift (one move, one way); `theme.ts` written from the art direction
+  (amber base, violet only for the depicted light, red only for 1989); `media/clip_durations.json` is `{}` until the
+  clips are pulled (regenerate it from `assets/media/clips/` with ffprobe, or `fitRate` will not slow short clips).
+- **`word_map.md` written: S0–S192**, every sentence's picture on its word, source per row with a fallback where the
+  footage is still with the owner. Next: scenes by chapter from it (`p1_open_ch1`, `p2_ch2`, `p3_ch3`, `p4_ch4_5`,
+  `p5_end`), `Root.tsx`, stills at every cue, `tsc`, `claims_check.py`, `smooth_audit.py`.
+
 
 **Title (locked):** India's ₹91,000 Cr Chip Fab. Why Only 28 nm? · Test & Compare "28 NM WALL" vs "WHY NOT THIS?"
 · playlist "Practical India | Hard Truths, Simply Explained".
@@ -52,7 +70,7 @@ Prompts were given to the owner in chat; results land in Drive. **When the owner
    It never merges and never starts Actions or Modal. Never work on its branch at the same time.
 
 ## Next steps, in order
-1. **Audio on the enhanced takes: DONE 30 NOV, waiting for the owner's listen.** `assets/vo/semi_enh_master.wav`
+1. **Audio on the enhanced takes: DONE and APPROVED 30 NOV.** `assets/vo/semi_enh_master.wav`
    (Drive `vo/` + `vo-render/`, MP3 for the owner). Recipe as run: the ask cut off the head of `semi_b02_enh.wav` at
    8.29 s (30 ms before "Fine"), `vo_rejoin.py … --gaps 0.6 --sr 48000`, room-tone pauses (looped from each pause's
    own quiet, 20 ms crossfades) to 3.0 s after "turned red.", 3.0 s after "every second.", 2.5 s after "voltage drops,

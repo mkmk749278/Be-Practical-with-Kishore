@@ -93,7 +93,7 @@ export const lowY = (y: number, sub?: string): number => (y < 740 ? y : (y >= 85
 export const tag = (from: number, to: number, text: string, x = 140, y = 760, size = 56, color: string = C.ink, mono = false, sub?: string): Overlay =>
 	lab(from, to, 'tag ' + text, <Label at={0} text={text} x={x} y={lowY(y, sub)} size={y >= 740 ? Math.min(84, Math.round(size * 1.25)) : size} color={color} mono={mono} sub={sub} />);
 
-export const cnt = (from: number, land: number, to: number, value: number, unit: string, x = 140, y = 200, size = 110, color: string = C.flask, startValue = 0, show?: number): Overlay =>
+export const cnt = (from: number, land: number, to: number, value: number, unit: string, x = 140, y = 200, size = 110, color: string = C.accent, startValue = 0, show?: number): Overlay =>
 	lab(show ?? from, to, 'count ' + unit, <Count show={0} a={from - (show ?? from)} b={Math.max(12, land - from) + from - (show ?? from)} from={startValue} to={value} x={x} y={y} size={size} unit={unit} color={color} />);
 
 export const stamp = (from: number, to: number, text: string, color: string, x?: number, y?: number): Overlay =>
@@ -104,7 +104,7 @@ export const Ask: React.FC<{text: string}> = ({text}) => {
 	const p = useSpring(0, 200, 16);
 	return (
 		<div style={{position: 'absolute', left: 140, top: 520, transform: `scale(${0.85 + 0.15 * p})`, transformOrigin: '0% 100%', opacity: p}}>
-			<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 36, letterSpacing: 3, color: C.flask, marginBottom: 10, textShadow: '0 2px 10px rgba(0,0,0,0.9)'}}>YOU ASK KISHORE</div>
+			<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 36, letterSpacing: 3, color: C.accent, marginBottom: 10, textShadow: '0 2px 10px rgba(0,0,0,0.9)'}}>YOU ASK KISHORE</div>
 			<div style={{display: 'inline-block', fontFamily: F.label, fontWeight: 800, fontSize: 60, color: '#0d1117', background: C.ink, padding: '18px 34px', borderRadius: '28px 28px 28px 4px', boxShadow: '0 20px 60px rgba(0,0,0,0.6)', whiteSpace: 'nowrap'}}>
 				{text}
 			</div>

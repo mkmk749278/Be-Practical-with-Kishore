@@ -1,4 +1,3 @@
-import {noise2D} from '@remotion/noise';
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, OffthreadVideo, random, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {C, F} from '../theme';
@@ -31,21 +30,20 @@ export const useSpring = (at: number, stiffness = 140, damping = 18): number => 
 	return spring({frame: f - at, fps, config: {stiffness, damping}});
 };
 
-/** Camera move over a shot: eased scale/translate keys plus a seeded drift (visible motion, §9.4). */
+/** Camera move over a shot: one eased scale/translate move, one way, no drift or return (owner: zero ping-pong). */
 export const Cam: React.FC<{
 	dur: number;
 	from?: [number, number, number]; // scale, x, y
 	to?: [number, number, number];
-	drift?: number;
-	seed?: string;
+	seed?: string; // kept so callers stay stable; no longer used
 	ease?: (t: number) => number; // the move's easing; linear keeps a long shot moving to its last frame
 	children: React.ReactNode;
-}> = ({dur, from = [1, 0, 0], to = [1.08, 0, 0], drift = 4, seed = 'c', ease = ez.cam, children}) => {
+}> = ({dur, from = [1, 0, 0], to = [1.08, 0, 0], ease = ez.cam, children}) => {
 	const f = useCurrentFrame();
 	const k = tw(f, 0, dur, 0, 1, ease);
 	const s = from[0] + (to[0] - from[0]) * k;
-	const x = from[1] + (to[1] - from[1]) * k + drift * noise2D(seed + 'x', f / 150, 0);
-	const y = from[2] + (to[2] - from[2]) * k + drift * noise2D(seed + 'y', 0, f / 170);
+	const x = from[1] + (to[1] - from[1]) * k;
+	const y = from[2] + (to[2] - from[2]) * k;
 	return (
 		<AbsoluteFill style={{overflow: 'hidden'}}>
 			<AbsoluteFill style={{transform: `translate(${x}px, ${y}px) scale(${s})`, transformOrigin: '50% 50%'}}>{children}</AbsoluteFill>
@@ -391,7 +389,7 @@ export const Archive: React.FC<{name: string; dur: number; startAt?: number; yea
 					</div>
 					{year || maker ? (
 						<div style={{position: 'absolute', left: -14, bottom: -78, opacity: tab, transform: `translateY(${(1 - tab) * 12}px)`, display: 'flex', gap: 14, fontFamily: F.label, fontWeight: 800, fontSize: 40, whiteSpace: 'nowrap'}}>
-							{year ? <span style={{background: C.flask, color: '#0d1117', padding: '6px 16px', letterSpacing: 2}}>{year}</span> : null}
+							{year ? <span style={{background: C.accent, color: '#0d1117', padding: '6px 16px', letterSpacing: 2}}>{year}</span> : null}
 							{maker ? <span style={{background: 'rgba(3,7,13,0.82)', color: C.ink, padding: '6px 16px', letterSpacing: 2}}>{maker}</span> : null}
 						</div>
 					) : null}
@@ -406,8 +404,8 @@ export const ChapterCard: React.FC<{text: string; n: number}> = ({text, n}) => {
 	const p = useSpring(0, 120, 18);
 	return (
 		<div style={{position: 'absolute', left: 140, top: 150, opacity: p, transform: `translateX(${(1 - p) * -40}px)`}}>
-			<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 34, letterSpacing: 6, color: C.flask, textShadow: '0 2px 12px rgba(0,0,0,0.9)'}}>CHAPTER {n}</div>
-			<div style={{width: 120 * p, height: 6, background: C.flask, margin: '12px 0 16px'}} />
+			<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 34, letterSpacing: 6, color: C.accent, textShadow: '0 2px 12px rgba(0,0,0,0.9)'}}>CHAPTER {n}</div>
+			<div style={{width: 120 * p, height: 6, background: C.accent, margin: '12px 0 16px'}} />
 			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 78, letterSpacing: 2, color: C.ink, textShadow: '0 4px 24px rgba(0,0,0,0.9)', whiteSpace: 'nowrap'}}>{text}</div>
 		</div>
 	);
