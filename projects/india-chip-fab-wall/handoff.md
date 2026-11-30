@@ -33,6 +33,26 @@
   (Drive `vo/semi_vo_master.*`), `vo/timing.json`, `vo/words.json`, `vo/captions.en.srt`, `vo/lock.json`,
   `vo/pauses.json`. Redo it on the enhanced takes (below); the method is fixed.
 
+## 30 NOV, later: the scenes are built (S0–S192)
+- **Remotion scenes for the whole film**: `remotion/src/scenes/p1_open_ch1.tsx`, `p2_ch2.tsx`, `p3_ch3.tsx`,
+  `p4_ch4_ch5.tsx`, `p5_end.tsx`; drawings in `parts/drawings.tsx`, `drawings2.tsx`, `drawings3.tsx`; `Root.tsx` has
+  `chip` (whole) and `p1`–`p5` (render parts, cut at S33, S62, S117, S167). `tsc` passes; every word cue checked
+  against `vo/timing.json`; `claims_check.py` passes; 84 stills looked at on sheets and fixed.
+- **Footage**: the owner's second Termux run is in (`review/footage_check.md`): 5 kept, 5 rejected; 11 clips in
+  `media/clips.tsv` (`tools/prep_clips.py`; the 24/25 fps sources interpolate to 60 slowly). After it finishes, write
+  `media/clip_durations.json` with ffprobe.
+- **Hero renders**: the bench fixed (one brushed plate, no tile seams; 640 px test checked). `blender-render.yml`
+  started 30 NOV for `wafer` (0–239, step 2, 15 shards, 2560×1440, 24 samples). Then, one run at a time (the cap of 15):
+  `euv` 0–269, `duv` 0–209, and `thumb` (one frame, 3840×2160, 128 samples). Prepare each to 60 fps as
+  `assets/media/clips/H1_wafer.mp4`, `H2_euv.mp4`, `H3_duv.mp4`; the thumb plate as `assets/media/photos/h1_thumb.png`
+  (today it is the look-dev still).
+- **YouTube (owner's Termux, one line):** Tata Electronics Dholera (official), Digital India SCL tape-outs (official),
+  NDTV inside SCL, Micron India (official), ISRO control room on 23 AUG 2023 (Hindustan Times), Dholera from the air
+  (DholeraTimes, Nov 2025). Short credited excerpts only. When they land: check spans on 1 fps sheets, then swap them
+  into the rows the word map marks YT-DHO (S49–S51, S141), YT-SCL (S33–S35, S46, S155), YT-MIC (S25–S27), YT-ISRO (S157).
+- **Still to do before the 720p r01:** music and sound (§12, the tick motif), `smooth_audit.py` on the render, then
+  `remotion-render.yml` (≤ 15 runners) and the Gemini `cut-audit`.
+
 ## Mid-roll ask cut (30 NOV 2026, owner)
 Studio retention on phwr-700 showed a 6–8% cliff at the mid-roll TV-remote ask, with no recovery, so the ask is gone
 (PLAYBOOK §15.6): the three sentences "If you want the next machine… Just press Subscribe with your remote." are out
