@@ -52,25 +52,18 @@ Prompts were given to the owner in chat; results land in Drive. **When the owner
    It never merges and never starts Actions or Modal. Never work on its branch at the same time.
 
 ## Next steps, in order
-1. **Audio on the enhanced takes** (the recipe that worked on the raw takes; ~10 minutes):
-   - Compare raw vs enhanced (artefacts, sibilance, loudness, pause floor), then `vo_take_check.py`.
-   - **First trim the mid-roll ask off the head of `semi_b02_enh.wav`** (it starts with "If you want the next machine…";
-     cut to about 30 ms before "Fine, you say."), then
-     `scripts/vo_rejoin.py <b01_enh> <b02_trimmed> --gaps 0.6 --out assets/vo/semi_join.wav` (0.6 s turn, owner 30 NOV)
-   - Planned pauses with room tone (not digital zero), each lengthened to its target: after "…the sky over Mohali
-     turned red." → 3.0 s; after "…fifty thousand times every second." → 3.0 s; the take join after "It just pays
-     for every stroke." → 0.6 s (no planned pause any more); after "…when the voltage drops, right?" → 2.5 s (the inline numpy step in this
-     session; `vo/pauses.json` has the raw-take cut points).
-   - Master: `aresample=192000,volume=+10.85dB,alimiter=limit=0.83:attack=0.5:release=40:level=false,aresample=48000`
-     gave −14.0 LUFS / −1.6 dBTP on the raw join (loudnorm alone stopped at −14.9 to −15.1: the peaks). Re-tune the
-     gain for the enhanced takes.
-   - `scripts/vo_lock.py projects/india-chip-fab-wall --audio <master.wav> --fps 60 --outro 4` with **anchors**
-     (the aligner drifted one sentence across the long pauses; `--anchor` is new in `vo_lock.py`), re-measured on
-     the new file with `silencedetect=n=-38dB:d=1.2`: `"Fifteen fire engines.@…" "The mirrors come from@…"
-     "Its tallest bump@…" "Which machines?@…" "So I will not guess.@…" "A thick brush can write@…"
-     "Fine, you say.@…" "A chip tool feels@…"`. On the trimmed raw join (30 NOV): 128.4, 331.56, 340.0, 348.35,
-     351.11, 352.76, 357.57, 573.61. Target: `timing.md` flags only the one-word lines ("Five.", "No.").
-   - `words.json` from `timing.json`; upload the master to Drive `vo/` and `vo-render/`; send the owner one MP3.
+1. **Audio on the enhanced takes: DONE 30 NOV, waiting for the owner's listen.** `assets/vo/semi_enh_master.wav`
+   (Drive `vo/` + `vo-render/`, MP3 for the owner). Recipe as run: the ask cut off the head of `semi_b02_enh.wav` at
+   8.29 s (30 ms before "Fine"), `vo_rejoin.py … --gaps 0.6 --sr 48000`, room-tone pauses (looped from each pause's
+   own quiet, 20 ms crossfades) to 3.0 s after "turned red.", 3.0 s after "every second.", 2.5 s after "voltage drops,
+   right?" (`vo/pauses.json`), then `volume=+10.2dB` + the same limiter → −13.9 LUFS / −1.6 dBTP. No de-esser: the
+   enhanced takes are only 0.5 dB brighter in 5–10 kHz than the approved raw master; `deesser` dulled them 9 dB.
+   Enhance lowered the noise floor 2–4 dB. `vo_take_check.py` OK. Locked 614.01 s, 193 sentences, lock
+   `2a9df94b7c60`, 11 anchors (`Fifteen fire engines.@128.59`, `The mirrors come from@331.82`, `Its tallest
+   bump@340.26`, `Which machines?@348.61`, `So I will not guess.@351.37`, `A thick brush can write@353.02`, `Fine, you
+   say.@357.69`, `So one fab at the very edge@376.89`, `Most of the letters@545.46`, `T-S-M-C is already@548.47`, `A chip
+   tool feels@573.66`); every sentence start is within 100 ms of a measured speech onset. If the owner prefers the raw
+   voice, `semi_vo_master.wav` (lock `a95ab6e6bc66`) is the trimmed raw master; re-run `vo_lock.py` on it.
 2. **Footage (the owner's Termux line, sent in chat 29 NOV):** Pexels refuses the container (403) and we have no
    Pexels key. B01–B13 from Gemini's `footage/broll_manifest.md` (Drive) land in Drive `footage/pexels/`; check
    `pexels_fetched.csv` titles (B13 "close-up of a CPU" is not data-centre racks: replace it), contact sheets, then
