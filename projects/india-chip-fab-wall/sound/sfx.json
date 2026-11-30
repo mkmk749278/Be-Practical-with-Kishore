@@ -1,0 +1,695 @@
+{
+ "_why": "Every visual event has a sound (PLAYBOOK \u00a712); the motif from sound/make_cues.py, the rest from the Gemini by-ear list, verified by us.",
+ "cues": [
+  {
+   "at": 18.6,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 18.683,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 18.767,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 18.85,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 18.933,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 19.017,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 19.1,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 19.183,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 19.267,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 19.35,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 19.433,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 19.517,
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -30,
+   "highpass": 400,
+   "motif": "plant lights (switch clicks, Gemini)"
+  },
+  {
+   "at": 37.727,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 38.823,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 39.92,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 41.016,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 192.935,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 193.778,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 194.621,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 204.4,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 216.364,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 217.881,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 219.398,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 220.915,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 225.3,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 226.967,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 259.157,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "2 strokes"
+  },
+  {
+   "at": 259.267,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "2 strokes"
+  },
+  {
+   "at": 260.357,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "3 strokes"
+  },
+  {
+   "at": 260.467,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "3 strokes"
+  },
+  {
+   "at": 260.577,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "3 strokes"
+  },
+  {
+   "at": 260.94,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "4 strokes"
+  },
+  {
+   "at": 261.05,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "4 strokes"
+  },
+  {
+   "at": 261.16,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "4 strokes"
+  },
+  {
+   "at": 261.27,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "4 strokes"
+  },
+  {
+   "at": 447.039,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 448.483,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 449.927,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 451.372,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 574.67,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 575.9,
+   "file": "assets/sfx/tick_falter.wav",
+   "gain_db": -24,
+   "motif": "the tick falters"
+  },
+  {
+   "at": "s:1",
+   "file": "assets/sfx/fs_unclip.mp3",
+   "gain_db": -20,
+   "foley": true,
+   "trim": [
+    3.13,
+    3.5
+   ],
+   "highpass": 300
+  },
+  {
+   "at": "w:17:open",
+   "file": "assets/sfx/fs_unclip.mp3",
+   "gain_db": -20,
+   "foley": true,
+   "trim": [
+    4.85,
+    5.22
+   ],
+   "highpass": 300
+  },
+  {
+   "at": "w:39:turned-0.2",
+   "file": "assets/sfx/fs_fire.mp3",
+   "gain_db": -28,
+   "foley": true,
+   "to": "s:42",
+   "trim": [
+    2.0,
+    27.0
+   ],
+   "lowpass": 3000,
+   "fade_out": 1.5
+  },
+  {
+   "at": "w:40:fifteen-1.2",
+   "file": "assets/sfx/fs_siren.mp3",
+   "gain_db": -30,
+   "foley": true,
+   "to": "s:42",
+   "lowpass": 1800,
+   "fade_out": 1.5
+  },
+  {
+   "at": "w:41:morning-0.3",
+   "file": "assets/sfx/room_coldwind.wav",
+   "gain_db": -30,
+   "foley": true,
+   "to": "s:43",
+   "bandpass": [
+    120,
+    2500
+   ],
+   "fade_out": 1.5
+  },
+  {
+   "at": 137.817,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 137.917,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 138.017,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 138.117,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 138.217,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 138.317,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 138.417,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 138.517,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 138.617,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 173.3,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 173.533,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 539.533,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 539.7,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": 560.35,
+   "file": "assets/sfx/fs_pageturn.mp3",
+   "gain_db": -26,
+   "foley": true,
+   "trim": [
+    0.05,
+    0.6
+   ],
+   "highpass": 300
+  },
+  {
+   "at": "w:49:dholera-0.5",
+   "file": "assets/sfx/room_saltwind.wav",
+   "gain_db": -30,
+   "foley": true,
+   "to": "s:50+1",
+   "bandpass": [
+    100,
+    3000
+   ],
+   "fade_out": 2.0
+  },
+  {
+   "at": "s:53",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -24,
+   "foley": true,
+   "trim": [
+    0.13,
+    1.05
+   ],
+   "highpass": 250
+  },
+  {
+   "at": "s:77",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -24,
+   "foley": true,
+   "trim": [
+    1.9,
+    2.82
+   ],
+   "highpass": 250
+  },
+  {
+   "at": "s:111",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -24,
+   "foley": true,
+   "trim": [
+    3.97,
+    4.890000000000001
+   ],
+   "highpass": 250
+  },
+  {
+   "at": "s:132",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -24,
+   "foley": true,
+   "trim": [
+    5.75,
+    6.67
+   ],
+   "highpass": 250
+  },
+  {
+   "at": "s:144",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -24,
+   "foley": true,
+   "trim": [
+    6.8500000000000005,
+    7.7700000000000005
+   ],
+   "highpass": 250
+  },
+  {
+   "at": "s:164",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -24,
+   "foley": true,
+   "trim": [
+    8.440000000000001,
+    9.360000000000001
+   ],
+   "highpass": 250
+  },
+  {
+   "at": "w:76:ruler",
+   "file": "assets/sfx/fs_objslide.mp3",
+   "gain_db": -22,
+   "foley": true,
+   "trim": [
+    11.3,
+    12.1
+   ],
+   "highpass": 200
+  },
+  {
+   "at": "w:68:draw",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -22,
+   "foley": true,
+   "trim": [
+    2.95,
+    3.5300000000000002
+   ],
+   "lowpass": 4000
+  },
+  {
+   "at": "w:80:again",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -22,
+   "foley": true,
+   "trim": [
+    7.51,
+    8.09
+   ],
+   "lowpass": 4000
+  },
+  {
+   "at": "w:81:two",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -22,
+   "foley": true,
+   "trim": [
+    10.280000000000001,
+    10.860000000000001
+   ],
+   "lowpass": 4000
+  },
+  {
+   "at": "w:82:three",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -22,
+   "foley": true,
+   "trim": [
+    11.98,
+    12.56
+   ],
+   "lowpass": 4000
+  },
+  {
+   "at": "w:83:four",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -22,
+   "foley": true,
+   "trim": [
+    12.73,
+    13.31
+   ],
+   "lowpass": 4000
+  },
+  {
+   "at": "w:88:change",
+   "file": "assets/sfx/fs_pendown.mp3",
+   "gain_db": -24,
+   "foley": true,
+   "highpass": 200
+  },
+  {
+   "at": "w:104:first",
+   "file": "assets/sfx/fs_spark.mp3",
+   "gain_db": -21,
+   "foley": true
+  },
+  {
+   "at": "w:105:second",
+   "file": "assets/sfx/fs_spark.mp3",
+   "gain_db": -17,
+   "foley": true
+  },
+  {
+   "at": "w:105:second+0.05",
+   "file": "assets/sfx/fs_ignition.mp3",
+   "gain_db": -19,
+   "foley": true,
+   "trim": [
+    0.15,
+    2.6
+   ],
+   "lowpass": 2500,
+   "fade_out": 0.8
+  },
+  {
+   "at": "s:178",
+   "file": "assets/sfx/fs_tubeflicker.mp3",
+   "gain_db": -22,
+   "foley": true,
+   "trim": [
+    17.6,
+    26.0
+   ],
+   "fade_out": 1.0
+  },
+  {
+   "at": "w:182:half",
+   "file": "assets/sfx/fs_vacuum.mp3",
+   "gain_db": -24,
+   "foley": true,
+   "trim": [
+    8.8,
+    10.6
+   ],
+   "lowpass": 500
+  },
+  {
+   "at": "s:184",
+   "file": "assets/sfx/room_city.wav",
+   "gain_db": -32,
+   "foley": true,
+   "to": "s:186",
+   "fade_out": 1.5
+  },
+  {
+   "at": "w:184:fans",
+   "file": "assets/sfx/fs_fan.mp3",
+   "gain_db": -30,
+   "foley": true,
+   "trim": [
+    11.0,
+    16.0
+   ],
+   "fade_out": 1.0
+  },
+  {
+   "at": "w:184:lights",
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -26,
+   "foley": true
+  }
+ ]
+}

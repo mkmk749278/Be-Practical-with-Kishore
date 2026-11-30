@@ -42,7 +42,7 @@ const ch4: Part = {
 		)),
 		// S138–S141: PSMC: begin with the older nodes, step by step; where every mistake costs you less
 		draw(S(138), 'nodes-psmc', (d, l) => <Nodes at={[at(w0(139, 'older'), S(138), l), at(w0(140, 'step'), S(138), l), at(w0(140, 'step'), S(138), l) + 20]} />),
-		draw(S(141), 'wafer-less', (d, l) => <Wafer r={260} dark={[40]} darkAt={at(w0(141, 'mistake'), S(141), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.06, 0, 0]),
+		clip(S(141), 'DHO_site', CR.tata),
 	],
 	overlays: [
 		lab(w0(118, 'buy'), s1(119) + 30, 'chapter 4', <ChapterCard text="THEN BUY ONE" n={4} />),
@@ -58,7 +58,7 @@ const ch4: Part = {
 const ch5: Part = {
 	shots: [
 		// S142–S143: so is the old light useless? (the thick beam, the tick steady)
-		hero(S(142), 'H3_duv', 2.0, 'ILLUSTRATION · UV DRAWN VIOLET'),
+		hero(S(142), 'H3_duv', 0, 'ILLUSTRATION · UV DRAWN VIOLET'),
 		// S144–S146: the US Commerce survey, verbatim (C32), each sector underlined as it is said
 		draw(S(144), 'page-bis', (d, l) => (
 			<Page
@@ -80,16 +80,19 @@ const ch5: Part = {
 		clip(pre(S(151)), 'radar', CR.px),
 		draw(S(152), 'brush-down', (d, l) => <Brush mode="letter" strokes={[]} done swapAt={-200} costLabel={false} />, 'ILLUSTRATION'),
 		// S154–S156: India has been printing chips like these all along; SCL Mohali, the plant that burned; Vikram flies
-		shot(S(154), 'map-scl2', (d, l) => (
-			<MapPins cam={[MAPS.wide, MAPS.punjab]} camA={0} camB={70} pins={[{at: PL.mohali, from: at(w0(155, 'scl'), S(154), l), label: 'SCL MOHALI', sub: 'THE PLANT THAT BURNED', color: C.accent}]} />
+		clip(S(154), 'SCL_bay', CR.ndtv),
+		shot(pre(S(155)), 'map-scl2', (d, l) => (
+			<MapPins cam={[MAPS.wide, MAPS.punjab]} camA={0} camB={70} pins={[{at: PL.mohali, from: at(w0(155, 'scl'), pre(S(155)), l), label: 'SCL MOHALI', sub: 'THE PLANT THAT BURNED', color: C.accent}]} />
 		), {tag: MAPTAG}),
 		photo(pre(w0(156, 'vikram')), 'isro_lvm3_launch.jpg', CR.isro, 'cover'),
 		// S157–S158: Chandrayaan-3's lander on the Moon (NASA LRO): an Indian-made camera chip
-		photo(pre(w0(158, 'chandrayaan')), 'nasa_lroc_chandrayaan3.png', CR.nasa, 'contain'),
+		clip(S(157), 'ISRO_room', CR.ht),
+		photo(pre(w0(158, 'moon')), 'nasa_lroc_chandrayaan3.png', CR.nasa, 'contain'),
 		// S159: Aditya-L1 (ESA graphic, background only)
 		photo(pre(w0(159, 'aditya')), 'aditya_l1_esa.jpg', CR.esa, 'contain'),
 		// S160: one in five of the world's chip design engineers
 		draw(S(160), 'one-in-five', (d, l) => <OneInFive at={at(w0(160, 'one in five'), S(160), l)} />),
+		clip(pre(w0(160, 'works')), 'MIC_desks', CR.micron),
 		// S161: Semicon 2.0: ₹1,27,500 crore, design first
 		draw(S(161), 'block-2', (d, l) => <Block text="₹1,27,500 CR" at={at(w0(161, 'one lakh'), S(161), l)} sub="SEMICON INDIA, PHASE TWO" slice="DESIGN FIRST" sliceAt={at(w0(161, 'design'), S(161), l)} />),
 		// S162–S163: the honest part; what Dholera will make
@@ -113,6 +116,9 @@ const ch5: Part = {
 		tag(w0(151, 'radar'), s1(151), 'A NAVY RADAR', 140, 860, 56),
 		tag(w0(152, 'thinnest'), s1(153) + 10, 'THE THINNEST BRUSH? NO.', 140, 180, 64, C.accent),
 		tag(w0(156, 'vikram'), s1(156) + 10, 'VIKRAM PROCESSOR · SCL MOHALI, PUNJAB', 140, 860, 50, C.accent),
+		tag(S(157), w0(158, 'moon'), 'ISRO MISSION CONTROL · 23 AUG 2023', 140, 860, 50),
+		tag(w0(154, 'printing'), s1(154), 'SCL MOHALI · TODAY', 140, 860, 56, C.accent),
+		tag(w0(141, 'dholera'), s1(141) + 20, 'DHOLERA · THE SITE', 140, 180, 56, C.dim),
 		tag(w0(158, 'camera'), s1(158), 'INDIAN-MADE CAMERA CHIP', 140, 860, 56, C.accent),
 		tag(w0(159, 'radiation'), s1(159), 'RADIATION-HARDENED CHIPS · DEVELOPED AT MOHALI', 140, 860, 46),
 		tag(w0(162, 'honest'), s1(162) + 10, 'THE HONEST PART', 140, 180, 72, C.ink),

@@ -1,0 +1,116 @@
+{
+ "_why": "Music map chosen by ear by Gemini (second opinion, 30 NOV, review/gemini_second-opinion.md; it heard 10 library tracks), checked by us against the locked audio (lock 2a9df94b7c60): four tracks, one bed per act, shared tracks never restart audibly. Levels per PLAYBOOK \u00a712 (27 NOV): the bus levelled about 11 dB under the voice, ducked about 7 dB. Avoided by ear: fx05_verdict (a trap beat), pr04_hopeful 0:00-0:14 (a choir-like pad: we start at 0:15), fx04_cascade after 0:54 (drums), pr05/pr06/pr10 swells.",
+ "bed_rms_db": -27,
+ "duck_db": -7,
+ "bus_filter": "highpass=f=90,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -20.0,
+ "slots": [
+  {
+   "track": "The Mechanism",
+   "from": 0,
+   "to": "s:16+0.5",
+   "offset": 0,
+   "fade_in": 0.8,
+   "fade_out": 2.0,
+   "why": "cold open, curiosity: a tight low mechanical pulse, then marimba plucks (Gemini: fx02 0:00-0:49)"
+  },
+  {
+   "track": "The Cascade",
+   "from": "s:16-1.5",
+   "to": "s:33+0.5",
+   "offset": 0,
+   "fade_in": 2.0,
+   "fade_out": 2.0,
+   "why": "ch.1, unease: a dark sub-pulse with sparse ticks and low cello; out before its drums at 1:00"
+  },
+  {
+   "track": "The Boardroom",
+   "from": "s:33-1.5",
+   "to": "s:62+0.5",
+   "offset": 0,
+   "fade_in": 2.0,
+   "fade_out": 2.0,
+   "why": "ch.2, loss: felt piano and low cello; the solo cello enters near 'the sky over Mohali turned red'"
+  },
+  {
+   "track": "The Mechanism",
+   "from": "s:62-1.5",
+   "to": "w:105:second-1.0",
+   "offset": 8,
+   "fade_in": 2.0,
+   "fade_out": 0.6,
+   "why": "ch.3, awe (A): curious plucks building through the lens, the brush and the vacuum; out 1 s before the main pulse (the film's one silence)"
+  },
+  {
+   "track": "The Mechanism",
+   "from": "w:105:second",
+   "to": "s:117+0.4",
+   "offset": 132,
+   "fade_in": 0.4,
+   "fade_out": 1.5,
+   "why": "ch.3 (B): re-enters on the plasma with the track's richest swell; resolves under the saying"
+  },
+  {
+   "track": "The Boardroom",
+   "from": "s:117-0.6",
+   "to": "s:142+0.5",
+   "offset": 85,
+   "fade_in": 2.0,
+   "fade_out": 2.0,
+   "why": "ch.4, sobriety: the second half of The Boardroom, low cello and a light pulse"
+  },
+  {
+   "track": "A Way Forward",
+   "from": "s:142-1.5",
+   "to": "s:167+0.3",
+   "offset": 15,
+   "fade_in": 2.0,
+   "fade_out": 2.0,
+   "why": "ch.5, pride: warm guitar, piano, light tabla; started at 0:15 to skip the choir-like pad; strips to piano on the honest part"
+  },
+  {
+   "track": "Stay Practical",
+   "from": "s:167-0.8",
+   "to": "e:177+0.2",
+   "offset": 0,
+   "fade_in": 1.0,
+   "fade_out": 2.5,
+   "why": "landing, resolve: solo piano, then a grounded groove; faded early so 'Count wafers, not crores.' lands dry"
+  },
+  {
+   "track": "The Cascade",
+   "from": "e:177+0.5",
+   "to": "s:189",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 2.0,
+   "why": "bridge, a quiet unease: the ch.1 pulse returns (a bookend: the 28 nm wall, then the 7 PM wall)"
+  },
+  {
+   "track": "The Boardroom",
+   "from": "s:188-0.5",
+   "to": 618.0,
+   "offset": 161.24,
+   "fade_in": 2.0,
+   "fade_out": 2.5,
+   "why": "sign-off: The Boardroom's last sober piano-and-cello cadence decays under 'Stay practical.'"
+  }
+ ],
+ "rooms": [
+  {
+   "what": "cleanroom air",
+   "file": "assets/sfx/room_hvac.wav",
+   "from": 0,
+   "to": "s:16",
+   "gain_db": -34
+  },
+  {
+   "what": "the EUV vacuum pump",
+   "file": "assets/sfx/room_pump.wav",
+   "from": "w:99:vacuum",
+   "to": "w:105:second-1.0",
+   "gain_db": -32
+  }
+ ],
+ "quiet": []
+}

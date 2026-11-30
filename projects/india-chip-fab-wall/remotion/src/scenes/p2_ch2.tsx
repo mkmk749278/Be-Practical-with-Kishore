@@ -33,16 +33,17 @@ export const p2: Part = {
 		)),
 		// S45: by then the world had moved on: its stair rises out of frame
 		draw(S(45), 'steps-away', (d, l) => <Steps climbA={-200} climbB={-150} awayAt={at(w0(45, 'moved'), S(45), l)} />, 'ILLUSTRATION'),
-		// S46–S48: SCL Mohali still works today; hold on to that
-		shot(S(46), 'map-scl', (d, l) => (
-			<MapPins cam={MAPS.punjab} pins={[{at: PL.mohali, from: at(w0(46, 'scl'), S(46), l), label: 'SCL MOHALI', sub: 'STILL WORKS TODAY', color: C.green}]} />
-		), {tag: MAPTAG}),
+		// S46–S48: SCL Mohali still works today (its engineers in the amber bay); hold on to that
+		clip(S(46), 'SCL_team', CR.ndtv),
+		clip(pre(S(47)), 'SCL_people', CR.ndtv),
 		// S49: Dholera, on the flat salt land of Gujarat
 		shot(S(49), 'map-dholera2', (d, l) => (
 			<MapPins cam={[MAPS.wide, MAPS.gujarat]} camA={0} camB={Math.max(30, at(w0(49, 'gujarat'), S(49), l))} pins={[{at: PL.dholera, from: at(w0(49, 'dholera'), S(49), l), label: 'DHOLERA', sub: 'FLAT SALT LAND · GUJARAT', side: 'left'}]} />
 		), {tag: MAPTAG}),
-		// S50–S51: ₹91,526 crore; fifty thousand wafers a month
+		clip(pre(w0(49, 'flat')), 'DHO_flat', CR.tata),
+		// S50–S51: ₹91,526 crore; fifty thousand wafers a month (the site, cranes at work)
 		draw(S(50), 'block-dholera', (d, l) => <Block text="₹91,526 CR" at={at(S(50), S(50), l)} sub="TATA–PSMC FAB · DHOLERA" />),
+		clip(S(51), 'DHO_aerial', CR.dt),
 		// S52: 90, then 55, then 28
 		draw(S(52), 'nodes', (d, l) => <Nodes at={[at(w0(52, 'ninety'), S(52), l), at(w0(52, 'fifty five'), S(52), l), at(w0(52, 'twenty eight'), S(52), l)]} />),
 		// S53–S54: PSMC's words, verbatim (C08)
@@ -54,10 +55,12 @@ export const p2: Part = {
 				hi={[[2, at(w0(54, 'older nodes'), S(53), l)]]}
 			/>
 		)),
-		// S55: mid-2028
-		draw(S(55), 'calendar-28', (d, l) => <Calendar years={['2026', '2027', 'MID-2028']} at={at(w0(55, 'middle'), S(55), l)} per={14} sub="COMMERCIAL PRODUCTION (MINISTER)" />),
-		// S56: two hundred Tata staff to Taiwan (a fab floor, labelled)
-		clip(S(56), 'cleanroom', CR.px, 4, 'ILLUSTRATIVE FOOTAGE'),
+		// S55: the minister (holding a wafer) → mid-2028
+		clip(S(55), 'MIN_wafer', CR.tata),
+		draw(pre(w0(55, 'middle')), 'calendar-28', (d, l) => <Calendar years={['2026', '2027', 'MID-2028']} at={at(w0(55, 'middle'), pre(w0(55, 'middle')), l)} per={14} sub="COMMERCIAL PRODUCTION (MINISTER)" />),
+		// S56: two hundred Tata staff to Taiwan (Tata Electronics' own people)
+		clip(S(56), 'TATA_staff', CR.tata),
+		clip(pre(w0(57, 'fab')), 'cleanroom', CR.px, 4, 'ILLUSTRATIVE FOOTAGE'),
 		// S57–S59: what a fab needs every second, for years: steady power
 		clip(pre(w0(58, 'steady')), 'pylon_below', CR.px),
 		// S60–S61: then the gap was a step; now a different kind of light
@@ -70,6 +73,9 @@ export const p2: Part = {
 		cnt(w0(42, 'seventy'), w0(42, 'crore'), s1(42) + 20, 75, 'CRORE DAMAGE', 140, 180, 100, C.fire),
 		cnt(w0(51, 'fifty'), w0(51, 'month'), s1(51), 50000, 'WAFERS / MONTH', 140, 180, 100),
 		cnt(w0(56, 'two hundred'), w0(56, 'staff'), s1(56), 200, '+ TATA STAFF TRAINING IN TAIWAN', 140, 180, 84),
+		tag(w0(46, 'scl'), s1(46) + 10, 'SCL MOHALI · STILL WORKS TODAY', 140, 860, 56, C.accent),
+		tag(w0(51, 'fifty'), s1(51), 'DHOLERA · NOV 2025', 140, 860, 44, C.dim),
+		tag(w0(56, 'tata'), s1(56), 'TATA ELECTRONICS STAFF', 140, 860, 50),
 		tag(w0(57, 'every second'), s1(57), 'EVERY SECOND, FOR YEARS', 140, 860, 56),
 		tag(w0(58, 'steady'), s1(59) + 10, 'STEADY POWER', 140, 860, 72, C.accent),
 	],

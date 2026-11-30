@@ -55,3 +55,21 @@ the script; every clip was checked on our own four-frame sheet instead.
 **The brush set piece (S67–S69, S79–S84, S115–S116) is drawn in Remotion:** a thick brush writing "क" in four
 strokes on paper laid on the bench. Normalised clips: `media/clips.tsv` (11 clips, `tools/prep_clips.py`).
 **YouTube:** the search returned titles only (no thumbnails); the picks and the fetch line are in `handoff.md`.
+
+## YouTube run (30 NOV, owner's Termux): 6 videos, 13 spans kept
+Checked on our own timestamped sheets (every 2–10 s). Logos and burned-in captions cropped off; short, credited.
+- **NDTV, inside SCL Mohali** (q2UZoJ9xLFs): KEEP 5 spans: the amber lithography bay (S154), a wafer under
+  inspection (S66), engineers in suits (S46–S48). The real bay is amber: it matches our art direction.
+- **Tata Electronics** (Eal4YrI3QqI): KEEP the site from the air (S141), the flat land (S49), Tata staff (S56), the
+  minister holding a wafer at a PIB briefing (S55). Not used: PM speeches, the CGI fab and render shots.
+- **DholeraTimes drone** (_AN2VE8BiBs): KEEP 14–26 s, cranes over the site (S51); bottom banner cropped.
+- **Hindustan Times** (3YGTapvsVi4): KEEP 0–6 s, ISRO mission control at touchdown (S157), before the captions start.
+- **Micron Technology** (VN3tNWD5ldA): KEEP staff walking (S25–S26, in place of the foreign cleanroom) and engineers
+  at desks (S160). No fab floor in it.
+- **Digital India** (OwTKwXlqP4g): REJECT: 360p, a split screen, a stage event.
+
+**Correction (30 NOV):** the first YouTube cuts used times read off a contact sheet that drifted; checked again on
+frames taken at exact seconds. Fixed: Dholera aerial is 100–108 s (121–128 s is Tata's Jagiroad, Assam site, per its
+own caption: not used); the minister holds the wafer at 174–183 s; SCL spans re-picked clear of NDTV's lower-third
+graphics; MIN_wafer and MIC_desks cropped harder (ET and PIB marks, subtitles). Lesson for §11: confirm every span on
+frames grabbed at exact seconds (`ffmpeg -ss T`), never only on an `fps=` sheet.

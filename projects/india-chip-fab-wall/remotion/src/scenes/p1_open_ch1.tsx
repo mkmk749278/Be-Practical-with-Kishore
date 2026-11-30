@@ -69,8 +69,8 @@ const ch1: Part = {
 		draw(S(22), 'plants-run', (d, l) => (
 			<Plants sortAt={-200} rowAt={[-200, -200, -200]} runAt={at(w0(23, 'five'), S(22), l)} packAt={at(w0(24, 'packaging'), S(22), l)} />
 		)),
-		// S25–S26: is that nothing? No. (a working chip floor; a foreign plant, labelled)
-		clip(S(25), 'cleanroom', CR.px, 0, 'ILLUSTRATIVE FOOTAGE'),
+		// S25–S26: is that nothing? No. (Micron India's people)
+		clip(S(25), 'MIC_staff', CR.micron),
 		// S27: Sanand, Gujarat → data centres → mobile phones
 		shot(S(27), 'map-sanand', (d, l) => (
 			<MapPins cam={[MAPS.wide, MAPS.gujarat]} camA={0} camB={Math.max(30, at(w0(27, 'gujarat'), S(27), l))} reveal={0} pins={[{at: PL.sanand, from: at(w0(27, 'sanand'), S(27), l), label: 'SANAND', sub: 'GUJARAT · MICRON'}]} />

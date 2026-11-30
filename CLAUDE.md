@@ -13,9 +13,12 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** AIP submarines (10 NOV), Matsya 6000 (13 NOV), carrier catapult (17 NOV), Arjun tank (22 NOV,
   `A2mxbj2LoJI`, "Why India's ₹7,500 Cr Arjun Tanks Have No Engine"). The Arjun film was finished after the last
   recovered session (18 NOV), so its repo folder stops at the Blender stage; the channel itself is the record.
-- **Open film: `phwr-700`** ("Canada Walked Out of India's Nuclear Reactor"): cut approved, 4K master uploaded,
-  scheduled 27 NOV 7:00 PM IST (`0BgAi3dGfl0`). Next: the pinned comment at the slot, Test & Compare and the end screen
-  in Studio, Studio checks at 24 h, 7 d, 28 d. Read `projects/phwr-700/handoff.md` first. **After it:** the 7 PM grid film with the AI data-centre hook (owner, 23 NOV).
+- **Released:** phwr-700 ("Canada Walked Out of India's Nuclear Reactor", 27 NOV, `0BgAi3dGfl0`); its Studio
+  checks at 7 d and 28 d are still due (`projects/phwr-700/handoff.md`).
+- **Open film: `india-chip-fab-wall`** ("India's ₹91,000 Cr Chip Fab. Why Only 28 nm?"): narration and audio
+  approved, scenes built for the whole film, footage and two of three heroes in, sound r01 mixed. Next: prepare the H3
+  hero, render the thumbnail plate, stills pass, the 720p r01. Read `projects/india-chip-fab-wall/handoff.md` first.
+  **After it:** the 7 PM grid film with the AI data-centre hook (owner, 23 NOV; the bridge of this film sets it up).
 - **Rebuilt 2026-11-23** after GitHub disabled the old `Creator` repo: what is missing is in
   `docs/RECOVERY_2026-11-23.md`. To rebuild before they are needed: `scripts/yt_audience.py` and the Modal
   port for heavy renders (§14.1; `tools/modal/enhance.py` is its first piece). `vo_rejoin.py` was rebuilt on 25 NOV, `yt_upload.py` on 27 NOV.
