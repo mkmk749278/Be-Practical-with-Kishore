@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, Loop, staticFile, useCurrentFrame} from 'remotion';
 import type {Overlay, Shot} from '../Film';
-import {Clip, Count, Credit, Hero, Honesty, Insert, Label, Photo, Plate, useSpring} from '../parts/kit';
+import {Clip, Count, Credit, Hero, Honesty, Insert, Label, Photo, Plate, ez, tw, useSpring} from '../parts/kit';
 import {C, F} from '../theme';
 import {s0, w0} from '../timing';
 
@@ -136,8 +136,10 @@ export const SubscribePill: React.FC<{press: number}> = ({press}) => {
 	const f = useCurrentFrame();
 	const p = useSpring(0);
 	const pr = useSpring(press, 260, 16);
-	const tap = f >= press ? 1 - 0.06 * Math.sin(Math.min(1, (f - press) / 12) * Math.PI) : 1;
-	const breathe = f > press + 12 ? 0.5 + 0.5 * Math.sin(((f - press - 12) / 60) * Math.PI * 2) : 0;
+	const pressDown = tw(f, press, press + 6, 0, 1, ez.arrive);
+	const pressUp = tw(f, press + 6, press + 16, 0, 1, ez.arrive);
+	const tap = 1 - 0.06 * pressDown * (1 - pressUp);
+	const glow = tw(f, press + 10, press + 60, 0, 1, ez.arrive);
 	return (
 		<div
 			style={{
@@ -170,7 +172,7 @@ export const SubscribePill: React.FC<{press: number}> = ({press}) => {
 					color: pr > 0.5 ? C.ink : '#0d1117',
 					background: pr > 0.5 ? '#ff3b3b' : C.ink,
 					transform: `scale(${tap})`,
-					boxShadow: `0 0 ${20 + 30 * breathe}px rgba(255,59,59,${0.25 + 0.35 * breathe * pr})`,
+					boxShadow: `0 0 ${20 + 24 * glow}px rgba(255,59,59,${0.25 + 0.35 * glow * pr})`,
 				}}
 			>
 				SUBSCRIBE

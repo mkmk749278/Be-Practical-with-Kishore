@@ -6,6 +6,7 @@
 //   FRAMES: comma list of frames or ranges with a step, e.g. "0,120,300" or "0-16000:300"
 import {createRequire} from 'node:module';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 
 const [project, comp, out, spec, ...rest] = process.argv.slice(2);
@@ -31,17 +32,55 @@ fs.mkdirSync(out, {recursive: true});
 // lib/remotion sits outside the project: give it the project's node_modules (a gitignored link), since the webpack
 // override alone did not reach its imports when bundling from Node.
 const libModules = path.resolve(project, '../../../lib/remotion/node_modules');
-if (!fs.existsSync(libModules)) fs.symlinkSync(path.relative(path.dirname(libModules), path.resolve(project, 'node_modules')), libModules);
+if (!fs.existsSync(libModules)) {
+	const target = path.resolve(project, 'node_modules');
+	if (process.platform === 'win32') fs.symlinkSync(target, libModules, 'junction');
+	else fs.symlinkSync(path.relative(path.dirname(libModules), target), libModules);
+}
 // Same override as the film's remotion.config.ts: lib/remotion resolves its imports from the project's node_modules.
 const webpackOverride = (config) => ({
 	...config,
 	resolve: {...config.resolve, modules: [path.resolve(project, 'node_modules'), 'node_modules']},
 });
-const serveUrl = await bundle({entryPoint: path.resolve(project, 'src/index.ts'), publicDir: path.resolve(project, 'public'), webpackOverride});
-const composition = await selectComposition({serveUrl, id: comp, chromiumOptions: {gl: 'swangle'}});
-for (const frame of frames) {
-	const file = path.join(out, `${comp}_${String(frame).padStart(6, '0')}.jpg`);
-	if (fs.existsSync(file)) continue;
-	await renderStill({serveUrl, composition, frame, output: file, imageFormat: 'jpeg', jpegQuality: 88, scale, chromiumOptions: {gl: 'swangle'}});
-	console.log('still', frame);
+const linkTree = (src, dst) => {
+	fs.mkdirSync(dst, {recursive: true});
+	for (const ent of fs.readdirSync(src, {withFileTypes: true})) {
+		const s = path.join(src, ent.name), d = path.join(dst, ent.name);
+		if (ent.isDirectory()) linkTree(s, d);
+		else {
+			try { fs.linkSync(s, d); } catch { fs.copyFileSync(s, d); }
+		}
+	}
+};
+
+let publicDir = path.resolve(project, 'public');
+let tmpPublic = null;
+const assetsPub = path.join(publicDir, 'assets');
+if (process.platform === 'win32' && fs.existsSync(assetsPub)) {
+	const hasStub = fs.readdirSync(assetsPub).some((n) => fs.statSync(path.join(assetsPub, n)).isFile());
+	if (hasStub) {
+		tmpPublic = fs.mkdtempSync(path.join(os.tmpdir(), 'remotion-pub-'));
+		for (const ent of fs.readdirSync(publicDir, {withFileTypes: true})) {
+			if (ent.name !== 'assets' && ent.isDirectory()) linkTree(path.join(publicDir, ent.name), path.join(tmpPublic, ent.name));
+		}
+		for (const n of fs.readdirSync(assetsPub)) {
+			const p = path.join(assetsPub, n);
+			const target = fs.statSync(p).isFile() ? path.resolve(assetsPub, fs.readFileSync(p, 'utf8').trim()) : p;
+			if (fs.existsSync(target)) linkTree(target, path.join(tmpPublic, 'assets', n));
+		}
+		publicDir = tmpPublic;
+	}
+}
+
+try {
+	const serveUrl = await bundle({entryPoint: path.resolve(project, 'src/index.ts'), publicDir, webpackOverride});
+	const composition = await selectComposition({serveUrl, id: comp, chromiumOptions: {gl: 'swangle'}});
+	for (const frame of frames) {
+		const file = path.join(out, `${comp}_${String(frame).padStart(6, '0')}.jpg`);
+		if (fs.existsSync(file)) continue;
+		await renderStill({serveUrl, composition, frame, output: file, imageFormat: 'jpeg', jpegQuality: 88, scale, chromiumOptions: {gl: 'swangle'}});
+		console.log('still', frame);
+	}
+} finally {
+	if (tmpPublic) fs.rmSync(tmpPublic, {recursive: true, force: true});
 }
