@@ -1,0 +1,10 @@
+{
+ "source": "semi_vo_master.wav (sha 3291b3bc\u2026, 625.037 s)",
+ "removed_from": 357.54,
+ "removed_to": 368.6,
+ "crossfade_ms": 20,
+ "removed_seconds": 11.08,
+ "why": "mid-roll subscribe ask removed (owner, 30 NOV 2026)",
+ "pause_after_stroke_s": 0.6,
+ "new_duration": 613.957
+}

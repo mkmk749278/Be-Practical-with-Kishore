@@ -11,9 +11,20 @@
   block 2), in Drive `vo/raw/` and `vo/`. Gemini listened to both: every word right, no re-records (owner, 29 NOV).
 - **Resemble Enhance started** (owner, 29 NOV): `modal-enhance` workflow, slug `india-chip-fab-wall`, nfe 64,
   lambd 0.1 → Drive `vo/enhanced/semi_b01.wav`, `semi_b02.wav`. Check the run in Actions first thing.
-- **A first join on the RAW takes exists** (superseded once the enhanced takes are in): `assets/vo/semi_vo_master.wav`
+- **A first join on the RAW takes exists**, mid-roll ask trimmed 30 NOV (superseded once the enhanced takes are in): `assets/vo/semi_vo_master.wav`
   (Drive `vo/semi_vo_master.*`), `vo/timing.json`, `vo/words.json`, `vo/captions.en.srt`, `vo/lock.json`,
   `vo/pauses.json`. Redo it on the enhanced takes (below); the method is fixed.
+
+## Mid-roll ask cut (30 NOV 2026, owner)
+Studio retention on phwr-700 showed a 6–8% cliff at the mid-roll TV-remote ask, with no recovery, so the ask is gone
+(PLAYBOOK §15.6): the three sentences "If you want the next machine… Just press Subscribe with your remote." are out
+of `vo.txt`, `vo_block2.txt`, `narration.md` and `plan.md`. **No re-record:** 11.08 s was trimmed from the master
+(357.54 → 368.60 s of the old file, 20 ms equal-power crossfade in room tone, no click: largest step at the join
+−61 dBFS), leaving a 0.6 s turn from "…pays for every stroke." to "Fine, you say." (`vo/midroll_cut.json`). Loudness
+unchanged, −14.0 LUFS / −1.6 dBTP. Re-locked: 613.96 s, 193 sentences, lock `a95ab6e6bc66`; every cue matches the old
+lock (shifted −11.06 s after the cut) within 21 ms. The untrimmed master is in Drive `vo/superseded/`.
+No subscribe slate or TV remote in Remotion (none was built); at most a silent 3.5 s pill over live footage at the
+ch.3→4 turn (plan §7).
 
 ## Asset requests out (29 NOV, about 1:15 PM IST; owner's order: Gemini, then Termux, then Antigravity)
 Prompts were given to the owner in chat; results land in Drive. **When the owner says "assets are in Drive", do this:**
@@ -43,10 +54,12 @@ Prompts were given to the owner in chat; results land in Drive. **When the owner
 ## Next steps, in order
 1. **Audio on the enhanced takes** (the recipe that worked on the raw takes; ~10 minutes):
    - Compare raw vs enhanced (artefacts, sibilance, loudness, pause floor), then `vo_take_check.py`.
-   - `scripts/vo_rejoin.py <b01_enh> <b02_enh> --gaps 3.5 --out assets/vo/semi_join.wav`
+   - **First trim the mid-roll ask off the head of `semi_b02_enh.wav`** (it starts with "If you want the next machine…";
+     cut to about 30 ms before "Fine, you say."), then
+     `scripts/vo_rejoin.py <b01_enh> <b02_trimmed> --gaps 0.6 --out assets/vo/semi_join.wav` (0.6 s turn, owner 30 NOV)
    - Planned pauses with room tone (not digital zero), each lengthened to its target: after "…the sky over Mohali
      turned red." → 3.0 s; after "…fifty thousand times every second." → 3.0 s; the take join after "It just pays
-     for every stroke." → 3.5 s; after "…when the voltage drops, right?" → 2.5 s (the inline numpy step in this
+     for every stroke." → 0.6 s (no planned pause any more); after "…when the voltage drops, right?" → 2.5 s (the inline numpy step in this
      session; `vo/pauses.json` has the raw-take cut points).
    - Master: `aresample=192000,volume=+10.85dB,alimiter=limit=0.83:attack=0.5:release=40:level=false,aresample=48000`
      gave −14.0 LUFS / −1.6 dBTP on the raw join (loudnorm alone stopped at −14.9 to −15.1: the peaks). Re-tune the
@@ -55,8 +68,8 @@ Prompts were given to the owner in chat; results land in Drive. **When the owner
      (the aligner drifted one sentence across the long pauses; `--anchor` is new in `vo_lock.py`), re-measured on
      the new file with `silencedetect=n=-38dB:d=1.2`: `"Fifteen fire engines.@…" "The mirrors come from@…"
      "Its tallest bump@…" "Which machines?@…" "So I will not guess.@…" "A thick brush can write@…"
-     "If you want the next machine@…" "A chip tool feels@…"`. On the raw join: 128.4, 331.56, 340.0, 348.35, 351.11,
-     352.76, 360.38, 584.69. Target: `timing.md` flags only the one-word lines ("Five.", "No.").
+     "Fine, you say.@…" "A chip tool feels@…"`. On the trimmed raw join (30 NOV): 128.4, 331.56, 340.0, 348.35,
+     351.11, 352.76, 357.57, 573.61. Target: `timing.md` flags only the one-word lines ("Five.", "No.").
    - `words.json` from `timing.json`; upload the master to Drive `vo/` and `vo-render/`; send the owner one MP3.
 2. **Footage (the owner's Termux line, sent in chat 29 NOV):** Pexels refuses the container (403) and we have no
    Pexels key. B01–B13 from Gemini's `footage/broll_manifest.md` (Drive) land in Drive `footage/pexels/`; check

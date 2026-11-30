@@ -1,8 +1,8 @@
 {
  "audio": "semi_vo_master.wav",
- "sha256": "3291b3bcdea487fd5378d058d66ff7a1764ec5878d960bef031f94c3748b75f9",
- "duration": 625.037,
- "approved": "owner (takes) + Gemini audio check, 2026-11-29",
+ "sha256": "a95ab6e6bc667bc7de5eda09fb6a3a1939ae5b5abebf8d04b539190a58188f8e",
+ "duration": 613.957,
+ "approved": "owner (takes) + Gemini audio check, 2026-11-29; mid-roll ask cut, owner 2026-11-30",
  "wav": "vo_full.wav",
- "wav_duration": 625.037
+ "wav_duration": 613.957
 }

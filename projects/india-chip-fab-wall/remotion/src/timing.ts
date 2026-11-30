@@ -1,4 +1,4 @@
-// Frames from the locked audio (vo/timing.json, lock ecbfc8f52df9). Scenes never type a frame by hand (§10.2).
+// Frames from the locked audio (vo/timing.json, lock a95ab6e6bc66; mid-roll ask cut 30 NOV). Scenes never type a frame by hand (§10.2).
 import T from '../../vo/timing.json';
 
 type Word = {s: number; w: string; startFrame: number; endFrame: number};
