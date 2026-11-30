@@ -69,7 +69,7 @@ export const Plants: React.FC<{countA?: number; countB?: number; chipAt?: number
 	// grid home: 6 × 2 in the middle of the bench; sorted home: row 1 (one), row 2 (two), row 3 (nine)
 	const grid = (i: number): [number, number] => [420 + (i % 6) * 190, 330 + Math.floor(i / 6) * 210];
 	const sorted = (i: number): [number, number] => (i === 0 ? [900, 380] : [900 + (i - 1) * 190, 570]);
-	const nineRow = (i: number): [number, number] => [900 + (i - 3) * 122, 760];
+	const nineRow = (i: number): [number, number] => [860 + (i - 3) * 112, 760];
 	const chip = on(f, chipAt, 30);
 	const rowLabels: [string, string, number, number][] = [
 		['1 · PRINTS SILICON', '1', 380, rowAt[0]],
@@ -86,7 +86,7 @@ export const Plants: React.FC<{countA?: number; countB?: number; chipAt?: number
 				const y = gy + (sy - gy) * sort;
 				const lit = countA < 0 ? 1 : tw(f, countA + ((countB - countA) * i) / 12, countA + ((countB - countA) * i) / 12 + 10, 0, 1, ez.arrive);
 				const dim = f >= runAt && !running(i) ? tw(f, runAt, runAt + 20, 0, 0.72) : 0;
-				const w = i >= 3 ? 150 * (1 - sort) + 108 * sort : 150;
+				const w = i >= 3 ? 150 * (1 - sort) + 100 * sort : 150;
 				const glow = (1 - dim) * lit;
 				const isFab = i === 0;
 				return (
@@ -386,12 +386,12 @@ export const Steps: React.FC<{climbA?: number; climbB?: number; gapAt?: number; 
 				<path d={stair(240, 860 - 520 * away, 6, 70)} stroke={C.ink} strokeWidth={10} fill="none" pathLength={1} strokeDasharray={`${climb} 1`} transform={`translate(0 ${-700 * away})`} />
 				<path d={stair(240, 930, 5, 70)} stroke={C.accent} strokeWidth={14} fill="none" pathLength={1} strokeDasharray={`${climb} 1`} />
 				{f >= gapAt ? <rect x={1070} y={440} width={120} height={70} fill={lt > 0 ? C.violet : C.accent} fillOpacity={0.35 + 0.4 * lt} style={{filter: lt > 0 ? `drop-shadow(0 0 ${30 * lt}px ${C.violet})` : undefined}} opacity={on(f, gapAt)} /> : null}
-				{f >= tsmcAt ? <path d="M1560 880 h120 v-40 h120" stroke={C.dim} strokeWidth={8} fill="none" opacity={on(f, tsmcAt)} /> : null}
+				{f >= tsmcAt ? <path d="M1560 780 h120 v-40 h120" stroke={C.dim} strokeWidth={8} fill="none" opacity={on(f, tsmcAt)} /> : null}
 			</svg>
 			{f >= climbA + 20 && away < 0.5 ? <Tab text="THE WORLD'S BEST FABS" x={1240} y={370 - 700 * away} at={climbA + 20} size={44} /> : null}
 			{f >= climbA + 30 ? <Tab text="SCL MOHALI · 1980s" x={1240} y={590} at={climbA + 30} size={48} color={C.accent} /> : null}
 			{f >= gapAt ? <Tab text={lt > 0 ? 'NOW: A DIFFERENT LIGHT' : 'ONE STEP BEHIND'} x={1240} y={470} at={gapAt} size={48} color={lt > 0 ? C.violet : C.ink} /> : null}
-			{f >= tsmcAt ? <Tab text="TSMC · 1987" x={1560} y={900} at={tsmcAt} size={40} /> : null}
+			{f >= tsmcAt ? <Tab text="TSMC · 1987" x={1560} y={800} at={tsmcAt} size={40} /> : null}
 		</AbsoluteFill>
 	);
 };
