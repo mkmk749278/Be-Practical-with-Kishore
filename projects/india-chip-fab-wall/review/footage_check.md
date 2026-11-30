@@ -67,3 +67,9 @@ Checked on our own timestamped sheets (every 2–10 s). Logos and burned-in capt
 - **Micron Technology** (VN3tNWD5ldA): KEEP staff walking (S25–S26, in place of the foreign cleanroom) and engineers
   at desks (S160). No fab floor in it.
 - **Digital India** (OwTKwXlqP4g): REJECT: 360p, a split screen, a stage event.
+
+**Correction (30 NOV):** the first YouTube cuts used times read off a contact sheet that drifted; checked again on
+frames taken at exact seconds. Fixed: Dholera aerial is 100–108 s (121–128 s is Tata's Jagiroad, Assam site, per its
+own caption: not used); the minister holds the wafer at 174–183 s; SCL spans re-picked clear of NDTV's lower-third
+graphics; MIN_wafer and MIC_desks cropped harder (ET and PIB marks, subtitles). Lesson for §11: confirm every span on
+frames grabbed at exact seconds (`ffmpeg -ss T`), never only on an `fps=` sheet.

@@ -30,7 +30,8 @@ export const p3: Part = {
 		), 'ILLUSTRATION'),
 		photo(pre(w0(65, 'lens')), 'asml_lens.jpg', CR.tnw, 'cover'),
 		// S66: it falls on a wafer, coated with a chemical (a real wafer in SCL Mohali's amber bay)
-		clip(S(66), 'SCL_wafer', CR.ndtv),
+		hero(S(66), 'H3_duv', 0.4, 'ILLUSTRATION · UV DRAWN VIOLET'),
+		clip(pre(w0(66, 'wafer')), 'SCL_wafer', CR.ndtv),
 		// S67–S69: light is like a paint brush: a line as wide as the brush, no thinner
 		draw(S(67), 'brush-line', (d, l) => <Brush mode="line" strokes={[at(w0(68, 'draw'), S(67), l)]} liftAt={at(S(69), S(67), l)} />, 'ILLUSTRATION'),
 		// S70–S73: ultraviolet, 193 nm, through a film of water, about 38 nm in one pass
