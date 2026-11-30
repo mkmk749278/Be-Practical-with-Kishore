@@ -34,8 +34,12 @@ export const p3: Part = {
 		clip(pre(w0(66, 'wafer')), 'SCL_wafer', CR.ndtv),
 		// S67–S69: light is like a paint brush: a line as wide as the brush, no thinner
 		draw(S(67), 'brush-line', (d, l) => <Brush mode="line" strokes={[at(w0(68, 'draw'), S(67), l)]} liftAt={at(S(69), S(67), l)} />, 'ILLUSTRATION'),
-		// S70–S73: ultraviolet, 193 nm, through a film of water, about 38 nm in one pass
-		hero(S(70), 'H3_duv', 1.0, ILL),
+		// S70–S73: ultraviolet (the lens and its beam), 193 nm (the thick beam), through a film of water (the lens again,
+		// close), about 38 nm in one pass (the beam drawing one line). The hero is 3.5 s: never held past its frames.
+		hero(S(70), 'H3_duv', 0, ILL),
+		draw(pre(w0(71, 'one hundred')), 'beam-193', (d, l) => <Beams thickAt={at(w0(71, 'one hundred'), pre(w0(71, 'one hundred')), l)} />, ILL),
+		hero(S(72), 'H3_duv', 1.6, ILL),
+		draw(S(73), 'beam-38', (d, l) => <Beams thickAt={at(S(73), S(73), l) - 40} lineAt={at(w0(73, 'thirty eight'), S(73), l)} />, ILL),
 		// S74–S76: 28 nm is a name, not a ruler
 		draw(S(74), 'nameplate', (d, l) => <NamePlate compareAt={at(S(74), S(74), l)} flipAt={at(w0(76, 'name'), S(74), l)} rulerAt={at(w0(76, 'ruler'), S(74), l)} />),
 		// S77: Intel's own words (C47)
@@ -72,7 +76,7 @@ export const p3: Part = {
 		// S106: nearly forty times hotter than the sun's surface
 		draw(S(106), 'sun', (d, l) => <Sun at={at(w0(106, 'forty'), S(106), l)} />, 'ILLUSTRATION'),
 		// S107: up to fifty thousand times every second (the next drop comes in)
-		heroOn(S(107), 'H2_euv', MAIN, S(107), 0.5, 'ILLUSTRATION · SIMPLIFIED'),
+		heroOn(S(107), 'H2_euv', MAIN, S(107), 0.3, 'ILLUSTRATION · SIMPLIFIED'),
 		// S108–S110: Zeiss mirrors; one blown up to Germany, about Rajasthan; its tallest bump a tenth of a millimetre
 		draw(S(108), 'mirror-raj', (d, l) => <MirrorMap growAt={at(w0(109, 'blow'), S(108), l)} mapAt={at(w0(109, 'rajasthan'), S(108), l)} bumpAt={at(w0(110, 'tallest'), S(108), l)} />, 'ILLUSTRATION · OUR SCALE'),
 		// S111–S114: the ASML–Tata agreement (PIB, verbatim, C11); which machines has not been made public

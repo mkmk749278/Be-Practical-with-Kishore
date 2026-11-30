@@ -1,0 +1,263 @@
+{
+ "_why": "Every visual event has a sound (PLAYBOOK \u00a712); the motif from sound/make_cues.py, the rest from the Gemini by-ear list, verified by us.",
+ "cues": [
+  {
+   "at": 18.6,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 18.683,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 18.767,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 18.85,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 18.933,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 19.017,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 19.1,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 19.183,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 19.267,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 19.35,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 19.433,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 19.517,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -30,
+   "lowpass": 1100,
+   "motif": "plant lights"
+  },
+  {
+   "at": 37.727,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 38.823,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 39.92,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 41.016,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 192.935,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 193.778,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 194.621,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 204.4,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 216.364,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 217.881,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 219.398,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 220.915,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 225.3,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 226.967,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 259.157,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "2 strokes"
+  },
+  {
+   "at": 259.267,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "2 strokes"
+  },
+  {
+   "at": 260.357,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "3 strokes"
+  },
+  {
+   "at": 260.467,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "3 strokes"
+  },
+  {
+   "at": 260.577,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "3 strokes"
+  },
+  {
+   "at": 260.94,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "4 strokes"
+  },
+  {
+   "at": 261.05,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "4 strokes"
+  },
+  {
+   "at": 261.16,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "4 strokes"
+  },
+  {
+   "at": 261.27,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "4 strokes"
+  },
+  {
+   "at": 447.039,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 448.483,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 449.927,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 451.372,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 574.67,
+   "file": "assets/sfx/tick.wav",
+   "gain_db": -24,
+   "motif": "stage step"
+  },
+  {
+   "at": 575.9,
+   "file": "assets/sfx/tick_falter.wav",
+   "gain_db": -24,
+   "motif": "the tick falters"
+  }
+ ]
+}

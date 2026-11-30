@@ -141,7 +141,7 @@ export const Brush: React.FC<{mode: 'line' | 'letter'; strokes: number[]; liftAt
 // ------------------------------------------------------------------ the two lights (S89–S91)
 /** The thick 193 nm beam (violet, our depiction), then a thin 13.5 nm beam beside it, then fourteen thin beams filling
  *  the thick one. */
-export const Beams: React.FC<{thickAt?: number; thinAt?: number; fillAt?: number}> = ({thickAt = 0, thinAt = 1e9, fillAt = 1e9}) => {
+export const Beams: React.FC<{thickAt?: number; thinAt?: number; fillAt?: number; lineAt?: number}> = ({thickAt = 0, thinAt = 1e9, fillAt = 1e9, lineAt = 1e9}) => {
 	const f = useCurrentFrame();
 	const thick = tw(f, thickAt, thickAt + 30, 0, 1, ez.sweep);
 	const thin = tw(f, thinAt, thinAt + 30, 0, 1, ez.sweep);
@@ -154,6 +154,8 @@ export const Beams: React.FC<{thickAt?: number; thinAt?: number; fillAt?: number
 				{/* the wafer at the bottom */}
 				<rect x={200} y={900} width={1520} height={30} fill="#2b2f37" stroke="#6b6458" strokeWidth={3} />
 				<rect x={560 - W / 2} y={220} width={W} height={680 * thick} fill={C.violet} fillOpacity={0.55} style={{filter: glow(C.violet, 40)}} />
+				{/* one pass draws one line on the wafer, as wide as the light allows (about 38 nm) */}
+				<rect x={560 - W / 2} y={902} width={W * tw(f, lineAt, lineAt + 50, 0, 1, ez.sweep)} height={22} fill={C.accent} />
 				<rect x={1360 - w / 2} y={220} width={w} height={680 * thin} fill={C.violet} fillOpacity={0.85} style={{filter: glow(C.violet, 24)}} />
 				{Array.from({length: 14}, (_, i) => (
 					<rect key={i} x={560 - W / 2 + i * w + 3} y={220} width={w - 6} height={680 * tw(f, fillAt + i * 3, fillAt + i * 3 + 24, 0, 1, ez.sweep)} fill={C.ink} fillOpacity={0.6 * fill} />

@@ -32,7 +32,7 @@ export const p5: Part = {
 		// S178–S179: one last thing: your tube light blinks when the voltage drops
 		clip(S(178), 'tube_light', CR.px),
 		// S180–S181: a chip tool feels the same drop (the stage stepping; the tick falters)
-		hero(S(180), 'H3_duv', 2.4, 'ILLUSTRATION · UV DRAWN VIOLET'),
+		hero(S(180), 'H3_duv', 0, 'ILLUSTRATION · UV DRAWN VIOLET'),
 		// S182–S183: half voltage for a fifth of a second; beyond that, not protected (SEMI F47, C34)
 		draw(S(182), 'sag', (d, l) => <Sag dropAt={at(w0(182, 'half'), S(182), l)} beyondAt={at(w0(183, 'beyond'), S(182), l)} />, 'SOURCE: SEMI F47 · TABLE 1'),
 		// S184–S185: India's grid at seven in the evening; the sun goes down; the data centres keep drawing

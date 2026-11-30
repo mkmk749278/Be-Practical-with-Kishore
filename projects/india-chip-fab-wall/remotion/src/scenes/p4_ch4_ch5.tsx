@@ -58,7 +58,7 @@ const ch4: Part = {
 const ch5: Part = {
 	shots: [
 		// S142–S143: so is the old light useless? (the thick beam, the tick steady)
-		hero(S(142), 'H3_duv', 2.0, 'ILLUSTRATION · UV DRAWN VIOLET'),
+		hero(S(142), 'H3_duv', 0, 'ILLUSTRATION · UV DRAWN VIOLET'),
 		// S144–S146: the US Commerce survey, verbatim (C32), each sector underlined as it is said
 		draw(S(144), 'page-bis', (d, l) => (
 			<Page
