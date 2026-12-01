@@ -24,9 +24,10 @@ reviews). Every step has a creative question; never stop at the obvious answer. 
    upload to Drive and send. **[owner approves the audio]** Then `align_script.py` → `vo/timing.json`.
 7. **Footage** (`/source-media`): Termux line for YouTube, Cowork request for anything blocked (PLAYBOOK §11.3), all
    into the film's Drive folder; contact sheets; `media_manifest.csv`.
-8. **Word-by-word sync** (PLAYBOOK §9.5): `word_map.md` (sentence → base shot → word cutaways), scene docs, Remotion
+8. **Word-by-word sync** (PLAYBOOK §9.5): `word_map.md` (sentence → base shot → word cutaways; **every real thing the
+   voice names has a real source in its row, never a drawing**: the generic test, §9.2), scene docs, Remotion
    compositions, Blender shots; stills at every cut and word; shot-word and sentence audits.
-9. **Render** (`/parallel-render`): GitHub Actions, at most 6 runners at once.
+9. **Render** (`/parallel-render`): GitHub Actions, at most 19 runners at once (owner, 1 DEC); Blender heroes on Modal L4s.
 10. **Music and sound** (PLAYBOOK §12), mix to −14 LUFS.
 11. **720p cut:** `/review-cut` until a round finds nothing; upload to Drive.
 12. **Independent viewer review** (PLAYBOOK §13.3) → fixes → `review_ack_rN.md`. **[owner approves the cut]**

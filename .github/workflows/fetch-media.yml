@@ -43,11 +43,11 @@ jobs:
     runs-on: ${{ inputs.runner }}
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5.0.1
+      - uses: actions/setup-node@v5.0.0
         with:
           node-version: 22
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6.0.0
         with:
           python-version: "3.12"
       - name: Install yt-dlp, Pillow (pinned) and FFmpeg
@@ -72,7 +72,7 @@ jobs:
           rm -f "$RUNNER_TEMP/cookies.txt"
           cat media/fetch.log.md >> "$GITHUB_STEP_SUMMARY"
           exit $status
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6.0.0
         if: always()
         with:
           name: media-${{ inputs.slug }}

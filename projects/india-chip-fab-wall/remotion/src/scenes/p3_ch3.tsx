@@ -57,7 +57,7 @@ export const p3: Part = {
 			<Brush mode="letter" strokes={[at(w0(80, 'again'), S(79), l), at(w0(81, 'two'), S(79), l), at(w0(82, 'three'), S(79), l), at(w0(83, 'four'), S(79), l)]} />
 		), 'ILLUSTRATION'),
 		// S85–S87: every stroke: more time, more money, one more chance to spoil the wafer
-		draw(S(85), 'dies-spoil', (d, l) => <Dies red={[21]} redAt={at(w0(87, 'spoil'), S(85), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.12, 0, 0]),
+		hero(S(85), 'H1_wafer', 2.0), // r05: our photoreal wafer, not a drawn die grid
 		// S88: or you change the brush (real DOE EUV tool photo, keeping Brush capped at 2)
 		photo(S(88), 'doe_euv_tool.jpg', CR.llnl, 'cover'),
 		// S89–S91: extreme ultraviolet, 13.5 nm, about fourteen times finer

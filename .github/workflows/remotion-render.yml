@@ -22,7 +22,7 @@ on:
         description: "2/3 = 720p review cut (always first), 1 = 1080p, 2 = 4K master (only after the owner approves)"
         default: "2/3"
       runners:
-        description: "parallel runners (max 15: owner, 26 NOV 2026)"
+        description: "parallel runners (max 19: owner, 1 DEC 2026)"
         default: "15"
       crf:
         description: "x264 CRF"
@@ -45,7 +45,7 @@ jobs:
     outputs:
       blocks: ${{ steps.p.outputs.blocks }}
     steps:
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v5.0.1
       - name: Secret present
         env:
           T: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
@@ -57,7 +57,7 @@ jobs:
           t = json.load(open("projects/${{ inputs.film }}/vo/timing.json"))
           total, per = t["durationInFrames"], 30 * t["fps"]
           starts = list(range(0, total, per))
-          n = max(1, min(15, int("${{ inputs.runners }}")))  # owner, 26 NOV 2026: never more than 15 runners
+          n = max(1, min(19, int("${{ inputs.runners }}")))  # owner, 1 DEC 2026: never more than 19 runners
           size = -(-len(starts) // n)
           blocks = [f"{s[0]}-{s[-1]}" for s in (starts[i:i + size] for i in range(0, len(starts), size))]
           print("blocks=" + json.dumps(blocks))
@@ -74,8 +74,8 @@ jobs:
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
     steps:
-      - uses: actions/checkout@v4.2.2
-      - uses: actions/setup-node@v4.1.0
+      - uses: actions/checkout@v5.0.1
+      - uses: actions/setup-node@v5.0.0
         with:
           node-version: "22.11.0"
       - name: Install
@@ -94,7 +94,7 @@ jobs:
           node scripts/render_shards.mjs projects/${{ inputs.film }}/remotion ${{ inputs.comp }} out --seconds 30 \
             --scale ${{ inputs.scale }} --crf ${{ inputs.crf }} --concurrency 4 --frames ${{ matrix.block }} --render-only \
             2>&1 | grep --line-buffered -vE "differing memory|CGroup|MemAvailable|--memory flag|lower amount of memory"
-      - uses: actions/upload-artifact@v4.6.2
+      - uses: actions/upload-artifact@v6.0.0
         with:
           name: shards_${{ matrix.block }}
           path: out/shard_*.mp4
@@ -114,14 +114,14 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && ffmpeg -version | head -1
-      - uses: actions/checkout@v4.2.2
-      - uses: actions/setup-node@v4.1.0
+      - uses: actions/checkout@v5.0.1
+      - uses: actions/setup-node@v5.0.0
         with:
           node-version: "22.11.0"
       - name: Install
         working-directory: projects/${{ inputs.film }}/remotion
         run: npm ci --no-audit --no-fund && npx remotion browser ensure
-      - uses: actions/download-artifact@v4.1.8
+      - uses: actions/download-artifact@v7.0.0
         with:
           pattern: shards_*
           path: out
@@ -140,5 +140,12 @@ jobs:
             --audio mix/mix.wav --out "${{ inputs.name }}" 2>&1 | grep -vE "differing memory|CGroup|MemAvailable|--memory flag|lower amount of memory"
           rm -rf out
           ffprobe -v error -show_entries format=duration,bit_rate:stream=codec_name,width,height,r_frame_rate -of compact "${{ inputs.name }}"
+      # 1 DEC: a 4K upload hung 20+ min (a 257 MB one takes 5 s): each try is capped, then retried, never left hanging
       - name: Film to Drive
-        run: scripts/upload_gdrive.sh --sub ${{ inputs.drive }}/renders "${{ inputs.name }}"
+        timeout-minutes: 30
+        run: |
+          for i in 1 2 3; do
+            timeout 600 scripts/upload_gdrive.sh --sub ${{ inputs.drive }}/renders "${{ inputs.name }}" && exit 0
+            echo "upload try $i failed or hung; retrying"; sleep 10
+          done
+          exit 1

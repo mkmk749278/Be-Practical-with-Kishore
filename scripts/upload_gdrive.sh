@@ -50,8 +50,13 @@ export RCLONE_CONFIG_GD_ROOT_FOLDER_ID="$FOLDER_ID" RCLONE_CONFIG=/dev/null
 DEST="gd:${SUB}"
 for f in "$@"; do
   name=$(basename "$f")
-  "$RCLONE" copyto --drive-chunk-size 64M --retries 4 --low-level-retries 10 --stats-one-line --stats 30s \
-    "$f" "$DEST/$name" >&2
+  # progress every 10 s in the log (1 DEC: the stats were at INFO level, hidden, so a hung 4K upload looked like a slow
+  # one); a dead connection times out in 2 min instead of hanging
+  echo "uploading $name ($(du -h "$f" | cut -f1)) to $SUB at $(date -u +%H:%M:%S) UTC" >&2
+  t0=$(date +%s)
+  "$RCLONE" copyto --drive-chunk-size 64M --retries 4 --low-level-retries 10 --stats-one-line --stats 10s \
+    --stats-log-level NOTICE --timeout 2m --contimeout 30s "$f" "$DEST/$name" >&2
+  echo "uploaded $name in $(( $(date +%s) - t0 )) s" >&2
   # a private link: opens for the owner (signed in to Drive on the phone); no public sharing is added
   id=$("$RCLONE" lsjson --stat --no-mimetype "$DEST/$name" | python3 -c 'import json,sys; print(json.load(sys.stdin)["ID"])')
   echo "$name  https://drive.google.com/file/d/$id/view"

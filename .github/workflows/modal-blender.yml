@@ -49,8 +49,8 @@ jobs:
             [ -n "${!s}" ] || { echo "::error::repo secret $s is missing"; miss=1; }
           done
           [ -z "${miss:-}" ]
-      - uses: actions/checkout@v4.2.2
-      - uses: actions/setup-python@v5.3.0
+      - uses: actions/checkout@v5.0.1
+      - uses: actions/setup-python@v6.0.0
         with:
           python-version: "3.13"
       - run: pip install modal==1.6.4

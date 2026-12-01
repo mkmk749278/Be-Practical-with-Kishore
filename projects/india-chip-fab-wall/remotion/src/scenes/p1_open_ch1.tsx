@@ -4,7 +4,7 @@ import {Block, Dies, Hair, MAPS, MapPins, Notes, Phone, Plants, PL} from '../par
 import {ChapterCard, Photo} from '../parts/kit';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {ask, clip, cnt, CR, draw, hero, lab, photo, pre, shot, tag} from './common';
+import {ask, clip, cnt, CR, draw, hero, lab, photo, pre, print, shot, tag} from './common';
 
 // Cold open "The wall" (S0–S15) and chapter 1 "The floor plan" (S16–S32), word_map.md. Every frame comes from the
 // locked audio. Heroes (Drive renders/, prepared at 60 fps into assets/media/clips/): H1_wafer, H3_duv.
@@ -54,19 +54,19 @@ const ch1: Part = {
 	shots: [
 		// S16: the chapter; the ₹1,64,000 Cr block from the open is lowered in
 		draw(S(16), 'block-ch1', (d, l) => <Block text="₹1,64,000+ CR" at={at(S(16), S(16), l)} sub="WHERE DID IT GO?" />, undefined, [1.04, 0, 0], [1.0, 0, 0]),
-		// S17: the set piece starts: the phone, its back lifting away
-		draw(pre(w0(17, 'open')), 'phone-17', (d, l) => <Phone open={at(w0(17, 'open'), pre(w0(17, 'open')), l)} memTag="" />, 'ILLUSTRATION'),
-		// S18–S20: the twelve sort into rows of 1 / 2 / 9
-		draw(S(18), 'plants-sort', (d, l) => (
-			<Plants sortAt={at(S(18), S(18), l)} rowAt={[at(w0(18, 'one prints'), S(18), l), at(w0(19, 'two'), S(18), l), at(w0(20, 'nine'), S(18), l)]} />
-		)),
-		// S21: wafers made elsewhere, cut, tested, sealed into black chips on a circuit board
-		draw(S(21), 'dies-cut', (d, l) => <Dies cutAt={at(w0(21, 'cut'), S(21), l)} probeAt={at(w0(21, 'test'), S(21), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.1, 0, 0]),
+		// r05 (owner, 1 DEC: "that phone looks generic"): the drawn phone and the house-icon plants become real things
+		// S17: let's open your phone: a real phone with its back off, laid on the bench as a print
+		print(pre(w0(17, 'open')), 'print-open', 'px_2510527.jpg', {x: 1310, width: 960}), // clear of the chapter card
+		// S18–S20: of the twelve, one prints silicon (Dholera's site), two special chips (a cleanroom), nine packaging (a
+		// packaged chip's pins); the count lands on its word
+		clip(S(18), 'DHO_site', CR.tata),
+		clip(pre(S(19)), 'cleanroom', CR.px, 7, 'ILLUSTRATIVE FOOTAGE'),
+		clip(pre(S(20)), 'chip_pins', CR.pxb, 0, 'ILLUSTRATIVE FOOTAGE'),
+		// S21: wafers made elsewhere, cut, tested (our photoreal wafer), sealed into black chips on a circuit board
+		hero(S(21), 'H1_wafer', 1.2),
 		clip(pre(w0(21, 'seal')), 'pcb_macro', CR.px),
-		// S22–S24: how many run today: five, all packaging
-		draw(S(22), 'plants-run', (d, l) => (
-			<Plants sortAt={-200} rowAt={[-200, -200, -200]} runAt={at(w0(23, 'five'), S(22), l)} packAt={at(w0(24, 'packaging'), S(22), l)} />
-		)),
+		// S22–S24: how many run today: five, all packaging (real packaged chips on a board)
+		clip(S(22), 'cpu_board', CR.pxb, 0, 'ILLUSTRATIVE FOOTAGE'),
 		// S25–S26: is that nothing? No. (Micron India's own people at Sanand: the plant this chapter is about)
 		clip(S(25), 'MIC_staff', CR.micron),
 		// S27: Sanand, Gujarat → data centres → mobile phones
@@ -74,13 +74,11 @@ const ch1: Part = {
 			<MapPins cam={[MAPS.wide, MAPS.gujarat]} camA={0} camB={Math.max(30, at(w0(27, 'gujarat'), S(27), l))} reveal={0} pins={[{at: PL.sanand, from: at(w0(27, 'sanand'), S(27), l), label: 'SANAND', sub: 'GUJARAT · MICRON'}]} />
 		), {tag: 'MAP: INDIA’S OFFICIAL BOUNDARY'}),
 		clip(pre(w0(27, 'data centres')), 'dc_racks', CR.px),
-		draw(pre(w0(27, 'mobile')), 'phone-mem', (d, l) => <Phone open={-200} memAt={at(w0(27, 'mobile'), pre(w0(27, 'mobile')), l)} memTag="" />, 'ILLUSTRATION'),
-		// S28: the memory chip lifts out with its tag
-		draw(S(28), 'phone-sanand', (d, l) => <Phone open={-200} memAt={at(w0(28, 'chips'), S(28), l)} />, 'ILLUSTRATION'),
-		// S29–S30: the brain is different: the processor lifts out, its name, TSMC 3 nm Taiwan
-		draw(S(29), 'phone-proc', (d, l) => (
-			<Phone open={-200} procAt={at(w0(29, 'brain'), S(29), l)} procLift={at(w0(30, 'mediateks'), S(29), l)} procName={at(w0(30, 'dimensity'), S(29), l)} procTag={at(w0(30, 'three'), S(29), l)} memTag="" />
-		), 'ILLUSTRATION'),
+		print(pre(w0(27, 'mobile')), 'print-board', 'px_2079024.jpg', {tilt: 2}),
+		// S28: some of the chips in your phone can now be packed in India (a phone taken apart)
+		print(S(28), 'print-parts', 'px_2510529.jpg', {tilt: -1.5}),
+		// S29–S30: the brain is different: tweezers on a phone's main processor; its name, TSMC 3 nm Taiwan
+		print(S(29), 'print-brain', 'px_4197001.jpg', {tilt: 1.5, width: 1240}),
 		// S31–S32: the one plant that prints silicon, at Dholera: 28 beside 3
 		shot(S(31), 'map-dholera', (d, l) => (
 			<MapPins cam={[MAPS.wide, MAPS.gujarat]} camA={0} camB={Math.max(30, at(w0(31, 'dholera'), S(31), l))} pins={[{at: PL.dholera, from: at(w0(31, 'dholera'), S(31), l), label: 'DHOLERA', sub: 'GUJARAT · TATA–PSMC', side: 'left'}]} />
@@ -88,14 +86,22 @@ const ch1: Part = {
 	],
 	overlays: [
 		lab(S(16), s1(17), 'chapter 1', <ChapterCard text="THE FLOOR PLAN" n={1} />),
+		tag(w0(18, 'one prints'), s1(18) + 10, '1 · PRINTS SILICON · DHOLERA', 140, 180, 72, C.accent, true),
+		tag(w0(19, 'two'), s1(19) + 10, '2 · POWER & DISPLAY CHIPS', 140, 180, 72, C.accent, true),
+		tag(w0(20, 'nine'), s1(20) + 10, '9 · PACKAGING', 140, 180, 84, C.accent, true),
 		tag(w0(21, 'elsewhere'), w0(21, 'cut'), 'WAFERS MADE ELSEWHERE', 140, 860, 50),
 		tag(w0(21, 'cut'), w0(21, 'test'), 'CUT', 140, 180, 72, C.accent, true),
 		tag(w0(21, 'test'), w0(21, 'seal'), 'TEST', 140, 180, 72, C.accent, true),
 		tag(w0(21, 'seal'), s1(21), 'SEAL', 140, 180, 72, C.accent, true),
 		cnt(w0(23, 'five'), w0(23, 'five') + 12, s1(24), 5, 'RUNNING TODAY', 1180, 150, 110),
+		tag(w0(24, 'packaging'), s1(24) + 10, 'ALL FIVE: PACKAGING', 140, 860, 64, C.accent),
 		ask(S(25), s1(26), 'IS THAT NOTHING?'),
 		tag(w0(26, 'no'), s1(26), 'NO', 140, 860, 72, C.accent),
 		tag(w0(27, 'data centres'), w0(27, 'mobile'), 'FOR DATA CENTRES', 140, 860, 56),
+		tag(w0(27, 'mobile'), s1(27), 'AND MOBILE PHONES', 140, 860, 56),
+		tag(w0(28, 'packed'), s1(28) + 10, 'PACKED IN SANAND, GUJARAT', 140, 860, 64, C.accent),
+		tag(w0(29, 'brain'), w0(30, 'three'), 'THE BRAIN: THE PROCESSOR', 140, 860, 64),
+		tag(w0(30, 'three'), s1(30) + 10, 'TSMC · 3 nm · TAIWAN', 140, 180, 84, C.accent, true),
 		tag(w0(32, 'twenty eight'), s1(32) + 30, 'TOPS OUT AT 28 nm', 140, 180, 84, C.accent, true),
 	],
 };

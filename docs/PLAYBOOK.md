@@ -478,6 +478,16 @@ look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets
   drafting grid on a desk, a satellite plate, the factory floor); documents share one surface, tilt, paper tone and
   shadow per film. Never open on an object in a void.
 - **At least 85% of the runtime is moving footage or animation; at least a quarter is real-world grit.**
+- **The generic test, decided in the plan (owner, 1 DEC: "that phone looks generic… how actually audience feel"):**
+  every thing the narration names that exists in the world (a phone, a chip, a wafer, a plant, a road, a ship, people)
+  is shown **real**: footage, a real photo laid on the bench as a print (`Print`/`print()`), or a photoreal Cycles hero.
+  A drawing is only for what no camera can show: physics (beam widths, a light path, a brush stroke at nanometre
+  scale), data (a timeline, a bill, a ratio), documents and maps. **Never** a drawn consumer object, icon people,
+  house or factory icons, flat cartoon wafers, empty die grids, or an abstract road or stair where a real one exists.
+  One-second test: would a stranger on the family TV recognise it as a real thing? If not, it fails. *Why:* chip r04
+  was **21% generic** (127 s of 618) in nine kinds: a drawn phone 30 s, a staircase 28 s, a road fork 18 s, cartoon
+  wafers 14 s, house-icon plants 12 s, empty die grids 11 s, icon people 4 s, blank chip boxes 5 s, five empty plates;
+  the owner caught it on his phone, and r05 had to replace them after the cut, the most expensive time.
 - **Documentary camera grammar (owner, 1 DEC; Gemini's spec weighed):** shot scales alternate beat to beat, **wide real
   establishing → medium real Indian people at work → macro hardware detail**; the visual grammar changes every 15–25 s
   (footage, drawing, hero, document, map); every still photo or document gets a real camera move (a push, a focus
@@ -616,6 +626,13 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
   the phone, whose Indian mobile IP reaches what the cloud can't, and the clips land in Drive `footage/` before the
   audio is locked. We still open every span at exact seconds (`ffmpeg -ss T`) before using it. *Why:* late clip
   gathering was the slowest step of every film so far.
+- **Every named object gets a real source before the build** (owner, 1 DEC): the word map's Source column names, for
+  every thing the narration names, the real clip or photo that shows it, from the `media-scout` answer and our own
+  search; an empty cell is a gap to fill now, never a reason to draw it. **Pixabay through its API** (`PIXABAY_API_KEY`)
+  is the fastest real-stock source from the cloud: videos come at full size; photos only at 1280 px, so they go on
+  the bench as prints, never full screen in 4K. Read every result's tags and look at it: reject `ai generated` tags,
+  CG renders (glowing "CPU" animations, a logo chip on a black void) and anything AI-looking. Pexels and Pixabay
+  websites stay blocked; the API is not.
 - **Licences (owner, 1 DEC):** commercial-safe sources first (PIB, GODL-India, ISRO, DRDO, Navy/MoD, Wikimedia
   Commons, YouTube Creative Commons, real Pexels/Pixabay footage, NASA/ESA, CC0 sound). A news or company video only
   where nothing licensed shows the real Indian place or people: at most about 5 s, no logo or ticker in the span
@@ -695,8 +712,12 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
    §9.3 (port CAIIB's `sentence_sync.py` to read `vo/timing.json`).
 3. **The shot-word audit:** every shot with its words and one frame, graded WRONG / WEAK / OK; every WRONG fixed. Then
    the sentence pass: one strip per sentence, read against the sentence.
-4. **Frames against the audio:** one frame per second with its words, read for empty, unreadable, covered or off-frame
-   moments and for 480p legibility.
+4. **Frames against the audio:** one frame per second with its words (never one every 3 s: a 3 s sheet hid the empty
+   plates and most of the generic stretches), read for empty, unreadable, covered or off-frame moments and for 480p
+   legibility.
+4a. **The generic count** (owner, 1 DEC): on the same 1 fps sheets, list every stretch that fails the generic test
+   (§9.2) with its seconds; **target 0 for icons, drawn objects and empty plates, and at most about 10% of the runtime
+   drawn at all** (physics, data, documents, maps). Above that, replace before anyone else sees the cut.
 5. **The memory tests:** without looking, the three pictures and the one line a viewer will remember tomorrow, and the
    retell line. If they aren't the plan's one image, motif and signature moments, the build buried them.
 6. **A creative pass** over the whole film: where would a sharper real shot, a match cut or a sound beat make a moment
@@ -706,7 +727,8 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 **Pre-render checklist:** cold open in a moment; first frame = the thumbnail's subject; sentence 1 confirms it;
 paradox by 0:25; loop by 0:45 and true · every name, number, place and verb pictured on its word · motion every 3.5 s,
 no still over 1.5 s, no hold over 5 s, ≥ 85% moving · no void, one document pose · ≥ 44/30 px, readable at 480p ·
-screen numbers agree with the voice and `claims.csv`, labels on illustrations · no stock clip over twice, no foreign
+screen numbers agree with the voice and `claims.csv`, labels on illustrations · the generic count is 0 icons or drawn
+objects, drawn time ≤ about 10% · no stock clip over twice, no foreign
 stand-ins, no tickers · no welcome, sting or title card before the outro · all measurements and the smoothness audit
 pass · captions rebuilt after any timing change.
 
@@ -780,7 +802,7 @@ Lyria music are not audits and stay).
 ### 14.1 Where (owner, 2026-11-23)
 - **Changed 1 DEC 2026 (owner: "blender shots taking too much time on GitHub runners so use modal gpu models for
   speed"):** Blender heroes render on Modal L4 GPUs (`modal-blender.yml` → `tools/modal/blender.py`, up to 10
-  containers); review parts and the master stay on the GitHub runners (≤ 15). The 26 NOV crash is fixed: OptiX renders,
+  containers); review parts and the master stay on the GitHub runners (≤ 19 since 1 DEC, owner: "max 19 GitHub runners"). The 26 NOV crash is fixed: OptiX renders,
   but the denoiser is OpenImageDenoise on the GPU (`catapult_hero2.setup`), since Modal's container has no OptiX denoiser
   weights. Bench 10 frames first: H2 EUV measured 24.5 s a frame at 2560×1440, so 135 frames ≈ US$0.75.
 - **Changed 26 NOV 2026 (owner: "Render in GitHub runners, don't exceed 15 runners"):** hero plates, review parts and
@@ -942,6 +964,12 @@ with a reason.
 
 ## 16. Lessons log
 Only lessons that fit no rule above; the October log is in `docs/archive/PLAYBOOK_2026-11-05.md`.
+- **2026-12-01, chip film, Antigravity's r02 and our own r04:** another tool's "fixes" put a London and a US
+  accelerator cleanroom under "SCL Mohali" and a rocket photo under "ISRO mission control": after any outside edit,
+  check every label against its picture. Our own r04 passed every measurement and was still 21% generic (§9.2): the
+  measurements don't see "generic", only the 1 fps look and the generic count do (§13.1). Modal heroes: 135 16-bit
+  PNGs took over an hour from the runner to Drive, so the workflow now uploads one prepared 60 fps clip first; shards
+  must split the stepped frame list, or a step-2 render mixes odd and even frames.
 - **2026-11-23:** `Creator` was disabled and rebuilt from a 05 NOV bundle, Drive and the sessions' logs; three tools
   (`yt_audience.py`, `vo_rejoin.py`, `yt_upload.py`) were lost and must be rebuilt. Hence §14.1 and §14.3.
 - **2026-11-23, the channel on YouTube:** 548 subscribers, 174,492 views. Catapult 22,774 views and 101 comments in six
