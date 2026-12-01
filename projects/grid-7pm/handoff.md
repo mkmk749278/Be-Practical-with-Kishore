@@ -11,8 +11,8 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
    IGEF test-run report and four PIB releases confirmed, `claims.csv` now 26 rows. The EAC-PM paper was fetched
    by the owner from the Internet Archive (Drive `research/eacpm_wp53.pdf`) and all ten lines confirmed. Also read:
    the CEA wear-and-tear report, Rajya Sabha Q 2545, the CEA PSP table. `claims.csv` 43 rows. **Plan v2 written (1 DEC)** after the
-   independent review (`review_plan_v1.md`); `claims.csv` 50 rows. **Waiting: the owner's approval of the plan and
-   the promise.** On approval, the same day: Gemini `media-scout`, H1–H3 benches on Modal, step 4 facts (steam
+   independent review (`review_plan_v1.md`); `claims.csv` 50 rows. **Plan APPROVED by the owner (1 DEC, ~11:10 PM IST)**: title "India Throws Away Solar. Why
+   Short at Night?", thumbnail "7 PM?" split horizon. On approval, the same day: Gemini `media-scout`, H1–H3 benches on Modal, step 4 facts (steam
    temperature, time-of-day tariffs, farm pumps).
 3. `research/landscape.md`: what everyone says, the primary record (CEA thermal flexibility reports and the 40% roadmap,
    Grid-India daily reports, the EAC-PM 2026 paper, the 2012 blackout inquiry, CEA PSP status), our edge in one

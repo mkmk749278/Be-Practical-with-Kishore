@@ -1,4 +1,4 @@
-# Plan v2 · India's grid at 7 PM (for the owner's approval)
+# Plan v2 · India's grid at 7 PM (APPROVED by the owner, 1 DEC 2026)
 
 v2 applies the independent plan review (`review_plan_v1.md`: title 6, thumbnail 5, angle 7.5, structure 6,
 retention 5, "not ready"; 18 findings, 13 confirmed and fixed). Research: `research/landscape.md`,
@@ -6,6 +6,9 @@ retention 5, "not ready"; 18 findings, 13 confirmed and fixed). Research: `resea
 any line uses it. Runtime about 12:30.
 
 ## 0. Owner's locks (1 DEC 2026)
+- **Gate 1 approved (1 DEC, ~11:10 PM IST):** title **India Throws Away Solar. Why Short at Night?**; main thumbnail
+  the split horizon **"7 PM?"**, with "SAME POWER?" (bulbs) and "BUILT TO STAND STILL" (boiler) as the Test & Compare
+  challengers; the plan v2 angle and beat sheet.
 - The machine: **the coal boiler that was built to run flat and now has to bend twice a day**; the turn: **the water
   battery**; the hook: **AI data centres**, a load that never sleeps. Not an "India can't" film.
 
