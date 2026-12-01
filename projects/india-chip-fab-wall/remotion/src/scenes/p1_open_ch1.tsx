@@ -14,15 +14,18 @@ const at = (word: number, start: number, l: number) => word - start + l;
 
 const open: Part = {
 	shots: [
-		// S0: reality by 0:00 — high-res lithography cleanroom, then Tata Electronics Dholera plant
-		photo(S(0), 'amber_litho_cleanroom.jpg', CR.ucl, 'cover'),
-		clip(pre(w0(0, 'a wall')), 'DHO_site', CR.tata),
+		// S0: the first frame is the thumbnail's subject (§5): the patterned wafer in the amber bay (photoreal Cycles),
+		// then "a wall": the thumbnail plate itself, the violet wall of light behind the upright wafer, 28 nm on the word
+		hero(S(0), 'H1_wafer', 0),
+		shot(pre(w0(0, 'a wall')), 'H1_thumb', (d) => <Photo src="h1_thumb.png" dur={d} fit="cover" from={[1.0, 0, 0]} to={[1.08, -30, 0]} />, {tag: 'ILLUSTRATION · UV DRAWN VIOLET'}),
 		// S1–S2: real smartphone hardware B-roll instead of cartoon phone
 		clip(S(1), 'phone_solder', CR.px, 2, 'ILLUSTRATIVE FOOTAGE'),
 		// S3: ₹1,64,000+ CR callout over real DOE cleanroom photography
-		draw(S(3), 'block-164', (d, l) => <Block text="₹1,64,000+ CR" at={at(w0(3, 'one lakh'), S(3), l)} sub="APPROVED FOR CHIP PLANTS" />, undefined, [1.0, 0, 0], [1.06, 0, 0], 'cleanroom_pd.jpg'),
+		draw(S(3), 'block-164', (d, l) => <Block text="₹1,64,000+ CR" at={at(S(3), S(3), l) + 6} sub="APPROVED FOR CHIP PLANTS" />, undefined, [1.0, 0, 0], [1.06, 0, 0]),
 		// S4–S5: real Indian fab engineers instead of flat house icons
 		clip(pre(S(4)), 'TATA_staff', CR.tata),
+		// S5 "built to print that chip": SCL Mohali's real wafer bay (owner r04: no CGI chip stock anywhere)
+		clip(pre(w0(5, 'print')), 'SCL_bay', CR.ndtv),
 		// S6–S8: 1 tight graphic beat (hair vs 28 nm) over real silicon-wafer macro photography
 		draw(S(6), 'hair', (d, l) => <Hair hairAt={at(w0(6, 'hair'), S(6), l)} numAt={at(w0(7, 'eighty'), S(6), l)} diveAt={at(w0(8, 'thousands'), S(6), l)} />, 'ILLUSTRATION · OUR CALCULATION', undefined, undefined, 'wafer_macro_real.jpg'),
 		// S9: real PCB hardware macro instead of fake note rectangle → S10 researcher under amber light
@@ -64,8 +67,8 @@ const ch1: Part = {
 		draw(S(22), 'plants-run', (d, l) => (
 			<Plants sortAt={-200} rowAt={[-200, -200, -200]} runAt={at(w0(23, 'five'), S(22), l)} packAt={at(w0(24, 'packaging'), S(22), l)} />
 		)),
-		// S25–S26: is that nothing? No. (real Indian Tata Electronics staff)
-		clip(S(25), 'TATA_staff', CR.tata),
+		// S25–S26: is that nothing? No. (Micron India's own people at Sanand: the plant this chapter is about)
+		clip(S(25), 'MIC_staff', CR.micron),
 		// S27: Sanand, Gujarat → data centres → mobile phones
 		shot(S(27), 'map-sanand', (d, l) => (
 			<MapPins cam={[MAPS.wide, MAPS.gujarat]} camA={0} camB={Math.max(30, at(w0(27, 'gujarat'), S(27), l))} reveal={0} pins={[{at: PL.sanand, from: at(w0(27, 'sanand'), S(27), l), label: 'SANAND', sub: 'GUJARAT · MICRON'}]} />

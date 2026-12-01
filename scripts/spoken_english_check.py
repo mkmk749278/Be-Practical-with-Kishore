@@ -187,6 +187,16 @@ def main():
     if bare:
         fails.append(f"bare capital acronyms (write D-R-D-O for Akash): {', '.join(bare)}")
 
+    # Natural talk (PLAYBOOK §6.2, owner 1 DEC): people say it's, can't, won't, here's, that's. A WARNING, not a fail:
+    # an uncontracted form is right for rare emphasis ("It is not cheap.").
+    contr = len(re.findall(r"\b\w+(?:'|’)(?:s|t|re|ll|ve|m|d)\b", text, re.I))
+    stiff = re.findall(r"\b(it is|that is|here is|there is|what is|do not|does not|did not|is not|are not|was not|"
+                       r"were not|can ?not|will not|would not|could not|should not|have not|has not|i am|you are|"
+                       r"we are|they are|let us|you will|we will|i will)\b", text, re.I)
+    if contr / max(n, 1) * 100 < 1.5 or len(stiff) > contr:
+        top = ", ".join(sorted({x.lower() for x in stiff})[:8])
+        print(f"  WARNING natural talk: {contr} contractions ({contr / max(n, 1) * 100:.1f}/100 words, want >= 1.5) vs "
+              f"{len(stiff)} uncontracted pairs ({top}): contract them unless the long form is the emphasis")
     print(f"{n} words · {len(sents)} sentences · avg {avg:.1f} · questions {100 * q / len(sents):.0f}% · "
           f"you {you:.1f}/100 · I/we {me:.1f}/100 · check-ins {checks} · rare {rare_pct:.1f}% · "
           f"punch {100 * punch:.0f}% · expand {100 * expand:.0f}% · ≈{n / 150 * 60:.0f} s at 150 wpm")

@@ -25,7 +25,12 @@ engineering behind India's biggest efforts.
   cynical; the engineers solving it are celebrated. Never mock a region, language, religion, caste or community.
 - **Playlists:** the weekly films go in **"Practical India | Hard Truths, Simply Explained"**; company and industrial
   histories in **"Built on Bharat | The Industrial Backbone"** (a playlist, not a channel; the Tata film is its anchor,
-  finished in the frozen `mkmk749278/Built-on-Bharat` repo). **No Shorts** (owner, 2026-11-05).
+  finished in the frozen `mkmk749278/Built-on-Bharat` repo).
+- **Shorts (owner, 1 DEC):** the weekly long film is the flagship; one vertical Short per film may follow 48–72 h
+  later (a channel-manifesto or one-fact Short) with **its own narration written for the Short**, never a cut of the
+  film's voice, ending on a funnel to the long film and the channel, linked through Studio's Related Video. *Why:* the
+  owner wants subscribers from Shorts viewers, and a Short narrated for its own 40 seconds sells the film better than a
+  clipped piece of it ("No Shorts", 05 NOV, ended 1 DEC).
 - **Not active:** Telugu films, Phone Consensus, 180-second explainers, money and rights explainers (rules and tools in
   `docs/archive/`; only if the owner brings them back).
 
@@ -96,6 +101,14 @@ And in the picture: real Indian people at work in every chapter; no run of diagr
 from Indian life; never open on an object in a void.
 
 ### 1.4 The roadmap (owner, 2026-11-05; the owner picks the next film)
+- **The 5-point topic filter (owner, 1 DEC; weekly Practical India films only, Built on Bharat is set aside):** a weekly
+  film starts only at 5/5, checked with Gemini before Gate 1: (1) **a present-tense hook**, live in India now (2026–27
+  news, a budget, a daily debate), never framed as past history; (2) **a sharp contradiction under 45 characters:** a
+  household subject and a hard ₹ or unit number against one stubborn physical bottleneck; (3) **a personal daily
+  stake** (power, phone, train, medicine, car, defence); (4) **white space on YouTube:** news shouts the politics with
+  no physics, Western engineering channels skip India; (5) **real visual proof exists:** real Indian hardware, sites
+  and engineers we can source. *Why:* our travelling titles were all live, contradictory and personal (§1.2); topics
+  without real pictures became slide decks.
 - **Alternate (owner, 2026-11-23):** one honest bottleneck film, then one breakthrough or civilian-infrastructure film,
   never two "India can't" films in a row and never a third engine film running. A breakthrough film keeps the same
   tension in its title: the barrier that should have stopped India (physics, a sanction, a refusal), then the
@@ -189,20 +202,20 @@ Three principles run through every step:
 
 | # | Step | Output | Gate |
 |---|---|---|---|
-| 1 | **Topic:** one physical paradox a stranger stops scrolling for | `brief.md` | owner picks |
+| 1 | **Topic:** one physical paradox a stranger stops scrolling for; a weekly film passes the 5-point filter (§1.4) | `brief.md` | owner picks |
 | 2 | **Research** (§4) | `research/landscape.md`, draft `claims.csv`, `search_terms.md` | an edge in one sentence, or no film |
 | 3 | **The plan** (§5): the locked promise, cold opens, endings, creative spine, beat sheet, heroes | `plan.md` + `review_plan_vN.md` | **owner approves the plan and the promise** |
 | 4 | **Facts** (§8) | `claims.csv` | `scripts/claims_check.py` passes |
 | 5 | **Narration** (§6): the opening first through the promise check, then the rest | `narration.md`, `vo.txt` + `review_audience_vN.md` | **owner approves the narration** |
 | 6 | **Audio** (§7) | joined VO in Drive, `vo/timing.json` | **owner approves the audio** |
-| 7 | **Footage** (§11), from plan approval | Drive `footage/`, `media_manifest.csv` | every file looked at |
+| 7 | **Footage** (§11), **in parallel from plan approval:** Gemini `media-scout` the same day → one Termux batch line | Drive `footage/`, `media_manifest.csv` | every file looked at |
 | 8 | **Word-by-word build** (§9.4, §10) | `word_map.md`, scenes, Remotion code, Blender heroes | stills at every cue |
 | 9 | **Render** (§14) | parts on runners, heavy shots on Modal | |
 | 10 | **Music and sound** (§12) | `cues.ts`, the mix | −14 LUFS, no dead air |
 | 11 | **720p review cut**, finished like the final | Drive `renders/`, `review.md` | our review (§13.1) clean |
 | 12 | **Independent viewer review** (§13.2) | `review_ack_rN.md` | **owner approves the cut** |
 | 13 | **4K master**, once | Drive `renders/` | |
-| 14 | **The package** from the lock (§15), the fresh-facts gate (§8), release | `youtube/` | owner uploads or approves |
+| 14 | **The package** from the lock (§15), the fresh-facts gate (§8), release | `youtube/`; Claude uploads Private and scheduled (§15.4) | owner picks the slot, checks Studio |
 
 Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-media`, `/review-cut`,
 `/parallel-render`, `/deliver`. Each film keeps `handoff.md` current: where it stands and the next steps in order.
@@ -340,6 +353,10 @@ mechanism. 15. Kishore beside the viewer, their own life, the honour defended wi
 - **Banned:** "Welcome to…", "In this video…", "Today we'll…", "Let us understand…", "Hello friends", "let me walk you
   through"; hype ("SHOCKED"); moreover, furthermore, delve, harnessing, imperative, thus, testament to; foreign slang;
   Hindi tags ("na", "yaar"). Place names close together sound like two places: name one.
+- **Talk, don't read** (owner, 1 DEC): spoken contractions (it's, can't, won't, here's, that's) and natural pivots
+  ("Wait, before you ask…", "Here's what surprised me…"), the long form kept for rare emphasis ("It is not cheap.").
+  *Why:* Gemini heard Akash reading an essay where the script said "It is… So…"; contractions are how an elder
+  brother talks. The check warns below 1.5 contractions per 100 words or when stiff pairs outnumber them.
 - `scripts/spoken_english_check.py projects/<slug>/vo.txt` measures this and must pass.
 
 ### 6.3 Writing for Akash (Eleven v4)
@@ -432,8 +449,8 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
 - **AI imagery** only where nothing real exists, never of a real person, never as evidence, labelled and logged. Never
   synthesise a real person's voice or quote.
 - **YouTube's AI-use answer is No** (owner, 2026-11-09): the narrator is a synthetic voice of no real person and the
-  reconstructions are our labelled animation. **Yes** if a film uses AI footage or images of a realistic scene or
-  alters real footage (Help 14328491). The public description never names AI tools.
+  reconstructions are our labelled animation. Realistic AI footage or images, or AI-altered real footage, would make
+  it **Yes** (Help 14328491), so they are **banned** (owner, 1 DEC; §11). The public description never names AI tools.
 - **Respect:** tragedies with dignity, no victims' faces for shock, every figure attributed; politics with facts, not
   party colours; real people in news footage never under a verdict graphic.
 
@@ -446,6 +463,10 @@ A forensic engineering look: a dark matte industrial base and the blueprint pale
 **colour means something:** amber heat, pressure and fuel; cyan current, data and flow; safety orange stress and faults;
 slate housings; white or green verified readouts. Each film adds its own accent, texture and motif. *Why:* a template
 look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets templated channels.
+- **The first frame (owner, 1 DEC):** the thumbnail's subject (§5). Where that subject is real, open on the real photo or
+  footage; a photoreal Blender hero opens the film only when it is the thumbnail, and otherwise comes after the real
+  hook to show the inside of the machine. (Gemini's "real footage by 0:02, never Blender at 0:00" was weighed and
+  not taken: the chip film's thumbnail is the Blender wafer and the owner approved that opening.)
 
 ### 9.2 A film, never a slide deck
 - **Three layers in every frame:** a moving base (footage, an animated photo, a 3D scene), atmosphere (grain, ~30%
@@ -457,6 +478,10 @@ look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets
   drafting grid on a desk, a satellite plate, the factory floor); documents share one surface, tilt, paper tone and
   shadow per film. Never open on an object in a void.
 - **At least 85% of the runtime is moving footage or animation; at least a quarter is real-world grit.**
+- **Documentary camera grammar (owner, 1 DEC; Gemini's spec weighed):** shot scales alternate beat to beat, **wide real
+  establishing → medium real Indian people at work → macro hardware detail**; the visual grammar changes every 15–25 s
+  (footage, drawing, hero, document, map); every still photo or document gets a real camera move (a push, a focus
+  pull, a loupe pass, 2.5D parallax), one way and eased; the last 15–20 s stay uncluttered for the end screen.
 
 ### 9.3 Motion and smoothness
 - **Visible camera motion at least every 3.5 s; no still or static plate over 1.5 s** (owner, 2026-11-05); a new shot
@@ -543,6 +568,7 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 - Shared components live in `lib/remotion/`. Remotion is free for us (up to 3 employees).
 
 ### 10.3 Blender hero shots
+- **Where a hero sits:** inside the machine, after the real hook, unless the hero is the thumbnail's subject (§9.1).
 - `bpy==5.2.2` in its own venv; fixed seed, no simulation bakes, so frames repeat exactly. 8 samples + adaptive
   sampling + reduced bounces + OpenImageDenoise looked like 32 samples at 40% of the time.
 - **The photoreal floor** (owner, 2026-11-15: primitives in flat light "read as a slide"): scanned CC0 textures (Poly
@@ -560,6 +586,16 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 
 **Real before made:** real event footage → archive photos and documents → licensed stock → our animation and 3D → AI
 (only where nothing real exists, labelled). **Fact-check before sourcing.**
+- **AI only where YouTube's AI-use answer stays No (owner, 1 DEC 2026, replacing the same day's looser rule).**
+  YouTube (Help Center 14328491, read 1 DEC) requires "Yes" for AI content that seems realistic: a real person made
+  to say or do something, altered footage of a real event or place, a realistic scene that didn't occur, AI music that
+  is the main focus. So: **never AI-generated realistic footage or images** (no photoreal AI warship, no AI "archive"
+  of the 1989 fire). Allowed and still No: our animation and drawings ("an AI-generated or altered animation … in a
+  fully animated video" is exempt), Blender without generative AI, colour, grain and blur effects, upscaling and voice
+  or audio repair (the Modal enhance), AI help with script, ideas, title, thumbnail, infographic and captions. Grey,
+  kept as decided: AI background music (only music that is the main focus is listed); the synthetic narrator of no real
+  person (owner, 9 NOV: No; YouTube's 2024 blog lists a synthetic narrating voice under realistic likeness: watch for
+  tighter wording). *Seen 1 DEC:* most Pixabay "warship" clips are AI-generated: never usable.
 - **Where:** official and news footage (Dailymotion API + yt-dlp, archive.org, agency and government galleries: DRDO,
   ISRO, PIB); stock (Pixabay API via `scripts/stock_fetch.py`, Coverr, NASA, ESA CC BY-SA IGO, ESO CC BY, Prelinger);
   photos (Wikimedia Commons via `scripts/commons_fetch.py`, Openverse `license_type=commercial`, Library of Congress,
@@ -574,6 +610,16 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
     English/<slug> "URL" "URL@01:10-01:40"
   ```
   Only short, credited excerpts of official or news footage.
+- **Footage starts the day the plan is approved, in parallel with the narration** (owner, 1 DEC): the Gemini
+  `media-scout` handoff (§13.3) returns every beat's best real source, exact clean spans (no ticker, logo, burned-in
+  text or foreign site passed off as Indian) and **one** Termux line for all YouTube spans; the owner runs it once on
+  the phone, whose Indian mobile IP reaches what the cloud can't, and the clips land in Drive `footage/` before the
+  audio is locked. We still open every span at exact seconds (`ffmpeg -ss T`) before using it. *Why:* late clip
+  gathering was the slowest step of every film so far.
+- **Licences (owner, 1 DEC):** commercial-safe sources first (PIB, GODL-India, ISRO, DRDO, Navy/MoD, Wikimedia
+  Commons, YouTube Creative Commons, real Pexels/Pixabay footage, NASA/ESA, CC0 sound). A news or company video only
+  where nothing licensed shows the real Indian place or people: at most about 5 s, no logo or ticker in the span
+  (crop it off, as SCL Mohali's NDTV strip), credited on screen.
 - **Gemini scouts long videos first (owner, 2026-11-25; two Gemini Pro accounts):** the session writes one
   click-to-copy prompt per account (the film's picture needs, the URLs, "only moments you saw, exact timestamps, say
   animation, never guess names", one line per moment, a final `TERMUX:` line of `URL@MM:SS-MM:SS`). **The prompt ends
@@ -609,8 +655,10 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 - **The voice leads:** master at **−14 LUFS integrated, −1 dBTP** (two-pass linear normalisation); limit at −2.5 dBFS
   before AAC. Voice polish: high-pass 70 Hz, +1.5–2.5 dB near 120 Hz, de-ess 6–8 kHz, 2:1–3:1 compression, room tone;
   never pitch-shift.
-- **Music about 11 dB under the voice, steady** (100 ms RMS under speech; changed 27 NOV 2026 from "−25 dB under, up to
-  −12 in the gaps"): the music bus is EQ'd (high-pass 90 Hz, −2.5 dB at 1.8 kHz for the voice) and levelled 3:1, ducked
+- **Music about 24 dB under the voice in speech, about 17 dB under in the pauses** (owner-approved chip r03 mix, measured
+  1 DEC: voice −15.8 dB RMS in speech, music −40.1 dB under it, −33.2 dB in pauses), and it **shifts with the act
+  turns** (one emotional bed per act, swelling into the payoffs, never dead air). History: 27 NOV moved to about 11 dB
+  under after phwr-700 r3's pumping duck; the owner then approved the quieter, steadier r03 bed. The older 11 dB note: the music bus is EQ'd (high-pass 90 Hz, −2.5 dB at 1.8 kHz for the voice) and levelled 3:1, ducked
   only about 7 dB, so no swell passes about −22 dB; 2 s equal-power crossfades; one bed per act, never an audible
   restart. *Why:* on phwr-700 r3 the bed sat 22 dB under the voice and a 20 dB duck pumped it up in every pause; both
   Gemini cut audits heard a thin bed with swells jumping out on phone and TV speakers. **1.0 s of silence before a major mechanical reveal**, then its sound: the only planned silence.
@@ -682,7 +730,7 @@ existing films**. Archived when done.
 
 ### 13.3 The Gemini handoff: Drive bus, Gmail bell (owner, 2026-11-26)
 The owner's Gemini workspace agent (account memory, the three custom skills, Drive, YouTube search, live web, and it
-can listen to audio and watch video) does the **first pass** at seven gates, so the Claude session spends its usage
+can listen to audio and watch video) does the **first pass** at eight gates, so the Claude session spends its usage
 on building, not on reading and watching. *Why:* the owner asked to "make films better, simpler, more optimised and
 reduce usage"; Gemini hears takes and watches cuts directly, which Claude cannot, and holds the channel memory a
 stateless API call lacks. No raw Gemini API call is used for these audits (`gemini_watch.py` footage vetting and
@@ -691,6 +739,7 @@ Lyria music are not audits and stay).
 | Gate | Task | Replaces |
 |---|---|---|
 | Step 2 research | `research` | the owner pasting the Deep Research sweep (§4) |
+| Plan approved (same day) | `media-scout` | late footage hunting: every beat's real source, clean spans, one Termux line (§11) |
 | Plan and narration | `narration-review` | the no-repo audience session (§13.2); that session is the fallback |
 | Step 4 facts | `fact-check` | nothing: a first pass; every row is still checked by us at `max` against its source |
 | Step 6 audio, before the owner's approval | `audio-audit` | the owner listening for faults alone |
@@ -729,6 +778,11 @@ Lyria music are not audits and stay).
 ## 14. Render, backup and deliver
 
 ### 14.1 Where (owner, 2026-11-23)
+- **Changed 1 DEC 2026 (owner: "blender shots taking too much time on GitHub runners so use modal gpu models for
+  speed"):** Blender heroes render on Modal L4 GPUs (`modal-blender.yml` → `tools/modal/blender.py`, up to 10
+  containers); review parts and the master stay on the GitHub runners (≤ 15). The 26 NOV crash is fixed: OptiX renders,
+  but the denoiser is OpenImageDenoise on the GPU (`catapult_hero2.setup`), since Modal's container has no OptiX denoiser
+  weights. Bench 10 frames first: H2 EUV measured 24.5 s a frame at 2560×1440, so 135 frames ≈ US$0.75.
 - **Changed 26 NOV 2026 (owner: "Render in GitHub runners, don't exceed 15 runners"):** hero plates, review parts and
   the master render on the GitHub runners, at most 15 jobs at once (`blender-render.yml` caps its shards at 15; set
   `runners` ≤ 15 on `remotion-render`). The Modal bullets below are history for renders; Modal keeps the voice enhance.
@@ -811,7 +865,8 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
 - **Curiosity:** a known reference point and a specific gap, never the answer (Loewenstein 1994). The title carries the
   subject and search words; the thumbnail carries the emotion and the visual question; they never repeat each other.
 - **Thumbnail, the one test:** a stranger who sees it for one second on a phone feels a question only the film answers.
-  One big hero (a cutaway or a glowing part; real photos or our renders; never AI people); a visual question (something
+  One big hero (**prefer a real, full-brightness photograph** where a strong one exists, so the film can open on real
+  footage; otherwise our render; never AI images, never a darkened composite, never micro-text under the time badge); a visual question (something
   wrong, extreme or out of scale); at most 3 words in caution yellow, signal red or safety orange, heavy condensed face
   (Anton); **bright, warm, recognisable in one second, at least half the frame lit** (a dark subject lit from inside or
   cut open in light); **show the mystery object, not only the damage** (owner, 2026-11-08: the glowing section in the gap,
@@ -829,6 +884,10 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   script. Title and description also go in the chat as click-to-copy blocks.
 
 ### 15.4 Release
+- **Claude uploads (owner, 1 DEC):** once the owner approves the 4K, `scripts/yt_upload.py projects/<slug> FILM.mp4
+  --publish-at <slot>` uploads it Private and scheduled, with title, description and chapters, tags, our SRT, the
+  playlist, the main thumbnail and the AI-use answer No; it writes `youtube/upload.json`. The API can't do Test &
+  Compare, the end screen or pinning, so the owner does those in Studio (the chat gives the click-to-copy text).
 - **When it is ready (owner, 2026-11-23: "don't commit a time"):** a film goes up when it passes, usually 3–5 days
   after the last (10, 13, 17, 22 NOV); the owner picks the day and time (the AIP film went out Tuesday 10 NOV, 11:00 AM IST). Upload and schedule as soon as the final passes;
   45 minutes ahead at the least (4K60 processing can take hours; under 3 hours is a risk).
@@ -843,7 +902,9 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   nothing; the pinned comment is the second-most-read text after the title.
 
 ### 15.5 After release
-- **No self-views** on the owner's phone, home Wi-Fi or accounts. Don't swap anything in the first 2–4 hours.
+- **No self-views** on the owner's phone, home Wi-Fi or accounts. Don't swap anything in the first 2–4 hours, and
+  **freeze title, thumbnail and description while a Browse seed wave is running** (impressions still climbing from
+  Browse features), whatever the 24-hour rule below says.
 - **At 24 hours:** impressions over 1,500 and CTR under 2.5% → the challenger thumbnail (unless Test & Compare runs).
 - **At 7 and 28 days:** CTR and impressions by source, retention at 0:30 and 1:00 against §5.3, cliffs with what was on
   screen, search terms; **subscribers per 1,000 views** (3 on 2026-11-11; first target 10) and **likes per 100 views**
@@ -885,7 +946,7 @@ Only lessons that fit no rule above; the October log is in `docs/archive/PLAYBOO
   (`yt_audience.py`, `vo_rejoin.py`, `yt_upload.py`) were lost and must be rebuilt. Hence §14.1 and §14.3.
 - **2026-11-23, the channel on YouTube:** 548 subscribers, 174,492 views. Catapult 22,774 views and 101 comments in six
   days; Arjun 4,572 in one; AIP 9,520; Matsya 959. A one-minute Tejas Short went public on 16 NOV (871 views), and a
-  1:09 channel trailer sits unlisted, so §1's "No Shorts" needs the owner's word.
+  1:09 channel trailer sits unlisted, so §1's "No Shorts" needed the owner's word (given 1 DEC: Shorts allowed, §1).
 - **2026-11-17:** the carrier-catapult film went public (`7n1ECxfW-2o`); the Arjun film was chosen after the channel
   research (`projects/channel-research/2026-11-17/`).
 - **2026-11-14:** Matsya's title changed by the owner to "How India Built a Submarine to Survive 6,000 Meters"; an

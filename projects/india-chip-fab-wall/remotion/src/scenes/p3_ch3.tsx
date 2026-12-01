@@ -28,16 +28,16 @@ export const p3: Part = {
 		draw(S(63), 'studio', (d, l) => (
 			<Studio lampAt={at(S(63), S(63), l)} printAt={at(w0(64, 'photograph'), S(63), l)} maskAt={at(w0(65, 'pattern'), S(63), l)} shrinkAt={at(w0(65, 'small'), S(63), l)} />
 		), 'ILLUSTRATION'),
-		photo(pre(w0(65, 'lens')), 'asml_lens.jpg', CR.tnw, 'cover'),
-		// S66: it falls on a wafer, coated with a chemical (real wafer macro + Tata wafer clip, no NDTV)
+		hero(pre(w0(65, 'lens')), 'H3_duv', 1.6, ILL), // owner r04: our crisp lens, not the grainy TNW photo
+		// S66: it falls on a wafer, coated with a chemical: a real wafer in SCL Mohali's amber bay (strip cropped)
 		photo(S(66), 'wafer_macro_real.jpg', CR.wikiWafer, 'cover'),
-		clip(pre(w0(66, 'wafer')), 'MIN_wafer', CR.tata),
-		// S67–S69: light is like a paint brush (real lithography bay photo, capping Brush "क" at 2 appearances)
-		photo(S(67), 'amber_litho_cleanroom.jpg', CR.ucl, 'cover'),
+		clip(pre(w0(66, 'wafer')), 'SCL_wafer', CR.ndtv),
+		// S67–S69: light is like a paint brush: the film's one metaphor is drawn, never told over a photo
+		draw(S(67), 'brush-line', (d, l) => <Brush mode="line" strokes={[at(w0(68, 'draw'), S(67), l)]} liftAt={at(S(69), S(67), l)} />, 'ILLUSTRATION'),
 		// S70–S73: ultraviolet (H3_duv #1 of 2), 193 nm, through a film of water (real ASML lens), ~38 nm in one pass
 		hero(S(70), 'H3_duv', 0, ILL),
 		draw(pre(w0(71, 'one hundred')), 'beam-193', (d, l) => <Beams thickAt={at(w0(71, 'one hundred'), pre(w0(71, 'one hundred')), l)} />, ILL),
-		photo(S(72), 'asml_lens.jpg', CR.tnw, 'cover'),
+		hero(S(72), 'H3_duv', 1.6, ILL), // owner r04: the water film on our lens
 		draw(S(73), 'beam-38', (d, l) => <Beams thickAt={at(S(73), S(73), l) - 40} lineAt={at(w0(73, 'thirty eight'), S(73), l)} />, ILL),
 		// S74–S76: 28 nm is a name, not a ruler
 		draw(S(74), 'nameplate', (d, l) => <NamePlate compareAt={at(S(74), S(74), l)} flipAt={at(w0(76, 'name'), S(74), l)} rulerAt={at(w0(76, 'ruler'), S(74), l)} />),

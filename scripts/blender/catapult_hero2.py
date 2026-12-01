@@ -266,7 +266,11 @@ def setup(a, exposure=0.0):
         if not any(d.use for d in prefs.devices):
             raise SystemExit("no OptiX device found")
         sc.cycles.device = "GPU"
-        sc.cycles.denoiser = "OPTIX"
+        # OpenImageDenoise, run on the GPU: Modal's container has no OptiX denoiser weights ("Failed to create OptiX
+        # denoiser", 26 NOV run 45826736652), while OptiX itself renders fine
+        sc.cycles.denoiser = "OPENIMAGEDENOISE"
+        if hasattr(sc.cycles, "denoising_use_gpu"):
+            sc.cycles.denoising_use_gpu = True
     sc.cycles.max_bounces = a.bounces
     sc.cycles.transparent_max_bounces = 16
     sc.cycles.volume_bounces = 1

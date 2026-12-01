@@ -53,9 +53,11 @@ def render_l4(script: str, shot: str, lo: int, hi: int, step: int, extra: str):
 @app.local_entrypoint()
 def main(script: str, shot: str, frames: str, outdir: str, step: int = 1, shards: int = 1, extra: str = ""):
     lo, hi = map(int, frames.split("-"))
-    n = hi - lo + 1
-    size = -(-n // shards)
-    jobs = [(script, shot, a, min(a + size - 1, hi), step, extra) for a in range(lo, hi + 1, size)]
+    # shards split the stepped frame list, so every shard stays on the same frame grid (1 DEC: shards starting on odd
+    # frames broke the even-frame spacing of a step-2 render)
+    want = list(range(lo, hi + 1, step))
+    size = -(-len(want) // shards)
+    jobs = [(script, shot, c[0], c[-1], step, extra) for c in (want[i:i + size] for i in range(0, len(want), size))]
     out = pathlib.Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
     t = time.time()

@@ -412,7 +412,7 @@ def build_thumb(a, sc, cam):
 
     # Wafer upright in an edge-grip stand on the steel bench, rotated (-15 deg) to catch rich warm gold & rainbow sheen
     rot_z = math.radians(-15)
-    wafer((0.0, 0.0, R_WAFER + 0.015), rot=(math.pi / 2, 0, rot_z), irid_boost=0.85)
+    wafer((0.0, 0.0, R_WAFER + 0.015), rot=(math.pi / 2, 0, rot_z), irid_boost=0.5)
     grip = mat("grip", (0.08, 0.08, 0.09), 0.35)
     for x in (-0.068, 0.068):
         box(f"finger{x}", (x * math.cos(rot_z), x * math.sin(rot_z), 0.015),
@@ -449,8 +449,8 @@ def build_thumb(a, sc, cam):
                        _math(nt, "ADD", 0.72, _math(nt, "MULTIPLY", nz_v.outputs["Fac"], 0.45)))
     alpha = _math(nt, "MULTIPLY", rx.outputs["Result"], rz.outputs["Result"])
     em = nt.nodes.new("ShaderNodeEmission")
-    em.inputs["Color"].default_value = (0.36, 0.07, 1.0, 1)
-    nt.links.new(streak_str, em.inputs["Strength"])
+    em.inputs["Color"].default_value = (0.22, 0.02, 1.0, 1)
+    nt.links.new(_math(nt, "MULTIPLY", streak_str, 0.55), em.inputs["Strength"])  # r04: dimmer = deeper violet (AgX washes bright violet to lavender)
     tr = nt.nodes.new("ShaderNodeBsdfTransparent")
     mx = nt.nodes.new("ShaderNodeMixShader")
     nt.links.new(_math(nt, "MULTIPLY", alpha, 0.88), mx.inputs["Fac"])
@@ -464,8 +464,8 @@ def build_thumb(a, sc, cam):
     vwall.visible_glossy = False
 
     # Lighting: broad warm amber-gold softbox in the wafer's (-X, -Y) mirror cone (rich gold sheen on dark silicon)
-    light("AREA", (-0.68, -0.35, 0.34), (0.0, 0.0, 0.16), 34, (1.0, 0.70, 0.24), size=0.55)
-    l_spec = light("AREA", (-0.28, -0.85, 0.24), (0.0, 0.0, 0.16), 11, (1.0, 0.74, 0.26), size=1.10)
+    light("AREA", (-0.68, -0.35, 0.34), (0.0, 0.0, 0.16), 60, (1.0, 0.70, 0.24), size=0.55)
+    l_spec = light("AREA", (-0.28, -0.85, 0.24), (0.0, 0.0, 0.16), 38, (1.0, 0.70, 0.22), size=1.10)  # r04: gold face
     l_spec.data.shape = "RECTANGLE"
     l_spec.data.size_y = 0.95
     l_spec.visible_diffuse = False
@@ -481,8 +481,10 @@ def build_thumb(a, sc, cam):
 
 # ---------------------------------------------------------------- H2: the EUV light source (cutaway)
 def build_euv(a):
-    sc, cam = setup(a, exposure=0.05)
-    world_hdri(sc, "industrial_pipe_and_valve_01", 0.08, rot=0.8, bg_strength=0.0)
+    # r04 (1 DEC): the r03 vessel read as a black porthole on a TV; brighter base exposure and fills so the chamber,
+    # the collector and the drop read before the flash, and the flash then lights the whole vessel
+    sc, cam = setup(a, exposure=0.35)
+    world_hdri(sc, "industrial_pipe_and_valve_01", 0.22, rot=0.8, bg_strength=0.0)
     steel = pbr("vessel", "metal_plate_02", 1.4, tint=(0.48, 0.50, 0.55), rough=(0.24, 0.52), metal=0.92,
                 nor=0.35, grime=0.22)
     dark_steel = mat("vessel_dark", (0.22, 0.23, 0.26), 0.40, metal=0.92)
@@ -497,7 +499,7 @@ def build_euv(a):
     box("floor", (0, 0.25, -0.64), (3.2, 1.8, 0.05), dark_steel, bevel=0.01)
 
     # Collector: dished multilayer mirror behind the drop with machined optical rim & dark central laser aperture
-    coll_m = mat("coll", (0.54, 0.56, 0.64), 0.10, metal=1.0)
+    coll_m = mat("coll", (0.86, 0.72, 0.48), 0.13, metal=1.0)  # Mo/Si multilayer: a warm gold sheen
     pc = _bsdf(coll_m)
     if "Thin Film Thickness" in pc.inputs:
         pc.inputs["Thin Film Thickness"].default_value = 310.0
@@ -514,8 +516,8 @@ def build_euv(a):
     cyl("laser_port", (-0.72, 0.1, 0.15), 0.048, 0.12, dark_steel, rot=(0, math.pi / 2, 0), verts=32, bevel=0.004)
 
     tin = mat("tin", (0.88, 0.89, 0.92), 0.05, metal=1.0)
-    drop = sphere("drop", (0, 0.1, 0.8), 0.024, tin, seg=48)
-    drop2 = sphere("drop2", (0, 0.1, 1.2), 0.024, tin, seg=48)
+    drop = sphere("drop", (0, 0.1, 0.8), 0.036, tin, seg=48)   # enlarged (SIMPLIFIED label)
+    drop2 = sphere("drop2", (0, 0.1, 1.2), 0.036, tin, seg=48)
 
     # Plasma burst: blazing hot white-violet core + organic ionized corona
     core_m = bpy.data.materials.new("plasma_core")
@@ -562,11 +564,11 @@ def build_euv(a):
     nt_h.links.new(em_h.outputs["Emission"], mx_h.inputs[2])
     nt_h.links.new(mx_h.outputs["Shader"], out_h.inputs["Surface"])
 
-    core = sphere("plasma_core", (0, 0.1, 0.15), 0.018, core_m, seg=48)
-    halo = sphere("plasma_halo", (0, 0.1, 0.15), 0.068, halo_m, seg=48)
+    core = sphere("plasma_core", (0, 0.1, 0.15), 0.026, core_m, seg=48)
+    halo = sphere("plasma_halo", (0, 0.1, 0.15), 0.11, halo_m, seg=48)
 
     beam_m, beam_s = glow_mat("laser", (1.0, 0.09, 0.04), 0.0, blend=0.72, power=2.6)
-    beam = cyl("beam", (-0.36, 0.1, 0.15), 0.0045, 0.72, beam_m, rot=(0, math.pi / 2, 0), verts=24)
+    beam = cyl("beam", (-0.36, 0.1, 0.15), 0.008, 0.72, beam_m, rot=(0, math.pi / 2, 0), verts=24)
 
     bpy.ops.object.light_add(type="POINT", location=(0, 0.1, 0.15))
     flash = bpy.context.object
@@ -574,11 +576,14 @@ def build_euv(a):
     flash.data.shadow_soft_size = 0.035
 
     # Chamber lighting: crisp rim on nozzle/catcher/ribs, no flat square reflections on collector mirror
-    l_fill = light("AREA", (-1.15, -1.1, 1.05), (0, 0.25, 0.15), 85, (0.72, 0.84, 1.0), size=1.4)
+    l_fill = light("AREA", (-1.15, -1.1, 1.05), (0, 0.25, 0.15), 140, (0.72, 0.84, 1.0), size=1.4)
     l_fill.visible_glossy = False
-    l_warm = light("AREA", (1.05, -0.75, 0.65), (0, 0.2, 0.15), 60, (1.0, 0.74, 0.44), size=0.8)
+    l_warm = light("AREA", (1.05, -0.75, 0.65), (0, 0.2, 0.15), 110, (1.0, 0.74, 0.44), size=0.8)
     l_warm.visible_glossy = False
-    l_spot = light("SPOT", (-0.40, -0.75, 0.55), (0, 0.1, 0.15), 55, (0.88, 0.92, 1.0), size=0.06, spot=35)
+    # one broad soft light the collector may reflect: its dish reads as a curved gold mirror, not a black disc
+    l_dish = light("AREA", (1.1, -0.9, 1.7), (0, 0.72, 0.15), 150, (1.0, 0.80, 0.52), size=4.0)
+    l_dish.data.shape = "DISK"  # a big round soft source: a gold gradient across the dish, no hard rectangle
+    l_spot = light("SPOT", (-0.40, -0.75, 0.55), (0, 0.1, 0.15), 120, (0.88, 0.92, 1.0), size=0.06, spot=35)
     l_spot.visible_glossy = False
     # Near-vacuum inside the EUV source chamber
     haze((0, 0.2, 0.2), (2.2, 1.4, 1.4), min(0.005, float(os.environ.get("CHIP_HAZE", "0.004"))),
@@ -593,24 +598,25 @@ def build_euv(a):
         drop.scale = (1 + 2.2 * sp, 1 + 2.2 * sp, 1 - 0.8 * sp)
         drop.hide_render = f >= MAIN
 
-        beam_on = (PRE <= f < PRE + 4) or (MAIN <= f < MAIN + 4)
+        beam_on = (PRE - 2 <= f < PRE + 6) or (MAIN - 2 <= f < MAIN + 6)
         beam.hide_render = not beam_on
-        beam_s.default_value = 3.8 if beam_on else 0.0
+        beam_s.default_value = 9.0 if beam_on else 0.0
 
-        g = 0.0 if f < MAIN else math.exp(-(f - MAIN) / 28.0)
+        g = 0.0 if f < MAIN else math.exp(-(f - MAIN) / 40.0)
         core.hide_render = f < MAIN
         halo.hide_render = f < MAIN
-        core_s.default_value = 110.0 * g
-        halo_s.default_value = 12.0 * g
+        core_s.default_value = 160.0 * g
+        halo_s.default_value = 22.0 * g
         s_core = 0.7 + 1.0 * (1 - g) if f >= MAIN else 0.01
         s_halo = 0.75 + 1.3 * (1 - g) if f >= MAIN else 0.01
         core.scale = (s_core, s_core, s_core)
         halo.scale = (s_halo, s_halo, s_halo)
-        flash.data.energy = 280.0 * g
+        flash.data.energy = 1400.0 * g
 
         drop2.location = (0, 0.1, keys(f, [(0, 1.3), (MAIN, 1.3), (269, 0.62)]))
         t = keys(f, [(0, 0.0), (269, 1.0)])
-        aim_cam(cam, (-0.75 + 1.25 * t, -1.52, 0.36 - 0.08 * t), (-0.05 + 0.15 * t, 0.2, 0.15), 38, fstop=6.3)
+        # tracks left to right and pushes in toward the plasma (one way, eased)
+        aim_cam(cam, (-0.70 + 1.05 * t, -1.45 + 0.42 * t, 0.36 - 0.10 * t), (-0.05 + 0.10 * t, 0.2, 0.15), 38, fstop=6.3)
 
     render(sc, a, frame, track_cam(cam)
            + track_obj(drop, drop2, core, halo, props=("location", "scale", "hide_render"))

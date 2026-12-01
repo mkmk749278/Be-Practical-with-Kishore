@@ -279,3 +279,53 @@ export const SignOff: React.FC<{at?: number}> = ({at = 0}) => {
 		</AbsoluteFill>
 	);
 };
+
+// ------------------------------------------------------------------ the navy radar (S151): owner r04, ILLUSTRATION
+/** a modern destroyer in side view on a dusk sea line; its mast radar turns one way and its beam sweeps out */
+export const NavyRadar: React.FC<{at?: number}> = ({at = 0}) => {
+	const f = useCurrentFrame();
+	const t = Math.max(0, f - at);
+	const turn = (t * 4) % 360; // one-way rotation, never back
+	const sweep = Math.min(1, t / 50);
+	const face = Math.abs(1 - (2 * (turn % 180)) / 180); // the bar's visible width as it spins (no trig)
+	const hull = '#1b1f26';
+	const edge = 'rgba(255,181,58,0.55)';
+	return (
+		<AbsoluteFill>
+			<svg width={1920} height={1080}>
+				<g transform="translate(0 -150)">
+				<defs>
+					<linearGradient id="nr-sky" x1="0" y1="0" x2="0" y2="1">
+						<stop offset="0" stopColor="#0d1117" stopOpacity={0} />
+						<stop offset="1" stopColor="#ff9a3a" stopOpacity={0.28} />
+					</linearGradient>
+					<radialGradient id="nr-beam" cx="0" cy="0.5" r="1">
+						<stop offset="0" stopColor="#ffb53a" stopOpacity={0.55} />
+						<stop offset="1" stopColor="#ffb53a" stopOpacity={0} />
+					</radialGradient>
+				</defs>
+				<rect x={0} y={330} width={1920} height={430} fill="url(#nr-sky)" />
+				{/* the sea */}
+				<rect x={0} y={760} width={1920} height={320} fill="#0a0d12" />
+				<line x1={0} y1={760} x2={1920} y2={760} stroke={edge} strokeWidth={2} />
+				{/* the hull and superstructure: a stealth-faceted destroyer, side on */}
+				<path d="M330 760 L1610 760 L1660 700 L420 700 Z" fill={hull} stroke={edge} strokeWidth={2} />
+				<path d="M620 700 L700 600 L1060 600 L1120 700 Z" fill="#232831" stroke={edge} strokeWidth={2} />
+				<path d="M760 600 L800 520 L960 520 L990 600 Z" fill="#2a303a" stroke={edge} strokeWidth={2} />
+				<path d="M1200 700 L1240 650 L1380 650 L1400 700 Z" fill="#232831" stroke={edge} strokeWidth={2} />
+				<rect x={460} y={680} width={60} height={20} fill="#2a303a" />
+				<line x1={470} y1={690} x2={380} y2={672} stroke="#2a303a" strokeWidth={8} />
+				{/* the mast */}
+				<path d="M870 520 L862 360 L898 360 L890 520 Z" fill="#2a303a" stroke={edge} strokeWidth={2} />
+				{/* the beam sweeping out from the radar */}
+				<g transform={`translate(880 340) rotate(${-20 + 0.8 * turn})`} opacity={0.9 * sweep}>
+					<path d="M0 0 L900 -160 A900 900 0 0 1 900 160 Z" fill="url(#nr-beam)" />
+				</g>
+				{/* the radar: a bar seen turning (its width follows the turn: a one-way spin seen side on) */}
+				<rect x={880 - 70 * face} y={330} width={140 * face + 6} height={22} rx={4} fill="#c9ced6" stroke={edge} strokeWidth={2} />
+				<circle cx={880} cy={364} r={8} fill="#c9ced6" />
+				</g>
+			</svg>
+		</AbsoluteFill>
+	);
+};

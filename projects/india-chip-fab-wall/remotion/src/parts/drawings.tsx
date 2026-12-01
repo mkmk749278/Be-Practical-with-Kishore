@@ -399,17 +399,69 @@ export const Steps: React.FC<{climbA?: number; climbB?: number; gapAt?: number; 
 // ------------------------------------------------------------------ 7 FEB 1989 (S39–S42), labelled ILLUSTRATION
 /** A fab hall at night; the sky turns red on `redAt`; fifteen small red lights come down the road from `engA`;
  *  grey dawn and smoke from `dawnAt`. Drawn, never a fake photograph. */
+/** smooth value noise of the frame (deterministic, no trig): the fire's flicker */
+const hash = (n: number): number => {
+	const x = Math.imul((n | 0) ^ 0x9e3779b9, 0x85ebca6b) ^ ((n | 0) >>> 13);
+	return ((Math.imul(x, 0xc2b2ae35) >>> 0) % 10007) / 10007;
+};
+const vnoise = (t: number): number => {
+	const i = Math.floor(t);
+	const u = t - i;
+	const k = u * u * (3 - 2 * u);
+	return hash(i) * (1 - k) + hash(i + 1) * k;
+};
+
 export const Fire: React.FC<{redAt?: number; engA?: number; engB?: number; dawnAt?: number}> = ({redAt = 0, engA = 1e9, engB = 1e9, dawnAt = 1e9}) => {
 	const f = useCurrentFrame();
 	const red = tw(f, redAt, redAt + 90, 0, 1, ez.sweep);
 	const dawn = tw(f, dawnAt, dawnAt + 60, 0, 1, ez.sweep);
+	// r04 (owner, 1 DEC): rising smoke, a flickering firelight on the skyline, fine archival grain
+	const flick = 0.55 * vnoise(f / 5) + 0.3 * vnoise(f / 2.2 + 40) + 0.15 * vnoise(f / 1.1 + 90);
+	const fire = red * (1 - dawn);
 	const sky = dawn > 0 ? `linear-gradient(180deg, rgb(${70 + 40 * (1 - dawn)},${66},${64}) 0%, #2b2826 70%)` : `linear-gradient(180deg, rgb(${10 + 170 * red},${10 + 20 * red},${18}) 0%, rgb(${20 + 200 * red},${18 + 50 * red},${14}) 62%, #0b0806 63%)`;
 	return (
 		<AbsoluteFill style={{background: sky}}>
 			<svg width={1920} height={1080}>
+				<defs>
+					<filter id="fire-smoke" x="0" y="0" width="100%" height="100%">
+						<feTurbulence type="fractalNoise" baseFrequency="0.0035 0.006" numOctaves={4} seed={7} />
+						<feColorMatrix values="0 0 0 0 0.03  0 0 0 0 0.025  0 0 0 0 0.02  0 0 0 3.2 -1.25" />
+					</filter>
+					<linearGradient id="fire-smoke-fade" x1="0" y1="1" x2="0" y2="0">
+						<stop offset="0" stopColor="#fff" stopOpacity={0} />
+						<stop offset="0.25" stopColor="#fff" stopOpacity={1} />
+						<stop offset="1" stopColor="#fff" stopOpacity={0.35} />
+					</linearGradient>
+					<mask id="fire-smoke-mask">
+						<rect x={0} y={0} width={1920} height={640} fill="url(#fire-smoke-fade)" />
+					</mask>
+					<radialGradient id="fire-glow" cx="0.5" cy="0.5" r="0.5">
+						<stop offset="0" stopColor="#ffb347" stopOpacity={1} />
+						<stop offset="0.45" stopColor="#ff6a1a" stopOpacity={0.55} />
+						<stop offset="1" stopColor="#ff3a10" stopOpacity={0} />
+					</radialGradient>
+					<filter id="fire-grain" x="0" y="0" width="100%" height="100%">
+						<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={1} seed={(f % 97) + 1} />
+						<feColorMatrix type="saturate" values="0" />
+					</filter>
+				</defs>
+				{/* firelight behind the hall, breathing with the flames */}
+				{fire > 0 ? <ellipse cx={960} cy={500} rx={1100} ry={330} fill="url(#fire-glow)" opacity={fire * (0.45 + 0.4 * flick)} /> : null}
+				{/* dark smoke rising from the hall: the noise field drifts up, one way, never back */}
+				{fire > 0 ? (
+					<g mask="url(#fire-smoke-mask)" opacity={0.9 * fire}>
+						<g transform={`translate(${-0.25 * f} ${-1.6 * f})`}>
+							<rect x={-200} y={-200} width={2400} height={640 + 2.2 * f + 400} filter="url(#fire-smoke)" />
+						</g>
+					</g>
+				) : null}
 				{/* the hall and its stacks */}
 				<path d="M300 700 V520 L520 470 L740 520 V470 L960 420 L1180 470 V520 L1400 470 L1620 520 V700 Z" fill={dawn > 0 ? '#191716' : '#080605'} />
 				<rect x={1450} y={360} width={40} height={160} fill={dawn > 0 ? '#191716' : '#080605'} />
+				{/* the roofline catches the flicker */}
+				{fire > 0 ? (
+					<path d="M300 520 L520 470 L740 520 V470 L960 420 L1180 470 V520 L1400 470 L1620 520" fill="none" stroke="#ff8a2a" strokeWidth={3} strokeOpacity={fire * (0.35 + 0.5 * flick)} style={{filter: 'drop-shadow(0 0 10px #ff7a1a)'}} />
+				) : null}
 				{dawn > 0
 					? Array.from({length: 6}, (_, i) => <circle key={i} cx={900 + i * 60} cy={400 - i * 70 - dawn * 40} r={70 + i * 30} fill="#4d4945" fillOpacity={0.35 * dawn} />)
 					: null}
@@ -423,6 +475,8 @@ export const Fire: React.FC<{redAt?: number; engA?: number; engB?: number; dawnA
 					const x = -40 + 1300 * t;
 					return <circle key={i} cx={x} cy={940 - (x * 180) / 1920} r={9} fill="#ff3a2a" style={{filter: 'drop-shadow(0 0 12px #ff3a2a)'}} />;
 				})}
+				{/* fine archival grain over the whole scene, new each frame */}
+				<rect x={0} y={0} width={1920} height={1080} filter="url(#fire-grain)" opacity={0.07} style={{mixBlendMode: 'overlay'}} />
 			</svg>
 			{f >= engA && dawn === 0 ? <Tab text={`${Math.min(15, Math.floor(tw(f, engA, engB, 0, 15, (t) => t)))} FIRE ENGINES`} x={140} y={180} at={engA} size={60} mono /> : null}
 		</AbsoluteFill>

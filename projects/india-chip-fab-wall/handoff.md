@@ -1,7 +1,43 @@
-# Handoff · india-chip-fab-wall (session closed 30 NOV 2026, about 3:45 PM IST)
+# Handoff · india-chip-fab-wall (updated 1 DEC 2026, Claude took over from Antigravity)
 
 **Title (locked):** India's ₹91,000 Cr Chip Fab. Why Only 28 nm? · Test & Compare "28 NM WALL" vs "WHY NOT THIS?"
 · playlist "Practical India | Hard Truths, Simply Explained".
+
+## 1 DEC: what happened between 30 NOV and now
+- The owner tried Google Antigravity on 30 NOV evening. It prepared H3, rendered the 4K thumb plate (now
+  `assets/media/photos/h1_thumb.png` and Drive `render-media/photos/`), made thumbnails (Drive `youtube/`, still on the
+  plate), rendered **r01** and **r02** (Drive `renders/`), and committed `GEMINI.md` and `.agents/` (its own rules).
+  The owner was not satisfied and handed back to Claude.
+- **r02 kept** (reasons look like owner feedback): real footage in place of several drawings in the open (S1 repair
+  footage, S4 Tata staff, S9 PCB), watermarked spans out (the SCL clips carry an NDTV strip, the DholeraTimes aerial a
+  `dholeratimes.com` mark), H3 and the brush capped so they stop repeating, a quieter, more emotional score (the bus
+  about 26 dB under the voice; tracks in `sound/music_manifest.csv`), the small pill bottom-left.
+- **r02 broke, fixed in r03:** first frame no longer the thumbnail's subject; a London (UCL) and a US Fermilab
+  accelerator cleanroom under "SCL Mohali still works today" and "India has been printing chips…"; the LVM3 photo under
+  "ISRO MISSION CONTROL · 23 AUG 2023"; the paint-brush metaphor told over a photo; empty plates at S3, S52, S138, S161,
+  S162; a false-colour 304 Å Sun labelled "the Sun's surface"; a rainbow plate texture; lens ticks and plant clicks left
+  in the mix for shots it had removed; the pill moved off the owner's ch.4 slot onto a mislabelled shot.
+- **The SCL spans are cropped now** (6 % off the top, `crop=1806:1016:57:64`): the NDTV strip is gone; the originals
+  are in Drive `superseded/render-media-r02/clips/`. The DholeraTimes aerial stays out.
+- **SFX were never in Drive:** re-fetched from Freesound (same CC0 pages) and backed up to Drive `sound/sfx/`, the room
+  tones rebuilt from them (`room_hvac` = fs_hvac twice with a 3 s crossfade; `room_coldwind`, `room_saltwind`,
+  `room_city` = 40 s from fs_coldwind, fs_desertwind, fs_city). Music is pulled by file from Music-Library
+  (`forensic/`, `bharat/`, `blueprint/`, `practical/`): `fx02 fx04 bh04 bh06 bp03 bp06 pr10` are not in
+  `config/music_library.csv`, so `music_pull.sh` refuses them; copy them with rclone by path.
+- **r03 720p** renders from branch `ccr-28904204-moiie0` (Drive `renders/chip_720p_r03.mp4`), then our review, the
+  Gemini cut-audit, the owner.
+
+## r04 (1 DEC, after the owner's full-motion audit of r03: audio, pacing, footage, brush, plasma, pill APPROVED)
+- **Do not touch** the VO, `timing.json` or the mix (owner). r04 is picture only; the Drive `mix/mix.wav` is r03's.
+- Owner's fixes: the CGI chip cut off the end of `TATA_staff` (trimmed to 4.2 s; SCL bay at S5 "print", the
+  cleanroom robots from S57); no second minister clip (SCL wafer holds through S66); our H3 lens in place of the TNW
+  lens photo (S65, S72); S151 navy radar drawn (`NavyRadar`, ILLUSTRATION: no clean licensed warship clip; Pixabay's
+  are AI and failed the bar; Higgsfield has 0 credits); `server_board` cropped to the lower-left 72% (no DELL logo);
+  the 1989 fire with rising smoke, flickering firelight and grain (`Fire`); Aditya-L1 cropped to the diagram.
+- Ours: H2 EUV relit and rendered on **Modal L4s** (owner: heroes on Modal; OIDN denoiser fix; 24.5 s a frame,
+  ~US$0.75); the thumb plate relit (deeper violet), thumbnails rebuilt (`youtube/make_thumbs.py`, Drive `youtube/`).
+- Owner policy, 1 DEC (final): no AI-generated realistic footage or images, only uses that keep YouTube's AI-use
+  answer No (PLAYBOOK §11). r04 complies: the radar is a drawn illustration, the fire stylised animation.
 
 ## Where it stands (all approved stages done; the cut is next)
 | Stage | State |
