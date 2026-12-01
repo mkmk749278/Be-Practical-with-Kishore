@@ -273,7 +273,7 @@ export const Plate: React.FC<{children?: React.ReactNode; dur: number; seed?: st
 				{bg && bg !== 'none' ? (
 					<Img
 						src={staticFile(`assets/media/photos/${bg}`)}
-						style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', opacity: 0.22, filter: 'contrast(1.1) saturate(0.75) brightness(0.85)'}}
+						style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', opacity: 0.12, filter: 'grayscale(1) contrast(1.1) brightness(0.8)'}}
 					/>
 				) : null}
 				{children}

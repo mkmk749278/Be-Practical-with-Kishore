@@ -2,138 +2,6 @@
  "_why": "Every visual event has a sound (PLAYBOOK \u00a712); the motif from sound/make_cues.py, the rest from the Gemini by-ear list, verified by us.",
  "cues": [
   {
-   "at": 18.6,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 18.683,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 18.767,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 18.85,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 18.933,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 19.017,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 19.1,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 19.183,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 19.267,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 19.35,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 19.433,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 19.517,
-   "file": "assets/sfx/fs_switch.mp3",
-   "gain_db": -30,
-   "highpass": 400,
-   "motif": "plant lights (switch clicks, Gemini)"
-  },
-  {
-   "at": 37.736,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 38.843,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 39.95,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 41.057,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 192.937,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 193.79,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 194.642,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 204.4,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
    "at": 216.375,
    "file": "assets/sfx/tick.wav",
    "gain_db": -24,
@@ -153,18 +21,6 @@
   },
   {
    "at": 220.971,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 225.3,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 226.967,
    "file": "assets/sfx/tick.wav",
    "gain_db": -24,
    "motif": "stage step"
@@ -224,30 +80,6 @@
    "motif": "4 strokes"
   },
   {
-   "at": 447.05,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 448.508,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 449.967,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
-   "at": 451.425,
-   "file": "assets/sfx/tick.wav",
-   "gain_db": -24,
-   "motif": "stage step"
-  },
-  {
    "at": 574.68,
    "file": "assets/sfx/tick.wav",
    "gain_db": -24,
@@ -258,17 +90,6 @@
    "file": "assets/sfx/tick_falter.wav",
    "gain_db": -24,
    "motif": "the tick falters"
-  },
-  {
-   "at": "s:1",
-   "file": "assets/sfx/fs_unclip.mp3",
-   "gain_db": -20,
-   "foley": true,
-   "trim": [
-    3.13,
-    3.5
-   ],
-   "highpass": 300
   },
   {
    "at": "w:17:open",
@@ -515,7 +336,7 @@
    "highpass": 250
   },
   {
-   "at": "s:132",
+   "at": "s:133",
    "file": "assets/sfx/fs_paperslide.mp3",
    "gain_db": -24,
    "foley": true,
@@ -612,13 +433,6 @@
     13.31
    ],
    "lowpass": 4000
-  },
-  {
-   "at": "w:88:change",
-   "file": "assets/sfx/fs_pendown.mp3",
-   "gain_db": -24,
-   "foley": true,
-   "highpass": 200
   },
   {
    "at": "w:104:first",

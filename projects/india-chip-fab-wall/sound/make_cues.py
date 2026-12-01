@@ -45,13 +45,9 @@ def rate(dur_frames, start_at):  # kit.tsx fitRate: slowed (never below 0.5) so 
 
 
 # the lens shots in the scenes: (frame the shot is full on, frame it ends, hero second at its first full frame)
+# (r03, 1 DEC: only the lens shots the scenes still hold; r02 cut H3 to two appearances to stop it repeating)
 H3 = [
-    (pre(w0(12, "under")), pre(s0(14)), 0.0),
-    (s0(62), s0(63), 0.5),
-    (s0(66), pre(w0(66, "wafer")), 0.4),
     (s0(70), pre(w0(71, "one hundred")), 0.0),
-    (s0(72), s0(73), 1.6),
-    (s0(142), s0(144), 0.0),
     (s0(180), s0(182), 0.0),
 ]
 cues = []
@@ -65,10 +61,7 @@ for a, b, st in H3:
 for i, k in ((81, 2), (82, 3), (83, 4)):
     for j in range(k):
         cues.append({"at": round(s1(i) / FPS + 0.04 + 0.11 * j, 3), "file": "assets/sfx/tick.wav", "gain_db": -24, "motif": f"{k} strokes"})
-# the twelve plants light one by one (S4), softer
-a, b = w0(4, "twelve"), s1(4) + 20
-for i in range(12):
-    cues.append({"at": round((a + (b - a) * i / 12) / FPS, 3), "file": "assets/sfx/fs_switch.mp3", "gain_db": -30, "highpass": 400, "motif": "plant lights (switch clicks, Gemini)"})
+# (the twelve plant clicks at S4 went with the plant tiles: S4 is now Tata's own people, r02)
 # the falter: the bridge, after "A chip tool feels that same drop."
 cues.append({"at": round(s1(180) / FPS + 0.15, 3), "file": "assets/sfx/tick_falter.wav", "gain_db": -24, "motif": "the tick falters"})
 
@@ -83,8 +76,7 @@ def cue(at, f, g, **k):
     fol.append({"at": at, "file": F + f, "gain_db": g, "foley": True, **k})
 
 
-# the phone's back cover lifts (S1, S17)
-cue("s:1", "fs_unclip.mp3", -20, trim=[3.13, 3.5], highpass=300)
+# the phone's back cover lifts (S17; S1 is real repair footage since r02, its own sound is the picture)
 cue("w:17:open", "fs_unclip.mp3", -20, trim=[4.85, 5.22], highpass=300)
 # the 1989 fire: crackle (when the file is in), engines far off, the grey morning wind; the tick stays silent
 cue("w:39:turned-0.2", "fs_fire.mp3", -28, to="s:42", trim=[2.0, 27.0], lowpass=3000, fade_out=1.5)
@@ -101,14 +93,14 @@ flips(w0(176, "middle"), 12, 1)
 # Dholera's salt land at dawn
 cue("w:49:dholera-0.5", "room_saltwind.wav", -30, to="s:50+1", bandpass=[100, 3000], fade_out=2.0)
 # each document laid on the bench: a paper slide, six takes so no two sound alike
-for (anchor, t) in zip(["s:53", "s:77", "s:111", "s:132", "s:144", "s:164"], [0.15, 1.92, 3.99, 5.77, 6.87, 8.46]):
+for (anchor, t) in zip(["s:53", "s:77", "s:111", "s:133", "s:144", "s:164"], [0.15, 1.92, 3.99, 5.77, 6.87, 8.46]):
     cue(anchor, "fs_paperslide.mp3", -24, trim=[t - 0.02, t + 0.9], highpass=250)
 # the ruler slides away ("not a ruler")
 cue("w:76:ruler", "fs_objslide.mp3", -22, trim=[11.3, 12.1], highpass=200)
 # the brush: the one line (S68), then the four strokes (S80–S83), low-passed so it reads as a thick brush
 for (anchor, t) in zip(["w:68:draw", "w:80:again", "w:81:two", "w:82:three", "w:83:four"], [2.98, 7.54, 10.31, 12.01, 12.76]):
     cue(anchor, "fs_pencil.mp3", -22, trim=[t - 0.03, t + 0.55], lowpass=4000)
-cue("w:88:change", "fs_pendown.mp3", -24, highpass=200)  # the thick brush laid down
+# (S88 "change the brush" is the real EUV tool since r02: no pen-down)
 # the EUV source: the laser's two pulses on the picture's own frames, the plasma's bloom out of the one silence
 cue("w:104:first", "fs_spark.mp3", -21)
 cue("w:105:second", "fs_spark.mp3", -17)

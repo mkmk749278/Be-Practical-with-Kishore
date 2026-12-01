@@ -299,8 +299,8 @@ export const Sun: React.FC<{at?: number}> = ({at = 0}) => {
 				}}
 			>
 				<Img
-					src={staticFile('assets/media/photos/nasa_sdo_sun.jpg')}
-					style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 44%', transform: 'scale(1.16)'}}
+					src={staticFile('assets/media/photos/nasa_sdo_hmi_sun.jpg')}
+					style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 50%', transform: 'scale(1.07)'}}
 				/>
 			</div>
 			<svg width={1920} height={1080} style={{position: 'absolute'}}>
