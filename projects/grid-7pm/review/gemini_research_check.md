@@ -25,3 +25,18 @@ Gemini's reply: `review/gemini_research.md` (completed 20:14 IST). Each lead ope
 3:45 PM, ₹1.56 at 1 PM, ₹10 at 6:30 PM, net-load peak 10:45 PM). The IGEF report gives us the machine's own
 evidence from Indian test runs: hot reheater steel at the start of the ramp, the acid dew point at low load, the
 lurching feed pump, fatigue replacing creep. Both are sourced to documents we can show on screen.
+
+## Second pass: the owner's Deep Research dossier (79 pages, 1 DEC 22:27 IST)
+Drive: `research/gemini_deep_research_dossier_2026-12-01.pdf`. Leads opened by us:
+
+| Lead | Source opened | Our check |
+|---|---|---|
+| CEA wear-and-tear report link `cea.nic.in/api/dashboardReports/view-pdf/en/8fd44b31-…` | the report itself (20 pages) | **CONFIRMED and read.** Chair B.C. Mallick; NTPC's 692 tube leaks (FY22–Sep 2025, 6.68 a unit); correlation "could not be established"; Farakka-2 and Jhajjar-3 never below 55%; ~70% of issues not from flexing; stress builds mainly in start-ups and trips; one bad start-up can put up to 16 cycles on one part (Ramagundam 2017); Shree Cement's merchant plant runs ~45 MW (30%) by day and ~150 MW at night; curtailment over 23 GW. Now G12, G13, G27–G30 |
+| Record 270.8 GW solar hours and 253.3 GW non-solar, May 2026 | Rajya Sabha Unstarred Q 2545 (sansad.in) | **CONFIRMED** (G09). Exact date and 3:45 PM still rest on EAC-PM |
+| 2.57 GW deficit late Thursday 21 May; South Chennai cuts | Business Standard (Reuters) 22 MAY 2026 | **CONFIRMED** (G33) |
+| 10 PSPs 7,425.60 MW; Pinnapuram 1,680 MW in 2025; Tehri 750 MW 2025 + 250 MW 2026 | CEA "In Operation PSPs" table | **CONFIRMED** (G31). Tehri is complete |
+| Sardar Sarovar and Kadana do not pump: ~6 GW truly pumps | same table, footnote | **CONFIRMED** (G32; the subtraction is OUR CALCULATION) |
+| Dadri 40% and 3%/min "15 MW/Min" (CEA QRR 2019) | link returned an HTML stub | NOT CONFIRMED (IGEF G19 already covers Dadri) |
+| Batteries 5.3 GW / 14.5 GWh by 30 SEP 2026 | not opened | lead: conflicts with EAC-PM's 2.7 GW (different dates); open the source |
+| ₹14,500 crore VGF for 92 GWh (Cabinet) | not opened | lead: open the PIB release |
+| EAC-PM paper | eacpm.gov.in (503, broken certificate chain on the phone too) and web.archive.org (blocked from the cloud) | **PENDING**: an archived copy exists (12 OCT 2026); the owner can fetch it on the phone |
