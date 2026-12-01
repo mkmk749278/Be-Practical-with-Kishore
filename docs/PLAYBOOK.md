@@ -729,6 +729,9 @@ existing films**. Archived when done.
   were wrong). A reviewer's rewrite never adds a fact.
 
 ### 13.3 The Gemini handoff: Drive bus, Gmail bell (owner, 2026-11-26)
+- **One open request at a time** (2026-12-01): Drive keeps one `handoff/to_gemini.md` per film, so a second push
+  overwrites a request Gemini hasn't answered; when two gates are due together, send one combined request. *Why:* the
+  grid film's media-scout request was nearly replaced by the narration review the same evening.
 The owner's Gemini workspace agent (account memory, the three custom skills, Drive, YouTube search, live web, and it
 can listen to audio and watch video) does the **first pass** at eight gates, so the Claude session spends its usage
 on building, not on reading and watching. *Why:* the owner asked to "make films better, simpler, more optimised and

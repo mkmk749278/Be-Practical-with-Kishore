@@ -21,7 +21,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   (topic filter, media scout, ear and eye audits, analytics).
 - **Open film: `grid-7pm`** (the 7 PM grid; answers the chip film's bridge "Who keeps your lights on then?"). Angle
   picked by the owner (1 DEC): the coal boiler that must bend twice a day, the water battery as the turn, AI data
-  centres as the hook. Step 2 (research); the Gemini `research` handoff is out. Read `projects/grid-7pm/handoff.md`.
+  centres as the hook. **Plan approved (1 DEC):** "India Throws Away Solar. Why Short at Night?", thumbnail "7 PM?".
+  **Narration v1 written** (gates pass); one combined Gemini request (narration review, fact-check, media scout) is
+  out. Next: pull and check it, fix, the owner approves the narration, then audio. Read `projects/grid-7pm/handoff.md`.
 - **Rebuilt 2026-11-23** after GitHub disabled the old `Creator` repo: what is missing is in
   `docs/RECOVERY_2026-11-23.md`. To rebuild before they are needed: `scripts/yt_audience.py` and the Modal
   port for heavy renders (§14.1; `tools/modal/enhance.py` is its first piece). `vo_rejoin.py` was rebuilt on 25 NOV, `yt_upload.py` on 27 NOV.
