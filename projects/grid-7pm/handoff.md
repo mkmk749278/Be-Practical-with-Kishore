@@ -8,9 +8,9 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 1. **Angle picked by the owner (1 DEC):** the coal boiler that must bend, with the water battery as the turn and the AI
    data centres as the hook.
 2. **Done 1 DEC:** Gemini research pulled (`review/gemini_research.md`) and checked (`review/gemini_research_check.md`);
-   IGEF test-run report and four PIB releases confirmed, `claims.csv` now 26 rows. **The EAC-PM paper is still
-   unread by us** (eacpm.gov.in 503 and a broken certificate chain): the owner was given a Termux line to put it in
-   Drive `research/`; then confirm its ten lines (listed in the check file).
+   IGEF test-run report and four PIB releases confirmed, `claims.csv` now 26 rows. The EAC-PM paper was fetched
+   by the owner from the Internet Archive (Drive `research/eacpm_wp53.pdf`) and all ten lines confirmed. Also read:
+   the CEA wear-and-tear report, Rajya Sabha Q 2545, the CEA PSP table. `claims.csv` 43 rows. **Next: the plan.**
 3. `research/landscape.md`: what everyone says, the primary record (CEA thermal flexibility reports and the 40% roadmap,
    Grid-India daily reports, the EAC-PM 2026 paper, the 2012 blackout inquiry, CEA PSP status), our edge in one
    sentence, the objection ledger, the story bank (15+), pictures, `search_terms.md`, draft `claims.csv`.

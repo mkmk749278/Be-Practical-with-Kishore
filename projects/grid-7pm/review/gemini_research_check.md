@@ -39,4 +39,4 @@ Drive: `research/gemini_deep_research_dossier_2026-12-01.pdf`. Leads opened by u
 | Dadri 40% and 3%/min "15 MW/Min" (CEA QRR 2019) | link returned an HTML stub | NOT CONFIRMED (IGEF G19 already covers Dadri) |
 | Batteries 5.3 GW / 14.5 GWh by 30 SEP 2026 | not opened | lead: conflicts with EAC-PM's 2.7 GW (different dates); open the source |
 | ₹14,500 crore VGF for 92 GWh (Cabinet) | not opened | lead: open the PIB release |
-| EAC-PM paper | eacpm.gov.in (503, broken certificate chain on the phone too) and web.archive.org (blocked from the cloud) | **PENDING**: an archived copy exists (12 OCT 2026); the owner can fetch it on the phone |
+| EAC-PM paper | Internet Archive copy (12 OCT 2026), fetched by the owner on the phone, Drive `research/eacpm_wp53.pdf` | **CONFIRMED**: every one of the ten lines verbatim (G07, G08, G34–G43). Authors Sanjeev Sanyal and Satvik Dev, July 2026 |
