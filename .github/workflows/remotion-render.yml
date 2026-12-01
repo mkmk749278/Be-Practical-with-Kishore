@@ -140,5 +140,12 @@ jobs:
             --audio mix/mix.wav --out "${{ inputs.name }}" 2>&1 | grep -vE "differing memory|CGroup|MemAvailable|--memory flag|lower amount of memory"
           rm -rf out
           ffprobe -v error -show_entries format=duration,bit_rate:stream=codec_name,width,height,r_frame_rate -of compact "${{ inputs.name }}"
+      # 1 DEC: a 4K upload hung 20+ min (a 257 MB one takes 5 s): each try is capped, then retried, never left hanging
       - name: Film to Drive
-        run: scripts/upload_gdrive.sh --sub ${{ inputs.drive }}/renders "${{ inputs.name }}"
+        timeout-minutes: 30
+        run: |
+          for i in 1 2 3; do
+            timeout 600 scripts/upload_gdrive.sh --sub ${{ inputs.drive }}/renders "${{ inputs.name }}" && exit 0
+            echo "upload try $i failed or hung; retrying"; sleep 10
+          done
+          exit 1
