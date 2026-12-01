@@ -57,8 +57,8 @@ jobs:
       matrix:
         range: ${{ fromJson(needs.plan.outputs.shards) }}
     steps:
-      - uses: actions/checkout@v4.2.2
-      - uses: actions/setup-python@v5.3.0
+      - uses: actions/checkout@v5.0.1
+      - uses: actions/setup-python@v6.0.0
         with:
           python-version: "3.13"
       - name: Install Blender (bpy 5.2.2, as on Modal)
@@ -83,7 +83,7 @@ jobs:
       # uploads on 2026-10-27 and a whole run's frames were lost, so nothing leaves GitHub any more.
       - name: Upload shard
         if: always()
-        uses: actions/upload-artifact@v4.6.2
+        uses: actions/upload-artifact@v6.0.0
         with:
           name: ${{ inputs.shot }}_${{ matrix.range }}
           path: out/${{ inputs.shot }}

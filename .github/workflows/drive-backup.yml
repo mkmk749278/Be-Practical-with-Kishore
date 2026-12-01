@@ -26,7 +26,7 @@ jobs:
     steps:
       - name: Secret present
         run: '[ -n "$GDRIVE_RCLONE_TOKEN" ] || { echo "::error::repo secret GDRIVE_RCLONE_TOKEN is missing"; exit 1; }'
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v5.0.1
         with:
           fetch-depth: 0
       - name: Bundle every branch and commit

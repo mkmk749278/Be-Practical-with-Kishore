@@ -45,7 +45,7 @@ jobs:
     outputs:
       blocks: ${{ steps.p.outputs.blocks }}
     steps:
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v5.0.1
       - name: Secret present
         env:
           T: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
@@ -74,8 +74,8 @@ jobs:
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
     steps:
-      - uses: actions/checkout@v4.2.2
-      - uses: actions/setup-node@v4.1.0
+      - uses: actions/checkout@v5.0.1
+      - uses: actions/setup-node@v5.0.0
         with:
           node-version: "22.11.0"
       - name: Install
@@ -94,7 +94,7 @@ jobs:
           node scripts/render_shards.mjs projects/${{ inputs.film }}/remotion ${{ inputs.comp }} out --seconds 30 \
             --scale ${{ inputs.scale }} --crf ${{ inputs.crf }} --concurrency 4 --frames ${{ matrix.block }} --render-only \
             2>&1 | grep --line-buffered -vE "differing memory|CGroup|MemAvailable|--memory flag|lower amount of memory"
-      - uses: actions/upload-artifact@v4.6.2
+      - uses: actions/upload-artifact@v6.0.0
         with:
           name: shards_${{ matrix.block }}
           path: out/shard_*.mp4
@@ -114,14 +114,14 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && ffmpeg -version | head -1
-      - uses: actions/checkout@v4.2.2
-      - uses: actions/setup-node@v4.1.0
+      - uses: actions/checkout@v5.0.1
+      - uses: actions/setup-node@v5.0.0
         with:
           node-version: "22.11.0"
       - name: Install
         working-directory: projects/${{ inputs.film }}/remotion
         run: npm ci --no-audit --no-fund && npx remotion browser ensure
-      - uses: actions/download-artifact@v4.1.8
+      - uses: actions/download-artifact@v7.0.0
         with:
           pattern: shards_*
           path: out
