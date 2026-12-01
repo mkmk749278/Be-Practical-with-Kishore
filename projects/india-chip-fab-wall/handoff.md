@@ -88,3 +88,7 @@
 - The one wording point the owner may want in a re-take: "The smartphone in your pocket was India's top export" →
   "Phones like the one in your pocket…" (left as approved).
 - If the owner prefers the raw voice, `semi_vo_master.wav` (lock `a95ab6e6bc66`) is the trimmed raw master.
+
+## Released (1 DEC 2026)
+The owner rendered the 4K master and uploaded it: `xdbS5nnQeFQ`, public from 1 DEC, 16:44 IST. Studio at 24 h,
+7 d and 28 d. The repo's r04 is the last cut built here; the uploaded master is the record.

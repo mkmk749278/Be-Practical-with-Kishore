@@ -1,0 +1,31 @@
+# Handoff · grid-7pm (started 1 DEC 2026)
+
+**Where it stands:** Step 2 (research). `brief.md` written; angle picked; `research/landscape.md` draft 1 and a
+draft `claims.csv` (6 confirmed from CSE and Parliament, 12 leads). The Gemini `research` handoff
+was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7pm/handoff/to_gemini.md`).
+
+## Next steps, in order
+1. **Angle picked by the owner (1 DEC):** the coal boiler that must bend, with the water battery as the turn and the AI
+   data centres as the hook.
+2. **Done 1 DEC:** Gemini research pulled (`review/gemini_research.md`) and checked (`review/gemini_research_check.md`);
+   IGEF test-run report and four PIB releases confirmed, `claims.csv` now 26 rows. The EAC-PM paper was fetched
+   by the owner from the Internet Archive (Drive `research/eacpm_wp53.pdf`) and all ten lines confirmed. Also read:
+   the CEA wear-and-tear report, Rajya Sabha Q 2545, the CEA PSP table. `claims.csv` 43 rows. **Next: the plan.**
+3. `research/landscape.md`: what everyone says, the primary record (CEA thermal flexibility reports and the 40% roadmap,
+   Grid-India daily reports, the EAC-PM 2026 paper, the 2012 blackout inquiry, CEA PSP status), our edge in one
+   sentence, the objection ledger, the story bank (15+), pictures, `search_terms.md`, draft `claims.csv`.
+4. The plan (§5) with the locked promise. It must answer the chip film's bridge line: "Who keeps your lights on then?"
+
+## Open film before this one
+`india-chip-fab-wall` was released on 1 DEC (`xdbS5nnQeFQ`; the owner rendered and uploaded it).
+
+## Research notes (1 DEC)
+- **Unread primary sources:** eacpm.gov.in returned 503 (the EAC-PM paper); its certificate chain also fails curl. The
+  CEA wear-and-tear report PDF (`cea.nic.in/.../tprm/2026/08/18082026_Wear_and_Tear_Report_Final_2.pdf`) and the CEA PSP
+  status PDFs 404: find their new links on cea.nic.in. CSE *Flex to Fix* downloaded and read.
+- **Honesty point for the plan:** the boiler-damage story is contested. NTPC says flexing raises tube leaks (692 since
+  FY22); the CEA panel found no damage it could pin on 55% running. Say "not proven yet", never "bending cracks
+  India's boilers".
+- **Title risk:** PHWR (a breakthrough frame) has 998 views in 4 days; catapult (31K) and Arjun (18K) were "₹ X has no
+  Y". Keep the contradiction in this title: e.g. the ₹5,983 crore of sunlight thrown away at noon vs the shortage at
+  night.
