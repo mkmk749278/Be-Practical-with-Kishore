@@ -25,7 +25,12 @@ engineering behind India's biggest efforts.
   cynical; the engineers solving it are celebrated. Never mock a region, language, religion, caste or community.
 - **Playlists:** the weekly films go in **"Practical India | Hard Truths, Simply Explained"**; company and industrial
   histories in **"Built on Bharat | The Industrial Backbone"** (a playlist, not a channel; the Tata film is its anchor,
-  finished in the frozen `mkmk749278/Built-on-Bharat` repo). **No Shorts** (owner, 2026-11-05).
+  finished in the frozen `mkmk749278/Built-on-Bharat` repo).
+- **Shorts (owner, 1 DEC):** the weekly long film is the flagship; one vertical Short per film may follow 48–72 h
+  later (a channel-manifesto or one-fact Short) with **its own narration written for the Short**, never a cut of the
+  film's voice, ending on a funnel to the long film and the channel, linked through Studio's Related Video. *Why:* the
+  owner wants subscribers from Shorts viewers, and a Short narrated for its own 40 seconds sells the film better than a
+  clipped piece of it ("No Shorts", 05 NOV, ended 1 DEC).
 - **Not active:** Telugu films, Phone Consensus, 180-second explainers, money and rights explainers (rules and tools in
   `docs/archive/`; only if the owner brings them back).
 
@@ -340,6 +345,10 @@ mechanism. 15. Kishore beside the viewer, their own life, the honour defended wi
 - **Banned:** "Welcome to…", "In this video…", "Today we'll…", "Let us understand…", "Hello friends", "let me walk you
   through"; hype ("SHOCKED"); moreover, furthermore, delve, harnessing, imperative, thus, testament to; foreign slang;
   Hindi tags ("na", "yaar"). Place names close together sound like two places: name one.
+- **Talk, don't read** (owner, 1 DEC): spoken contractions (it's, can't, won't, here's, that's) and natural pivots
+  ("Wait, before you ask…", "Here's what surprised me…"), the long form kept for rare emphasis ("It is not cheap.").
+  *Why:* Gemini heard Akash reading an essay where the script said "It is… So…"; contractions are how an elder
+  brother talks. The check warns below 1.5 contractions per 100 words or when stiff pairs outnumber them.
 - `scripts/spoken_english_check.py projects/<slug>/vo.txt` measures this and must pass.
 
 ### 6.3 Writing for Akash (Eleven v4)
@@ -432,8 +441,8 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
 - **AI imagery** only where nothing real exists, never of a real person, never as evidence, labelled and logged. Never
   synthesise a real person's voice or quote.
 - **YouTube's AI-use answer is No** (owner, 2026-11-09): the narrator is a synthetic voice of no real person and the
-  reconstructions are our labelled animation. **Yes** if a film uses AI footage or images of a realistic scene or
-  alters real footage (Help 14328491). The public description never names AI tools.
+  reconstructions are our labelled animation. Realistic AI footage or images, or AI-altered real footage, would make
+  it **Yes** (Help 14328491), so they are **banned** (owner, 1 DEC; §11). The public description never names AI tools.
 - **Respect:** tragedies with dignity, no victims' faces for shock, every figure attributed; politics with facts, not
   party colours; real people in news footage never under a verdict graphic.
 
@@ -446,6 +455,10 @@ A forensic engineering look: a dark matte industrial base and the blueprint pale
 **colour means something:** amber heat, pressure and fuel; cyan current, data and flow; safety orange stress and faults;
 slate housings; white or green verified readouts. Each film adds its own accent, texture and motif. *Why:* a template
 look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets templated channels.
+- **The first frame (owner, 1 DEC):** the thumbnail's subject (§5). Where that subject is real, open on the real photo or
+  footage; a photoreal Blender hero opens the film only when it is the thumbnail, and otherwise comes after the real
+  hook to show the inside of the machine. (Gemini's "real footage by 0:02, never Blender at 0:00" was weighed and
+  not taken: the chip film's thumbnail is the Blender wafer and the owner approved that opening.)
 
 ### 9.2 A film, never a slide deck
 - **Three layers in every frame:** a moving base (footage, an animated photo, a 3D scene), atmosphere (grain, ~30%
@@ -543,6 +556,7 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 - Shared components live in `lib/remotion/`. Remotion is free for us (up to 3 employees).
 
 ### 10.3 Blender hero shots
+- **Where a hero sits:** inside the machine, after the real hook, unless the hero is the thumbnail's subject (§9.1).
 - `bpy==5.2.2` in its own venv; fixed seed, no simulation bakes, so frames repeat exactly. 8 samples + adaptive
   sampling + reduced bounces + OpenImageDenoise looked like 32 samples at 40% of the time.
 - **The photoreal floor** (owner, 2026-11-15: primitives in flat light "read as a slide"): scanned CC0 textures (Poly
@@ -900,7 +914,7 @@ Only lessons that fit no rule above; the October log is in `docs/archive/PLAYBOO
   (`yt_audience.py`, `vo_rejoin.py`, `yt_upload.py`) were lost and must be rebuilt. Hence §14.1 and §14.3.
 - **2026-11-23, the channel on YouTube:** 548 subscribers, 174,492 views. Catapult 22,774 views and 101 comments in six
   days; Arjun 4,572 in one; AIP 9,520; Matsya 959. A one-minute Tejas Short went public on 16 NOV (871 views), and a
-  1:09 channel trailer sits unlisted, so §1's "No Shorts" needs the owner's word.
+  1:09 channel trailer sits unlisted, so §1's "No Shorts" needed the owner's word (given 1 DEC: Shorts allowed, §1).
 - **2026-11-17:** the carrier-catapult film went public (`7n1ECxfW-2o`); the Arjun film was chosen after the channel
   research (`projects/channel-research/2026-11-17/`).
 - **2026-11-14:** Matsya's title changed by the owner to "How India Built a Submarine to Survive 6,000 Meters"; an

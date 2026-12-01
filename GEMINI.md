@@ -10,7 +10,8 @@
 - **Channel:** **Be Practical with Kishore**
   - Weekly flagship films → **"Practical India | Hard Truths, Simply Explained"**
   - Company & industrial histories → **"Built on Bharat | The Industrial Backbone"** (playlist, not a separate channel)
-  - **No Shorts.** Alternate honest bottleneck films with breakthrough/civilian-infrastructure films (never two "India can't" films in a row; never a third engine film running).
+  - **Shorts (owner, 1 DEC):** the weekly long film is the flagship; one vertical Short per film may follow 48–72 h later (a channel-manifesto or one-fact Short) with **its own narration written for the Short**, never a cut of the film's voice, ending on a funnel to the long film and the channel, linked through Studio's Related Video.
+  - Alternate honest bottleneck films with breakthrough/civilian-infrastructure films (never two "India can't" films in a row; never a third engine film running).
 - **Formula:** One piece of hard physical Indian engineering (defense, energy, pharma, semiconductors, rail, space, heavy industry) under extreme heat, pressure, or mechanical stress that holds a national effort hostage.
 - **Voice & Tone:** Warm senior-engineer / elder-brother Indian English ("Kishore beside the viewer"). Grounded pride + radical honesty. **Zero sodhi:** no fluff, no chest-thumping, no unexplained jargon, no teacher/newsreader tone.
 - **Mandatory Cultural & Visual Anchors:**
@@ -53,6 +54,7 @@
   - All numbers, units, and currency in **spoken words** (no digits, `₹`, `$`, `%`, `!`, quotes, brackets, or semicolons in `vo.txt`).
   - Acronyms follow `config/pronunciation.csv` strictly (hyphenated letters like `D-R-D-O`, `H-A-L`, `U-P-I`; word acronyms like `Isro`, `Nasa`, `Bhel`, `Barc`).
   - Sentence length `<= 25` words; varied rhythm (never 3 same-length sentences in a row); no banned openers ("Welcome to...", "In this video...", "Hello friends") or Hindi tags ("na", "yaar").
+  - **Talk, don't read** (owner, 1 DEC): spoken contractions (it's, can't, won't, here's, that's) and natural pivots ("Wait, before you ask…", "Here's what surprised me…"); the long form only for rare emphasis (`spoken_english_check.py` warns).
   - Pass `spoken_english_check.py` before recording.
 - **Audio Production & Integrity:**
   - Record in as few takes as possible (1 take under 10,000 chars, or chapter-split blocks via `scripts/vo_blocks.py` + `scripts/eleven_tts.py`).
@@ -76,8 +78,9 @@
 ## 5. Facts, Honesty, Packaging & Release
 
 - **Facts (`claims.csv`):** Every factual line has a row (`id, claim, on_screen, timecode, status, source_url, source_quote, note`). Run `scripts/claims_check.py` before every render. Run the **fresh-facts gate** within 24h before upload on any moving rows (`fresh`).
+- **Cold open (owner, 1 DEC):** the first frame is the thumbnail's subject; prefer a real photo or footage where the thumbnail's subject is real; a photoreal Blender hero opens the film only when it is the thumbnail.
 - **Honesty Labels:** `ILLUSTRATIVE FOOTAGE`, `ILLUSTRATION`, `ILLUSTRATION · SIMPLIFIED`, `OUR CALCULATION`, `FROM AN EARLIER FILM`. Headline numbers show `SOURCE · ...` on first mention.
-- **YouTube AI Disclosure:** Answer **No** unless realistic AI scenes or altered real footage are used. Never mention AI tools in public descriptions.
+- **No realistic or photoreal AI images or AI video, ever** (owner, 1 DEC), so YouTube's "altered or synthetic content" answer stays cleanly **No** (YouTube Help 14328491) with no risk to YPP or viewer trust. Allowed: our animation, Blender without generative AI, colour, grain, upscaling, voice repair, AI help with script and captions. Never mention AI tools in public descriptions.
 - **Packaging (`youtube/metadata.json`):**
   - Title `< 45` chars (household name + number + contradiction; no `!`, no channel suffix).
   - Thumbnails: **1280x720 JPG** (main + 2 challengers) built in `youtube/thumb/`, `<= 3` words, bright/warm raw photo or hero render, bottom-right clear, verified via `scripts/thumb_feed.py` (`feed_mobile.jpg`, `feed_small.png` / `thumbs_168px_check.png`).
@@ -95,5 +98,5 @@
   - **Mandatory Text/Facts Backup:** Run `scripts/drive_text_backup.sh <slug>` after every change to `claims*.csv`, `research/`, `narration*.md`, `vo.txt`, captions, or `youtube/` text, and at every stage end.
 - **Media Never in Git:** All media/audio/renders stay in gitignored `assets/` and Google Drive.
 - **Git Discipline:** Work on a branch; commit & push at least every 30–45 min and at stage end; merge to `main` via PR the same day; keep `projects/<slug>/handoff.md` and `treatment.md` current.
-- **Render Compute:** Heavy renders run on GitHub Actions (`blender-render.yml`, `remotion-render.yml`, `render-film.yml`) capped at **<= 15 concurrent runners** (`workflow_dispatch`, workflows must be on `main`). Modal (`tools/modal/enhance.py`) handles voice enhancement. Note: use `gh api` (REST) for workflow dispatches.
+- **Render Compute:** Blender heroes render on **Modal L4 GPUs** (`modal-blender.yml` → `tools/modal/blender.py`; a 10-frame bench and its cost first; owner, 1 DEC). Review parts and the master run on GitHub Actions (`remotion-render.yml`, `render-film.yml`) capped at **<= 15 concurrent runners** (`workflow_dispatch`). Modal (`tools/modal/enhance.py`) also handles voice enhancement. Note: use `gh api` (REST) for workflow dispatches.
 - **Gemini Handoff:** `scripts/gemini_handoff.sh new/push/pull <slug> <task>` for `research`, `narration-review`, `fact-check`, `audio-audit`, `cut-audit`, `fresh-facts`, `analytics-audit`. Check every note against primary sources & rendered frames in `review/gemini_<task>_check.md`.
