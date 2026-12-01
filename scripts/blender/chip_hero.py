@@ -412,7 +412,7 @@ def build_thumb(a, sc, cam):
 
     # Wafer upright in an edge-grip stand on the steel bench, rotated (-15 deg) to catch rich warm gold & rainbow sheen
     rot_z = math.radians(-15)
-    wafer((0.0, 0.0, R_WAFER + 0.015), rot=(math.pi / 2, 0, rot_z), irid_boost=0.85)
+    wafer((0.0, 0.0, R_WAFER + 0.015), rot=(math.pi / 2, 0, rot_z), irid_boost=0.5)
     grip = mat("grip", (0.08, 0.08, 0.09), 0.35)
     for x in (-0.068, 0.068):
         box(f"finger{x}", (x * math.cos(rot_z), x * math.sin(rot_z), 0.015),
@@ -449,8 +449,8 @@ def build_thumb(a, sc, cam):
                        _math(nt, "ADD", 0.72, _math(nt, "MULTIPLY", nz_v.outputs["Fac"], 0.45)))
     alpha = _math(nt, "MULTIPLY", rx.outputs["Result"], rz.outputs["Result"])
     em = nt.nodes.new("ShaderNodeEmission")
-    em.inputs["Color"].default_value = (0.36, 0.07, 1.0, 1)
-    nt.links.new(streak_str, em.inputs["Strength"])
+    em.inputs["Color"].default_value = (0.22, 0.02, 1.0, 1)
+    nt.links.new(_math(nt, "MULTIPLY", streak_str, 0.55), em.inputs["Strength"])  # r04: dimmer = deeper violet (AgX washes bright violet to lavender)
     tr = nt.nodes.new("ShaderNodeBsdfTransparent")
     mx = nt.nodes.new("ShaderNodeMixShader")
     nt.links.new(_math(nt, "MULTIPLY", alpha, 0.88), mx.inputs["Fac"])
@@ -464,8 +464,8 @@ def build_thumb(a, sc, cam):
     vwall.visible_glossy = False
 
     # Lighting: broad warm amber-gold softbox in the wafer's (-X, -Y) mirror cone (rich gold sheen on dark silicon)
-    light("AREA", (-0.68, -0.35, 0.34), (0.0, 0.0, 0.16), 34, (1.0, 0.70, 0.24), size=0.55)
-    l_spec = light("AREA", (-0.28, -0.85, 0.24), (0.0, 0.0, 0.16), 11, (1.0, 0.74, 0.26), size=1.10)
+    light("AREA", (-0.68, -0.35, 0.34), (0.0, 0.0, 0.16), 60, (1.0, 0.70, 0.24), size=0.55)
+    l_spec = light("AREA", (-0.28, -0.85, 0.24), (0.0, 0.0, 0.16), 38, (1.0, 0.70, 0.22), size=1.10)  # r04: gold face
     l_spec.data.shape = "RECTANGLE"
     l_spec.data.size_y = 0.95
     l_spec.visible_diffuse = False
