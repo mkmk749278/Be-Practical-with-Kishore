@@ -92,6 +92,25 @@ Watch it in full as the viewer on a family TV, then as a phone viewer.
 2. Where viewers leave (timestamps) and why, from the film itself.
 3. Three changes for the next film, most valuable first.
 
+## task: media-scout
+## Files in Drive to inspect
+- The approved plan and shot list: <fill: Drive link to plan.md / word_map.md copy in Creator/English/<slug>/repo/>
+
+## Specific checks requested
+1. For every beat in the shot list, find real footage or photos of the real Indian place, machine or people, in this
+   order: Indian government and agencies (PIB, GODL-India, ISRO, DRDO, Indian Navy/MoD, ministries), Wikimedia Commons,
+   YouTube videos marked Creative Commons ("Reuse allowed"), Pexels/Pixabay real footage (never AI-generated), NASA/ESA.
+   Only if nothing licensed shows the real Indian subject: a news or company video for a short excerpt (at most 5 s,
+   no logo or ticker in the span, credited on screen).
+2. Watch every span yourself and give exact seconds (MM:SS-MM:SS) where the picture is clean: no watermark, ticker,
+   logo, burned-in text, foreign site passed off as Indian, or AI-generated look. Say what is in the frame.
+3. Return ONE click-to-copy Termux line for all YouTube spans, in exactly this form (the owner runs it once on the
+   phone; it downloads only the ranges over the phone's Indian mobile network and puts them in Drive footage/):
+   curl -sL https://raw.githubusercontent.com/mkmk749278/Be-Practical-with-Kishore/main/scripts/termux_fetch_to_drive.sh | bash -s -- English/<slug> "URL@MM:SS-MM:SS" "URL@MM:SS-MM:SS"
+4. A table: beat, source URL, licence, span, what is in it, the on-screen credit.
+5. For each Freesound sound you suggest: the page URL and its licence (CC0 only).
+Do not suggest AI-generated images or video of any kind.
+
 ## task: second-opinion
 ## Files in Drive to inspect
 - <fill: Drive links>

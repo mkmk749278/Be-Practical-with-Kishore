@@ -1,7 +1,8 @@
-# Workspace Rules: Be Practical with Kishore
+# Gemini's brief: Be Practical with Kishore
 
 > **Strict Channel Isolation:** This file applies ONLY to `Be-Practical-with-Kishore`. Do not reference any other channel or repository anywhere in this workspace.
-> **Authoritative Docs:** `CLAUDE.md` and `docs/PLAYBOOK.md` remain the canonical channel specification. Every existing rule, script, and convention in those files stays active; this `GEMINI.md` summarizes and enforces them for Google Antigravity sessions.
+> **Authoritative Docs:** `CLAUDE.md` and `docs/PLAYBOOK.md` remain the canonical channel specification. Every existing rule, script, and convention in those files stays active; this `GEMINI.md` is the short brief for the owner's Gemini workspace agent, kept in step with `CLAUDE.md` (owner, 1 DEC).
+> **The studio (owner, 1 DEC):** Kishore (Android phone, Termux) · Claude Code (creative director and builder) · Gemini (topic filter, media scout, ear and eye audits, analytics). Antigravity is retired: no Antigravity or `for_laptop.md` handoffs.
 
 ---
 
@@ -16,6 +17,7 @@
 - **Voice & Tone:** Warm senior-engineer / elder-brother Indian English ("Kishore beside the viewer"). Grounded pride + radical honesty. **Zero sodhi:** no fluff, no chest-thumping, no unexplained jargon, no teacher/newsreader tone.
 - **Mandatory Cultural & Visual Anchors:**
   - Real Indian footage & real Indian people at work in every chapter; named Indian towns and states.
+- **5-point topic filter (weekly films only; Built on Bharat is set aside):** a present-tense hook live in India now; a contradiction under 45 characters (household subject + hard ₹ or unit number vs one physical bottleneck); a personal daily stake; white space on YouTube; real visual proof we can source. 5/5 or no film (PLAYBOOK §1.4).
   - Comparisons from Indian life (autorickshaws, buffalo, local scale), never foreign stand-ins.
   - **Official India Map Boundary Only:** Natural Earth India POV (`ne_10m_admin_0_countries_ind.geojson`), real satellite ground (`assets.science.nasa.gov` / `scripts/bluemarble_india.py`), DataMeet CC0 rail lines. Never draw India from memory.
   - Indian formatting: `₹` with Indian grouping (`₹1,25,000`), lakh/crore, day-first dates (`15 AUG 1947`).
@@ -71,7 +73,7 @@
 - **Channel Mix Calibration (PLAYBOOK §12 + Gate 3):**
   - Master loudness **-14.0 LUFS** integrated, **<= -1.5 dBTP** true peak (limiter -2.5 dBTP / -1.0 dBTP ceiling), **LRA 2.0–5.0 LU**.
   - Voice EQ: high-pass 70 Hz, +1.5–2.5 dB near 120 Hz, de-ess 6–8 kHz, 2:1–3:1 compression; never pitch-shift.
-  - Music bed steady with 2 s equal-power crossfades; low-passed subtle SFX on drawn diagrams (0.5–1.6 kHz, **>= 4 dB** under voice local RMS). Only planned silence: `1.0 s` before a major mechanical reveal.
+  - **Music about 24 dB under the voice in speech, about 17 dB under in pauses** (the owner-approved chip r03 mix), one emotional bed per act shifting at the turns; 2 s equal-power crossfades; low-passed subtle SFX on drawn diagrams (0.5–1.6 kHz, **>= 4 dB** under voice local RMS). Only planned silence: `1.0 s` before a major mechanical reveal.
 
 ---
 
@@ -83,9 +85,10 @@
 - **No realistic or photoreal AI images or AI video, ever** (owner, 1 DEC), so YouTube's "altered or synthetic content" answer stays cleanly **No** (YouTube Help 14328491) with no risk to YPP or viewer trust. Allowed: our animation, Blender without generative AI, colour, grain, upscaling, voice repair, AI help with script and captions. Never mention AI tools in public descriptions.
 - **Packaging (`youtube/metadata.json`):**
   - Title `< 45` chars (household name + number + contradiction; no `!`, no channel suffix).
-  - Thumbnails: **1280x720 JPG** (main + 2 challengers) built in `youtube/thumb/`, `<= 3` words, bright/warm raw photo or hero render, bottom-right clear, verified via `scripts/thumb_feed.py` (`feed_mobile.jpg`, `feed_small.png` / `thumbs_168px_check.png`).
+  - Thumbnails: **1280x720 JPG** (main + 2 challengers), `<= 3` words, **prefer a real full-brightness photo** where a strong one exists, else our hero render (never AI, never a darkened composite, no micro-text under the time badge), bottom-right clear, verified via `scripts/thumb_feed.py` (`feed_mobile.jpg`, `feed_small.png` / `thumbs_168px_check.png`).
   - Description: 2–4 plain lines + chapters from `00:00` matched to exact uploaded file; zero links/hashtags/credits.
-  - Pinned comment within 60s in Kishore's voice + plain source links in first reply. Studio check at 24h, 7d, 28d.
+  - **Claude uploads** the owner-approved 4K Private and scheduled via `scripts/yt_upload.py` (SRT, playlist, AI answer No); the owner adds Test & Compare, the end screen and pins Kishore's comment (plain source links in his first reply) within 60 s of the slot. **Freeze title, thumbnail and description during a Browse seed wave.** Studio check at 24h, 7d, 28d.
+- **Footage licences:** commercial-safe first (PIB, GODL-India, ISRO, DRDO, Navy/MoD, Wikimedia, YouTube CC, real Pexels/Pixabay, NASA/ESA, CC0 sound); a news or company excerpt only where nothing licensed shows the real Indian place or people: at most about 5 s, no logo or ticker in the span, credited on screen.
 
 ---
 
@@ -99,4 +102,5 @@
 - **Media Never in Git:** All media/audio/renders stay in gitignored `assets/` and Google Drive.
 - **Git Discipline:** Work on a branch; commit & push at least every 30–45 min and at stage end; merge to `main` via PR the same day; keep `projects/<slug>/handoff.md` and `treatment.md` current.
 - **Render Compute:** Blender heroes render on **Modal L4 GPUs** (`modal-blender.yml` → `tools/modal/blender.py`; a 10-frame bench and its cost first; owner, 1 DEC). Review parts and the master run on GitHub Actions (`remotion-render.yml`, `render-film.yml`) capped at **<= 15 concurrent runners** (`workflow_dispatch`). Modal (`tools/modal/enhance.py`) also handles voice enhancement. Note: use `gh api` (REST) for workflow dispatches.
-- **Gemini Handoff:** `scripts/gemini_handoff.sh new/push/pull <slug> <task>` for `research`, `narration-review`, `fact-check`, `audio-audit`, `cut-audit`, `fresh-facts`, `analytics-audit`. Check every note against primary sources & rendered frames in `review/gemini_<task>_check.md`.
+- **Media scout (step 7, the day the plan is approved, in parallel with the narration):** Gemini returns every beat's best real source, exact clean spans (no ticker, logo, burned-in text, foreign site passed off as Indian) and **one** click-to-copy Termux line (`scripts/termux_fetch_to_drive.sh English/<slug> "URL@MM:SS-MM:SS" …`); the owner runs it once on the phone's Indian mobile network and the clips land in Drive `footage/`.
+- **Gemini Handoff:** `scripts/gemini_handoff.sh new/push/pull <slug> <task>` for `research`, `media-scout`, `narration-review`, `fact-check`, `audio-audit`, `cut-audit`, `fresh-facts`, `analytics-audit`. Check every note against primary sources & rendered frames in `review/gemini_<task>_check.md`.
