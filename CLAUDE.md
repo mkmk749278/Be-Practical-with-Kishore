@@ -82,8 +82,8 @@ against them, everything else pays that promise. **Decide early, build once.** E
 
 ## Picture (§9, §10)
 - **A film, never a slide deck:** three layers in every frame, text at most 15%, no bullet lists, cards or icon grids,
-  no void (every object on a physical base), real before made, every comparison from Indian life. AI visuals fill
-  gaps only at a cinematic, near-real bar, every frame inspected, labelled ILLUSTRATION (owner, 1 DEC; §11).
+  no void (every object on a physical base), real before made, every comparison from Indian life. Never AI-generated
+  realistic footage or images: only what keeps YouTube's AI-use answer No (owner, 1 DEC; §11).
 - **Motion and smoothness:** visible motion every 3.5 s, no still over 1.5 s, no hold over 5 s; nothing pops, every
   visual grows with its phrase, nothing changes in dead silence, every sentence moves the picture.
 - **Word-by-word sync (the major part):** every name, number, place and verb gets its picture on its word, each

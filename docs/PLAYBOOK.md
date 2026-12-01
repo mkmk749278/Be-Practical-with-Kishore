@@ -560,13 +560,16 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 
 **Real before made:** real event footage → archive photos and documents → licensed stock → our animation and 3D → AI
 (only where nothing real exists, labelled). **Fact-check before sourcing.**
-- **AI visuals (owner, 1 DEC 2026):** allowed when real licensable footage is missing, slow to source or weaker, held to
-  a cinematic bar: film-graded and near-real to the eye; every frame inspected; reject warped hands or faces, melted
-  machinery (radars, turrets), gibberish text, plastic sheen, flicker or morphing. Keep strong real footage first; use AI
-  for gaps (a historical reconstruction such as the 1989 Mohali fire, a naval cutaway, an atmospheric establishing
-  shot). A subtle ILLUSTRATION label on every AI or reconstructed scene; motion one way, eased. A realistic AI scene in
-  the film makes YouTube's AI-use answer **Yes** (§8). *Seen 1 DEC:* most Pixabay "warship" clips are AI and failed
-  the bar (WWII hulls, melted anchors); the Higgsfield account has no credits (paid: ask first).
+- **AI only where YouTube's AI-use answer stays No (owner, 1 DEC 2026, replacing the same day's looser rule).**
+  YouTube (Help Center 14328491, read 1 DEC) requires "Yes" for AI content that seems realistic: a real person made
+  to say or do something, altered footage of a real event or place, a realistic scene that didn't occur, AI music that
+  is the main focus. So: **never AI-generated realistic footage or images** (no photoreal AI warship, no AI "archive"
+  of the 1989 fire). Allowed and still No: our animation and drawings ("an AI-generated or altered animation … in a
+  fully animated video" is exempt), Blender without generative AI, colour, grain and blur effects, upscaling and voice
+  or audio repair (the Modal enhance), AI help with script, ideas, title, thumbnail, infographic and captions. Grey,
+  kept as decided: AI background music (only music that is the main focus is listed); the synthetic narrator of no real
+  person (owner, 9 NOV: No; YouTube's 2024 blog lists a synthetic narrating voice under realistic likeness: watch for
+  tighter wording). *Seen 1 DEC:* most Pixabay "warship" clips are AI-generated: never usable.
 - **Where:** official and news footage (Dailymotion API + yt-dlp, archive.org, agency and government galleries: DRDO,
   ISRO, PIB); stock (Pixabay API via `scripts/stock_fetch.py`, Coverr, NASA, ESA CC BY-SA IGO, ESO CC BY, Prelinger);
   photos (Wikimedia Commons via `scripts/commons_fetch.py`, Openverse `license_type=commercial`, Library of Congress,

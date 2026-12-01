@@ -36,8 +36,8 @@
   the 1989 fire with rising smoke, flickering firelight and grain (`Fire`); Aditya-L1 cropped to the diagram.
 - Ours: H2 EUV relit and rendered on **Modal L4s** (owner: heroes on Modal; OIDN denoiser fix; 24.5 s a frame,
   ~US$0.75); the thumb plate relit (deeper violet), thumbnails rebuilt (`youtube/make_thumbs.py`, Drive `youtube/`).
-- Owner policy, 1 DEC: AI visuals allowed for gaps at a cinematic, near-real bar, labelled ILLUSTRATION (PLAYBOOK §11);
-  a realistic AI scene makes the YouTube AI-use answer Yes. r04 has none.
+- Owner policy, 1 DEC (final): no AI-generated realistic footage or images, only uses that keep YouTube's AI-use
+  answer No (PLAYBOOK §11). r04 complies: the radar is a drawn illustration, the fire stylised animation.
 
 ## Where it stands (all approved stages done; the cut is next)
 | Stage | State |
