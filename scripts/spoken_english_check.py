@@ -43,7 +43,11 @@ INDIAN_OK = {"rupee", "rupees", "lakh", "lakhs", "crore", "crores", "kirana", "c
              "dholera", "dholeras", "sanand", "mohali", "punjab", "gujarat", "mediatek", "dimensity", "zeiss", "isro",
              "chandrayaan", "aditya", "vikram", "raghuram", "rajan", "micron", "nanometre", "nanometres", "wafer",
              "wafers", "fab", "fabs", "silicon", "plasma", "ultraviolet", "wavelength", "transistor", "microcontrollers",
-             "memoranda", "aerospace", "eighties", "finer", "tata"}
+             "memoranda", "aerospace", "eighties", "finer", "tata",
+             # grid-7pm film subject words and names, said and shown (2026-12-01)
+             "dadri", "maithon", "andal", "farakka", "jhajjar", "kurnool", "pinnapuram", "tehri", "uttarakhand",
+             "jharkhand", "ramagundam", "gigawatts", "gigawatt", "megawatts", "boiler", "boilers", "turbine", "turbines",
+             "reheater", "flue", "hydro", "uttar", "pradesh", "bengal", "grid"}
 # Fancy words that make narration sound like a textbook; say the plain word instead.
 FANCY = {"utilize": "use", "utilise": "use", "commence": "start", "facilitate": "help", "subsequently": "then",
          "approximately": "about", "numerous": "many", "regarding": "about", "phenomenon": "thing", "conundrum": "puzzle",
