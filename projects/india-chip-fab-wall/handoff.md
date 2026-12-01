@@ -27,6 +27,18 @@
 - **r03 720p** renders from branch `ccr-28904204-moiie0` (Drive `renders/chip_720p_r03.mp4`), then our review, the
   Gemini cut-audit, the owner.
 
+## r04 (1 DEC, after the owner's full-motion audit of r03: audio, pacing, footage, brush, plasma, pill APPROVED)
+- **Do not touch** the VO, `timing.json` or the mix (owner). r04 is picture only; the Drive `mix/mix.wav` is r03's.
+- Owner's fixes: the CGI chip cut off the end of `TATA_staff` (trimmed to 4.2 s; SCL bay at S5 "print", the
+  cleanroom robots from S57); no second minister clip (SCL wafer holds through S66); our H3 lens in place of the TNW
+  lens photo (S65, S72); S151 navy radar drawn (`NavyRadar`, ILLUSTRATION: no clean licensed warship clip; Pixabay's
+  are AI and failed the bar; Higgsfield has 0 credits); `server_board` cropped to the lower-left 72% (no DELL logo);
+  the 1989 fire with rising smoke, flickering firelight and grain (`Fire`); Aditya-L1 cropped to the diagram.
+- Ours: H2 EUV relit and rendered on **Modal L4s** (owner: heroes on Modal; OIDN denoiser fix; 24.5 s a frame,
+  ~US$0.75); the thumb plate relit (deeper violet), thumbnails rebuilt (`youtube/make_thumbs.py`, Drive `youtube/`).
+- Owner policy, 1 DEC: AI visuals allowed for gaps at a cinematic, near-real bar, labelled ILLUSTRATION (PLAYBOOK §11);
+  a realistic AI scene makes the YouTube AI-use answer Yes. r04 has none.
+
 ## Where it stands (all approved stages done; the cut is next)
 | Stage | State |
 |---|---|
