@@ -16,8 +16,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** phwr-700 ("Canada Walked Out of India's Nuclear Reactor", 27 NOV, `0BgAi3dGfl0`); its Studio
   checks at 7 d and 28 d are still due (`projects/phwr-700/handoff.md`).
 - **Open film: `india-chip-fab-wall`** ("India's ₹91,000 Cr Chip Fab. Why Only 28 nm?"): narration and audio
-  approved, scenes built for the whole film, footage and two of three heroes in, sound r01 mixed. Next: prepare the H3
-  hero, render the thumbnail plate, stills pass, the 720p r01. Read `projects/india-chip-fab-wall/handoff.md` first.
+  approved; heroes, thumb plate, footage, sound in. Antigravity made r01/r02 on 30 NOV; Claude took back over on 1 DEC
+  and fixed r02's honesty and sync slips into **r03** (720p). Next: review r03, the Gemini cut-audit, the owner's
+  approval, then the 4K master. Read `projects/india-chip-fab-wall/handoff.md` first.
   **After it:** the 7 PM grid film with the AI data-centre hook (owner, 23 NOV; the bridge of this film sets it up).
 - **Rebuilt 2026-11-23** after GitHub disabled the old `Creator` repo: what is missing is in
   `docs/RECOVERY_2026-11-23.md`. To rebuild before they are needed: `scripts/yt_audience.py` and the Modal
