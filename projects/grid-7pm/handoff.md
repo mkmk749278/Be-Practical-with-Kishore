@@ -32,3 +32,13 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 - **Title risk:** PHWR (a breakthrough frame) has 998 views in 4 days; catapult (31K) and Arjun (18K) were "₹ X has no
   Y". Keep the contradiction in this title: e.g. the ₹5,983 crore of sunlight thrown away at noon vs the shortage at
   night.
+
+## 1 DEC night: plan approved → narration v1
+- Plan approved (title "India Throws Away Solar. Why Short at Night?", thumbnail "7 PM?").
+- **Narration v1** (`narration.md`, `vo.txt`): spoken-English and claims gates pass; promise check and creative pass in
+  `narration.md`. 9,461 characters, one take.
+- **Gemini, one combined request (23:30 IST):** narration-review + fact-check + media-scout (it replaced the 23:06
+  media-scout request: the Drive `to_gemini.md` is one file, so a second push overwrites the first; lesson for §13.3).
+- Next, in order: `pull grid-7pm` → `review/gemini_narration-review_check.md` → fixes → **send narration to the owner
+  for approval** → recording block. In parallel: the Termux footage line from the scout; H1–H3 Blender scenes and the
+  Modal 10-frame bench (cost first).
