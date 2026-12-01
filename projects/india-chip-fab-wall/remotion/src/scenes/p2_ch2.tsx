@@ -61,7 +61,8 @@ export const p2: Part = {
 		draw(pre(w0(55, 'middle')), 'calendar-28', (d, l) => <Calendar years={['2026', '2027', 'MID-2028']} at={at(w0(55, 'middle'), pre(w0(55, 'middle')), l)} per={14} sub="COMMERCIAL PRODUCTION (MINISTER)" />),
 		// S56: two hundred Tata staff to Taiwan (Tata Electronics' own people)
 		clip(S(56), 'TATA_staff', CR.tata),
-		clip(pre(w0(57, 'fab')), 'cleanroom', CR.px, 4, 'ILLUSTRATIVE FOOTAGE'),
+		// S57: the cleanroom's robots from the sentence's first word (owner r04: the Tata clip's CGI tail is cut)
+		clip(pre(S(57)), 'cleanroom', CR.px, 4, 'ILLUSTRATIVE FOOTAGE'),
 		// S57–S59: what a fab needs every second, for years: steady power
 		clip(pre(w0(58, 'steady')), 'pylon_below', CR.px),
 		// S60–S61: then the gap was a step; now a different kind of light

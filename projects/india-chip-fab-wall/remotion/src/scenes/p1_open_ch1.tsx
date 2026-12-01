@@ -24,6 +24,8 @@ const open: Part = {
 		draw(S(3), 'block-164', (d, l) => <Block text="₹1,64,000+ CR" at={at(S(3), S(3), l) + 6} sub="APPROVED FOR CHIP PLANTS" />, undefined, [1.0, 0, 0], [1.06, 0, 0]),
 		// S4–S5: real Indian fab engineers instead of flat house icons
 		clip(pre(S(4)), 'TATA_staff', CR.tata),
+		// S5 "built to print that chip": SCL Mohali's real wafer bay (owner r04: no CGI chip stock anywhere)
+		clip(pre(w0(5, 'print')), 'SCL_bay', CR.ndtv),
 		// S6–S8: 1 tight graphic beat (hair vs 28 nm) over real silicon-wafer macro photography
 		draw(S(6), 'hair', (d, l) => <Hair hairAt={at(w0(6, 'hair'), S(6), l)} numAt={at(w0(7, 'eighty'), S(6), l)} diveAt={at(w0(8, 'thousands'), S(6), l)} />, 'ILLUSTRATION · OUR CALCULATION', undefined, undefined, 'wafer_macro_real.jpg'),
 		// S9: real PCB hardware macro instead of fake note rectangle → S10 researcher under amber light

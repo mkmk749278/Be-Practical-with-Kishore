@@ -2,8 +2,8 @@ import React from 'react';
 import type {Part} from '../Film';
 import {Block, MAPS, MapPins, Nodes, Page, PL} from '../parts/drawings';
 import {Brush} from '../parts/drawings2';
-import {Bill, OneInFive, Road, ThreeChips, Wafer} from '../parts/drawings3';
-import {ChapterCard} from '../parts/kit';
+import {Bill, NavyRadar, OneInFive, Road, ThreeChips, Wafer} from '../parts/drawings3';
+import {ChapterCard, Photo} from '../parts/kit';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
 import {clip, CR, draw, hero, lab, photo, pre, shot, SubscribePill, tag} from './common';
@@ -91,7 +91,8 @@ const ch5: Part = {
 		// S149–S153: the car, the hospital, the radar
 		clip(S(149), 'car_dashboard', CR.px, 3),
 		clip(pre(S(150)), 'hospital', CR.px),
-		clip(pre(S(151)), 'radar', CR.px),
+		// S151 the radar on a navy ship (owner r04: the land radar tower is out; no clean licensed warship clip, so drawn)
+		draw(pre(S(151)), 'navy-radar', (d, l) => <NavyRadar at={l} />, 'ILLUSTRATION'),
 		clip(S(152), 'server_board', CR.px),
 		// S154–S156: India has been printing chips like these all along: SCL Mohali's own bay (strip cropped)
 		clip(S(154), 'SCL_bay', CR.ndtv),
@@ -103,7 +104,7 @@ const ch5: Part = {
 		clip(S(157), 'ISRO_room', CR.ht),
 		photo(pre(w0(158, 'moon')), 'nasa_lroc_chandrayaan3.png', CR.nasa, 'contain'),
 		// S159: Aditya-L1 (ESA graphic, background only)
-		photo(pre(w0(159, 'aditya')), 'aditya_l1_esa.jpg', CR.esa, 'contain'),
+		shot(pre(w0(159, 'aditya')), 'aditya', (d) => <Photo src="aditya_l1_esa_diagram.jpg" dur={d} fit="cover" from={[1.0, 0, 0]} to={[1.06, 0, 0]} />, {credit: CR.esa}), // owner r04: the Sun-L1-Earth diagram only, one slow push
 		// S160: one in five of the world's chip design engineers (real Indian Tata Electronics engineers)
 		draw(S(160), 'one-in-five', (d, l) => <OneInFive at={at(w0(160, 'one in five'), S(160), l)} />),
 		clip(pre(w0(160, 'works')), 'MIC_desks', CR.micron, 1.6),
@@ -128,7 +129,7 @@ const ch5: Part = {
 		tag(w0(148, 'ninety'), s1(148) + 20, 'DHOLERA OPENS AT 90 nm', 140, 180, 72, C.accent, true),
 		tag(w0(149, 'car'), s1(149), 'THE CAR YOU DRIVE', 140, 860, 56),
 		tag(w0(150, 'hospital'), s1(150), 'YOUR HOSPITAL', 140, 860, 56),
-		tag(w0(151, 'radar'), s1(151), 'A NAVY RADAR', 140, 860, 56),
+		tag(w0(151, 'radar'), s1(151), 'A NAVY RADAR', 140, 150, 64),
 		tag(w0(152, 'thinnest'), s1(153) + 10, 'THE THINNEST BRUSH? NO.', 140, 180, 64, C.accent),
 		tag(w0(156, 'vikram'), s1(156) + 10, 'VIKRAM PROCESSOR · SCL MOHALI, PUNJAB', 140, 860, 50, C.accent),
 		tag(S(157), w0(158, 'moon'), 'ISRO MISSION CONTROL · 23 AUG 2023', 140, 860, 50),
