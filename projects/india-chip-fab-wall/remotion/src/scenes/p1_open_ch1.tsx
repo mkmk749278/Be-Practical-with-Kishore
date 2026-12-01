@@ -56,7 +56,7 @@ const ch1: Part = {
 		draw(S(16), 'block-ch1', (d, l) => <Block text="₹1,64,000+ CR" at={at(S(16), S(16), l)} sub="WHERE DID IT GO?" />, undefined, [1.04, 0, 0], [1.0, 0, 0]),
 		// r05 (owner, 1 DEC: "that phone looks generic"): the drawn phone and the house-icon plants become real things
 		// S17: let's open your phone: a real phone with its back off, laid on the bench as a print
-		print(pre(w0(17, 'open')), 'print-open', 'px_2510527.jpg', {x: 1180, width: 1060}), // clear of the chapter card
+		print(pre(w0(17, 'open')), 'print-open', 'px_2510527.jpg', {x: 1310, width: 960}), // clear of the chapter card
 		// S18–S20: of the twelve, one prints silicon (Dholera's site), two special chips (a cleanroom), nine packaging (a
 		// packaged chip's pins); the count lands on its word
 		clip(S(18), 'DHO_site', CR.tata),

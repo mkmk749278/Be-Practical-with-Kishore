@@ -15,7 +15,7 @@ const at = (word: number, start: number, l: number) => word - start + l;
 export const p5: Part = {
 	shots: [
 		// S167–S169: the viewer's own phone, whole; India puts it together; its top export in 2025
-		print(S(167), 'print-inside', 'px_3635263.jpg', {tilt: -2, x: 1180, width: 1060}), // r05: a real phone's insides, not a drawn phone
+		print(S(167), 'print-inside', 'px_3635263.jpg', {tilt: -2, x: 1310, width: 960}), // r05: a real phone's insides, not a drawn phone
 		// S170: India now packs the memory
 		print(S(170), 'print-board2', 'px_2079024.jpg', {tilt: 2}),
 		// S171: from 2028, if the promise holds
