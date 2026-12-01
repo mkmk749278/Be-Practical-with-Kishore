@@ -80,6 +80,7 @@
 ## 5. Facts, Honesty, Packaging & Release
 
 - **Facts (`claims.csv`):** Every factual line has a row (`id, claim, on_screen, timecode, status, source_url, source_quote, note`). Run `scripts/claims_check.py` before every render. Run the **fresh-facts gate** within 24h before upload on any moving rows (`fresh`).
+- **The generic test (owner, 1 DEC):** every real thing the voice names is shown real (footage, a real photo, a photoreal hero); drawings only for physics, data, documents and maps; never a drawn phone, icon people, house icons, cartoon wafers or empty plates. A cut audit counts generic seconds (chip r04: 21%, target ≤ 10% drawn, 0 icons).
 - **Cold open (owner, 1 DEC):** the first frame is the thumbnail's subject; prefer a real photo or footage where the thumbnail's subject is real; a photoreal Blender hero opens the film only when it is the thumbnail.
 - **Honesty Labels:** `ILLUSTRATIVE FOOTAGE`, `ILLUSTRATION`, `ILLUSTRATION · SIMPLIFIED`, `OUR CALCULATION`, `FROM AN EARLIER FILM`. Headline numbers show `SOURCE · ...` on first mention.
 - **No realistic or photoreal AI images or AI video, ever** (owner, 1 DEC), so YouTube's "altered or synthetic content" answer stays cleanly **No** (YouTube Help 14328491) with no risk to YPP or viewer trust. Allowed: our animation, Blender without generative AI, colour, grain, upscaling, voice repair, AI help with script and captions. Never mention AI tools in public descriptions.

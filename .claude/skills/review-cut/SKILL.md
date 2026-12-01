@@ -15,6 +15,9 @@ Checklist and reasons: PLAYBOOK §13. Review at `high` effort or above.
 3. **Frames against the audio:** `python3 scripts/contact_sheet.py <cut.mp4> --out <qa> --every 1` (or one frame per
    second with the words heard); read every sheet at 480p size for legibility, empty or covered frames, labels, the
    void, stock repeats, foreign stand-ins and on-screen numbers against the voice.
+3a. **The generic count** (PLAYBOOK §9.2, §13.1): on the 1 fps sheets list every drawn object, icon, cartoon wafer,
+   abstract road or stair and empty plate with its seconds. Target 0 of those and drawn time ≤ about 10% (physics,
+   data, documents, maps only); replace with real footage, a real photo as a print (`print()`), or a hero. Chip r04: 21%.
 4. **A creative pass** over the whole film: what would make each weak moment unforgettable?
 5. Write `projects/<slug>/review/review.md` (issue → time/shot → fix). Fix, re-render, review again. Nothing goes to
    the owner with an open blocker. After an owner or outside review, answer it item by item in `review_ack_rN.md`,

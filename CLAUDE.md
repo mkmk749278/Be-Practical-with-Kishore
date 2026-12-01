@@ -92,6 +92,10 @@ against them, everything else pays that promise. **Decide early, build once.** E
 - **A film, never a slide deck:** three layers in every frame, text at most 15%, no bullet lists, cards or icon grids,
   no void (every object on a physical base), real before made, every comparison from Indian life. Never AI-generated
   realistic footage or images: only what keeps YouTube's AI-use answer No (owner, 1 DEC; §11).
+- **The generic test (owner, 1 DEC):** every real thing the voice names is shown real (footage, a real photo as a print
+  on the bench, a photoreal hero); drawings only for physics, data, documents and maps; never a drawn phone, icon
+  people, house icons, cartoon wafers or empty plates. Chip r04 was 21% generic; the review counts it at 1 fps (§9.2,
+  §13.1) and the word map names a real source for every object before the build.
 - **Motion and smoothness:** visible motion every 3.5 s, no still over 1.5 s, no hold over 5 s; nothing pops, every
   visual grows with its phrase, nothing changes in dead silence, every sentence moves the picture.
 - **Word-by-word sync (the major part):** every name, number, place and verb gets its picture on its word, each
