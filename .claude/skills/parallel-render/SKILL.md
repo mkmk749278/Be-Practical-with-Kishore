@@ -1,6 +1,6 @@
 ---
 name: parallel-render
-description: Render a documentary's review cut or 4K master as parallel GitHub Actions jobs (free, 4 vCPU / 16 GB each, 20 at once) and join the parts cleanly. Use for every full render; the session authors and checks, the runners render.
+description: Render a documentary's review cut or 4K master as parallel GitHub Actions jobs (free, 4 vCPU / 16 GB each, at most 19 at once: owner, 1 DEC) and join the parts cleanly. Use for every full render; the session authors and checks, the runners render.
 ---
 
 # Parallel render on GitHub Actions
