@@ -103,10 +103,10 @@ against them, everything else pays that promise. **Decide early, build once.** E
 
 ## Render and backup (§14)
 - **Blender heroes render on Modal L4 GPUs** (owner, 1 DEC 2026: the runners were too slow; `modal-blender.yml`, a
-  10-frame bench and its cost first). **Review parts and the master run on the GitHub runners, never more than 15 at
-  once** (owner, 26 NOV 2026), started by hand. Modal also runs the voice enhance;
+  10-frame bench and its cost first). **Review parts and the master run on the GitHub runners, never more than 19 at
+  once** (owner, 1 DEC 2026; 15 from 26 NOV), started by hand. Modal also runs the voice enhance;
   anything paid past the free credit is still asked first. *Why the cap:* heavy renders on many runners got `Creator`
-  disabled; the owner accepts the risk at 15.
+  disabled; the owner accepts the risk at 19 (1 DEC).
 - **Music** about 24 dB under the voice in speech, rising about 7 dB in pauses (the owner-approved r03 mix, 1 DEC; §12).
 - Review cuts are 720p, one per round; the 4K master renders once, after the owner approves the cut. Every encode is
   bitrate-capped; every render goes to Drive.

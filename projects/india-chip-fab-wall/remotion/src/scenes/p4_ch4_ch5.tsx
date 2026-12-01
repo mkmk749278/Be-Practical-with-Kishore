@@ -22,13 +22,13 @@ const ch4: Part = {
 			<Bill unroll={at(S(120), S(120), l)} l1={at(w0(121, 'two nanometre'), S(120), l)} l2={at(w0(122, 'dholera'), S(120), l)} l3={at(w0(123, 'two and a half'), S(120), l)} />
 		), 'OUR CALCULATION · ESTIMATE: IBS'),
 		// S124–S126: what each wafer costs; would you learn your trade on it?
-		draw(S(124), 'wafer-price', (d, l) => <Wafer dark={[61]} darkAt={at(w0(126, 'learn'), S(124), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.08, 0, 0]),
+		hero(S(124), 'H1_wafer', 0), // r05: the photoreal wafer carries the price, not cartoon squares
 		// S127–S131: the road China took; stroke after stroke; the road you take when you have no other
-		draw(S(127), 'road', (d, l) => <Road forkAt={at(S(127), S(127), l)} smicAt={at(w0(128, 'smic'), S(127), l)} closeAt={at(w0(131, 'no other'), S(127), l)} />, 'ILLUSTRATION'),
+		clip(S(127), 'highway_night', CR.pxb, 0, 'ILLUSTRATIVE FOOTAGE'), // r05: a real road, not a drawn fork
 		clip(pre(w0(129, 'apart')), 'phone_solder', CR.px, 2, 'ILLUSTRATIVE FOOTAGE'),
-		draw(S(130), 'wafer-yield', (d, l) => <Wafer dark={[12, 33, 47, 70, 88, 101]} darkAt={at(w0(130, 'fewer'), S(130), l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.08, 0, 0]),
+		hero(S(130), 'H1_wafer', 1.6),
 		// S131–S132: the road closes, and "some say … not take any road at all" lands on the closed road
-		draw(S(131), 'road-close', (d, l) => <Road forkAt={-200} smicAt={-200} closeAt={at(w0(131, 'no other'), S(131), l)} />, 'ILLUSTRATION'),
+		clip(S(131), 'highway_night', CR.pxb, 6, 'ILLUSTRATIVE FOOTAGE'),
 		// S133–S137: Raghuram Rajan's warning, verbatim (C36); "not labour intensive": a whole bay, two people; a fair warning
 		draw(S(133), 'page-rajan', (d, l) => (
 			<Page
@@ -58,6 +58,8 @@ const ch4: Part = {
 		clip(S(141), 'DHO_site', CR.tata),
 	],
 	overlays: [
+		tag(w0(128, 'smic'), s1(130), 'SMIC · 7 nm · THE OLD LIGHT', 140, 180, 64, C.accent, true),
+		tag(w0(131, 'no other'), s1(131) + 20, 'WHEN YOU HAVE NO OTHER ROAD', 140, 860, 56),
 		lab(w0(118, 'buy'), s1(119) + 30, 'chapter 4', <ChapterCard text="THEN BUY ONE" n={4} />),
 		// the silent subscribe pill: 3.5 s over the opening of ch.4, no voice (owner, 30 NOV), bottom-left (r02), on the
 		// EUV tool photo under the chapter card, so it never covers the bill
@@ -106,13 +108,12 @@ const ch5: Part = {
 		// S159: Aditya-L1 (ESA graphic, background only)
 		shot(pre(w0(159, 'aditya')), 'aditya', (d) => <Photo src="aditya_l1_esa_diagram.jpg" dur={d} fit="cover" from={[1.0, 0, 0]} to={[1.06, 0, 0]} />, {credit: CR.esa}), // owner r04: the Sun-L1-Earth diagram only, one slow push
 		// S160: one in five of the world's chip design engineers (real Indian Tata Electronics engineers)
-		draw(S(160), 'one-in-five', (d, l) => <OneInFive at={at(w0(160, 'one in five'), S(160), l)} />),
-		clip(pre(w0(160, 'works')), 'MIC_desks', CR.micron, 1.6),
+		clip(S(160), 'MIC_desks', CR.micron, 1.6), // r05: the real engineers from the first word, no icon people
 		// S161: Semicon 2.0: ₹1,27,500 crore, design first
 		draw(pre(w0(161, 'one lakh')), 'block-2', (d, l) => <Block text="₹1,27,500 CR" at={at(w0(161, 'one lakh'), pre(w0(161, 'one lakh')), l)} sub="SEMICON INDIA, PHASE TWO" slice="DESIGN FIRST" sliceAt={at(w0(161, 'design'), pre(w0(161, 'one lakh')), l)} />),
 		// S162–S163: the honest part; what Dholera will make
 		clip(S(162), 'DHO_flat', CR.tata),
-		draw(pre(w0(163, 'power')), 'three-chips', (d, l) => <ThreeChips at={[at(w0(163, 'power'), pre(w0(163, 'power')), l), at(w0(163, 'microcontrollers'), pre(w0(163, 'power')), l), at(w0(163, 'display'), pre(w0(163, 'power')), l)]} />),
+		clip(pre(w0(163, 'power')), 'cpu_board', CR.pxb, 0, 'ILLUSTRATIVE FOOTAGE'), // r05: real chips on a board, the three names on their words
 		// S164–S166: who has signed to buy them? MoUs: promises, not wafers (C54)
 		draw(S(164), 'page-mou', (d, l) => (
 			<Page
@@ -124,6 +125,10 @@ const ch5: Part = {
 		)),
 	],
 	overlays: [
+		tag(w0(160, 'one in five'), s1(160) + 10, 'NEARLY 1 IN 5 OF THE WORLD’S CHIP DESIGNERS · IN INDIA', 140, 180, 52, C.ink, false, 'INDUSTRY ESTIMATES'),
+		tag(w0(163, 'power'), s1(163) + 20, 'POWER MANAGEMENT', 140, 180, 64, C.accent, true),
+		tag(w0(163, 'microcontrollers'), s1(163) + 20, 'MICROCONTROLLERS', 140, 270, 64, C.accent, true),
+		tag(w0(163, 'display'), s1(163) + 20, 'DISPLAY DRIVERS', 140, 360, 64, C.accent, true),
 		lab(S(142), s1(143) + 20, 'chapter 5', <ChapterCard text="WHERE THICK LIGHT RULES" n={5} />),
 		tag(w0(146, 'larger'), s1(146) + 20, 'LARGER THAN 90 nm', 140, 180, 84, C.accent, true),
 		tag(w0(148, 'ninety'), s1(148) + 20, 'DHOLERA OPENS AT 90 nm', 140, 180, 72, C.accent, true),

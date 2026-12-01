@@ -6,7 +6,7 @@ import {Sag, SignOff, WafersNotCrores, Yardstick} from '../parts/drawings3';
 import {ChapterCard, Photo} from '../parts/kit';
 import {C} from '../theme';
 import {DURATION, s0, s1, w0} from '../timing';
-import {clip, CR, draw, hero, lab, pre, shot, tag} from './common';
+import {CR, clip, draw, hero, lab, pre, print, shot, tag} from './common';
 
 // The landing "What it means" (S167–S177) and the bridge "The next wall" (S178–S192), word_map.md.
 const S = s0;
@@ -15,9 +15,9 @@ const at = (word: number, start: number, l: number) => word - start + l;
 export const p5: Part = {
 	shots: [
 		// S167–S169: the viewer's own phone, whole; India puts it together; its top export in 2025
-		draw(S(167), 'phone-whole', () => <Phone whole memTag="" />, 'ILLUSTRATION'),
+		print(S(167), 'print-inside', 'px_3635263.jpg', {tilt: -2, x: 1180, width: 1060}), // r05: a real phone's insides, not a drawn phone
 		// S170: India now packs the memory
-		draw(S(170), 'phone-mem2', (d, l) => <Phone open={-200} memAt={at(w0(170, 'memory'), S(170), l)} />, 'ILLUSTRATION'),
+		print(S(170), 'print-board2', 'px_2079024.jpg', {tilt: 2}),
 		// S171: from 2028, if the promise holds
 		draw(S(171), 'calendar-2028', (d, l) => <Calendar years={['2026', '2027', '2028']} at={at(w0(171, 'twenty twenty eight'), S(171), l)} per={10} sub="IF THE PROMISE HOLDS" />),
 		// S172: most of the letters you and I need are not small (real PCB hardware macro, keeping Brush capped at 2)
@@ -51,6 +51,7 @@ export const p5: Part = {
 		lab(S(167), s1(167) + 20, 'landing', <ChapterCard text="WHAT IT MEANS" n={6} />),
 		tag(w0(168, 'together'), s1(168), 'INDIA PUTS THE PHONE TOGETHER', 140, 860, 56),
 		tag(w0(169, 'top export'), s1(169) + 10, 'SMARTPHONES · INDIA’S TOP EXPORT · 2025', 140, 180, 56, C.accent),
+		tag(w0(170, 'memory'), s1(170) + 10, 'INDIA NOW PACKS THE MEMORY', 140, 860, 64, C.accent),
 		tag(w0(172, 'not small'), s1(172) + 10, 'MOST LETTERS WE NEED ARE NOT SMALL', 140, 860, 56, C.accent),
 		lab(S(178), s1(178) + 20, 'bridge', <ChapterCard text="THE NEXT WALL" n={7} />),
 		tag(w0(179, 'voltage'), s1(179) + 30, 'WHEN THE VOLTAGE DROPS', 140, 860, 60),
