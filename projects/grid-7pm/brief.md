@@ -10,7 +10,7 @@
   civilian-infrastructure film and must **not** read as "India can't". The grid is civilian infrastructure, and the
   frame is the nightly battle India's grid engineers are winning, with the honest gap told like family.
 
-## The machine (proposed; owner picks the angle)
+## The machine (picked by the owner, 1 DEC 2026)
 **The coal boiler that was built to run flat and now has to bend twice a day.** A supercritical coal unit
 (500–800 MW; steam near 600 °C and 250 bar in thick-walled steel headers and pipes) was designed for baseload: full
 power, day and night. Now solar floods the grid at noon, so the unit is pushed down towards its minimum load (55% today,

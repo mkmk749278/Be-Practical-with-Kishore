@@ -15,12 +15,13 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   recovered session (18 NOV), so its repo folder stops at the Blender stage; the channel itself is the record.
 - **Released:** phwr-700 ("Canada Walked Out of India's Nuclear Reactor", 27 NOV, `0BgAi3dGfl0`); its Studio
   checks at 7 d and 28 d are still due (`projects/phwr-700/handoff.md`).
-- **Open film: `india-chip-fab-wall`** ("India's ₹91,000 Cr Chip Fab. Why Only 28 nm?"): narration and audio
-  approved; heroes, thumb plate, footage, sound in. r03 audio and pacing approved by the owner (1 DEC); **r04** (720p,
-  picture fixes and the relit EUV hero) is the cut under review. Next: the owner's approval, then the 4K master and
-  the upload. **Antigravity is retired** (owner, 1 DEC): the studio is the owner (phone, Termux), Claude Code (creative
-  director and builder) and Gemini (topic filter, media scout, ear and eye audits, analytics). Read `projects/india-chip-fab-wall/handoff.md` first.
-  **After it:** the 7 PM grid film with the AI data-centre hook (owner, 23 NOV; the bridge of this film sets it up).
+- **Released:** india-chip-fab-wall ("India's ₹91,000 Cr Chip Fab. Why Only 28 nm?", 1 DEC, `xdbS5nnQeFQ`; the
+  owner rendered the 4K and uploaded it). Studio checks at 24 h, 7 d and 28 d are due. **Antigravity is retired**
+  (owner, 1 DEC): the studio is the owner (phone, Termux), Claude Code (creative director and builder) and Gemini
+  (topic filter, media scout, ear and eye audits, analytics).
+- **Open film: `grid-7pm`** (the 7 PM grid; answers the chip film's bridge "Who keeps your lights on then?"). Angle
+  picked by the owner (1 DEC): the coal boiler that must bend twice a day, the water battery as the turn, AI data
+  centres as the hook. Step 2 (research); the Gemini `research` handoff is out. Read `projects/grid-7pm/handoff.md`.
 - **Rebuilt 2026-11-23** after GitHub disabled the old `Creator` repo: what is missing is in
   `docs/RECOVERY_2026-11-23.md`. To rebuild before they are needed: `scripts/yt_audience.py` and the Modal
   port for heavy renders (§14.1; `tools/modal/enhance.py` is its first piece). `vo_rejoin.py` was rebuilt on 25 NOV, `yt_upload.py` on 27 NOV.
