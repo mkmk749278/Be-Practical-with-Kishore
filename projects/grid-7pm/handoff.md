@@ -49,3 +49,12 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   `thumbnails/thumb_0*_clean.jpg`; "SAME POWER?" got the plan's "EXCHANGE PRICE, PER UNIT" label (G35). Feed check passed.
 - Knock-on for the film: the opening's first frame (H3 Blender plate) must match the main thumbnail's look (solar field
   at noon left, coal plant glowing at dusk right); the Gemini image itself never goes in the film.
+
+## 2 DEC morning: Gemini reply checked, narration v2
+- Gemini's combined reply pulled and checked: `review/gemini_narration-review_check.md`. G47 "dead" NOT CONFIRMED (Deccan
+  Herald live, quote verbatim). Narration v2: exhaust gas, Ramagundam split (keeps "up to"), Shree Cement named,
+  two-shift wording (G44), gas line moved so ch. 3 ends on "Thrown away at noon." Gates pass.
+- Footage: 16 spans from Grid-India, NTPC, THDC and The Hindu kept; 12 individual creators' clips dropped (licence rule).
+  The Termux line is in the check file and went to the owner.
+- **Next:** the owner approves the narration → recording blocks (Akash, v4) → `vo_take_check.py`. In parallel: Termux
+  footage → `gdrive_pull.sh` → contact sheets; Commons/PIB stills; H1–H3 Blender and the Modal 10-frame bench (cost first).
