@@ -42,3 +42,9 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 - Next, in order: `pull grid-7pm` → `review/gemini_narration-review_check.md` → fixes → **send narration to the owner
   for approval** → recording block. In parallel: the Termux footage line from the scout; H1–H3 Blender scenes and the
   Modal 10-frame bench (cost first).
+
+## 2 DEC morning: footage check
+- Gemini's combined reply pulled (`review/gemini_narration-review.md`, verdict APPROVED; check still to write).
+- Termux run 1 (28 spans): 27 arrived, only ~5 usable, Gemini's timestamps were guessed (`review/footage_check_2026-12-02.md`).
+- Termux run 2 (5 full corporate films): only NTPC Kanti arrived. Re-run line sent to the owner. Next: scrub the full
+  films ourselves for every beat; then the narration-review check.
