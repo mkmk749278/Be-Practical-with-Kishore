@@ -62,5 +62,7 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 - Termux run 1 (28 spans): 27 arrived, only ~5 usable, Gemini's timestamps were guessed (`review/footage_check_2026-12-02.md`).
 - Termux run 2 (5 full corporate films): all five in Drive `footage/` by 9:52 AM IST (Grid-India 398 s, NTPC 2024,
   NTPC Kanti, NTPC 2023, THDC 2025). Next: scrub them ourselves for every beat.
-- Audio: the owner says the take is generated and approved (2 DEC); Drive `vo/raw/` was empty at 10:03 AM IST,
-  upload awaited. Then modal-enhance (Resemble) → `vo_take_check.py` → Gemini `audio-audit`.
+- Audio: the owner generated and approved the take (2 DEC) and sent it in the chat at 10:39 AM IST (9:50, one take,
+  -22.8 LUFS). Now in Drive `vo/raw/grid7pm_take01.mp3`. Aligned to `vo.txt` (`align/`, 198 sentences, 187 high
+  confidence); `vo_take_check.py` OK (0.298 s a word, no long silences). modal-enhance run 46815446670 started
+  10:42 AM IST → `vo/enhanced/` → check again → Gemini `audio-audit`.
