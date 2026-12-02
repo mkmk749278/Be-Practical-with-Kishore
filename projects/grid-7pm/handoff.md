@@ -64,5 +64,8 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   NTPC Kanti, NTPC 2023, THDC 2025). Next: scrub them ourselves for every beat.
 - Audio: the owner generated and approved the take (2 DEC) and sent it in the chat at 10:39 AM IST (9:50, one take,
   -22.8 LUFS). Now in Drive `vo/raw/grid7pm_take01.mp3`. Aligned to `vo.txt` (`align/`, 198 sentences, 187 high
-  confidence); `vo_take_check.py` OK (0.298 s a word, no long silences). modal-enhance run 46815446670 started
-  10:42 AM IST → `vo/enhanced/` → check again → Gemini `audio-audit`.
+  confidence); `vo_take_check.py` OK (0.298 s a word, no long silences). modal-enhance run 46815446670: enhance OK,
+  `vo/enhanced/grid7pm_take01_enh.wav` in Drive (589.8 s, 24-bit; the run shows red only because the link step after
+  the upload failed). Re-checked: `vo_take_check.py` OK, top end +2.5 dB, one 0.2 s dip at 1:56. Gemini `audio-audit`
+  sent 10:57 AM IST (asks APPROVED / APPROVED-RAW / FIX). Next: `pull grid-7pm` → `review/gemini_audio-audit_check.md`
+  → the owner approves the final audio.
