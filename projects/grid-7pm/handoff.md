@@ -42,3 +42,10 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 - Next, in order: `pull grid-7pm` → `review/gemini_narration-review_check.md` → fixes → **send narration to the owner
   for approval** → recording block. In parallel: the Termux footage line from the scout; H1–H3 Blender scenes and the
   Modal 10-frame bench (cost first).
+
+## 2 DEC: thumbnails from Gemini
+- Owner rule (2 DEC): Gemini makes thumbnails; Claude removes the visible mark (PLAYBOOK §15.2). The owner's three in
+  Drive `thumbnails/` checked against the plan: all three keep the promise. Cleaned, 16:9, 1280×720 JPG as
+  `thumbnails/thumb_0*_clean.jpg`; "SAME POWER?" got the plan's "EXCHANGE PRICE, PER UNIT" label (G35). Feed check passed.
+- Knock-on for the film: the opening's first frame (H3 Blender plate) must match the main thumbnail's look (solar field
+  at noon left, coal plant glowing at dusk right); the Gemini image itself never goes in the film.

@@ -133,6 +133,8 @@ against them, everything else pays that promise. **Decide early, build once.** E
 - Title under 45 characters: a household name, a number and the contradiction where possible. Thumbnail: one bright,
   warm hero recognisable in one second, at most 3 words, bottom-right corner empty, a main and two challengers that keep
   the promise. Description: 2–4 plain lines and chapters, no links. Our own SRT. All in `youtube/metadata.json`.
+  **Thumbnails come from Gemini** (owner, 2 DEC): the owner makes them from the plan's concept; Claude checks them,
+  removes the visible Gemini mark, adds any honesty label and exports 1280×720 (§15.2). The film stays AI-image-free.
 - **Claude uploads** (owner, 1 DEC): after the owner approves the 4K, `scripts/yt_upload.py` uploads it Private and
   scheduled for the owner's slot (usually 3–5 days after the last film; never promise a day or time on air), with our
   SRT, the playlist and the AI answer No. The owner checks Studio, adds the Test & Compare challengers and the end

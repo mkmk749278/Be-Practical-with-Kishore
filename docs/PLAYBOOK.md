@@ -869,7 +869,7 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   subject and search words; the thumbnail carries the emotion and the visual question; they never repeat each other.
 - **Thumbnail, the one test:** a stranger who sees it for one second on a phone feels a question only the film answers.
   One big hero (**prefer a real, full-brightness photograph** where a strong one exists, so the film can open on real
-  footage; otherwise our render; never AI images, never a darkened composite, never micro-text under the time badge); a visual question (something
+  footage; otherwise our render; never a darkened composite, never micro-text under the time badge); a visual question (something
   wrong, extreme or out of scale); at most 3 words in caution yellow, signal red or safety orange, heavy condensed face
   (Anton); **bright, warm, recognisable in one second, at least half the frame lit** (a dark subject lit from inside or
   cut open in light); **show the mystery object, not only the damage** (owner, 2026-11-08: the glowing section in the gap,
@@ -877,6 +877,16 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   (`scripts/thumb_feed.py`). Three variants (main + two challengers) that vary the picture and words, never the promise;
   one is the bright plain-object version. Built as HTML in `youtube/thumb/`, shot at 1280×720. Every word and image is
   paid off, ideally in the first 30 s. *Why:* our navy-card thumbnails answered their own question and sank.
+- **Gemini makes the thumbnails (owner, 2 DEC 2026, replacing "never AI images" for thumbnails only).** The owner
+  generates the main and two challengers in Gemini from the plan's locked concept and puts them in Drive
+  `<slug>/thumbnails/`; Claude checks them against the plan, removes Gemini's visible sparkle mark (inpaint on flat
+  backgrounds, reverse alpha-blend on busy ones: the mark is white at about 30% opacity, about 48 px, centred near
+  1256,648 on a 1376×768 image), crops to 16:9, exports 1280×720 JPG and runs `thumb_feed.py`. **Limits that still
+  hold:** the film itself stays free of AI images and video (§11), so the upload's AI answer stays No; a thumbnail shows a
+  generic scene, never a named real plant, place or person made to look real, nor an event that didn't happen; every
+  number on it is a `claims.csv` row with its honesty label (e.g. "EXCHANGE PRICE"); the film's first frame shows the
+  same subject from real footage or our Blender plate, never the Gemini image. Invisible SynthID stays in the file.
+  *Why:* faster and brighter than our HTML builds; the owner accepts the risk that a viewer reads the thumbnail as a photo.
 
 ### 15.3 Description, metadata and captions
 - **Description** (owner, 2026-10-17): 2–4 plain lines with the main search phrase in line 1, then chapters from `00:00`
