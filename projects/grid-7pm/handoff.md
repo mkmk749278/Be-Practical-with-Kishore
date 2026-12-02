@@ -69,3 +69,11 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   the upload failed). Re-checked: `vo_take_check.py` OK, top end +2.5 dB, one 0.2 s dip at 1:56. Gemini `audio-audit`
   sent 10:57 AM IST (asks APPROVED / APPROVED-RAW / FIX). Next: `pull grid-7pm` → `review/gemini_audio-audit_check.md`
   → the owner approves the final audio.
+
+## 2 DEC 11:25 AM IST: audio final
+- Gemini audio audit v1 (raw only, WAV too big for its connector) then v2 (both files, A/B by ear): zero wrong words,
+  numbers, acronyms and names clean, no re-takes; v2 APPROVED-ENHANCED. Checked: `review/gemini_audio-audit_check.md`.
+- **Final voice: Drive `vo/enhanced/grid7pm_take01_enh.wav`** (589.8 s, 44.1 kHz 24-bit), timed by `align/align.json`
+  (198 sentences; re-time on the WAV before the word map: the MP3 has a 15 ms priming offset).
+- Next: word-by-word timing and the word map (§10) on the enhanced WAV; scrub the five full films for every beat;
+  H1–H3 Blender scenes and the Modal 10-frame bench (cost first).

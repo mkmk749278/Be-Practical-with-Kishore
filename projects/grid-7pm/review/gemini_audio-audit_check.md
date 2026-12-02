@@ -14,6 +14,14 @@ Gemini's reply: `review/gemini_audio-audit.md` (front matter says APPROVED, the 
 Top end (above 6 kHz) +2.5 dB, loudness +0.9 LU, nothing else measurable; the source is an ElevenLabs file with no
 room or noise to repair. The same brightness can be had with a 1–2 dB high shelf in the mix, with no fricative loss.
 
-## Decision
-For the owner: raw take (recommended) or the enhanced take. A splice of the raw phrase into the enhanced file is
-ruled out (we never splice inside a take).
+## Gemini's second pass (11:15 AM IST, sent by the owner as a PDF; `gemini_audio-audit_v2.md`)
+Gemini downloaded the 78 MB WAV this time and A/B listened at 0:00–0:25, 1:52–2:02, 7:05–7:22 and 8:00–8:50.
+Its meter matches ours at 1:56.4 (raw -22.2 dB, enhanced -29.4 dB), but by ear "roughly three-fourths of India's
+load" plays clean in the enhanced take: no swallowed syllable, no pumping. Other differences are within ±6 dB of
+natural levelling; the enhanced take sounds "crisper, tighter, more broadcast-present". Verdict: APPROVED-ENHANCED.
+Its meter figures (LUFS, LRA, true peak) match ours: CONFIRMED.
+
+## Decision (Claude, 2 DEC 11:25 AM IST)
+**The film uses `vo/enhanced/grid7pm_take01_enh.wav`.** The owner's standing rule is to enhance with Resemble, the
+dip is measurable but not audible to a listener, and Gemini's ear prefers the enhanced take. The owner approved the
+take itself. No splice, no re-take. Loudness is set in the mix (our r03 mix rule), not by Gemini's -14 LUFS line.

@@ -22,8 +22,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Open film: `grid-7pm`** (the 7 PM grid; answers the chip film's bridge "Who keeps your lights on then?"). Angle
   picked by the owner (1 DEC): the coal boiler that must bend twice a day, the water battery as the turn, AI data
   centres as the hook. **Plan approved (1 DEC):** "India Throws Away Solar. Why Short at Night?", thumbnail "7 PM?".
-  **Narration v2 approved (2 DEC).** Next: the owner's take from the ElevenLabs app in Drive `vo/`, then
-  check, Resemble Enhance, the owner approves the audio; footage by the Termux line in parallel. Read `projects/grid-7pm/handoff.md`.
+  **Narration v2 approved (2 DEC). Audio final (2 DEC):** the enhanced take `vo/enhanced/grid7pm_take01_enh.wav`;
+  five full official films in Drive `footage/`. Next: word map, shot picking from the films, Blender heroes. Read `projects/grid-7pm/handoff.md`.
 - **Rebuilt 2026-11-23** after GitHub disabled the old `Creator` repo: what is missing is in
   `docs/RECOVERY_2026-11-23.md`. To rebuild before they are needed: `scripts/yt_audience.py` and the Modal
   port for heavy renders (§14.1; `tools/modal/enhance.py` is its first piece). `vo_rejoin.py` was rebuilt on 25 NOV, `yt_upload.py` on 27 NOV.
