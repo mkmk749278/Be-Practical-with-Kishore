@@ -152,7 +152,7 @@ against them, everything else pays that promise. **Decide early, build once.** E
   day the plan is approved: every beat's real footage as whole official videos and one Termux line), `narration-review`, `fact-check`, `audio-audit`, `cut-audit` (every
   720p cut), `fresh-facts`, `analytics-audit`. `GEMINI.md` is Gemini's short brief, kept in step with this file. The no-repo review sessions of §13.2 become the fallback.
 - `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push` → send the printed `[GEMINI-HANDOFF]` email with the
-  Gmail connector to the owner's own Gmail (never write the address in git) → carry on, never wait or poll →
+  Gmail connector to the owner's own Gmail (never write the address in git) → carry on; one check-in 10 min later (`send_later`; owner, 02 DEC 2026), else the owner's "Gemini done" →
   `pull <slug>` at the next step (exit 4: search Gmail `[GEMINI-RESULT]`) → `review/gemini_<task>_check.md`
   (CONFIRMED / PARTLY / NOT CONFIRMED) → fix.
 - Gemini's answer is a list of leads; every fact still gets its primary source opened by us. No 4K before the cut audit
