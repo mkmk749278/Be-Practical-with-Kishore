@@ -49,3 +49,25 @@ Sounds: the 10 Freesound pages are leads. Each page's CC0 badge is opened again 
 ```
 curl -sL https://raw.githubusercontent.com/mkmk749278/Be-Practical-with-Kishore/main/scripts/termux_fetch_to_drive.sh | bash -s -- English/grid-7pm "https://www.youtube.com/watch?v=n2524BixrHc@00:22-00:33" "https://www.youtube.com/watch?v=n2524BixrHc@01:05-01:16" "https://www.youtube.com/watch?v=n2524BixrHc@02:11-02:22" "https://www.youtube.com/watch?v=N9OqME0ZTP4@00:31-00:42" "https://www.youtube.com/watch?v=N9OqME0ZTP4@01:09-01:20" "https://www.youtube.com/watch?v=N9OqME0ZTP4@01:42-01:53" "https://www.youtube.com/watch?v=jyDma0ERFFc@01:15-01:26" "https://www.youtube.com/watch?v=jyDma0ERFFc@01:33-01:44" "https://www.youtube.com/watch?v=VyTY1M66mUc@00:11-00:22" "https://www.youtube.com/watch?v=VyTY1M66mUc@02:25-02:36" "https://www.youtube.com/watch?v=YLOMS0rHyZA@01:49-02:00" "https://www.youtube.com/watch?v=Ways5oPPCms@01:07-01:18" "https://www.youtube.com/watch?v=Ways5oPPCms@01:39-01:50" "https://www.youtube.com/watch?v=Ways5oPPCms@02:02-02:13" "https://www.youtube.com/watch?v=Ways5oPPCms@03:15-03:26" "https://www.youtube.com/watch?v=Ways5oPPCms@03:29-03:40"
 ```
+
+## Footage as fetched (2 DEC, contact sheets `assets/sheets/official_*.jpg`, 4 frames a clip)
+The owner ran Gemini's own Termux line on 1 DEC: 27 of 28 in Drive `footage/` (#24 failed). Gemini's span
+descriptions are **NOT CONFIRMED** for 10 of the 16 official clips:
+
+| Clip | Gemini said | What is in it | Usable |
+|---|---|---|---|
+| 01 Grid-India | NLDC wide | 0–2 s sign and MoP logo; **2.5–5 s the real control room, operators and the wall** | 2.5 s |
+| 02 Grid-India | operators at desk | a meeting room, then a title card | 0 |
+| 03 Grid-India | engineer at screens | 0–1 s operator on the phone; then crowds and a street | ~1 s |
+| 07 NTPC | plant at dusk | engineers in hard hats (0–1 s), plant in **daylight** (1.5–4 s), then a "Navratna" caption | ~3 s |
+| 08 NTPC | control room | coal yard and conveyor with captions; lake and plant clean at the end | ~1 s |
+| 09 NTPC | conveyors | wind turbine, then logo animation | 0 |
+| 10 NTPC Kanti | boiler house | a George Fernandes graphic and "1985" | 0 |
+| 11 NTPC Kanti | control room | **0–1 s boiler-house steam piping**; logo; turbine floor | ~1.5 s |
+| 12 The Hindu | Bhadla at noon, no text | Bhadla at **sunset** with "Bhadla Solar Park" burned in and the TH bug | 0 |
+| 13 The Hindu | Bhadla sunset | the PM at Glasgow; a wind turbine with the TH bug | 0 |
+| 14 NTPC | solar park drone | a conference room | 0 |
+| 15–19 THDC | dam, Koteshwar, machine hall, engineers | executives at their desks, "CORPORATE FILM" bug | 0 |
+
+The other 11 clips are from individual uploaders (5 vertical), dropped on licence (above).
+**Fix:** fetch the six official films whole and scan them ourselves (Termux line in the chat, 2 DEC).

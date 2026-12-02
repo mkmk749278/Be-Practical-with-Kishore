@@ -620,6 +620,11 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
   the phone, whose Indian mobile IP reaches what the cloud can't, and the clips land in Drive `footage/` before the
   audio is locked. We still open every span at exact seconds (`ffmpeg -ss T`) before using it. *Why:* late clip
   gathering was the slowest step of every film so far.
+- **Gemini's spans are leads, not timestamps; fetch official films whole** (grid-7pm, 2 DEC): of 16 "verified clean"
+  spans from official films, 10 showed something else (talking heads, logo animations, a conference room, burned-in
+  text, The Hindu's corner bug) and about 6 s in all were usable. So the Termux line asks for **every official or news
+  film in full** (a corporate film is 4–9 min, about 50–100 MB at 1080p); we scan it ourselves (one frame a second, a
+  contact sheet) and cut the clean ≤ 5 s spans in the cloud. Short spans only for videos over 15 minutes.
 - **Licences (owner, 1 DEC):** commercial-safe sources first (PIB, GODL-India, ISRO, DRDO, Navy/MoD, Wikimedia
   Commons, YouTube Creative Commons, real Pexels/Pixabay footage, NASA/ESA, CC0 sound). A news or company video only
   where nothing licensed shows the real Indian place or people: at most about 5 s, no logo or ticker in the span
