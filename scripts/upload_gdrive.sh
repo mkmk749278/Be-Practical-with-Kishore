@@ -53,6 +53,10 @@ for f in "$@"; do
   "$RCLONE" copyto --drive-chunk-size 64M --retries 4 --low-level-retries 10 --stats-one-line --stats 30s \
     "$f" "$DEST/$name" >&2
   # a private link: opens for the owner (signed in to Drive on the phone); no public sharing is added
-  id=$("$RCLONE" lsjson --stat --no-mimetype "$DEST/$name" | python3 -c 'import json,sys; print(json.load(sys.stdin)["ID"])')
+  # Drive can take a few seconds to list a just-uploaded file (a 78 MB WAV failed here on 02 DEC 2026 with the file safe)
+  id=""; for try in 1 2 3 4 5 6; do
+    id=$("$RCLONE" lsjson --stat --no-mimetype "$DEST/$name" 2>/dev/null | python3 -c 'import json,sys; print(json.load(sys.stdin)["ID"])' 2>/dev/null) && [[ -n $id ]] && break
+    sleep 10; done
+  [[ -n $id ]] || { echo "$name  uploaded; Drive has not listed it yet (open the folder)"; continue; }
   echo "$name  https://drive.google.com/file/d/$id/view"
 done

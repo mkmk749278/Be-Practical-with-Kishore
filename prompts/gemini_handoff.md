@@ -56,7 +56,7 @@ government officer, a 30-year-old engineering graduate, and a 60-year-old who wa
 
 ## task: audio-audit
 ## Files in Drive to inspect
-- Takes (in order): <fill: Drive links to the enhanced takes>
+- Takes (in order): <fill: Drive links to the enhanced takes: the MP3 copies (under 10 MB, your Drive reader's limit), plus the WAV and the raw take for an A/B>
 - Script read: <fill: Drive link to vo.txt>
 
 ## Specific checks requested
@@ -98,18 +98,38 @@ Watch it in full as the viewer on a family TV, then as a phone viewer.
 
 ## Specific checks requested
 1. For every beat in the shot list, find real footage or photos of the real Indian place, machine or people, in this
-   order: Indian government and agencies (PIB, GODL-India, ISRO, DRDO, Indian Navy/MoD, ministries), Wikimedia Commons,
-   YouTube videos marked Creative Commons ("Reuse allowed"), Pexels/Pixabay real footage (never AI-generated), NASA/ESA.
-   Only if nothing licensed shows the real Indian subject: a news or company video for a short excerpt (at most 5 s,
-   no logo or ticker in the span, credited on screen).
-2. Watch every span yourself and give exact seconds (MM:SS-MM:SS) where the picture is clean: no watermark, ticker,
-   logo, burned-in text, foreign site passed off as Indian, or AI-generated look. Say what is in the frame.
-3. Return ONE click-to-copy Termux line for all YouTube spans, in exactly this form (the owner runs it once on the
-   phone; it downloads only the ranges over the phone's Indian mobile network and puts them in Drive footage/):
-   curl -sL https://raw.githubusercontent.com/mkmk749278/Be-Practical-with-Kishore/main/scripts/termux_fetch_to_drive.sh | bash -s -- English/<slug> "URL@MM:SS-MM:SS" "URL@MM:SS-MM:SS"
-4. A table: beat, source URL, licence, span, what is in it, the on-screen credit.
+   order: Indian government and agencies (PIB, GODL-India, ISRO, DRDO, Indian Navy/MoD, ministries, PSU corporate
+   films), Wikimedia Commons, YouTube videos marked Creative Commons ("Reuse allowed"), Pexels/Pixabay real footage
+   (never AI-generated), NASA/ESA. Only if nothing licensed shows the real Indian subject: a news or company video for
+   a short excerpt (at most 5 s, no logo or ticker in the span, credited on screen).
+2. **Name whole videos, not timestamps** (2 DEC lesson: 10 of 16 "verified" spans showed something else). For each
+   video: the URL, the uploader, its length, its licence, and which beats it can serve, with a rough "around MM:SS"
+   only as a hint. Claude scrubs the downloaded files and picks the exact clean seconds itself.
+3. Return ONE click-to-copy Termux line that downloads the whole videos (no @ranges), in exactly this form:
+   curl -sL https://raw.githubusercontent.com/mkmk749278/Be-Practical-with-Kishore/main/scripts/termux_fetch_to_drive.sh | bash -s -- English/<slug> "URL" "URL"
+   Prefer official corporate and government films (a few long ones beat many short ones). No individual creators'
+   vlogs, Instagram reposts, vertical clips or watermarked uploads.
+4. A table: beat, source URL, licence, length, what it shows (as far as you saw), the on-screen credit.
 5. For each Freesound sound you suggest: the page URL and its licence (CC0 only).
-Do not suggest AI-generated images or video of any kind.
+Do not suggest AI-generated images or video for the film.
+
+## task: thumbnail
+## Files in Drive to inspect
+- The plan with the locked promise: <fill: Drive link to plan.md>
+- Facts the thumbnail may show: <fill: Drive link to claims.csv>
+
+## Specific checks requested
+Make the three thumbnail images for this film (owner, 2 DEC: Gemini makes them, Claude finishes them).
+1. Concepts, from the plan's locked promise: main <fill: main concept, its words>; challenger 1 <fill>; challenger 2
+   <fill>. Same promise, different composition.
+2. 16:9, at least 1280x720 (2560x1440 preferred), bright and warm, one hero subject readable at phone size in one
+   second, at most 3 words exactly as given (spelled exactly, big, high contrast), bottom-right corner empty (the
+   duration badge), no small text.
+3. Honest: a generic scene of the real kind of machine or place, never a named real plant, landmark or person made
+   to look real, never a fake document, logo, record id or news screenshot; every number exactly as in claims.csv.
+4. Save the three images in Drive `Creator/English/<slug>/thumbnails/` as `thumb_01_main_<word>.png`,
+   `thumb_02_challenger_<word>.png`, `thumb_03_challenger_<word>.png`, and reply with their links.
+Claude removes the visible Gemini mark, checks every word and number, and exports 1280x720 JPG.
 
 ## task: second-opinion
 ## Files in Drive to inspect

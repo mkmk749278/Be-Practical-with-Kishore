@@ -14,22 +14,27 @@ reviews). Every step has a creative question; never stop at the obvious answer. 
    pictures exist. No edge: change the angle.
 3. **The plan** → `plan.md`: 3+ angles / cold opens / endings, the viewers' real questions, the beat sheet (time,
    question, turn, picture, sound, music), 2–3 signature moments, the hero 3D shots, what was cut (zero sodhi).
-   Independent plan review (a new session, no repo; PLAYBOOK §13.3) → fixes. **[owner approves the plan]**
+   **Title and thumbnails first:** the locked title and 2 alternatives, three thumbnail concepts with their words →
+   Gemini `thumbnail` handoff → remove the visible mark, check, export 1280×720 (PLAYBOOK §15.2).
+   Independent plan review (PLAYBOOK §13.3) → fixes. **[owner approves the plan, the title and the thumbnails]**
 4. **Facts:** `/fact-check` on everything the plan claims; `scripts/claims_check.py` passes.
 5. **Narration** → `vo.txt`: creative pass, lean-in test, `spoken_english_check.py`, new terms in
    `config/pronunciation.csv`, independent narration review → `narration.md` sent with SendUserFile.
    **[owner approves the narration]** In parallel from plan approval: footage requests (step 7) and Blender hero
    shots on GitHub.
-6. **Audio:** `vo_blocks.py` → `eleven_tts.py` (config/voice.yaml), one take per block, `vo_take_check.py`, join,
-   upload to Drive and send. **[owner approves the audio]** Then `align_script.py` → `vo/timing.json`.
-7. **Footage** (`/source-media`): Termux line for YouTube, Cowork request for anything blocked (PLAYBOOK §11.3), all
-   into the film's Drive folder; contact sheets; `media_manifest.csv`.
+6. **Audio** (PLAYBOOK §7): recording blocks to the chat → the owner's take from the ElevenLabs app into Drive
+   `vo/raw/` (fallback `eleven_tts.py`) → `align_script.py` + `vo_take_check.py` → `modal-enhance.yml` (Resemble) →
+   the A/B check → Gemini `audio-audit` with the MP3 copies. **[owner approves the audio]** Then `vo/timing.json`.
+7. **Footage** (`/source-media`): Gemini `media-scout` names whole official videos → one Termux line downloads them
+   whole → scrub and pick every span ourselves; Cowork for anything blocked (PLAYBOOK §11.3); contact sheets;
+   `media_manifest.csv`.
 8. **Word-by-word sync** (PLAYBOOK §9.5): `word_map.md` (sentence → base shot → word cutaways), scene docs, Remotion
    compositions, Blender shots; stills at every cut and word; shot-word and sentence audits.
-9. **Render** (`/parallel-render`): GitHub Actions, at most 6 runners at once.
+9. **Render** (`/parallel-render`): Blender heroes on Modal; parts on GitHub Actions, at most 15 runners at once.
 10. **Music and sound** (PLAYBOOK §12), mix to −14 LUFS.
 11. **720p cut:** `/review-cut` until a round finds nothing; upload to Drive.
 12. **Independent viewer review** (PLAYBOOK §13.3) → fixes → `review_ack_rN.md`. **[owner approves the cut]**
 13. **4K master** once → Drive.
-14. **Title, thumbnail, description when the owner asks** (`/deliver`).
+14. **The package** (`/deliver`): the thumbnails made at step 3 (refreshed only if the film changed), title,
+   description, chapters, SRT; the fresh-facts gate; Claude uploads Private and scheduled.
 After each film: change the playbook rule each lesson belongs to, with its reason.
