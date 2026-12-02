@@ -37,7 +37,16 @@ corner was checked by eye at 100%. Finished JPGs: Drive `English/thumb-refresh-2
 
 `live_thumbnails_02DEC.jpg` is the four as YouTube now serves them.
 
+## Owner's verdict on version 1 (2 DEC, about 1:10 PM IST): rejected
+"Not good": too calm and safe next to the owner's own Gemini thumbnail (Margin of Error's ONE FACTORY) and our hits.
+The brief was at fault: it banned danger, drama, Indian markings and the lit-up missing part, the very things the
+winners share (Tejas 57k "30 FIGHTERS ZERO ENGINES", Arjun 18k "NO ENGINE", carrier 31k "NO CATAPULT"). The previous
+thumbnails were put back by the API at about 1:15 PM IST (Kavach's with its Gemini mark removed). Version 2 request
+pushed 1:20 PM IST: **Gemini plans each thumbnail for click-through itself** (owner's answer), inside the hard lines
+only. The v1 images stay in Drive as challengers.
+
 ## Open
+- **Version 2: approval first.** The owner sees the v2 sheet and approves before anything is set on YouTube.
 - PHWR: the owner decides in Studio: end the running test and upload the new `phwr-700_thumb_01_main.jpg` (1974), or
   let the test finish and leave it.
 - Read Studio CTR for the four at 7 days (9 DEC) against their last 7 days before 2 DEC.
