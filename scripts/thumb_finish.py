@@ -133,6 +133,15 @@ def main() -> int:
         h, w = mask.shape
         region = arr[y0:y0 + h, x0:x0 + w]
         fixed = unblend(region, mask)
+        # level match: on near-black or near-white the overlay's true opacity drifts from the template, which leaves a
+        # faint ghost; shift the star's inside to the brightness of the ring just outside it
+        core = mask > mask.max() * 0.9
+        out = np.asarray(Image.fromarray((mask > 0.01).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(9))) > 0
+        ring_px = out & ~(mask > 0.01)
+        if core.any() and ring_px.any():
+            delta = fixed[ring_px].astype(np.float32).mean(0) - fixed[core].astype(np.float32).mean(0)
+            wt = (mask / mask.max())[..., None]
+            fixed = (fixed.astype(np.float32) + delta * wt).clip(0, 255).astype(np.uint8)
         # the anti-aliased edge never unblends cleanly: fill a thin ring from both sides
         inner = np.asarray(Image.fromarray(((mask / mask.max()) > 0.9).astype(np.uint8) * 255)
                            .filter(ImageFilter.MinFilter(3))) > 0

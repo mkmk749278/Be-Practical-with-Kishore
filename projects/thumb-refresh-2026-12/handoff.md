@@ -45,8 +45,24 @@ thumbnails were put back by the API at about 1:15 PM IST (Kavach's with its Gemi
 pushed 1:20 PM IST: **Gemini plans each thumbnail for click-through itself** (owner's answer), inside the hard lines
 only. The v1 images stay in Drive as challengers.
 
+## Version 2: live (2 DEC, about 1:55 PM IST, owner approved)
+Gemini planned all 15 itself (Drive `thumbnails/v2/`, finished in `v2_final_1280x720/`). Owner approved my picks and
+the API set them; YouTube serves all four (checked 1:57 PM IST).
+
+| Film | Live now | Rejected and why |
+|---|---|---|
+| india-own-ai | `PAYS TWICE` (v2_01) | v2_03 "HIDDEN AI TAX": an India outline map that isn't the official boundary; "tax" reads as a government levy |
+| jet-engine-paradox | `MOON YES. JET NO.` (v2_02) | v2_01 "WHY NO ENGINE?" repeats the title |
+| kavach-railway-reality | `NOT EVERY` (v2_01) | v2_02 "BLIND SPOT" pictures a broken rail Kavach misses: not confirmable (no facts file) |
+| matsya-6000 | `3 INSIDE 6 KM` (v2_02) | |
+| phwr-700 | not set: a Test & Compare is running. Recommended challenger for the owner in Studio: `ABANDONED 1974` (v2_01) | |
+
+What made v2 work (for the playbook): the failure in the frame, night or glow light, Indian markings, a glowing
+callout on the missing thing, 2–4 words stating the contradiction.
+
 ## Open
-- **Version 2: approval first.** The owner sees the v2 sheet and approves before anything is set on YouTube.
+- Margin of Error's v2 request was not done by Gemini yet (separate channel, separate request).
+- Read Studio CTR for the four at 7 days (9 DEC) against the 7 days before 2 DEC.
 - PHWR: the owner decides in Studio: end the running test and upload the new `phwr-700_thumb_01_main.jpg` (1974), or
   let the test finish and leave it.
 - Read Studio CTR for the four at 7 days (9 DEC) against their last 7 days before 2 DEC.
