@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """Finish a Gemini thumbnail (PLAYBOOK §15.2): remove the visible sparkle mark, crop to 16:9, export 1280x720 JPG.
 
-  python3 scripts/thumb_finish.py IN.png OUT.jpg [--fill] [--debug MASK.png]
+  python3 scripts/thumb_finish.py IN.png OUT.jpg [--keep | --fill | --detect] [--debug MASK.png]
 
 The visible mark is a white four-point star at about 30% opacity, about 48 px on a 1376x768 image, near the
 bottom-right corner (the corner we keep empty for the time badge). It is found as the brightest compact blob that
 stands above a wide median of the corner; its opacity is measured, and the white overlay is undone pixel by pixel
-(reverse alpha-blend), which keeps the texture underneath. --fill inpaints instead (for a flat area). Always look at
+(reverse alpha-blend), which keeps the texture underneath. By default the measured template
+(`config/gemini_mark_alpha.png`, from five Gemini images on 02 DEC 2026) is used at the fixed place; --detect finds it
+by brightness instead (for a mark somewhere else); --keep skips removal for an image that has no mark (Gemini
+sometimes leaves it off: unblending a mark that isn't there leaves a dark star). --fill inpaints instead (for a flat area). Always look at
 the corner at 100% afterwards. The invisible SynthID
 stays in the file. Prints where the mark was found, or "no mark found" (look at the corner yourself, then).
 Needs only Pillow and numpy.
 """
 import argparse
 import sys
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageFilter
@@ -67,6 +71,27 @@ def find_mark(img: Image.Image):
     return mask, (x0, y0)
 
 
+TEMPLATE = Path(__file__).resolve().parent.parent / "config" / "gemini_mark_alpha.png"
+MARK_CENTRE = (1256, 648)                              # on a 1376x768 image; scaled for other sizes
+
+
+def template_mark(img: Image.Image):
+    """The mark sits at one fixed place; its measured alpha (config/gemini_mark_alpha.png, value/255*0.5) is
+    placed there and returned with its top-left corner."""
+    if not TEMPLATE.exists():
+        return None, (0, 0)
+    w, h = img.size
+    s = w / 1376
+    tpl = Image.open(TEMPLATE).convert("L")
+    if abs(s - 1) > 0.01:
+        tpl = tpl.resize((round(tpl.width * s), round(tpl.height * s)), Image.BILINEAR)
+    alpha = np.asarray(tpl, np.float32) / 255 * 0.5
+    th, tw = alpha.shape
+    cx, cy = MARK_CENTRE[0] * s, MARK_CENTRE[1] * h / 768
+    pos = (round(cx - tw / 2), round(cy - th / 2))   # measured on 27 images: the place never moves
+    return alpha, pos
+
+
 def unblend(arr: np.ndarray, alpha: np.ndarray) -> np.ndarray:
     """Undo a white overlay: seen = a*255 + (1-a)*orig, so orig = (seen - a*255) / (1-a)."""
     a = alpha[..., None]
@@ -91,11 +116,17 @@ def inpaint(arr: np.ndarray, mask: np.ndarray) -> np.ndarray:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("src"); ap.add_argument("dst"); ap.add_argument("--debug")
+    ap.add_argument("--keep", action="store_true", help="no mark on this image: crop and export only")
+    ap.add_argument("--detect", action="store_true", help="find the mark by brightness instead of the template")
     ap.add_argument("--fill", action="store_true", help="inpaint instead of unblend (flat areas)")
     a = ap.parse_args()
     img = Image.open(a.src).convert("RGB")
-    mask, (x0, y0) = find_mark(img)
-    if mask is None:
+    mask, (x0, y0) = template_mark(img) if not (a.detect or a.keep) else (None, (0, 0))
+    if mask is None and not a.keep:
+        mask, (x0, y0) = find_mark(img)
+    if a.keep:
+        print(f"{a.src}: kept as is (no mark to remove)")
+    elif mask is None:
         print(f"{a.src}: no mark found (check the corner by eye)")
     else:
         arr = np.asarray(img)

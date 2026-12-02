@@ -21,7 +21,28 @@ Numbers on the new thumbnails: phwr `1974`, `306` (claims C03, C05); matsya `3`,
 design rating). Kavach, AI and jet-engine have no facts file in the repo (made before the rebuild), so their words
 carry no number.
 
-## Steps
+## Result (2 DEC, about 1:15 PM IST)
+Gemini delivered 15 images at 12:48 PM IST (reply: `handoff/from_gemini.docx` in Drive). 14 carried the sparkle mark at
+the same place (centre 1256,648 on 1376x768); one (india-own-ai challenger 2) had none. `scripts/thumb_finish.py` now
+uses the measured alpha template (`config/gemini_mark_alpha.png`) at that fixed place and undoes the overlay; every
+corner was checked by eye at 100%. Finished JPGs: Drive `English/thumb-refresh-2026-12/thumbnails/final_1280x720/`.
+
+| Film | Live now (set by API) | Why this one | Kept for Test & Compare |
+|---|---|---|---|
+| matsya-6000 | `3 INSIDE` (main) | shows the mystery object, the sphere opened, bright hall, no dark sea | ONE WELD, 6 KM DOWN |
+| india-own-ai | `METER RUNNING` (challenger 2) | the viewer's own life: a man of 60+ at home paying per word | RENTED BRAIN; HINDI COSTS MORE **rejected**: Gemini's Hindi script is garbled |
+| kavach-railway-reality | `FALSE GREEN` (main) | bright sunrise, the signal and the train read at 168 px | AUTO BRAKE?, NOT ENOUGH |
+| jet-engine-paradox | `HARDER THAN MOON` (main) | the Moon and the hot part in one frame, warm | ONE BLADE (clean blade, best challenger), NO ENGINE (repeats the title) |
+| phwr-700 | **not set**: a Studio Test & Compare is running (API 403) | | 1974 (new), THEY LEFT, 306 TUBES |
+
+`live_thumbnails_02DEC.jpg` is the four as YouTube now serves them.
+
+## Open
+- PHWR: the owner decides in Studio: end the running test and upload the new `phwr-700_thumb_01_main.jpg` (1974), or
+  let the test finish and leave it.
+- Read Studio CTR for the four at 7 days (9 DEC) against their last 7 days before 2 DEC.
+
+## Steps (done)
 1. Done: Gemini `thumbnail` request pushed (`handoff/to_gemini.md`), [GEMINI-HANDOFF] email sent at 12:39 PM IST.
 2. Next: pull the 15 images from Drive `English/thumb-refresh-2026-12/thumbnails/`, `scripts/thumb_finish.py` each
    (mark removal, 16:9, 1280x720), check words and the empty corner, `thumb_feed.py` at 168 px, pick one per film.
