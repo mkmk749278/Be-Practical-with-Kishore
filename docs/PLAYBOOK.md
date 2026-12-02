@@ -400,6 +400,10 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
   a narration under 10,000 characters, or two split at a chapter break. *Why:* the whole Matsya narration in one take
   was steady (162–174 wpm by quarter, even pauses) where four joined takes stepped at every join. Only paid-account
   audio is licensed for the channel.
+- **Who records (owner, 2 DEC 2026, standing):** Claude sends the blocks (click-to-copy, voice and settings, `vo_blocks.md`
+  by SendUserFile); **the owner generates the take in the ElevenLabs app** and puts it in Drive `<slug>/vo/`; Claude pulls
+  it, runs `vo_take_check.py`, then **Resemble Enhance on Modal** (`tools/modal/enhance.py`), and checks it again.
+  *Why:* the owner said so ("give the blocks, I generate the voice, you enhance"); the API path below is the fallback.
 - **Generate:** `scripts/vo_blocks.py projects/<slug>/vo.txt --prefix <xx> --title "<film>" --limit 9990`, then
   `scripts/eleven_tts.py --blocks … --outdir projects/<slug>/assets/vo` (MP3 44.1 kHz 192 kbps, the Creator plan's
   best). Credits: about 129,000 characters a month, reset on the 3rd; a 15-minute film is about 13,000. Check the balance
