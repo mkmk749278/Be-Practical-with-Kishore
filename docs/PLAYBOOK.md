@@ -400,6 +400,10 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
   a narration under 10,000 characters, or two split at a chapter break. *Why:* the whole Matsya narration in one take
   was steady (162–174 wpm by quarter, even pauses) where four joined takes stepped at every join. Only paid-account
   audio is licensed for the channel.
+- **Who records (owner, 2 DEC 2026, standing):** Claude sends the blocks (click-to-copy, voice and settings, `vo_blocks.md`
+  by SendUserFile); **the owner generates the take in the ElevenLabs app** and puts it in Drive `<slug>/vo/`; Claude pulls
+  it, runs `vo_take_check.py`, then **Resemble Enhance on Modal** (`tools/modal/enhance.py`), and checks it again.
+  *Why:* the owner said so ("give the blocks, I generate the voice, you enhance"); the API path below is the fallback.
 - **Generate:** `scripts/vo_blocks.py projects/<slug>/vo.txt --prefix <xx> --title "<film>" --limit 9990`, then
   `scripts/eleven_tts.py --blocks … --outdir projects/<slug>/assets/vo` (MP3 44.1 kHz 192 kbps, the Creator plan's
   best). Credits: about 129,000 characters a month, reset on the 3rd; a 15-minute film is about 13,000. Check the balance
@@ -616,6 +620,11 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
   the phone, whose Indian mobile IP reaches what the cloud can't, and the clips land in Drive `footage/` before the
   audio is locked. We still open every span at exact seconds (`ffmpeg -ss T`) before using it. *Why:* late clip
   gathering was the slowest step of every film so far.
+- **Gemini's spans are leads, not timestamps; fetch official films whole** (grid-7pm, 2 DEC): of 16 "verified clean"
+  spans from official films, 10 showed something else (talking heads, logo animations, a conference room, burned-in
+  text, The Hindu's corner bug) and about 6 s in all were usable. So the Termux line asks for **every official or news
+  film in full** (a corporate film is 4–9 min, about 50–100 MB at 1080p); we scan it ourselves (one frame a second, a
+  contact sheet) and cut the clean ≤ 5 s spans in the cloud. Short spans only for videos over 15 minutes.
 - **Licences (owner, 1 DEC):** commercial-safe sources first (PIB, GODL-India, ISRO, DRDO, Navy/MoD, Wikimedia
   Commons, YouTube Creative Commons, real Pexels/Pixabay footage, NASA/ESA, CC0 sound). A news or company video only
   where nothing licensed shows the real Indian place or people: at most about 5 s, no logo or ticker in the span
@@ -869,7 +878,7 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   subject and search words; the thumbnail carries the emotion and the visual question; they never repeat each other.
 - **Thumbnail, the one test:** a stranger who sees it for one second on a phone feels a question only the film answers.
   One big hero (**prefer a real, full-brightness photograph** where a strong one exists, so the film can open on real
-  footage; otherwise our render; never AI images, never a darkened composite, never micro-text under the time badge); a visual question (something
+  footage; otherwise our render; never a darkened composite, never micro-text under the time badge); a visual question (something
   wrong, extreme or out of scale); at most 3 words in caution yellow, signal red or safety orange, heavy condensed face
   (Anton); **bright, warm, recognisable in one second, at least half the frame lit** (a dark subject lit from inside or
   cut open in light); **show the mystery object, not only the damage** (owner, 2026-11-08: the glowing section in the gap,
@@ -877,6 +886,16 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   (`scripts/thumb_feed.py`). Three variants (main + two challengers) that vary the picture and words, never the promise;
   one is the bright plain-object version. Built as HTML in `youtube/thumb/`, shot at 1280×720. Every word and image is
   paid off, ideally in the first 30 s. *Why:* our navy-card thumbnails answered their own question and sank.
+- **Gemini makes the thumbnails (owner, 2 DEC 2026, replacing "never AI images" for thumbnails only).** The owner
+  generates the main and two challengers in Gemini from the plan's locked concept and puts them in Drive
+  `<slug>/thumbnails/`; Claude checks them against the plan, removes Gemini's visible sparkle mark (inpaint on flat
+  backgrounds, reverse alpha-blend on busy ones: the mark is white at about 30% opacity, about 48 px, centred near
+  1256,648 on a 1376×768 image), crops to 16:9, exports 1280×720 JPG and runs `thumb_feed.py`. **Limits that still
+  hold:** the film itself stays free of AI images and video (§11), so the upload's AI answer stays No; a thumbnail shows a
+  generic scene, never a named real plant, place or person made to look real, nor an event that didn't happen; every
+  number on it is a `claims.csv` row with its honesty label (e.g. "EXCHANGE PRICE"); the film's first frame shows the
+  same subject from real footage or our Blender plate, never the Gemini image. Invisible SynthID stays in the file.
+  *Why:* faster and brighter than our HTML builds; the owner accepts the risk that a viewer reads the thumbnail as a photo.
 
 ### 15.3 Description, metadata and captions
 - **Description** (owner, 2026-10-17): 2–4 plain lines with the main search phrase in line 1, then chapters from `00:00`

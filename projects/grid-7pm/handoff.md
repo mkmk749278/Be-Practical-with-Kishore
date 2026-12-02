@@ -43,8 +43,24 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   for approval** → recording block. In parallel: the Termux footage line from the scout; H1–H3 Blender scenes and the
   Modal 10-frame bench (cost first).
 
-## 2 DEC morning: footage check
-- Gemini's combined reply pulled (`review/gemini_narration-review.md`, verdict APPROVED; check still to write).
+## 2 DEC: thumbnails from Gemini
+- Owner rule (2 DEC): Gemini makes thumbnails; Claude removes the visible mark (PLAYBOOK §15.2). The owner's three in
+  Drive `thumbnails/` checked against the plan: all three keep the promise. Cleaned, 16:9, 1280×720 JPG as
+  `thumbnails/thumb_0*_clean.jpg`; "SAME POWER?" got the plan's "EXCHANGE PRICE, PER UNIT" label (G35). Feed check passed.
+- Knock-on for the film: the opening's first frame (H3 Blender plate) must match the main thumbnail's look (solar field
+  at noon left, coal plant glowing at dusk right); the Gemini image itself never goes in the film.
+
+## 2 DEC morning: Gemini reply checked, narration v2
+- Gemini's combined reply pulled and checked: `review/gemini_narration-review_check.md`. G47 "dead" NOT CONFIRMED (Deccan
+  Herald live, quote verbatim). Narration v2: exhaust gas, Ramagundam split (keeps "up to"), Shree Cement named,
+  two-shift wording (G44), gas line moved so ch. 3 ends on "Thrown away at noon." Gates pass.
+- Footage: 16 spans from Grid-India, NTPC, THDC and The Hindu kept; 12 individual creators' clips dropped (licence rule).
+  The Termux line is in the check file and went to the owner.
+- **Next:** the owner approves the narration → recording blocks (Akash, v4) → `vo_take_check.py`. In parallel: Termux
+  footage → `gdrive_pull.sh` → contact sheets; Commons/PIB stills; H1–H3 Blender and the Modal 10-frame bench (cost first).
+## 2 DEC ~9:45 AM IST: footage check (second session)
 - Termux run 1 (28 spans): 27 arrived, only ~5 usable, Gemini's timestamps were guessed (`review/footage_check_2026-12-02.md`).
-- Termux run 2 (5 full corporate films): only NTPC Kanti arrived. Re-run line sent to the owner. Next: scrub the full
-  films ourselves for every beat; then the narration-review check.
+- Termux run 2 (5 full corporate films): all five in Drive `footage/` by 9:52 AM IST (Grid-India 398 s, NTPC 2024,
+  NTPC Kanti, NTPC 2023, THDC 2025). Next: scrub them ourselves for every beat.
+- Audio: the owner says the take is generated and approved (2 DEC); Drive `vo/raw/` was empty at 10:03 AM IST,
+  upload awaited. Then modal-enhance (Resemble) → `vo_take_check.py` → Gemini `audio-audit`.

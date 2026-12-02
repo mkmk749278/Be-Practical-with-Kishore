@@ -84,11 +84,11 @@ Why should you care? Because steel grows when it heats and shrinks when it cools
 
 Now watch with me what happens at six in the evening. You give the order to climb. The fire roars up. But the steam takes time to follow. So for a while, the steel in the reheater gets hotter, faster than the steam can cool it.
 
-And at the bottom of the bend? It's worse in other ways. In one Indian test, here's what you'd have seen. The flame flickered. The flue gas cooled below the point where acid forms. And a turbine bearing started shaking harder.
+And at the bottom of the bend? It's worse in other ways. In one Indian test, here's what you'd have seen. The flame flickered. The exhaust gas cooled below the point where acid forms. And a turbine bearing started shaking harder.
 
 You might ask me, Kishore, why bend at all? Why not switch it off at noon and start it again at six?
 
-Because starting a boiler is the hardest thing you can do to it. One study at Ramagundam found that one badly handled start-up can put a single part through up to sixteen cycles of heating and cooling. Even a government committee meeting noted that running at forty percent is less damaging than shutting down again and again.
+Because starting a boiler is the hardest thing you can do to it. One study looked at Ramagundam. A single badly handled start-up can put one part through up to sixteen cycles of heating and cooling. Even a government committee meeting noted that running at forty percent is less damaging than shutting down again and again.
 
 So bending is the gentler choice. And here's what should make you proud. Indian engineers have shown it can be done.
 
@@ -100,13 +100,13 @@ Hold on to that word for me. Fatigue. Because that's where the fight starts.
 
 ## 3 · Two witnesses (≈5:20)
 
-Now let me show you a small private unit in north India. About one hundred and fifty megawatts. By day it runs at about thirty percent. At night it climbs to full power. Every day.
+Now let me show you a small private plant in north India, run by Shree Cement. About one hundred and fifty megawatts. By day it runs at about thirty percent. At night it climbs to full power. Every day.
 
 So you'd ask, if a small plant can do it, why can't the big ones?
 
 Ask India's biggest power company, N-T-P-C, and here's what you'd hear. It told a government committee it had seen six hundred and ninety-two boiler tube leaks across its fleet since twenty twenty-one. And it blamed the fatigue of bending.
 
-It said going below fifty-five percent isn't technically possible in many of its units, with India's poor-quality coal. And when the regulator ordered trials of switching units off and on every day, N-T-P-C asked to be excused.
+It said going below fifty-five percent isn't technically possible in many of its units, with India's poor-quality coal. And when the regulator ordered trials of shutting units down by day and starting them again at night, N-T-P-C asked to be excused.
 
 So what would you do? The government's own technical body, the Central Electricity Authority, set up a committee to check.
 
@@ -118,17 +118,15 @@ So who's right? I'll be honest with you. Nobody can prove it yet. The trials the
 
 But while they argue, the sun keeps shining. And do you know what happens to that sunshine?
 
-Grid-India told the committee that because units can't go low enough, it has had to switch off solar at noon. At its worst, more than twenty-three gigawatts at once.
+Grid-India told the committee that because units can't go low enough, it has had to switch off solar at noon. At its worst, more than twenty-three gigawatts at once. And when demand surges later, some of the gap is filled with gas at about twelve rupees a unit.
 
 In May this year, the solar India couldn't use averaged twenty-four gigawatt-hours a day. That's more than a quarter of what all of Delhi uses in a day. Think about that. Thrown away at noon.
-
-And when demand surges later? Some of the gap is filled with gas that costs about twelve rupees a unit.
 
 ## 4 · The water battery (≈7:40)
 
 Is anyone fixing this? You'll be glad to hear it. Yes. The answer is a mountain full of water.
 
-Here's the idea, and I think you'll like it. Imagine two lakes, one high and one low. When there's spare power, pumps push water up to the top lake. When your evening needs power, the water comes down through turbines.
+Here's the idea, and you'll see how simple it is. Imagine two lakes, one high and one low. When there's spare power, pumps push water up to the top lake. When your evening needs power, the water comes down through turbines.
 
 It's a battery, like the one under your inverter at home. Except it holds water instead of chemicals. Near Kurnool, in Andhra Pradesh, at a place called Pinnapuram, one of these can deliver one thousand six hundred and eighty megawatts. It started in twenty twenty-five.
 
