@@ -22,8 +22,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Open film: `grid-7pm`** (the 7 PM grid; answers the chip film's bridge "Who keeps your lights on then?"). Angle
   picked by the owner (1 DEC): the coal boiler that must bend twice a day, the water battery as the turn, AI data
   centres as the hook. **Plan approved (1 DEC):** "India Throws Away Solar. Why Short at Night?", thumbnail "7 PM?".
-  **Narration v1 written** (gates pass); one combined Gemini request (narration review, fact-check, media scout) is
-  out. Next: pull and check it, fix, the owner approves the narration, then audio. Read `projects/grid-7pm/handoff.md`.
+  **Narration v2 approved (2 DEC). Audio final (2 DEC):** the enhanced take `vo/enhanced/grid7pm_take01_enh.wav`;
+  five full official films in Drive `footage/`. Next: word map, shot picking from the films, Blender heroes. Read `projects/grid-7pm/handoff.md`.
 - **Rebuilt 2026-11-23** after GitHub disabled the old `Creator` repo: what is missing is in
   `docs/RECOVERY_2026-11-23.md`. To rebuild before they are needed: `scripts/yt_audience.py` and the Modal
   port for heavy renders (§14.1; `tools/modal/enhance.py` is its first piece). `vo_rejoin.py` was rebuilt on 25 NOV, `yt_upload.py` on 27 NOV.
@@ -61,12 +61,15 @@ a senior engineer or an elder brother over coffee. **Zero sodhi:** no fluff, che
 against them, everything else pays that promise. **Decide early, build once.** Each step has a checked creative output.
 1. **Topic** (`brief.md`; a weekly film passes the 5-point topic filter of §1.4, Built on Bharat is exempt) → 2. **Research** (§4; the Gemini `research` handoff, checked by us): what everyone says vs the primary record, **our edge in one
    sentence**, the objection ledger, the story bank, search words; no edge, no film → 3. **The plan** (§5): the locked
-   promise, cold opens and endings that differ in kind, the creative spine, the beat sheet, the hero shots; independent
-   plan review; **the owner approves the plan and the promise** → 4. **Facts** (§8, `claims_check.py`) →
+   promise with **the title and the three thumbnails made first** (Gemini `thumbnail` handoff, Claude removes the mark;
+   §15.2), cold opens and endings that differ in kind, the creative spine, the beat sheet, the hero shots; independent
+   plan review; **the owner approves the plan, the title and the thumbnails** → 4. **Facts** (§8, `claims_check.py`) →
 5. **Narration** (§6): the opening first through the promise check, then the rest, the creative pass, the lean-in
    test, the independent narration review; **the owner approves the narration** → 6. **Audio** (§7): one take where
-   possible; **the owner approves the audio** → 7. **Footage** (§11) **in parallel from plan approval**: the Gemini
-   `media-scout` handoff the same day, then one Termux batch line for the owner → 8. **Word-by-word build**
+   possible, the owner's from the ElevenLabs app; take check, Resemble Enhance on Modal, the A/B check and the Gemini
+   `audio-audit` (MP3 copies: its Drive reader stops at 10 MB); **the owner approves the audio** → 7. **Footage** (§11)
+   **in parallel from plan approval**: the Gemini `media-scout` the same day names whole official videos, one Termux
+   line downloads them whole, Claude scrubs them and picks every span (Gemini's timestamps are hints, not cuts) → 8. **Word-by-word build**
    (§9, §10) → 9. **Render** (§14) → 10. **Music and sound** (§12) → 11. **720p review cut** after our own review
    (§13.1) → 12. **Independent viewer review**; **the owner approves the cut**, then stop editing → 13. **4K master**,
    once → 14. **The package** from the lock (§15), the fresh-facts gate, release.
@@ -89,7 +92,8 @@ against them, everything else pays that promise. **Decide early, build once.** E
 - **Voice: Akash on Eleven v4, Stability Creative (0.0), similarity 50%** (`config/voice.yaml`). `vo.txt` has no tags or
   brackets, never `...`, numbers and units in words, acronyms as in `config/pronunciation.csv` (D-R-D-O, Isro).
 - **No audio before the opening passes the promise check and the narration is approved.** Every take passes
-  `vo_take_check.py`; never splice words into a take. Recording blocks go in the chat as click-to-copy blocks.
+  `vo_take_check.py`; never splice words into a take. Recording blocks go in the chat as click-to-copy blocks; **the owner generates the take in the ElevenLabs app and
+  Claude enhances it with Resemble Enhance on Modal** (owner, 2 DEC; §7).
 
 ## Picture (§9, §10)
 - **A film, never a slide deck:** three layers in every frame, text at most 15%, no bullet lists, cards or icon grids,
@@ -133,6 +137,9 @@ against them, everything else pays that promise. **Decide early, build once.** E
 - Title under 45 characters: a household name, a number and the contradiction where possible. Thumbnail: one bright,
   warm hero recognisable in one second, at most 3 words, bottom-right corner empty, a main and two challengers that keep
   the promise. Description: 2–4 plain lines and chapters, no links. Our own SRT. All in `youtube/metadata.json`.
+  **Thumbnails come from Gemini and are made first, at the plan** (owner, 2 DEC): the `thumbnail` handoff (or the
+  owner in the Gemini app) makes them from the plan's concept; Claude checks them,
+  removes the visible Gemini mark, adds any honesty label and exports 1280×720 (§15.2). The film stays AI-image-free.
 - **Claude uploads** (owner, 1 DEC): after the owner approves the 4K, `scripts/yt_upload.py` uploads it Private and
   scheduled for the owner's slot (usually 3–5 days after the last film; never promise a day or time on air), with our
   SRT, the playlist and the AI answer No. The owner checks Studio, adds the Test & Compare challengers and the end
@@ -141,8 +148,8 @@ against them, everything else pays that promise. **Decide early, build once.** E
 
 ## The Gemini handoff (§13.3; owner, 2026-11-26)
 - Gemini (the owner's workspace agent: memory, skills, Drive, YouTube; it listens and watches) does the **first pass**
-  at eight gates to save Claude usage: `research`, `media-scout` (the day the plan is approved: every beat's real
-  footage, exact clean spans and one Termux line), `narration-review`, `fact-check`, `audio-audit`, `cut-audit` (every
+  at nine gates to save Claude usage: `research`, `thumbnail` (the three thumbnails, at the plan), `media-scout` (the
+  day the plan is approved: every beat's real footage as whole official videos and one Termux line), `narration-review`, `fact-check`, `audio-audit`, `cut-audit` (every
   720p cut), `fresh-facts`, `analytics-audit`. `GEMINI.md` is Gemini's short brief, kept in step with this file. The no-repo review sessions of §13.2 become the fallback.
 - `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push` → send the printed `[GEMINI-HANDOFF]` email with the
   Gmail connector to the owner's own Gmail (never write the address in git) → carry on, never wait or poll →

@@ -10,7 +10,7 @@
 #   scripts/gemini_handoff.sh pull   <slug> [DEST.md]          newest reply newer than the request -> projects/<slug>/review/gemini_<task>.md
 #   scripts/gemini_handoff.sh status <slug>                    what is in the film's Drive handoff/ folder
 #
-# Tasks: research | media-scout | fact-check | fresh-facts | narration-review | audio-audit | cut-audit | analytics-audit | second-opinion
+# Tasks: research | media-scout | thumbnail | fact-check | fresh-facts | narration-review | audio-audit | cut-audit | analytics-audit | second-opinion
 # Drive: Creator/English/<slug>/handoff/. Needs GDRIVE_RCLONE_TOKEN (as the other Drive scripts). Exit 4 = no reply yet.
 set -euo pipefail
 REPO=Be-Practical-with-Kishore
@@ -18,7 +18,7 @@ FOLDER_ID=${GDRIVE_CREATOR_FOLDER_ID:-1NOCNjqPX5dOzKpp71oyEIIj0xoF-W68M}
 DRIVE_PREFIX="English/"     # path of a film's folder inside the channel root, before <slug>
 LOCAL_PREFIX="projects/"            # the film's folder in this repo, before <slug>
 BAN_SHA=''   # sha256[:16] of 1–3-word phrases a request must never carry (channel isolation)
-TASKS="research media-scout fact-check fresh-facts narration-review audio-audit cut-audit analytics-audit second-opinion"
+TASKS="research media-scout thumbnail fact-check fresh-facts narration-review audio-audit cut-audit analytics-audit second-opinion"
 RCLONE_VER=v1.71.1
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 CACHE="$ROOT/.cache/rclone"

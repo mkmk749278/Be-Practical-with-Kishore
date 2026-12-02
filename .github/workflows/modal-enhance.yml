@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       slug:
-        description: film folder, e.g. phwr-700 (reads Creator/English/<slug>/vo/raw, writes vo/enhanced)
+        description: film folder, e.g. phwr-700 (reads Creator/English/<slug>/vo/raw, writes vo/enhanced, a WAV and an MP3 copy)
         required: true
       nfe:
         description: solver steps (Resemble default 64)
@@ -46,5 +46,9 @@ jobs:
         run: scripts/gdrive_pull.sh "English/${{ inputs.slug }}/vo/raw" in && ls -la in
       - name: Enhance on Modal
         run: modal run tools/modal/enhance.py --indir in --outdir out --nfe ${{ inputs.nfe }} --lambd ${{ inputs.lambd }}
+      - name: MP3 copies for the audio audit (Gemini's Drive reader opens files under 10 MB only)
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          for f in out/*.wav; do ffmpeg -v error -y -i "$f" -b:a 160k "${f%.wav}.mp3"; done
       - name: Put enhanced takes in Drive
-        run: scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/vo/enhanced" out/*.wav
+        run: scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/vo/enhanced" out/*.wav out/*.mp3

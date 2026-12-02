@@ -199,23 +199,28 @@ Three principles run through every step:
 - **Promise first** (owner, 2026-11-08): the title and thumbnail concept are locked in the plan; the opening is written
   first and checked against them; everything else pays that promise. *Why:* two thirds of the viewers we lose are gone
   by 0:45, fastest when the opening doesn't match what they clicked.
+- **Title and thumbnail made first, not finished last** (owner, 2 DEC 2026): the three title-and-thumbnail pairs are
+  real images from step 3, made by Gemini (`thumbnail` handoff) the day the plan's concept is written and finished by
+  Claude (§15.2); the owner approves the plan with the actual thumbnails in front of him, and the opening, first frame
+  and every beat are then built to pay off that picture. Step 14 only refreshes them if a fact or the film changed.
+  *Why:* a written concept approved on paper drifted by the time it was built; an image approved first is the promise.
 
 | # | Step | Output | Gate |
 |---|---|---|---|
 | 1 | **Topic:** one physical paradox a stranger stops scrolling for; a weekly film passes the 5-point filter (§1.4) | `brief.md` | owner picks |
 | 2 | **Research** (§4) | `research/landscape.md`, draft `claims.csv`, `search_terms.md` | an edge in one sentence, or no film |
-| 3 | **The plan** (§5): the locked promise, cold opens, endings, creative spine, beat sheet, heroes | `plan.md` + `review_plan_vN.md` | **owner approves the plan and the promise** |
+| 3 | **The plan** (§5): the locked promise, **the title and the three thumbnails made first** (Gemini `thumbnail`, finished by Claude, §15.2), cold opens, endings, creative spine, beat sheet, heroes | `plan.md` + `review_plan_vN.md`, Drive `thumbnails/` | **owner approves the plan, the title and the thumbnails** |
 | 4 | **Facts** (§8) | `claims.csv` | `scripts/claims_check.py` passes |
 | 5 | **Narration** (§6): the opening first through the promise check, then the rest | `narration.md`, `vo.txt` + `review_audience_vN.md` | **owner approves the narration** |
-| 6 | **Audio** (§7) | joined VO in Drive, `vo/timing.json` | **owner approves the audio** |
-| 7 | **Footage** (§11), **in parallel from plan approval:** Gemini `media-scout` the same day → one Termux batch line | Drive `footage/`, `media_manifest.csv` | every file looked at |
+| 6 | **Audio** (§7): the owner's take from the ElevenLabs app → `vo_take_check.py` → Resemble Enhance on Modal → the A/B check and the Gemini `audio-audit` | Drive `vo/raw/`, `vo/enhanced/`, `align/` | **owner approves the audio** |
+| 7 | **Footage** (§11), **in parallel from plan approval:** Gemini `media-scout` the same day names whole official videos → one Termux line downloads them whole → Claude scrubs them and picks every span | Drive `footage/`, contact sheets, `media_manifest.csv` | every file looked at |
 | 8 | **Word-by-word build** (§9.4, §10) | `word_map.md`, scenes, Remotion code, Blender heroes | stills at every cue |
 | 9 | **Render** (§14) | parts on runners, heavy shots on Modal | |
 | 10 | **Music and sound** (§12) | `cues.ts`, the mix | −14 LUFS, no dead air |
 | 11 | **720p review cut**, finished like the final | Drive `renders/`, `review.md` | our review (§13.1) clean |
 | 12 | **Independent viewer review** (§13.2) | `review_ack_rN.md` | **owner approves the cut** |
 | 13 | **4K master**, once | Drive `renders/` | |
-| 14 | **The package** from the lock (§15), the fresh-facts gate (§8), release | `youtube/`; Claude uploads Private and scheduled (§15.4) | owner picks the slot, checks Studio |
+| 14 | **The package** from the lock (§15; thumbnails already made at step 3), the fresh-facts gate (§8), release | `youtube/`; Claude uploads Private and scheduled (§15.4) | owner picks the slot, checks Studio |
 
 Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-media`, `/review-cut`,
 `/parallel-render`, `/deliver`. Each film keeps `handoff.md` current: where it stands and the next steps in order.
@@ -400,6 +405,21 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
   a narration under 10,000 characters, or two split at a chapter break. *Why:* the whole Matsya narration in one take
   was steady (162–174 wpm by quarter, even pauses) where four joined takes stepped at every join. Only paid-account
   audio is licensed for the channel.
+- **Who records (owner, 2 DEC 2026, standing):** Claude sends the blocks (click-to-copy, voice and settings, `vo_blocks.md`
+  by SendUserFile); **the owner generates the take in the ElevenLabs app** and puts it in Drive `<slug>/vo/`; Claude pulls
+  it, runs `vo_take_check.py`, then **Resemble Enhance on Modal** (`tools/modal/enhance.py`), and checks it again.
+  *Why:* the owner said so ("give the blocks, I generate the voice, you enhance"); the API path below is the fallback.
+- **The enhance, step by step** (first run: grid-7pm, 2 DEC 2026): the take goes to Drive `<slug>/vo/raw/` (a take sent
+  in the chat is put there by Claude); `align_script.py` against `vo.txt` (one sentence per row) and `vo_take_check.py`
+  on the raw take; dispatch `modal-enhance.yml` (slug; it writes `vo/enhanced/<name>_enh.wav` and an MP3 copy, about
+  US$0.05 a film, inside the free credit); then **the A/B check:** `vo_take_check.py` again on the enhanced take, an
+  ebur128 loudness and high-band (6 kHz+) comparison, and a 100 ms energy diff that lists every window more than 8 dB
+  off the median (Resemble's denoiser can dull soft fricatives: grid-7pm's "three-fourths" at 1:56 lost 7 dB for
+  0.2 s, inaudible by ear). The Gemini `audio-audit` hears both files and gives APPROVED (enhanced), APPROVED-RAW or
+  FIX; **send it the MP3 copies**, because Gemini's Drive reader stops at 10 MB and a 10-minute WAV is about 78 MB
+  (its first grid-7pm answer judged the raw take only). The enhanced take is used unless it is audibly worse.
+  The enhanced WAV is 44.1 kHz 24-bit; the raw MP3 starts about 15 ms later (encoder priming), so re-time on the file
+  the film uses.
 - **Generate:** `scripts/vo_blocks.py projects/<slug>/vo.txt --prefix <xx> --title "<film>" --limit 9990`, then
   `scripts/eleven_tts.py --blocks … --outdir projects/<slug>/assets/vo` (MP3 44.1 kHz 192 kbps, the Creator plan's
   best). Credits: about 129,000 characters a month, reset on the 3rd; a 15-minute film is about 13,000. Check the balance
@@ -616,6 +636,11 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
   the phone, whose Indian mobile IP reaches what the cloud can't, and the clips land in Drive `footage/` before the
   audio is locked. We still open every span at exact seconds (`ffmpeg -ss T`) before using it. *Why:* late clip
   gathering was the slowest step of every film so far.
+- **Gemini's spans are leads, not timestamps; fetch official films whole** (grid-7pm, 2 DEC): of 16 "verified clean"
+  spans from official films, 10 showed something else (talking heads, logo animations, a conference room, burned-in
+  text, The Hindu's corner bug) and about 6 s in all were usable. So the Termux line asks for **every official or news
+  film in full** (a corporate film is 4–9 min, about 50–100 MB at 1080p); we scan it ourselves (one frame a second, a
+  contact sheet) and cut the clean ≤ 5 s spans in the cloud. Short spans only for videos over 15 minutes.
 - **Licences (owner, 1 DEC):** commercial-safe sources first (PIB, GODL-India, ISRO, DRDO, Navy/MoD, Wikimedia
   Commons, YouTube Creative Commons, real Pexels/Pixabay footage, NASA/ESA, CC0 sound). A news or company video only
   where nothing licensed shows the real Indian place or people: at most about 5 s, no logo or ticker in the span
@@ -733,7 +758,7 @@ existing films**. Archived when done.
   overwrites a request Gemini hasn't answered; when two gates are due together, send one combined request. *Why:* the
   grid film's media-scout request was nearly replaced by the narration review the same evening.
 The owner's Gemini workspace agent (account memory, the three custom skills, Drive, YouTube search, live web, and it
-can listen to audio and watch video) does the **first pass** at eight gates, so the Claude session spends its usage
+can listen to audio and watch video) does the **first pass** at nine gates, so the Claude session spends its usage
 on building, not on reading and watching. *Why:* the owner asked to "make films better, simpler, more optimised and
 reduce usage"; Gemini hears takes and watches cuts directly, which Claude cannot, and holds the channel memory a
 stateless API call lacks. No raw Gemini API call is used for these audits (`gemini_watch.py` footage vetting and
@@ -742,7 +767,8 @@ Lyria music are not audits and stay).
 | Gate | Task | Replaces |
 |---|---|---|
 | Step 2 research | `research` | the owner pasting the Deep Research sweep (§4) |
-| Plan approved (same day) | `media-scout` | late footage hunting: every beat's real source, clean spans, one Termux line (§11) |
+| Step 3, as soon as the concept is written | `thumbnail` | our HTML thumbnail builds: Gemini makes the main and two challengers, Claude removes the mark and finishes them (§15.2) |
+| Plan approved (same day) | `media-scout` | late footage hunting: every beat's real source as **whole official videos**, one Termux line; Claude picks the spans (§11) |
 | Plan and narration | `narration-review` | the no-repo audience session (§13.2); that session is the fallback |
 | Step 4 facts | `fact-check` | nothing: a first pass; every row is still checked by us at `max` against its source |
 | Step 6 audio, before the owner's approval | `audio-audit` | the owner listening for faults alone |
@@ -859,7 +885,7 @@ description, spoken words), engagement and quality. Each video is judged on its 
 time; tags barely matter. **Test & Compare** picks the thumbnail with the highest watch-time share, so the best package
 draws the viewers who stay. Misleading packaging is against the rules and costs the film.
 
-### 15.2 Title and thumbnail (locked in the plan, finished at step 14)
+### 15.2 Title and thumbnail (made first, at the plan; owner, 2 DEC 2026)
 - **Title:** under 45 characters (phones show about 45–55), the main search phrase early, said the way people type it;
   no channel suffix, no `!`, no clickbait. **A household name, a number and the contradiction** where the topic allows
   ("30 Tejas Jets Are Ready. Why Can't They Fly?"); a part nobody knows is titled by the famous thing it holds hostage,
@@ -869,7 +895,7 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   subject and search words; the thumbnail carries the emotion and the visual question; they never repeat each other.
 - **Thumbnail, the one test:** a stranger who sees it for one second on a phone feels a question only the film answers.
   One big hero (**prefer a real, full-brightness photograph** where a strong one exists, so the film can open on real
-  footage; otherwise our render; never AI images, never a darkened composite, never micro-text under the time badge); a visual question (something
+  footage; otherwise our render; never a darkened composite, never micro-text under the time badge); a visual question (something
   wrong, extreme or out of scale); at most 3 words in caution yellow, signal red or safety orange, heavy condensed face
   (Anton); **bright, warm, recognisable in one second, at least half the frame lit** (a dark subject lit from inside or
   cut open in light); **show the mystery object, not only the damage** (owner, 2026-11-08: the glowing section in the gap,
@@ -877,6 +903,17 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   (`scripts/thumb_feed.py`). Three variants (main + two challengers) that vary the picture and words, never the promise;
   one is the bright plain-object version. Built as HTML in `youtube/thumb/`, shot at 1280×720. Every word and image is
   paid off, ideally in the first 30 s. *Why:* our navy-card thumbnails answered their own question and sank.
+- **Gemini makes the thumbnails (owner, 2 DEC 2026, replacing "never AI images" for thumbnails only),** at step 3,
+  before the plan goes to the owner: Claude writes the three concepts and their words in the plan and sends the Gemini
+  `thumbnail` handoff (or the owner pastes the same prompt in the Gemini app); Gemini saves them in Drive
+  `<slug>/thumbnails/`; Claude checks them against the plan, removes Gemini's visible sparkle mark (inpaint on flat
+  backgrounds, reverse alpha-blend on busy ones: the mark is white at about 30% opacity, about 48 px, centred near
+  1256,648 on a 1376×768 image), crops to 16:9, exports 1280×720 JPG and runs `thumb_feed.py`. **Limits that still
+  hold:** the film itself stays free of AI images and video (§11), so the upload's AI answer stays No; a thumbnail shows a
+  generic scene, never a named real plant, place or person made to look real, nor an event that didn't happen; every
+  number on it is a `claims.csv` row with its honesty label (e.g. "EXCHANGE PRICE"); the film's first frame shows the
+  same subject from real footage or our Blender plate, never the Gemini image. Invisible SynthID stays in the file.
+  *Why:* faster and brighter than our HTML builds; the owner accepts the risk that a viewer reads the thumbnail as a photo.
 
 ### 15.3 Description, metadata and captions
 - **Description** (owner, 2026-10-17): 2–4 plain lines with the main search phrase in line 1, then chapters from `00:00`

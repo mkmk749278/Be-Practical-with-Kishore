@@ -1,0 +1,1982 @@
+[
+ {
+  "line": 1,
+  "start": 0.0,
+  "end": 5.114,
+  "te": "At noon this summer, India had so much solar power that it had to switch some of it off.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.424,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "start": 5.693,
+  "end": 7.366,
+  "te": "After dark, it ran short.",
+  "en": "",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.424,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "start": 7.894,
+  "end": 8.712,
+  "te": "Same country.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.833,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "start": 8.92,
+  "end": 9.565,
+  "te": "Same day.",
+  "en": "",
+  "speech_vs_text": 1.43,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 5,
+  "start": 9.813,
+  "end": 10.624,
+  "te": "Same wires.",
+  "en": "",
+  "speech_vs_text": 1.4,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 6,
+  "start": 11.121,
+  "end": 12.283,
+  "te": "So how can you have both?",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "start": 12.829,
+  "end": 14.034,
+  "te": "Take the twenty-first of May.",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.308,
+  "confidence": "high"
+ },
+ {
+  "line": 8,
+  "start": 14.568,
+  "end": 18.549,
+  "te": "At a quarter to four, India used more electricity than ever before.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.17,
+  "confidence": "high"
+ },
+ {
+  "line": 9,
+  "start": 18.954,
+  "end": 21.485,
+  "te": "About two hundred and seventy-one gigawatts.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.17,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "start": 22.001,
+  "end": 22.832,
+  "te": "And the grid held.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 3.966,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "start": 23.354,
+  "end": 25.433,
+  "te": "But look at the price, and you'll see the problem.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.222,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "start": 25.888,
+  "end": 30.413,
+  "te": "On the power exchange, a unit for one o'clock sold for about one and a half rupees.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.222,
+  "confidence": "high"
+ },
+ {
+  "line": 13,
+  "start": 30.884,
+  "end": 33.749,
+  "te": "The same unit for half past six sold for ten.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.24,
+  "confidence": "high"
+ },
+ {
+  "line": 14,
+  "start": 34.298,
+  "end": 34.889,
+  "te": "The ceiling.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.24,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "start": 35.333,
+  "end": 40.736,
+  "te": "And on thirty-six evenings out of sixty-one that April and May, India couldn't meet its demand.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.493,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "start": 41.192,
+  "end": 43.526,
+  "te": "So who carries you from sunset to midnight?",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.493,
+  "confidence": "high"
+ },
+ {
+  "line": 17,
+  "start": 43.968,
+  "end": 46.306,
+  "te": "It's a machine that was built to stand still.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.264,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "start": 46.803,
+  "end": 49.706,
+  "te": "And by the end, you'll see how far it can bend.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.264,
+  "confidence": "high"
+ },
+ {
+  "line": 19,
+  "start": 50.201,
+  "end": 52.625,
+  "te": "Picture yourself in India's grid control room.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 1.303,
+  "confidence": "high"
+ },
+ {
+  "line": 20,
+  "start": 53.07,
+  "end": 54.149,
+  "te": "It's eleven in the morning.",
+  "en": "",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 4.702,
+  "confidence": "high"
+ },
+ {
+  "line": 21,
+  "start": 54.452,
+  "end": 57.218,
+  "te": "The sun is high, and solar is doing the heavy lifting.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.302,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "start": 57.681,
+  "end": 59.462,
+  "te": "Here's the number you watch from that chair.",
+  "en": "",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 0.302,
+  "confidence": "high"
+ },
+ {
+  "line": 23,
+  "start": 59.905,
+  "end": 61.445,
+  "te": "Not how much India uses.",
+  "en": "",
+  "speech_vs_text": 1.25,
+  "boundary_margin": 0.678,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "start": 61.911,
+  "end": 64.551,
+  "te": "How much is left after the sun has done its share.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.678,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "start": 65.1,
+  "end": 66.854,
+  "te": "Call it what the sun can't cover.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.573,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "start": 67.334,
+  "end": 71.587,
+  "te": "On that day in May, at a quarter past eleven, that number hit its lowest.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.14,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "start": 72.027,
+  "end": 75.258,
+  "te": "Then, in front of your eyes, the sun began to fall.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.14,
+  "confidence": "high"
+ },
+ {
+  "line": 28,
+  "start": 75.79,
+  "end": 76.952,
+  "te": "Did the heat leave with it?",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.21,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "start": 77.424,
+  "end": 77.726,
+  "te": "No.",
+  "en": "",
+  "speech_vs_text": 2.33,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 30,
+  "start": 78.081,
+  "end": 79.153,
+  "te": "Your fan keeps running.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "start": 79.372,
+  "end": 81.158,
+  "te": "Your neighbour's air conditioner keeps running.",
+  "en": "",
+  "speech_vs_text": 0.69,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 32,
+  "start": 81.591,
+  "end": 82.646,
+  "te": "So the load stays up.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "start": 83.136,
+  "end": 84.042,
+  "te": "The sun doesn't.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "start": 84.449,
+  "end": 86.209,
+  "te": "Now keep your eyes on that number.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "start": 86.633,
+  "end": 88.965,
+  "te": "It climbs from late morning into the night.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.376,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "start": 89.431,
+  "end": 93.231,
+  "te": "By a quarter to eleven, it has risen about eighty-three gigawatts.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.173,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "start": 93.638,
+  "end": 97.642,
+  "te": "Think of a tide coming in at your feet for eleven and a half hours.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.143,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "start": 98.07,
+  "end": 99.093,
+  "te": "And it's getting worse.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.143,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "start": 99.482,
+  "end": 103.165,
+  "te": "Three summers ago, the evening climb was about thirty-six gigawatts.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.134,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "start": 103.514,
+  "end": 105.329,
+  "te": "This summer, seventy-four.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.134,
+  "confidence": "high"
+ },
+ {
+  "line": 41,
+  "start": 105.856,
+  "end": 106.561,
+  "te": "It doubled.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.171,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "start": 106.971,
+  "end": 109.252,
+  "te": "So who catches it, while you sit in that chair?",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.171,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "start": 109.735,
+  "end": 110.495,
+  "te": "Hydro helps.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 1.02,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "start": 110.867,
+  "end": 114.114,
+  "te": "As the sun goes down, the dams add about ten gigawatts.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.251,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "start": 114.547,
+  "end": 118.892,
+  "te": "But at night, one kind of power carries roughly three-fourths of India's load.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.251,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "start": 119.411,
+  "end": 119.784,
+  "te": "Thermal.",
+  "en": "",
+  "speech_vs_text": 0.82,
+  "boundary_margin": 5.266,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "start": 120.219,
+  "end": 120.994,
+  "te": "Mostly coal.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "start": 121.511,
+  "end": 122.509,
+  "te": "And that's our machine.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "start": 123.051,
+  "end": 126.9,
+  "te": "Now picture yourself beside a coal unit of about five hundred megawatts.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.125,
+  "confidence": "high"
+ },
+ {
+  "line": 50,
+  "start": 127.29,
+  "end": 131.784,
+  "te": "In front of you, thick steel pipes called headers carry the steam from the boiler.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.125,
+  "confidence": "high"
+ },
+ {
+  "line": 51,
+  "start": 132.232,
+  "end": 134.706,
+  "te": "You need to know one thing about India's coal fleet.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.219,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "start": 135.097,
+  "end": 136.704,
+  "te": "It was designed for one job.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.219,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "start": 137.09,
+  "end": 137.895,
+  "te": "Run steady.",
+  "en": "",
+  "speech_vs_text": 1.38,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "start": 138.281,
+  "end": 139.01,
+  "te": "Day and night.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 55,
+  "start": 139.279,
+  "end": 139.982,
+  "te": "Full power.",
+  "en": "",
+  "speech_vs_text": 1.21,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 56,
+  "start": 140.247,
+  "end": 140.897,
+  "te": "Never move.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 1.244,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "start": 141.407,
+  "end": 143.793,
+  "te": "Now solar arrives, and the job changes.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.719,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "start": 144.22,
+  "end": 146.276,
+  "te": "At noon you tell the boiler to drop.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.719,
+  "confidence": "high"
+ },
+ {
+  "line": 59,
+  "start": 146.647,
+  "end": 149.551,
+  "te": "At sunset you tell it to climb back, and fast.",
+  "en": "",
+  "speech_vs_text": 1.19,
+  "boundary_margin": 0.41,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "start": 150.066,
+  "end": 151.229,
+  "te": "How low can you take it?",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.41,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "start": 151.643,
+  "end": 153.789,
+  "te": "The rules say forty percent of its power.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.349,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "start": 154.208,
+  "end": 156.973,
+  "te": "But in practice, most units stop at fifty-five.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.349,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "start": 157.527,
+  "end": 158.282,
+  "te": "Why should you care?",
+  "en": "",
+  "speech_vs_text": 0.73,
+  "boundary_margin": 1.135,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "start": 158.584,
+  "end": 162.076,
+  "te": "Because steel grows when it heats and shrinks when it cools.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.107,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "start": 162.437,
+  "end": 164.587,
+  "te": "And every bend makes it do both.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.107,
+  "confidence": "high"
+ },
+ {
+  "line": 66,
+  "start": 164.98,
+  "end": 167.759,
+  "te": "Now watch with me what happens at six in the evening.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.55,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "start": 168.143,
+  "end": 169.66,
+  "te": "You give the order to climb.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 68,
+  "start": 169.972,
+  "end": 171.337,
+  "te": "The fire roars up.",
+  "en": "",
+  "speech_vs_text": 1.51,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 69,
+  "start": 171.663,
+  "end": 173.444,
+  "te": "But the steam takes time to follow.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.219,
+  "confidence": "high"
+ },
+ {
+  "line": 70,
+  "start": 173.752,
+  "end": 178.937,
+  "te": "So for a while, the steel in the reheater gets hotter, faster than the steam can cool it.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.219,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "start": 179.252,
+  "end": 180.398,
+  "te": "And at the bottom of the bend?",
+  "en": "",
+  "speech_vs_text": 0.77,
+  "boundary_margin": 0.477,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "start": 180.782,
+  "end": 182.163,
+  "te": "It's worse in other ways.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 1.113,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "start": 182.539,
+  "end": 184.884,
+  "te": "In one Indian test, here's what you'd have seen.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.809,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "start": 185.239,
+  "end": 186.328,
+  "te": "The flame flickered.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.809,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "start": 186.753,
+  "end": 190.102,
+  "te": "The exhaust gas cooled below the point where acid forms.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "start": 190.462,
+  "end": 193.05,
+  "te": "And a turbine bearing started shaking harder.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.347,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "start": 193.432,
+  "end": 196.081,
+  "te": "You might ask me, Kishore, why bend at all?",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.347,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "start": 196.459,
+  "end": 199.295,
+  "te": "Why not switch it off at noon and start it again at six?",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.578,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "start": 199.636,
+  "end": 202.925,
+  "te": "Because starting a boiler is the hardest thing you can do to it.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "start": 203.256,
+  "end": 204.92,
+  "te": "One study looked at Ramagundam.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.734,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "start": 205.254,
+  "end": 211.329,
+  "te": "A single badly handled start-up can put one part through up to sixteen cycles of heating and cooling.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.132,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "start": 211.645,
+  "end": 218.396,
+  "te": "Even a government committee meeting noted that running at forty percent is less damaging than shutting down again and again.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.132,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "start": 218.747,
+  "end": 220.813,
+  "te": "So bending is the gentler choice.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 2.967,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "start": 221.182,
+  "end": 222.677,
+  "te": "And here's what should make you proud.",
+  "en": "",
+  "speech_vs_text": 0.77,
+  "boundary_margin": 1.344,
+  "confidence": "high"
+ },
+ {
+  "line": 85,
+  "start": 223.177,
+  "end": 225.672,
+  "te": "Indian engineers have shown it can be done.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.066,
+  "confidence": "high"
+ },
+ {
+  "line": 86,
+  "start": 226.0,
+  "end": 231.553,
+  "te": "At Dadri, in Uttar Pradesh, a unit went down to forty percent in a test in June twenty-eighteen.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.066,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "start": 231.9,
+  "end": 234.606,
+  "te": "At Maithon, in Jharkhand, thirty-six percent.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.44,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "start": 234.908,
+  "end": 237.295,
+  "te": "At Andal, in West Bengal, thirty-two.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.189,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "start": 237.641,
+  "end": 242.628,
+  "te": "Dadri even fitted a system that counts the fatigue in its boiler, like a meter for wear.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "start": 242.954,
+  "end": 248.173,
+  "te": "Because when a boiler bends every day, fatigue, not just heat, comes into focus.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "start": 248.57,
+  "end": 249.7,
+  "te": "Hold on to that word for me.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.238,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "start": 250.146,
+  "end": 250.475,
+  "te": "Fatigue.",
+  "en": "",
+  "speech_vs_text": 0.73,
+  "boundary_margin": 1.39,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "start": 250.923,
+  "end": 252.853,
+  "te": "Because that's where the fight starts.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.43,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "start": 253.181,
+  "end": 257.664,
+  "te": "Now let me show you a small private plant in north India, run by Shree Cement.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.282,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "start": 257.934,
+  "end": 259.873,
+  "te": "About one hundred and fifty megawatts.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.282,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "start": 260.184,
+  "end": 262.424,
+  "te": "By day it runs at about thirty percent.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 97,
+  "start": 262.722,
+  "end": 264.833,
+  "te": "At night it climbs to full power.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "start": 265.269,
+  "end": 265.833,
+  "te": "Every day.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.583,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "start": 266.151,
+  "end": 269.733,
+  "te": "So you'd ask, if a small plant can do it, why can't the big ones?",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.334,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "start": 270.058,
+  "end": 274.263,
+  "te": "Ask India's biggest power company, N-T-P-C, and here's what you'd hear.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.204,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "start": 274.606,
+  "end": 281.521,
+  "te": "It told a government committee it had seen six hundred and ninety-two boiler tube leaks across its fleet since twenty twenty-one.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.204,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "start": 281.82,
+  "end": 284.262,
+  "te": "And it blamed the fatigue of bending.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.102,
+  "confidence": "high"
+ },
+ {
+  "line": 103,
+  "start": 284.616,
+  "end": 291.707,
+  "te": "It said going below fifty-five percent isn't technically possible in many of its units, with India's poor-quality coal.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.102,
+  "confidence": "high"
+ },
+ {
+  "line": 104,
+  "start": 292.053,
+  "end": 299.876,
+  "te": "And when the regulator ordered trials of shutting units down by day and starting them again at night, N-T-P-C asked to be excused.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.136,
+  "confidence": "high"
+ },
+ {
+  "line": 105,
+  "start": 300.195,
+  "end": 301.111,
+  "te": "So what would you do?",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.485,
+  "confidence": "high"
+ },
+ {
+  "line": 106,
+  "start": 301.498,
+  "end": 306.526,
+  "te": "The government's own technical body, the Central Electricity Authority, set up a committee to check.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.171,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "start": 306.939,
+  "end": 310.607,
+  "te": "It studied two N-T-P-C units, and you should hear what it found.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.052,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "start": 310.805,
+  "end": 313.096,
+  "te": "One at Farakka, thirty-nine years old.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.052,
+  "confidence": "high"
+ },
+ {
+  "line": 109,
+  "start": 313.658,
+  "end": 315.228,
+  "te": "One at Jhajjar, thirteen.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.333,
+  "confidence": "high"
+ },
+ {
+  "line": 110,
+  "start": 315.753,
+  "end": 317.072,
+  "te": "And here's what surprised me.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.333,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "start": 317.597,
+  "end": 321.164,
+  "te": "Neither unit had run below fifty-five percent in normal running.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 112,
+  "start": 321.555,
+  "end": 324.629,
+  "te": "The committee found no significant damage it could pin on that.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 1.05,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "start": 324.9,
+  "end": 330.502,
+  "te": "About seventy percent of the problems came from old age, poor coal, and upsets in running the plant.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.178,
+  "confidence": "high"
+ },
+ {
+  "line": 114,
+  "start": 330.898,
+  "end": 334.376,
+  "te": "And the link N-T-P-C claimed between the leaks and the bending?",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.178,
+  "confidence": "high"
+ },
+ {
+  "line": 115,
+  "start": 334.703,
+  "end": 336.84,
+  "te": "It said that could not be established.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.137,
+  "confidence": "high"
+ },
+ {
+  "line": 116,
+  "start": 337.235,
+  "end": 338.361,
+  "te": "So who's right?",
+  "en": "",
+  "speech_vs_text": 1.34,
+  "boundary_margin": 0.137,
+  "confidence": "high"
+ },
+ {
+  "line": 117,
+  "start": 338.788,
+  "end": 339.691,
+  "te": "I'll be honest with you.",
+  "en": "",
+  "speech_vs_text": 0.78,
+  "boundary_margin": 0.375,
+  "confidence": "high"
+ },
+ {
+  "line": 118,
+  "start": 340.15,
+  "end": 341.471,
+  "te": "Nobody can prove it yet.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 119,
+  "start": 341.812,
+  "end": 344.48,
+  "te": "The trials the regulator ordered are meant to settle it.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.486,
+  "confidence": "high"
+ },
+ {
+  "line": 120,
+  "start": 344.911,
+  "end": 347.547,
+  "te": "But while they argue, the sun keeps shining.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.486,
+  "confidence": "high"
+ },
+ {
+  "line": 121,
+  "start": 348.013,
+  "end": 349.825,
+  "te": "And do you know what happens to that sunshine?",
+  "en": "",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 0.578,
+  "confidence": "high"
+ },
+ {
+  "line": 122,
+  "start": 350.225,
+  "end": 356.303,
+  "te": "Grid-India told the committee that because units can't go low enough, it has had to switch off solar at noon.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.185,
+  "confidence": "high"
+ },
+ {
+  "line": 123,
+  "start": 356.69,
+  "end": 360.344,
+  "te": "At its worst, more than twenty-three gigawatts at once.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.185,
+  "confidence": "high"
+ },
+ {
+  "line": 124,
+  "start": 360.699,
+  "end": 366.146,
+  "te": "And when demand surges later, some of the gap is filled with gas at about twelve rupees a unit.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.259,
+  "confidence": "high"
+ },
+ {
+  "line": 125,
+  "start": 366.531,
+  "end": 371.861,
+  "te": "In May this year, the solar India couldn't use averaged twenty-four gigawatt-hours a day.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.243,
+  "confidence": "high"
+ },
+ {
+  "line": 126,
+  "start": 372.22,
+  "end": 375.411,
+  "te": "That's more than a quarter of what all of Delhi uses in a day.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.243,
+  "confidence": "high"
+ },
+ {
+  "line": 127,
+  "start": 375.857,
+  "end": 376.529,
+  "te": "Think about that.",
+  "en": "",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 0.402,
+  "confidence": "high"
+ },
+ {
+  "line": 128,
+  "start": 376.872,
+  "end": 378.264,
+  "te": "Thrown away at noon.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.392,
+  "confidence": "high"
+ },
+ {
+  "line": 129,
+  "start": 378.754,
+  "end": 380.01,
+  "te": "Is anyone fixing this?",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.392,
+  "confidence": "high"
+ },
+ {
+  "line": 130,
+  "start": 380.372,
+  "end": 381.445,
+  "te": "You'll be glad to hear it.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 131,
+  "start": 381.771,
+  "end": 382.182,
+  "te": "Yes.",
+  "en": "",
+  "speech_vs_text": 2.12,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 132,
+  "start": 382.501,
+  "end": 384.87,
+  "te": "The answer is a mountain full of water.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.469,
+  "confidence": "high"
+ },
+ {
+  "line": 133,
+  "start": 385.343,
+  "end": 387.781,
+  "te": "Here's the idea, and you'll see how simple it is.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.338,
+  "confidence": "high"
+ },
+ {
+  "line": 134,
+  "start": 388.211,
+  "end": 391.019,
+  "te": "Imagine two lakes, one high and one low.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.118,
+  "confidence": "high"
+ },
+ {
+  "line": 135,
+  "start": 391.408,
+  "end": 394.796,
+  "te": "When there's spare power, pumps push water up to the top lake.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.118,
+  "confidence": "high"
+ },
+ {
+  "line": 136,
+  "start": 395.26,
+  "end": 398.816,
+  "te": "When your evening needs power, the water comes down through turbines.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.251,
+  "confidence": "high"
+ },
+ {
+  "line": 137,
+  "start": 399.099,
+  "end": 401.811,
+  "te": "It's a battery, like the one under your inverter at home.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.063,
+  "confidence": "high"
+ },
+ {
+  "line": 138,
+  "start": 402.141,
+  "end": 404.62,
+  "te": "Except it holds water instead of chemicals.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.063,
+  "confidence": "high"
+ },
+ {
+  "line": 139,
+  "start": 405.141,
+  "end": 412.608,
+  "te": "Near Kurnool, in Andhra Pradesh, at a place called Pinnapuram, one of these can deliver one thousand six hundred and eighty megawatts.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.358,
+  "confidence": "high"
+ },
+ {
+  "line": 140,
+  "start": 412.884,
+  "end": 414.549,
+  "te": "It started in twenty twenty-five.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.358,
+  "confidence": "high"
+ },
+ {
+  "line": 141,
+  "start": 415.03,
+  "end": 418.076,
+  "te": "Now go north with me, to Tehri, in Uttarakhand.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.383,
+  "confidence": "high"
+ },
+ {
+  "line": 142,
+  "start": 418.417,
+  "end": 421.106,
+  "te": "Four great machines that can turn both ways.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.383,
+  "confidence": "high"
+ },
+ {
+  "line": 143,
+  "start": 421.416,
+  "end": 425.832,
+  "te": "The power minister called it India's first variable-speed pumped storage plant.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.283,
+  "confidence": "high"
+ },
+ {
+  "line": 144,
+  "start": 426.195,
+  "end": 428.9,
+  "te": "Its machines don't have to run at one fixed speed.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.283,
+  "confidence": "high"
+ },
+ {
+  "line": 145,
+  "start": 429.313,
+  "end": 430.989,
+  "te": "All four units are now running.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.296,
+  "confidence": "high"
+ },
+ {
+  "line": 146,
+  "start": 431.366,
+  "end": 431.979,
+  "te": "Can you picture it?",
+  "en": "",
+  "speech_vs_text": 0.63,
+  "boundary_margin": 0.417,
+  "confidence": "check"
+ },
+ {
+  "line": 147,
+  "start": 432.357,
+  "end": 435.385,
+  "te": "When power is spare, the machine pushes water uphill.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.333,
+  "confidence": "high"
+ },
+ {
+  "line": 148,
+  "start": 435.716,
+  "end": 439.588,
+  "te": "When the sun sets, it slows, stops, and turns the other way.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.333,
+  "confidence": "high"
+ },
+ {
+  "line": 149,
+  "start": 439.955,
+  "end": 442.232,
+  "te": "So how many of these do you think India has?",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.455,
+  "confidence": "high"
+ },
+ {
+  "line": 150,
+  "start": 442.562,
+  "end": 444.363,
+  "te": "About seven and a half gigawatts.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.12,
+  "confidence": "high"
+ },
+ {
+  "line": 151,
+  "start": 444.673,
+  "end": 445.946,
+  "te": "But here's the honest part.",
+  "en": "",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 0.12,
+  "confidence": "high"
+ },
+ {
+  "line": 152,
+  "start": 446.331,
+  "end": 450.968,
+  "te": "Two plants in Gujarat, about one and a half gigawatts of that, don't pump at all.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.282,
+  "confidence": "high"
+ },
+ {
+  "line": 153,
+  "start": 451.332,
+  "end": 454.573,
+  "te": "Another sixteen gigawatts are being built as you watch this.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.282,
+  "confidence": "high"
+ },
+ {
+  "line": 154,
+  "start": 454.995,
+  "end": 458.655,
+  "te": "You might say, Kishore, why not just use batteries, like America?",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.289,
+  "confidence": "high"
+ },
+ {
+  "line": 155,
+  "start": 459.108,
+  "end": 459.678,
+  "te": "Fair question.",
+  "en": "",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 2.315,
+  "confidence": "high"
+ },
+ {
+  "line": 156,
+  "start": 459.982,
+  "end": 461.75,
+  "te": "California did exactly that.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.191,
+  "confidence": "high"
+ },
+ {
+  "line": 157,
+  "start": 461.987,
+  "end": 468.305,
+  "te": "With more than ten gigawatts of batteries, its evening swing shrank from about twenty-eight gigawatts to about ten.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.191,
+  "confidence": "high"
+ },
+ {
+  "line": 158,
+  "start": 468.82,
+  "end": 469.276,
+  "te": "And India?",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.22,
+  "confidence": "high"
+ },
+ {
+  "line": 159,
+  "start": 469.711,
+  "end": 472.453,
+  "te": "It now has about two point seven gigawatts of batteries.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.093,
+  "confidence": "high"
+ },
+ {
+  "line": 160,
+  "start": 472.928,
+  "end": 477.458,
+  "te": "This May, all of India's storage put out about twenty-four gigawatt-hours a day.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.093,
+  "confidence": "high"
+ },
+ {
+  "line": 161,
+  "start": 477.936,
+  "end": 482.993,
+  "te": "To flatten just half of one summer evening's climb, you'd need about one hundred and thirty.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.555,
+  "confidence": "high"
+ },
+ {
+  "line": 162,
+  "start": 483.463,
+  "end": 484.45,
+  "te": "You can see it for yourself.",
+  "en": "",
+  "speech_vs_text": 0.69,
+  "boundary_margin": 0.698,
+  "confidence": "check"
+ },
+ {
+  "line": 163,
+  "start": 484.988,
+  "end": 485.668,
+  "te": "Big plans.",
+  "en": "",
+  "speech_vs_text": 1.32,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 164,
+  "start": 485.983,
+  "end": 487.035,
+  "te": "A long way to go.",
+  "en": "",
+  "speech_vs_text": 1.36,
+  "boundary_margin": 0.502,
+  "confidence": "high"
+ },
+ {
+  "line": 165,
+  "start": 487.591,
+  "end": 490.179,
+  "te": "And now, a new machine is joining your grid.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.502,
+  "confidence": "high"
+ },
+ {
+  "line": 166,
+  "start": 490.8,
+  "end": 491.778,
+  "te": "Let me ask you something.",
+  "en": "",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 2.184,
+  "confidence": "high"
+ },
+ {
+  "line": 167,
+  "start": 492.229,
+  "end": 495.874,
+  "te": "What do you think a data centre uses at half past seven at night?",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 168,
+  "start": 496.288,
+  "end": 497.508,
+  "te": "The same as at noon.",
+  "en": "",
+  "speech_vs_text": 1.26,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 169,
+  "start": 497.958,
+  "end": 499.032,
+  "te": "Exactly the same.",
+  "en": "",
+  "speech_vs_text": 1.19,
+  "boundary_margin": 0.335,
+  "confidence": "high"
+ },
+ {
+  "line": 170,
+  "start": 499.516,
+  "end": 502.925,
+  "te": "Unlike you, its servers and its cooling never sleep.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.081,
+  "confidence": "high"
+ },
+ {
+  "line": 171,
+  "start": 503.331,
+  "end": 511.462,
+  "te": "In July, the government told Parliament that A-I data centres alone could add twenty-six point three gigawatts by twenty thirty-one, thirty-two.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.03,
+  "confidence": "check"
+ },
+ {
+  "line": 172,
+  "start": 511.834,
+  "end": 515.695,
+  "te": "In March, its estimate for all data centres was thirteen and a half.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.03,
+  "confidence": "check"
+ },
+ {
+  "line": 173,
+  "start": 516.203,
+  "end": 518.563,
+  "te": "The number nearly doubled in four months.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.451,
+  "confidence": "high"
+ },
+ {
+  "line": 174,
+  "start": 518.965,
+  "end": 522.111,
+  "te": "It said that load would be served mainly by renewable energy.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.49,
+  "confidence": "high"
+ },
+ {
+  "line": 175,
+  "start": 522.583,
+  "end": 523.593,
+  "te": "At noon, sure.",
+  "en": "",
+  "speech_vs_text": 1.32,
+  "boundary_margin": 0.259,
+  "confidence": "high"
+ },
+ {
+  "line": 176,
+  "start": 523.998,
+  "end": 525.675,
+  "te": "But at seven, where's the sun?",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.259,
+  "confidence": "high"
+ },
+ {
+  "line": 177,
+  "start": 526.125,
+  "end": 526.542,
+  "te": "Gone.",
+  "en": "",
+  "speech_vs_text": 1.61,
+  "boundary_margin": 1.26,
+  "confidence": "check"
+ },
+ {
+  "line": 178,
+  "start": 526.914,
+  "end": 532.46,
+  "te": "So unless someone stores it, that load lands on the same machines that carry you through every night.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 2.133,
+  "confidence": "high"
+ },
+ {
+  "line": 179,
+  "start": 532.783,
+  "end": 534.411,
+  "te": "And here's a number for you to remember.",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.732,
+  "confidence": "high"
+ },
+ {
+  "line": 180,
+  "start": 534.764,
+  "end": 539.427,
+  "te": "The power minister expects India's peak to touch three hundred gigawatts next year.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.319,
+  "confidence": "high"
+ },
+ {
+  "line": 181,
+  "start": 539.83,
+  "end": 543.857,
+  "te": "So tonight, when you get home and switch on your fan, picture what's happening.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.106,
+  "confidence": "high"
+ },
+ {
+  "line": 182,
+  "start": 544.306,
+  "end": 549.374,
+  "te": "Somewhere, a boiler that was built to stand still is climbing back from its noon low.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.106,
+  "confidence": "high"
+ },
+ {
+  "line": 183,
+  "start": 549.758,
+  "end": 551.87,
+  "te": "Its steel is growing as it heats.",
+  "en": "",
+  "speech_vs_text": 1.26,
+  "boundary_margin": 0.243,
+  "confidence": "high"
+ },
+ {
+  "line": 184,
+  "start": 552.218,
+  "end": 557.212,
+  "te": "And at Tehri, water that was pushed uphill earlier is falling back down through a turbine.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.243,
+  "confidence": "high"
+ },
+ {
+  "line": 185,
+  "start": 557.753,
+  "end": 558.069,
+  "te": "For you.",
+  "en": "",
+  "speech_vs_text": 0.82,
+  "boundary_margin": 0.517,
+  "confidence": "high"
+ },
+ {
+  "line": 186,
+  "start": 558.517,
+  "end": 560.03,
+  "te": "Power is easy at noon.",
+  "en": "",
+  "speech_vs_text": 1.24,
+  "boundary_margin": 0.344,
+  "confidence": "high"
+ },
+ {
+  "line": 187,
+  "start": 560.46,
+  "end": 562.469,
+  "te": "A nation is tested at night.",
+  "en": "",
+  "speech_vs_text": 1.29,
+  "boundary_margin": 0.344,
+  "confidence": "high"
+ },
+ {
+  "line": 188,
+  "start": 562.894,
+  "end": 563.67,
+  "te": "Here's your yardstick.",
+  "en": "",
+  "speech_vs_text": 0.67,
+  "boundary_margin": 0.63,
+  "confidence": "check"
+ },
+ {
+  "line": 189,
+  "start": 564.073,
+  "end": 567.071,
+  "te": "India's storage gives about twenty-four gigawatt-hours a day.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 190,
+  "start": 567.435,
+  "end": 570.849,
+  "te": "Halving one evening's climb needs about one hundred and thirty.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 191,
+  "start": 571.186,
+  "end": 572.773,
+  "te": "Watch two things with me next summer.",
+  "en": "",
+  "speech_vs_text": 0.82,
+  "boundary_margin": 0.07,
+  "confidence": "high"
+ },
+ {
+  "line": 192,
+  "start": 573.17,
+  "end": 575.928,
+  "te": "The peak, and whether those trials finally run.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.07,
+  "confidence": "high"
+ },
+ {
+  "line": 193,
+  "start": 576.31,
+  "end": 580.001,
+  "te": "If you want to understand the machines India can't do without, subscribe.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.088,
+  "confidence": "high"
+ },
+ {
+  "line": 194,
+  "start": 580.35,
+  "end": 581.547,
+  "te": "There's always another one.",
+  "en": "",
+  "speech_vs_text": 0.73,
+  "boundary_margin": 0.088,
+  "confidence": "high"
+ },
+ {
+  "line": 195,
+  "start": 581.891,
+  "end": 582.894,
+  "te": "And tell me in the comments.",
+  "en": "",
+  "speech_vs_text": 0.71,
+  "boundary_margin": 0.648,
+  "confidence": "high"
+ },
+ {
+  "line": 196,
+  "start": 583.254,
+  "end": 586.237,
+  "te": "When you get home at seven, what's the first thing you switch on?",
+  "en": "",
+  "speech_vs_text": 0.82,
+  "boundary_margin": 0.648,
+  "confidence": "high"
+ },
+ {
+  "line": 197,
+  "start": 586.607,
+  "end": 588.41,
+  "te": "This is Be Practical with Kishore.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 1.117,
+  "confidence": "high"
+ },
+ {
+  "line": 198,
+  "start": 588.812,
+  "end": 589.526,
+  "te": "Stay practical.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ }
+]
