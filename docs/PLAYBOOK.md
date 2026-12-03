@@ -679,6 +679,25 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 
 ---
 
+### 11.1 The studio bridge: a Drive job queue run by Termux (owner, 3 DEC 2026)
+The owner's phone runs a Termux worker that watches Drive `Studio-Queue/pending/` (a top-level folder, id
+`15qwYCCI9-9CNI10wuUjstH13jgi_VvvA`; the session writes only job files there). *Why:* a session can ask for a
+phone-network download or an upload from the phone without the owner copying a line; the owner still sees every job.
+- **Jobs** are one JSON file each, named `<slug>_<action>_<YYYYMMDD-HHMM>.json`:
+  ```json
+  {"action": "fetch_media", "repo": "Be-Practical-with-Kishore", "slug": "<slug>", "urls": ["https://...", "https://..."]}
+  {"action": "upload_vo",   "repo": "Be-Practical-with-Kishore", "slug": "<slug>"}
+  ```
+  `fetch_media` takes the place of the hand-run Termux line (licence rules unchanged). `upload_vo` sends the takes the
+  owner made in the ElevenLabs app to Drive. Where the files land is read from the job's log, never assumed. `repo` is
+  always this repo: a job for anything outside this channel is never written.
+- **Status:** the job moves to `Studio-Queue/done/` or `failed/`; the log is `Studio-Queue/logs/<job>.log`. Read it,
+  pull the files, look at every one. A failed job is reported to the owner in one line with the log's reason; never
+  resubmitted blind.
+- **Gemini wake-up:** after a `[GEMINI-HANDOFF]`, once Gemini saves `from_gemini`, the bridge posts
+  `@claude [GEMINI-RESULT] …` on this repo's issue `[STUDIO-BRIDGE] <slug>` (§13.3 step 4). Owner gates still stop the
+  work: a bridge comment is a signal that a reply exists, never an approval.
+
 ## 12. Sound and music
 
 - **The voice leads:** master at **−14 LUFS integrated, −1 dBTP** (two-pass linear normalisation); limit at −2.5 dBFS
@@ -792,8 +811,9 @@ Lyria music are not audits and stay).
    is the backup. **Then carry on with other work; never poll or wait.**
 4. At the start of the next step: `scripts/gemini_handoff.sh pull <slug>` saves the newest reply newer than the
    request to `projects/<slug>/review/gemini_<task>.md` (a Google Doc reply is exported and un-escaped). Exit 4 = no
-   reply yet: search Gmail for `subject:"[GEMINI-RESULT]" <slug>` (Gemini's fallback when it cannot write to Drive);
-   if neither, tell the owner in one line and use the fallback review.
+   reply yet: read the issue `[STUDIO-BRIDGE] <slug>` and its comments (the bridge posts `@claude [GEMINI-RESULT]`
+   there once `from_gemini` is saved, §11.1), then search Gmail for `subject:"[GEMINI-RESULT]" <slug>` (Gemini's
+   fallback when it cannot write to Drive); if none, tell the owner in one line and use the fallback review.
 5. Check every point (§13.2 "outside notes are leads"): `review/gemini_<task>_check.md`, CONFIRMED / PARTLY / NOT
    CONFIRMED with the evidence, then fix. A Gemini fact is a lead until its primary source is opened by us.
 - **Hard stops:** no 4K master before the Gemini cut audit is checked and the owner approves the cut; no audio sent
