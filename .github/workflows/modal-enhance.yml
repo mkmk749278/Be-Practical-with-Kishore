@@ -48,7 +48,7 @@ jobs:
         run: modal run tools/modal/enhance.py --indir in --outdir out --nfe ${{ inputs.nfe }} --lambd ${{ inputs.lambd }}
       - name: MP3 copies for the audio audit (Gemini's Drive reader opens files under 10 MB only)
         run: |
-          sudo apt-get install -y -qq ffmpeg >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           for f in out/*.wav; do ffmpeg -v error -y -i "$f" -b:a 160k "${f%.wav}.mp3"; done
       - name: Put enhanced takes in Drive
         run: scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/vo/enhanced" out/*.wav out/*.mp3

@@ -72,6 +72,10 @@ mobile data (§9.6).
   450 more. At 3 per 1,000 views that is 150,000 views; at our target of 10 it is 45,000 (one good film). The cause:
   nearly half the watch time is on the family TV, where there is no thumb near a red button, the ask comes only at the
   end (most have gone by then) and never says how. The fix is §15.6.
+- **3 DEC (Analytics API works again):** 627 subscribers, 206,894 views. November: long films 2.1 subscribers per
+  1,000 views, Shorts 16 per 1,000 (Tejas Short 16 from 877). Best converter the API Paradox film (5.6 per 1,000);
+  Tejas only 0.9. Viewers 58% 45+; India's 25–54. TV 59% of watch time; abroad 36% of watch time. Subscribers a day
+  fell from 16–19 to 2–7 after the catapult wave. So the owner pays to promote Shorts, aimed at India 35+.
 - **Arjun, 23 NOV:** the most-liked comment (5) is mockery ("can't build an assault rifle"); a DRDO defender wrote "your
   intention is deliberately misleading or your method is poorly communicated", because the deficit title ("Have No
   Engine") read as "India can't" before the film's fairness was heard. The owner pinned an outside draft that said
