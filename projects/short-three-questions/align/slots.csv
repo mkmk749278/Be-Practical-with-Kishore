@@ -1,0 +1,13 @@
+line,picture_start,picture_end,speech_start,speech_end,pause_after,pause_use,en
+1,0.000,1.676,0.000,1.269,0.56,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+2,1.676,4.960,1.826,4.619,0.49,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+3,4.960,11.249,5.110,10.789,0.61,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+4,11.249,13.177,11.399,12.758,0.57,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+5,13.177,15.884,13.327,15.567,0.47,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+6,15.884,17.949,16.034,17.748,0.35,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+7,17.949,24.170,18.099,23.932,0.39,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+8,24.170,29.121,24.320,28.925,0.35,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+9,29.121,33.880,29.271,33.695,0.34,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+10,33.880,37.302,34.030,37.111,0.34,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+11,37.302,39.581,37.452,39.335,0.4,"cut on the breath; music bed lifts, whoosh/impact on the cut",
+12,39.581,40.673,39.731,40.464,0.0,end,

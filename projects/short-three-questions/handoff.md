@@ -1,6 +1,6 @@
 # Handoff · short-three-questions (3 DEC 2026)
 
-**Where it stands:** narration v4 APPROVED by the owner (3 DEC); recording block sent; waiting for the take.
+**Where it stands:** v4 approved; take01 checked (12/12 lines high confidence) and enhanced (Drive `vo/enhanced/take01_enh.wav`); vertical Remotion build in `remotion/`, mix in `sound/mix.sh`; 720p preview rendering (3 DEC).
 owner's approval. Ad settings agreed (`brief.md`).
 
 ## Next, in order
