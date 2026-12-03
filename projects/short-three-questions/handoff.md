@@ -1,6 +1,6 @@
 # Handoff · short-three-questions (3 DEC 2026)
 
-**Where it stands:** narration v3 (owner's structure: ability and why behind, the channel, do not miss it) and picture plan written (`narration.md`, `vo.txt`, `claims.csv`), waiting for the
+**Where it stands:** narration v4 (owner: promotion only, subscribers first) and picture plan written (`narration.md`, `vo.txt`, `claims.csv`), waiting for the
 owner's approval. Ad settings agreed (`brief.md`).
 
 ## Next, in order
