@@ -31,7 +31,7 @@ const ShotView: React.FC<{s: Shot}> = ({s}) => {
 	const z = interpolate(t, [0, 1], [s.z0 ?? 1.06, s.z1 ?? 1.16], {easing: Easing.inOut(Easing.quad)});
 	const punch = interpolate(f, [0, 6], [1.04, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
 	const style: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${(s.x ?? 0.5) * 100}% ${(s.y ?? 0.5) * 100}%`,
-		transform: `scale(${z * punch})`, transformOrigin: `${(s.x ?? 0.5) * 100}% ${(s.y ?? 0.5) * 100}%`};
+		transform: `scale(${z * punch})`, filter: 'contrast(1.12) saturate(1.2)', transformOrigin: `${(s.x ?? 0.5) * 100}% ${(s.y ?? 0.5) * 100}%`};
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			{s.still ? <Img src={staticFile(`media/${s.src}`)} style={style} /> :
@@ -112,10 +112,12 @@ const EndCard: React.FC = () => {
 	const f = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const a = spring({frame: f, fps, config: {damping: 16}});
+	const drift = interpolate(f, [0, 4.5 * fps], [1, 1.08]);
+	const glow = 0.35 + 0.25 * Math.sin(f / 18);
 	return (
 		<AbsoluteFill style={{background: '#0D0E11', justifyContent: 'center', alignItems: 'center', opacity: interpolate(f, [0, 10], [0, 1], {extrapolateRight: 'clamp'})}}>
-			<Img src={staticFile('brand/logo_square.png')} style={{width: 520, height: 520, transform: `scale(${0.9 + a * 0.1})`}} />
-			<div style={{marginTop: 50, fontFamily: SANS, fontWeight: 800, fontSize: 64, color: GOLD, letterSpacing: 3, opacity: a}}>STAY PRACTICAL.</div>
+			<Img src={staticFile('brand/logo_square.png')} style={{width: 520, height: 520, transform: `scale(${(0.9 + a * 0.1) * drift})`, filter: `drop-shadow(0 0 ${30 + glow * 40}px rgba(242,194,48,${glow}))`}} />
+			<div style={{marginTop: 50, fontFamily: SANS, fontWeight: 800, fontSize: 64, color: GOLD, letterSpacing: 3, opacity: a, transform: `translateY(${(1 - a) * 30}px) scale(${drift})`}}>STAY PRACTICAL.</div>
 		</AbsoluteFill>
 	);
 };
