@@ -1,13 +1,21 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {loadFont} from '@remotion/fonts';
-import words from './words.json';
-import shots from './shots.json';
+import wordsA from './words.json';
+import shotsA from './shots.json';
+import wordsB from './b_words.json';
+import shotsB from './b_shots.json';
 
 // The promotion Short (projects/short-three-questions/narration.md v4). Everything is a pure function of the frame.
 export const FPS = 60;
-const VO_END = 40.672;
-export const DURATION = Math.round((VO_END + 1.2) * FPS);
+// Ad A: 'India reached the Moon' (v4). Ad B: the carrier, Tejas and chip-fab questions (owner's script, corrected).
+export const VARIANTS = {
+	a: {words: wordsA, shots: shotsA, mix: 'media/mix.wav', voEnd: 40.672, endAt: 37.35, capsOff: 37.3},
+	b: {words: wordsB, shots: shotsB, mix: 'media/b_mix.wav', voEnd: 33.802, endAt: 32.75, capsOff: 32.7},
+} as const;
+export type Variant = keyof typeof VARIANTS;
+export const durationOf = (v: Variant) => Math.round((VARIANTS[v].voEnd + 1.2) * FPS);
+export const DURATION = durationOf('a');
 const GOLD = '#F2C230';
 const SANS = "'Inter Tight', 'Helvetica Neue', Arial, sans-serif";
 
@@ -16,8 +24,6 @@ loadFont({family: 'Inter Tight', url: staticFile('fonts/inter-tight-latin-ext-80
 
 type Shot = {src: string; at: number; from: number; dur: number; x?: number; y?: number; z0?: number; z1?: number; credit?: string; still?: boolean};
 type Word = {w: string; s: number; e: number; line: number};
-const W = words as Word[];
-const S = shots as Shot[];
 
 // Words the eye should catch: gold.
 const KEY = new Set(['moon', 'jet', 'engine', 'medicines', 'china', 'carrier', 'catapult', 'hurt', 'answer', 'noise', 'reason',
@@ -43,7 +49,7 @@ const ShotView: React.FC<{s: Shot}> = ({s}) => {
 };
 
 // Captions: 1–3 words at a time, the spoken word lit; big enough for a 65-year-old on a phone.
-const chunks = (() => {
+const makeChunks = (W: Word[]) => {
 	const out: Word[][] = [];
 	let cur: Word[] = [];
 	W.forEach((w, i) => {
@@ -53,13 +59,14 @@ const chunks = (() => {
 		if (end) { out.push(cur); cur = []; }
 	});
 	return out;
-})();
+};
 
-const Captions: React.FC = () => {
+const Captions: React.FC<{W: Word[]; off: number}> = ({W, off}) => {
+	const chunks = React.useMemo(() => makeChunks(W), [W]);
 	const f = useCurrentFrame();
 	const t = f / FPS;
 	const c = chunks.find((ch, i) => t >= ch[0].s - 0.05 && t < (chunks[i + 1] ? chunks[i + 1][0].s - 0.05 : ch[ch.length - 1].e + 0.4));
-	if (!c || t > 37.3) return null;
+	if (!c || t > off) return null;
 	const age = t - (c[0].s - 0.05);
 	const pop = interpolate(age, [0, 0.12], [0.86, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(2))});
 	return (
@@ -87,12 +94,12 @@ const Grade: React.FC = () => (
 );
 
 // "hit subscribe now": the red button grows on the word and gets a tap.
-const SUB_AT = (W.find((w) => w.w.toLowerCase().startsWith('subscribe'))?.s ?? 32) - 0.15;
-const Subscribe: React.FC = () => {
+const Subscribe: React.FC<{W: Word[]; off: number}> = ({W, off}) => {
+	const SUB_AT = (W.find((w) => w.w.toLowerCase().startsWith('subscribe'))?.s ?? 32) - 0.15;
 	const f = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const t = f / fps;
-	if (t < SUB_AT - 0.1 || t > 37.4) return null;
+	if (t < SUB_AT - 0.1 || t > off + 0.1) return null;
 	const grow = spring({frame: f - SUB_AT * fps, fps, config: {damping: 12, stiffness: 160}});
 	const tap = interpolate(t - SUB_AT, [0.55, 0.65, 0.8], [1, 0.9, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 	const done = t - SUB_AT > 0.65;
@@ -122,8 +129,11 @@ const EndCard: React.FC = () => {
 	);
 };
 
-export const Short: React.FC = () => {
-	const END_AT = 37.35;
+export const Short: React.FC<{variant: Variant}> = ({variant}) => {
+	const V = VARIANTS[variant];
+	const W = V.words as Word[];
+	const S = V.shots as Shot[];
+	const END_AT = V.endAt;
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			{S.map((s, i) => (
@@ -132,10 +142,10 @@ export const Short: React.FC = () => {
 				</Sequence>
 			))}
 			<Grade />
-			<Captions />
-			<Subscribe />
+			<Captions W={W} off={V.capsOff} />
+			<Subscribe W={W} off={V.capsOff} />
 			<Sequence from={Math.round(END_AT * FPS)}><EndCard /></Sequence>
-			<Audio src={staticFile('media/mix.wav')} />
+			<Audio src={staticFile(V.mix)} />
 		</AbsoluteFill>
 	);
 };
