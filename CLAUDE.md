@@ -156,7 +156,8 @@ against them, everything else pays that promise. **Decide early, build once.** E
   720p cut), `fresh-facts`, `analytics-audit`. `GEMINI.md` is Gemini's short brief, kept in step with this file. The no-repo review sessions of §13.2 become the fallback.
 - `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push` → send the printed `[GEMINI-HANDOFF]` email with the
   Gmail connector to the owner's own Gmail (never write the address in git) → carry on; one check-in 10 min later (`send_later`; owner, 02 DEC 2026), else the owner's "Gemini done" →
-  `pull <slug>` at the next step (exit 4: search Gmail `[GEMINI-RESULT]`) → `review/gemini_<task>_check.md`
+  `pull <slug>` at the next step (exit 4: read the `[STUDIO-BRIDGE] <slug>` issue, where the bridge posts
+  `@claude [GEMINI-RESULT]` once Gemini saves `from_gemini`; then search Gmail `[GEMINI-RESULT]`) → `review/gemini_<task>_check.md`
   (CONFIRMED / PARTLY / NOT CONFIRMED) → fix.
 - Gemini's answer is a list of leads; every fact still gets its primary source opened by us. No 4K before the cut audit
   is checked and the owner approves the cut. No raw Gemini API calls for audits.
@@ -167,6 +168,10 @@ against them, everything else pays that promise. **Decide early, build once.** E
   click-to-copy Termux line per film (`scripts/termux_fetch_to_drive.sh`, every span as `URL@MM:SS-MM:SS`, straight
   into Drive `footage/`), or one Cowork request (the home laptop); never a VPN or proxy around a block.
 - **Drive:** one folder per film, `Creator/English/<slug>/`; media never in git. Upload with `scripts/upload_gdrive.sh`.
+- **The studio bridge (owner, 3 DEC 2026; PLAYBOOK §11.1):** a Termux worker on the owner's phone runs jobs from Drive
+  `Studio-Queue/pending/`: `fetch_media` downloads URLs over the phone's network, `upload_vo` uploads the owner's local
+  ElevenLabs MP3s; every job names `"repo": "Be-Practical-with-Kishore"` and the film's slug. Status in
+  `Studio-Queue/done/`, `failed/`, `logs/<job>.log`. Use a job in place of a hand-run Termux line whenever one fits.
 - **One working session at a time;** a second only for an independent review, with no repo, archived when done.
 - Effort `high`/`xhigh` to build, `max` for fact-checks and final reviews. Ask before anything paid, outward-facing or
   destructive. Secrets stay in the environment, never in git, chat or docs.
