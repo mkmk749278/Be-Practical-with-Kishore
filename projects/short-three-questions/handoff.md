@@ -1,6 +1,6 @@
 # Handoff · short-three-questions (3 DEC 2026)
 
-**Where it stands:** narration v4 (owner: promotion only, subscribers first) and picture plan written (`narration.md`, `vo.txt`, `claims.csv`), waiting for the
+**Where it stands:** narration v4 APPROVED by the owner (3 DEC); recording block sent; waiting for the take.
 owner's approval. Ad settings agreed (`brief.md`).
 
 ## Next, in order

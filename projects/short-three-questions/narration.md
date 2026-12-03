@@ -1,4 +1,4 @@
-# Narration and picture · three-questions (v4, 3 DEC; for the owner's approval)
+# Narration and picture · three-questions (v4, APPROVED by the owner 3 DEC)
 
 **Owner (3 DEC):** this is a promotion Short only, to win subscribers; after the push it has no value. So v4 drops the
 detailed facts and is built for one thing: a 35+ Indian man pressing Subscribe. The only claims are the three
