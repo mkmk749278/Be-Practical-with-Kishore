@@ -1,6 +1,6 @@
 # Handoff · short-three-questions (3 DEC 2026)
 
-**Where it stands:** v4 approved; take01 checked (12/12 lines high confidence) and enhanced (Drive `vo/enhanced/take01_enh.wav`); vertical Remotion build in `remotion/`, mix in `sound/mix.sh`; 720p preview rendering (3 DEC).
+**Where it stands:** v2 cut rendered (3 DEC): Drive `renders/short_v2_1080.mp4` (upload master) and `short_v2_720p.mp4` (preview sent to the owner). Waiting for the owner's approval of the cut; then `yt_upload.py` Public, Related Video = carrier film, owner starts the promotion.
 owner's approval. Ad settings agreed (`brief.md`).
 
 ## Next, in order
