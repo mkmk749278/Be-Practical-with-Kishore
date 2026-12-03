@@ -28,4 +28,4 @@ The idea (three of our films as three hard questions, ending on the channel) is 
 - **Stop the hour the channel passes 1,000.** No title, thumbnail or description changes on any film while it runs.
 
 ## Link
-Studio Related Video: the carrier film (`7n1ECxfW-2o`): our most-viewed recent film and the first question.
+Studio Related Video: the reactor film (`0BgAi3dGfl0`); v2 opens on its story (3 DEC).

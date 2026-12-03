@@ -1,24 +1,32 @@
-# Narration and picture · three-questions (v1, 3 DEC; for the owner's approval)
+# Narration and picture · three-questions (v2, 3 DEC; for the owner's approval)
 
-9:16, 1080×1920, 60 fps, about 55 s. Title: **"₹20,000 Cr. ₹91,000 Cr. 306 Tubes. Why?"** (39 characters).
-Cover: Vikrant's ski-jump at dawn with a jet on deck, the word **WHY?** (one word, top third).
-Footage only from the three films' vetted spans (their `media_manifest.csv`); no AI images; credits in the description.
+**Owner's brief for v2 (3 DEC):** make the viewer think, feel for the country, want to subscribe, and feel urgency.
+**How v2 does it:** pride first (1974: Canada leaves, Indian engineers finish the reactor and later re-tube its core,
+second in the world); then the questions that make you think (carrier, chip); then **honest urgency** from live, dated
+facts (the next carrier on the table is another ski-jump; this year the grid fell short after sunset on 36 days); then
+Kishore's "why should I care?" and the ask with its reason. No fake countdown, no "last chance": urgency that isn't
+true costs the trust of exactly the viewers we want.
+
+9:16, 1080×1920, 60 fps, about 60 s. Title: **"Canada Walked Out. Indian Engineers Didn't."** (43 characters).
+Cover: the calandria face of the reactor, warm light, one word **1974**.
+Footage only from the films' vetted spans (their `media_manifest.csv`); no AI images; credits in the description.
 
 | # | Voice | Picture (each on its word) | Facts |
 |---|---|---|---|
-| 1 | India built a twenty thousand crore aircraft carrier. | Vikrant from the air (Indian Navy, LAND); "₹20,000 Cr" grows on "twenty thousand crore" | S02 |
-| 2 | So why can't a heavy radar plane take off from it? | push into the ski-jump; a radar-plane silhouette rolls to the ramp edge and stops (ILLUSTRATION) | S01 |
-| 3 | India's putting ninety one thousand crore into a chip factory. | Dholera site drone (DHO_aerial); "₹91,000 Cr" on the number | S03 |
-| 4 | So why won't it make the chip that thinks inside your phone? | a hand turns a phone over; its board, the processor ringed; "28 nm vs 3 nm" | S04, S05, S08 |
-| 5 | In nineteen seventy four, Canada walked out of our nuclear reactor in Rajasthan. | RAPS, Rawatbhata (film archive); "1974" | S06 |
-| 6 | So who later changed all three hundred and six tubes in its core? Think about it. | the calandria face; 306 tube ends light up in a wave | S07 |
-| 7 | Indian engineers. With remote tools they built themselves. Second in the world to do it. | Indian engineers at work (phwr spans); hold on faces | S07 |
-| 8 | You might ask me, Kishore, why do you only hear the number? See, the number is the easy part. | the three numbers stack, then crack open | — |
-| 9 | I open the machine behind it, and the people fixing it. | the ski-jump, the wafer, the core in three fast cuts, each with a person | — |
-| 10 | Next, the machine behind the lights in your home at seven P-M. | a home's lights coming on at dusk; "7 PM" | (grid-7pm) |
-| 11 | Subscribe, so it finds you. This is Be Practical with Kishore. Stay practical. | logo sting; silent SUBSCRIBE pill | — |
+| 1 | Nineteen seventy four. Canada walks out of our nuclear reactor project in Rajasthan. | RAPS, Rawatbhata (archive); "1974" grows; a door of light narrows | S06 |
+| 2 | For over thirty years, the doors stay shut. | the gate closes; "30+ YEARS" | S06 |
+| 3 | So our engineers finish it themselves. | Indian engineers at work (phwr spans), faces | S06 |
+| 4 | Later, they change all three hundred and six tubes in its core, with tools they built. Second in the world. | calandria face; 306 tube ends light in a wave; "2nd IN THE WORLD" | S07 |
+| 5 | That's what Indian engineers do when the door closes. | hold on an engineer's hands on the tool; music lifts | — |
+| 6 | Now think about it. Why can't our twenty thousand crore carrier launch a heavy radar plane? | Vikrant from the air (Indian Navy); push to the ski-jump; radar-plane silhouette stops at the edge (ILLUSTRATION); "₹20,000 Cr" | S01, S02 |
+| 7 | Why won't our ninety one thousand crore chip factory make the chip inside your phone? | Dholera drone; a phone board, the processor ringed; "28 nm vs 3 nm" | S03, S04, S05, S08 |
+| 8 | And it's not history. The next carrier on the table, reports say, is another ski-jump. | ski-jump silhouette duplicates; "NEXT CARRIER?" | S09 |
+| 9 | This year, on thirty six days in April and May, our grid fell short after sunset. | a city's lights at dusk, blocks going dark; "36 DAYS" | S10 |
+| 10 | You might ask me, Kishore, why should I care? See, these choices are being made right now, and you'll live with them. | the three machines in three fast cuts, each with an Indian worker | — |
+| 11 | Next, the machine that keeps your lights on at seven P-M. Subscribe now, so it reaches you. | a home's lights on at dusk; "7 PM"; silent SUBSCRIBE pill | grid-7pm |
+| 12 | This is Be Practical with Kishore. Stay practical. | logo sting | — |
 
-**Checks:** `spoken_english_check.py` passed (141 words, 2 check-ins, nothing over 25 words). Every factual line is a
-row in `claims.csv`, copied with its verbatim quote from the three films' checked files.
-**One risk:** line 10 names the grid film as "next". If the ad still runs after that film is out, it's still true,
-because the grid film is then on the channel; it never names a day.
+**Checks:** `spoken_english_check.py` passed (165 words, 2 check-ins, nothing over 25 words). Every factual line is a
+`claims.csv` row copied with its verbatim quote. S09 rests on a secondary source, so the voice says "reports say".
+**Related Video:** the reactor film (`0BgAi3dGfl0`), since the Short now opens on its story; it is also the
+weakest recent film (1,008 views) and gains most.
