@@ -1,6 +1,6 @@
 # Handoff · short-three-questions (3 DEC 2026)
 
-**Where it stands:** v2 cut rendered (3 DEC): Drive `renders/short_v2_1080.mp4` (upload master) and `short_v2_720p.mp4` (preview sent to the owner). Waiting for the owner's approval of the cut; then `yt_upload.py` Public, Related Video = carrier film, owner starts the promotion.
+**Where it stands:** Ad A (v4 "India reached the Moon") approved and uploaded 3 DEC: `Giqi0x1Xur8`, public at 1:30 PM IST. Ad B (owner's carrier/Tejas/chip script, corrected) in `b/`, waiting for the take. The owner splits the ₹2,000 between A and B; at ₹600 keep the cheaper per subscriber.
 owner's approval. Ad settings agreed (`brief.md`).
 
 ## Next, in order
