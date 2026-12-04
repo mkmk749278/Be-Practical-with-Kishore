@@ -25,8 +25,8 @@ bar (02#9–10, 16–18, 25–30, 37–39, 48, 61–62, 68 bottom half), all CEO
 | 01#1 00:00.0–00:03.8 | aerial, Indian town lights at night, slow drift | open after the paradox; landing |
 | 03#11 00:07.0–00:07.6 | city night aerial | quick cut |
 | 03#20 00:19.6–00:20.6 | dense city lights, night aerial | "after dark" |
-| 03#28 00:31.4–00:38.6 | city skyline at night, 7 s locked-off | **the tide set piece base plate** (the water rises over this) |
-| 03#66 02:07.6–02:11.3 | city lights night aerial, moving | ch.5 / landing |
+| ~~03#28 00:31.4–00:38.6~~ | city skyline at dusk | **REJECTED 4 DEC: stock of Bangkok (MahaNakhon tower), not India; likewise 03#21 (a foreign night market). The tide plate and S15 now use 03#66 (Indian town, Diwali lights, 2:07.7–2:11.2)** |
+| 03#66 02:07.6–02:11.3 | Indian town lights, night aerial, slow | S15, the tide plate, and the landing (a bookend) |
 | 03#274 08:00.7–08:02.2 | city night, crowded lights | spare |
 | 03#25–26 00:29.3–00:30.4 | **a man in a village home reaches up and switches on a bulb** | landing "switch on your fan" (F), open bulb beat |
 | 03#15 00:09.6–00:11.8 | hand holding a glowing CFL | the ₹10 evening unit (P) |
@@ -122,7 +122,24 @@ named in the media scout, or a drawn treatment (§9.4 "draw what the words say")
 inverter battery at home growing into a mountain), data racks are a labelled stock clip or drawn.
 
 ## Gaps to fill (next fetch)
-1. Pinnapuram IRESP: an official Greenko or AP government clip (one span ≤ 5 s) or the PIB photo.
-2. A data hall: a licensed stock clip (Pexels/Pixabay), labelled ILLUSTRATIVE FOOTAGE.
-3. A ceiling fan turning in an Indian home at night (Pexels search or our own Remotion/Three.js fan).
-4. Farakka and Jhajjar plants: Commons photos for the two witnesses (named units).
+1. ~~Pinnapuram~~ (4 DEC): **S01**, a Copernicus Sentinel-2 true-colour image, 27 APR 2026 (0.05% cloud), 23 × 13 km
+   at 10 m (`assets/sat/pinnapuram_s2_20260427.png`, Drive `sat/`). Both reservoirs, the powerhouse between them and the
+   solar fields all show: it is the whole idea in one real picture. Use: a slow push from the full frame to the two lakes,
+   label SATELLITE IMAGE and the Copernicus credit. The PIB release has no photo; the individuals' drone clips stay dropped
+   (2 DEC check). Which lake is upper is not labelled (no source opened for it).
+2. ~~A data hall~~ (4 DEC): **P01**, Pixabay 377880 (mignic): racks with green and amber LEDs on a slow diagonal, real,
+   not AI-tagged; 31 s at 25 fps. Labelled ILLUSTRATIVE FOOTAGE (not an Indian site). Clips tagged "ai generated" rejected.
+3. ~~A ceiling fan~~ (4 DEC): Pixabay has only Western five-blade fans with lamp kits (133872, 39861: rejected, they
+   read foreign). Decision: **R-fan**, our own Three.js three-blade white Indian ceiling fan on a whitewashed ceiling
+   with a tube light's glow (drawn, so no label needed).
+4. ~~Farakka and Jhajjar plants~~ (4 DEC): **Jhajjar found**, `C01` Commons "Haryana Thermal Power Plant India 2012"
+   (Vikramdeep Sidhu, CC BY 2.0): three cooling towers and two chimneys at dusk over water, gitignored
+   `assets/commons/`. **No usable Farakka photo on Commons** (searched "Farakka", "Farakka NTPC", "Farakka Super
+   Thermal Power Station"; "Murshidabad NTPC" is Sagardighi, a different plant: rejected). Decision: the CEA beat
+   (s.65) opens on the official India map with two pins, Farakka (West Bengal) and Jhajjar (Haryana), then pushes
+   into C01 on "One at Jhajjar, thirteen". Farakka stays a pin; no other plant is passed off as it.
+
+## H3 decision (4 DEC)
+The noon-to-dusk "same country, same day" pair (s.1–2) is built in Remotion from two real shots, not Blender:
+01#53 (solar park, noon) slides into 03#31 (Kanti at blue hour) behind a moving sunset wipe (§9.1 real before made).
+Blender keeps H1 (header, weld) and H2 (runner).

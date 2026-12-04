@@ -1,0 +1,15 @@
+# Clips lengthened forward-then-back by tools/clip_loop.py (motion that reads the same both ways only)
+f01_62   # pylons against the sky
+f01_13   # Grid-India control room (also the blurred clock backdrop)
+f01_59   # solar rows
+f01_27   # control room screens, operators seated
+f03_28   # Indian town lights, aerial (the tide plate)
+f02_68   # pylon at night
+f02_31   # plant across the river
+f03_271  # DCS boiler mimic
+f02_6    # plant aerial
+f03_67   # engineers reading a drawing (blurred behind the cause ring)
+f05_15   # India Gate, light trails
+f05_3    # valley aerial (Tehri)
+f05_149  # sunset over a solar park, aerial
+f05_85   # sun low over solar rows

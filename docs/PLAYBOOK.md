@@ -890,7 +890,10 @@ Lyria music are not audits and stay).
   inside the Starter plan's US$30 monthly free credit (2026 rates: L4 GPU about $0.80/h, T4 about $0.59/h, CPU about
   $0.047 per core-hour). How: Blender heroes at 2560×1440 (upscaled in Remotion to the 4K master), Cycles with
   adaptive sampling (noise threshold 0.02, at most 128 samples) and the OptiX denoiser, on an L4; a 10-frame bench
-  first, its seconds per frame × frames = the cost, written in the handoff before the full run; a shot that would
+  first, its seconds per frame × frames = the cost, written in the handoff before the full run; **at most 10 GPUs at once
+  across every running job** (the Starter plan's cap: 4 DEC, two hero renders at 8 shards each plus a bench asked for 17,
+  Modal emailed "You have reached your GPU limit" and queued the rest; no charge, only delay), so the `shards` of all
+  jobs in flight add up to 10 or fewer; a shot that would
   pass about $2 moves to Eevee or Three.js. The 4K master on CPU (the 720p course lesson cost $0.09; 4K at 60 fps is
   about 18× the pixels a second, so about $1–3). Budget per film: heroes ≤ $10, master ≤ $5, retries ≤ $5. Anything
   that would cross the free credit stops and goes to the owner.
@@ -936,6 +939,9 @@ Lyria music are not audits and stay).
 - Background jobs die at about 30 minutes: `setsid nohup … < /dev/null & disown`, watched with Monitor.
 - Never `pkill -f` a pattern that appears in the same command line (it kills its own shell); kill by PID. Never name a
   shell function after a command it calls (it once forked 1,500 shells).
+- The same trap waits in a wait loop: `until ! ps aux | grep -q '[p]rep_clips'` never ends when the waiting shell's
+  own command line holds that word (it waited 40 minutes on 4 DEC). Wait on a PID (`while kill -0 $PID`) or a done line
+  the job writes to its log.
 - One heavy job per session (about 14 GB); an ffmpeg death with an empty error is usually OOM.
 
 ---
