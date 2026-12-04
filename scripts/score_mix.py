@@ -67,8 +67,10 @@ def db(x: float) -> float:
 
 class Anchors:
     def __init__(self, timing: dict):
-        self.s = {s["id"]: s for s in timing["sentences"]}
-        self.words = timing["words"]
+        # two timing formats: older films carry sentence "id" and word "s"; tools/word_times.py writes 0-based
+        # "i" and "sent" (grid-7pm on): both read as 1-based sentence ids here, as in the word map
+        self.s = {(s["id"] if "id" in s else s["i"] + 1): s for s in timing["sentences"]}
+        self.words = [w if "s" in w else {**w, "s": w["sent"] + 1} for w in timing["words"]]
         self.dur = timing["duration"]
 
     def __call__(self, a) -> float:
