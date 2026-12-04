@@ -168,10 +168,16 @@ against them, everything else pays that promise. **Decide early, build once.** E
   click-to-copy Termux line per film (`scripts/termux_fetch_to_drive.sh`, every span as `URL@MM:SS-MM:SS`, straight
   into Drive `footage/`), or one Cowork request (the home laptop); never a VPN or proxy around a block.
 - **Drive:** one folder per film, `Creator/English/<slug>/`; media never in git. Upload with `scripts/upload_gdrive.sh`.
-- **The studio bridge (owner, 3 DEC 2026; PLAYBOOK §11.1):** a Termux worker on the owner's phone runs jobs from Drive
-  `Studio-Queue/pending/`: `fetch_media` downloads URLs over the phone's network, `upload_vo` uploads the owner's local
-  ElevenLabs MP3s; every job names `"repo": "Be-Practical-with-Kishore"` and the film's slug. Status in
-  `Studio-Queue/done/`, `failed/`, `logs/<job>.log`. Use a job in place of a hand-run Termux line whenever one fits.
+- **The studio bridge (owner, 3 DEC 2026; worker v2 4 DEC; PLAYBOOK §11.1):** a Termux worker on the owner's phone runs
+  jobs from Drive `Studio-Queue/pending/`, queued with `scripts/studio_job.sh`: `fetch_media` (whole videos),
+  `fetch_transcript` (English subtitles only, to scout long recordings), `fetch_clip` (exact spans, ≤1080p),
+  `upload_vo` (the owner's ElevenLabs MP3s), `gh_workflow` (dispatch and watch a workflow), `ping`; every job names
+  `"repo": "Be-Practical-with-Kishore"` and the film's slug. Status in `Studio-Queue/done/`, `failed/`, `logs/<job>.log`.
+  **Termux first (owner, 4 DEC):** anything from YouTube goes to the queue from the start, and at the first rate limit,
+  bot check or proxy refusal anywhere else the session queues a job instead of retrying.
+  **The loop with Gemini:** Gemini queues only `notify_claude`; the worker comments `@claude [GEMINI-RESULT]` on the
+  `[STUDIO-BRIDGE] <slug>` issue and `claude-bridge.yml` wakes Claude to check the reply on a branch (draft PR, no merge,
+  no owner gate passed).
 - **One working session at a time;** a second only for an independent review, with no repo, archived when done.
 - Effort `high`/`xhigh` to build, `max` for fact-checks and final reviews. Ask before anything paid, outward-facing or
   destructive. Secrets stay in the environment, never in git, chat or docs.
