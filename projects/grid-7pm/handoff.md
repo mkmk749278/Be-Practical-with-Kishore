@@ -120,3 +120,16 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   A second foreign skyline (THDC's India Gate span ran into stock of a Bangkok-like city) trimmed out.
 - **Next:** check the second still pass → render
   parts (GitHub runners, ≤ 15) → music and sound (§12) → our review → 720p cut → Gemini `cut-audit`.
+
+## 4 DEC evening: renders, mix, r01 review
+- **Owner (4 DEC):** up to 18 GitHub runners while nothing else runs there (CLAUDE.md, PLAYBOOK §14.1, the workflow cap).
+- **Render media** in Drive `render-media/` (clips, photos, document pages; `scripts/gdrive_sync.sh`), voice in
+  `vo-render/`. `timing.json` now carries `durationInFrames` (35,508), which the render plan reads.
+- **Mix r01** (`sound/score.json`, `sound/sfx.json`, `scripts/score_mix.py`): one Lyria bed per act, 1 s of silence
+  before the H1 and H2 reveals, CC0 cues reused from the chip film. Bed at −34.5 dBFS RMS measures 23.3 dB under this
+  voice in speech (the chip's −28.5 would have been 17 dB: this take peaks higher for its RMS). Master −14.2 LUFS,
+  −2.5 dBTP. Drive `mix/mix.wav`.
+- **r01 720p** (run 47301987131, about 25 min on 10 runners): `renders/grid7pm_r01_720p.mp4`. Our review in
+  `review/review.md`: no flashes, clean seams, 10 freezes on drawn scenes, all fixed → **r02** (run 47306479277).
+- **Next:** measure r02 → Gemini `cut-audit` (an MP3/480p proxy under 10 MB is not possible for video; share the
+  720p from Drive) → independent viewer review → the owner approves the cut → 4K once.
