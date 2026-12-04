@@ -21,6 +21,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   (topic filter, media scout, ear and eye audits, analytics).
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`). Next film: not picked.
+- **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
+  viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);
+  judged after one film. grid-7pm keeps its approved voice; feeling added in the picture (real people on screen).
 - **Subscriber push (owner, 3 DEC):** 627 subscribers (702 on 4 DEC), 373 to go at the start; watch hours met. The 30 NOV manifesto Short is
   promoted; ad Short A `short-three-questions` uploaded 3 DEC (`Giqi0x1Xur8`); ad A public 3 DEC 1:30 PM IST; ad B (`b/`) approved and uploaded 3 DEC (`NYoF8abz6ok`), public 2:20 PM IST (`projects/short-three-questions/handoff.md`).
   Ad: India, 35+, ₹2,000 cap, check at ₹600 (over ₹10 a subscriber = pause), stop at 1,000.

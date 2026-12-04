@@ -175,3 +175,7 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 - **Owner in Studio:** Test & Compare with thumbs 02 and 03, end screen (chip film `xdbS5nnQeFQ` + playlist), the pinned
   comment (to write: `pinned_comment`/`pinned_reply` in metadata, then `yt_upload.py --comment ch2i35mlOtE`).
 - **Next:** pinned comment and sources reply; Studio checks at 24 h (5 DEC 7:30 PM IST), 7 d, 28 d; Short 48–72 h later.
+## 4 DEC: owner decision on feeling
+Narration and audio stay as approved. In the build, add feeling in the picture: the named control-room and plant
+crews, the 7 PM homes, the farmer's night pump, as real people on screen in every chapter (sourced footage only).
+The new film shape (PLAYBOOK §5.1a) is trialled on the next film, not this one.

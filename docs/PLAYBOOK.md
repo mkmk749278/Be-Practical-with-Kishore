@@ -279,6 +279,23 @@ Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-
 Then the independent plan review (§13.2), the fixes, and a short phone-readable summary to the owner, with the locked
 promise at the top.
 
+### 5.1a Trial: feeling, not only physics (owner, 4 DEC 2026; one film, then judged)
+*Why:* physics alone is a textbook. The films that turned viewers into subscribers were about the viewer's own life
+(API Paradox 5.6 per 1,000); the abstract ones lost them (Matsya 25% average view). Our viewers lived through these
+decades, and people subscribe to people. Gemini proposed "Same Starting Line, Different Choices"; we keep it, fairly
+told, and add the feeling. **The film after grid-7pm uses this shape; the owner then decides whether it becomes the
+rule, judged by subscribers per 1,000 views and average view against our November films.**
+1. **Your life tonight:** the cold open inside one real, named Indian's moment, tied to the machine (from memoirs,
+   interviews, Parliament records, news; nothing invented).
+2. **Paper vs reality:** where we stand today, no sugarcoating.
+3. **The wall:** the physics, at most about 90 s (about 15% of the film), one hero shot.
+4. **Same year, two rooms:** the turning point as one dated decision, ours and theirs; name what they had that we
+   didn't (no false "same starting line"); "where we'd be today" is labelled OUR READING.
+5. **Where we did crack it:** pride with proof, through the person who did it; sanctions and denials answered by Indians.
+6. **What it will take:** the date to watch, the saying to take home, the viewer's own lifetime as the yardstick
+   ("In 1987 you were maybe thirty…"), one real question.
+Never blame our own engineers; never say "India can't" before the fairness is heard (the Arjun lesson, §1.2).
+
 ### 5.2 The creative method (owner, 2026-10-24, 2026-10-29, 2026-11-11: "creativity has no limit")
 - **Free in the form, zero in the facts:** the angle, order, way in, point of view, comparison, picture, cut, rhythm,
   sound and silence are free. No invented event, person, quote, number or outcome; an imagined scene is said as
