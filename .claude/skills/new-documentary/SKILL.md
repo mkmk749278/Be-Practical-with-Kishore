@@ -30,7 +30,7 @@ reviews). Every step has a creative question; never stop at the obvious answer. 
    `media_manifest.csv`.
 8. **Word-by-word sync** (PLAYBOOK §9.5): `word_map.md` (sentence → base shot → word cutaways), scene docs, Remotion
    compositions, Blender shots; stills at every cut and word; shot-word and sentence audits.
-9. **Render** (`/parallel-render`): Blender heroes on Modal; parts on GitHub Actions, at most 15 runners at once.
+9. **Render** (`/parallel-render`): Blender heroes on Modal; parts on GitHub Actions, at most 18 runners at once (owner, 4 DEC 2026).
 10. **Music and sound** (PLAYBOOK §12), mix to −14 LUFS.
 11. **720p cut:** `/review-cut` until a round finds nothing; upload to Drive.
 12. **Independent viewer review** (PLAYBOOK §13.3) → fixes → `review_ack_rN.md`. **[owner approves the cut]**

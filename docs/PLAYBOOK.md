@@ -872,12 +872,13 @@ Lyria music are not audits and stay).
 ### 14.1 Where (owner, 2026-11-23)
 - **Changed 1 DEC 2026 (owner: "blender shots taking too much time on GitHub runners so use modal gpu models for
   speed"):** Blender heroes render on Modal L4 GPUs (`modal-blender.yml` → `tools/modal/blender.py`, up to 10
-  containers); review parts and the master stay on the GitHub runners (≤ 15). The 26 NOV crash is fixed: OptiX renders,
+  containers); review parts and the master stay on the GitHub runners (≤ 18 since 4 DEC). The 26 NOV crash is fixed: OptiX renders,
   but the denoiser is OpenImageDenoise on the GPU (`catapult_hero2.setup`), since Modal's container has no OptiX denoiser
   weights. Bench 10 frames first: H2 EUV measured 24.5 s a frame at 2560×1440, so 135 frames ≈ US$0.75.
 - **Changed 26 NOV 2026 (owner: "Render in GitHub runners, don't exceed 15 runners"):** hero plates, review parts and
   the master render on the GitHub runners, at most 15 jobs at once (`blender-render.yml` caps its shards at 15; set
-  `runners` ≤ 15 on `remotion-render`). The Modal bullets below are history for renders; Modal keeps the voice enhance.
+  `runners` ≤ 15 on `remotion-render`). **Raised to 18 on 4 DEC 2026** (owner: "Nothing running in GitHub, so use max
+  18 runners"): `remotion-render` caps `runners` at 18; only while no other GitHub job is running. The Modal bullets below are history for renders; Modal keeps the voice enhance.
   *Why:* the Modal hero bench crashed twice (a path bug, then OptiX's denoiser weights missing from the container)
   and the owner chose the free runners.
 - **GitHub runners render light jobs only:** 720p review parts, media fetches and Remotion stills, started by hand
