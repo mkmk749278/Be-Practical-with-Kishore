@@ -92,7 +92,7 @@ export const p4: Part = {
 		lab(w0(113, 'seventy'), s1(113) + 10, 'cause ring', <CauseRing at={0} />),
 		tag(w0(119, 'trials'), s1(119) + 10, 'CERC TRIALS: PENDING', 140, 860, 56, C.accent),
 		// below the page's own header (cut audit r03: it sat on CEA COMMITTEE · DRAFT REPORT); 'more than' as the voice says it
-		cnt(w0(123, 'twenty'), w0(123, 'twenty') + 60, s1(123) + 10, 23, 'GW SWITCHED OFF', 140, 840, 110, C.fail, 0, undefined, 'MORE THAN'),
+		cnt(w0(123, 'twenty'), w0(123, 'twenty') + 60, s1(123) + 10, 23, 'GW SWITCHED OFF', 140, 840, 110, C.fail, 23, undefined, 'MORE THAN'), // no roll-up: it would read 'more than 22' (r04)
 		tag(w0(124, 'gas'), s1(124), 'GAS ≈ ₹12 / UNIT · CSE', 140, 860, 56, C.ink),
 		cnt(w0(125, 'twenty'), w0(125, 'twenty') + 60, s1(126), 24, 'GWh A DAY · MAY 2026', 140, 120, 96, C.cyan),
 		lab(w0(126, 'quarter'), s1(126) + 20, 'quarter dark', <QuarterDark at={0} />),

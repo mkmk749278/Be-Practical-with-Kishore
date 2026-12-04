@@ -38,3 +38,9 @@ Hero shots in the cut: H1 header (S69), H1 weld (S81), H2 runner (S146, S184). C
   Drive: `English/grid-7pm/renders/grid7pm_r03_720p.mp4`.
 
 Next: Gemini `cut-audit` on r03 → independent viewer review → the owner.
+
+## r04 (4 DEC, run 47316640278 shards, joined in 47318861461)
+- Gemini r03 fixes in (`review/gemini_cut-audit_check.md`). −14.1 LUFS, −2.4 dBTP, 591.8 s both streams,
+  freezedetect at 480p: 0. Frames at all ten fix points read correctly.
+- Found: the 23 GW counter rolls up through "MORE THAN 22" for under a second → now appears at 23 (next render).
+- Next: Gemini round 2 (fix check + the five-viewer review) → `review_ack_r04.md` → the owner.
