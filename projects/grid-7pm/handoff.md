@@ -154,7 +154,9 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   the PDF the owner uploaded was the 2 DEC audio audit. Its reply arrives as `@claude [GEMINI-RESULT]` on PR #61 (or
   `scripts/bridge_inbox.sh`, Gmail `[GEMINI-RESULT]`). The cut is approved, so treat it as notes for the package and
   the next film unless it finds a factual error (then tell the owner before upload).
-- **Next session:** (1) pull the 4K by path, measure (3840×2160, 35,508 frames, −14 LUFS, ≤ −1 dBTP, lengths), spot-check
+- **PR #61 is not merged yet, on purpose:** a merge to `main` starts the Drive bundle job, a 19th runner while the 4K
+  holds 18. Merge it once run 47328916875 is done, then delete branch `ccr-59d546da-dqbmbt`.
+- **Next session:** (0) merge PR #61 after the 4K; (1) pull the 4K by path, measure (3840×2160, 35,508 frames, −14 LUFS, ≤ −1 dBTP, lengths), spot-check
   frames at the fix points; (2) the package from the lock (§15): `youtube/metadata.json` (title "India Throws Away
   Solar. Why Short at Night?", description, chapters), our SRT from `vo/timing.json`, the three thumbnails ("7 PM?")
   checked and exported 1280×720; (3) the fresh-facts gate within 24 h of upload; (4) `scripts/yt_upload.py` Private,
