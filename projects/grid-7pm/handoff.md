@@ -179,3 +179,11 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 Narration and audio stay as approved. In the build, add feeling in the picture: the named control-room and plant
 crews, the 7 PM homes, the farmer's night pump, as real people on screen in every chapter (sourced footage only).
 The new film shape (PLAYBOOK §5.1a) is trialled on the next film, not this one.
+
+## 4 DEC ~7:25 PM IST: new main thumbnail (owner)
+- The owner made a new "7 PM?" in the Gemini app (solar field at noon on the left, glowing coal plant at sunset on the
+  right) and sent it in the chat. The mark sat lower and further right than the 1376×768 template place:
+  `thumb_finish.py` with the template removed a star from the fog instead, so `--detect` was used (mark at
+  2591–2688, 1375–1472 on 2752×1536). Corner checked at 100%. Set on `ch2i35mlOtE` by the API before release.
+  The old main joins the challengers for Test & Compare. The v2 Gemini request (`handoff/to_gemini_thumbnail.md`) was
+  stopped by the owner before the email; not sent.
