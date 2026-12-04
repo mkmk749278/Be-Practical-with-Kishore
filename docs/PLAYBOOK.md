@@ -741,7 +741,10 @@ proxy does not restrict. The owner still sees every job and gets a notification 
 
 - **The voice leads:** master at **−14 LUFS integrated, −1 dBTP** (two-pass linear normalisation); limit at −2.5 dBFS
   before AAC. Voice polish: high-pass 70 Hz, +1.5–2.5 dB near 120 Hz, de-ess 6–8 kHz, 2:1–3:1 compression, room tone;
-  never pitch-shift.
+  never pitch-shift. Polish the voice in the mixer (`voice_filter` in `sound/score.json`), before the master limiter.
+  *Why (grid-7pm r02, 4 DEC):* an unpolished voice with a high crest factor drove the master limiter into clipping,
+  and the AAC encode overshot on the clipped edges to +3.7 dBTP; with compression and a gentle limiter on the voice
+  alone, r03 measured −14.1 LUFS and −2.4 dBTP after AAC.
 - **Music about 24 dB under the voice in speech, about 17 dB under in the pauses** (owner-approved chip r03 mix, measured
   1 DEC: voice −15.8 dB RMS in speech, music −40.1 dB under it, −33.2 dB in pauses), and it **shifts with the act
   turns** (one emotional bed per act, swelling into the payoffs, never dead air). History: 27 NOV moved to about 11 dB

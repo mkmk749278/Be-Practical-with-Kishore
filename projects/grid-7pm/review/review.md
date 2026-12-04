@@ -29,4 +29,12 @@ Already fixed before r01 (still passes, 4 DEC):
 
 Hero shots in the cut: H1 header (S69), H1 weld (S81), H2 runner (S146, S184). Clean, labelled ILLUSTRATION.
 
-Next: r02 → measure again → Gemini `cut-audit` → independent viewer review → the owner.
+## r02 and r03 (4 DEC)
+
+- **r02** (run 47306479277): the r01 fixes in; freeze scan at 480p clean, no flashes, seams smooth. AAC true peak
+  measured +3.7 dBTP (voice clipping in the master limiter): sound blocked.
+- **r03** (run 47311395992): r02's picture re-joined with the new mix (voice polish in the mixer, bed 24 dB under the
+  voice in speech). −14.1 LUFS, −2.4 dBTP, picture and sound both 591.8 s (35,508 frames).
+  Drive: `English/grid-7pm/renders/grid7pm_r03_720p.mp4`.
+
+Next: Gemini `cut-audit` on r03 → independent viewer review → the owner.
