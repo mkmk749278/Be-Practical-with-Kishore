@@ -148,7 +148,7 @@
   "at": 19.65,
   "dur": 1.0,
   "fit": 1,
-  "from": 141.0,
+  "from": 145.5,
   "z0": 1.45,
   "z1": 1.55,
   "x": 0.45,
@@ -174,12 +174,12 @@
   "from": 0.3
  },
  {
-  "src": "KHA_bow.mp4",
+  "src": "VAG_bow.mp4",
   "at": 23.8,
   "dur": 1.75,
   "credit": "INDIAN NAVY",
   "x": 0.5,
-  "from": 0.5
+  "from": 2.1
  },
  {
   "src": "VAG_foam.mp4",

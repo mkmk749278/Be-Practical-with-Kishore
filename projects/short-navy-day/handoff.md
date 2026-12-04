@@ -8,3 +8,6 @@
 
 ## Next
 1. Owner in Studio: Related Video = the carrier film `7n1ECxfW-2o`.
+
+**Uploaded 4 DEC 11:30 AM IST:** `uyW02Pxo8zs` (https://youtu.be/uyW02Pxo8zs), scheduled public at 11:50 AM IST, with our SRT, cover and AI answer No. Render, take and package in Drive `English/short-navy-day/`.
+2. Studio at 24 h: views, swipe-away rate, subscribers gained.
