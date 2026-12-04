@@ -1,0 +1,81 @@
+{
+ "title": "India Throws Away Solar. Why Short at Night?",
+ "title_alternatives": [
+  "Too Much Solar at Noon. Why Short at Night?",
+  "270 GW Record. Why Is India Short at Night?"
+ ],
+ "title_history": [
+  {
+   "date": "2026-12-01",
+   "title": "India Throws Away Solar. Why Short at Night?",
+   "why": "plan lock, owner"
+  }
+ ],
+ "thumbnails": {
+  "main": "youtube/thumb_01_main_7pm_clean.jpg",
+  "challengers": [
+   "youtube/thumb_02_challenger_same_power_clean.jpg",
+   "youtube/thumb_03_challenger_built_to_stand_still_clean.jpg"
+  ],
+  "sources": "owner's Gemini thumbnails from the plan concept, mark removed (PLAYBOOK §15.2); not used inside the film"
+ },
+ "description": "On 21 May 2026 India's grid hit a record 270.8 GW at 3:45 PM. At noon it had so much solar that it switched some off. After dark, on 36 evenings out of 61 that April and May, it ran short.\n\nThis is the machine that carries India through the night: a coal boiler built to run steady, now made to bend twice a day. You'll hear what NTPC says, what a government committee found, and how the water batteries at Tehri and Pinnapuram are starting to help.\n\nThe yardstick: India's storage gives about 24 GWh a day. Halving one evening's climb needs about 130. Watch next summer's peak.\n\n0:00 Too much at noon, short at night\n0:50 The cliff at sunset\n2:03 The machine built to stand still\n4:13 Two witnesses: does bending break it?\n6:18 The water battery\n8:07 The night floor rises\n8:59 What it means tonight",
+ "chapters": [
+  {
+   "t": "0:00",
+   "name": "Too much at noon, short at night"
+  },
+  {
+   "t": "0:50",
+   "name": "The cliff at sunset"
+  },
+  {
+   "t": "2:03",
+   "name": "The machine built to stand still"
+  },
+  {
+   "t": "4:13",
+   "name": "Two witnesses: does bending break it?"
+  },
+  {
+   "t": "6:18",
+   "name": "The water battery"
+  },
+  {
+   "t": "8:07",
+   "name": "The night floor rises"
+  },
+  {
+   "t": "8:59",
+   "name": "What it means tonight"
+  }
+ ],
+ "playlist": {
+  "id": "PLYqsLgsTPCfg",
+  "title": "Practical India | Hard Truths, Simply Explained"
+ },
+ "slot_ist": "2026-12-04 19:30",
+ "category_id": "28",
+ "default_language": "en",
+ "default_audio_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": false,
+ "tags": [
+  "India electricity",
+  "solar curtailment",
+  "power shortage at night",
+  "coal power plant",
+  "flexible operation",
+  "thermal power",
+  "NTPC",
+  "Grid-India",
+  "pumped storage",
+  "Tehri",
+  "Pinnapuram",
+  "evening peak demand",
+  "data centres power",
+  "Be Practical with Kishore"
+ ],
+ "captions": "youtube/grid-7pm.en.srt",
+ "end_screen": "the chip fab film (xdbS5nnQeFQ) and the playlist; set in Studio (the API cannot)"
+}

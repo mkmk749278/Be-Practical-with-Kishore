@@ -1,6 +1,6 @@
 # Handoff · grid-7pm (started 1 DEC 2026)
 
-**Where it stands (4 DEC, afternoon):** Step 8, word-by-word build: all scenes built, still review under way, hero renders on Modal (see the last section). Audio final; word timing, footage index and word map done. `brief.md` written; angle picked; `research/landscape.md` draft 1 and a
+**Where it stands (4 DEC, 7 PM IST): RELEASED, scheduled 7:30 PM IST 4 DEC as `ch2i35mlOtE`** (see the last section). Earlier: Step 8, word-by-word build: all scenes built, still review under way, hero renders on Modal (see the last section). Audio final; word timing, footage index and word map done. `brief.md` written; angle picked; `research/landscape.md` draft 1 and a
 draft `claims.csv` (6 confirmed from CSE and Parliament, 12 leads). The Gemini `research` handoff
 was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7pm/handoff/to_gemini.md`).
 
@@ -161,3 +161,17 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   Solar. Why Short at Night?", description, chapters), our SRT from `vo/timing.json`, the three thumbnails ("7 PM?")
   checked and exported 1280×720; (3) the fresh-facts gate within 24 h of upload; (4) `scripts/yt_upload.py` Private,
   scheduled for the owner's slot, AI answer No; (5) the owner: Studio checks, Test & Compare, end screen, pinned comment.
+
+## 4 DEC 6:50–7:10 PM IST: 4K checked, uploaded, scheduled 7:30 PM IST
+- **4K master** (run 47328916875, Drive `renders/grid7pm_master_4k.mp4`): 3840×2160, 60 fps, 35,508 frames, 591.8 s,
+  −14.1 LUFS, 23.5 Mb/s. Spot frames at 12 points and side by side with r04 at 0:20–2:02: identical to the approved cut
+  (the 212 GW at 0:20 is the counter on its way to 271).
+- **Package:** `youtube/metadata.json` (title locked at the plan, description with chapters, tags, playlist), our SRT
+  `youtube/grid-7pm.en.srt` (218 cues, `youtube/make_srt.py`), the three Gemini thumbnails (clean, 1280×720).
+- **Uploaded** by `scripts/yt_upload.py`: `ch2i35mlOtE`, Private, publishAt 2026-12-04 7:30 PM IST, thumbnail, SRT and
+  playlist set, AI answer No. Owner's order: "schedule for today 7:30pm".
+- **Fresh facts:** quick pass in `review/fresh_facts_2026-12-04.md` (record, Tehri, NTPC trials hold; the CEA report is now
+  final on cea.nic.in, our label says draft: a note, not an error).
+- **Owner in Studio:** Test & Compare with thumbs 02 and 03, end screen (chip film `xdbS5nnQeFQ` + playlist), the pinned
+  comment (to write: `pinned_comment`/`pinned_reply` in metadata, then `yt_upload.py --comment ch2i35mlOtE`).
+- **Next:** pinned comment and sources reply; Studio checks at 24 h (5 DEC 7:30 PM IST), 7 d, 28 d; Short 48–72 h later.

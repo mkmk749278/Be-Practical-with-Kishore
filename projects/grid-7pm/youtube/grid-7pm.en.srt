@@ -1,0 +1,973 @@
+1
+00:00:00,070 --> 00:00:01,268
+At noon this summer,
+
+2
+00:00:01,288 --> 00:00:05,370
+India had so much solar power that it had
+to switch some of it off.
+
+3
+00:00:05,890 --> 00:00:07,580
+After dark, it ran short.
+
+4
+00:00:07,860 --> 00:00:08,870
+Same country.
+
+5
+00:00:09,040 --> 00:00:09,770
+Same day.
+
+6
+00:00:09,920 --> 00:00:10,770
+Same wires.
+
+7
+00:00:11,120 --> 00:00:12,410
+So how can you have both?
+
+8
+00:00:12,810 --> 00:00:14,290
+Take the 21 May.
+
+9
+00:00:14,540 --> 00:00:18,850
+At a quarter to four, India used more
+electricity than ever before.
+
+10
+00:00:18,940 --> 00:00:21,610
+About 271 GW.
+
+11
+00:00:21,970 --> 00:00:23,030
+And the grid held.
+
+12
+00:00:23,340 --> 00:00:25,690
+But look at the price, and you'll see the
+problem.
+
+13
+00:00:25,920 --> 00:00:30,670
+On the power exchange, a unit for one
+o'clock sold for about ₹1.5.
+
+14
+00:00:30,860 --> 00:00:33,970
+The same unit for half past six sold for
+₹10.
+
+15
+00:00:34,270 --> 00:00:35,010
+The ceiling.
+
+16
+00:00:35,300 --> 00:00:40,910
+And on 36 evenings out of 61 that April
+and May, India couldn't meet its demand.
+
+17
+00:00:41,180 --> 00:00:43,610
+So who carries you from sunset to
+midnight?
+
+18
+00:00:43,960 --> 00:00:46,510
+It's a machine that was built to stand
+still.
+
+19
+00:00:46,780 --> 00:00:49,930
+And by the end, you'll see how far it can
+bend.
+
+20
+00:00:50,200 --> 00:00:52,890
+Picture yourself in India's grid control
+room.
+
+21
+00:00:53,060 --> 00:00:54,290
+It's eleven in the morning.
+
+22
+00:00:54,460 --> 00:00:57,410
+The sun is high, and solar is doing the
+heavy lifting.
+
+23
+00:00:57,740 --> 00:00:59,750
+Here's the number you watch from that
+chair.
+
+24
+00:00:59,960 --> 00:01:01,510
+Not how much India uses.
+
+25
+00:01:01,830 --> 00:01:04,810
+How much is left after the sun has done
+its share.
+
+26
+00:01:05,090 --> 00:01:07,150
+Call it what the sun can't cover.
+
+27
+00:01:07,310 --> 00:01:11,670
+On that day in May, at a quarter past
+eleven, that number hit its lowest.
+
+28
+00:01:12,040 --> 00:01:15,490
+Then, in front of your eyes, the sun began
+to fall.
+
+29
+00:01:15,750 --> 00:01:17,210
+Did the heat leave with it?
+
+30
+00:01:17,410 --> 00:01:17,910
+No.
+
+31
+00:01:18,080 --> 00:01:19,310
+Your fan keeps running.
+
+32
+00:01:19,360 --> 00:01:21,390
+Your neighbour's air conditioner keeps
+running.
+
+33
+00:01:21,570 --> 00:01:22,870
+So the load stays up.
+
+34
+00:01:23,080 --> 00:01:24,390
+The sun doesn't.
+
+35
+00:01:24,540 --> 00:01:26,450
+Now keep your eyes on that number.
+
+36
+00:01:26,680 --> 00:01:29,180
+It climbs from late morning into the
+night.
+
+37
+00:01:29,400 --> 00:01:33,330
+By a quarter to eleven, it has risen about
+eighty-three gigawatts.
+
+38
+00:01:33,640 --> 00:01:37,730
+Think of a tide coming in at your feet for
+eleven and a half hours.
+
+39
+00:01:38,040 --> 00:01:39,210
+And it's getting worse.
+
+40
+00:01:39,500 --> 00:01:43,310
+Three summers ago, the evening climb was
+about thirty-six gigawatts.
+
+41
+00:01:43,500 --> 00:01:45,690
+This summer, 74.
+
+42
+00:01:45,840 --> 00:01:46,630
+It doubled.
+
+43
+00:01:47,020 --> 00:01:49,490
+So who catches it, while you sit in that
+chair?
+
+44
+00:01:49,820 --> 00:01:50,570
+Hydro helps.
+
+45
+00:01:50,850 --> 00:01:54,270
+As the sun goes down, the dams add about
+10 GW.
+
+46
+00:01:54,530 --> 00:01:59,150
+But at night, one kind of power carries
+roughly three-fourths of India's load.
+
+47
+00:01:59,411 --> 00:01:59,970
+Thermal.
+
+48
+00:02:00,300 --> 00:02:01,190
+Mostly coal.
+
+49
+00:02:01,480 --> 00:02:02,750
+And that's our machine.
+
+50
+00:02:03,060 --> 00:02:07,020
+Now picture yourself beside a coal unit of
+about 500 MW.
+
+51
+00:02:07,270 --> 00:02:11,930
+In front of you, thick steel pipes called
+headers carry the steam from the boiler.
+
+52
+00:02:12,210 --> 00:02:14,890
+You need to know one thing about India's
+coal fleet.
+
+53
+00:02:15,080 --> 00:02:16,890
+It was designed for one job.
+
+54
+00:02:17,160 --> 00:02:18,050
+Run steady.
+
+55
+00:02:18,380 --> 00:02:19,210
+Day and night.
+
+56
+00:02:19,360 --> 00:02:20,170
+Full power.
+
+57
+00:02:20,300 --> 00:02:21,230
+Never move.
+
+58
+00:02:21,500 --> 00:02:23,970
+Now solar arrives, and the job changes.
+
+59
+00:02:24,220 --> 00:02:26,450
+At noon you tell the boiler to drop.
+
+60
+00:02:26,610 --> 00:02:29,650
+At sunset you tell it to climb back, and
+fast.
+
+61
+00:02:30,010 --> 00:02:31,450
+How low can you take it?
+
+62
+00:02:31,620 --> 00:02:34,030
+The rules say 40% of its power.
+
+63
+00:02:34,170 --> 00:02:37,400
+But in practice, most units stop at
+fifty-five.
+
+64
+00:02:37,490 --> 00:02:38,530
+Why should you care?
+
+65
+00:02:38,600 --> 00:02:42,400
+Because steel grows when it heats and
+shrinks when it cools.
+
+66
+00:02:42,440 --> 00:02:44,710
+And every bend makes it do both.
+
+67
+00:02:45,000 --> 00:02:47,930
+Now watch with me what happens at six in
+the evening.
+
+68
+00:02:48,130 --> 00:02:49,750
+You give the order to climb.
+
+69
+00:02:49,950 --> 00:02:51,530
+The fire roars up.
+
+70
+00:02:51,660 --> 00:02:53,670
+But the steam takes time to follow.
+
+71
+00:02:53,720 --> 00:02:57,106
+So for a while, the steel in the reheater
+gets hotter,
+
+72
+00:02:57,126 --> 00:02:59,210
+faster than the steam can cool it.
+
+73
+00:02:59,230 --> 00:03:00,610
+And at the bottom of the bend?
+
+74
+00:03:00,760 --> 00:03:02,350
+It's worse in other ways.
+
+75
+00:03:02,540 --> 00:03:05,090
+In one Indian test, here's what you'd have
+seen.
+
+76
+00:03:05,240 --> 00:03:06,610
+The flame flickered.
+
+77
+00:03:06,740 --> 00:03:10,230
+The exhaust gas cooled below the point
+where acid forms.
+
+78
+00:03:10,440 --> 00:03:13,190
+And a turbine bearing started shaking
+harder.
+
+79
+00:03:13,410 --> 00:03:16,270
+You might ask me, Kishore, why bend at
+all?
+
+80
+00:03:16,440 --> 00:03:19,370
+Why not switch it off at noon and start it
+again at six?
+
+81
+00:03:19,610 --> 00:03:23,120
+Because starting a boiler is the hardest
+thing you can do to it.
+
+82
+00:03:23,260 --> 00:03:25,210
+One study looked at Ramagundam.
+
+83
+00:03:25,320 --> 00:03:28,438
+A single badly handled start-up can put
+one part
+
+84
+00:03:28,458 --> 00:03:31,530
+through up to 16 cycles of heating and
+cooling.
+
+85
+00:03:31,640 --> 00:03:35,136
+Even a government committee meeting noted
+that running at
+
+86
+00:03:35,156 --> 00:03:38,610
+40% is less damaging than shutting down
+again and again.
+
+87
+00:03:38,720 --> 00:03:40,990
+So bending is the gentler choice.
+
+88
+00:03:41,180 --> 00:03:42,870
+And here's what should make you proud.
+
+89
+00:03:43,220 --> 00:03:45,890
+Indian engineers have shown it can be
+done.
+
+90
+00:03:45,980 --> 00:03:51,860
+At Dadri, in Uttar Pradesh, a unit went
+down to 40% in a test in June 2018.
+
+91
+00:03:51,880 --> 00:03:54,870
+At Maithon, in Jharkhand, 36%.
+
+92
+00:03:54,890 --> 00:03:57,360
+At Andal, in West Bengal, 32.
+
+93
+00:03:57,630 --> 00:04:01,495
+Dadri even fitted a system that counts the
+fatigue in its boiler,
+
+94
+00:04:01,515 --> 00:04:02,830
+like a meter for wear.
+
+95
+00:04:02,960 --> 00:04:08,310
+Because when a boiler bends every day,
+fatigue, not just heat, comes into focus.
+
+96
+00:04:08,500 --> 00:04:10,040
+Hold on to that word for me.
+
+97
+00:04:10,120 --> 00:04:10,790
+Fatigue.
+
+98
+00:04:10,920 --> 00:04:12,910
+Because that's where the fight starts.
+
+99
+00:04:13,170 --> 00:04:17,830
+Now let me show you a small private plant
+in north India, run by Shree Cement.
+
+100
+00:04:17,940 --> 00:04:19,970
+About 150 MW.
+
+101
+00:04:20,170 --> 00:04:22,640
+By day it runs at about 30%.
+
+102
+00:04:22,690 --> 00:04:25,070
+At night it climbs to full power.
+
+103
+00:04:25,260 --> 00:04:26,070
+Every day.
+
+104
+00:04:26,160 --> 00:04:29,950
+So you'd ask, if a small plant can do it,
+why can't the big ones?
+
+105
+00:04:30,040 --> 00:04:34,530
+Ask India's biggest power company, NTPC,
+and here's what you'd hear.
+
+106
+00:04:34,590 --> 00:04:37,880
+It told a government committee it had seen
+
+107
+00:04:37,900 --> 00:04:41,770
+692 boiler tube leaks across its fleet
+since 2021.
+
+108
+00:04:41,790 --> 00:04:44,410
+And it blamed the fatigue of bending.
+
+109
+00:04:44,600 --> 00:04:49,704
+It said going below 55% isn't technically
+possible in many of its units,
+
+110
+00:04:49,724 --> 00:04:51,930
+with India's poor-quality coal.
+
+111
+00:04:52,040 --> 00:04:55,569
+And when the regulator ordered trials of
+shutting units
+
+112
+00:04:55,589 --> 00:04:58,473
+down by day and starting them again at
+night,
+
+113
+00:04:58,493 --> 00:05:00,090
+NTPC asked to be excused.
+
+114
+00:05:00,160 --> 00:05:01,430
+So what would you do?
+
+115
+00:05:01,480 --> 00:05:03,413
+The government's own technical body,
+
+116
+00:05:03,433 --> 00:05:06,850
+the Central Electricity Authority, set up
+a committee to check.
+
+117
+00:05:06,920 --> 00:05:10,790
+It studied two NTPC units, and you should
+hear what it found.
+
+118
+00:05:10,860 --> 00:05:13,430
+One at Farakka, 39 years old.
+
+119
+00:05:13,640 --> 00:05:15,580
+One at Jhajjar, 13.
+
+120
+00:05:15,740 --> 00:05:17,660
+And here's what surprised me.
+
+121
+00:05:17,680 --> 00:05:21,410
+Neither unit had run below 55% in normal
+running.
+
+122
+00:05:21,540 --> 00:05:24,830
+The committee found no significant damage
+it could pin on that.
+
+123
+00:05:24,890 --> 00:05:27,803
+About 70% of the problems came from old
+age,
+
+124
+00:05:27,823 --> 00:05:30,690
+poor coal, and upsets in running the
+plant.
+
+125
+00:05:30,890 --> 00:05:34,510
+And the link NTPC claimed between the
+leaks and the bending?
+
+126
+00:05:34,690 --> 00:05:36,970
+It said that could not be established.
+
+127
+00:05:37,210 --> 00:05:38,490
+So who's right?
+
+128
+00:05:38,780 --> 00:05:40,010
+I'll be honest with you.
+
+129
+00:05:40,220 --> 00:05:41,650
+Nobody can prove it yet.
+
+130
+00:05:41,800 --> 00:05:44,880
+The trials the regulator ordered are meant
+to settle it.
+
+131
+00:05:44,900 --> 00:05:47,730
+But while they argue, the sun keeps
+shining.
+
+132
+00:05:47,980 --> 00:05:49,970
+And do you know what happens to that
+sunshine?
+
+133
+00:05:50,210 --> 00:05:54,189
+Grid-India told the committee that because
+units can't go low enough,
+
+134
+00:05:54,209 --> 00:05:56,470
+it has had to switch off solar at noon.
+
+135
+00:05:56,700 --> 00:06:00,530
+At its worst, more than 23 GW at once.
+
+136
+00:06:00,680 --> 00:06:02,614
+And when demand surges later,
+
+137
+00:06:02,634 --> 00:06:06,340
+some of the gap is filled with gas at
+about ₹12 a unit.
+
+138
+00:06:06,520 --> 00:06:12,130
+In May this year, the solar India couldn't
+use averaged 24 GWh a day.
+
+139
+00:06:12,210 --> 00:06:15,670
+That's more than a quarter of what all of
+Delhi uses in a day.
+
+140
+00:06:15,840 --> 00:06:16,720
+Think about that.
+
+141
+00:06:16,980 --> 00:06:18,470
+Thrown away at noon.
+
+142
+00:06:18,730 --> 00:06:20,170
+Is anyone fixing this?
+
+143
+00:06:20,360 --> 00:06:21,670
+You'll be glad to hear it.
+
+144
+00:06:21,800 --> 00:06:22,270
+Yes.
+
+145
+00:06:22,520 --> 00:06:25,130
+The answer is a mountain full of water.
+
+146
+00:06:25,320 --> 00:06:28,120
+Here's the idea, and you'll see how simple
+it is.
+
+147
+00:06:28,280 --> 00:06:31,290
+Imagine two lakes, one high and one low.
+
+148
+00:06:31,400 --> 00:06:35,090
+When there's spare power, pumps push water
+up to the top lake.
+
+149
+00:06:35,240 --> 00:06:38,890
+When your evening needs power, the water
+comes down through turbines.
+
+150
+00:06:39,100 --> 00:06:42,070
+It's a battery, like the one under your
+inverter at home.
+
+151
+00:06:42,130 --> 00:06:44,870
+Except it holds water instead of
+chemicals.
+
+152
+00:06:45,180 --> 00:06:50,030
+Near Kurnool, in Andhra Pradesh, at a
+place called Pinnapuram,
+
+153
+00:06:50,050 --> 00:06:52,720
+one of these can deliver 1,680 MW.
+
+154
+00:06:52,870 --> 00:06:55,060
+It started in 2025.
+
+155
+00:06:55,080 --> 00:06:58,310
+Now go north with me, to Tehri, in
+Uttarakhand.
+
+156
+00:06:58,460 --> 00:07:01,330
+Four great machines that can turn both
+ways.
+
+157
+00:07:01,400 --> 00:07:06,090
+The power minister called it India's first
+variable-speed pumped storage plant.
+
+158
+00:07:06,180 --> 00:07:09,190
+Its machines don't have to run at one
+fixed speed.
+
+159
+00:07:09,320 --> 00:07:11,190
+All four units are now running.
+
+160
+00:07:11,360 --> 00:07:12,340
+Can you picture it?
+
+161
+00:07:12,360 --> 00:07:15,590
+When power is spare, the machine pushes
+water uphill.
+
+162
+00:07:15,720 --> 00:07:19,850
+When the sun sets, it slows, stops, and
+turns the other way.
+
+163
+00:07:19,980 --> 00:07:22,450
+So how many of these do you think India
+has?
+
+164
+00:07:22,530 --> 00:07:24,490
+About seven and a half gigawatts.
+
+165
+00:07:24,650 --> 00:07:26,260
+But here's the honest part.
+
+166
+00:07:26,340 --> 00:07:31,250
+Two plants in Gujarat, about one and a
+half gigawatts of that, don't pump at all.
+
+167
+00:07:31,380 --> 00:07:34,790
+Another sixteen gigawatts are being built
+as you watch this.
+
+168
+00:07:34,980 --> 00:07:38,750
+You might say, Kishore, why not just use
+batteries, like America?
+
+169
+00:07:39,120 --> 00:07:39,790
+Fair question.
+
+170
+00:07:40,100 --> 00:07:41,980
+California did exactly that.
+
+171
+00:07:42,000 --> 00:07:44,549
+With more than 10 GW of batteries,
+
+172
+00:07:44,569 --> 00:07:48,650
+its evening swing shrank from about 28 GW
+to about 10.
+
+173
+00:07:48,780 --> 00:07:49,490
+And India?
+
+174
+00:07:49,700 --> 00:07:52,690
+It now has about two point seven gigawatts
+of batteries.
+
+175
+00:07:52,920 --> 00:07:57,710
+This May, all of India's storage put out
+about 24 GWh a day.
+
+176
+00:07:57,930 --> 00:08:03,420
+To flatten just half of one summer
+evening's climb, you'd need about 130.
+
+177
+00:08:03,440 --> 00:08:04,670
+You can see it for yourself.
+
+178
+00:08:04,930 --> 00:08:05,830
+Big plans.
+
+179
+00:08:06,000 --> 00:08:07,350
+A long way to go.
+
+180
+00:08:07,570 --> 00:08:10,470
+And now, a new machine is joining your
+grid.
+
+181
+00:08:10,790 --> 00:08:12,010
+Let me ask you something.
+
+182
+00:08:12,260 --> 00:08:16,060
+What do you think a data centre uses at
+half past seven at night?
+
+183
+00:08:16,280 --> 00:08:17,710
+The same as at noon.
+
+184
+00:08:17,958 --> 00:08:19,310
+Exactly the same.
+
+185
+00:08:19,500 --> 00:08:23,050
+Unlike you, its servers and its cooling
+never sleep.
+
+186
+00:08:23,320 --> 00:08:24,012
+In July,
+
+187
+00:08:24,032 --> 00:08:27,886
+the government told Parliament that AI
+data
+
+188
+00:08:27,906 --> 00:08:31,780
+centres alone could add 26.3 GW by
+2031-32.
+
+189
+00:08:31,820 --> 00:08:35,970
+In March, its estimate for all data
+centres was thirteen and a half.
+
+190
+00:08:36,180 --> 00:08:38,740
+The number nearly doubled in four months.
+
+191
+00:08:38,950 --> 00:08:42,370
+It said that load would be served mainly
+by renewable energy.
+
+192
+00:08:42,580 --> 00:08:43,770
+At noon, sure.
+
+193
+00:08:43,980 --> 00:08:45,830
+But at seven, where's the sun?
+
+194
+00:08:46,260 --> 00:08:46,670
+Gone.
+
+195
+00:08:46,900 --> 00:08:48,493
+So unless someone stores it,
+
+196
+00:08:48,513 --> 00:08:52,660
+that load lands on the same machines that
+carry you through every night.
+
+197
+00:08:52,770 --> 00:08:54,570
+And here's a number for you to remember.
+
+198
+00:08:54,760 --> 00:08:59,710
+The power minister expects India's peak to
+touch 300 GW next year.
+
+199
+00:08:59,840 --> 00:09:04,130
+So tonight, when you get home and switch
+on your fan, picture what's happening.
+
+200
+00:09:04,320 --> 00:09:04,932
+Somewhere,
+
+201
+00:09:04,952 --> 00:09:09,630
+a boiler that was built to stand still is
+climbing back from its noon low.
+
+202
+00:09:09,740 --> 00:09:12,000
+Its steel is growing as it heats.
+
+203
+00:09:12,200 --> 00:09:12,938
+And at Tehri,
+
+204
+00:09:12,958 --> 00:09:17,390
+water that was pushed uphill earlier is
+falling back down through a turbine.
+
+205
+00:09:17,630 --> 00:09:18,330
+For you.
+
+206
+00:09:18,510 --> 00:09:20,250
+Power is easy at noon.
+
+207
+00:09:20,440 --> 00:09:22,650
+A nation is tested at night.
+
+208
+00:09:22,860 --> 00:09:23,970
+Here's your yardstick.
+
+209
+00:09:24,120 --> 00:09:27,350
+India's storage gives about 24 GWh a day.
+
+210
+00:09:27,540 --> 00:09:31,150
+Halving one evening's climb needs about
+130.
+
+211
+00:09:31,170 --> 00:09:33,030
+Watch two things with me next summer.
+
+212
+00:09:33,150 --> 00:09:36,150
+The peak, and whether those trials finally
+run.
+
+213
+00:09:36,300 --> 00:09:40,090
+If you want to understand the machines
+India can't do without, subscribe.
+
+214
+00:09:40,330 --> 00:09:41,810
+There's always another one.
+
+215
+00:09:41,870 --> 00:09:43,050
+And tell me in the comments.
+
+216
+00:09:43,240 --> 00:09:46,510
+When you get home at seven, what's the
+first thing you switch on?
+
+217
+00:09:46,620 --> 00:09:48,770
+This is Be Practical with Kishore.
+
+218
+00:09:48,930 --> 00:09:49,670
+Stay practical.
