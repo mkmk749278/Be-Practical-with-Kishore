@@ -1,6 +1,6 @@
 # Shorts Batch 01: two a day for three days (owner, 4 DEC 2026)
 
-**Owner's decisions (4 DEC, 2:00 PM IST):** two Shorts a day at **8:30 AM and 4:30 PM IST** (changed by the owner, 4 DEC, from 8:00 AM and 7:30 PM: commute hours, when people scroll Shorts); bank **six** before the
+**Owner's decisions (4 DEC, 2:00 PM IST):** two Shorts a day at **8:30 AM and 4:30 PM IST** (changed by the owner, 4 DEC, from 8:00 AM and 7:30 PM: commute hours, when people scroll Shorts; start the same day, the first at 5:30 PM because 4:30 PM had passed); bank **six** before the
 first goes out, then judge at 48 hours; the owner records all six takes in the ElevenLabs app in one sitting.
 **Why two a day:** subscribers. Shorts convert at about 16 per 1,000 views against about 2 for long films (November,
 `short-three-questions/brief.md`). The two slots are 11.5 hours apart, so each Short gets its own 6 to 24 hour seed window.
@@ -34,12 +34,12 @@ Changed, with the reason:
 ## The six and the schedule (IST; contingent on the owner approving the cuts by Sat 5 DEC evening)
 | Slot | When | Short | Style | Silent Related Video |
 |---|---|---|---|---|
-| 1 | Sun 6 DEC 8:30 AM | `s1-carrier-1961` India Had a Carrier Catapult in 1961. Why Not Now? | paradox | carrier `7n1ECxfW-2o` |
-| 2 | Sun 6 DEC 4:30 PM | `s4-mohali-fire` The Night India's Chip Factory Burned | moment | chip `xdbS5nnQeFQ` |
-| 3 | Mon 7 DEC 8:30 AM | `s2-vikrant-boiler` Vikrant Went to War With a Cracked Boiler | moment | carrier `7n1ECxfW-2o` |
-| 4 | Mon 7 DEC 4:30 PM | `s3-chip-28nm` Did India Buy Old Chip Technology? | paradox | chip `xdbS5nnQeFQ` |
-| 5 | Tue 8 DEC 8:30 AM | `s5-canada-walkout` Canada Walked Out. India Finished the Reactor. | paradox | phwr `0BgAi3dGfl0` |
-| 6 | Tue 8 DEC 4:30 PM | `s6-kakrapar-tubes` A Reactor Leaked. India Replaced Every Tube. | moment | phwr `0BgAi3dGfl0` |
+| 1 | Fri 4 DEC 5:30 PM | `s1-carrier-1961` India Had a Carrier Catapult in 1961. Why Not Now? | paradox | carrier `7n1ECxfW-2o` |
+| 2 | Sat 5 DEC 8:30 AM | `s4-mohali-fire` The Night India's Chip Factory Burned | moment | chip `xdbS5nnQeFQ` |
+| 3 | Sat 5 DEC 4:30 PM | `s2-vikrant-boiler` Vikrant Went to War With a Cracked Boiler | moment | carrier `7n1ECxfW-2o` |
+| 4 | Sun 6 DEC 8:30 AM | `s3-chip-28nm` Did India Buy Old Chip Technology? | paradox | chip `xdbS5nnQeFQ` |
+| 5 | Sun 6 DEC 4:30 PM | `s5-canada-walkout` Canada Walked Out. India Finished the Reactor. | paradox | phwr `0BgAi3dGfl0` |
+| 6 | Mon 7 DEC 8:30 AM | `s6-kakrapar-tubes` A Reactor Leaked. India Replaced Every Tube. | moment | phwr `0BgAi3dGfl0` |
 
 Each style runs once in each slot, morning and evening. If the cuts slip, every slot moves together; never two Shorts
 less than 6 hours apart, never a Short within 6 hours of a long film's release (grid-7pm).
@@ -48,9 +48,9 @@ less than 6 hours apart, never a Short within 6 hours of a long film's release (
 then). The API can't set a Shorts Related Video or the cover frame: the owner sets both in Studio after the upload.
 YouTube API quota: an upload costs 1,600 of 10,000 units a day, so six uploads in one day fit, with room for captions.
 
-**48-hour reads:** Tue 8 DEC 8:30 AM (slot 1) through Thu 10 DEC 4:30 PM (slot 6), from the owner's Studio
+**48-hour reads:** Sun 6 DEC 5:30 PM (slot 1) through Wed 9 DEC 8:30 AM (slot 6), from the owner's Studio
 screenshots ("stayed to watch", subscribers gained, views). Batch 02 (jet engine, rare earths and the winning style)
-has to be built by Wed 9 DEC 8:30 AM to keep two a day; if not, a gap of a day costs nothing.
+has to be built by Mon 7 DEC 4:30 PM to keep two a day; if not, a gap of a day costs nothing.
 
 ## Risks
 - **The owner is the bottleneck:** six scripts, six takes, six cuts to approve. One sitting for each.

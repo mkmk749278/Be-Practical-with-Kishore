@@ -12,4 +12,4 @@ shots are `"fit": True` in `build.py`: the whole film frame (Y 520–1128) over 
 2. Add footage credits to each description; `yt_upload.py projects/shorts-batch01/<sid> FILE --publish-at <publish_at>`
    for all six (1,600 quota units each: six fit in one day's 10,000).
 3. Owner, in Studio: Related Video (in `metadata.json`) and the cover frame for each.
-4. Batch 02 (jet engine, rare earths): fresh fact-checks; must be banked by Wed 9 DEC 8:30 AM to keep two a day.
+4. Batch 02 (jet engine, rare earths): fresh fact-checks; must be banked by Mon 7 DEC 4:30 PM to keep two a day.
