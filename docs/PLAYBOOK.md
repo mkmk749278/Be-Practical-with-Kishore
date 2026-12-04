@@ -33,8 +33,8 @@ engineering behind India's biggest efforts.
   clipped piece of it ("No Shorts", 05 NOV, ended 1 DEC).
   **The best shot opens every Short** (owner, 4 DEC): the first frame is what the Shorts feed shows while it decides,
   so shot 1 is the clip most recognisable in one second (bright, one subject, a person or a striking machine), full
-  bleed, at full strength from frame 0 (no fade-in), and still true to sentence 1. **Two a day** (owner, 4 DEC): 8:00 AM
-  and 7:30 PM IST, six banked first, judged at 48 h (`projects/shorts-batch01/plan.md`). A film frame with burned-in
+  bleed, at full strength from frame 0 (no fade-in), and still true to sentence 1. **Two a day** (owner, 4 DEC): 8:30 AM
+  and 4:30 PM IST (the commute, when people scroll Shorts), six banked first, judged at 48 h (`projects/shorts-batch01/plan.md`). A film frame with burned-in
   16:9 type is never cropped through its words: it goes in whole over a blurred fill (`"fit"` in `build.py`).
 - **Not active:** Telugu films, Phone Consensus, 180-second explainers, money and rights explainers (rules and tools in
   `docs/archive/`; only if the owner brings them back).
