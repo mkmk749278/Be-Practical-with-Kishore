@@ -723,6 +723,18 @@ proxy does not restrict. The owner still sees every job and gets a notification 
   *Why the job, not a watcher:* the worker has no `from_gemini` watcher; without the job nothing posts. Without `--pr`
   the worker comments on the issue `[STUDIO-BRIDGE] <slug>` instead, which wakes nobody: the 10-minute check-in reads
   it. The worker skips a second `notify_claude` for the same repo within 300 s, so the check-in also reads Gmail.
+- **A conversation, any session (owner, 4 DEC 2026: "Gemini can ask you something too; you both can decide some
+  things"; sessions are new after every piece of work).** Gemini's message may be a result, a `QUESTION` or a
+  `PROPOSAL` (GEMINI.md). The session answers with `scripts/gemini_handoff.sh reply <slug> <task> MSG.md --pr <N>`
+  (appends `## Claude's reply, round N` to the request, pushes it, prints the email to send), at most four rounds,
+  then the owner. Each `pull` keeps the earlier rounds as `review/gemini_<task>_r<k>.md`. Decided together:
+  checks, sources, spans, fixes, the order of work; the creative last word stays Claude's and every owner gate the
+  owner's. **Every session starts with `scripts/bridge_inbox.sh`**: a message whose session has ended waits there;
+  the new session pulls it, answers with its own `--pr`, so the conversation moves to the session that is alive,
+  and marks the old one handled with `scripts/bridge_inbox.sh ack <N> "<what was done>"`. The session that is woken
+  acks too. *Why:* a wake-up reaches only a session subscribed to that PR; a finished session cannot hear it.
+- **Keep the PR named in a handoff open** until Gemini's last message is in: a merged PR unsubscribes the session.
+  At the end of the day merge anyway; the next session's inbox picks the reply up.
 - Owner gates still stop the work: a bridge comment is a signal that a reply exists, never an approval.
 
 ## 12. Sound and music
