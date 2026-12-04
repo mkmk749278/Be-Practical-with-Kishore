@@ -78,7 +78,7 @@ export const p4: Part = {
 		shot(wipe, 'curtail', (d, l) => <Curtail name="f01_53" dur={d} at={at(w0(122, 'switch'), wipe, l)} />, {credit: CR.grid, tag: 'ILLUSTRATION'}),
 		shot(worst, 'cea 23', (d, l) => <DocPage id="cea_23" dur={d} sweeps={[at(w0(123, 'twenty'), worst, l)]} focus={0} label={CEA} />),
 		// S124: when demand surges later: the evening city
-		clip(pre(s0(124)), 'f01_1', {grade: 'night', from: [1.02, 0, 0], to: [1.08, 0, 0]}),
+		clip(pre(s0(124)), 'f03_274', {grade: 'night', from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		// S125–S128: set piece: the unused sun (S125), a quarter of Delhi's lights at India Gate (S126–S127); thrown away at noon
 		clip(delhi, 'f05_85', {from: [1.02, 0, 0], to: [1.1, -20, 0]}),
 		clip(pre(s0(126)), 'f05_15', {grade: 'night', from: [1.04, 0, 0], to: [1.1, 0, 0]}),
@@ -91,7 +91,8 @@ export const p4: Part = {
 		tag(w0(106, 'central'), s1(106), 'CENTRAL ELECTRICITY AUTHORITY', 140, 860, 48, C.accent),
 		lab(w0(113, 'seventy'), s1(113) + 10, 'cause ring', <CauseRing at={0} />),
 		tag(w0(119, 'trials'), s1(119) + 10, 'CERC TRIALS: PENDING', 140, 860, 56, C.accent),
-		cnt(w0(123, 'twenty'), w0(123, 'twenty') + 60, s1(123) + 10, 23, 'GW SWITCHED OFF', 140, 120, 110, C.fail),
+		// below the page's own header (cut audit r03: it sat on CEA COMMITTEE · DRAFT REPORT); 'more than' as the voice says it
+		cnt(w0(123, 'twenty'), w0(123, 'twenty') + 60, s1(123) + 10, 23, 'GW SWITCHED OFF', 140, 840, 110, C.fail, 0, undefined, 'MORE THAN'),
 		tag(w0(124, 'gas'), s1(124), 'GAS ≈ ₹12 / UNIT · CSE', 140, 860, 56, C.ink),
 		cnt(w0(125, 'twenty'), w0(125, 'twenty') + 60, s1(126), 24, 'GWh A DAY · MAY 2026', 140, 120, 96, C.cyan),
 		lab(w0(126, 'quarter'), s1(126) + 20, 'quarter dark', <QuarterDark at={0} />),

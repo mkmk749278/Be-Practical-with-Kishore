@@ -25,6 +25,7 @@ export const shot = (at: number, name: string, el: (dur: number, lead: number) =
 	name,
 	hard: opts.hard,
 	el,
+	fixedKey: `${opts.tag ?? ''}|${opts.credit ?? ''}`,
 	// drawn by Film outside the reframing, so they never drift off the frame
 	fixed: (
 		<AbsoluteFill style={{pointerEvents: 'none'}}>
@@ -95,8 +96,8 @@ export const lowY = (y: number, sub?: string): number => (y < 740 ? y : (y >= 85
 export const tag = (from: number, to: number, text: string, x = 140, y = 760, size = 56, color: string = C.ink, mono = false, sub?: string): Overlay =>
 	lab(from, to, 'tag ' + text, <Label at={0} text={text} x={x} y={lowY(y, sub)} size={y >= 740 ? Math.min(84, Math.round(size * 1.25)) : size} color={color} mono={mono} sub={sub} />);
 
-export const cnt = (from: number, land: number, to: number, value: number, unit: string, x = 140, y = 200, size = 110, color: string = C.accent, startValue = 0, show?: number): Overlay =>
-	lab(show ?? from, to, 'count ' + unit, <Count show={0} a={from - (show ?? from)} b={Math.max(12, land - from) + from - (show ?? from)} from={startValue} to={value} x={x} y={y} size={size} unit={unit} color={color} />);
+export const cnt = (from: number, land: number, to: number, value: number, unit: string, x = 140, y = 200, size = 110, color: string = C.accent, startValue = 0, show?: number, prefix = ''): Overlay =>
+	lab(show ?? from, to, 'count ' + unit, <Count prefix={prefix} decimals={value % 1 ? 1 : 0} show={0} a={from - (show ?? from)} b={Math.max(12, land - from) + from - (show ?? from)} from={startValue} to={value} x={x} y={y} size={size} unit={unit} color={color} />);
 
 export const stamp = (from: number, to: number, text: string, color: string, x?: number, y?: number): Overlay =>
 	lab(from, to, 'stamp ' + text, <Stamp at={0} text={text} color={color} x={x} y={y !== undefined && y > 700 ? 640 : y} />);

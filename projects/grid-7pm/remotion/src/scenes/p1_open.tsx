@@ -60,7 +60,7 @@ export const p1: Part = {
 		clip(pre(s0(15)), 'f03_28', {grade: 'night', from: [1.02, 0, 0], to: [1.08, -20, 0]}),
 		// S16: sunset over a solar park → the town's lights at midnight
 		clip(pre(s0(16)), 'f05_149', {from: [1.04, 0, 0], to: [1.1, 20, 0]}),
-		clip(pre(w0(16, 'midnight')), 'f01_1', {grade: 'night'}),
+		clip(pre(w0(16, 'midnight')), 'f03_20', {grade: 'night', from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		// S17–S18: the machine that was built to stand still; on "bend" the picture gives very slightly (the promise)
 		shot(pre(s0(17)), 'kanti blue hour', (d, l) => (
 			<Bend at={at(w0(18, 'bend'), pre(s0(17)), l)}>

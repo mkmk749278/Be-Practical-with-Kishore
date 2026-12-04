@@ -176,8 +176,9 @@ export const Credit: React.FC<{text: string}> = ({text}) => (
 );
 
 /** A number that counts on screen and lands on frame `b` (§9.9). */
-export const Count: React.FC<{a: number; b: number; from: number; to: number; x: number; y: number; size?: number; unit?: string; color?: string; decimals?: number; align?: 'left' | 'center'; show?: number}> = ({
+export const Count: React.FC<{a: number; b: number; from: number; to: number; x: number; y: number; size?: number; unit?: string; color?: string; decimals?: number; align?: 'left' | 'center'; show?: number; prefix?: string}> = ({
 	show,
+	prefix = '',
 	a,
 	b,
 	from,
@@ -218,6 +219,7 @@ export const Count: React.FC<{a: number; b: number; from: number; to: number; x:
 				lineHeight: 1.15,
 			}}
 		>
+			{prefix ? <span style={{fontSize: size * 0.5, marginRight: size * 0.12}}>{prefix}</span> : null}
 			{v.toLocaleString('en-IN', {minimumFractionDigits: decimals, maximumFractionDigits: decimals})}
 			<span style={{fontSize: size * 0.5, marginLeft: size * 0.12}}>{unit}</span>
 		</div>

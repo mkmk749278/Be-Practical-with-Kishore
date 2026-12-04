@@ -65,7 +65,7 @@ export const p5: Part = {
 		draw(inv, 'inverter', (d, l) => <InverterMountain box={at(w0(137, 'inverter'), inv, l) - 20} water={at(w0(138, 'water'), inv, l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.04, 0, 0], 'sheet'),
 		// S139–S140: Pinnapuram, near Kurnool: the pin, then the real place from space
 		shot(pin, 'kurnool pin', (d, l) => (
-			<MapScene keys={[{...camFit([LL.kurnool, LL.delhi], 300, 0)}, {...camFit([LL.kurnool], 300, 80), zoom: 1.8}]} pins={[{ll: LL.kurnool, at: at(w0(139, 'kurnool'), pin, l), label: 'KURNOOL', sub: 'ANDHRA PRADESH'}]} />
+			<MapScene keys={[{...camFit([LL.north, LL.south], 120, 0)}, {...camFit([LL.kurnool], 300, 80), zoom: 1.8}]} pins={[{ll: LL.kurnool, at: at(w0(139, 'kurnool'), pin, l), label: 'KURNOOL', sub: 'ANDHRA PRADESH'}]} />
 		)),
 		shot(pre(w0(139, 'pinnapuram')), 'pinnapuram s2', (d) => (
 			<Cam dur={d} from={[1.0, 0, 0]} to={[1.45, 60, 40]} ease={(t) => t}>
@@ -117,13 +117,13 @@ export const p5: Part = {
 		// S182–S185: the boiler climbing back (H1), the steel growing, Tehri's water falling (H2), for you
 		shot(pre(s0(182)), 'H1 climb', (d) => <Hero name="H1_header" dur={d} startAt={3.0} />, {tag: 'ILLUSTRATION'}),
 		shot(pre(w0(184, 'tehri')), 'H2 falling', (d) => <Hero name="H2_runner" dur={d} startAt={7.2} />, {tag: 'ILLUSTRATION · SIMPLIFIED'}),
-		clip(pre(w0(185, 'for')), 'f01_1', {grade: 'night'}),
+		clip(pre(w0(185, 'for')), 'f03_20', {grade: 'night', from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		// S186–S187: the saying over the plant at blue hour
 		clip(pre(s0(186)), 'f03_31', {grade: 'none', startAt: 1.0, from: [1.04, 0, 0], to: [1.08, 0, 0], rate: 0.5}),
 		// S188–S192: the yardstick
 		draw(yard, 'yardstick', (d, l) => <GlassBucket glass={at(w0(188, 'yardstick'), yard, l)} bucket={at(w0(190, 'hundred'), yard, l)} />, 'ILLUSTRATION · EAC-PM FIGURES', [1.0, 0, 0], [1.04, 0, 0]),
 		// S193–S196: the town at night; the pill on "subscribe"; the question
-		clip(pre(s0(193)), 'f01_1', {grade: 'night', from: [1.0, 0, 0], to: [1.06, 0, 0], rate: 0.5}),
+		clip(pre(s0(193)), 'f03_274', {grade: 'night', from: [1.0, 0, 0], to: [1.06, 0, 0], rate: 0.5}),
 		clip(pre(s0(195)), 'f03_66', {grade: 'night', from: [1.0, 0, 0], to: [1.05, 0, 0], rate: 0.5}),
 		// S197–S198: the plant at blue hour, the sign-off
 		clip(pre(s0(197)), 'f03_31', {grade: 'none', from: [1.0, 0, 0], to: [1.03, 0, 0], rate: 0.5}),

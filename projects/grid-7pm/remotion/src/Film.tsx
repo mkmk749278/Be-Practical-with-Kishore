@@ -14,6 +14,7 @@ export type Shot = {
 	hard?: boolean;
 	el: (dur: number, lead: number) => React.ReactNode; // dur includes the lead-in
 	fixed?: React.ReactNode; // honesty tag and credit, drawn outside the reframing
+	fixedKey?: string; // their text: two shots in a row with different text never show both (cut audit r03, 4 DEC)
 };
 export type Overlay = {from: number; to: number; name: string; el: React.ReactNode};
 export type Part = {shots: Shot[]; overlays: Overlay[]};
@@ -39,6 +40,16 @@ const FadeIn: React.FC<{lead: number; children: React.ReactNode}> = ({lead, chil
 	return <AbsoluteFill style={{opacity: lead > 0 ? tw(f, 0, lead, 0, 1, ez.sweep) : 1}}>{children}</AbsoluteFill>;
 };
 
+/** the tag and credit: never cross-dissolved, so two credits never stack ("VIDEOVIDEO: NTPC", cut audit r03).
+ *  The outgoing one leaves over the first 6 frames of the next shot's lead, the incoming one arrives once that lead
+ *  is done; the same text carries straight across. */
+const FixedFade: React.FC<{lead: number; dur: number; nextLead: number; prevSame: boolean; nextSame: boolean; children: React.ReactNode}> = ({lead, dur, nextLead, prevSame, nextSame, children}) => {
+	const f = useCurrentFrame();
+	const inn = prevSame ? (f >= lead ? 1 : 0) : tw(f, lead, lead + 8, 0, 1, ez.arrive);
+	const out = nextSame || nextLead === 0 ? 1 : tw(f, dur - nextLead, dur - nextLead + 6, 1, 0, ez.leave);
+	return <AbsoluteFill style={{opacity: inn * out}}>{children}</AbsoluteFill>;
+};
+
 const OverlayFade: React.FC<{dur: number; children: React.ReactNode}> = ({dur, children}) => {
 	const f = useCurrentFrame();
 	return <AbsoluteFill style={{opacity: tw(f, dur - 10, dur, 1, 0, ez.leave)}}>{children}</AbsoluteFill>;
@@ -60,10 +71,16 @@ export const Film: React.FC<{parts: Part[]; from?: number; to?: number; audio?: 
 				const dur = end - start;
 				return (
 					<Sequence key={s.name + i} from={start - from} durationInFrames={dur} name={s.name}>
-						<FadeIn lead={lead}>
-							{s.el(dur, lead)}
+						<FadeIn lead={lead}>{s.el(dur, lead)}</FadeIn>
+						<FixedFade
+							lead={lead}
+							dur={dur}
+							nextLead={i + 1 < shots.length && !shots[i + 1].hard ? LEAD : 0}
+							prevSame={i > 0 && shots[i - 1].fixedKey === s.fixedKey}
+							nextSame={i + 1 < shots.length && shots[i + 1].fixedKey === s.fixedKey}
+						>
 							{s.fixed}
-						</FadeIn>
+						</FixedFade>
 					</Sequence>
 				);
 			})}

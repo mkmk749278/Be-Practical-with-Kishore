@@ -13,3 +13,5 @@ f05_15   # India Gate, light trails
 f05_3    # valley aerial (Tehri)
 f05_149  # sunset over a solar park, aerial
 f05_85   # sun low over solar rows
+f03_274
+f03_20

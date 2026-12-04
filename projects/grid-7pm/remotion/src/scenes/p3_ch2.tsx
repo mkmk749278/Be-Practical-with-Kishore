@@ -63,7 +63,7 @@ export const p3: Part = {
 		// S57: solar arrives → S57–S62 the new job on the drawing sheet (one shot: the line draws flat, dips, climbs, floors)
 		clip(pre(s0(57)), 'f02_40', {from: [1.02, 0, 0], to: [1.06, 0, 0]}),
 		draw(sheetStart, 'load line', (d, l) => (
-			<LoadLine drawAt={6} bendAt={at(w0(58, 'drop'), sheetStart, l) - 10} climbAt={at(w0(59, 'climb'), sheetStart, l)} rules={at(w0(61, 'forty'), sheetStart, l)} most={at(w0(62, 'fifty'), sheetStart, l)} />
+			<LoadLine drawAt={6} bendAt={at(w0(58, 'drop'), sheetStart, l) - 10} climbAt={at(w0(59, 'climb'), sheetStart, l)} rules={at(w0(61, 'forty'), sheetStart, l)} most={at(w0(62, 'most'), sheetStart, l)} />
 		), 'ILLUSTRATION', [1.0, 0, 0], [1.07, -40, 0], 'sheet'),
 		// S63–S65: why should you care: the steel breathes
 		shot(pre(s0(63)), 'H1 breathe', (d, l) => <Breathe dur={d} grow={at(w0(64, 'grows'), pre(s0(63)), l)} shrink={at(w0(64, 'shrinks'), pre(s0(63)), l)} both={at(w0(65, 'both'), pre(s0(63)), l)} />, {tag: 'ILLUSTRATION'}),
@@ -90,7 +90,7 @@ export const p3: Part = {
 		// S79: starting a boiler is the hardest thing → S80 Ramagundam → S81 the weld, sixteen cycles → S82 the minutes
 		shot(pre(s0(79)), 'H1 push', (d) => <Hero name="H1_header" dur={d} startAt={0.6} from={[1.05, 0, 0]} to={[1.25, -120, 40]} />, {tag: 'ILLUSTRATION'}),
 		shot(ram, 'ramagundam', (d, l) => (
-			<MapScene keys={[{...camFit([LL.ramagundam, LL.delhi], 300, 0)}, {...camFit([LL.ramagundam], 300, 70), zoom: 1.6}]} pins={[{ll: LL.ramagundam, at: at(w0(80, 'ramagundam'), ram, l), label: 'NTPC RAMAGUNDAM', sub: 'TELANGANA · 2017 STUDY'}]} />
+			<MapScene keys={[{...camFit([LL.north, LL.south], 120, 0)}, {...camFit([LL.ramagundam], 300, 70), zoom: 1.6}]} pins={[{ll: LL.ramagundam, at: at(w0(80, 'ramagundam'), ram, l), label: 'NTPC RAMAGUNDAM', sub: 'TELANGANA · 2017 STUDY'}]} />
 		)),
 		shot(pre(s0(81)), 'H1 weld', (d, l) => (
 			<AbsoluteFill>
