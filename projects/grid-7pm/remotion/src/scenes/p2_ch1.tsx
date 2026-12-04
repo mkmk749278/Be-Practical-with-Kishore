@@ -99,7 +99,7 @@ export const p2: Part = {
 		clip(pre(w0(43, 'hydro')), 'f01_54', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		clip(pre(w0(44, 'dams')), 'f01_55', {from: [1.04, 0, 0], to: [1.1, -20, 0]}),
 		// S45–S48: at night, thermal, mostly coal; that's our machine
-		clip(pre(s0(45)), 'f02_68', {grade: 'night', from: [1.12, 0, -60], to: [1.18, 0, -70]}),
+		clip(pre(s0(45)), 'f02_68', {grade: 'night', from: [1.02, 0, 0], to: [1.08, 0, -10]}),
 		clip(pre(w0(47, 'coal')), 'f02_23', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		clip(pre(w0(48, 'machine')), 'f03_31', {grade: 'none', from: [1.06, 0, 0], to: [1.14, -40, 0]}),
 	],

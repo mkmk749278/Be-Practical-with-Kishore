@@ -34,7 +34,7 @@ export const p4: Part = {
 		shot(w1, 'cea 692', (d, l) => (
 			<DocPage id="cea_692" dur={d} sweeps={[at(w0(102, 'fatigue'), w1, l), at(w0(101, 'six'), w1, l), at(w0(104, 'excused'), w1, l)]} focus={1} label={CEA} />
 		)),
-		clip(pre(w0(103, 'coal')), 'f02_23', {startAt: 0.4, from: [1.04, 0, 0], to: [1.1, 0, 0]}),
+		clip(pre(w0(103, 'coal')), 'f02_23', {from: [1.04, 0, 0], to: [1.1, 0, 0]}),
 		shot(pre(s0(104)), 'cea exempt', (d, l) => <DocPage id="cea_692" dur={d} sweeps={[-1, -1, at(w0(104, 'excused'), pre(s0(104)), l)]} focus={2} label={CEA} />),
 		// S105–S107: so what would you do? The government's technical body checks
 		clip(pre(s0(105)), 'f03_67', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),

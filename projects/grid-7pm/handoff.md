@@ -1,6 +1,6 @@
 # Handoff · grid-7pm (started 1 DEC 2026)
 
-**Where it stands (4 DEC):** Step 8, word-by-word build. Audio final; word timing, footage index and word map done. `brief.md` written; angle picked; `research/landscape.md` draft 1 and a
+**Where it stands (4 DEC, afternoon):** Step 8, word-by-word build: all scenes built, still review under way, hero renders on Modal (see the last section). Audio final; word timing, footage index and word map done. `brief.md` written; angle picked; `research/landscape.md` draft 1 and a
 draft `claims.csv` (6 confirmed from CSE and Parliament, 12 leads). The Gemini `research` handoff
 was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7pm/handoff/to_gemini.md`).
 
@@ -95,3 +95,21 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   Jhajjar photos (a `fetch_media` bridge job for the clips); (2) H1–H3 Blender scenes, four 640 px stills each, then
   the Modal 10-frame bench and its cost (asked before anything past the free credit); (3) scene handoffs
   (`scenes/<id>.md`) and the Remotion project; (4) stills at every cue.
+
+## 4 DEC afternoon: gaps filled, heroes on Modal, all scenes built
+- **Gaps:** Jhajjar (Commons, CC BY 2.0), Pinnapuram (Sentinel-2, 27 APR 2026), data-hall racks (Pixabay, ILLUSTRATIVE
+  FOOTAGE); Farakka is a map pin; the fan is a Three.js build; H3 is a Remotion composite of 03#31 and 01#53.
+- **CEA committee report is a DRAFT** (watermark): every CEA row in `claims.csv` notes it and the screen label says
+  "CEA COMMITTEE · DRAFT REPORT".
+- **Heroes on Modal L4** (bench, about US$0.80 an hour): header 13.8 s a frame (600 frames ≈ $1.84), weld 16.3 s
+  (480 ≈ $1.74), runner at 2560×1440, 96 samples, 8 bounces 12.0 s (720 ≈ $1.92). Total ≈ $5.5, inside the free
+  credit. **Modal Starter allows 10 GPUs at once** (PLAYBOOK §14.1): 8 + 8 shards queue; the runner goes after.
+  The `H1_*`/`H2_runner` clips in `assets/media/clips` are 10-frame bench stand-ins until the full renders land in
+  Drive `renders/clips/`.
+- **Remotion project** `remotion/` (pinned 4.0.534): five parts, all 198 sentences placed, `tsc` clean, every cue
+  resolves (`tools/scene_cues.mjs`). New tools: `tools/clip_durations.py`, `tools/scene_cues.mjs`, `tools/doc_pages.py`.
+- **Footage honesty catch (still review):** 03#28 is stock of Bangkok and 03#21 a foreign market, both inside
+  NTPC's film; replaced by 03#66 (an Indian town at Diwali). THDC crop tightened to 1500:844:210:152 (its
+  "CORPORATE FILM" tag and logo showed); NTPC's burned-in captions trimmed (02#23) or cropped (02#68).
+- **Next:** stills of every part at every ~2 s and fixes → the runner render → pull the three hero clips → render
+  parts (GitHub runners, ≤ 15) → music and sound (§12) → our review → 720p cut → Gemini `cut-audit`.

@@ -900,6 +900,9 @@ Lyria music are not audits and stay).
 - Background jobs die at about 30 minutes: `setsid nohup … < /dev/null & disown`, watched with Monitor.
 - Never `pkill -f` a pattern that appears in the same command line (it kills its own shell); kill by PID. Never name a
   shell function after a command it calls (it once forked 1,500 shells).
+- The same trap waits in a wait loop: `until ! ps aux | grep -q '[p]rep_clips'` never ends when the waiting shell's
+  own command line holds that word (it waited 40 minutes on 4 DEC). Wait on a PID (`while kill -0 $PID`) or a done line
+  the job writes to its log.
 - One heavy job per session (about 14 GB); an ffmpeg death with an empty error is usually OOM.
 
 ---
