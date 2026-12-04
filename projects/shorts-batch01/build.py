@@ -19,7 +19,11 @@ A = HERE / "assets"
 PUB = HERE / "remotion" / "public" / "media"
 GAP_MAX, GAP_KEEP, TAIL = 0.9, 0.45, 0.3
 ZC, YC = 0.86, 0.565   # default crop: drops the top 13 % of a film frame, where its burned-in tags and credits sit
-SRC = {"car": A / "src" / "carrier-catapult_master_4k.mp4"}
+SRC = {"car": A / "src" / "carrier-catapult_master_4k.mp4",   # 3840×2160, Drive renders/
+       "chip": A / "src" / "01_xdbS5nnQeFQ.mp4",               # 1920×1080, the released film (studio fetch, 4 DEC)
+       "phwr": A / "src" / "02_0BgAi3dGfl0.mp4"}               # 1920×1080, the released film
+SRC_ZC = {"chip": 0.94, "phwr": 0.94}   # 1080p sources: crop less, so the upscale stays under 2×
+FIT_Y = 520   # top of a "fit" shot's full frame (1080×608) in the 1080×1920 Short
 
 ILL = "ILLUSTRATION"
 NAVY = "VIDEO: INDIAN NAVY"
@@ -71,6 +75,112 @@ SHORTS = {
         ],
     },
 }
+
+TATA = "VIDEO: TATA ELECTRONICS"
+STOCK = "ILLUSTRATIVE FOOTAGE · PEXELS"
+NPCIL = "VIDEO: NPCIL"
+FD = "ARCHIVE FILM · FILMS DIVISION"
+
+SHORTS.update({
+    "s3-chip-28nm": {
+        "music": ("pr01_investigation", 0.0),
+        "key": ["dholera", "gujarat", "ninety-one", "thousand", "crore", "twenty-eight", "nanometres", "three", "old",
+                "technology", "two", "hair", "defence", "cars", "hospitals", "ninety", "half", "dholeras", "subscribe"],
+        "cap": {"ninety-one": "91", "twenty-eight": "28", "nanometres": "NM"},
+        "shots": [
+            (0.00, 2.60, "chip", 150.5, 0.50, {"fit": True, "credit": TATA, "label": "DHOLERA, GUJARAT"}),
+            (2.60, 4.00, "chip", 100.0, 0.36, {}),
+            (4.00, 5.95, "chip", 152.0, 0.46, {"fit": True}),
+            (5.95, 7.45, "chip", 0.3, 0.45, {"label": ILL}),
+            (7.45, 9.05, "chip", 466.0, 0.62, {"fit": True}),
+            (9.05, 11.55, "chip", 7.4, 0.62, {"credit": STOCK}),
+            (11.55, 14.10, "chip", 156.0, 0.50, {"fit": True, "credit": TATA}),
+            (14.10, 15.92, "chip", 176.0, 0.60, {"fit": True, "credit": TATA}),
+            (15.92, 18.20, "chip", 24.0, 0.60, {"label": ILL}),
+            (18.20, 20.52, "chip", 27.5, 0.60, {"fit": True}),
+            (20.52, 22.40, "chip", 472.0, 0.42, {"label": ILL}),
+            (22.40, 23.80, "chip", 468.0, 0.50, {"fit": True, "credit": STOCK}),
+            (23.80, 25.10, "chip", 470.0, 0.50, {"fit": True, "credit": STOCK}),
+            (25.10, 26.70, "chip", 457.5, 0.42, {"fit": True, "label": "SOURCE: US COMMERCE DEPT (BIS)"}),
+            (26.70, 29.00, "chip", 374.0, 0.76, {"fit": True, "label": "ESTIMATE: IBS · OUR CALCULATION"}),
+            (29.00, 31.52, "chip", 380.0, 0.80, {"fit": True, "label": "OUR CALCULATION"}),
+            (31.52, 34.00, "chip", 20.0, 0.50, {"fit": True, "credit": TATA}),
+            (34.00, 36.44, "chip", 56.0, 0.50, {"fit": True, "credit": TATA}),
+        ],
+    },
+    "s4-mohali-fire": {
+        "music": ("pr10_human", 0.0),
+        "key": ["seventh", "february", "nineteen", "eighty-nine", "forty", "mohali", "red", "fire", "one", "step", "best",
+                "taiwan's", "t-s-m-c", "fifteen", "december", "ninety-seven", "chandrayaan", "aditya", "subscribe"],
+        "cap": {"t-s-m-c": "TSMC"},
+        "shots": [
+            (0.00, 2.10, "chip", 122.0, 0.50, {"fit": True, "label": ILL}),
+            (2.10, 4.60, "chip", 124.0, 0.60, {"fit": True, "label": ILL}),
+            (4.60, 7.20, "chip", 126.0, 0.50, {"label": ILL + " · SCL MOHALI, 7 FEB 1989"}),
+            (7.20, 9.95, "chip", 128.4, 0.55, {"fit": True, "label": ILL}),
+            (9.95, 11.62, "chip", 110.5, 0.62, {"fit": True}),
+            (11.62, 13.04, "chip", 106.0, 0.38, {"fit": True}),
+            (13.04, 16.00, "chip", 114.0, 0.56, {"fit": True}),
+            (16.00, 19.40, "chip", 117.0, 0.86, {"fit": True}),
+            (19.40, 21.40, "chip", 129.6, 0.50, {"fit": True, "label": ILL}),
+            (21.40, 23.20, "chip", 135.4, 0.45, {"fit": True}),
+            (23.20, 25.80, "chip", 142.0, 0.50, {"fit": True, "credit": "VIDEO: NDTV"}),
+            (25.80, 27.70, "chip", 478.4, 0.50, {"fit": True, "credit": "VIDEO: NDTV"}),
+            (27.70, 29.40, "chip", 488.0, 0.50, {"fit": True, "credit": "VIDEO: ISRO VIA HINDUSTAN TIMES"}),
+            (29.40, 31.70, "chip", 490.0, 0.50, {"fit": True, "credit": "IMAGE: NASA / GSFC / ARIZONA STATE UNIV.", "label": "CHANDRAYAAN-3 ON THE MOON"}),
+            (31.70, 34.10, "chip", 494.0, 0.36, {"fit": True, "credit": "IMAGE: ESA · CC BY-SA 3.0 IGO"}),
+            (34.10, 36.50, "chip", 484.0, 0.50, {"fit": True, "credit": "PHOTO: ISRO"}),
+            (36.50, 39.04, "chip", 500.0, 0.50, {"fit": True, "credit": "VIDEO: MICRON INDIA"}),
+        ],
+    },
+    "s5-canada-walkout": {
+        "music": ("pr06_capability", 0.0),
+        "key": ["nineteen", "seventy-four", "nuclear", "canada", "rajasthan", "indian", "engineers", "eighty-one", "hard",
+                "three", "hundred", "six", "tubes", "fast", "every", "remote", "tools", "one", "country", "heart",
+                "transplant", "subscribe"],
+        "shots": [
+            (0.00, 1.72, "phwr", 112.0, 0.34, {"fit": True}),
+            (1.72, 4.10, "phwr", 114.5, 0.37, {"fit": True, "credit": FD, "label": "POKHRAN · MAY 1974"}),
+            (4.10, 5.40, "phwr", 20.0, 0.62, {"fit": True, "label": ILL}),
+            (5.40, 6.85, "phwr", 40.0, 0.58, {"fit": True, "credit": NPCIL}),
+            (6.85, 8.62, "phwr", 138.0, 0.56, {"fit": True}),
+            (8.62, 11.75, "phwr", 132.0, 0.50, {"fit": True, "credit": FD}),
+            (11.75, 13.35, "phwr", 8.0, 0.62, {"fit": True, "label": ILL}),
+            (13.35, 16.00, "phwr", 22.0, 0.46, {"label": ILL}),
+            (16.00, 18.70, "phwr", 180.0, 0.34, {"fit": True}),
+            (18.70, 21.00, "phwr", 28.0, 0.55, {"credit": NPCIL}),
+            (21.00, 23.40, "phwr", 304.0, 0.50, {"fit": True, "credit": FD}),
+            (23.40, 24.60, "phwr", 368.0, 0.22, {"fit": True}),
+            (24.60, 25.80, "phwr", 369.2, 0.72, {"fit": True}),
+            (25.80, 28.12, "phwr", 454.0, 0.47, {"fit": True}),
+            (28.12, 29.32, "phwr", 460.0, 0.47, {"fit": True}),
+            (29.32, 31.80, "phwr", 384.0, 0.55, {"fit": True, "credit": NPCIL}),
+            (31.80, 34.52, "phwr", 506.0, 0.50, {"fit": True, "credit": NPCIL}),
+        ],
+    },
+    "s6-kakrapar-tubes": {
+        "music": ("pr05_counter", 20.0),
+        "key": ["march", "twenty", "sixteen", "fifty-two", "kakrapar", "leak", "stops", "radiation", "cause", "gas",
+                "metal", "engineer", "patch", "three", "hundred", "six", "second", "early", "subscribe"],
+        "shots": [
+            (0.00, 1.80, "phwr", 406.0, 0.35, {"fit": True}),
+            (1.80, 4.55, "phwr", 398.5, 0.42, {"fit": True, "credit": NPCIL, "label": "KAKRAPAR, GUJARAT"}),
+            (4.55, 7.45, "phwr", 190.0, 0.56, {"fit": True, "label": ILL}),
+            (7.45, 9.35, "phwr", 414.0, 0.50, {"fit": True, "label": ILL}),
+            (9.35, 11.40, "phwr", 418.0, 0.50, {"fit": True, "credit": NPCIL, "label": "SOURCE: AERB · IAEA"}),
+            (11.40, 13.45, "phwr", 422.0, 0.50, {"fit": True, "credit": NPCIL}),
+            (13.45, 14.65, "phwr", 434.0, 0.40, {"fit": True, "label": ILL}),
+            (14.65, 16.60, "phwr", 434.8, 0.40, {"fit": True, "label": ILL}),
+            (16.60, 18.55, "phwr", 437.6, 0.62, {"fit": True, "label": ILL}),
+            (18.55, 22.25, "phwr", 462.0, 0.50, {"fit": True, "credit": FD}),
+            (22.25, 25.00, "phwr", 446.0, 0.55, {"fit": True, "credit": NPCIL}),
+            (25.00, 27.35, "phwr", 452.0, 0.62, {"fit": True, "label": ILL}),
+            (27.35, 30.25, "phwr", 402.0, 0.60, {"fit": True, "credit": NPCIL}),
+            (30.25, 32.70, "phwr", 490.0, 0.50, {"credit": NPCIL}),
+            (32.70, 35.20, "phwr", 500.0, 0.45, {"credit": NPCIL}),
+        ],
+    },
+})
 
 
 def run(cmd):
@@ -139,22 +249,33 @@ def build(sid):
         if dur <= 0:
             continue
         extra = dict(extra)
-        zc, yc = extra.pop("zc", ZC), extra.pop("yc", YC)   # crop height (share of the source) and its centre
+        zc, yc = extra.pop("zc", SRC_ZC.get(src, ZC)), extra.pop("yc", YC)   # crop height (share of the source) and its centre
         sw, sh = probe(SRC[src])
         ch = round(sh * zc / 2) * 2
         cw = round(ch * 9 / 16 / 2) * 2
         x = min(max(round(xc * sw - cw / 2), 0), sw - cw)
         y = min(max(round(yc * sh - ch / 2), 0), sh - ch)
         name = f"{sid}_{i:02d}.mp4"
+        fit = extra.pop("fit", False)
+        if fit:
+            # the whole film frame, its own typography intact, over a blurred and darkened fill of the same shot;
+            # it sits above the caption zone (Y 520–1128), so no burned-in words are ever sliced or covered
+            vf = (f"split[a][b];[a]crop={cw}:{ch}:{x}:{y},scale=540:960,boxblur=24:2,scale=1080:1920,eq=brightness=-0.06:saturation=0.9[bg];"
+                  f"[b]scale=1080:-2:flags=lanczos[fg];[bg][fg]overlay=0:{FIT_Y},fps=60")
+        else:
+            vf = f"crop={cw}:{ch}:{x}:{y},scale=1080:1920:flags=lanczos,fps=60"
         run(["ffmpeg", "-v", "error", "-y", "-ss", f"{st}", "-t", f"{dur + 0.25}", "-i", str(SRC[src]), "-an",
-             "-vf", f"crop={cw}:{ch}:{x}:{y},scale=1080:1920:flags=lanczos,fps=60", "-c:v", "libx264", "-preset", "veryfast",
+             "-filter_complex" if fit else "-vf", vf, "-c:v", "libx264", "-preset", "veryfast",
              "-crf", "18", "-pix_fmt", "yuv420p", str(PUB / name)])
         shot = {"src": name, "at": a0, "dur": dur, "from": 0, "x": 0.5, "y": 0.5, "z0": 1.03, "z1": 1.12 if i % 2 else 1.09}
+        if fit:
+            shot.update(z0=1.0, z1=1.04, y=(FIT_Y + 304) / 1920)
         shot.update(extra)
         shots.append(shot)
     words = [{"w": w["w"], "s": m(w["start"]), "e": m(w["end"]), "line": w["sent"]} for w in W]
     print(f"{sid}: {len(shots)} shots, voice ends {vo_end:.2f} s, total {total:.2f} s, pauses cut {len(cuts)}")
-    return {"id": sid, "mix": f"media/{sid}_mix.wav", "voEnd": vo_end, "key": cfg["key"], "words": words, "shots": shots}
+    return {"id": sid, "mix": f"media/{sid}_mix.wav", "voEnd": vo_end, "key": cfg["key"], "cap": cfg.get("cap", {}),
+            "words": words, "shots": shots}
 
 
 if __name__ == "__main__":
