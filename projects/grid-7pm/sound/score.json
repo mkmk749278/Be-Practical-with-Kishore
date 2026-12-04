@@ -1,9 +1,9 @@
 {
- "_why": "grid-7pm r01: one bed per act at the owner-approved chip r03 levels (about 24 dB under the voice in speech; PLAYBOOK §12). This take peaks higher for its RMS than the chip film's, so the bed sits at -34.5 dBFS RMS (not -28.5) to measure the same gap; duck -10.5 dB. 1.0 s of silence before each hero reveal (H1 header S69, H2 runner S146).",
- "bed_rms_db": -34.5,
+ "_why": "grid-7pm r01: one bed per act at the owner-approved chip r03 levels (about 24 dB under the voice in speech; PLAYBOOK §12). This take peaks higher for its RMS than the chip film's, so with the voice polish (voice_filter) the bed sits at -32.8 dBFS RMS (not -28.5) to measure the same gap; duck -10.5 dB. 1.0 s of silence before each hero reveal (H1 header S69, H2 runner S146).",
+ "bed_rms_db": -32.8,
  "duck_db": -10.5,
  "bus_filter": "highpass=f=90,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
- "bus_rms_db": -34.5,
+ "bus_rms_db": -32.8,
  "slots": [
   {
    "track": "Curious Pulse",
@@ -111,5 +111,6 @@
    "gain_db": -44,
    "why": "a quiet evening town under 'when you get home'"
   }
- ]
+ ],
+ "voice_filter": "highpass=f=70,equalizer=f=120:t=q:w=1:g=2,deesser=i=0.4:m=0.5:f=0.5,acompressor=threshold=0.1:ratio=3:attack=5:release=150:knee=4,alimiter=limit=0.7:attack=2:release=60:level=false"
 }
