@@ -12,6 +12,7 @@ const WATER = '#2f86b8';
  */
 export const TwoLakes: React.FC<{lakes: number; pump: number; gen: number}> = ({lakes, pump, gen}) => {
 	const f = useCurrentFrame();
+	const hill = tw(f, 0, Math.max(30, Math.min(lakes, 70)), 0, 1, (t) => t);
 	const lp = tw(f, lakes, lakes + 40, 0, 1, ez.sweep);
 	const up = f >= pump && f < gen;
 	const down = f >= gen;
@@ -29,9 +30,10 @@ export const TwoLakes: React.FC<{lakes: number; pump: number; gen: number}> = ({
 			return <path key={i} d="M-18 -12 L12 0 L-18 12 Z" fill={col} transform={`translate(${x} ${y}) rotate(${ang})`} />;
 		});
 	return (
-		<svg width={1920} height={1080} style={{position: 'absolute'}} opacity={lp}>
-			{/* the hill and the valley in pencil */}
-			<path d="M160 420 C320 330 520 320 680 400 C900 520 1100 720 1250 800 C1450 860 1650 860 1780 850" stroke={INK} strokeWidth={4} fill="none" />
+		<svg width={1920} height={1080} style={{position: 'absolute'}}>
+			{/* the hill and the valley in pencil, drawn from the first frame (cut audit r03: 3.5 s of blank sheet) */}
+			<path d="M160 420 C320 330 520 320 680 400 C900 520 1100 720 1250 800 C1450 860 1650 860 1780 850" stroke={INK} strokeWidth={4} fill="none" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - hill} />
+			<g opacity={lp}>
 			{/* top lake */}
 			<path d="M300 410 C380 380 560 380 640 420 L620 470 C540 500 380 500 320 470 Z" fill="none" stroke={INK} strokeWidth={5} />
 			<clipPath id="tl">
@@ -61,6 +63,7 @@ export const TwoLakes: React.FC<{lakes: number; pump: number; gen: number}> = ({
 			</g>
 			{up ? flow(-1, C.cyan) : null}
 			{down ? flow(1, C.amber) : null}
+			</g>
 		</svg>
 	);
 };
@@ -78,24 +81,27 @@ export const InverterMountain: React.FC<{box: number; water: number}> = ({box, w
 	const y = 860 - h;
 	const inset = (w / 2 - 140) * g;
 	return (
-		<svg width={1920} height={1080} style={{position: 'absolute'}} opacity={bp}>
-			{/* staircase (fades as the mountain grows) */}
-			<g opacity={1 - g} stroke={INK} strokeWidth={5} fill="none">
+		<svg width={1920} height={1080} style={{position: 'absolute'}}>
+			{/* staircase from the first frame (cut audit r03: a blank sheet), fading as the mountain grows */}
+			<g opacity={(1 - g) * tw(f, 0, 24, 0, 1, ez.arrive)} stroke={INK} strokeWidth={5} fill="none">
 				{Array.from({length: 7}, (_, i) => (
 					<path key={i} d={`M${1240 - i * 80} ${860 - i * 70}h80v-70`} />
 				))}
 			</g>
+			<g opacity={bp}>
 			<path d={`M${x} 860 L${x + inset} ${y} L${x + w - inset} ${y} L${x + w} 860 Z`} fill={g > 0.5 ? '#b9a98a' : '#3b4049'} stroke={INK} strokeWidth={5} />
 			{g < 0.5 ? (
 				<g opacity={1 - g * 2}>
 					<rect x={x + 30} y={y - 26} width={46} height={26} fill="#b0402a" />
 					<rect x={x + w - 76} y={y - 26} width={46} height={26} fill={INK} />
-					<text x={960} y={y + h / 2 + 18} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={44} fill="#e9e2cf">
+					{/* under the box, on the sheet: it overflowed the 260 px box (cut audit r03: 'ERTER BATT') */}
+					<text x={960} y={920} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={48} fill={INK}>
 						INVERTER BATTERY
 					</text>
 				</g>
 			) : null}
 			{fill > 0 ? <ellipse cx={960} cy={y + 6} rx={(w / 2 - inset) * 0.9} ry={26 * fill} fill={WATER} opacity={0.85} /> : null}
+			</g>
 		</svg>
 	);
 };
@@ -155,7 +161,8 @@ export const Swing: React.FC<{at: number; shrink: number}> = ({at, shrink}) => {
 /** S159–S161, S189–S190: a glass and a bucket on the desk: 24 GWh a day of storage vs about 130 GWh needed (G41) */
 export const GlassBucket: React.FC<{glass: number; bucket: number}> = ({glass, bucket}) => {
 	const f = useCurrentFrame();
-	const gp = useSpring(glass, 160, 18);
+	// the empty glass is on the desk from the first frame (cut audit r03: an empty slate before 'twenty-four')
+	const gp = tw(f, 0, 20, 0, 1, ez.arrive);
 	const bp = useSpring(bucket, 160, 18);
 	const gl = tw(f, glass + 6, glass + 60, 0, 0.8, ez.sweep);
 	const bl = tw(f, bucket + 6, bucket + 80, 0, 24 / 130, ez.sweep);

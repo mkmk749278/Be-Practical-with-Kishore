@@ -1,0 +1,116 @@
+{
+ "_why": "grid-7pm r01: one bed per act at the owner-approved chip r03 levels (about 24 dB under the voice in speech; PLAYBOOK §12). This take peaks higher for its RMS than the chip film's, so with the voice polish (voice_filter) the bed sits at -32.8 dBFS RMS (not -28.5) to measure the same gap; duck -10.5 dB. 1.0 s of silence before each hero reveal (H1 header S69, H2 runner S146).",
+ "bed_rms_db": -32.8,
+ "duck_db": -10.5,
+ "bus_filter": "highpass=f=90,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -32.8,
+ "slots": [
+  {
+   "track": "Curious Pulse",
+   "from": 0,
+   "to": "s:19+0.5",
+   "offset": 0,
+   "fade_in": 0.8,
+   "fade_out": 2.0,
+   "why": "cold open (0:00-0:50): the paradox, the clock, the two bulbs; curious and precise"
+  },
+  {
+   "track": "Tolerance",
+   "from": "s:19-1.5",
+   "to": "s:49+0.5",
+   "offset": 0,
+   "fade_in": 2.0,
+   "fade_out": 2.0,
+   "why": "ch.1 the control room and the daily tide (0:50-2:03): data on screen, focused"
+  },
+  {
+   "track": "Under Load",
+   "from": "s:49-1.5",
+   "to": "s:69-1.0",
+   "offset": 0,
+   "fade_in": 2.0,
+   "fade_out": 0.6,
+   "why": "ch.2 (A) beside the coal unit (2:03-2:51): restrained tension; fades to silence 1 s before the header reveal"
+  },
+  {
+   "track": "Stress Field",
+   "from": "s:69",
+   "to": "s:94+0.5",
+   "offset": 0,
+   "fade_in": 0.4,
+   "fade_out": 2.0,
+   "why": "ch.2 (B) the H1 set piece onward (2:51-4:13): the steel heats, the stress climbs, the cracks"
+  },
+  {
+   "track": "The Exhibit",
+   "from": "s:94-1.5",
+   "to": "w:128:thrown-0.3",
+   "offset": 0,
+   "fade_in": 2.0,
+   "fade_out": 0.5,
+   "why": "ch.3 two witnesses (4:13-6:17): reports and highlighted lines; stops just before 'Thrown away at noon.'"
+  },
+  {
+   "track": "The Answer",
+   "from": "s:129-0.5",
+   "to": "s:146-1.0",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 0.6,
+   "why": "ch.4 (A) the water battery, Tehri (6:18-7:10): the answer, building and warm; silence 1 s before the runner"
+  },
+  {
+   "track": "Built on Bharat",
+   "from": "s:146",
+   "to": "s:154+0.5",
+   "offset": 0,
+   "fade_in": 0.4,
+   "fade_out": 2.0,
+   "why": "ch.4 (B) the H2 runner and India's storage (7:11-7:35): pride in the machine"
+  },
+  {
+   "track": "The Mechanism",
+   "from": "s:154-1.5",
+   "to": "s:165+0.5",
+   "offset": 0,
+   "fade_in": 2.0,
+   "fade_out": 2.0,
+   "why": "ch.4 (C) batteries, California, the glass and the bucket (7:35-8:07): cool, clinical"
+  },
+  {
+   "track": "Silicon",
+   "from": "s:165-1.5",
+   "to": "s:181+0.3",
+   "offset": 0,
+   "fade_in": 2.0,
+   "fade_out": 2.0,
+   "why": "ch.5 the new machine: AI data centres (8:07-8:59): pulsing, modern"
+  },
+  {
+   "track": "A Family's Story",
+   "from": "s:181-0.8",
+   "to": "end",
+   "offset": 0,
+   "fade_in": 2.0,
+   "fade_out": 3.0,
+   "why": "the landing and sign-off (9:00-end): home, the fan, the question; intimate"
+  }
+ ],
+ "rooms": [
+  {
+   "file": "assets/sfx/room_hvac.wav",
+   "from": "s:19",
+   "to": "s:27",
+   "gain_db": -46,
+   "why": "control-room air under the grid control room"
+  },
+  {
+   "file": "assets/sfx/room_city.wav",
+   "from": "s:181",
+   "to": "s:193",
+   "gain_db": -44,
+   "why": "a quiet evening town under 'when you get home'"
+  }
+ ],
+ "voice_filter": "highpass=f=70,equalizer=f=120:t=q:w=1:g=2,deesser=i=0.4:m=0.5:f=0.5,acompressor=threshold=0.1:ratio=3:attack=5:release=150:knee=4,alimiter=limit=0.7:attack=2:release=60:level=false"
+}

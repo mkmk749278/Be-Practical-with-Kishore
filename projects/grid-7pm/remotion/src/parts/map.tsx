@@ -17,6 +17,9 @@ export const LL = {
 	pinnapuram: [78.26, 15.61] as LonLat,
 	tehri: [78.48, 30.38] as LonLat, // Uttarakhand
 	delhi: [77.21, 28.61] as LonLat,
+	// framing only: the official outline's north and south ends, so an establishing map shows all of India (cut audit r03)
+	north: [77.8, 35.6] as LonLat,
+	south: [77.54, 8.07] as LonLat,
 };
 
 export type Pin = {ll: LonLat; at: number; label: string; sub?: string; side?: 'left' | 'right'; color?: string; gauge?: number};

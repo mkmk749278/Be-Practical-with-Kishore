@@ -19,11 +19,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   owner rendered the 4K and uploaded it). Studio checks at 24 h, 7 d and 28 d are due. **Antigravity is retired**
   (owner, 1 DEC): the studio is the owner (phone, Termux), Claude Code (creative director and builder) and Gemini
   (topic filter, media scout, ear and eye audits, analytics).
-- **Open film: `grid-7pm`** (the 7 PM grid; answers the chip film's bridge "Who keeps your lights on then?"). Angle
-  picked by the owner (1 DEC): the coal boiler that must bend twice a day, the water battery as the turn, AI data
-  centres as the hook. **Plan approved (1 DEC):** "India Throws Away Solar. Why Short at Night?", thumbnail "7 PM?".
-  **Narration v2 approved (2 DEC). Audio final (2 DEC):** the enhanced take `vo/enhanced/grid7pm_take01_enh.wav`;
-  five full official films in Drive `footage/`. **4 DEC:** word timing (`vo/timing.json`), footage scrubbed (`footage_index.md`), `word_map.md` done. Next: four footage gaps, H1–H3 Blender heroes and the Modal bench, scenes. Read `projects/grid-7pm/handoff.md`.
+- **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
+  Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`). Next film: not picked.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
   viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);
   judged after one film. grid-7pm keeps its approved voice; feeling added in the picture (real people on screen).

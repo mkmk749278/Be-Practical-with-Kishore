@@ -1,6 +1,6 @@
 # Handoff · grid-7pm (started 1 DEC 2026)
 
-**Where it stands (4 DEC, afternoon):** Step 8, word-by-word build: all scenes built, still review under way, hero renders on Modal (see the last section). Audio final; word timing, footage index and word map done. `brief.md` written; angle picked; `research/landscape.md` draft 1 and a
+**Where it stands (4 DEC, 7 PM IST): RELEASED, scheduled 7:30 PM IST 4 DEC as `ch2i35mlOtE`** (see the last section). Earlier: Step 8, word-by-word build: all scenes built, still review under way, hero renders on Modal (see the last section). Audio final; word timing, footage index and word map done. `brief.md` written; angle picked; `research/landscape.md` draft 1 and a
 draft `claims.csv` (6 confirmed from CSE and Parliament, 12 leads). The Gemini `research` handoff
 was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7pm/handoff/to_gemini.md`).
 
@@ -121,6 +121,60 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 - **Next:** check the second still pass → render
   parts (GitHub runners, ≤ 15) → music and sound (§12) → our review → 720p cut → Gemini `cut-audit`.
 
+## 4 DEC evening: renders, mix, r01 review
+- **Owner (4 DEC):** up to 18 GitHub runners while nothing else runs there (CLAUDE.md, PLAYBOOK §14.1, the workflow cap).
+- **Render media** in Drive `render-media/` (clips, photos, document pages; `scripts/gdrive_sync.sh`), voice in
+  `vo-render/`. `timing.json` now carries `durationInFrames` (35,508), which the render plan reads.
+- **Mix r01** (`sound/score.json`, `sound/sfx.json`, `scripts/score_mix.py`): one Lyria bed per act, 1 s of silence
+  before the H1 and H2 reveals, CC0 cues reused from the chip film. Bed at −34.5 dBFS RMS measures 23.3 dB under this
+  voice in speech (the chip's −28.5 would have been 17 dB: this take peaks higher for its RMS). Master −14.2 LUFS,
+  −2.5 dBTP. Drive `mix/mix.wav`.
+- **r01 720p** (run 47301987131, about 25 min on 10 runners): `renders/grid7pm_r01_720p.mp4`. Our review in
+  `review/review.md`: no flashes, clean seams, 10 freezes on drawn scenes, all fixed → **r02** (run 47306479277).
+- **Next:** measure r02 → Gemini `cut-audit` (an MP3/480p proxy under 10 MB is not possible for video; share the
+  720p from Drive) → independent viewer review → the owner approves the cut → 4K once.
+
+## 4 DEC 4:00 PM IST: r03, Gemini cut audit, r04
+- **r03** (run 47311395992): r02's picture with the polished-voice mix: −14.1 LUFS, −2.4 dBTP, 591.8 s.
+  Drive `renders/grid7pm_r03_720p.mp4`.
+- **Gemini cut-audit** (PR #61 loop): FIXES_REQUIRED, audio and first minute PASS. Our check, item by item:
+  `review/gemini_cut-audit_check.md` (7 confirmed or partly, 1 not confirmed; long-hold notes kept for the viewer
+  review). Fixed in code: counter prefix and decimals, credits never stack across a dissolve, blank openings on three
+  drawn scenes, the foreign-looking 01#1 aerial replaced everywhere (03#274, 03#20), whole-India establishing maps.
+- **r04** (run 47316640278, picture only; the r03 mix is unchanged) → measure → independent viewer review → the owner.
+
+## 4 DEC 5:10 PM IST: r04 approved, 4K master rendering (session closed)
+- **r04** (`renders/grid7pm_r04_720p.mp4`): Gemini r03 fixes in, −14.1 LUFS, −2.4 dBTP, 591.8 s, 0 freezes.
+- **The owner approved the cut and ordered the 4K** ("Start render in 4k and close session with handoff").
+  The 4K master: run **47328916875** (scale 2, 18 runners, commit dc9e692, which adds the 23 GW counter appearing at its
+  value) → Drive `renders/grid7pm_master_4k.mp4`, joined with the r03/r04 mix (`mix/mix.wav`).
+  If the join fails but the shards pass, re-join with `join_from=47328916875` (shards kept 7 days); the output name
+  must end in `.mp4` (a bare name failed the r04 join).
+- **Gemini round 2** (fix check + five-viewer review of r04) was sent at 4:33 PM IST and had not answered at close;
+  the PDF the owner uploaded was the 2 DEC audio audit. Its reply arrives as `@claude [GEMINI-RESULT]` on PR #61 (or
+  `scripts/bridge_inbox.sh`, Gmail `[GEMINI-RESULT]`). The cut is approved, so treat it as notes for the package and
+  the next film unless it finds a factual error (then tell the owner before upload).
+- **PR #61 is not merged yet, on purpose:** a merge to `main` starts the Drive bundle job, a 19th runner while the 4K
+  holds 18. Merge it once run 47328916875 is done, then delete branch `ccr-59d546da-dqbmbt`.
+- **Next session:** (0) merge PR #61 after the 4K; (1) pull the 4K by path, measure (3840×2160, 35,508 frames, −14 LUFS, ≤ −1 dBTP, lengths), spot-check
+  frames at the fix points; (2) the package from the lock (§15): `youtube/metadata.json` (title "India Throws Away
+  Solar. Why Short at Night?", description, chapters), our SRT from `vo/timing.json`, the three thumbnails ("7 PM?")
+  checked and exported 1280×720; (3) the fresh-facts gate within 24 h of upload; (4) `scripts/yt_upload.py` Private,
+  scheduled for the owner's slot, AI answer No; (5) the owner: Studio checks, Test & Compare, end screen, pinned comment.
+
+## 4 DEC 6:50–7:10 PM IST: 4K checked, uploaded, scheduled 7:30 PM IST
+- **4K master** (run 47328916875, Drive `renders/grid7pm_master_4k.mp4`): 3840×2160, 60 fps, 35,508 frames, 591.8 s,
+  −14.1 LUFS, 23.5 Mb/s. Spot frames at 12 points and side by side with r04 at 0:20–2:02: identical to the approved cut
+  (the 212 GW at 0:20 is the counter on its way to 271).
+- **Package:** `youtube/metadata.json` (title locked at the plan, description with chapters, tags, playlist), our SRT
+  `youtube/grid-7pm.en.srt` (218 cues, `youtube/make_srt.py`), the three Gemini thumbnails (clean, 1280×720).
+- **Uploaded** by `scripts/yt_upload.py`: `ch2i35mlOtE`, Private, publishAt 2026-12-04 7:30 PM IST, thumbnail, SRT and
+  playlist set, AI answer No. Owner's order: "schedule for today 7:30pm".
+- **Fresh facts:** quick pass in `review/fresh_facts_2026-12-04.md` (record, Tehri, NTPC trials hold; the CEA report is now
+  final on cea.nic.in, our label says draft: a note, not an error).
+- **Owner in Studio:** Test & Compare with thumbs 02 and 03, end screen (chip film `xdbS5nnQeFQ` + playlist), the pinned
+  comment (to write: `pinned_comment`/`pinned_reply` in metadata, then `yt_upload.py --comment ch2i35mlOtE`).
+- **Next:** pinned comment and sources reply; Studio checks at 24 h (5 DEC 7:30 PM IST), 7 d, 28 d; Short 48–72 h later.
 ## 4 DEC: owner decision on feeling
 Narration and audio stay as approved. In the build, add feeling in the picture: the named control-room and plant
 crews, the 7 PM homes, the farmer's night pump, as real people on screen in every chapter (sourced footage only).

@@ -67,8 +67,10 @@ def db(x: float) -> float:
 
 class Anchors:
     def __init__(self, timing: dict):
-        self.s = {s["id"]: s for s in timing["sentences"]}
-        self.words = timing["words"]
+        # two timing formats: older films carry sentence "id" and word "s"; tools/word_times.py writes 0-based
+        # "i" and "sent" (grid-7pm on): both read as 1-based sentence ids here, as in the word map
+        self.s = {(s["id"] if "id" in s else s["i"] + 1): s for s in timing["sentences"]}
+        self.words = [w if "s" in w else {**w, "s": w["sent"] + 1} for w in timing["words"]]
         self.dur = timing["duration"]
 
     def __call__(self, a) -> float:
@@ -361,6 +363,10 @@ def main() -> None:
     voice = decode(vpath)[:n]
     voice = np.pad(voice, ((0, n - len(voice)), (0, 0)))
     voice *= db(-3) / (np.max(np.abs(voice)) + 1e-9)
+    if score.get("voice_filter"):  # PLAYBOOK §12 voice polish (high-pass, warmth, de-ess, 2:1–3:1 compression): a lower
+        # crest factor, so the master limiter shaves less and the AAC encode does not overshoot (grid-7pm r02: +3.7 dBTP)
+        voice = ffilter(voice, score["voice_filter"])
+        voice *= db(-3) / (np.max(np.abs(voice)) + 1e-9)
 
     # ---- speech envelope → duck gain (0 dB in pauses, −10 dB under speech, 0.5 s ramps)
     hop = SR // 100

@@ -1,40 +1,42 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: grid-7pm
-task_type: audio-audit
-created_ist: 2026-12-02 10:54 IST
+task_type: cut-audit
+created_ist: 2026-12-04 16:30 IST
 return_path: English/grid-7pm/handoff/from_gemini.md
 ---
 
-# Request for Gemini: audio-audit, grid-7pm
+# Request for Gemini: cut-audit round 2 + independent viewer review, grid-7pm r04
+
+Thank you for the r03 audit: our item-by-item answer is in Drive `English/grid-7pm/repo/` (copied from
+`review/gemini_cut-audit_check.md`): 7 confirmed or partly, fixed in r04; 2:11 HEADERS not found in the frame.
 
 ## Files in Drive to inspect
-- Take to audit (one take, 9:50, Resemble-enhanced, 44.1 kHz 24-bit WAV): https://drive.google.com/file/d/10pXlIk7mgFhipyULQjFn2y_kp54loR0Q/view (Drive `grid-7pm/vo/enhanced/grid7pm_take01_enh.wav`)
-- The same take before enhancement, for comparison only: https://drive.google.com/file/d/1kTC8w91qlZdzyg-je73RRRBpM9KLwkRv/view (`vo/raw/grid7pm_take01.mp3`)
-- Script read (approved narration v2): https://drive.google.com/file/d/1elfFAJtDkgvxwARVNNAjKHeQd5tNbvis/view (`repo/vo.txt`)
+- 720p review cut r04 (9:52): Drive `Creator/English/grid-7pm/renders/grid7pm_r04_720p.mp4`
+- The previous cut for comparison: `renders/grid7pm_r03_720p.mp4`
+- Narration and facts: `repo/narration.md`, `repo/claims.csv`
+- The five-viewer review brief: the attached `audience_review_v1.md`
 
-## Specific checks requested
-Listen to every file in full against vo.txt (voice: Akash, warm Indian English, an elder brother over coffee).
-1. Wrong, skipped, repeated or added words.
-2. Every number, date and unit read as written; acronyms as written (D-R-D-O letter by letter, Isro as a word).
-3. Indian names and places: any mispronunciation, with how it sounded.
-4. Delivery: uptalk, vocal fry, robotic or glitchy spots, clicks, loudness or room changes, rushed numbers.
-5. Re-take list (exact sentences, in order of importance) and a keep list (5 best moments).
+## Part A: verify the r03 fixes in r04 (pass / fail each, with the timestamp you checked)
+1. 5:59 counter reads MORE THAN 23 GW SWITCHED OFF in the lower third, clear of the CEA header. (Known: for under a
+   second it rolls up through 22; already fixed in code for the next render, no need to report.)
+2. 6:41 INVERTER BATTERY in full under the battery.
+3. 6:25, 6:39, 7:52: no blank sheet or slate (the hill draws itself from the first frame; the staircase and the empty
+   glass are there from the first frame).
+4. 0:40, 6:03, 9:20, 9:39: Indian city aerials (Diwali lights, NTPC film) replace the foreign-looking highway.
+5. No two credits stacked anywhere in the film.
+6. 2:34 the 55% MOST UNITS line arrives on "most units".
+7. 8:30 counter reads 26.3 GW BY 2031-32.
+8. 3:24 and 6:45 maps open on the whole official outline of India, then push in.
 
-6. Enhancement: compare the enhanced take with the raw one. Did Resemble Enhance add anything bad (metallic or
-   watery sound, smeared or lisped s/sh/f/th, breaths cut unnaturally, pumping, a changed voice)? Is the enhanced
-   take clearly better, the same, or worse? Listen closely at 1:55–1:58 ("roughly three-fourths of India's load"):
-   our meter shows 0.2 s there about 7 dB quieter than the raw take.
-7. Short lines our aligner could not time with confidence; check each is spoken once, cleanly: 0:09 "Same day.",
-   1:17 "No.", 1:19 "Your neighbour's air conditioner keeps running.", 2:50 "The fire roars up.", 6:22 "Yes.",
-   7:11 "Can you picture it?", 8:03 "You can see it for yourself.", 8:23–8:36 the two data-centre lines
-   (July / March), 8:46 "Gone.", 9:23 "Here's your yardstick."
+## Part B: the independent viewer review (PLAYBOOK §13.2, at the 720p cut)
+Watch r04 as each of the five viewers in `audience_review_v1.md` (a retired engineer at the family TV, an older
+Hindi-first viewer with subtitles, an NRI engineer in the US, a Malaysian Indian businessman, a Bengaluru commuter).
+For each: where attention dropped (timestamp), what was confusing, what was unforgettable, the one line they would
+retell, and whether they would subscribe. Then compare with the 3–5 strongest existing YouTube films on India's
+evening power shortfall or coal-plant flexibility: what do we do better, what do they do better?
+The long holds you named in r03 (4:13–4:50, 7:20–8:38): do they still lose the viewer? Name the exact moment.
 
-## What we already measured (no need to repeat)
-One take, 589.8 s, 198 sentences, median 0.30 s a word, no pause over 2.5 s, no repeated-phrase or cut-off sign in
-our pace check; loudness -21.9 LUFS integrated (it is normalised later in the mix).
-
-## Verdict wanted
-The owner wants this take finalised. End with one line: `verdict: APPROVED` (use the enhanced take as is),
-`verdict: APPROVED-RAW` (enhancement hurts; use the raw take), or `verdict: FIX` with the exact sentences to
-re-generate in the ElevenLabs app (whole sentences only; we never splice single words).
+## Return
+A fix list as a Claude Code spec (timestamp, what is wrong, the exact change), Part A first, then Part B, each item
+marked P0 (blocks the owner's review) or P1 (polish).
