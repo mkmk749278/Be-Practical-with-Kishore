@@ -679,24 +679,54 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 
 ---
 
-### 11.1 The studio bridge: a Drive job queue run by Termux (owner, 3 DEC 2026)
-The owner's phone runs a Termux worker that watches Drive `Studio-Queue/pending/` (a top-level folder, id
-`15qwYCCI9-9CNI10wuUjstH13jgi_VvvA`; the session writes only job files there). *Why:* a session can ask for a
-phone-network download or an upload from the phone without the owner copying a line; the owner still sees every job.
-- **Jobs** are one JSON file each, named `<slug>_<action>_<YYYYMMDD-HHMM>.json`:
+### 11.1 The studio bridge: a Drive job queue run by Termux (owner, 3 DEC 2026; worker v2, 4 DEC 2026)
+The owner's phone runs a Termux worker (`studio_worker.sh` v2: `flock`-locked, started by Termux:Boot, phone
+notifications, Termux:Widget buttons for status, restart, retry and stop) that polls Drive `Studio-Queue/pending/`
+(folder id `15qwYCCI9-9CNI10wuUjstH13jgi_VvvA`; a top-level folder; the session writes only job files there) every 60 s. *Why:* the phone has what the
+cloud lacks: an Indian mobile network that YouTube does not rate-limit or bot-check, and its own `gh` login that the session's
+proxy does not restrict. The owner still sees every job and gets a notification when it ends.
+- **Termux first (owner, 4 DEC 2026: "use Termux as much as you can; when you hit a rate limit, grab from Termux").**
+  The session tries a fetch once; at the first 429, bot check, "Sign in to confirm", timeout from a video site or a
+  proxy refusal of the Actions API, it stops retrying and queues the job instead. Anything from YouTube goes to the
+  queue from the start. A hand-run Termux line is only for what no job covers.
+- **Queue a job with `scripts/studio_job.sh`** (it checks every field against the worker's own allowlist, names the file
+  `<YYYYMMDD_HHMM IST>_<slug>_<action>.json` and uploads it; `--print` gives the JSON for the Drive connector).
+  The session queues these; `repo` is always `Be-Practical-with-Kishore`:
+  | action | what the phone does | lands in |
+  |---|---|---|
+  | `fetch_media` | whole videos over the phone's network (`scripts/termux_fetch_to_drive.sh`) | `<film>/footage/` |
+  | `fetch_transcript` | English `.srt`/`.vtt` subtitles only, no video: scout a multi-hour hearing or a long official film in seconds, then pick spans from the text | `<film>/transcripts/` |
+  | `fetch_clip` | only the named spans (`"sections": ["HH:MM:SS-HH:MM:SS", …]`), ≤1080p MP4, cut on keyframes | `<film>/clips/` |
+  | `upload_vo` | the owner's ElevenLabs MP3s from the phone's Downloads | `<film>/vo/raw/` |
+  | `gh_workflow` | `gh workflow run <file> --ref <ref> -f k=v…`, watches the run, logs the failure tail | the run on GitHub |
+  | `ping` | worker version, remotes, yt-dlp, `gh` login, free space | the log |
   ```json
-  {"action": "fetch_media", "repo": "Be-Practical-with-Kishore", "slug": "<slug>", "urls": ["https://...", "https://..."]}
-  {"action": "upload_vo",   "repo": "Be-Practical-with-Kishore", "slug": "<slug>"}
+  {"action": "fetch_transcript", "repo": "Be-Practical-with-Kishore", "slug": "<slug>", "urls": ["https://www.youtube.com/watch?v=ID"]}
+  {"action": "fetch_clip", "repo": "Be-Practical-with-Kishore", "slug": "<slug>", "url": "https://www.youtube.com/watch?v=ID", "name": "hearing_day1", "sections": ["00:42:40-00:45:10"]}
+  {"action": "gh_workflow", "repo": "Be-Practical-with-Kishore", "slug": "<slug>", "workflow": "render-film.yml", "ref": "main", "inputs": {"slug": "<slug>"}, "watch": true}
   ```
-  `fetch_media` takes the place of the hand-run Termux line (licence rules unchanged). `upload_vo` sends the takes the
-  owner made in the ElevenLabs app to Drive. Where the files land is read from the job's log, never assumed. `repo` is
-  always this repo: a job for anything outside this channel is never written.
-- **Status:** the job moves to `Studio-Queue/done/` or `failed/`; the log is `Studio-Queue/logs/<job>.log`. Read it,
-  pull the files, look at every one. A failed job is reported to the owner in one line with the log's reason; never
-  resubmitted blind.
-- **Gemini wake-up:** after a `[GEMINI-HANDOFF]`, once Gemini saves `from_gemini`, the bridge posts
-  `@claude [GEMINI-RESULT] …` on this repo's issue `[STUDIO-BRIDGE] <slug>` (§13.3 step 4). Owner gates still stop the
-  work: a bridge comment is a signal that a reply exists, never an approval.
+  URLs must be plain `https://` with no `&`, `;`, `|`, `$`, backtick or space (drop `&t=` and playlist parameters):
+  the worker rejects them. The usual order for a long recording: `fetch_transcript` → read it and choose → `fetch_clip`
+  for the spans (with 3 s of handle each side), `fetch_media` only when the whole video is needed. A clip is still looked
+  at frame by frame before use (§11); licence rules unchanged. `gh_workflow` dispatches are still counted against
+  the 15-runner cap and start only what the session would start itself.
+- **Status:** the job moves to `Studio-Queue/done/` or `failed/`; the log is `Studio-Queue/logs/<job>.log` (the Drive
+  connector reads both). Read the log, pull the files, look at every one. A failed job is reported to the owner in one
+  line with the log's reason; never resubmitted blind (the owner's Studio-Retry widget re-queues failed jobs). No log
+  after 10 minutes: the phone is offline or the worker stopped; say so once and carry on with other work.
+- **The two-way loop with Gemini:** Claude sends the `[GEMINI-HANDOFF]` (§13.3). Gemini saves `from_gemini` at the
+  exact path, emails `[GEMINI-RESULT]` and queues **one `notify_claude` job** (the only job Gemini ever writes):
+  `{"action": "notify_claude", "repo": "Be-Practical-with-Kishore", "slug": "<slug>", "task_type": "<task>", "verdict": "<verdict>",
+  "doc_url": "<Drive link of from_gemini>", "summary": "<one line>"}`. The worker comments
+  `@claude [GEMINI-RESULT] <repo> <slug> <task>` on the open issue `[STUDIO-BRIDGE] <slug>` (it opens one if none),
+  as the owner's GitHub login; `.github/workflows/claude-bridge.yml` wakes Claude Code on that comment: it pulls the
+  reply, writes `review/gemini_<task>_check.md`, pushes a branch with a draft PR, answers on the issue and stops.
+  It never merges, renders, uploads or passes an owner gate. *Why the job, not a watcher:* the worker has no
+  `from_gemini` watcher; without the job nothing posts. The worker skips a second `notify_claude` for the same repo
+  within 300 s (anti-loop), so a second reply that close still arrives by email: the 10-minute check-in reads Gmail too.
+  A session that is already open when the comment lands does the check itself and closes the bridge PR.
+  Needs the repo secret `CLAUDE_CODE_OAUTH_TOKEN` (the owner's `claude setup-token`, subscription usage, no API bill).
+- Owner gates still stop the work: a bridge comment is a signal that a reply exists, never an approval.
 
 ## 12. Sound and music
 
