@@ -17,7 +17,9 @@ const CEA = 'CEA COMMITTEE · DRAFT REPORT';
 const loop = pre(s0(94));
 const w1 = pre(w0(101, 'told'));
 const wmap = pre(w0(108, 'farakka'));
-const find = pre(s0(110));
+const find = pre(s0(111));
+const exempt = pre(w0(104, 'asked'));
+const worst = pre(w0(123, 'worst'));
 const wipe = pre(w0(122, 'switch'));
 const delhi = pre(s0(125));
 
@@ -35,7 +37,9 @@ export const p4: Part = {
 			<DocPage id="cea_692" dur={d} sweeps={[at(w0(102, 'fatigue'), w1, l), at(w0(101, 'six'), w1, l), at(w0(104, 'excused'), w1, l)]} focus={1} label={CEA} />
 		)),
 		clip(pre(w0(103, 'coal')), 'f02_23', {from: [1.04, 0, 0], to: [1.1, 0, 0]}),
-		shot(pre(s0(104)), 'cea exempt', (d, l) => <DocPage id="cea_692" dur={d} sweeps={[-1, -1, at(w0(104, 'excused'), pre(s0(104)), l)]} focus={2} label={CEA} />),
+		// S104: the regulator's day-off, night-on trials over the plant; the page at "asked to be excused"
+		clip(pre(s0(104)), 'f02_31', {from: [1.02, 0, 0], to: [1.08, -20, 0]}),
+		shot(exempt, 'cea exempt', (d, l) => <DocPage id="cea_692" dur={d} sweeps={[-1, -1, at(w0(104, 'excused'), exempt, l)]} focus={2} label={CEA} />),
 		// S105–S107: so what would you do? The government's technical body checks
 		clip(pre(s0(105)), 'f03_67', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		shot(pre(w0(106, 'central')), 'cea cover', (d) => <DocPage id="cea_cover" dur={d} sweeps={[]} label={CEA} />),
@@ -55,6 +59,7 @@ export const p4: Part = {
 			</Cam>
 		), {credit: CR.jhajjar}),
 		// S110–S115: what it found, read from its pages
+		clip(pre(s0(110)), 'f03_33', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		shot(find, 'cea units', (d, l) => <DocPage id="cea_units" dur={d} sweeps={[at(w0(111, 'neither'), find, l)]} focus={0} label={CEA} />),
 		shot(pre(w0(113, 'seventy')), 'cause ring', (d) => (
 			<AbsoluteFill>
@@ -69,7 +74,9 @@ export const p4: Part = {
 		// S122–S124: Grid-India: solar switched off at noon, over 23 GW at once; gas at about ₹12
 		clip(pre(s0(122)), 'f01_69', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		shot(wipe, 'curtail', (d, l) => <Curtail name="f01_53" dur={d} at={at(w0(122, 'switch'), wipe, l)} />, {credit: CR.grid, tag: 'ILLUSTRATION'}),
-		shot(pre(s0(124)), 'cea 23', (d) => <DocPage id="cea_23" dur={d} sweeps={[30]} focus={0} label={CEA} />),
+		shot(worst, 'cea 23', (d, l) => <DocPage id="cea_23" dur={d} sweeps={[at(w0(123, 'twenty'), worst, l)]} focus={0} label={CEA} />),
+		// S124: when demand surges later: the evening city
+		clip(pre(s0(124)), 'f01_1', {grade: 'night', from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		// S125–S128: set piece: the unused sun (S125), a quarter of Delhi's lights at India Gate (S126–S127); thrown away at noon
 		clip(delhi, 'f05_85', {from: [1.02, 0, 0], to: [1.1, -20, 0]}),
 		clip(pre(s0(126)), 'f05_15', {grade: 'night', from: [1.04, 0, 0], to: [1.1, 0, 0]}),

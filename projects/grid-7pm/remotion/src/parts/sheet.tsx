@@ -181,8 +181,8 @@ export const LowLoadSigns: React.FC<{flame: number; acid: number; shake: number}
 			<g opacity={ap} transform="translate(960 300)">
 				<rect x={-30} y={0} width={60} height={440} rx={30} fill="#f7f3ea" stroke={INK} strokeWidth={5} />
 				<rect x={-16} y={440 - 420 * merc} width={32} height={420 * merc} fill="#b0402a" />
-				<line x1={-90} y1={440 - 420 * 0.48} x2={150} y2={440 - 420 * 0.48} stroke="#2a6db0" strokeWidth={5} strokeDasharray="14 10" />
-				<text x={160} y={440 - 420 * 0.48 + 14} fontFamily={F.label} fontWeight={800} fontSize={40} fill="#2a6db0">
+				<line x1={-150} y1={440 - 420 * 0.48} x2={90} y2={440 - 420 * 0.48} stroke="#2a6db0" strokeWidth={5} strokeDasharray="14 10" />
+				<text x={-160} textAnchor="end" y={440 - 420 * 0.48 + 14} fontFamily={F.label} fontWeight={800} fontSize={40} fill="#2a6db0">
 					ACID DEW POINT
 				</text>
 				<text y={510} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={44} fill={INK}>
