@@ -1,15 +1,15 @@
 # Handoff · shorts-batch01 (4 DEC 2026)
 **Where it stands:** plan and schedule in `plan.md` (owner's slots: 8:00 AM and 7:30 PM IST, six banked first).
-Six scripts written (`s*/vo.txt`, each passes `spoken_english_check.py`), each with its own `claims.csv` copied from
-the parent film (each passes `claims_check.py`), and `youtube/metadata.json` with title, description, Related Video and `publish_at`.
-**Waiting on the owner:** approval of the six scripts, then the six takes from the ElevenLabs app (Akash v4, Creative 0.0,
-similarity 50%), uploaded to Drive `Creator/English/shorts-batch01/vo/` or with a `upload_vo` studio job.
+Takes in, enhanced and timed (`s*/align/words_raw.json`). Built with `build.py` → `remotion/` (composition per Short,
+1080×1920, 60 fps). **Six 720p review cuts are in Drive `Creator/English/shorts-batch01/cuts/`** (32.4–38.5 s,
+−14.1 to −14.7 LUFS, peaks −1.5 dBTP). **Waiting on the owner's approval of the cuts.**
+
+Picture rule learned here: the chip and PHWR films carry burned-in type for 16:9, so a 9:16 crop slices it. Those
+shots are `"fit": True` in `build.py`: the whole film frame (Y 520–1128) over a blurred fill, clear of the captions.
 
 ## Next, in order
-1. Takes in: `vo_take_check.py` on each, Resemble Enhance on Modal, word timing (`timing.json`).
-2. Build: reuse `short-three-questions/remotion` (composition `ShortB`) as a 9:16 base; shots reframed from the
-   parent film masters on Drive; captions and pill as in `plan.md`; mix to −14 LUFS. Add footage credits to each
-   description from `media_manifest.csv`.
-3. Render six 720p review cuts → Drive `Creator/English/shorts-batch01/cuts/` → owner approves → 1080×1920 finals →
-   `yt_upload.py --publish-at` for all six → owner sets Related Video and cover in Studio.
-4. Start Batch 02: fresh fact-checks for the jet-engine and rare-earth Shorts (claims lost with `Creator`).
+1. Owner approves (or notes) → fix → 1080×1920 finals (`npx remotion render src/index.ts <sid> …` at scale 1).
+2. Add footage credits to each description; `yt_upload.py projects/shorts-batch01/<sid> FILE --publish-at <publish_at>`
+   for all six (1,600 quota units each: six fit in one day's 10,000).
+3. Owner, in Studio: Related Video (in `metadata.json`) and the cover frame for each.
+4. Batch 02 (jet engine, rare earths): fresh fact-checks; must be banked by Wed 9 DEC 8:00 AM to keep two a day.
