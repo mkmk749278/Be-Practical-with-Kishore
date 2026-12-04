@@ -122,9 +122,16 @@ named in the media scout, or a drawn treatment (§9.4 "draw what the words say")
 inverter battery at home growing into a mountain), data racks are a labelled stock clip or drawn.
 
 ## Gaps to fill (next fetch)
-1. Pinnapuram IRESP: an official Greenko or AP government clip (one span ≤ 5 s) or the PIB photo.
-2. A data hall: a licensed stock clip (Pexels/Pixabay), labelled ILLUSTRATIVE FOOTAGE.
-3. A ceiling fan turning in an Indian home at night (Pexels search or our own Remotion/Three.js fan).
+1. ~~Pinnapuram~~ (4 DEC): **S01**, a Copernicus Sentinel-2 true-colour image, 27 APR 2026 (0.05% cloud), 23 × 13 km
+   at 10 m (`assets/sat/pinnapuram_s2_20260427.png`, Drive `sat/`). Both reservoirs, the powerhouse between them and the
+   solar fields all show: it is the whole idea in one real picture. Use: a slow push from the full frame to the two lakes,
+   label SATELLITE IMAGE and the Copernicus credit. The PIB release has no photo; the individuals' drone clips stay dropped
+   (2 DEC check). Which lake is upper is not labelled (no source opened for it).
+2. ~~A data hall~~ (4 DEC): **P01**, Pixabay 377880 (mignic): racks with green and amber LEDs on a slow diagonal, real,
+   not AI-tagged; 31 s at 25 fps. Labelled ILLUSTRATIVE FOOTAGE (not an Indian site). Clips tagged "ai generated" rejected.
+3. ~~A ceiling fan~~ (4 DEC): Pixabay has only Western five-blade fans with lamp kits (133872, 39861: rejected, they
+   read foreign). Decision: **R-fan**, our own Three.js three-blade white Indian ceiling fan on a whitewashed ceiling
+   with a tube light's glow (drawn, so no label needed).
 4. ~~Farakka and Jhajjar plants~~ (4 DEC): **Jhajjar found**, `C01` Commons "Haryana Thermal Power Plant India 2012"
    (Vikramdeep Sidhu, CC BY 2.0): three cooling towers and two chimneys at dusk over water, gitignored
    `assets/commons/`. **No usable Farakka photo on Commons** (searched "Farakka", "Farakka NTPC", "Farakka Super
