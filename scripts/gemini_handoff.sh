@@ -5,7 +5,9 @@
 # Doc), or by an email whose subject starts [GEMINI-RESULT]. Gemini's answer is a list of leads, never a verdict.
 #
 #   scripts/gemini_handoff.sh new    <slug> <task>            write projects/<slug>/handoff/to_gemini.md from the template
-#   scripts/gemini_handoff.sh push   <slug> <task> [REQ.md] [--attach FILE ...]
+#   scripts/gemini_handoff.sh push   <slug> <task> [REQ.md] [--pr N] [--attach FILE ...]
+#                                                              --pr N: the session's open PR; Gemini's notify_claude
+#                                                              job comments there and the subscribed session wakes
 #                                                              lint, upload attachments + request, print the email
 #   scripts/gemini_handoff.sh pull   <slug> [DEST.md]          newest reply newer than the request -> projects/<slug>/review/gemini_<task>.md
 #   scripts/gemini_handoff.sh status <slug>                    what is in the film's Drive handoff/ folder
@@ -90,7 +92,8 @@ case "$cmd" in
   push)
     task=${2:?task}; check_task "$task"; shift 2
     req="$LOCAL/handoff/to_gemini.md"
-    if [[ ${1:-} && ${1:-} != --attach ]]; then req=$1; shift; fi
+    if [[ ${1:-} && ${1:-} != --attach && ${1:-} != --pr ]]; then req=$1; shift; fi
+    pr=""; if [[ ${1:-} == --pr ]]; then pr=${2:?PR number}; [[ $pr =~ ^[0-9]+$ ]] || { echo "bad PR number: $pr" >&2; exit 2; }; shift 2; fi
     [[ -f $req ]] || { echo "no request file $req (run: $0 new $slug $task)" >&2; exit 2; }
     att=(); if [[ ${1:-} == --attach ]]; then shift; att=("$@"); fi
     python3 - "$req" "$REPO" "$slug" "$task" "${BAN_SHA:-}" <<'PY'
@@ -126,8 +129,22 @@ PY
         echo "- $n: $(link "$HAND/$n")" >> "$tmp/to_gemini.md"
       done
     fi
+    python3 - "$tmp/to_gemini.md" "$REPO" "$slug" "$task" "$pr" <<'WAKE'
+import json, sys
+f, repo, slug, task, pr = sys.argv[1:]
+job = {"action": "notify_claude", "repo": repo, "slug": slug, "task_type": task, "verdict": "<your verdict>",
+       "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
+if pr:
+    job["issue"] = int(pr)
+open(f, "a", encoding="utf-8").write(
+    "\n## When you are done: wake Claude (every time)\n"
+    "After saving from_gemini and sending the [GEMINI-RESULT] email, save one file in Drive Studio-Queue/pending/ "
+    f"named <YYYYMMDD_HHMM>_{slug}_notify_claude.json (IST time) with exactly this, filling only the three <...> "
+    "values:\n```json\n" + json.dumps(job) + "\n```\n")
+WAKE
     "${R[@]}" copyto "$tmp/to_gemini.md" "gd:$HAND/to_gemini.md"
     url=$(link "$HAND/to_gemini.md"); rm -rf "$tmp"
+    [[ -z $pr ]] || echo "Wake-up goes to PR #$pr: subscribe this session to it (subscribe_pr_activity) now." >&2
     cat <<MAIL
 Pushed: $url
 

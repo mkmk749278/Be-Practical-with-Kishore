@@ -175,9 +175,9 @@ against them, everything else pays that promise. **Decide early, build once.** E
   `"repo": "Be-Practical-with-Kishore"` and the film's slug. Status in `Studio-Queue/done/`, `failed/`, `logs/<job>.log`.
   **Termux first (owner, 4 DEC):** anything from YouTube goes to the queue from the start, and at the first rate limit,
   bot check or proxy refusal anywhere else the session queues a job instead of retrying.
-  **The loop with Gemini:** Gemini queues only `notify_claude`; the worker comments `@claude [GEMINI-RESULT]` on the
-  `[STUDIO-BRIDGE] <slug>` issue and `claude-bridge.yml` wakes Claude to check the reply on a branch (draft PR, no merge,
-  no owner gate passed).
+  **The loop with Gemini (owner, 4 DEC):** `gemini_handoff.sh push … --pr <N>` with the session's open PR, then
+  `subscribe_pr_activity` on it; Gemini queues only `notify_claude`, the worker comments `@claude [GEMINI-RESULT]` on
+  that PR, and the comment wakes this session. No second Claude runs.
 - **One working session at a time;** a second only for an independent review, with no repo, archived when done.
 - Effort `high`/`xhigh` to build, `max` for fact-checks and final reviews. Ask before anything paid, outward-facing or
   destructive. Secrets stay in the environment, never in git, chat or docs.
