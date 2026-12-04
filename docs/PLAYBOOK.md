@@ -714,20 +714,15 @@ proxy does not restrict. The owner still sees every job and gets a notification 
   connector reads both). Read the log, pull the files, look at every one. A failed job is reported to the owner in one
   line with the log's reason; never resubmitted blind (the owner's Studio-Retry widget re-queues failed jobs). No log
   after 10 minutes: the phone is offline or the worker stopped; say so once and carry on with other work.
-- **The two-way loop with Gemini:** Claude sends the `[GEMINI-HANDOFF]` (§13.3). Gemini saves `from_gemini` at the
-  exact path, emails `[GEMINI-RESULT]` and queues **one `notify_claude` job** (the only job Gemini ever writes):
-  `{"action": "notify_claude", "repo": "Be-Practical-with-Kishore", "slug": "<slug>", "task_type": "<task>", "verdict": "<verdict>",
-  "doc_url": "<Drive link of from_gemini>", "summary": "<one line>"}`. The worker comments
-  `@claude [GEMINI-RESULT] <repo> <slug> <task>` on the open issue `[STUDIO-BRIDGE] <slug>` (it opens one if none),
-  as the owner's GitHub login; `.github/workflows/claude-bridge.yml` wakes Claude Code on that comment: it pulls the
-  reply, writes `review/gemini_<task>_check.md`, pushes a branch with a draft PR, answers on the issue and stops.
-  It never merges, renders, uploads or passes an owner gate. *Why the job, not a watcher:* the worker has no
-  `from_gemini` watcher; without the job nothing posts. The worker skips a second `notify_claude` for the same repo
-  within 300 s (anti-loop), so a second reply that close still arrives by email: the 10-minute check-in reads Gmail too.
-  A session that is already open when the comment lands does the check itself and closes the bridge PR.
-  Needs the repo secret `CLAUDE_CODE_OAUTH_TOKEN` (the owner's `claude setup-token`, subscription usage, no API bill);
-  optional `CLAUDE_CODE_OAUTH_TOKEN_2` and `_3` from the owner's other Claude accounts take over when account 1 fails
-  or hits its usage limit (owner, 4 DEC 2026).
+- **The two-way loop with Gemini (owner, 4 DEC 2026: "when Gemini is done, notify you; that's it"):** the session
+  pushes the request with `scripts/gemini_handoff.sh push <slug> <task> --pr <N>`, N being its own open PR (open a
+  draft PR for the branch first if there is none), and calls `subscribe_pr_activity` on that PR. `push` appends the
+  exact `notify_claude` job to the request. Gemini saves `from_gemini`, emails `[GEMINI-RESULT]` and queues that one job
+  (the only job Gemini ever writes). The worker comments `@claude [GEMINI-RESULT] <repo> <slug> <task>` on PR N, and
+  the comment wakes the same session, which runs `pull` and checks the reply (§13.3). No second Claude runs anywhere.
+  *Why the job, not a watcher:* the worker has no `from_gemini` watcher; without the job nothing posts. Without `--pr`
+  the worker comments on the issue `[STUDIO-BRIDGE] <slug>` instead, which wakes nobody: the 10-minute check-in reads
+  it. The worker skips a second `notify_claude` for the same repo within 300 s, so the check-in also reads Gmail.
 - Owner gates still stop the work: a bridge comment is a signal that a reply exists, never an approval.
 
 ## 12. Sound and music
