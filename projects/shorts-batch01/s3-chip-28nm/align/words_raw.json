@@ -1,0 +1,1050 @@
+{
+ "duration": 36.362,
+ "fps": 60,
+ "matched": 92,
+ "total": 94,
+ "words": [
+  {
+   "i": 0,
+   "w": "India's",
+   "sent": 0,
+   "start": 0.05,
+   "end": 0.5,
+   "heard": true,
+   "f0": 3,
+   "f1": 30
+  },
+  {
+   "i": 1,
+   "w": "first",
+   "sent": 0,
+   "start": 0.5,
+   "end": 0.84,
+   "heard": true,
+   "f0": 30,
+   "f1": 50
+  },
+  {
+   "i": 2,
+   "w": "big",
+   "sent": 0,
+   "start": 0.94,
+   "end": 1.26,
+   "heard": true,
+   "f0": 56,
+   "f1": 76
+  },
+  {
+   "i": 3,
+   "w": "chip",
+   "sent": 0,
+   "start": 1.35,
+   "end": 1.52,
+   "heard": true,
+   "f0": 81,
+   "f1": 91
+  },
+  {
+   "i": 4,
+   "w": "fab,",
+   "sent": 0,
+   "start": 1.65,
+   "end": 1.84,
+   "heard": true,
+   "f0": 99,
+   "f1": 110
+  },
+  {
+   "i": 5,
+   "w": "in",
+   "sent": 0,
+   "start": 2.12,
+   "end": 2.3,
+   "heard": true,
+   "f0": 127,
+   "f1": 138
+  },
+  {
+   "i": 6,
+   "w": "Dholera,",
+   "sent": 0,
+   "start": 2.3,
+   "end": 2.7,
+   "heard": true,
+   "f0": 138,
+   "f1": 162
+  },
+  {
+   "i": 7,
+   "w": "Gujarat,",
+   "sent": 0,
+   "start": 2.82,
+   "end": 3.08,
+   "heard": true,
+   "f0": 169,
+   "f1": 185
+  },
+  {
+   "i": 8,
+   "w": "costs",
+   "sent": 0,
+   "start": 3.62,
+   "end": 3.76,
+   "heard": true,
+   "f0": 217,
+   "f1": 226
+  },
+  {
+   "i": 9,
+   "w": "ninety-one",
+   "sent": 0,
+   "heard": false,
+   "start": 4.02,
+   "end": 4.84,
+   "f0": 241,
+   "f1": 290
+  },
+  {
+   "i": 10,
+   "w": "thousand",
+   "sent": 0,
+   "start": 4.84,
+   "end": 5.22,
+   "heard": true,
+   "f0": 290,
+   "f1": 313
+  },
+  {
+   "i": 11,
+   "w": "crore.",
+   "sent": 0,
+   "start": 5.34,
+   "end": 5.52,
+   "heard": true,
+   "f0": 320,
+   "f1": 331
+  },
+  {
+   "i": 12,
+   "w": "Its",
+   "sent": 1,
+   "start": 6.05,
+   "end": 6.15,
+   "heard": true,
+   "f0": 363,
+   "f1": 369
+  },
+  {
+   "i": 13,
+   "w": "finest",
+   "sent": 1,
+   "start": 6.2,
+   "end": 6.52,
+   "heard": true,
+   "f0": 372,
+   "f1": 391
+  },
+  {
+   "i": 14,
+   "w": "chips?",
+   "sent": 1,
+   "start": 6.52,
+   "end": 6.82,
+   "heard": true,
+   "f0": 391,
+   "f1": 409
+  },
+  {
+   "i": 15,
+   "w": "Twenty-eight",
+   "sent": 2,
+   "heard": false,
+   "start": 7.58,
+   "end": 7.75,
+   "f0": 455,
+   "f1": 465
+  },
+  {
+   "i": 16,
+   "w": "nanometres.",
+   "sent": 2,
+   "start": 8.47,
+   "end": 8.62,
+   "heard": true,
+   "f0": 508,
+   "f1": 517
+  },
+  {
+   "i": 17,
+   "w": "The",
+   "sent": 3,
+   "start": 9.16,
+   "end": 9.26,
+   "heard": true,
+   "f0": 550,
+   "f1": 556
+  },
+  {
+   "i": 18,
+   "w": "top",
+   "sent": 3,
+   "start": 9.32,
+   "end": 9.5,
+   "heard": true,
+   "f0": 559,
+   "f1": 570
+  },
+  {
+   "i": 19,
+   "w": "chip",
+   "sent": 3,
+   "start": 9.55,
+   "end": 9.68,
+   "heard": true,
+   "f0": 573,
+   "f1": 581
+  },
+  {
+   "i": 20,
+   "w": "in",
+   "sent": 3,
+   "start": 9.68,
+   "end": 9.86,
+   "heard": true,
+   "f0": 581,
+   "f1": 592
+  },
+  {
+   "i": 21,
+   "w": "your",
+   "sent": 3,
+   "start": 9.86,
+   "end": 10.08,
+   "heard": true,
+   "f0": 592,
+   "f1": 605
+  },
+  {
+   "i": 22,
+   "w": "phone",
+   "sent": 3,
+   "start": 10.08,
+   "end": 10.4,
+   "heard": true,
+   "f0": 605,
+   "f1": 624
+  },
+  {
+   "i": 23,
+   "w": "could",
+   "sent": 3,
+   "start": 10.58,
+   "end": 10.68,
+   "heard": true,
+   "f0": 635,
+   "f1": 641
+  },
+  {
+   "i": 24,
+   "w": "be",
+   "sent": 3,
+   "start": 10.68,
+   "end": 10.9,
+   "heard": true,
+   "f0": 641,
+   "f1": 654
+  },
+  {
+   "i": 25,
+   "w": "three.",
+   "sent": 3,
+   "start": 10.95,
+   "end": 11.2,
+   "heard": true,
+   "f0": 657,
+   "f1": 672
+  },
+  {
+   "i": 26,
+   "w": "Tell",
+   "sent": 4,
+   "start": 11.82,
+   "end": 11.92,
+   "heard": true,
+   "f0": 709,
+   "f1": 715
+  },
+  {
+   "i": 27,
+   "w": "me,",
+   "sent": 4,
+   "start": 11.92,
+   "end": 12.1,
+   "heard": true,
+   "f0": 715,
+   "f1": 726
+  },
+  {
+   "i": 28,
+   "w": "did",
+   "sent": 4,
+   "start": 12.5,
+   "end": 12.6,
+   "heard": true,
+   "f0": 750,
+   "f1": 756
+  },
+  {
+   "i": 29,
+   "w": "we",
+   "sent": 4,
+   "start": 12.6,
+   "end": 12.74,
+   "heard": true,
+   "f0": 756,
+   "f1": 764
+  },
+  {
+   "i": 30,
+   "w": "buy",
+   "sent": 4,
+   "start": 12.78,
+   "end": 12.92,
+   "heard": true,
+   "f0": 767,
+   "f1": 775
+  },
+  {
+   "i": 31,
+   "w": "old",
+   "sent": 4,
+   "start": 13.07,
+   "end": 13.26,
+   "heard": true,
+   "f0": 784,
+   "f1": 796
+  },
+  {
+   "i": 32,
+   "w": "technology?",
+   "sent": 4,
+   "start": 13.32,
+   "end": 13.68,
+   "heard": true,
+   "f0": 799,
+   "f1": 821
+  },
+  {
+   "i": 33,
+   "w": "Wait,",
+   "sent": 5,
+   "start": 14.29,
+   "end": 14.48,
+   "heard": true,
+   "f0": 857,
+   "f1": 869
+  },
+  {
+   "i": 34,
+   "w": "before",
+   "sent": 5,
+   "start": 14.82,
+   "end": 15.04,
+   "heard": true,
+   "f0": 889,
+   "f1": 902
+  },
+  {
+   "i": 35,
+   "w": "you",
+   "sent": 5,
+   "start": 15.04,
+   "end": 15.16,
+   "heard": true,
+   "f0": 902,
+   "f1": 910
+  },
+  {
+   "i": 36,
+   "w": "decide.",
+   "sent": 5,
+   "start": 15.16,
+   "end": 15.46,
+   "heard": true,
+   "f0": 910,
+   "f1": 928
+  },
+  {
+   "i": 37,
+   "w": "See,",
+   "sent": 6,
+   "start": 15.98,
+   "end": 16.18,
+   "heard": true,
+   "f0": 959,
+   "f1": 971
+  },
+  {
+   "i": 38,
+   "w": "its",
+   "sent": 6,
+   "start": 16.56,
+   "end": 16.68,
+   "heard": true,
+   "f0": 994,
+   "f1": 1001
+  },
+  {
+   "i": 39,
+   "w": "printed",
+   "sent": 6,
+   "start": 16.78,
+   "end": 17.04,
+   "heard": true,
+   "f0": 1007,
+   "f1": 1022
+  },
+  {
+   "i": 40,
+   "w": "lines",
+   "sent": 6,
+   "start": 17.04,
+   "end": 17.38,
+   "heard": true,
+   "f0": 1022,
+   "f1": 1043
+  },
+  {
+   "i": 41,
+   "w": "are",
+   "sent": 6,
+   "start": 17.38,
+   "end": 17.6,
+   "heard": true,
+   "f0": 1043,
+   "f1": 1056
+  },
+  {
+   "i": 42,
+   "w": "over",
+   "sent": 6,
+   "start": 17.6,
+   "end": 17.86,
+   "heard": true,
+   "f0": 1056,
+   "f1": 1072
+  },
+  {
+   "i": 43,
+   "w": "two",
+   "sent": 6,
+   "start": 18.04,
+   "end": 18.18,
+   "heard": true,
+   "f0": 1082,
+   "f1": 1091
+  },
+  {
+   "i": 44,
+   "w": "thousand",
+   "sent": 6,
+   "start": 18.3,
+   "end": 18.66,
+   "heard": true,
+   "f0": 1098,
+   "f1": 1120
+  },
+  {
+   "i": 45,
+   "w": "times",
+   "sent": 6,
+   "start": 18.66,
+   "end": 19.16,
+   "heard": true,
+   "f0": 1120,
+   "f1": 1150
+  },
+  {
+   "i": 46,
+   "w": "thinner",
+   "sent": 6,
+   "start": 19.21,
+   "end": 19.42,
+   "heard": true,
+   "f0": 1153,
+   "f1": 1165
+  },
+  {
+   "i": 47,
+   "w": "than",
+   "sent": 6,
+   "start": 19.42,
+   "end": 19.62,
+   "heard": true,
+   "f0": 1165,
+   "f1": 1177
+  },
+  {
+   "i": 48,
+   "w": "a",
+   "sent": 6,
+   "start": 19.62,
+   "end": 19.78,
+   "heard": true,
+   "f0": 1177,
+   "f1": 1187
+  },
+  {
+   "i": 49,
+   "w": "hair.",
+   "sent": 6,
+   "start": 19.78,
+   "end": 20.06,
+   "heard": true,
+   "f0": 1187,
+   "f1": 1204
+  },
+  {
+   "i": 50,
+   "w": "Most",
+   "sent": 7,
+   "start": 20.58,
+   "end": 20.82,
+   "heard": true,
+   "f0": 1235,
+   "f1": 1249
+  },
+  {
+   "i": 51,
+   "w": "chips",
+   "sent": 7,
+   "start": 20.82,
+   "end": 21.04,
+   "heard": true,
+   "f0": 1249,
+   "f1": 1262
+  },
+  {
+   "i": 52,
+   "w": "in",
+   "sent": 7,
+   "start": 21.04,
+   "end": 21.32,
+   "heard": true,
+   "f0": 1262,
+   "f1": 1279
+  },
+  {
+   "i": 53,
+   "w": "defence,",
+   "sent": 7,
+   "start": 21.32,
+   "end": 21.7,
+   "heard": true,
+   "f0": 1279,
+   "f1": 1302
+  },
+  {
+   "i": 54,
+   "w": "cars",
+   "sent": 7,
+   "start": 22.06,
+   "end": 22.3,
+   "heard": true,
+   "f0": 1324,
+   "f1": 1338
+  },
+  {
+   "i": 55,
+   "w": "and",
+   "sent": 7,
+   "start": 22.3,
+   "end": 22.56,
+   "heard": true,
+   "f0": 1338,
+   "f1": 1354
+  },
+  {
+   "i": 56,
+   "w": "hospitals",
+   "sent": 7,
+   "start": 22.84,
+   "end": 23.04,
+   "heard": true,
+   "f0": 1370,
+   "f1": 1382
+  },
+  {
+   "i": 57,
+   "w": "are",
+   "sent": 7,
+   "start": 23.3,
+   "end": 23.42,
+   "heard": true,
+   "f0": 1398,
+   "f1": 1405
+  },
+  {
+   "i": 58,
+   "w": "bigger",
+   "sent": 7,
+   "start": 23.42,
+   "end": 23.58,
+   "heard": true,
+   "f0": 1405,
+   "f1": 1415
+  },
+  {
+   "i": 59,
+   "w": "than",
+   "sent": 7,
+   "start": 23.58,
+   "end": 23.84,
+   "heard": true,
+   "f0": 1415,
+   "f1": 1430
+  },
+  {
+   "i": 60,
+   "w": "ninety",
+   "sent": 7,
+   "start": 23.84,
+   "end": 24.28,
+   "heard": true,
+   "f0": 1430,
+   "f1": 1457
+  },
+  {
+   "i": 61,
+   "w": "nanometres,",
+   "sent": 7,
+   "start": 24.28,
+   "end": 24.94,
+   "heard": true,
+   "f0": 1457,
+   "f1": 1496
+  },
+  {
+   "i": 62,
+   "w": "an",
+   "sent": 7,
+   "start": 25.14,
+   "end": 25.24,
+   "heard": true,
+   "f0": 1508,
+   "f1": 1514
+  },
+  {
+   "i": 63,
+   "w": "American",
+   "sent": 7,
+   "start": 25.24,
+   "end": 25.6,
+   "heard": true,
+   "f0": 1514,
+   "f1": 1536
+  },
+  {
+   "i": 64,
+   "w": "survey",
+   "sent": 7,
+   "start": 25.6,
+   "end": 25.88,
+   "heard": true,
+   "f0": 1536,
+   "f1": 1553
+  },
+  {
+   "i": 65,
+   "w": "found.",
+   "sent": 7,
+   "start": 25.88,
+   "end": 26.3,
+   "heard": true,
+   "f0": 1553,
+   "f1": 1578
+  },
+  {
+   "i": 66,
+   "w": "By",
+   "sent": 8,
+   "start": 26.74,
+   "end": 26.86,
+   "heard": true,
+   "f0": 1604,
+   "f1": 1612
+  },
+  {
+   "i": 67,
+   "w": "one",
+   "sent": 8,
+   "start": 26.86,
+   "end": 27.08,
+   "heard": true,
+   "f0": 1612,
+   "f1": 1625
+  },
+  {
+   "i": 68,
+   "w": "estimate,",
+   "sent": 8,
+   "start": 27.26,
+   "end": 27.46,
+   "heard": true,
+   "f0": 1636,
+   "f1": 1648
+  },
+  {
+   "i": 69,
+   "w": "a",
+   "sent": 8,
+   "start": 27.9,
+   "end": 27.9,
+   "heard": true,
+   "f0": 1674,
+   "f1": 1674
+  },
+  {
+   "i": 70,
+   "w": "two",
+   "sent": 8,
+   "start": 28.05,
+   "end": 28.2,
+   "heard": true,
+   "f0": 1683,
+   "f1": 1692
+  },
+  {
+   "i": 71,
+   "w": "nanometre",
+   "sent": 8,
+   "start": 28.2,
+   "end": 28.8,
+   "heard": true,
+   "f0": 1692,
+   "f1": 1728
+  },
+  {
+   "i": 72,
+   "w": "fab",
+   "sent": 8,
+   "start": 28.8,
+   "end": 29.1,
+   "heard": true,
+   "f0": 1728,
+   "f1": 1746
+  },
+  {
+   "i": 73,
+   "w": "costs",
+   "sent": 8,
+   "start": 29.3,
+   "end": 29.56,
+   "heard": true,
+   "f0": 1758,
+   "f1": 1774
+  },
+  {
+   "i": 74,
+   "w": "two",
+   "sent": 8,
+   "start": 29.8,
+   "end": 29.92,
+   "heard": true,
+   "f0": 1788,
+   "f1": 1795
+  },
+  {
+   "i": 75,
+   "w": "and",
+   "sent": 8,
+   "start": 29.92,
+   "end": 30.08,
+   "heard": true,
+   "f0": 1795,
+   "f1": 1805
+  },
+  {
+   "i": 76,
+   "w": "a",
+   "sent": 8,
+   "start": 30.08,
+   "end": 30.2,
+   "heard": true,
+   "f0": 1805,
+   "f1": 1812
+  },
+  {
+   "i": 77,
+   "w": "half",
+   "sent": 8,
+   "start": 30.2,
+   "end": 30.52,
+   "heard": true,
+   "f0": 1812,
+   "f1": 1831
+  },
+  {
+   "i": 78,
+   "w": "Dholeras.",
+   "sent": 8,
+   "start": 30.52,
+   "end": 31.12,
+   "heard": true,
+   "f0": 1831,
+   "f1": 1867
+  },
+  {
+   "i": 79,
+   "w": "If",
+   "sent": 9,
+   "start": 31.57,
+   "end": 31.66,
+   "heard": true,
+   "f0": 1894,
+   "f1": 1900
+  },
+  {
+   "i": 80,
+   "w": "you",
+   "sent": 9,
+   "start": 31.66,
+   "end": 31.76,
+   "heard": true,
+   "f0": 1900,
+   "f1": 1906
+  },
+  {
+   "i": 81,
+   "w": "want",
+   "sent": 9,
+   "start": 31.76,
+   "end": 31.92,
+   "heard": true,
+   "f0": 1906,
+   "f1": 1915
+  },
+  {
+   "i": 82,
+   "w": "the",
+   "sent": 9,
+   "start": 31.92,
+   "end": 32.1,
+   "heard": true,
+   "f0": 1915,
+   "f1": 1926
+  },
+  {
+   "i": 83,
+   "w": "real",
+   "sent": 9,
+   "start": 32.1,
+   "end": 32.36,
+   "heard": true,
+   "f0": 1926,
+   "f1": 1942
+  },
+  {
+   "i": 84,
+   "w": "reasons",
+   "sent": 9,
+   "start": 32.36,
+   "end": 32.8,
+   "heard": true,
+   "f0": 1942,
+   "f1": 1968
+  },
+  {
+   "i": 85,
+   "w": "without",
+   "sent": 9,
+   "start": 33.0,
+   "end": 33.24,
+   "heard": true,
+   "f0": 1980,
+   "f1": 1994
+  },
+  {
+   "i": 86,
+   "w": "the",
+   "sent": 9,
+   "start": 33.24,
+   "end": 33.46,
+   "heard": true,
+   "f0": 1994,
+   "f1": 2008
+  },
+  {
+   "i": 87,
+   "w": "noise,",
+   "sent": 9,
+   "start": 33.46,
+   "end": 33.72,
+   "heard": true,
+   "f0": 2008,
+   "f1": 2023
+  },
+  {
+   "i": 88,
+   "w": "subscribe",
+   "sent": 9,
+   "start": 34.1,
+   "end": 34.44,
+   "heard": true,
+   "f0": 2046,
+   "f1": 2066
+  },
+  {
+   "i": 89,
+   "w": "to",
+   "sent": 9,
+   "start": 34.62,
+   "end": 34.7,
+   "heard": true,
+   "f0": 2077,
+   "f1": 2082
+  },
+  {
+   "i": 90,
+   "w": "Be",
+   "sent": 9,
+   "start": 34.7,
+   "end": 34.94,
+   "heard": true,
+   "f0": 2082,
+   "f1": 2096
+  },
+  {
+   "i": 91,
+   "w": "Practical",
+   "sent": 9,
+   "start": 35.33,
+   "end": 35.4,
+   "heard": true,
+   "f0": 2120,
+   "f1": 2124
+  },
+  {
+   "i": 92,
+   "w": "with",
+   "sent": 9,
+   "start": 35.4,
+   "end": 35.7,
+   "heard": true,
+   "f0": 2124,
+   "f1": 2142
+  },
+  {
+   "i": 93,
+   "w": "Kishore.",
+   "sent": 9,
+   "start": 35.75,
+   "end": 36.14,
+   "heard": true,
+   "f0": 2145,
+   "f1": 2168
+  }
+ ],
+ "sentences": [
+  {
+   "i": 0,
+   "text": "India's first big chip fab, in Dholera, Gujarat, costs ninety-one thousand crore.",
+   "w0": 0,
+   "w1": 11,
+   "start": 0.05,
+   "end": 5.52,
+   "f0": 3,
+   "f1": 331
+  },
+  {
+   "i": 1,
+   "text": "Its finest chips?",
+   "w0": 12,
+   "w1": 14,
+   "start": 6.05,
+   "end": 6.82,
+   "f0": 363,
+   "f1": 409
+  },
+  {
+   "i": 2,
+   "text": "Twenty-eight nanometres.",
+   "w0": 15,
+   "w1": 16,
+   "start": 7.58,
+   "end": 8.62,
+   "f0": 455,
+   "f1": 517
+  },
+  {
+   "i": 3,
+   "text": "The top chip in your phone could be three.",
+   "w0": 17,
+   "w1": 25,
+   "start": 9.16,
+   "end": 11.2,
+   "f0": 550,
+   "f1": 672
+  },
+  {
+   "i": 4,
+   "text": "Tell me, did we buy old technology?",
+   "w0": 26,
+   "w1": 32,
+   "start": 11.82,
+   "end": 13.68,
+   "f0": 709,
+   "f1": 821
+  },
+  {
+   "i": 5,
+   "text": "Wait, before you decide.",
+   "w0": 33,
+   "w1": 36,
+   "start": 14.29,
+   "end": 15.46,
+   "f0": 857,
+   "f1": 928
+  },
+  {
+   "i": 6,
+   "text": "See, its printed lines are over two thousand times thinner than a hair.",
+   "w0": 37,
+   "w1": 49,
+   "start": 15.98,
+   "end": 20.06,
+   "f0": 959,
+   "f1": 1204
+  },
+  {
+   "i": 7,
+   "text": "Most chips in defence, cars and hospitals are bigger than ninety nanometres, an American survey found.",
+   "w0": 50,
+   "w1": 65,
+   "start": 20.58,
+   "end": 26.3,
+   "f0": 1235,
+   "f1": 1578
+  },
+  {
+   "i": 8,
+   "text": "By one estimate, a two nanometre fab costs two and a half Dholeras.",
+   "w0": 66,
+   "w1": 78,
+   "start": 26.74,
+   "end": 31.12,
+   "f0": 1604,
+   "f1": 1867
+  },
+  {
+   "i": 9,
+   "text": "If you want the real reasons without the noise, subscribe to Be Practical with Kishore.",
+   "w0": 79,
+   "w1": 93,
+   "start": 31.57,
+   "end": 36.14,
+   "f0": 1894,
+   "f1": 2168
+  }
+ ]
+}
