@@ -133,3 +133,12 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   `review/review.md`: no flashes, clean seams, 10 freezes on drawn scenes, all fixed → **r02** (run 47306479277).
 - **Next:** measure r02 → Gemini `cut-audit` (an MP3/480p proxy under 10 MB is not possible for video; share the
   720p from Drive) → independent viewer review → the owner approves the cut → 4K once.
+
+## 4 DEC 4:00 PM IST: r03, Gemini cut audit, r04
+- **r03** (run 47311395992): r02's picture with the polished-voice mix: −14.1 LUFS, −2.4 dBTP, 591.8 s.
+  Drive `renders/grid7pm_r03_720p.mp4`.
+- **Gemini cut-audit** (PR #61 loop): FIXES_REQUIRED, audio and first minute PASS. Our check, item by item:
+  `review/gemini_cut-audit_check.md` (7 confirmed or partly, 1 not confirmed; long-hold notes kept for the viewer
+  review). Fixed in code: counter prefix and decimals, credits never stack across a dissolve, blank openings on three
+  drawn scenes, the foreign-looking 01#1 aerial replaced everywhere (03#274, 03#20), whole-India establishing maps.
+- **r04** (run 47316640278, picture only; the r03 mix is unchanged) → measure → independent viewer review → the owner.
