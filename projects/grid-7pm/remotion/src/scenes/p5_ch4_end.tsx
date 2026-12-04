@@ -98,7 +98,7 @@ export const p5: Part = {
 		clip(racks, 'px_racks', {tag: 'ILLUSTRATIVE FOOTAGE', from: [1.0, 0, 0], to: [1.14, 0, 0]}),
 		shot(pre(s0(168)), 'two clocks', (d, l) => (
 			<AbsoluteFill>
-				<Clip name="px_racks" dur={d} startAt={8} from={[1.14, 0, 0]} to={[1.2, 0, 0]} style={{filter: 'brightness(0.45) blur(3px)'}} />
+				<Clip name="px_racks" dur={d} startAt={8} from={[1.14, 0, 0]} to={[1.24, -60, 0]} ease={(t) => t} style={{filter: 'brightness(0.55) blur(3px)'}} />
 				<TwoClocks same={at(w0(168, 'same'), pre(s0(168)), l)} />
 			</AbsoluteFill>
 		), {credit: CR.px, tag: 'ILLUSTRATIVE FOOTAGE'}),

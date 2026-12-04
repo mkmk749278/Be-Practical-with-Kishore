@@ -45,6 +45,7 @@ export const p4: Part = {
 		shot(pre(w0(106, 'central')), 'cea cover', (d) => <DocPage id="cea_cover" dur={d} sweeps={[]} label={CEA} />),
 		// S108–S109: Farakka and Jhajjar on the map; push into the Jhajjar towers at dusk
 		shot(wmap, 'witness map', (d, l) => (
+			<Cam dur={d} from={[1.0, 0, 0]} to={[1.1, -40, 0]} ease={(t) => t}>
 			<MapScene
 				keys={[{...camFit([LL.farakka, LL.jhajjar], 340, 0)}]}
 				pins={[
@@ -52,6 +53,7 @@ export const p4: Part = {
 					{ll: LL.jhajjar, at: at(w0(109, 'jhajjar'), wmap, l), label: 'JHAJJAR', sub: 'HARYANA · 13 YEARS', side: 'right'},
 				]}
 			/>
+			</Cam>
 		)),
 		shot(pre(w0(109, 'thirteen')), 'jhajjar photo', (d) => (
 			<Cam dur={d} from={[1.02, 0, 0]} to={[1.12, 30, 0]} ease={(t) => t}>

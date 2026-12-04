@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import type {Part} from '../Film';
-import {Clip} from '../parts/kit';
+import {Cam, Clip} from '../parts/kit';
 import {Backdrop, Bend, Bulb, Clock, DeskTop, Evenings, SplitHorizon} from '../parts/motifs';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
@@ -49,9 +49,11 @@ export const p1: Part = {
 		// S12–S14: two bulbs over the desk, the same unit at two hours of the same day
 		shot(s12, 'two bulbs', (d, l) => (
 			<AbsoluteFill style={{background: `radial-gradient(ellipse 80% 70% at 50% 30%, #141a24, ${C.night})`}}>
+				<Cam dur={d} from={[1.0, 0, 0]} to={[1.1, 0, 30]} ease={(t) => t}>
 				<DeskTop y={800} />
 				<Bulb x={640} on={0} lit={1e9} dimLevel={0.22} tag="₹1.56" tagAt={at(w0(12, 'one'), s12, l)} sub="1 PM" />
 				<Bulb x={1280} on={0} lit={at(w0(13, 'half'), s12, l)} dimLevel={0.05} tag="₹10" tagAt={at(w0(13, 'ten'), s12, l)} sub="6:30 PM" />
+				</Cam>
 			</AbsoluteFill>
 		)),
 		// S15: the city at night; 61 evenings, 36 of them short

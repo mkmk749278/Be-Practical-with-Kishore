@@ -239,9 +239,12 @@ export const Plate: React.FC<{children?: React.ReactNode; dur: number; seed?: st
 	base = 'desk',
 }) => {
 	const sheet = base === 'sheet';
+	// a drawn plate never holds still (PLAYBOOK §9: no still over 1.5 s; r01 freeze scan): at least a 7% push,
+	// a sideways drift, and a linear move so it keeps moving to its last frame
+	const end: [number, number, number] = [Math.max(to[0], from[0] + 0.07), to[1] === from[1] ? from[1] - 40 : to[1], to[2]];
 	return (
 		<AbsoluteFill style={{background: sheet ? '#17130e' : '#07090d'}}>
-			<Cam dur={dur} from={from} to={to} seed={seed}>
+			<Cam dur={dur} from={from} to={end} seed={seed} ease={(t) => t}>
 				<AbsoluteFill style={{transform: 'perspective(2400px) rotateX(8deg)', transformOrigin: '50% 55%'}}>
 					<svg width="1920" height="1080" style={{position: 'absolute'}}>
 						<defs>
