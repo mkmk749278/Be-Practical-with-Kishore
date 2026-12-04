@@ -725,7 +725,9 @@ proxy does not restrict. The owner still sees every job and gets a notification 
   `from_gemini` watcher; without the job nothing posts. The worker skips a second `notify_claude` for the same repo
   within 300 s (anti-loop), so a second reply that close still arrives by email: the 10-minute check-in reads Gmail too.
   A session that is already open when the comment lands does the check itself and closes the bridge PR.
-  Needs the repo secret `CLAUDE_CODE_OAUTH_TOKEN` (the owner's `claude setup-token`, subscription usage, no API bill).
+  Needs the repo secret `CLAUDE_CODE_OAUTH_TOKEN` (the owner's `claude setup-token`, subscription usage, no API bill);
+  optional `CLAUDE_CODE_OAUTH_TOKEN_2` and `_3` from the owner's other Claude accounts take over when account 1 fails
+  or hits its usage limit (owner, 4 DEC 2026).
 - Owner gates still stop the work: a bridge comment is a signal that a reply exists, never an approval.
 
 ## 12. Sound and music
