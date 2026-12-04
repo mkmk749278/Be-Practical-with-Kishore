@@ -125,4 +125,14 @@ inverter battery at home growing into a mountain), data racks are a labelled sto
 1. Pinnapuram IRESP: an official Greenko or AP government clip (one span ≤ 5 s) or the PIB photo.
 2. A data hall: a licensed stock clip (Pexels/Pixabay), labelled ILLUSTRATIVE FOOTAGE.
 3. A ceiling fan turning in an Indian home at night (Pexels search or our own Remotion/Three.js fan).
-4. Farakka and Jhajjar plants: Commons photos for the two witnesses (named units).
+4. ~~Farakka and Jhajjar plants~~ (4 DEC): **Jhajjar found**, `C01` Commons "Haryana Thermal Power Plant India 2012"
+   (Vikramdeep Sidhu, CC BY 2.0): three cooling towers and two chimneys at dusk over water, gitignored
+   `assets/commons/`. **No usable Farakka photo on Commons** (searched "Farakka", "Farakka NTPC", "Farakka Super
+   Thermal Power Station"; "Murshidabad NTPC" is Sagardighi, a different plant: rejected). Decision: the CEA beat
+   (s.65) opens on the official India map with two pins, Farakka (West Bengal) and Jhajjar (Haryana), then pushes
+   into C01 on "One at Jhajjar, thirteen". Farakka stays a pin; no other plant is passed off as it.
+
+## H3 decision (4 DEC)
+The noon-to-dusk "same country, same day" pair (s.1–2) is built in Remotion from two real shots, not Blender:
+01#53 (solar park, noon) slides into 03#31 (Kanti at blue hour) behind a moving sunset wipe (§9.1 real before made).
+Blender keeps H1 (header, weld) and H2 (runner).

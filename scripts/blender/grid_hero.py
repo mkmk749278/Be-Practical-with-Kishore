@@ -29,7 +29,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catapult_hero2 import (  # noqa: E402
     aim_cam, args, box, crack_curve, cyl, emit_socket, haze, keys, light, mat, pbr, render, setup, smooth,
     sphere, torus, track_cam, track_obj, world_hdri)
-import ph_assets  # noqa: E402
 
 HOT = (0.9, 0.20, 0.035)     # dull red-orange glow of hot steel (linear)
 
