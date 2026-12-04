@@ -9,6 +9,7 @@
 #                                                              --pr N: the session's open PR; Gemini's notify_claude
 #                                                              job comments there and the subscribed session wakes
 #                                                              lint, upload attachments + request, print the email
+#   scripts/gemini_handoff.sh reply  <slug> <task> MSG.md [--pr N]   answer Gemini's QUESTION or PROPOSAL (round 1-4)
 #   scripts/gemini_handoff.sh pull   <slug> [DEST.md]          newest reply newer than the request -> projects/<slug>/review/gemini_<task>.md
 #   scripts/gemini_handoff.sh status <slug>                    what is in the film's Drive handoff/ folder
 #
@@ -34,6 +35,19 @@ HAND="${DRIVE_PREFIX}${slug}/handoff"
 LOCAL="$ROOT/${LOCAL_PREFIX}${slug}"
 ist() { python3 -c 'import datetime as d; print((d.datetime.now(d.timezone.utc)+d.timedelta(hours=5,minutes=30)).strftime("%Y-%m-%d %H:%M IST"))'; }
 check_task() { [[ " $TASKS " == *" $1 "* ]] || { echo "unknown task '$1' (one of: $TASKS)" >&2; exit 2; }; }
+
+if [[ $cmd == reply ]]; then
+  # Answer Gemini inside the same handoff (owner, 4 DEC 2026: Gemini can ask, and the two can decide together).
+  # Appends "## Claude's reply, round N" to the request and pushes it again; Gemini is woken by the printed email.
+  task=${2:?task}; check_task "$task"; msg=${3:?file with the reply}; shift 3
+  req="$LOCAL/handoff/to_gemini.md"
+  [[ -f $req ]] || { echo "no request $req: start with: $0 new $slug $task" >&2; exit 2; }
+  [[ -f $msg ]] || { echo "no reply file $msg" >&2; exit 2; }
+  n=$(( $(grep -c "^## Claude's reply, round " "$req" || true) + 1 ))
+  (( n <= 4 )) || { echo "round $n: four rounds are the limit; take the open question to the owner" >&2; exit 2; }
+  { printf "\n## Claude's reply, round %s (%s)\n" "$n" "$(ist)"; cat "$msg"; } >> "$req"
+  exec "$0" push "$slug" "$task" "$@"
+fi
 
 if [[ $cmd == new ]]; then
   task=${2:?task}; check_task "$task"
@@ -197,6 +211,11 @@ for line in text.splitlines()[:20]:
 task = fm.get("task_type", "reply").split("#")[0].strip()
 out = dest or os.path.join(local, "review", f"gemini_{task}.md")
 os.makedirs(os.path.dirname(out), exist_ok=True)
+if os.path.exists(out) and open(out, encoding="utf-8").read() != text:  # keep every round of the conversation
+    k = 1
+    while os.path.exists(out[:-3] + f"_r{k}.md"):
+        k += 1
+    os.rename(out, out[:-3] + f"_r{k}.md")
 open(out, "w", encoding="utf-8").write(text)
 print(f"{f['Path']} ({f['ModTime']}) -> {out}")
 print(f"verdict: {fm.get('verdict', '(none given)')}   completed: {fm.get('completed_ist', '?')}")
