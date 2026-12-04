@@ -55,8 +55,7 @@ export const p2: Part = {
 			<DayGraph demandFrom={-200} wedgeFrom={-200} netFrom={-200} cursor={[0, 50, 675]} lowDot={at(w0(26, 'lowest'), pre(w0(26, 'lowest')) - 30, l)} />
 		), GRAPH_TAG, [1.05, 0, -10], [1.1, -60, -20]),
 		// S27: the sun began to fall
-		clip(pre(s0(27)), 'f03_1', {from: [1.02, 0, 0], to: [1.06, 0, 0]}),
-		clip(pre(w0(27, 'fall')), 'f05_149', {startAt: 1.0, from: [1.04, 0, 0], to: [1.12, 0, 20]}),
+		clip(pre(s0(27)), 'f05_149', {startAt: 1.0, from: [1.04, 0, 0], to: [1.12, 0, 20]}),
 		// S28–S29: did the heat leave with it? No.
 		clip(pre(s0(28)), 'f03_45', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		// S30–S31: your fan, your neighbour's air conditioner

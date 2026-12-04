@@ -70,13 +70,14 @@ export const p4: Part = {
 		clip(pre(s0(122)), 'f01_69', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		shot(wipe, 'curtail', (d, l) => <Curtail name="f01_53" dur={d} at={at(w0(122, 'switch'), wipe, l)} />, {credit: CR.grid, tag: 'ILLUSTRATION'}),
 		shot(pre(s0(124)), 'cea 23', (d) => <DocPage id="cea_23" dur={d} sweeps={[30]} focus={0} label={CEA} />),
-		// S125–S128: set piece: a quarter of Delhi's lights; thrown away at noon
-		clip(delhi, 'f05_15', {grade: 'night', from: [1.04, 0, 0], to: [1.1, 0, 0]}),
+		// S125–S128: set piece: the unused sun (S125), a quarter of Delhi's lights at India Gate (S126–S127); thrown away at noon
+		clip(delhi, 'f05_85', {from: [1.02, 0, 0], to: [1.1, -20, 0]}),
+		clip(pre(s0(126)), 'f05_15', {grade: 'night', from: [1.04, 0, 0], to: [1.1, 0, 0]}),
 		clip(pre(w0(128, 'thrown')), 'f02_40', {from: [1.0, 0, 0], to: [1.04, 0, 0], hard: true}),
 	],
 	overlays: [
 		tag(w0(94, 'shree'), s1(98), 'SHREE CEMENT · ≈ 150 MW', 140, 120, 48, C.ink),
-		cnt(w0(101, 'six'), w0(101, 'six') + 70, s1(101), 692, 'TUBE LEAKS', 140, 120, 96, C.accent),
+		cnt(w0(101, 'six'), w0(101, 'six') + 70, s1(101), 692, 'TUBE LEAKS', 140, 820, 96, C.accent),
 		tag(w0(103, 'fifty'), s1(103), "BELOW 55%: 'NOT POSSIBLE', SAYS NTPC", 140, 760, 44, C.ink),
 		tag(w0(106, 'central'), s1(106), 'CENTRAL ELECTRICITY AUTHORITY', 140, 860, 48, C.accent),
 		lab(w0(113, 'seventy'), s1(113) + 10, 'cause ring', <CauseRing at={0} />),

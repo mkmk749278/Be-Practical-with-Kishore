@@ -60,7 +60,7 @@ export const LoadLine: React.FC<{drawAt: number; bendAt?: number; climbAt?: numb
 			{rp > 0 ? (
 				<g opacity={rp}>
 					<line x1={PX0} y1={ly(40)} x2={PX0 + (PX1 - PX0) * rp} y2={ly(40)} stroke="#2a6db0" strokeWidth={4} strokeDasharray="18 12" />
-					<text x={PX1 + 24} y={ly(40) + 12} fontFamily={F.label} fontWeight={800} fontSize={40} fill="#2a6db0">
+					<text x={PX1} y={ly(40) - 18} textAnchor="end" fontFamily={F.label} fontWeight={800} fontSize={40} fill="#2a6db0">
 						40% RULES
 					</text>
 				</g>
@@ -68,7 +68,7 @@ export const LoadLine: React.FC<{drawAt: number; bendAt?: number; climbAt?: numb
 			{mp > 0 ? (
 				<g opacity={mp}>
 					<line x1={PX0} y1={ly(55)} x2={PX0 + (PX1 - PX0) * mp} y2={ly(55)} stroke="#b0402a" strokeWidth={6} />
-					<text x={PX1 + 24} y={ly(55) + 12} fontFamily={F.label} fontWeight={800} fontSize={40} fill="#b0402a">
+					<text x={PX1} y={ly(55) - 18} textAnchor="end" fontFamily={F.label} fontWeight={800} fontSize={40} fill="#b0402a">
 						55% MOST UNITS
 					</text>
 				</g>

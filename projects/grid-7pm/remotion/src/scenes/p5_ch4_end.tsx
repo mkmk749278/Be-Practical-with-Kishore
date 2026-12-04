@@ -75,8 +75,10 @@ export const p5: Part = {
 		// S141–S145: north to Tehri: the dam, the cavern's machines, the banner, the engineers, all four units
 		clip(pre(w0(141, 'tehri')), 'f05_9', {from: [1.02, 0, 0], to: [1.1, 0, 0]}),
 		clip(pre(s0(142)), 'f05_70', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
+		clip(pre(w0(142, 'turn')), 'f05_95', {from: [1.04, 0, 0], to: [1.1, 0, 0]}),
 		clip(pre(w0(143, 'variable')), 'f05_119', {from: [1.0, 0, 0], to: [1.04, 0, 0]}),
 		clip(pre(s0(144)), 'f05_118', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
+		clip(pre(w0(144, 'fixed')), 'f05_120', {from: [1.04, 0, 0], to: [1.1, 0, 0]}),
 		clip(pre(s0(145)), 'f05_106', {from: [1.02, 0, 0], to: [1.1, -20, 0]}),
 		// S146–S148: the H2 set piece: the runner pumps, slows, stops, turns the other way
 		// (render frame 120 lands on "uphill"; the slow begins at 240, the reverse at 420)
@@ -84,7 +86,7 @@ export const p5: Part = {
 		// S149–S153: how many does India have
 		draw(bar, 'storage bar', (d, l) => <StorageBar fillAt={at(w0(150, 'seven'), bar, l)} greyAt={at(w0(152, 'gujarat'), bar, l)} buildAt={at(w0(153, 'sixteen'), bar, l)} />, undefined, [1.0, 0, 0], [1.04, 0, 0]),
 		// S154–S155: you might say, Kishore, why not just batteries
-		clip(pre(s0(154)), 'f05_118', {startAt: 0.4, from: [1.1, 0, 0], to: [1.16, 0, 0]}),
+		clip(pre(s0(154)), 'f05_26', {from: [1.04, 0, 0], to: [1.12, 30, 0]}),
 		// S156–S157: California's evening swing
 		draw(cal, 'california', (d, l) => <Swing at={at(w0(156, 'california'), cal, l)} shrink={at(w0(157, 'twenty'), cal, l)} />, 'ILLUSTRATION', [1.0, 0, 0], [1.04, 0, 0]),
 		// S158–S161: and India? the glass and the bucket
@@ -109,7 +111,8 @@ export const p5: Part = {
 		// S179–S180: a number to remember: 300 GW next summer
 		clip(pre(s0(179)), 'f02_6', {grade: 'night', from: [1.02, 0, 0], to: [1.1, 0, 0]}),
 		// S181: tonight, when you switch on your fan
-		clip(pre(s0(181)), 'f03_25_26', {from: [1.02, 0, 0], to: [1.06, 0, 0]}),
+		clip(pre(s0(181)), 'f03_15', {grade: 'night', from: [1.02, 0, 0], to: [1.08, 0, 0]}),
+		clip(pre(w0(181, 'switch')), 'f03_25_26', {from: [1.02, 0, 0], to: [1.06, 0, 0]}),
 		shot(pre(w0(181, 'fan')), 'landing fan', (d) => <Fan3D start={0} push={[0, d]} />),
 		// S182–S185: the boiler climbing back (H1), the steel growing, Tehri's water falling (H2), for you
 		shot(pre(s0(182)), 'H1 climb', (d) => <Hero name="H1_header" dur={d} startAt={3.0} />, {tag: 'ILLUSTRATION'}),

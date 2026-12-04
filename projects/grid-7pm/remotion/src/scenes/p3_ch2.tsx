@@ -69,6 +69,7 @@ export const p3: Part = {
 		shot(pre(s0(63)), 'H1 breathe', (d, l) => <Breathe dur={d} grow={at(w0(64, 'grows'), pre(s0(63)), l)} shrink={at(w0(64, 'shrinks'), pre(s0(63)), l)} both={at(w0(65, 'both'), pre(s0(63)), l)} />, {tag: 'ILLUSTRATION'}),
 		// S66–S68: six in the evening, the order, the fire roars up
 		clip(pre(s0(66)), 'f03_244', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
+		clip(pre(w0(66, 'six')), 'f01_27', {from: [1.04, 0, 0], to: [1.1, -20, 0]}),
 		clip(pre(w0(67, 'order')), 'f03_246', {from: [1.04, 0, 0], to: [1.1, 0, 0]}),
 		clip(pre(w0(68, 'fire')), 'f03_271', {startAt: 0.2, from: [1.1, 0, 0], to: [1.16, -30, 0]}),
 		// S69–S70: the H1 set piece: the header heats ahead of the steam (the render's heat ramp starts at 1.5 s)
