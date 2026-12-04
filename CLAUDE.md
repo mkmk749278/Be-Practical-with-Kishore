@@ -23,7 +23,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   picked by the owner (1 DEC): the coal boiler that must bend twice a day, the water battery as the turn, AI data
   centres as the hook. **Plan approved (1 DEC):** "India Throws Away Solar. Why Short at Night?", thumbnail "7 PM?".
   **Narration v2 approved (2 DEC). Audio final (2 DEC):** the enhanced take `vo/enhanced/grid7pm_take01_enh.wav`;
-  five full official films in Drive `footage/`. **4 DEC:** word timing (`vo/timing.json`), footage scrubbed (`footage_index.md`), `word_map.md` done. Next: four footage gaps, H1–H3 Blender heroes and the Modal bench, scenes. Read `projects/grid-7pm/handoff.md`.
+  five full official films in Drive `footage/`. **4 DEC:** word timing (`vo/timing.json`), footage scrubbed (`footage_index.md`), `word_map.md` done; heroes, scenes, mix, 720p r01–r04, Gemini cut audit checked. **The owner approved r04 and
+  ordered the 4K (4 DEC 5:10 PM IST):** run 47328916875 → Drive `renders/grid7pm_master_4k.mp4`. Next: measure the 4K, the
+  package (metadata, SRT, thumbnails), fresh-facts gate, upload. Read `projects/grid-7pm/handoff.md`.
 - **Subscriber push (owner, 3 DEC):** 627 subscribers (702 on 4 DEC), 373 to go at the start; watch hours met. The 30 NOV manifesto Short is
   promoted; ad Short A `short-three-questions` uploaded 3 DEC (`Giqi0x1Xur8`); ad A public 3 DEC 1:30 PM IST; ad B (`b/`) approved and uploaded 3 DEC (`NYoF8abz6ok`), public 2:20 PM IST (`projects/short-three-questions/handoff.md`).
   Ad: India, 35+, ₹2,000 cap, check at ₹600 (over ₹10 a subscriber = pause), stop at 1,000.

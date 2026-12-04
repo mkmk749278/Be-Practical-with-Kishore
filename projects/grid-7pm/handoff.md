@@ -142,3 +142,20 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   review). Fixed in code: counter prefix and decimals, credits never stack across a dissolve, blank openings on three
   drawn scenes, the foreign-looking 01#1 aerial replaced everywhere (03#274, 03#20), whole-India establishing maps.
 - **r04** (run 47316640278, picture only; the r03 mix is unchanged) → measure → independent viewer review → the owner.
+
+## 4 DEC 5:10 PM IST: r04 approved, 4K master rendering (session closed)
+- **r04** (`renders/grid7pm_r04_720p.mp4`): Gemini r03 fixes in, −14.1 LUFS, −2.4 dBTP, 591.8 s, 0 freezes.
+- **The owner approved the cut and ordered the 4K** ("Start render in 4k and close session with handoff").
+  The 4K master: run **47328916875** (scale 2, 18 runners, commit dc9e692, which adds the 23 GW counter appearing at its
+  value) → Drive `renders/grid7pm_master_4k.mp4`, joined with the r03/r04 mix (`mix/mix.wav`).
+  If the join fails but the shards pass, re-join with `join_from=47328916875` (shards kept 7 days); the output name
+  must end in `.mp4` (a bare name failed the r04 join).
+- **Gemini round 2** (fix check + five-viewer review of r04) was sent at 4:33 PM IST and had not answered at close;
+  the PDF the owner uploaded was the 2 DEC audio audit. Its reply arrives as `@claude [GEMINI-RESULT]` on PR #61 (or
+  `scripts/bridge_inbox.sh`, Gmail `[GEMINI-RESULT]`). The cut is approved, so treat it as notes for the package and
+  the next film unless it finds a factual error (then tell the owner before upload).
+- **Next session:** (1) pull the 4K by path, measure (3840×2160, 35,508 frames, −14 LUFS, ≤ −1 dBTP, lengths), spot-check
+  frames at the fix points; (2) the package from the lock (§15): `youtube/metadata.json` (title "India Throws Away
+  Solar. Why Short at Night?", description, chapters), our SRT from `vo/timing.json`, the three thumbnails ("7 PM?")
+  checked and exported 1280×720; (3) the fresh-facts gate within 24 h of upload; (4) `scripts/yt_upload.py` Private,
+  scheduled for the owner's slot, AI answer No; (5) the owner: Studio checks, Test & Compare, end screen, pinned comment.
