@@ -111,5 +111,12 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
 - **Footage honesty catch (still review):** 03#28 is stock of Bangkok and 03#21 a foreign market, both inside
   NTPC's film; replaced by 03#66 (an Indian town at Diwali). THDC crop tightened to 1500:844:210:152 (its
   "CORPORATE FILM" tag and logo showed); NTPC's burned-in captions trimmed (02#23) or cropped (02#68).
-- **Next:** stills of every part at every ~2 s and fixes → the runner render → pull the three hero clips → render
+- **Runner hero done** (Modal run 47293767887: 29 min on 10 L4s, so about 4.8 GPU-hours ≈ US$3.9, twice the bench
+  estimate: container start, textures and kernel builds are not in the per-frame bench). Header + weld rendered in
+  36 min on 16 shard slots. All three hero clips are in `assets/media/clips`. Lesson: budget ×2 the bench for a full run.
+  The frame upload to Drive takes the runner 1.5–2 h (16-bit PNGs); the clip lands first, so pull it and move on.
+- **No frozen clips:** `tools/clip_freeze_audit.py` lists shots longer than twice their clip; `tools/clip_loop.py`
+  lengthens still-reading clips forward-then-back (`media/loop_clips.txt`); people shots were split instead.
+  A second foreign skyline (THDC's India Gate span ran into stock of a Bangkok-like city) trimmed out.
+- **Next:** check the second still pass → render
   parts (GitHub runners, ≤ 15) → music and sound (§12) → our review → 720p cut → Gemini `cut-audit`.

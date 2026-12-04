@@ -110,7 +110,7 @@ export const StorageBar: React.FC<{fillAt: number; greyAt: number; buildAt: numb
 	const v = tw(f, fillAt, fillAt + 50, 0, 7.4, ez.sweep);
 	const grey = tw(f, greyAt, greyAt + 30, 0, 1, ez.arrive);
 	const build = tw(f, buildAt, buildAt + 60, 0, 16, ez.sweep);
-	const X = 200;
+	const X = 375;
 	const Y = 470;
 	return (
 		<AbsoluteFill>

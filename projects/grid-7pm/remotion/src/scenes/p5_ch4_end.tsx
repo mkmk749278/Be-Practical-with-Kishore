@@ -121,7 +121,7 @@ export const p5: Part = {
 		// S186–S187: the saying over the plant at blue hour
 		clip(pre(s0(186)), 'f03_31', {grade: 'none', startAt: 1.0, from: [1.04, 0, 0], to: [1.08, 0, 0], rate: 0.5}),
 		// S188–S192: the yardstick
-		draw(yard, 'yardstick', (d, l) => <GlassBucket glass={at(w0(189, 'twenty'), yard, l)} bucket={at(w0(190, 'hundred'), yard, l)} />, 'ILLUSTRATION · EAC-PM FIGURES', [1.0, 0, 0], [1.04, 0, 0]),
+		draw(yard, 'yardstick', (d, l) => <GlassBucket glass={at(w0(188, 'yardstick'), yard, l)} bucket={at(w0(190, 'hundred'), yard, l)} />, 'ILLUSTRATION · EAC-PM FIGURES', [1.0, 0, 0], [1.04, 0, 0]),
 		// S193–S196: the town at night; the pill on "subscribe"; the question
 		clip(pre(s0(193)), 'f01_1', {grade: 'night', from: [1.0, 0, 0], to: [1.06, 0, 0], rate: 0.5}),
 		clip(pre(s0(195)), 'f03_66', {grade: 'night', from: [1.0, 0, 0], to: [1.05, 0, 0], rate: 0.5}),
@@ -146,7 +146,7 @@ export const p5: Part = {
 		cnt(w0(180, 'three'), w0(180, 'three') + 70, s1(180) + 10, 300, 'GW · NEXT SUMMER', 140, 120, 110, C.accent),
 		lab(w0(186, 'power'), s1(187) + 40, 'saying', <Saying l2={w0(187, 'nation') - w0(186, 'power')} />),
 		tag(w0(188, 'yardstick'), s1(190) + 10, 'YARDSTICK', 140, 120, 64, C.accent),
-		tag(w0(191, 'watch'), s1(192) + 20, "WATCH: NEXT SUMMER'S PEAK · CERC TRIALS", 140, 860, 44, C.ink),
+		tag(w0(191, 'watch'), s1(192) + 20, "WATCH: NEXT SUMMER'S PEAK · CERC TRIALS", 140, 120, 56, C.accent),
 		lab(w0(193, 'subscribe') - 6, w0(193, 'subscribe') + 210, 'subscribe pill', <SubscribePill press={36} />),
 		lab(w0(196, 'when') - 6, s1(196) + 60, 'question', <Question />),
 	],
