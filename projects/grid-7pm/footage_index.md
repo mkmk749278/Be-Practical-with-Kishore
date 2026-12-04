@@ -25,8 +25,8 @@ bar (02#9–10, 16–18, 25–30, 37–39, 48, 61–62, 68 bottom half), all CEO
 | 01#1 00:00.0–00:03.8 | aerial, Indian town lights at night, slow drift | open after the paradox; landing |
 | 03#11 00:07.0–00:07.6 | city night aerial | quick cut |
 | 03#20 00:19.6–00:20.6 | dense city lights, night aerial | "after dark" |
-| 03#28 00:31.4–00:38.6 | city skyline at night, 7 s locked-off | **the tide set piece base plate** (the water rises over this) |
-| 03#66 02:07.6–02:11.3 | city lights night aerial, moving | ch.5 / landing |
+| ~~03#28 00:31.4–00:38.6~~ | city skyline at dusk | **REJECTED 4 DEC: stock of Bangkok (MahaNakhon tower), not India; likewise 03#21 (a foreign night market). The tide plate and S15 now use 03#66 (Indian town, Diwali lights, 2:07.7–2:11.2)** |
+| 03#66 02:07.6–02:11.3 | Indian town lights, night aerial, slow | S15, the tide plate, and the landing (a bookend) |
 | 03#274 08:00.7–08:02.2 | city night, crowded lights | spare |
 | 03#25–26 00:29.3–00:30.4 | **a man in a village home reaches up and switches on a bulb** | landing "switch on your fan" (F), open bulb beat |
 | 03#15 00:09.6–00:11.8 | hand holding a glowing CFL | the ₹10 evening unit (P) |

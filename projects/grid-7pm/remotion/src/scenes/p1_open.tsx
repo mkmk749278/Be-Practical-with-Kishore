@@ -73,9 +73,9 @@ export const p1: Part = {
 		tag(w0(8, 'ever'), s1(9), 'ALL-TIME HIGH', 1180, 260, 56, C.accent),
 		cnt(w0(9, 'two'), w1End(9), s1(10), 271, 'GW', 1180, 360, 110, C.accent, 200),
 		// S12: what the exchange price is
-		tag(w0(12, 'exchange'), s1(13), 'EXCHANGE PRICE, PER UNIT', 140, 120, 44, C.dim),
+		tag(w0(12, 'exchange'), s1(13), 'EXCHANGE PRICE, PER UNIT', 140, 120, 48, C.ink),
 		// S14: the price ceiling drops onto the ₹10 tag
-		tag(w0(14, 'ceiling'), s1(14) + 30, 'PRICE CAP', 1080, 230, 64, C.fail),
+		tag(w0(14, 'ceiling'), s1(14) + 30, 'PRICE CAP', 1400, 380, 64, C.fail),
 		// S15
 		{from: s0(15) - 12, to: s1(15) + 20, name: 'evenings', el: <Evenings start={0} land={w0(15, 'thirty') - s0(15) + 12 + 70} />},
 		tag(w0(15, 'april'), s1(15) + 20, 'APR–MAY 2026', 1180, 100, 44, C.dim),
