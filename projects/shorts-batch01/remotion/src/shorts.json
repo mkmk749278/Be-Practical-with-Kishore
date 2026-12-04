@@ -20,6 +20,7 @@
    "ramp",
    "subscribe"
   ],
+  "cap": {},
   "words": [
    {
     "w": "In",
@@ -761,6 +762,7 @@
    "chakra",
    "subscribe"
   ],
+  "cap": {},
   "words": [
    {
     "w": "Nineteen",
@@ -1355,7 +1357,7 @@
     "y": 0.5,
     "z0": 1.03,
     "z1": 1.09,
-    "credit": "ARCHIVE FILM \u00b7 FILMS DIVISION"
+    "label": "ILLUSTRATION"
    },
    {
     "src": "s2-vikrant-boiler_01.mp4",
@@ -2125,24 +2127,25 @@
    {
     "src": "s3-chip-28nm_00.mp4",
     "at": 0.0,
-    "dur": 2.6,
-    "from": 0,
-    "x": 0.5,
-    "y": 0.42916666666666664,
-    "z0": 1.0,
-    "z1": 1.04,
-    "credit": "VIDEO: TATA ELECTRONICS",
-    "label": "DHOLERA, GUJARAT"
-   },
-   {
-    "src": "s3-chip-28nm_01.mp4",
-    "at": 2.6,
-    "dur": 1.4,
+    "dur": 2.1,
     "from": 0,
     "x": 0.5,
     "y": 0.5,
     "z0": 1.03,
-    "z1": 1.12
+    "z1": 1.09,
+    "label": "ILLUSTRATION"
+   },
+   {
+    "src": "s3-chip-28nm_01.mp4",
+    "at": 2.1,
+    "dur": 1.9,
+    "from": 0,
+    "x": 0.5,
+    "y": 0.5,
+    "z0": 1.03,
+    "z1": 1.12,
+    "credit": "VIDEO: TATA ELECTRONICS",
+    "label": "DHOLERA, GUJARAT"
    },
    {
     "src": "s3-chip-28nm_02.mp4",
@@ -2944,10 +2947,10 @@
     "dur": 2.1,
     "from": 0,
     "x": 0.5,
-    "y": 0.42916666666666664,
-    "z0": 1.0,
-    "z1": 1.04,
-    "label": "ILLUSTRATION"
+    "y": 0.5,
+    "z0": 1.03,
+    "z1": 1.09,
+    "label": "ILLUSTRATION \u00b7 SCL MOHALI, 7 FEB 1989"
    },
    {
     "src": "s4-mohali-fire_01.mp4",
@@ -2969,7 +2972,7 @@
     "y": 0.5,
     "z0": 1.03,
     "z1": 1.09,
-    "label": "ILLUSTRATION \u00b7 SCL MOHALI, 7 FEB 1989"
+    "label": "ILLUSTRATION"
    },
    {
     "src": "s4-mohali-fire_03.mp4",
@@ -3755,9 +3758,10 @@
     "dur": 1.72,
     "from": 0,
     "x": 0.5,
-    "y": 0.42916666666666664,
-    "z0": 1.0,
-    "z1": 1.04
+    "y": 0.5,
+    "z0": 1.03,
+    "z1": 1.09,
+    "label": "ILLUSTRATION"
    },
    {
     "src": "s5-canada-walkout_01.mp4",
@@ -4549,9 +4553,10 @@
     "dur": 1.8,
     "from": 0,
     "x": 0.5,
-    "y": 0.42916666666666664,
-    "z0": 1.0,
-    "z1": 1.04
+    "y": 0.5,
+    "z0": 1.03,
+    "z1": 1.09,
+    "credit": "VIDEO: NPCIL"
    },
    {
     "src": "s6-kakrapar-tubes_01.mp4",

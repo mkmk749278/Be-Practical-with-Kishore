@@ -35,9 +35,9 @@ SHORTS = {
         "key": ["1961", "nineteen", "sixty-one", "vikrant", "catapult", "ski-jump", "backwards", "fuel", "weapons", "radar",
                 "china's", "kishore", "room", "ramp", "subscribe"],
         "shots": [
-            (0.00, 2.30, "car", 26.0, 0.45, {"credit": ARCH}),
-            (2.30, 4.75, "car", 132.6, 0.62, {"credit": ARCH}),
-            (4.75, 7.60, "car", 18.0, 0.30, {"credit": NAVY}),
+            (0.00, 2.30, "car", 130.35, 0.55, {"credit": ARCH}),   # opens on a man on a jet's wing: the feed's first frame
+            (2.30, 4.75, "car", 26.8, 0.55, {"credit": ARCH}),
+            (4.75, 7.60, "car", 18.4, 0.30, {"credit": NAVY}),
             (7.60, 9.62, "car", 568.0, 0.47, {"credit": NAVY}),
             (9.62, 12.40, "car", 72.0, 0.50, {"label": ILL}),
             (12.40, 15.72, "car", 78.6, 0.78, {"label": ILL}),
@@ -56,12 +56,12 @@ SHORTS = {
                 "chowdhury", "steel", "bands", "empty", "fourth", "december", "sea", "hawks", "cox's", "bazar", "vir",
                 "chakra", "subscribe"],
         "shots": [
-            (0.00, 1.86, "car", 186.0, 0.50, {"credit": "ARCHIVE FILM · FILMS DIVISION"}),
+            (0.00, 1.86, "car", 223.98, 0.62, {"label": ILL, "zc": 1.0, "yc": 0.5, "speed": 0.45}),
             (1.86, 4.40, "car", 153.6, 0.50, {"label": ILL, "zc": 0.7, "yc": 0.62}),
             (4.40, 6.45, "car", 135.6, 0.50, {"credit": "PHOTO: ASHISH BHATNAGAR · WIKIMEDIA COMMONS"}),
             (6.45, 8.55, "car", 139.6, 0.52, {"credit": "PHOTO: NAYAN J NATH · CC BY-SA 4.0"}),
             (8.55, 10.30, "car", 220.4, 0.50, {}),
-            (10.30, 12.12, "car", 224.2, 0.50, {"credit": ARCH}),
+            (10.30, 12.12, "car", 225.1, 0.50, {"credit": ARCH}),
             (12.12, 14.42, "car", 158.6, 0.55, {"label": ILL}),
             (14.42, 16.02, "car", 200.2, 0.58, {"label": ILL}),
             (16.02, 19.00, "car", 202.4, 0.56, {"zc": 0.9, "yc": 0.45, "shade": True, "label": "CDR BENOY ROY CHOWDHURY · PHOTO: LATER YEARS", "credit": "PHOTO: PIB"}),
@@ -88,10 +88,10 @@ SHORTS.update({
                 "technology", "two", "hair", "defence", "cars", "hospitals", "ninety", "half", "dholeras", "subscribe"],
         "cap": {"ninety-one": "91", "twenty-eight": "28", "nanometres": "NM"},
         "shots": [
-            (0.00, 2.60, "chip", 150.5, 0.50, {"fit": True, "credit": TATA, "label": "DHOLERA, GUJARAT"}),
-            (2.60, 4.00, "chip", 100.0, 0.36, {}),
+            (0.00, 2.10, "chip", 0.2, 0.50, {"label": ILL}),
+            (2.10, 4.00, "chip", 149.4, 0.55, {"credit": TATA, "label": "DHOLERA, GUJARAT"}),
             (4.00, 5.95, "chip", 152.0, 0.46, {"fit": True}),
-            (5.95, 7.45, "chip", 0.3, 0.45, {"label": ILL}),
+            (5.95, 7.45, "chip", 4.2, 0.50, {"label": ILL}),
             (7.45, 9.05, "chip", 466.0, 0.62, {"fit": True}),
             (9.05, 11.55, "chip", 7.4, 0.62, {"credit": STOCK}),
             (11.55, 14.10, "chip", 156.0, 0.50, {"fit": True, "credit": TATA}),
@@ -114,9 +114,9 @@ SHORTS.update({
                 "taiwan's", "t-s-m-c", "fifteen", "december", "ninety-seven", "chandrayaan", "aditya", "subscribe"],
         "cap": {"t-s-m-c": "TSMC"},
         "shots": [
-            (0.00, 2.10, "chip", 122.0, 0.50, {"fit": True, "label": ILL}),
-            (2.10, 4.60, "chip", 124.0, 0.60, {"fit": True, "label": ILL}),
-            (4.60, 7.20, "chip", 126.0, 0.50, {"label": ILL + " · SCL MOHALI, 7 FEB 1989"}),
+            (0.00, 2.10, "chip", 126.0, 0.62, {"label": ILL + " · SCL MOHALI, 7 FEB 1989"}),
+            (2.10, 4.60, "chip", 123.9, 0.60, {"fit": True, "label": ILL}),
+            (4.60, 7.20, "chip", 127.0, 0.50, {"label": ILL}),
             (7.20, 9.95, "chip", 128.4, 0.55, {"fit": True, "label": ILL}),
             (9.95, 11.62, "chip", 110.5, 0.62, {"fit": True}),
             (11.62, 13.04, "chip", 106.0, 0.38, {"fit": True}),
@@ -139,7 +139,7 @@ SHORTS.update({
                 "three", "hundred", "six", "tubes", "fast", "every", "remote", "tools", "one", "country", "heart",
                 "transplant", "subscribe"],
         "shots": [
-            (0.00, 1.72, "phwr", 112.0, 0.34, {"fit": True}),
+            (0.00, 1.72, "phwr", 22.6, 0.70, {"label": ILL}),
             (1.72, 4.10, "phwr", 114.5, 0.37, {"fit": True, "credit": FD, "label": "POKHRAN · MAY 1974"}),
             (4.10, 5.40, "phwr", 20.0, 0.62, {"fit": True, "label": ILL}),
             (5.40, 6.85, "phwr", 40.0, 0.58, {"fit": True, "credit": NPCIL}),
@@ -163,7 +163,7 @@ SHORTS.update({
         "key": ["march", "twenty", "sixteen", "fifty-two", "kakrapar", "leak", "stops", "radiation", "cause", "gas",
                 "metal", "engineer", "patch", "three", "hundred", "six", "second", "early", "subscribe"],
         "shots": [
-            (0.00, 1.80, "phwr", 406.0, 0.35, {"fit": True}),
+            (0.00, 1.80, "phwr", 404.0, 0.60, {"credit": NPCIL}),
             (1.80, 4.55, "phwr", 398.5, 0.42, {"fit": True, "credit": NPCIL, "label": "KAKRAPAR, GUJARAT"}),
             (4.55, 7.45, "phwr", 190.0, 0.56, {"fit": True, "label": ILL}),
             (7.45, 9.35, "phwr", 414.0, 0.50, {"fit": True, "label": ILL}),
@@ -257,6 +257,7 @@ def build(sid):
         y = min(max(round(yc * sh - ch / 2), 0), sh - ch)
         name = f"{sid}_{i:02d}.mp4"
         fit = extra.pop("fit", False)
+        speed = extra.pop("speed", 1.0)
         if fit:
             # the whole film frame, its own typography intact, over a blurred and darkened fill of the same shot;
             # it sits above the caption zone (Y 520–1128), so no burned-in words are ever sliced or covered
@@ -264,7 +265,9 @@ def build(sid):
                   f"[b]scale=1080:-2:flags=lanczos[fg];[bg][fg]overlay=0:{FIT_Y},fps=60")
         else:
             vf = f"crop={cw}:{ch}:{x}:{y},scale=1080:1920:flags=lanczos,fps=60"
-        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{st}", "-t", f"{dur + 0.25}", "-i", str(SRC[src]), "-an",
+        if speed != 1.0:
+            vf = f"setpts=PTS/{speed}," + vf
+        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{st}", "-t", f"{(dur + 0.25) * speed}", "-i", str(SRC[src]), "-an", "-t", f"{dur + 0.25}",
              "-filter_complex" if fit else "-vf", vf, "-c:v", "libx264", "-preset", "veryfast",
              "-crf", "18", "-pix_fmt", "yuv420p", str(PUB / name)])
         shot = {"src": name, "at": a0, "dur": dur, "from": 0, "x": 0.5, "y": 0.5, "z0": 1.03, "z1": 1.12 if i % 2 else 1.09}

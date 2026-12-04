@@ -23,6 +23,7 @@ export const SHORTS = data as unknown as ShortData[];
 export const durationOf = (d: ShortData) => Math.round((d.voEnd + 0.3) * FPS);
 
 const ShotView: React.FC<{s: Shot}> = ({s}) => {
+	// the first shot opens at full strength: its first frame is what the Shorts feed shows before anyone taps
 	const f = useCurrentFrame();
 	const n = s.dur * FPS;
 	const t = Math.min(1, f / n);
@@ -31,7 +32,7 @@ const ShotView: React.FC<{s: Shot}> = ({s}) => {
 	const px = (s.x ?? 0.5) + (s.pan ?? 0) * (t - 0.5);
 	const style: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${px * 100}% ${(s.y ?? 0.5) * 100}%`,
 		transform: `scale(${z})`, transformOrigin: `${px * 100}% ${(s.y ?? 0.5) * 100}%`, filter: 'contrast(1.06) saturate(1.1)'};
-	const fadeIn = interpolate(f, [0, 5], [0.0, 1], {extrapolateRight: 'clamp'});
+	const fadeIn = s.at === 0 ? 1 : interpolate(f, [0, 5], [0.0, 1], {extrapolateRight: 'clamp'});
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000', opacity: fadeIn < 1 ? 0.6 + 0.4 * fadeIn : 1}}>
 			{s.still ? <Img src={staticFile(`media/${s.src}`)} style={style} /> :
