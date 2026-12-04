@@ -12,12 +12,20 @@
   }
  ],
  "thumbnails": {
-  "main": "youtube/thumb_01_main_7pm_clean.jpg",
+  "main": "youtube/thumb_04_main_7pm_v2_clean.jpg",
   "challengers": [
+   "youtube/thumb_01_main_7pm_clean.jpg",
    "youtube/thumb_02_challenger_same_power_clean.jpg",
    "youtube/thumb_03_challenger_built_to_stand_still_clean.jpg"
   ],
-  "sources": "owner's Gemini thumbnails from the plan concept, mark removed (PLAYBOOK §15.2); not used inside the film"
+  "sources": "owner's Gemini thumbnails from the plan concept, mark removed (PLAYBOOK §15.2); not used inside the film",
+  "history": [
+   {
+    "date": "2026-12-04",
+    "main": "thumb_04_main_7pm_v2_clean.jpg",
+    "why": "owner's new Gemini-app 7 PM? (solar field to glowing coal plant at sunset), mark removed, set by API before release"
+   }
+  ]
  },
  "description": "On 21 May 2026 India's grid hit a record 270.8 GW at 3:45 PM. At noon it had so much solar that it switched some off. After dark, on 36 evenings out of 61 that April and May, it ran short.\n\nThis is the machine that carries India through the night: a coal boiler built to run steady, now made to bend twice a day. You'll hear what NTPC says, what a government committee found, and how the water batteries at Tehri and Pinnapuram are starting to help.\n\nThe yardstick: India's storage gives about 24 GWh a day. Halving one evening's climb needs about 130. Watch next summer's peak.\n\n0:00 Too much at noon, short at night\n0:50 The cliff at sunset\n2:03 The machine built to stand still\n4:13 Two witnesses: does bending break it?\n6:18 The water battery\n8:07 The night floor rises\n8:59 What it means tonight",
  "chapters": [
