@@ -1,5 +1,5 @@
 # Handoff · shorts-batch01 (4 DEC 2026)
-**Where it stands:** plan and schedule in `plan.md` (owner's slots: 8:30 AM and 4:30 PM IST, six banked first).
+**Where it stands (4 DEC, 5:20 PM IST):** all six uploaded Private and scheduled (ids in `s*/youtube/upload.json`; finals in Drive `shorts-batch01/final/`). Owner sets Related Video and cover in Studio for each.
 Takes in, enhanced and timed (`s*/align/words_raw.json`). Built with `build.py` → `remotion/` (composition per Short,
 1080×1920, 60 fps). **Six 720p review cuts are in Drive `Creator/English/shorts-batch01/cuts/`** (32.4–38.5 s,
 −14.1 to −14.7 LUFS, peaks −1.5 dBTP). **Waiting on the owner's approval of the cuts.**
