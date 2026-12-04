@@ -120,3 +120,8 @@ was pushed and the wake-up email sent at 20:05 IST, 1 DEC (Drive `English/grid-7
   A second foreign skyline (THDC's India Gate span ran into stock of a Bangkok-like city) trimmed out.
 - **Next:** check the second still pass → render
   parts (GitHub runners, ≤ 15) → music and sound (§12) → our review → 720p cut → Gemini `cut-audit`.
+
+## 4 DEC: owner decision on feeling
+Narration and audio stay as approved. In the build, add feeling in the picture: the named control-room and plant
+crews, the 7 PM homes, the farmer's night pump, as real people on screen in every chapter (sourced footage only).
+The new film shape (PLAYBOOK §5.1a) is trialled on the next film, not this one.
