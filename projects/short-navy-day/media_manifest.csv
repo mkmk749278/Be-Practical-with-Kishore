@@ -1,0 +1,5 @@
+id,url,owner,licence,what it shows,where used
+arch1971,https://www.youtube.com/watch?v=Mj30oQuTBDU,Films Division (1971 war newsreel; Drive English/carrier-catapult/footage/03_Mj30oQuTBDU.mp4),"short credited excerpts (credit: Films Division), fd mark cropped","Vidyut (Osa-I) missile boat at speed, ships at sea, ships' guns firing, sea explosions, oil fire, Vikrant deck crew, 1971","0:00-22:00"
+navy_modern,Drive English/carrier-catapult and aip-submarines render-media/clips,Indian Navy footage (as logged in those films' manifests),short credited excerpts (credit: Indian Navy),"Vikrant's deck with sailors, a MiG-29K trap, Kalvari-class submarines, an officer at a console","22:00-30:05"
+music_pr05,Music-Library/practical/pr05_counter.wav,channel library,see config/music_library.csv,dhol and strings under 1971,0:00-20:60
+music_pr06,Music-Library/practical/pr06_capability.wav,channel library,see config/music_library.csv,proud bed under the salute,19:30-end
