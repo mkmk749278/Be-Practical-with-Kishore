@@ -365,6 +365,11 @@ don't name it. 11. Plant and pay off. 12. Leave room for the picture: never desc
 carry 2–6 s at big moments. 13. Anchor dates in lived memory ("three weeks before the lockdown"), sourced, never a
 tragedy for colour. 14. One layer deeper than common knowledge, carried by one everyday analogy that stays true to the
 mechanism. 15. Kishore beside the viewer, their own life, the honour defended with facts, a saying (§1.3).
+16. **Catch the viewer's own assumption (owner, 5 DEC 2026):** name what nearly everyone believes when they hear the
+famous name ("Vande Bharat: built in Bharat, all of it, right?"), let it stand a beat, then turn it with one sourced fact
+("If you thought that, so did I. Not quite."). Kishore is caught too, so it never sneers; the turn is "almost right",
+never "you're stupid", and the rest of the belief is honoured with proof. *Why:* the owner's ear: a belief the viewer
+holds is a stronger open loop than a fact they don't know yet.
 
 ### 6.2 Words and rhythm
 - **Simple, warm Indian English, English only** (owner, 2026-11-09): pay, money, heat, steel, crack; "about", "but",
@@ -1019,7 +1024,11 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   playlist, the main thumbnail and the AI-use answer No; it writes `youtube/upload.json`. The API can't do Test &
   Compare, the end screen or pinning, so the owner does those in Studio (the chat gives the click-to-copy text).
 - **When it is ready (owner, 2026-11-23: "don't commit a time"):** a film goes up when it passes, usually 3–5 days
-  after the last (10, 13, 17, 22 NOV); the owner picks the day and time (the AIP film went out Tuesday 10 NOV, 11:00 AM IST). Upload and schedule as soon as the final passes;
+  after the last (10, 13, 17, 22 NOV); the owner picks the day. **The slot: 10:30–11:30 AM IST** (owner, 5 DEC 2026).
+  *Why:* of 14 long films, the seven released 10:30 AM–4:45 PM IST have a median of about 17,000 views, the seven
+  released 5:30–9 PM about 1,100 (rare earths at 9 PM the one exception); grid-7pm at 7:30 PM got 1.5K impressions in
+  3 hours, then nothing overnight while our 65+ family-TV viewers slept (`projects/channel-research/2026-12-05/`).
+  No Short goes public in the 3 hours before a long film. Upload and schedule as soon as the final passes;
   45 minutes ahead at the least (4K60 processing can take hours; under 3 hours is a risk).
 - **Before the slot:** the fresh-facts gate (§8) done and logged; Content ID and ad-suitability checks finished; the
   AI-use answer (§8); title, thumbnail and challengers in Test & Compare; description and chapters; the film's playlist
