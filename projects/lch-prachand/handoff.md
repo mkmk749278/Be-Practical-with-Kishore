@@ -70,3 +70,16 @@ PR #66).**
   (CC BY 3.0), a Task Force Hawk photo, a Marina Beach daytime photo.
 - PR #66 merged to `main` (eec2c65). **720p r01** dispatched 12:20 AM IST, 18 runners (run 47556067058) →
   Drive `renders/lch_r01_720p.mp4`. Next: our review (review-cut), then the Gemini `cut-audit`.
+
+## 6 DEC ~2:25 AM IST: Gemini's r02 cut-audit checked, fixes in, r03 rendering
+- r02 (run 47561473209) reviewed by us; Gemini `cut-audit` came back FIXES_REQUIRED: 4 visual fixes, then clear for
+  4K ("no further 720p audit round is needed"). All four CONFIRMED and fixed (`review/gemini_cut-audit_check.md`):
+  the Mi-35 shot tagged MI-17, NO FLARES on the altitude badge, CC BY-SA authors missing on the memorial and Drass
+  repeats, Tumakuru contrast (new `scrim` on `Place`).
+- **Leh credit closed:** `File:From the top of Spituk.jpg`, author Adipalande, CC BY-SA 4.0 (read from the Commons
+  file page; manifest rows restored). The 4K's last blocker is gone.
+- Package drafted: `youtube/metadata.json` (title, chapters, description, tags; slot only *proposed*) and our SRT
+  `youtube/lch-prachand.en.srt` (183 cues, numerals). **No upload without the owner.**
+- **720p r03** dispatched ~2:20 AM IST (run 47567649056) → Drive `renders/lch_r03_720p.mp4`. Next: check the fixes
+  in motion, then the 4K master (owner's overnight mandate: allowed if Claude and Gemini agree; Gemini agreed
+  conditional on these four fixes).
