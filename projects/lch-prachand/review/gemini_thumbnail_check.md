@@ -18,3 +18,7 @@
 | Task Force Hawk, Albania 1999 | NOT CONFIRMED yet (GAO-01-401 to open: P22); the "re-engined for Afghanistan" line rests on an enthusiast site: not used |
 | Saying: not "half" | FIXED in plan v2 |
 | Crew photos | official links (National War Memorial, IAF on X) unopened: open in the scout, or name cards |
+
+## Redraw (5 DEC, ~10:00 PM IST)
+A and C redrawn from the main: the same narrow tandem LCH on wheels in all three (A's inset too). Marks removed at
+1231–1280, 623–672; 1280×720 JPGs and a contact sheet in Drive `thumbnails/`. **All three KEEP.**
