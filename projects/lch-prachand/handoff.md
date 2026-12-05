@@ -33,3 +33,22 @@ PR #66).**
 - Owner's overnight mandate: fresh, cinematic visuals (§5.2a); use Termux and Gemini; complete as far as possible; the 4K is fine if Claude and Gemini both agree; questions wait for the morning. No YouTube upload without the owner.
 - In progress: `tools/word_times.py` → `vo/timing.json` (needs `faster-whisper==1.1.1` and `av==14.2.0`); footage pull into `assets/yt/`.
 - A check-in is scheduled for 4:41 AM IST 6 DEC (after the usage reset) to continue.
+
+## 6 DEC ~1:00 AM IST: the picture is built (overnight, no owner input)
+- **Designed silences in the voice** (`tools/vo_pauses.py`, new): 10 pauses between sentences, 0.5–1.8 s (after the
+  touchdown, the four names, "short of air", the saying, and the chapter turns). Room tone comes from the take itself,
+  and no word is touched or moved. `assets/vo/lch_film.wav` is 536.6 s (the take is 527.2 s); `vo/timing_film.json`
+  drives the picture. **Owner check:** if you'd rather have the take exactly as recorded, delete the `--pause` list and
+  rebuild. Nothing else changes.
+- **Remotion** `remotion/`: the "thin air" look (treatment.md). The altitude tape rolls with each spoken height; air
+  motes follow the true density ratio; quotes and names fog in on cold glass (EB Garamond, a new face for this film);
+  M1 (rotor, downwash, blade bite, power), M2 (engine starving), M3 (power needed vs available, the load); the Kargil
+  "four in trail" set piece; maps in cobalt with the official boundary. Seven scene files, one per height.
+- **Footage:** `footage_index.md`. DD India *Defence Dynamics* is the main source (cropped). The HELINA clip was
+  **dropped**: it's a GKToday re-upload, not DRDO's channel.
+- **Music:** eight library tracks, a different bed for each height and none from grid-7pm (`sound/score.json`).
+  There's no music under the names: wind only.
+- `remotion-render.yml` now plans from `vo/timing_film.json` when it exists (on this branch; it must reach `main` before the run).
+- **Waiting on:** Commons stills for Marina Beach by day, Task Force Hawk (Albania) and the Aero India LCH (Commons
+  rate-limited us; two fetch loops were running at once and are now one); Freesound CC0 sounds (rotor, wind, breath,
+  sea, turbine).
