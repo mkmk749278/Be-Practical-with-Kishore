@@ -27,3 +27,9 @@ PR #66).**
 
 ## 5 DEC ~11:55 PM IST: narration v2 APPROVED by the owner
 - One recording block (8,502 characters, under the 10,000 limit), given in the chat. Next: the owner generates the take in the ElevenLabs app (Akash, Eleven v4, Creative 0.0, similarity 50%) and uploads it with `upload_vo`; then the take check and Resemble Enhance on Modal.
+
+## 5 DEC ~11:25 PM IST: audio APPROVED and locked; overnight build begins
+- Owner: "Audio approved lock it and no enhances for this take use as it is." Take `assets/vo/lch_take01.mp3` (527.2 s), Drive `vo/raw/lch_take01.mp3`, `vo/lock.json` (SHA-256). `vo_take_check.py` OK (median 0.291 s a word); `align/` 169 sentences, 166 high confidence.
+- Owner's overnight mandate: fresh, cinematic visuals (§5.2a); use Termux and Gemini; complete as far as possible; the 4K is fine if Claude and Gemini both agree; questions wait for the morning. No YouTube upload without the owner.
+- In progress: `tools/word_times.py` → `vo/timing.json` (needs `faster-whisper==1.1.1` and `av==14.2.0`); footage pull into `assets/yt/`.
+- A check-in is scheduled for 4:41 AM IST 6 DEC (after the usage reset) to continue.
