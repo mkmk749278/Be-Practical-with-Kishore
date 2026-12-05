@@ -21,7 +21,7 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   (topic filter, media scout, ear and eye audits, analytics).
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
-  (1.5K impressions, 2.0% CTR), so the thumbnail swaps to "SAME POWER?" at 10:30 AM IST 5 DEC (owner).
+  (1.5K impressions, 2.0% CTR), so the main thumbnail was swapped to "SAME POWER?" at about 8:50 PM IST 5 DEC (owner; 2.4% CTR at 25 h), then frozen until the 7 d check.
 - **Next film: railway-wheel** (`projects/railway-wheel/handoff.md`): plan v2 APPROVED by the owner 5 DEC (title "India
   Makes 2 Lakh Train Wheels. Not These.", thumbnails "MADE WHERE?" + 2); the trial-shape test film; next: facts, then the opening.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
