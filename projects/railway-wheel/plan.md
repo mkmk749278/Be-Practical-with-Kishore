@@ -1,4 +1,11 @@
-# Plan v1 · railway-wheel (5 DEC 2026)
+# Plan v2 · railway-wheel (5 DEC 2026)
+
+**v2 changes (after Gemini's second opinion, `review/gemini_thumbnail.md`, and Sudhanshu Mani's own blog posts):**
+the man at the centre is Sudhanshu Mani, who ran the Yelahanka wheel factory and then built Vande Bharat, and he
+**disagrees** with the import-forged consensus: he writes that India's cast wheels never failed and that its engineers
+"lack the courage" to use them on coaches (W26, W27). The film no longer says a cast wheel "can't" run at 160 km/h: it
+sets the lab (CSIR-NML, W08–W09) and the world norm against the engineer who knows India's wheel best, fairly, and lets
+the viewer weigh it. Ch. 2 cut to about 80 s; the saying trimmed; title and thumbnails unchanged.
 
 Trial shape (§5.1a): a named Indian at the centre, the viewer's lifetime as the timeline, physics ≤ 90 s, "same year,
 two rooms" told fairly, pride with proof. Alternate rule: a **win in progress** after grid-7pm's bottleneck.
@@ -10,14 +17,15 @@ Facts: `claims.csv` ids in brackets; anything not yet confirmed is marked **[ope
 3. **The choice:** 1984, India chose cast wheels for good reasons; forty years later the trains got fast and the good
    choice became a trap (W15 [open], W19).
 4. **The money:** ₹520 Cr a year of wheels from abroad (W02) against a ₹12,226 Cr Indian contract (W16).
-**Chosen: 3, told through 1 and opened with 2.** Why: it's the only angle that is fair to India (no "India can't"), it
+**Chosen: 3, told through one man (Sudhanshu Mani) and opened with 2.** Why: it's the only angle that is fair to India (no "India can't"), it
 carries the trial's "same year, two rooms" and the viewer's lifetime, and the war gives us a real, dated opening. 4 is
 the yardstick inside it, not the spine.
 
 ## 2. The promise (locked first)
 **Promise:** India makes about two lakh train wheels a year, yet the wheels under its fastest trains came from abroad
-for sixty years; you'll see why a wheel poured in 1984 can't carry 160 km/h, and the plant near Chennai pressing the
-one India couldn't make, 300 of them waiting for the railways' verdict this month.
+for sixty years; you'll see why the world presses its fast-train wheels instead of pouring them, why the man who ran
+India's wheel factory says our poured ones were good enough, and the plant near Chennai now pressing them, 300 waiting
+for the railways' verdict this month.
 
 **Title (main, 43):** `India Makes 2 Lakh Train Wheels. Not These.` (W19: 1,96,265 in FY 2023-24; W01)
 - Alt 1 (41): `India Built Vande Bharat. Not Its Wheels?`
@@ -70,9 +78,14 @@ wheel can't simply be poured, what India chose in 1984, and where the first Indi
   with steel-grey line. **Sound:** rail rhythm, the furnace roar, the press's thud, silence before the verdict.
 
 ## 6. The person at the centre (trial rule 1)
-- **First choice: Sudhanshu Mani**, the ICF general manager who led the team that built Train 18, the first Vande
-  Bharat, in Chennai; on the record in April 2022 about the wheels (W23 [open]). Needs his own published words (book,
-  interviews) on the wheels before he goes in. Pride with proof: India built the train in Chennai.
+- **Sudhanshu Mani** (W24–W28): Chief Mechanical Engineer of Rail Wheel Factory, Yelahanka, then General Manager of ICF
+  Chennai, who led the team that built Train 18, the first Vande Bharat, in about 18 months. In April 2022, the month
+  its wheels were stuck in Ukraine, he wrote: "We needed only 256 wheels, a very small number" and "breakage of a cast
+  wheel? Unheard of." In 2023: forged wheels "imported for over 50 years"; engineers "lack the courage to experiment
+  with cast wheels". His words are his opinion, said as "he wrote", never as our verdict.
+- **The fair answer beside him:** CSIR-NML's 2007 tests (forged steel resists cracks better; cast held inclusions) and
+  the world norm at high speed (which Mani himself states, W27). We show both; the railways chose to press at home.
+- Pride with proof: an Indian team built the train in Chennai; Indian crews cast 60,699 wheels at Bela last year (W20).
 - **On the record now:** Aman Raj, Chief Mechanical Engineer, and Sanjeev Kumar Roy, RWP Bela, Bihar (W20, W21): the
   crews who cast 60,699 wheels last year and aim for a lakh.
 - Never named without their own sourced words; nobody blamed.
@@ -92,15 +105,15 @@ wheel can't simply be poured, what India chose in 1984, and where the first Indi
 | Time | Chapter | Q the viewer holds | Turn | Picture's idea | Set piece |
 |---|---|---|---|---|---|
 | 0:00–0:50 | Open: the wheel that crossed a war | Why fly a wheel? | India makes 2 lakh, not this one | the wheel's path drawn over a real map, truck to plane to Chennai | the 42 landing (W13) |
-| 0:50–2:40 | Your train tonight | What does a wheel go through? | 2:30 AM, a wheel breaks; the pilot stops | the coin under the wheel; braking heat as colour | Jammikunta at night (W17) |
-| 2:40–4:40 | 1984: two rooms | Why didn't we just make them? | casting was the right choice then | Yelahanka's furnace (real); the world's fast trains on forged wheels in the other room; "you were maybe in your twenties" | the first cast wheel [W15 open] |
-| 4:40–6:00 | The wall (≤ 90 s) | What's wrong with a poured wheel? | the crack runs vs the crack tears | H1: cast and forged cut open, a crack race | Jamshedpur 2007 (W08–W09) |
+| 0:50–2:10 | Your train tonight (≈ 80 s; Jammikunta ≤ 25 s) | What does a wheel go through? | 2:30 AM, a wheel breaks; the pilot stops | the coin under the wheel; braking heat as colour | Jammikunta at night (W17) |
+| 2:10–4:20 | 1984: two rooms | Why didn't we just make them? | casting was the right choice then | Yelahanka's furnace (real); in the other room Japan's Shinkansen and France's TGV already ran on forged wheels [open]; "you were maybe in your twenties"; Mani's career begins here (W24) | the first cast wheel [W15 open] |
+| 4:20–6:00 | The wall, and the argument (≤ 90 s of physics) | Is a poured wheel really worse? | the lab says forged; the man who ran Yelahanka says ours never broke | H1: cast and forged cut open, a crack race; then Mani's words on screen | Jamshedpur 2007 vs "Unheard of" (W08–W09, W26) |
 | 6:00–8:00 | The trap springs | So what went wrong? | trains got fast; imports since the 1960s; the war; all from China | wheels stacking up as years pass; ₹520 Cr as a pile | the 2022 countdown (W01–W03, W13) |
 | 8:00–10:00 | Where we're cracking it | Can India press it? | the 2023 tender; Gummidipoondi; Bela's crews | H2: billet to wheel under the press; real plant footage | 300 wheels on the floor (W11, W16, W20) |
 | 10:00–11:00 | Landing | When will my train run on one? | the verdict pending | the coin returns; your next train | saying, date, question, sign-off |
 
-**Saying (draft):** "You can pour a wheel for a slow train. A fast one has to be pressed, and so does a country's
-confidence." (cut if it reads as a slogan in the lean-in test)
+**Saying (draft):** "You can pour a wheel for a slow train. A fast one, the world presses." (Gemini: drop the
+slogan half; kept physical)
 **Yardstick and date:** contract year one 40,000 (W16) vs plan 20,000–25,000 in FY27 (lead) vs 300 under inspection
 today (W11); watch the first dispatch and the FY27 count (March 2027).
 
@@ -117,5 +130,6 @@ Bullet-train wheel detail beyond one attributed line; RINL's finances; Ma Steel 
 two rooms); company share prices; every specification number the viewer doesn't need to feel the crack.
 
 ## Open before narration
-W15 (1984, technology: PAC 1988 report via Termux or the owner), the contact-patch size and axle load (RDSO), W22
-(Titagarh filing), W23 and Sudhanshu Mani's own words, the "other room" of 1984 (a dated fast train on forged wheels).
+W15 (1984, technology: PAC 1988 report via Termux or the owner), W29 axle load and W30 contact patch (open the
+manual and thesis), W22 (Titagarh filing), the "other room" of 1984 (Shinkansen 1964, TGV 1981: sources), and W28
+(Mani's RINL figure) before use.
