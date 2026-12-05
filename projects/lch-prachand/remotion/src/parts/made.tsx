@@ -372,6 +372,7 @@ export const TwentyFour: React.FC<{count: number; train: number; never: number}>
 					})}
 				</svg>
 			</AbsoluteFill>
+			<Motes h={600} n={120} opacity={0.4} seed="albania" />
 			<AbsoluteFill style={{background: `rgba(14,26,46,${fog})`, backdropFilter: `blur(${fog * 8}px)`}} />
 		</AbsoluteFill>
 	);
