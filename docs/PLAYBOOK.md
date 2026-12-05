@@ -724,6 +724,10 @@ proxy does not restrict. The owner still sees every job and gets a notification 
   The session tries a fetch once; at the first 429, bot check, "Sign in to confirm", timeout from a video site or a
   proxy refusal of the Actions API, it stops retrying and queues the job instead. Anything from YouTube goes to the
   queue from the start. A hand-run Termux line is only for what no job covers.
+- **A job stays in `pending/` while it runs** (5 DEC 2026: eight videos took over 10 minutes and the session took the
+  waiting file for a stopped worker; the owner's restart only met the lock, "Another studio worker is already running").
+  Judge a job by `logs/<job>.log` or the film's Drive folder filling, never by `pending/` alone; ask for a restart only
+  when the log hasn't moved for 10 minutes.
 - **Queue a job with `scripts/studio_job.sh`** (it checks every field against the worker's own allowlist, names the file
   `<YYYYMMDD_HHMM IST>_<slug>_<action>.json` and uploads it; `--print` gives the JSON for the Drive connector).
   The session queues these; `repo` is always `Be-Practical-with-Kishore`:
