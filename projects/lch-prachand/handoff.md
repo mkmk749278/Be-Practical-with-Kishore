@@ -18,3 +18,9 @@ PR #66).**
   are confirmed by our own reads. New rows: P23 (built from Dhruv), P24 (Shakti with Safran), P25 (our ₹400 cr calc).
 - **Must close before recording:** P14, P23, P24, the crew's ranks, and a source for P09. Each one has a fallback line in narration.md.
 - The Gemini narration-review handoff, with fact leads, was pushed with `--pr 66` and the email sent. Next: pull, check, fix, then the owner approves the narration.
+
+## 5 DEC ~11:40 PM IST: narration v2 (fresh-every-film rewrite)
+- The owner: "our videos seem the same… show our creativity each video differently"; Gemini's review agreed (`review/gemini_narration-review.md`, check in `_check.md`).
+- v2 is rebuilt on height (the film climbs). Spoken-English and **sameness** checks pass (`scripts/sameness_check.py`, new). Rule added: PLAYBOOK §5.2a, CLAUDE.md, GEMINI.md.
+- Claims: P04 (Pillai and Hari Nair at the first flight), P09, P23, P24 confirmed by our reads; P26 (metres) added. **Open: P14** (fallback line in narration.md).
+- Next: the owner approves the narration, then the recording blocks.

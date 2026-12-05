@@ -335,6 +335,32 @@ Never blame our own engineers; never say "India can't" before the fairness is he
   What viewers keep is always **a true number or mechanism turned into a picture from their world, and an idea that
   returns with new meaning.**
 
+### 5.2a Fresh every film (owner, 5 DEC 2026: "our videos seem the same… show our creativity each video differently")
+Every film feels new in **every aspect**: its shape, way in, voice and rhythm, chapter devices, picture, motion, music
+and sound, thumbnail, title pattern, ending and question. **The rules are the floor and say *what* a film carries,
+never the words that carry it:** Kishore beside the viewer, the objection ledger, the paradox and the open loop, the
+yardstick and the date, the saying, the subscribe line and the question are each found anew from this film's story.
+Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixed: it's the brand.
+- **The shape comes from the story, not from the last film:** before the beat sheet, write how the last three films
+  were built (opening kind, spine, chapter devices, ending kind) and choose one that differs in kind. The spine is
+  found in this film's own material (a height, a sound, a countdown, an object, one day), never reused.
+- **Never say the architecture aloud:** no spoken labels for the rule a line serves ("Here's your yardstick", "Here's
+  the honest part", "a line to take home", "By the end, you'll see", "Room one… room two", "Remember these names").
+  The structure stays invisible; the viewer feels it.
+- **The objections come in this film's voice:** the "You might ask me, Kishore" form at most once a film, and not in
+  two films running; otherwise the question is simply asked, or answered before it's asked.
+- **No quiz tics:** "Do you see the trap?", "Can you guess…?", "You've got it now" talk down to a 68-year-old engineer.
+  A question to the viewer must be one he'd really wonder about.
+- **The gate:** `scripts/sameness_check.py projects/<slug>/vo.txt` runs with `spoken_english_check.py` before every
+  narration review. It fails on stock lines (its list grows with every habit we catch) and on more than three five-word
+  runs shared with an earlier film, and prints every film's first and last lines side by side. Picture, music and
+  thumbnail get the same look in the plan: the last three films' contact sheets and thumbnails beside the new ones.
+- *Why:* the six films of NOV–DEC 2026 had the same skeleton: date-and-place opener, "you'd think… so did I",
+  "By the end, you'll see A, B and C", "You might ask me, Kishore" two or three times, "Here's the honest part", "Here's
+  your yardstick", "Tell me in the comments. Would you X or Y?". The lch-prachand v1 narration carried twelve of these
+  (Gemini's review, 5 DEC; the check found 7 stock lines and 40 shared runs). Returning viewers feel a template fast,
+  and attachment, our real problem (§1), needs a voice that surprises.
+
 ### 5.3 Shape and the first minute
 - **The topic sets the length,** about 10–16 minutes as a guide; every minute earns its place.
 - **The first minute decides the film** (Studio, 2026-10-17): two thirds of the viewers we lose are gone by 0:45; the
@@ -428,7 +454,7 @@ recording, mark "check by ear" if unsure. The lint fails a listed term written a
    five candidates, keep the one a 70-year-old in Lucknow and an engineer in Houston both see at once.
 3. Someone in a moment: a person from the story bank, or the machine as the character; never invented.
 4. Plants and payoffs listed; a plant with no payoff is cut; the ending pays off the first minute.
-5. Varied devices (§5.2) and no repeated check-in phrase.
+5. Varied devices (§5.2), no repeated check-in phrase, and nothing reused from earlier films (§5.2a, `sameness_check.py`).
 6. Room for the picture: cut lines the picture says; mark the 2–4 places where voice stops for 2–6 s.
 7. The line they will repeat: one per chapter.
 8. The flattest half-minute found and rewritten; the swap test on every paragraph.

@@ -34,3 +34,10 @@ decoys
 flares
 h-a-l
 b-e-m-l
+doordarshan
+turbomeca
+marina
+chennai
+srinagar
+squadron
+infantry

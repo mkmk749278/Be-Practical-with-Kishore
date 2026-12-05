@@ -56,6 +56,10 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   never the ceiling** (owner: "creativity has no limit"): every creative choice runs the method of §5.2 (set the
   obvious answer aside, diverge by kind, the swap test, choose for the viewer), and a bolder idea that serves the viewer
   wins, written up in `treatment.md`.
+- **Fresh every film, in every aspect** (owner, 5 DEC; §5.2a): shape, opening, voice, rhythm, devices, picture, music,
+  thumbnail and ending each differ in kind from the last films. The rules say *what* a film carries, never the words:
+  no spoken labels ("Here's your yardstick", "By the end, you'll see"), "You might ask me, Kishore" at most once;
+  `sameness_check.py` passes before any narration review. Only the sign-off is fixed.
 - **Free in the form, zero in the facts:** creative material is found in the research, never invented.
 - **Hard lines never bend:** facts only from sources, honesty labels, licences, respect for India and every community,
   no fakes of real people or voices, polished work only, the owner's decisions.
