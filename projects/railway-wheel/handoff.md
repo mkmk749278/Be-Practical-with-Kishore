@@ -1,6 +1,6 @@
 # Handoff · railway-wheel (started 5 DEC 2026)
 
-**Where it stands (5 DEC, ~7:45 AM IST): Step 2, research.** Picked by the owner from the 5 DEC shortlist
+**Where it stands (5 DEC, ~8:45 AM IST): Step 3 done, plan v2 APPROVED by the owner (title, three thumbnails, story).** Picked by the owner from the 5 DEC shortlist
 (`projects/channel-research/2026-12-05/report.md`). `brief.md` written. Gemini `research` request (with the 5-point
 topic filter) pushed.
 
@@ -23,3 +23,11 @@ topic filter) pushed.
   engineer, any RDSO word on the 300 trial wheels (sites that block the cloud).
 - Next: pull round 2 → landscape v2 → the plan in the trial shape, title and the three thumbnails first (Gemini
   `thumbnail`), plan review, the owner approves.
+
+## 5 DEC ~8:40 AM IST: plan v2 approved
+- **Owner approved plan v2 as is:** title "India Makes 2 Lakh Train Wheels. Not These."; thumbnails "MADE WHERE?" (main),
+  "SAME WHEEL?", "₹520 CR?" (Drive `thumbnails/rw_0*_clean.jpg`); Sudhanshu Mani at the centre with both sides of
+  cast vs forged (his blog W25–W28 vs CSIR-NML W08–W09).
+- Gemini media-scout sent the same day (whole official videos; we queue `fetch_media` ourselves).
+- **Next:** step 4 facts (W15, W22, W28–W30, the 1984 "other room"), then the opening first through the promise check,
+  then narration v1 → Gemini narration-review + fact-check → the owner approves the narration.

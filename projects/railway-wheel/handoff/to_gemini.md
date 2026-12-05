@@ -1,48 +1,35 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: railway-wheel
-task_type: thumbnail
-created_ist: 2026-12-05 08:20 AM IST
+task_type: media-scout
+created_ist: 2026-12-05 08:45 AM IST
 return_path: English/railway-wheel/handoff/from_gemini.md
 ---
 
-# Request for Gemini: thumbnail + plan second opinion, railway-wheel
+# Request for Gemini: media-scout, railway-wheel
 
-Two jobs in one request (one handoff file per film). Attached: `plan.md` (plan v1) and `claims.csv`.
+The owner approved plan v2 (attached, §8 beat sheet). We need **whole official videos** (we download them whole on
+the phone and scrub them ourselves; your timestamps are hints only).
 
 ## Files in Drive to inspect
-- `plan.md` (attached): read sections 2 (the promise, title, thumbnail concepts) and 3–9.
-- `English/thumb-refresh-2026-12/handoff/bpk_winners.jpg`: the channel's biggest films. Winners share a famous Indian
-  machine shown dramatically, night or glow light, the wrong or missing thing lit up, 2–4 heavy words stating the
-  contradiction, urgency.
+- plan.md (attached). Shot list:
+  1. Vande Bharat trains in motion and at stations, close on the bogies and wheels (Indian Railways, PIB, ICF, Ministry of
+     Railways, DD News official channels); ICF Chennai shop floor building Vande Bharat / Train 18, its bogies being fitted.
+  2. Rail Wheel Factory, Yelahanka (Bengaluru): scrap melting, pouring, cast wheels, ultrasonic testing, wheelsets.
+  3. Rail Wheel Plant, Bela (Saran, Bihar): any official footage of the casting line and crews.
+  4. Forged wheel production anywhere in India: SAIL Durgapur wheel and axle plant, RINL Raebareli forged wheel plant,
+     the Ramkrishna Titagarh plant at Gummidipoondi (company or official video), a billet pressed and rolled into a wheel.
+  5. The minister's visit to Gummidipoondi (26 NOV 2026), official footage only.
+  6. Sudhanshu Mani on camera: talks, interviews, the Train 18 story (any channel; we use ≤ 5 s with credit unless licensed).
+  7. A loco pilot in a cab at night; a train passing at night (Indian Railways official).
+  8. Wheel inspection: ultrasonic testing, wheel lathes in an Indian workshop.
+  9. Sounds (Freesound CC0 only): train wheels over rail joints, a furnace roar, a forging press thud, a coin dropped on steel.
 
 ## Specific checks requested
-### A. Three thumbnails (main + two challengers)
-The title will be **"India Makes 2 Lakh Train Wheels. Not These."** (alternatives in the plan). The thumbnail must not
-repeat the title; it carries the feeling and the visual question. Start from the plan's concepts ("MADE WHERE?" on a
-Vande Bharat-style train with one glowing wheel; "SAME WHEEL?" cracked grey wheel vs glowing smooth wheel; "₹520 CR?"
-stack of wheels with the label "IMPORTS, 2022-23"), but **plan them yourself for the highest click-through**, within the
-hard lines. Write each plan in one line first (hero, visual question, words, why a stranger clicks).
-
-**Numbers you may use (only these):** 2 lakh (wheels a year, Yelahanka); ₹520 Cr (forged wheels imported 2022-23; label
-"IMPORTS, 2022-23" required); 80,000 (wheels imported 2022-23); 160 km/h; 300 (trial wheels, Nov 2026); 1984.
-
-**Hard lines:** no real person's face or named person; no named real plant shown as if photographed; no airlift or
-war scene drawn as if it really happened; no accident or derailment; no words implying a cast wheel caused a crash or
-that Chinese wheels are unsafe; no company or railway logo; no India map; no small text; bottom-right corner empty;
-English only; at most 3 words.
-
-Save to Drive `Creator/English/railway-wheel/thumbnails/` as `rw_01_main.png`, `rw_02.png`, `rw_03.png` (16:9,
-2560x1440 preferred).
-
-### B. Plan second opinion (a list of leads, not a verdict)
-1. As a 65-year-old Indian man on the family TV: from the title and main thumbnail alone, would you click? Which of the
-   three titles is strongest, and why?
-2. Does the cold open (the 128 wheels crossing a war, sentence 1 "This wheel crossed a war to reach a train India
-   built.") confirm the thumbnail's promise within 8 seconds?
-3. Is the story fair to India (no "India can't" before the fairness), and does the trial shape (a named Indian at the
-   centre, same year two rooms, physics under 90 s, pride with proof) hold?
-4. The weakest chapter and the strongest; anything a viewer would call fluff.
-5. Leads to close the plan's "Open before narration" list: Sudhanshu Mani's own published words on the Vande Bharat
-   wheels (book or interview, exact quote, URL); the size of a wheel-rail contact patch and Vande Bharat axle load
-   (RDSO or a textbook); a dated fast train in another country running on forged wheels in 1984 (the "other room").
+1. For each item: whole videos from official sources first (Indian Railways, PIB, DD, ministries, ICF, RWF, SAIL, RINL,
+   company channels), then Wikimedia Commons and YouTube "Creative Commons" videos, then Pexels/Pixabay real footage.
+2. For each video: URL, channel, licence, length, and what is in it with rough timestamps (hints only).
+3. One table, item → videos. No AI-generated images or video of any kind; no news ticker footage unless nothing else
+   shows the real Indian place.
+4. Freesound links with licence (CC0 only).
+Do not build a Termux line; we queue the downloads ourselves.
