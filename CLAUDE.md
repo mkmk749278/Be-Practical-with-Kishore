@@ -31,8 +31,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Subscriber push (owner, 3 DEC):** 627 subscribers (702 on 4 DEC), 373 to go at the start; watch hours met. The 30 NOV manifesto Short is
   promoted; ad Short A `short-three-questions` uploaded 3 DEC (`Giqi0x1Xur8`); ad A public 3 DEC 1:30 PM IST; ad B (`b/`) approved and uploaded 3 DEC (`NYoF8abz6ok`), public 2:20 PM IST (`projects/short-three-questions/handoff.md`).
   Ad: India, 35+, ₹2,000 cap, check at ₹600 (over ₹10 a subscriber = pause), stop at 1,000.
-- **Shorts two a day (owner, 4 DEC):** 8:30 AM and 4:30 PM IST (commute hours), six banked before the first goes out, judged at 48 h
-  (`projects/shorts-batch01/plan.md`). Batch 01: six scripts written, waiting on the owner's approval and takes.
+- **Shorts stopped (owner, 5 DEC):** after three of batch 01 went out (4–5 DEC) at about 39% "stayed to watch" against
+  a 60% floor; the other three (`Db-lVAPSb0E`, `ZZFnrgc3XRc`, `YV_wdOpJxfk`) are Private and unscheduled, Batch 02 is
+  cancelled. No new Shorts unless the owner says so (`projects/shorts-batch01/handoff.md`).
 - **Rebuilt 2026-11-23** after GitHub disabled the old `Creator` repo: what is missing is in
   `docs/RECOVERY_2026-11-23.md`. To rebuild before they are needed: `scripts/yt_audience.py` and the Modal
   port for heavy renders (§14.1; `tools/modal/enhance.py` is its first piece). `vo_rejoin.py` was rebuilt on 25 NOV, `yt_upload.py` on 27 NOV.
