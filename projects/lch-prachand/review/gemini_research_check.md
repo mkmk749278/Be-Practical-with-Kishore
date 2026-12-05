@@ -15,3 +15,9 @@
 
 **To close the gaps:** a Gemini round asking for the full text (or a Drive PDF) of PIB 1864787, PIB 2116411, HAL's LCH
 brochure, the TOI and India Today articles. Gemini can open these pages; we can't.
+
+## Round 2 (5 DEC, ~9:35 PM IST)
+Gemini says it opened PIB 1864787, PIB 2116411, HAL's page, TOI, India Today and TNIE; its figures are in `claims.csv`
+notes (P10–P15), still **unverified by us** (those sites refuse our fetcher). **Pillai flew the LCH to Siachen in 2015**
+rests on his 2023 interview: transcript queued on the studio bridge (P16). **Conflict:** first flight 23 Mar 2010 (SP's)
+vs 29 Mar 2010 (Ajai Shukla, via Gemini); say "March 2010" until settled. Co-pilot on early flights: Gp Capt Hari Nair.
