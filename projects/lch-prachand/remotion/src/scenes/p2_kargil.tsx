@@ -16,14 +16,14 @@ const NAMES_AT = [s0(33), s0(34), s0(35), s0(36)];
 
 export const p2: Part = {
 	shots: [
-		ph(s0(15), 'drass_13_dras-ladakh16-jpg.jpg', {grade: 'past', from: [1.0, 0, 0], to: [1.14, 60, 20], hard: true}),
+		ph(s0(15), 'drass_13_dras-ladakh16-jpg.jpg', {tag: 'DRASS VALLEY', grade: 'past', from: [1.0, 0, 0], to: [1.14, 60, 20], hard: true}),
 		shot(s0(16), 'map drass', () => (
 			<MapScene
-				keys={[{...camFit([LL.north, LL.south], 120), f: 0}, {...camFit([LL.drass, LL.srinagar, LL.leh], 380), f: 70}]}
+				keys={[{...camFit([LL.north, LL.south], 120), f: 0}, {...camFit([[73.4, 32.2], [80.2, 36.0]], 160), f: 70}]}
 				pins={[{ll: LL.drass, at: rel(w0(16, 'drass'), s0(16)) + 30, label: 'Drass', sub: 'LADAKH · 28 MAY 1999'}]}
 			/>
 		)),
-		ph(s0(17), 'drass_13_dras-ladakh16-jpg.jpg', {grade: 'past', from: [1.3, -200, 60], to: [1.45, -260, 80], pos: '50% 30%'}),
+		ph(s0(17), 'drass_13_dras-ladakh16-jpg.jpg', {tag: 'DRASS VALLEY', grade: 'past', from: [1.3, -200, 60], to: [1.45, -260, 80], pos: '50% 30%'}),
 		ph(s0(19), 'kargilmem_01_4-kargil-jpg.jpg', {grade: 'past', from: [1.0, 0, 0], to: [1.14, 0, 30]}),
 		dd(s0(22), 'd66', {tag: 'MI-35 · FILE', grade: 'past', from: [1.0, 0, 0], to: [1.1, 0, 0]}),
 		dd(s0(24), 'd67a', {tag: 'MI-17 · FILE', grade: 'past'}),
@@ -60,7 +60,7 @@ export const p2: Part = {
 		dd(s0(42), 'd147b', {tag: 'LCH IN THE HIMALAYA · FILE', startAt: 3}),
 		shot(s0(43), 'map banihal', () => (
 			<MapScene
-				keys={[{...camFit([LL.jammu, LL.srinagar], 360), f: 0}, {...camFit([LL.jammu, LL.srinagar], 300), f: 140}]}
+				keys={[{...camFit([[73.4, 32.2], [80.2, 36.0]], 160), f: 0}, {...camFit([LL.jammu, LL.srinagar, LL.drass], 280), f: 140}]}
 				routes={[{pts: [LL.jammu, LL.banihal, LL.srinagar], at: 10, dur: 70}]}
 				pins={[
 					{ll: LL.banihal, at: rel(w0(43, 'banihal'), s0(43)), label: 'Banihal pass', side: 'left'},
@@ -72,7 +72,7 @@ export const p2: Part = {
 		dd(s0(45), 'd66', {tag: 'MI-35 · FILE', grade: 'past', startAt: 1.2, from: [1.15, 0, 0], to: [1.05, 0, 0]}),
 	],
 	overlays: [
-		lab(w0(18, 'point'), s1(18) + 40, 'p5140', <Label at={w0(18, 'point')} text="POINT 5140" sub="ONE OF THE HEIGHTS" x={1120} y={300} size={60} />),
+		lab(w0(18, 'point'), s1(18) + 40, 'p5140', <Label at={w0(18, 'point')} text="POINT 5140" sub="ONE OF THE HEIGHTS ABOVE DRASS" x={190} y={800} size={60} />),
 		lab(s0(19), s1(21) + 10, 'infantry', <Place at={w0(19, 'infantry')} text="In the open" sub="OUR INFANTRY CLIMBED" />),
 		lab(w0(23, 'heavy'), s1(25) + 10, 'mi35', <Label at={w0(23, 'heavy')} text="MI-35 GUNSHIP" sub="TOO HEAVY FOR THAT SKY" x={190} y={800} />),
 		lab(w0(27, 'four'), s1(27), 'mi17s', <Label at={w0(27, 'four')} text="FOUR MI-17s · ROCKETS" x={190} y={150} size={50} />),

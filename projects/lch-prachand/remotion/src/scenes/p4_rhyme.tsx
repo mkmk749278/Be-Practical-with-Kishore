@@ -20,7 +20,7 @@ export const p4: Part = {
 		dd(s0(76), 'd184', {tag: FILE}),
 		shot(s0(78), 'map himalaya', () => (
 			<MapScene
-				keys={[{...camFit([LL.north, LL.south], 120), f: 0}, {...camFit([LL.siachen, LL.drass, LL.leh, LL.srinagar], 330), f: 90}]}
+				keys={[{...camFit([LL.north, LL.south], 120), f: 0}, {...camFit([[73.4, 32.2], [80.2, 36.0]], 140), f: 90}]}
 				pins={[
 					{ll: LL.siachen, at: rel(w0(80, 'siachen'), s0(78)), label: 'Siachen'},
 					{ll: LL.kargil, at: rel(w0(80, 'kargil'), s0(78)), label: 'Kargil', side: 'left'},

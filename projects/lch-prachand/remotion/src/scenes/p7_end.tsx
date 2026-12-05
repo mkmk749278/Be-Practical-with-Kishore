@@ -94,7 +94,7 @@ export const p7: Part = {
 		lab(w0(160, 'squadron'), s1(160) + 30, 'day1', <Label at={w0(160, 'first')} text="1 · THE FIRST OF 156 IN A SQUADRON" sub="DUE ~2027–28" x={190} y={760} size={50} />),
 		lab(w0(161, 'missile'), s1(162) + 30, 'day2', <Label at={w0(161, 'missile')} text="2 · THAT MISSILE, FIRED IN THE OPEN" x={190} y={880} size={50} />),
 		lab(w0(164, 'subscribe') - 30, w0(164, 'subscribe') + 210, 'pill', <SubscribePill press={30} />),
-		lab(s0(167), s1(167) + 40, 'question', <Question at={0} />),
+		lab(s0(167), s1(167) + 40, 'question', <Question at={s0(167)} />),
 	],
 };
 export const END = DURATION;

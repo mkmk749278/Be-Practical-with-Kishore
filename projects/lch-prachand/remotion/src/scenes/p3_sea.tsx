@@ -34,7 +34,7 @@ const M3: React.FC<{at: number}> = ({at}) => (
 
 /** the name, with its first word lit: "the name says the first part" */
 const LightName: React.FC<{at: number}> = ({at}) => {
-	const f = useCurrentFrame() + at;
+	const f = useCurrentFrame();
 	const k = (d: number) => tw(f, at + d, at + d + 18, 0, 1, ez.arrive);
 	const words = ['LIGHT', 'COMBAT', 'HELICOPTER'];
 	return (

@@ -152,7 +152,7 @@ export const TenBreaths: React.FC<{at: number; gone: number; goneAt: number; x?:
 export const Glass: React.FC<{lines: {at: number; text: string; size?: number; italic?: boolean}[]; clear?: number; x?: number; y?: number; who?: string; whoAt?: number; align?: 'left' | 'center'}> = ({
 	lines,
 	clear = 1e9,
-	x = 960,
+	x = 1010,
 	y = 380,
 	who,
 	whoAt = 0,
@@ -161,7 +161,7 @@ export const Glass: React.FC<{lines: {at: number; text: string; size?: number; i
 	const f = useCurrentFrame();
 	const out = tw(f, clear, clear + 30, 1, 0, ez.leave);
 	return (
-		<div style={{position: 'absolute', left: x, top: y, transform: align === 'center' ? 'translateX(-50%)' : undefined, width: 1700, textAlign: align, opacity: out}}>
+		<div style={{position: 'absolute', left: x, top: y, transform: align === 'center' ? 'translateX(-50%)' : undefined, width: 1440, textAlign: align, opacity: out}}>
 			{lines.map((l, i) => {
 				const k = tw(f, l.at - 6, l.at + 26, 0, 1, ez.arrive);
 				const blur = tw(f, l.at - 6, l.at + 34, 14, 0, ez.arrive);

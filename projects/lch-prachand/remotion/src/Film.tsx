@@ -54,6 +54,12 @@ const FixedFade: React.FC<{lead: number; dur: number; nextLead: number; prevSame
 	return <AbsoluteFill style={{opacity: inn * out}}>{children}</AbsoluteFill>;
 };
 
+const OverlayWin: React.FC<{a: number; b: number; children: React.ReactNode}> = ({a, b, children}) => {
+	const f = useCurrentFrame();
+	if (f < a || f >= b) return null;
+	return <AbsoluteFill style={{opacity: tw(f, b - 10, b, 1, 0, ez.leave)}}>{children}</AbsoluteFill>;
+};
+
 const OverlayFade: React.FC<{dur: number; children: React.ReactNode}> = ({dur, children}) => {
 	const f = useCurrentFrame();
 	return <AbsoluteFill style={{opacity: tw(f, dur - 10, dur, 1, 0, ez.leave)}}>{children}</AbsoluteFill>;
@@ -107,8 +113,9 @@ export const Film: React.FC<{parts: Part[]; from?: number; to?: number; audio?: 
 			})}
 			{overlays.map((o, i) =>
 				o.to <= from || o.from >= to ? null : (
-					<Sequence key={o.name + i} from={o.from - from} durationInFrames={Math.max(1, o.to - o.from)} name={o.name}>
-						<OverlayFade dur={o.to - o.from}>{o.el}</OverlayFade>
+					// overlays read the film's own frame numbers (their words' frames), so they sit in a film-long sequence
+					<Sequence key={o.name + i} from={-from} durationInFrames={DURATION} name={o.name} layout="none">
+						<OverlayWin a={o.from} b={o.to}>{o.el}</OverlayWin>
 					</Sequence>
 				),
 			)}
