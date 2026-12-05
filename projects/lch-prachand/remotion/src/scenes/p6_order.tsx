@@ -48,7 +48,7 @@ export const p6: Part = {
 		lab(w0(142, 'sixty'), s1(142) + 20, '65', <Count a={w0(142, 'sixty')} b={w0(142, 'percent')} from={0} to={65} unit="% INDIAN" x={190} y={160} size={110} sub="THE PLAN · OVER" />),
 		lab(w0(142, 'two'), s1(142) + 20, '250', <Label at={w0(142, 'two')} text="250+ INDIAN COMPANIES" x={190} y={760} size={50} />),
 		lab(w0(142, 'eight'), s1(142) + 20, '8500', <Label at={w0(142, 'eight')} text="8,500+ JOBS" x={190} y={850} size={50} />),
-		lab(w0(143, 'tumakuru'), s1(143) + 20, 'tumakuru', <Place at={w0(143, 'tumakuru')} text="Tumakuru" sub="KARNATAKA · HAL'S NEW FACTORY" y={150} />),
+		lab(w0(143, 'tumakuru'), s1(143) + 20, 'tumakuru', <Place at={w0(143, 'tumakuru')} text="Tumakuru" sub="KARNATAKA · HAL'S NEW FACTORY" y={150} scrim />),
 		lab(w0(144, 'forty'), s1(145) + 20, 'bodies', <Label at={w0(144, 'forty')} text="BEML: 48 BODIES" sub="ADANI DEFENCE: 42" x={190} y={800} size={52} />),
 		lab(w0(147, 'twenty'), s1(147) + 40, 'when', <Label at={w0(147, 'twenty')} text="FIRST DUE ~2027–28" sub="FROM THE CONTRACT'S THIRD YEAR" x={190} y={800} size={56} />),
 	],

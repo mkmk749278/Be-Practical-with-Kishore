@@ -23,7 +23,7 @@ Sheets: one frame every 2 s (`assets/qa_r01/`, 30 sheets), read in full.
 | 3:35 | the 24 | an empty apron for 3 s before the first gunship lands | they land from "America" |
 | 7:29 | Tumakuru | our title over DD's HAL logo | title moved to the top |
 | 8:13 | the saying | "fight begins." orphaned on its own line | broken as spoken, at "before" |
-| 3:09, 5:21 | Leh still | credit reads only "PHOTO: WIKIMEDIA COMMONS": **CC BY-SA needs the author** | **open**: the file is `File:From the top of Spituk.jpg` (CC BY-SA 4.0); read its author when Commons answers and restore the manifest row. Blocker for the 4K, not for review cuts |
+| 3:09, 5:21 | Leh still | credit reads only "PHOTO: WIKIMEDIA COMMONS": **CC BY-SA needs the author** | **fixed 6 DEC**: `File:From the top of Spituk.jpg`, author Adipalande, CC BY-SA 4.0; manifest rows restored |
 | — | facts | claim P19 spelled "Chaudhary"; the IAF and the screen spell **Chaudhari** | `claims.csv` corrected |
 
 ## Checked and fine

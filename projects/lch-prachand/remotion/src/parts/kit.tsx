@@ -196,15 +196,20 @@ export const Credit: React.FC<{text: string}> = ({text}) => (
 );
 
 /** a place and date, spoken: set low-left in the serif, the way a film titles a location (no card, no box) */
-export const Place: React.FC<{at: number; text: string; sub?: string; x?: number; y?: number; warm?: boolean}> = ({at, text, sub, x = 190, y = 820, warm}) => {
+export const Place: React.FC<{at: number; text: string; sub?: string; x?: number; y?: number; warm?: boolean; scrim?: boolean}> = ({at, text, sub, x = 190, y = 820, warm, scrim}) => {
 	const f = useCurrentFrame();
 	const o = tw(f, at, at + 18, 0, 1, ez.arrive);
 	const ls = tw(f, at, at + 60, 14, 6, ez.arrive);
 	return (
+		<>
+			{scrim ? (
+				<div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: o, background: `radial-gradient(ellipse 1100px 520px at ${x + 300}px ${y + 70}px, rgba(10,15,24,0.68), rgba(10,15,24,0.35) 45%, transparent 75%)`}} />
+			) : null}
 		<div style={{position: 'absolute', left: x, top: y, opacity: o, textShadow: '0 3px 24px rgba(0,0,0,0.85)'}}>
 			<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 76, color: warm ? '#fff3df' : C.ink, letterSpacing: ls}}>{text}</div>
 			{sub ? <div style={{fontFamily: F.label, fontWeight: 700, fontSize: 38, color: warm ? C.sun : C.ice, letterSpacing: 4, marginTop: 2}}>{sub}</div> : null}
 		</div>
+		</>
 	);
 };
 

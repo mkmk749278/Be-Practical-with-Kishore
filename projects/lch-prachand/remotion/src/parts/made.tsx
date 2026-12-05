@@ -226,6 +226,8 @@ export const M3Curves: React.FC<{draw: number; cross: number; loads: number[]; h
 
 /** Kargil, 28 May 1999: four helicopters in trail over the ridge; three drop flares, the last has none; the strike;
  *  a missile rises to the last one, which is simply gone. Told with dignity: no fireball. */
+// the label stays clear of the altitude tape at the left edge (Gemini r02 audit: it sat on the 5,140 m badge)
+const NOFLARE_MIN_X = 470;
 export const FourInTrail: React.FC<{start: number; noFlare: number; three: number; hit: number; stinger: number; gone: number}> = ({start, noFlare, three, hit, stinger, gone}) => {
 	const f = useCurrentFrame();
 	const t = f - start;
@@ -274,8 +276,8 @@ export const FourInTrail: React.FC<{start: number; noFlare: number; three: numbe
 				})}
 				{f >= noFlare && f < gone ? (
 					<g opacity={noK}>
-						<line x1={lastAt.x} y1={lastAt.y + 26} x2={lastAt.x} y2={lastAt.y + 110} stroke={C.ink} strokeWidth={2} />
-						<text x={lastAt.x} y={lastAt.y + 156} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={40} fill={C.ink}>
+						<line x1={lastAt.x} y1={lastAt.y + 26} x2={Math.max(lastAt.x, NOFLARE_MIN_X)} y2={lastAt.y + 110} stroke={C.ink} strokeWidth={2} />
+						<text x={Math.max(lastAt.x, NOFLARE_MIN_X)} y={lastAt.y + 156} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={40} fill={C.ink}>
 							NO FLARES
 						</text>
 					</g>

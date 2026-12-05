@@ -7,7 +7,7 @@ import {FourInTrail} from '../parts/made';
 import {LL, MapScene} from '../parts/map';
 import {camFit} from '../../../../../lib/remotion/map';
 import {s0, s1, w0} from '../timing';
-import {dd, ILL, lab, ph, rel, shot} from './common';
+import {dd, ILL, lab, ph, rel, shot, credOf} from './common';
 
 // S15-S45: 5,140 m, Drass, 28 May 1999 (claims P01, P02, P20, P21, P03). Cold and still: the 'past' grade.
 // No footage of that day exists for us: real places, file aircraft (tagged), and one drawn set piece.
@@ -26,7 +26,7 @@ export const p2: Part = {
 		ph(s0(17), 'drass_13_dras-ladakh16-jpg.jpg', {tag: 'DRASS VALLEY', grade: 'past', from: [1.3, -200, 60], to: [1.45, -260, 80], pos: '50% 30%'}),
 		ph(s0(19), 'kargilmem_01_4-kargil-jpg.jpg', {grade: 'past', from: [1.0, 0, 0], to: [1.14, 0, 30]}),
 		dd(s0(22), 'd66', {tag: 'MI-35 · FILE', grade: 'past', from: [1.0, 0, 0], to: [1.1, 0, 0]}),
-		dd(s0(24), 'd67a', {tag: 'MI-17 · FILE', grade: 'past'}),
+		dd(s0(24), 'd67a', {tag: 'MI-35 · FILE', grade: 'past'}),
 		dd(s0(26), 'd56', {tag: 'MI-17 · FILE', grade: 'past'}),
 		shot(s0(27), 'four in trail', () => (
 			<Drift ox="60% 40%"><FourInTrail start={rel(s0(27), s0(27))} noFlare={rel(s0(28), s0(27))} three={rel(s0(30), s0(27))} hit={rel(s0(31), s0(27))} stinger={rel(w0(32, 'stinger'), s0(27))} gone={rel(w0(32, 'last'), s0(27))} /></Drift>
@@ -40,7 +40,7 @@ export const p2: Part = {
 					lines={NAMES_AT.map((at, i) => ({at: rel(at, s0(33)), text: ['Squadron Leader Rajiv Pundir', 'Flight Lieutenant Muhilan', 'Sergeant Prasad', 'Sergeant Raj Kishore Sahu'][i], size: 76, italic: false}))}
 				/>
 			</AbsoluteFill>
-		), {credit: 'PHOTO: KARGIL WAR MEMORIAL, DRASS · CC BY-SA 4.0 · WIKIMEDIA COMMONS'}),
+		), {credit: credOf('drass_16_kargil-war-memorial-drass-1-jpg.jpg')}),
 		dd(s0(37), 'd67b', {tag: 'MI-17 · FILE', grade: 'past', rate: 0.6}),
 		shot(s0(38), 'pillai quote', (dur) => (
 			<AbsoluteFill>

@@ -5,7 +5,7 @@ import {Clip, ez, Label, Photo, tw, useSpring} from '../parts/kit';
 import {Frost, Glass} from '../parts/air';
 import {C, F} from '../theme';
 import {DURATION, s0, s1, w0} from '../timing';
-import {dd, FILE, lab, rel, shot} from './common';
+import {dd, FILE, lab, rel, shot, credOf} from './common';
 
 // S148-S169: 5,140 m once more. The missing missile (P14, the owner's neutral wording), the same air (P09), the
 // saying on cold glass and its silence, the machine (P18), Pundir's crew, the two days to watch, the ask, the question.
@@ -55,7 +55,7 @@ export const p7: Part = {
 		dd(s0(149), 'd86', {tag: FILE, then: ['d90']}),
 		dd(s0(151), 'd83', {tag: FILE, then: ['d82', 'd90']}),
 		dd(s0(152), 'd195', {tag: FILE}),
-		shot(s0(153), 'same air', (dur) => <Photo src="drass_13_dras-ladakh16-jpg.jpg" dur={dur} grade="past" from={[1.2, -120, 40]} to={[1.32, -160, 50]} />, {credit: 'PHOTO: DRASS VALLEY · CC BY-SA 4.0 · WIKIMEDIA COMMONS'}),
+		shot(s0(153), 'same air', (dur) => <Photo src="drass_13_dras-ladakh16-jpg.jpg" dur={dur} grade="past" from={[1.2, -120, 40]} to={[1.32, -160, 50]} />, {credit: credOf('drass_13_dras-ladakh16-jpg.jpg')}),
 		shot(s0(154), 'saying', (dur) => (
 			<AbsoluteFill>
 				<Clip name="d147a" dur={dur} from={[1.15, 0, 0]} to={[1.3, -40, 0]} rate={0.5} />
@@ -78,7 +78,7 @@ export const p7: Part = {
 				<Frost amount={0.45} />
 				<Glass y={420} lines={[{at: rel(w0(159, 'rajiv'), s0(159)), text: 'Rajiv Pundir’s crew · 28 May 1999', size: 64, italic: false}]} />
 			</AbsoluteFill>
-		), {credit: 'PHOTO: KARGIL WAR MEMORIAL, DRASS · CC BY-SA 4.0 · WIKIMEDIA COMMONS'}),
+		), {credit: credOf('drass_16_kargil-war-memorial-drass-1-jpg.jpg')}),
 		dd(s0(160), 'd136', {tag: FILE}),
 		dd(s0(161), 'd200', {tag: FILE}),
 		dd(s0(162), 'd111b', {tag: HIM, startAt: 2}),

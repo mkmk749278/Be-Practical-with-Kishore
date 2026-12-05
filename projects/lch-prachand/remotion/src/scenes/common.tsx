@@ -33,7 +33,7 @@ export const lab = (from: number, to: number, name: string, el: React.ReactNode)
 export const dd = (at: number, name: string, o: {tag?: string; grade?: Grade; from?: [number, number, number]; to?: [number, number, number]; startAt?: number; hard?: boolean; credit?: string; rate?: number; then?: string[]} = {}) =>
 	shot(at, name, (dur) => <Clip name={name} dur={dur} grade={o.grade} from={o.from} to={o.to} startAt={o.startAt} rate={o.rate} then={o.then} />, {tag: o.tag, credit: o.credit ?? CR.dd, hard: o.hard});
 
-const credOf = (file: string): string => {
+export const credOf = (file: string): string => {
 	const m = (MAN as {file: string; author?: string; licence?: string}[]).find((x) => x.file === file);
 	return m ? `PHOTO: ${(m.author ?? '').replace(/<[^>]+>/g, '').slice(0, 40)} · ${m.licence} · WIKIMEDIA COMMONS` : 'PHOTO: WIKIMEDIA COMMONS';
 };
