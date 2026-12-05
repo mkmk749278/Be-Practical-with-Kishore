@@ -11,8 +11,8 @@ ourselves. Leads only; every film line needs its `claims.csv` row.
 | 128 wheels via Romania, airlifted to Chennai from 11–12 MAY 2022 | TOI blocked from the cloud; Metro Rail News is a trade site | PARTLY: find PTI / The Hindu / Railways copy (W13) |
 | 36,000 wheels, $16 M, Interpipe | earlier search: reports don't name Interpipe | PARTLY: do not name Interpipe unless a primary source does (W14) |
 | RWF 1984, Indira Gandhi, Griffin technology | Gemini's source is a Scribd student file | NOT CONFIRMED yet: RWF official history, Parliament (W15) |
-| RKFL–TRSL contract ₹12,226.5 Cr, 15.4 lakh wheels | company PDF to open | PARTLY (W16) |
-| Hisar Express wheel break, 6 MAR 2026 | TOI blocked | PARTLY: a strong human opening if confirmed (W17) |
+| RKFL–TRSL contract ₹12,226.5 Cr, 15.4 lakh wheels | company release to BSE opened, verbatim | CONFIRMED (W16) |
+| Hisar Express wheel break, 6 MAR 2026 | Siasat: 5 MAR 2026, ~2:30 AM, engine wheel, loco pilot stopped it, unnamed official says "manufacturing defect" | CONFIRMED with the date corrected (W17); the wheel's origin unknown: never tie it to cast or import |
 | Bela cast-wheel crack circular (Scribd) | Scribd upload of an internal letter | NOT CONFIRMED: don't use unless the railways publish it |
 | Ma Steel / Valdunes / ICE wheels | China Daily (state media) | lead; attribute if used (W18) |
 | "Composite real-event moment" for the opening | **Against our rules**: nothing composite or invented | NOT CONFIRMED: the cold open is one real, dated moment |
