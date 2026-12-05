@@ -24,3 +24,6 @@ PR #66).**
 - v2 is rebuilt on height (the film climbs). Spoken-English and **sameness** checks pass (`scripts/sameness_check.py`, new). Rule added: PLAYBOOK §5.2a, CLAUDE.md, GEMINI.md.
 - Claims: P04 (Pillai and Hari Nair at the first flight), P09, P23, P24 confirmed by our reads; P26 (metres) added. **Open: P14** (fallback line in narration.md).
 - Next: the owner approves the narration, then the recording blocks.
+
+## 5 DEC ~11:55 PM IST: narration v2 APPROVED by the owner
+- One recording block (8,502 characters, under the 10,000 limit), given in the chat. Next: the owner generates the take in the ElevenLabs app (Akash, Eleven v4, Creative 0.0, similarity 50%) and uploads it with `upload_vo`; then the take check and Resemble Enhance on Modal.
