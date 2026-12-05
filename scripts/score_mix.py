@@ -347,17 +347,21 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("film")
     ap.add_argument("--out")
+    ap.add_argument("--timing", default="vo/timing.json", help="the timing file the picture uses (lch-prachand: vo/timing_film.json)")
+    ap.add_argument("--voice", help="the voice file (default assets/vo/vo_full.wav, else the first WAV there)")
     args = ap.parse_args()
     film = Path(args.film)
     out = Path(args.out or film / "assets/mix")
     out.mkdir(parents=True, exist_ok=True)
-    timing = json.loads((film / "vo/timing.json").read_text())
+    timing = json.loads((film / args.timing).read_text())
+    if "durationInFrames" not in timing:  # word_times.py files: the picture runs 2 s past the last word (Film.tsx)
+        timing["durationInFrames"] = int(np.ceil(timing["duration"] * timing["fps"])) + 2 * timing["fps"]
     A = Anchors(timing)
     score = json.loads((film / "sound/score.json").read_text())
     n = int(round(timing["durationInFrames"] / timing["fps"] * SR))  # exactly the picture's length
 
     # ---- voice: peaks at −3 dBFS
-    vpath = film / "assets/vo/vo_full.wav"
+    vpath = film / (args.voice or "assets/vo/vo_full.wav")
     if not vpath.exists():  # a film may keep only its locked render copy (phwr-700: phwr_vo_full.wav)
         vpath = sorted((film / "assets/vo").glob("*.wav"))[0]
     voice = decode(vpath)[:n]

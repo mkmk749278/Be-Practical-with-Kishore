@@ -91,7 +91,7 @@ export const Photo: React.FC<{src: string; dur: number; from?: [number, number, 
 	grade = 'air',
 	pos = '50% 50%',
 }) => {
-	const url = staticFile(`assets/commons/${src}`);
+	const url = staticFile(`assets/media/commons/${src}`);
 	if (fit === 'cover') {
 		return (
 			<Cam dur={dur} from={from} to={to}>

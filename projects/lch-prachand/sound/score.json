@@ -1,0 +1,19 @@
+{
+ "_why": "lch-prachand r01 (treatment.md, sound palette): a thin, high bed that changes with the height, none of grid-7pm's tracks. About 24 dB under the voice in speech, up about 7 dB in pauses (the owner-approved r03 balance, PLAYBOOK §12). No music under the four names and the silence after them: wind only. Levels start from grid-7pm's and are measured on the mix.",
+ "bed_rms_db": -32.8,
+ "duck_db": -10.5,
+ "bus_filter": "highpass=f=90,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -32.8,
+ "slots": [
+  {"track": "Inside the Crystal", "from": 0, "to": "s:15-0.2", "offset": 0, "fade_in": 1.5, "fade_out": 1.2, "why": "the open at nearly 5 km: glassy, bowed, high air"},
+  {"track": "Loss", "from": "s:15-0.6", "to": "e:32+0.4", "offset": 0, "fade_in": 1.5, "fade_out": 1.0, "why": "Drass 1999: grief with dignity; leaves before the names"},
+  {"track": "Loss", "from": "s:37-0.2", "to": "s:46-0.15", "offset": 62, "fade_in": 2.5, "fade_out": 0.4, "why": "after the silence: the confession and Banihal; stops on 'Zero metres'"},
+  {"track": "Laminar", "from": "s:46-0.1", "to": "s:72-0.4", "offset": 0, "fade_in": 0.8, "fade_out": 1.2, "why": "sea level and the physics: flowing air, the one warm stretch"},
+  {"track": "The Verdict", "from": "s:72-0.4", "to": "s:94-0.3", "offset": 0, "fade_in": 1.2, "fade_out": 1.0, "why": "half a world away, the rhyme, the dates weighed: sober"},
+  {"track": "Dawn of an Empire", "from": "s:94-0.4", "to": "s:123-0.4", "offset": 0, "fade_in": 1.5, "fade_out": 1.2, "why": "Bengaluru 2010 to Siachen: the climb, wonder with a bansuri"},
+  {"track": "Aftermath", "from": "s:123-0.4", "to": "s:129-0.3", "offset": 0, "fade_in": 1.2, "fade_out": 1.0, "why": "the Dhruv's grounding, told plainly"},
+  {"track": "Made in India", "from": "s:129-0.3", "to": "s:148-0.4", "offset": 0, "fade_in": 1.0, "fade_out": 1.5, "why": "Jodhpur, the order, Tumakuru: pride with proof, one pulse"},
+  {"track": "Landing", "from": "s:148-0.4", "to": "end+2", "offset": 0, "fade_in": 1.5, "fade_out": 2.5, "why": "5,140 m once more, the saying, the two days, the question"}
+ ],
+ "rooms": []
+}

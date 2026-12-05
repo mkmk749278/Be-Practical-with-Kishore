@@ -5,7 +5,7 @@ import {Clip, ez, Label, Photo, tw, useSpring} from '../parts/kit';
 import {Frost, Glass} from '../parts/air';
 import {C, F} from '../theme';
 import {DURATION, s0, s1, w0} from '../timing';
-import {CR, dd, FILE, lab, rel, shot} from './common';
+import {dd, FILE, lab, rel, shot} from './common';
 
 // S148-S169: 5,140 m once more. The missing missile (P14, the owner's neutral wording), the same air (P09), the
 // saying on cold glass and its silence, the machine (P18), Pundir's crew, the two days to watch, the ask, the question.
@@ -53,7 +53,7 @@ export const p7: Part = {
 	shots: [
 		dd(s0(148), 'd172', {tag: HIM, hard: true, from: [1.0, 0, 0], to: [1.1, 0, 0]}),
 		dd(s0(149), 'd86', {tag: FILE}),
-		dd(s0(151), 'h05', {tag: 'DRDO HELINA TRIAL · FIRED FROM AN ALH', credit: CR.drdo}),
+		dd(s0(151), 'd83', {tag: FILE, rate: 0.5}),
 		dd(s0(152), 'd195', {tag: FILE}),
 		shot(s0(153), 'same air', (dur) => <Photo src="drass_13_dras-ladakh16-jpg.jpg" dur={dur} grade="past" from={[1.2, -120, 40]} to={[1.32, -160, 50]} />, {credit: 'PHOTO: DRASS VALLEY · CC BY-SA 4.0 · WIKIMEDIA COMMONS'}),
 		shot(s0(154), 'saying', (dur) => (
@@ -79,7 +79,7 @@ export const p7: Part = {
 			</AbsoluteFill>
 		), {credit: 'PHOTO: KARGIL WAR MEMORIAL, DRASS · CC BY-SA 4.0 · WIKIMEDIA COMMONS'}),
 		dd(s0(160), 'd136', {tag: FILE}),
-		dd(s0(161), 'h05', {tag: 'DRDO HELINA TRIAL · FIRED FROM AN ALH', credit: CR.drdo, startAt: 2.5}),
+		dd(s0(161), 'd200', {tag: FILE}),
 		dd(s0(162), 'd111b', {tag: HIM, startAt: 2}),
 		dd(s0(164), 'd268', {tag: FILE}),
 		dd(s0(166), 'd14', {tag: FILE, rate: 0.5}),

@@ -54,8 +54,12 @@ jobs:
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import json
-          t = json.load(open("projects/${{ inputs.film }}/vo/timing.json"))
-          total, per = t["durationInFrames"], 30 * t["fps"]
+          import os, math
+          # a film whose picture runs on its designed-pause timing (tools/vo_pauses.py) plans from that file
+          f = "projects/${{ inputs.film }}/vo/timing_film.json"
+          t = json.load(open(f if os.path.exists(f) else "projects/${{ inputs.film }}/vo/timing.json"))
+          total = t.get("durationInFrames") or math.ceil(t["duration"] * t["fps"]) + 2 * t["fps"]
+          per = 30 * t["fps"]
           starts = list(range(0, total, per))
           n = max(1, min(18, int("${{ inputs.runners }}")))  # owner, 4 DEC 2026: never more than 18 runners
           size = -(-len(starts) // n)
