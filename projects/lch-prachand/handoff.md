@@ -86,3 +86,13 @@ PR #66).**
 - **r03 checked (~2:55 AM IST):** every fix in, mix unchanged. **4K master dispatched ~3:00 AM IST** (run
   47571673580, 18 runners) → Drive `renders/lch_master_4k.mp4`. Then: check the 4K (length, loudness, seams), and
   the owner approves the 4K and the upload slot. Proposed slot: 9 DEC, 11:00 AM IST.
+
+## 6 DEC ~4:10 AM IST: the 4K master is done and checked
+- Drive `renders/lch_master_4k.mp4` (1.22 GB, 3840×2160 at 60 fps, 32,314 frames = 538.57 s, 18 Mb/s; run 47571673580).
+  −14.3 LUFS, −2.3 dBTP, LRA 3.5; no black frames; the same low-motion spans as r03 (all moving); SSIM against
+  the r03 720p 0.991 on average, never below 0.967 (no seam or shard fault).
+- **Owner next:** approve the 4K and the slot (proposed 9 DEC, 11:00 AM IST), then Claude uploads Private + scheduled
+  with `scripts/yt_upload.py` (our SRT, playlist, AI answer No). Then Studio: Test & Compare with the two challengers,
+  end screen, pinned comment.
+- **Drive sharing note:** files in this film's folder show "anyone with the link: editor", inherited from a parent
+  folder (not added by us). Owner's call whether to narrow it to viewer or private.

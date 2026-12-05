@@ -23,3 +23,6 @@ then the 4K master (owner's overnight mandate: 4K allowed if both agree).
 show every fix and the Leh author. Six low-change spans flagged at n=0.003 (1:23, 1:40–1:48, 2:50, 3:36) are motion on
 dark ground (aircraft entering, air dots, motes, names fogging in), the same as r02, which Gemini and we passed.
 **Claude and Gemini agree: 4K master dispatched** (run 47571673580, ~3:00 AM IST) → Drive `renders/lch_master_4k.mp4`.
+
+## 4K master (run 47571673580)
+32,314 frames, −14.3 LUFS, −2.3 dBTP, no black frames, SSIM vs r03 0.991 (min 0.967). Passed.
