@@ -25,7 +25,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Defence first until 1,000 subscribers (owner, 5 DEC):** "First we do some defence films till we get subscribers,
   then we do others." Defence films' middle view count is about 14K against about 2K for the rest (Kavach, our one rail
   film, 440). **Next film: lch-prachand** (owner, 5 DEC, after Gemini's open search of all defence; `projects/lch-prachand/brief.md`);
-  step 2, research. **railway-wheel is parked** with its approved plan v2 (`projects/railway-wheel/handoff.md`); it returns
+  **plan v2 APPROVED by the owner 5 DEC (~10:05 PM IST)**: title "Kargil's Gunships Couldn't Climb. This Can.", thumbnails
+  "THIS HIGH?" + "40% LESS AIR" + "BORN AT KARGIL"; next: media scout (Gemini), facts, then the opening. **railway-wheel is parked** with its approved plan v2 (`projects/railway-wheel/handoff.md`); it returns
   after the subscriber goal.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
   viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);

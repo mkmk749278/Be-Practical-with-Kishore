@@ -1,6 +1,6 @@
 # Handoff · lch-prachand (started 5 DEC 2026)
 
-**Where it stands (5 DEC, ~10 PM IST): research checked (claims 19 rows, 14 usable); plan v1 written (`plan.md`); Gemini asked for the three thumbnails and a plan second opinion (wake-up on PR #66). Next: check both, plan v2, owner approval of plan, title and thumbnails.**
+**Where it stands (5 DEC, ~10:05 PM IST): plan v2, title and three thumbnails APPROVED by the owner. Gemini media-scout requested the same day. Next: step 4 facts (P04, P12–P16, P22 open), then the opening first and its promise check.**
 `research` request pushed and the wake-up email sent (Drive `English/lch-prachand/handoff/to_gemini.md`, wake-up on
 PR #66).**
 
