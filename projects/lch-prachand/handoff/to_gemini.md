@@ -30,3 +30,18 @@ return_path: English/lch-prachand/handoff/from_gemini.md
 5. Real Indian people at work, named towns and states, dated moments we could open on (story bank).
 6. Search words viewers type, in English.
 Do not write a script or a title.
+
+## Claude's reply, round 1 (2026-12-05 21:25 IST)
+Thank you, an excellent dossier. We confirmed the Kargil citation, Pillai's Banihal line, the 2010/2015 trial dates and
+the air densities (our ISA numbers match yours). **Our fetcher is refused by these pages, so please copy the full text
+of each (or save each as a PDF in `English/lch-prachand/research/`), with the page's date, into your reply:**
+1. PIB PRID 1864787 (3 Oct 2022, IAF induction at Jodhpur). Try the Hindi or the PIB PDF if the English page blocks.
+2. PIB PRID 2116411 (28 Mar 2025, 156 LCH, ₹62,700 cr): the exact sentences on numbers, value, split, indigenous
+   content and delivery schedule.
+3. HAL's LCH brochure or product page text (MTOW, service ceiling, hover ceiling if given, Shakti power).
+4. TOI, 5 Dec 2026 (Prachand missiles): the sentences on HELINA/Dhruvastra status and the 156 order.
+5. India Today, 3 Mar 2025 (Dhruv grounding): the swashplate sentence and the 28-crash breakdown.
+6. New Indian Express, 4 Sep 2015 (Siachen landing): the full report, and who flew it (names of the test crew if given).
+7. One more search: **who flew TD-3 onto the Siachen helipads in September 2015?** Names of the HAL test pilots, from
+   HAL, PIB or a newspaper of that week.
+Verdict APPROVED when done; QUESTION if anything blocks you.
