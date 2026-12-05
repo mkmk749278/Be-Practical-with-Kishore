@@ -9,9 +9,14 @@ return_path: English/lch-prachand/handoff/from_gemini.md
 # Request for Gemini: cut-audit, lch-prachand
 
 ## Files in Drive to inspect
-- 720p review cut: Drive `English/lch-prachand/renders/lch_r02_720p.mp4` (8:58; link: R02LINK)
+- 720p review cut: Drive `English/lch-prachand/renders/lch_r02_720p.mp4` (8:58; link: https://drive.google.com/file/d/1w6EhUrg88UgCD-wYrtFTm5PK5PskF-Dq/view)
 - Narration and facts: Drive `English/lch-prachand/repo/` → `narration.md`, `vo.txt`, `claims.csv`; our own review of r01 and what changed: `review.md` (same folder)
 - Locked promise: "Kargil's Gunships Couldn't Climb. This Can." + thumbnail "THIS HIGH?"; the audio is the owner's approved take, unenhanced, with ten designed pauses (0.5–1.8 s) between sentences
+
+## Already fixed after r02 (don't report)
+- 8:00–8:04: the orange grunge frame on the missile clip (d195), recut to the clean centre.
+- 3:35: 1.6 s of empty apron before the first gunship lands; air motes now drift over it.
+- The Leh photo's credit still lacks the photographer (CC BY-SA): being restored before the 4K.
 
 ## Specific checks requested
 Watch it in full as the viewer on a family TV, then as a phone viewer.
