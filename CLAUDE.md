@@ -22,11 +22,14 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
   (1.5K impressions, 2.0% CTR), so the main thumbnail was swapped to "SAME POWER?" at about 8:50 PM IST 5 DEC (owner; 2.4% CTR at 25 h), then frozen until the 7 d check.
-- **Next film: railway-wheel** (`projects/railway-wheel/handoff.md`): plan v2 APPROVED by the owner 5 DEC (title "India
-  Makes 2 Lakh Train Wheels. Not These.", thumbnails "MADE WHERE?" + 2); the trial-shape test film; next: facts, then the opening.
+- **Defence first until 1,000 subscribers (owner, 5 DEC):** "First we do some defence films till we get subscribers,
+  then we do others." Defence films' middle view count is about 14K against about 2K for the rest (Kavach, our one rail
+  film, 440). Next film: a defence film from a three-candidate shortlist (`projects/channel-research/2026-12-05/`), the
+  owner picks. **railway-wheel is parked** with its approved plan v2 (`projects/railway-wheel/handoff.md`); it returns
+  after the subscriber goal.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
   viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);
-  judged after one film: **railway-wheel is that test film** (owner, 4 DEC: "test once first"; judged by subscribers per
+  judged after one film: **the next defence film is that test film** (railway-wheel parked 5 DEC; owner, 4 DEC: "test once first"; judged by subscribers per
   1,000 views and average view). grid-7pm keeps its approved voice; feeling added in the picture (real people on screen).
 - **Subscriber push (owner, 3 DEC):** 627 subscribers (702 on 4 DEC), 373 to go at the start; watch hours met. The 30 NOV manifesto Short is
   promoted; ad Short A `short-three-questions` uploaded 3 DEC (`Giqi0x1Xur8`); ad A public 3 DEC 1:30 PM IST; ad B (`b/`) approved and uploaded 3 DEC (`NYoF8abz6ok`), public 2:20 PM IST (`projects/short-three-questions/handoff.md`).

@@ -127,6 +127,11 @@ from Indian life; never open on an object in a void.
   engineers who beat it. *Why:* after Tejas, AIP, the catapult and the Arjun engine, the owner asked "are we really
   encouraging India?"; the catapult's most-liked comments were mockery ("Super POWDER India"), and mockers don't
   return. Matsya (a win) stalled on its abstract title and dark thumbnail, not because it was a win.
+- **Defence first until 1,000 subscribers (owner, 5 DEC 2026):** every weekly film is a defence film until the
+  channel reaches 1,000 subscribers; other topics (railway-wheel, NavIC, power, chips) wait. The alternate rule still
+  holds inside defence (a win after a bottleneck). *Why:* views to date, defence middle film about 14K (Tejas 57K,
+  catapult 32.5K, Arjun 18K) against about 2K for the rest (Kavach 440, grid about 150); the two defence films that
+  stalled (jet engine, Matsya) went out in the evening, so defence goes with the 10:30–11:30 AM release.
 - **Choose by research, not the list order (owner, 2026-11-23):** before the owner picks, compare the candidates on
   audience demand, what already exists on YouTube, and our edge (§4).
 | # | Film | Mechanism |
