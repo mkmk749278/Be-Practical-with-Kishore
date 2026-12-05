@@ -40,8 +40,8 @@ used it (§5.2a).
 ## Open before recording
 | Item | Line | If not confirmed |
 |---|---|---|
-| **P14**: no public anti-tank missile firing from Prachand yet (TOI, 5 DEC, read only by Gemini) | "It's still to fire its own anti-tank missile in trials we can all see." | The owner opens the TOI story on the phone and confirms. Otherwise: "Its next big test is firing its own anti-tank missile, in trials we can all see." |
-| Crew ranks | the three named without ranks | already safe |
+| P14 | owner chose the safe wording (5 DEC): "Its next big test is firing its own anti-tank missile, in trials we can all see." | closed |
+| Crew ranks | all four with ranks, from their medal citations (P02) | closed |
 | P16 | Pillai isn't named on the Siachen landing | already safe |
 
 ## The promise check (v2 opening)
