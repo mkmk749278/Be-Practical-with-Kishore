@@ -11,3 +11,10 @@ PR #66).**
    ledger, the story bank, `search_terms.md`, `claims.csv`.
 3. The plan (§5) with the title and three thumbnails first. The title needs a contradiction from the record, not
    "Apache fails" (unsourced). Release at 10:30–11:30 AM IST.
+
+## 5 DEC ~10:50 PM IST: full narration v1 written
+- `vo.txt` (1,615 words, about 11 min) and `narration.md` (chapters, claim map, open items). `spoken_english_check` passes.
+- Claims: P12 (Brahmand), P15 (DD News: 330 Dhruv grounded, 3 killed) and P22 (GAO: 24 Apaches, "not ordered into combat")
+  are confirmed by our own reads. New rows: P23 (built from Dhruv), P24 (Shakti with Safran), P25 (our ₹400 cr calc).
+- **Must close before recording:** P14, P23, P24, the crew's ranks, and a source for P09. Each one has a fallback line in narration.md.
+- The Gemini narration-review handoff, with fact leads, was pushed with `--pr 66` and the email sent. Next: pull, check, fix, then the owner approves the narration.
