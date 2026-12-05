@@ -26,7 +26,7 @@
 **Facts in the opening:** "nearly forty percent thinner" is our ISA calculation at 15,800 ft (61.3% density, 38.7% thinner:
 "nearly forty" is fair; labelled OUR CALCULATION on screen). "Couldn't climb this high": Lambeth says the Mi-25/35s
 couldn't operate at the heights where most of the fighting was (P20), and Pillai's own words (P03); the Siachen pad
-(15,800 ft) is about the height of Point 5140 (5.1 km, 16,700 ft), so "this high" holds. "Not once in that war": P20,
+(15,800 ft) is about the height of Point 5140 (5,140 m, about 16,900 ft), so "this high" holds. "Not once in that war": P20,
 "not used at any time during the Kargil campaign". "Four of our airmen … didn't come back": P01–P02 (the crew of four).
 The Siachen landing stays unnamed for the pilot until P16 is confirmed.
 
