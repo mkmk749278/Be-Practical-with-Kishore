@@ -1,0 +1,116 @@
+{
+ "_why": "Every visual event has a sound (PLAYBOOK §12): CC0 Freesound recordings (assets/sfx/manifest.json, media_manifest.csv), low-passed so 1-4 kHz stays the voice's. The Kargil shootdown has no blast: the rotor cuts and the wind holds (tragedy with dignity). Wind and sea beds are rooms in score.json.",
+ "cues": [
+  {
+   "at": "s:1+0.2",
+   "file": "assets/sfx/rotor_241190.mp3",
+   "trim": [
+    4,
+    12
+   ],
+   "gain_db": -31,
+   "lowpass": 2500,
+   "why": "the open: the gunship over the snow, far off"
+  },
+  {
+   "at": "s:22",
+   "file": "assets/sfx/rotor_175000.mp3",
+   "trim": [
+    20,
+    26
+   ],
+   "gain_db": -34,
+   "lowpass": 1800,
+   "why": "the old fleet in file footage, Mi-35"
+  },
+  {
+   "at": "s:27",
+   "file": "assets/sfx/rotor_175000.mp3",
+   "trim": [
+    8,
+    30
+   ],
+   "to": "w:31:hit-0.15",
+   "gain_db": -31,
+   "lowpass": 1500,
+   "why": "four in trail climbing; cut dead at the hit (no blast: the tragedy with dignity, only the wind stays)"
+  },
+  {
+   "at": "s:46",
+   "file": "assets/sfx/gulls_353416.mp3",
+   "trim": [
+    2,
+    7
+   ],
+   "gain_db": -34,
+   "highpass": 900,
+   "why": "Marina Beach: gulls on the first frame"
+  },
+  {
+   "at": "s:66",
+   "file": "assets/sfx/rotor_175000.mp3",
+   "trim": [
+    40,
+    45
+   ],
+   "gain_db": -34,
+   "lowpass": 1800,
+   "why": "the Mi-17's dusty landing"
+  },
+  {
+   "at": "s:68",
+   "file": "assets/sfx/factory_516578.mp3",
+   "trim": [
+    1,
+    4
+   ],
+   "gain_db": -38,
+   "lowpass": 3000,
+   "why": "the HAL floor at Tumakuru"
+  },
+  {
+   "at": "s:95+0.3",
+   "file": "assets/sfx/rotorin_265568.mp3",
+   "trim": [
+    10,
+    17
+   ],
+   "gain_db": -37,
+   "lowpass": 2200,
+   "why": "two test pilots climb in: the cabin"
+  },
+  {
+   "at": "s:114",
+   "file": "assets/sfx/rotor_241190.mp3",
+   "trim": [
+    14,
+    21
+   ],
+   "gain_db": -33,
+   "lowpass": 2200,
+   "why": "the third prototype onto Siachen's pads"
+  },
+  {
+   "at": "s:148",
+   "file": "assets/sfx/rotor_241190.mp3",
+   "trim": [
+    4,
+    10
+   ],
+   "gain_db": -31,
+   "lowpass": 2500,
+   "why": "5,140 m again: the open's sound comes back"
+  },
+  {
+   "at": "s:162",
+   "file": "assets/sfx/rotor_175000.mp3",
+   "trim": [
+    50,
+    55
+   ],
+   "gain_db": -35,
+   "lowpass": 2000,
+   "why": "the LCH over the Himalaya, the two days to watch"
+  }
+ ]
+}

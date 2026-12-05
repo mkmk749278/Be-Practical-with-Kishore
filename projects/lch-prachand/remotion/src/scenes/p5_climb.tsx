@@ -44,7 +44,9 @@ export const p5: Part = {
 		dd(s0(110), 'd23', {tag: FILE}),
 		dd(s0(111), 'd107', {tag: FILE}),
 		dd(s0(112), 'd139', {tag: FILE}),
-		dd(s0(114), 'd111a', {tag: 'LCH IN THE HIMALAYA · FILE', startAt: 1}),
+		dd(s0(114), 'd147a', {tag: 'LCH IN THE HIMALAYA · FILE', startAt: 0.5}),
+		// "the landing you watched at the start": the opening's own shot comes back
+		dd(s0(115), 'd111a', {tag: 'LCH IN THE HIMALAYA · FILE', startAt: 0.3}),
 		dd(s0(117), 'd26', {tag: FILE}),
 		dd(s0(119), 'd136', {tag: FILE}),
 		dd(s0(120), 'd184', {tag: FILE, startAt: 2}),

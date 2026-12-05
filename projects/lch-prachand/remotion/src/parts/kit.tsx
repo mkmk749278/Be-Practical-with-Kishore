@@ -12,6 +12,10 @@ export const fitRate = (name: string, durFrames: number, startAt: number): numbe
 	const have = clipLen(name) - startAt - 0.05;
 	return need <= have ? 1 : Math.max(0.5, have / need);
 };
+/** News and company footage: one use shows at most 4.8 s of the source (owner, 1 DEC: excerpts <= 5 s), so a long
+ * shot plays its span slower instead of running on. */
+export const MAX_SRC = 4.8;
+export const capRate = (r: number, durFrames: number): number => Math.min(r, (MAX_SRC * 60) / durFrames);
 
 export const ez = {
 	cam: Easing.bezier(0.45, 0, 0.2, 1),
@@ -74,7 +78,7 @@ export const Clip: React.FC<{name: string; dur: number; from?: [number, number, 
 		<OffthreadVideo
 			src={staticFile(`assets/media/clips/${name}.mp4`)}
 			startFrom={Math.round(startAt * 60)}
-			playbackRate={rate ?? fitRate(name, dur, startAt)}
+			playbackRate={capRate(rate ?? fitRate(name, dur, startAt), dur)}
 			muted
 			style={{width: '100%', height: '100%', objectFit: 'cover', filter: FILTER[grade], transform: flip ? 'scaleX(-1)' : undefined}}
 		/>
