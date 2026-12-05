@@ -52,3 +52,21 @@ PR #66).**
 - **Waiting on:** Commons stills for Marina Beach by day, Task Force Hawk (Albania) and the Aero India LCH (Commons
   rate-limited us; two fetch loops were running at once and are now one); Freesound CC0 sounds (rotor, wind, breath,
   sea, turbine).
+
+## 6 DEC ~12:25 AM IST: sound designed, 720p r01 rendering
+- **Sound** (`sound/sfx.json`, rooms in `sound/score.json`): CC0 Freesound recordings, logged in `media_manifest.csv`.
+  Thin wind under the heights (Drass, Leh and Siachen, 5,140 m again), the sea and gulls at Marina, distant rotors
+  (the open, the old fleet, Siachen, the return), the cabin as the test pilots climb in, the HAL floor. **The Kargil
+  shootdown has no blast:** the rotor cuts at "hit" and only the wind stays. The effects sit 17–25 dB under the voice.
+  Mix -14.3 LUFS, -2.5 dBTP, on Drive `mix/mix.wav`.
+- **News excerpts ≤ 5 s:** every DD India and OTV use now plays at most 4.8 s of its source (`capRate` in `kit.tsx`:
+  a long shot plays its span slower). The 12 s Siachen shot is split, and on "the landing you watched at the start"
+  the opening's own shot comes back.
+- **Commons rate-limited us (images and API).** Routing through another image CDN was refused (no proxies around a
+  block), so each gap has an honest fallback until the still is in `media/commons_manifest.json` (`have()` in
+  `stills.ts` swaps it in): Marina Beach is a drawn sea-level morning; Albania is **twenty-four parked outlines whose
+  rotors turn on "trained" and stop on "never"** (OUR ILLUSTRATION; better than one 10 s still, so it stays even when
+  the photo arrives); the first LCH shot is DD footage tagged FILE. Retry once the limit clears: `HAL_LCH_TD-1.JPG`
+  (CC BY 3.0), a Task Force Hawk photo, a Marina Beach daytime photo.
+- PR #66 merged to `main` (eec2c65). **720p r01** dispatched 12:20 AM IST, 18 runners (run 47556067058) →
+  Drive `renders/lch_r01_720p.mp4`. Next: our review (review-cut), then the Gemini `cut-audit`.
