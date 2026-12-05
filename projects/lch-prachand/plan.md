@@ -1,4 +1,11 @@
-# Plan v1 · lch-prachand (5 DEC 2026)
+# Plan v2 · lch-prachand (5 DEC 2026)
+
+**v2 changes (after Gemini's second opinion, `review/gemini_thumbnail.md`, checked in `review/gemini_thumbnail_check.md`):**
+the main title is now double-sourced (Lambeth, Carnegie 2012: the Mi-25/35s "were not used at any time during the
+Kargil campaign", P20) and Gemini also judges it the first click for a 65-year-old viewer; the Mi-17 detail (last of
+four, the only one without flares, P21) joins chapter 2; the saying no longer says "half"; "two rooms" lead: Task
+Force Hawk, Albania 1999 (P22, open). Challenger thumbnails A and C are being redrawn: Gemini drew a different
+helicopter type.
 
 Trial shape (§5.1a): a named Indian at the centre, the viewer's lifetime as the timeline, physics ≤ 90 s, "same year,
 two rooms" told fairly, pride with proof. Alternate rule: a **win** after grid-7pm's bottleneck. Defence first (§1.4).
@@ -22,8 +29,7 @@ airmen died at 5.1 km in a helicopter never built for it. You'll see what thin a
 Indian engineers and test pilots built one that lands where the air is about 40% thinner, and the one thing it still
 can't do.
 
-**Title (main, 43):** `Kargil's Gunships Couldn't Climb. This Can.` (P03 [needs a second source beyond Pillai's
-words: the IAF or Kargil Review record that Mi-25/35s weren't used at those heights])
+**Title (main, 43):** `Kargil's Gunships Couldn't Climb. This Can.` (P03, P20: confirmed)
 - Alt 1 (42, number + contradiction): `40% Less Air. India's Prachand Still Fights` (P09: 60.1% density at 5,000 m)
 - Alt 2 (35, name + number): `India's ₹62,700 Cr Answer to Kargil` (P11; the news line: safe, less curious)
 - Rejected: "Why Apache Fails at 16,400 ft" (no source; knocks a partner). "World's only..." (HAL's claim, not ours).
@@ -111,13 +117,12 @@ event drawn as if photographed, §15.2):**
 | 0:00–0:50 | Open: a landing at 15,800 ft | How does it land up there? | at Kargil, our gunships couldn't | real LCH over snow; the altitude figure climbing with the descent | the touchdown (P06) |
 | 0:50–2:40 | Point 5140 | What happened in 1999? | they went anyway, in the wrong machine | a dated map of Drass; 5.1 km as a line on a peak; Pillai's words on screen | the breakaway and the silence (P01–P03) |
 | 2:40–4:10 | Thin air, twice (≤ 90 s physics) | Why can't a helicopter just climb? | less air to push; less oxygen to burn: both at once | H1 breath vs blade; H2 inside the turbine; the Leh stairs | the rotor disc thinning (P09) |
-| 4:10–6:10 | 1999: two rooms | Why didn't we have one? | the gap was a choice made earlier [open: what we had, what others had] | our hangar vs theirs, both dated; "in 1999 you were maybe forty" | the 2002 lesson abroad [open, fair] |
+| 4:10–6:10 | 1999: two rooms | Why didn't we have one? | the gap was a choice made earlier [open: what we had, what others had] | our Hinds that couldn't climb (P20) vs the same spring in Albania, 24 Apaches that never flew in combat (P22 [open]): every army had plains gunships; "in 1999 you were maybe forty" | two rooms, one spring |
 | 6:10–9:00 | TD-3: Bengaluru to Siachen | Can Indians build it? | −18 °C in Leh, then Siachen | one object followed: TD-3 from first flight (Mar 2010, P04) to the helipads (P06); real HAL footage; Pillai | the Siachen landing (P05, P06) |
 | 9:00–10:50 | Jodhpur to 156 | Is it real or just a prototype? | inducted, ordered, built at Tumakuru | 143 HU, Jodhpur (P10); ₹62,700 cr as a picture (P11); Tumakuru line (P12 [open]) | the minister's sortie (P10) |
 | 10:50–12:00 | Landing | What can't it do yet? | the missile still to prove | the 5140 milestone returns; the crew named | saying, date, question, sign-off |
 
-**Saying (draft):** "Thin air doesn't shoot back. It just takes away half your strength before the fight starts."
-(check: at 5,000 m it's 40% of the air, so "half" only if said of power, [open]; fix in narration)
+**Saying (draft):** "Thin air doesn't shoot back. It just takes four parts in ten of your air before the fight starts." (P09)
 **Yardstick and date:** deliveries "from the third year" of March 2025, so watch 2027–28 (P11); the anti-tank missile's
 firing trials on Prachand (P14).
 
@@ -134,5 +139,5 @@ The full spec sheet; every weapon's name beyond one line; the Apache's numbers; 
 histories beyond one line each; Operation Sindoor (no LCH role on our record).
 
 ## Open before narration
-P03 second source (Mi-35 at Kargil), P04 date conflict, P12–P15 own reads, P16 Pillai transcript, the "two rooms" of
+P04 date conflict, P12–P15 own reads, P16 Pillai transcript, the "two rooms" of
 1999 (what India had, a fair foreign parallel), the Shakti engine source, a photo of the 1999 crew we may use.

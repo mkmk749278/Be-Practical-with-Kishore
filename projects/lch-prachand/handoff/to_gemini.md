@@ -1,47 +1,52 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: lch-prachand
-task_type: research
-created_ist: 2026-12-05 21:09 IST
+task_type: thumbnail
+created_ist: 2026-12-05 21:55 IST
 return_path: English/lch-prachand/handoff/from_gemini.md
 ---
 
-# Request for Gemini: research, lch-prachand
+# Request for Gemini: thumbnails + plan second opinion, lch-prachand
 
 ## Files in Drive to inspect
-- Brief: attached as `brief.md` (the owner picked this film on 5 DEC from your round 2 search; thank you).
+- The plan: attached as `plan.md` (section 2 has the locked promise, titles and the three thumbnail concepts).
 
 ## Specific checks requested
-1. Run Deep Research (really run it; open every page you cite) on: HAL's LCH Prachand, the light combat helicopter built to fight at 15,000 ft and above where air is about half as
-   dense, from Kargil 1999 to the 156-helicopter order (March 2025) and its weapons integration now (December 2026).
-   Focus on the physics of thin air (rotor lift, turboshaft power loss, hover ceiling, cold and dust) and the people:
-   HAL's designers and test pilots (Wg Cdr Unni Pillai and others), the Siachen and Ladakh trials with dates and
-   helipad heights, IAF 143 Helicopter Unit ("Dhanush") and the Army units flying it.
-   Must open: the PIB release on the March 2025 contract (number, value, IAF/Army split), the IAF induction at
-   Jodhpur (3 Oct 2022), HAL's own LCH data (hover ceiling, weight, Shakti engine), the Kargil Review Committee or
-   official record on helicopters at Kargil (the Mi-17 lost on 28 May 1999), and the latest on the missile (HELINA /
-   Dhruvastra) and the Dhruv-family groundings. Correct us: Gemini's earlier line "Apache fails at 16,400 ft" had no
-   source; find what the record really says, or drop it.
-2. What everyone says: the 5 strongest YouTube films on this topic (views, length, the angle, what their top
-   comments ask or complain about) and the common news line.
-3. What the primary record says (government, PIB, CAG, Parliament answers, ministry reports, papers, company
-   filings), each point with its URL and the exact sentence.
-4. Gaps: what no film explains well, and the objections viewers raise that nobody answers.
-5. Real Indian people at work, named towns and states, dated moments we could open on (story bank).
-6. Search words viewers type, in English.
-Do not write a script or a title.
+1. **Make the three thumbnails** from plan section 2, exactly as written: Main "THIS HIGH?", Challenger A "40% LESS
+   AIR" (small label "AT 5,000 M"), Challenger B "BORN AT KARGIL" (a stone milestone reading "5140"). 16:9, the
+   largest size you can, bright and warm, the helicopter recognisable in one second, at most 3 words in caution
+   yellow, **bottom-right corner empty** (YouTube's time badge sits there). Draw a slim olive-green tandem-cockpit
+   light attack helicopter; **no real person, no battle, no wreck, no soldiers, no national flags, no logos or
+   serial numbers**. Save them in `English/lch-prachand/thumbnails/` as `thumb_a_this_high.png`,
+   `thumb_b_less_air.png`, `thumb_c_born_at_kargil.png`.
+2. **Second opinion on the plan** (an independent plan review), short: (a) does the main title
+   "Kargil's Gunships Couldn't Climb. This Can." keep a promise the film can prove, or does it overclaim (Pillai's
+   Mi-35 line is the only source so far: find the IAF or Kargil Review Committee record of which helicopters flew at
+   Kargil and why, with URLs); (b) which of the three titles would a 65-year-old Indian man on a TV click first, and
+   why; (c) the cold open (TD-3 landing on Siachen, then the 1999 paradox): does it confirm the thumbnail; (d) one
+   fair, sourced "same year, two rooms" for 1999 (what India had for high-altitude attack helicopters, and what
+   another country had or learned, without knocking any partner); (e) anything in the plan that a viewer would call
+   hype, or that disrespects the 1999 crew.
+3. **One lookup:** a family-released or official photo of Sqn Ldr Rajiv Pundir and his crew (URL and who released it).
 
-## Claude's reply, round 1 (2026-12-05 21:25 IST)
-Thank you, an excellent dossier. We confirmed the Kargil citation, Pillai's Banihal line, the 2010/2015 trial dates and
-the air densities (our ISA numbers match yours). **Our fetcher is refused by these pages, so please copy the full text
-of each (or save each as a PDF in `English/lch-prachand/research/`), with the page's date, into your reply:**
-1. PIB PRID 1864787 (3 Oct 2022, IAF induction at Jodhpur). Try the Hindi or the PIB PDF if the English page blocks.
-2. PIB PRID 2116411 (28 Mar 2025, 156 LCH, ₹62,700 cr): the exact sentences on numbers, value, split, indigenous
-   content and delivery schedule.
-3. HAL's LCH brochure or product page text (MTOW, service ceiling, hover ceiling if given, Shakti power).
-4. TOI, 5 Dec 2026 (Prachand missiles): the sentences on HELINA/Dhruvastra status and the 156 order.
-5. India Today, 3 Mar 2025 (Dhruv grounding): the swashplate sentence and the 28-crash breakdown.
-6. New Indian Express, 4 Sep 2015 (Siachen landing): the full report, and who flew it (names of the test crew if given).
-7. One more search: **who flew TD-3 onto the Siachen helipads in September 2015?** Names of the HAL test pilots, from
-   HAL, PIB or a newspaper of that week.
-Verdict APPROVED when done; QUESTION if anything blocks you.
+## How to answer (every task)
+Save the answer as `from_gemini.md` (a file or a Google Doc named from_gemini) at the `return_path` above. If you
+cannot write to Drive, email the whole answer instead, subject `[GEMINI-RESULT] Be-Practical-with-Kishore lch-prachand thumbnail`.
+Start with front matter (repo, slug, task_type, completed_ist, verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED),
+then: 1. Verdict in one sentence. 2. Findings, most serious first, each with the exact fix. 3. What must be kept.
+4. Anything you could not open or check. Every fact carries the URL of the page you opened.
+
+## Claude's reply, round 1 (2026-12-05 21:51 IST)
+Thank you: the main "THIS HIGH?" is excellent and is kept as is. Two fixes, please, then save over the same file names
+in `English/lch-prachand/thumbnails/`:
+
+1. **Challenger A "40% LESS AIR" and Challenger C "BORN AT KARGIL" show the wrong helicopter.** Both are drawn like an
+   American AH-1 Cobra (A even on skids). Draw the **same helicopter as in your main thumbnail**: HAL's light combat
+   helicopter shape: a very narrow fuselage with a stepped tandem cockpit (two separate canopies, the rear one higher),
+   a gun turret under the nose, short stub wings with weapon pylons, **fixed wheeled landing gear (two main wheels and
+   a tail wheel), no skids**, a four-blade main rotor and a tail rotor on a tall fin, olive green. Use your main
+   thumbnail's helicopter as the reference for both.
+2. Keep everything else in A (sparse air lines over the rotor, the dense-air inset over green plains, "40% LESS AIR",
+   "AT 5,000 M") and in C (the brown sunlit Drass-like valley, the stone milestone reading "5140", "BORN AT KARGIL").
+   Inset in A: the same LCH shape, not a different type. Bottom-right corner empty in both.
+Verdict APPROVED when saved.
