@@ -20,7 +20,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   (owner, 1 DEC): the studio is the owner (phone, Termux), Claude Code (creative director and builder) and Gemini
   (topic filter, media scout, ear and eye audits, analytics).
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
-  Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`). Next film: not picked.
+  Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
+  (1.5K impressions, 2.0% CTR), so the thumbnail swaps to "SAME POWER?" at 10:30 AM IST 5 DEC (owner).
+- **Next film (owner, 5 DEC): the forged railway wheel** (`projects/railway-wheel/`), the first in the trial shape; Step 1.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
   viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);
   judged after one film. grid-7pm keeps its approved voice; feeling added in the picture (real people on screen).
@@ -144,7 +146,7 @@ against them, everything else pays that promise. **Decide early, build once.** E
   owner in the Gemini app) makes them from the plan's concept; Claude checks them,
   removes the visible Gemini mark, adds any honesty label and exports 1280×720 (§15.2). The film stays AI-image-free.
 - **Claude uploads** (owner, 1 DEC): after the owner approves the 4K, `scripts/yt_upload.py` uploads it Private and
-  scheduled for the owner's slot (usually 3–5 days after the last film; never promise a day or time on air), with our
+  scheduled at 10:30–11:30 AM IST (owner, 5 DEC: evening releases stalled; usually 3–5 days after the last film; never promise a day or time on air), with our
   SRT, the playlist and the AI answer No. The owner checks Studio, adds the Test & Compare challengers and the end
   screen (most related film), and pins Kishore's comment (sources in his first reply); the API can't. **Freeze
   title, thumbnail and description while a Browse seed wave is running.** Studio at 24 h, 7 d and 28 d.
