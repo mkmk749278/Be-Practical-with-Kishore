@@ -47,7 +47,9 @@ INDIAN_OK = {"rupee", "rupees", "lakh", "lakhs", "crore", "crores", "kirana", "c
              # grid-7pm film subject words and names, said and shown (2026-12-01)
              "dadri", "maithon", "andal", "farakka", "jhajjar", "kurnool", "pinnapuram", "tehri", "uttarakhand",
              "jharkhand", "ramagundam", "gigawatts", "gigawatt", "megawatts", "boiler", "boilers", "turbine", "turbines",
-             "reheater", "flue", "hydro", "uttar", "pradesh", "bengal", "grid"}
+             "reheater", "flue", "hydro", "uttar", "pradesh", "bengal", "grid",
+             # carrier-catapult and shorts-batch01 subject words and names, said and shown (2026-12-04)
+             "vikrant", "catapult", "catapults", "benoy", "chowdhury", "chakra", "bazar", "rajasthan"}
 # Fancy words that make narration sound like a textbook; say the plain word instead.
 FANCY = {"utilize": "use", "utilise": "use", "commence": "start", "facilitate": "help", "subsequently": "then",
          "approximately": "about", "numerous": "many", "regarding": "about", "phenomenon": "thing", "conundrum": "puzzle",

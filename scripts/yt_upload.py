@@ -120,9 +120,10 @@ def main() -> None:
         print(json.dumps({k: meta[k] for k in ("title", "tags", "playlist")}, ensure_ascii=False, indent=1))
         return
     vid = a.finish or upload_video(Path(a.video), meta, a.publish_at)
-    th = film / meta["thumbnails"]["main"]
-    call("POST", UP + f"thumbnails/set?videoId={vid}&uploadType=media", th.read_bytes(), ctype="image/jpeg")
-    print("  thumbnail set")
+    if meta.get("thumbnails", {}).get("main"):   # a Short has none: its cover frame is picked in Studio
+        th = film / meta["thumbnails"]["main"]
+        call("POST", UP + f"thumbnails/set?videoId={vid}&uploadType=media", th.read_bytes(), ctype="image/jpeg")
+        print("  thumbnail set")
     if meta.get("captions"):
         boundary = "srtboundary"
         body = (f"--{boundary}\r\nContent-Type: application/json\r\n\r\n" + json.dumps(
