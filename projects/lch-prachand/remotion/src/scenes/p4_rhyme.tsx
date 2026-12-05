@@ -20,7 +20,7 @@ export const p4: Part = {
 		shot(have(HAWK) ? w0(72, 'america') : s0(72), 'twenty four', () => {
 			const at = have(HAWK) ? w0(72, 'america') : s0(72);
 			const hard = !have(HAWK);
-			return <TwentyFour count={rel(w0(72, 'twenty'), at, hard)} train={rel(w0(73, 'trained'), at, hard)} never={rel(w0(74, 'never'), at, hard)} />;
+			return <TwentyFour count={rel(w0(72, 'america'), at, hard)} train={rel(w0(73, 'trained'), at, hard)} never={rel(w0(74, 'never'), at, hard)} />;
 		}, {tag: ILL, hard: !have(HAWK)}),
 		ph(s0(75), 'drass_17_kargilwarmemorialdarss-jpg.jpg', {grade: 'past', from: [1.1, 0, 0], to: [1.0, 0, 0]}),
 		dd(s0(76), 'd184', {tag: FILE}),

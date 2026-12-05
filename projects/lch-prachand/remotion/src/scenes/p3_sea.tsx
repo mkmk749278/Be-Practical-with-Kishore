@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
 import type {Part} from '../Film';
-import {ez, Label, Place, tw} from '../parts/kit';
+import {Drift, ez, Label, Place, tw} from '../parts/kit';
 import {heightAt, TenBreaths} from '../parts/air';
 import {M1Rotor, M2Engine, M3Curves, SeaLevel} from '../parts/made';
 import {s0, s1, w0, w1} from '../timing';
@@ -22,7 +22,7 @@ const M1: React.FC<{at: number}> = ({at}) => {
 			h={h}
 			pitch={tw(f, w0(56, 'bite'), w1(56, 'harder'), 0, 1, ez.sweep)}
 			power={tw(f, w0(56, 'costs'), w1(56, 'power'), 0, 1, ez.sweep)}
-			labelsAt={{lift: rel(s0(51), at), bite: rel(w0(56, 'bite'), at), power: rel(w0(56, 'costs'), at)}}
+			labelsAt={{lift: rel(s0(51), at), liftOut: rel(w0(53, 'six'), at) - 20, bite: rel(w0(56, 'bite'), at), power: rel(w0(56, 'costs'), at)}}
 		/>
 	);
 };
@@ -65,12 +65,12 @@ export const p3: Part = {
 		have(SEA) ? ph(s0(46), SEA, {grade: 'sea', hard: true, from: [1.0, 0, 0], to: [1.12, 0, -20]}) : shot(s0(46), 'sea level', () => <SeaLevel />, {tag: ILL, hard: true}),
 		shot(s0(50), 'M1 rotor', () => <M1 at={s0(50)} />, {tag: ILL}),
 		shot(s0(57), 'M2 engine', () => <M2 at={s0(57)} />, {tag: ILL}),
-		shot(s0(60), 'M3 curves', () => <M3 at={s0(60)} />, {tag: ILL}),
+		shot(s0(60), 'M3 curves', () => <Drift><M3 at={s0(60)} /></Drift>, {tag: ILL}),
 		ph(s0(63), LEH, {from: [1.02, 0, 0], to: [1.14, 30, 0]}),
 		dd(s0(65), 'd26', {tag: FILE}),
 		dd(s0(66), 'd69', {tag: 'MI-17 · FILE', grade: 'past', startAt: 2}),
-		dd(s0(67), 'd55', {tag: 'MI-17 · FILE', grade: 'past', rate: 0.5}),
-		dd(s0(68), 'd73', {credit: 'VIDEO: DD INDIA · HAL'}),
+		dd(s0(67), 'd55', {tag: 'MI-17 · FILE', grade: 'past', then: ['d56', 'd57']}),
+		dd(s0(68), 'd73', {credit: 'VIDEO: DD INDIA · HAL', then: ['d74']}),
 		dd(w0(69, 'light'), 'd75'),
 		dd(w0(69, 'engines'), 'd82', {startAt: 0.3, from: [1.1, 0, 0], to: [1.2, -30, 0]}),
 		dd(s0(70), 'd132', {from: [1.0, 0, 0], to: [1.08, 0, 0]}),

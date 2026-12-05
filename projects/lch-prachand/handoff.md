@@ -52,3 +52,47 @@ PR #66).**
 - **Waiting on:** Commons stills for Marina Beach by day, Task Force Hawk (Albania) and the Aero India LCH (Commons
   rate-limited us; two fetch loops were running at once and are now one); Freesound CC0 sounds (rotor, wind, breath,
   sea, turbine).
+
+## 6 DEC ~12:25 AM IST: sound designed, 720p r01 rendering
+- **Sound** (`sound/sfx.json`, rooms in `sound/score.json`): CC0 Freesound recordings, logged in `media_manifest.csv`.
+  Thin wind under the heights (Drass, Leh and Siachen, 5,140 m again), the sea and gulls at Marina, distant rotors
+  (the open, the old fleet, Siachen, the return), the cabin as the test pilots climb in, the HAL floor. **The Kargil
+  shootdown has no blast:** the rotor cuts at "hit" and only the wind stays. The effects sit 17–25 dB under the voice.
+  Mix -14.3 LUFS, -2.5 dBTP, on Drive `mix/mix.wav`.
+- **News excerpts ≤ 5 s:** every DD India and OTV use now plays at most 4.8 s of its source (`capRate` in `kit.tsx`:
+  a long shot plays its span slower). The 12 s Siachen shot is split, and on "the landing you watched at the start"
+  the opening's own shot comes back.
+- **Commons rate-limited us (images and API).** Routing through another image CDN was refused (no proxies around a
+  block), so each gap has an honest fallback until the still is in `media/commons_manifest.json` (`have()` in
+  `stills.ts` swaps it in): Marina Beach is a drawn sea-level morning; Albania is **twenty-four parked outlines whose
+  rotors turn on "trained" and stop on "never"** (OUR ILLUSTRATION; better than one 10 s still, so it stays even when
+  the photo arrives); the first LCH shot is DD footage tagged FILE. Retry once the limit clears: `HAL_LCH_TD-1.JPG`
+  (CC BY 3.0), a Task Force Hawk photo, a Marina Beach daytime photo.
+- PR #66 merged to `main` (eec2c65). **720p r01** dispatched 12:20 AM IST, 18 runners (run 47556067058) →
+  Drive `renders/lch_r01_720p.mp4`. Next: our review (review-cut), then the Gemini `cut-audit`.
+
+## 6 DEC ~2:25 AM IST: Gemini's r02 cut-audit checked, fixes in, r03 rendering
+- r02 (run 47561473209) reviewed by us; Gemini `cut-audit` came back FIXES_REQUIRED: 4 visual fixes, then clear for
+  4K ("no further 720p audit round is needed"). All four CONFIRMED and fixed (`review/gemini_cut-audit_check.md`):
+  the Mi-35 shot tagged MI-17, NO FLARES on the altitude badge, CC BY-SA authors missing on the memorial and Drass
+  repeats, Tumakuru contrast (new `scrim` on `Place`).
+- **Leh credit closed:** `File:From the top of Spituk.jpg`, author Adipalande, CC BY-SA 4.0 (read from the Commons
+  file page; manifest rows restored). The 4K's last blocker is gone.
+- Package drafted: `youtube/metadata.json` (title, chapters, description, tags; slot only *proposed*) and our SRT
+  `youtube/lch-prachand.en.srt` (183 cues, numerals). **No upload without the owner.**
+- **720p r03** dispatched ~2:20 AM IST (run 47567649056) → Drive `renders/lch_r03_720p.mp4`. Next: check the fixes
+  in motion, then the 4K master (owner's overnight mandate: allowed if Claude and Gemini agree; Gemini agreed
+  conditional on these four fixes).
+- **r03 checked (~2:55 AM IST):** every fix in, mix unchanged. **4K master dispatched ~3:00 AM IST** (run
+  47571673580, 18 runners) → Drive `renders/lch_master_4k.mp4`. Then: check the 4K (length, loudness, seams), and
+  the owner approves the 4K and the upload slot. Proposed slot: 9 DEC, 11:00 AM IST.
+
+## 6 DEC ~4:10 AM IST: the 4K master is done and checked
+- Drive `renders/lch_master_4k.mp4` (1.22 GB, 3840×2160 at 60 fps, 32,314 frames = 538.57 s, 18 Mb/s; run 47571673580).
+  −14.3 LUFS, −2.3 dBTP, LRA 3.5; no black frames; the same low-motion spans as r03 (all moving); SSIM against
+  the r03 720p 0.991 on average, never below 0.967 (no seam or shard fault).
+- **Owner next:** approve the 4K and the slot (proposed 9 DEC, 11:00 AM IST), then Claude uploads Private + scheduled
+  with `scripts/yt_upload.py` (our SRT, playlist, AI answer No). Then Studio: Test & Compare with the two challengers,
+  end screen, pinned comment.
+- **Drive sharing note:** files in this film's folder show "anyone with the link: editor", inherited from a parent
+  folder (not added by us). Owner's call whether to narrow it to viewer or private.
