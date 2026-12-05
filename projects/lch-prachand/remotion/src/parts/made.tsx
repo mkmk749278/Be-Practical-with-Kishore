@@ -30,7 +30,7 @@ export const Airframe: React.FC<{x: number; y: number; s?: number; op?: number}>
 
 /** M1, the breath and the blade: a four-blade disc throwing the air down; the air thins with the height h, the
  *  downwash weakens, the blade must bite harder (pitch 0..1) and the power needed rises (power 0..1) */
-export const M1Rotor: React.FC<{h: number; pitch: number; power: number; labelsAt?: {lift?: number; bite?: number; power?: number}}> = ({h, pitch, power, labelsAt = {}}) => {
+export const M1Rotor: React.FC<{h: number; pitch: number; power: number; labelsAt?: {lift?: number; liftOut?: number; bite?: number; power?: number}}> = ({h, pitch, power, labelsAt = {}}) => {
 	const f = useCurrentFrame();
 	const r = rho(h);
 	const cx = 900;
@@ -92,7 +92,7 @@ export const M1Rotor: React.FC<{h: number; pitch: number; power: number; labelsA
 					</text>
 				</g>
 			</svg>
-			<div style={{position: 'absolute', left: 300, top: 860, opacity: lift, transform: `translateY(${(1 - lift) * 16}px)`, fontFamily: F.label, fontWeight: 800, fontSize: 48, color: C.ink, background: C.glass, padding: '4px 18px', borderLeft: `5px solid ${C.ice}`}}>
+			<div style={{position: 'absolute', left: 300, top: 860, opacity: lift * tw(f, labelsAt.liftOut ?? 1e9, (labelsAt.liftOut ?? 1e9) + 15, 1, 0, ez.leave), transform: `translateY(${(1 - lift) * 16}px)`, fontFamily: F.label, fontWeight: 800, fontSize: 48, color: C.ink, background: C.glass, padding: '4px 18px', borderLeft: `5px solid ${C.ice}`}}>
 				AIR THROWN DOWN = LIFT
 			</div>
 		</AbsoluteFill>
@@ -189,9 +189,6 @@ export const M3Curves: React.FC<{draw: number; cross: number; loads: number[]; h
 				<text x={X1 + 40} y={Y0 + 56} textAnchor="end" fontFamily={F.label} fontWeight={700} fontSize={38} fill={C.dim}>
 					HIGHER →
 				</text>
-				<text x={X0 - 20} y={Y1 - 60} fontFamily={F.label} fontWeight={700} fontSize={38} fill={C.dim}>
-					POWER
-				</text>
 				<polyline points={pts(avail)} fill="none" stroke={C.sun} strokeWidth={7} strokeLinecap="round" />
 				<polyline points={pts(need)} fill="none" stroke={C.ice} strokeWidth={7} strokeLinecap="round" />
 				{k > 0.98 ? (
@@ -207,13 +204,13 @@ export const M3Curves: React.FC<{draw: number; cross: number; loads: number[]; h
 				<g opacity={cK}>
 					<line x1={px(tc)} x2={px(tc)} y1={py(avail(tc))} y2={Y0} stroke={C.fail} strokeWidth={4} strokeDasharray="12 10" />
 					<circle cx={px(tc)} cy={py(avail(tc))} r={16} fill={C.fail} />
-					<text x={px(tc) + 26} y={py(avail(tc)) - 26} fontFamily={F.label} fontWeight={800} fontSize={44} fill={C.ink}>
+					<text x={px(tc) + 30} y={py(avail(tc)) + 70} fontFamily={F.label} fontWeight={800} fontSize={44} fill={C.ink}>
 						NO MORE CLIMB
 					</text>
 				</g>
 				{loadK.map((lk, i) =>
 					lk > 0 ? (
-						<g key={i} transform={`translate(${px(0.55) + (i - 1) * 190} ${py(need(0.55)) - 70 - (1 - lk) * 260})`} opacity={Math.min(1, lk * 2)}>
+						<g key={i} transform={`translate(${px(0.55) + (i - 1) * 190} ${py(need(0.55)) - 110 - (1 - lk) * 260})`} opacity={Math.min(1, lk * 2)}>
 							<rect x={-80} y={-34} width={160} height={58} rx={6} fill="rgba(3,10,24,0.85)" stroke={C.ice} strokeWidth={3} />
 							<text y={10} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={36} fill={C.ink}>
 								{names[i]}
@@ -339,7 +336,7 @@ export const Dates: React.FC<{items: {at: number; year: number; text: string}[];
  *  frost takes them. All frames local to the shot. */
 export const TwentyFour: React.FC<{count: number; train: number; never: number}> = ({count, train, never}) => {
 	const f = useCurrentFrame();
-	const cam = 1 + 0.08 * tw(f, 0, 600, 0, 1, ez.cam);
+	const cam = 1 + 0.00028 * f;
 	const spin = tw(f, train, train + 40, 0, 1, ez.arrive) * tw(f, never, never + 70, 1, 0, ez.leave);
 	const fog = tw(f, never + 10, never + 90, 0, 0.55, ez.arrive);
 	const rows = 3;

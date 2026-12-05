@@ -19,8 +19,9 @@ export const p5: Part = {
 		dd(s0(95), 'd104', {tag: 'LCH COCKPIT · FILE'}),
 		shot(s0(97), 'two pilots', (dur) => (
 			<AbsoluteFill>
-				<Clip name="d96" dur={dur} from={[1.05, 0, 0]} to={[1.14, 0, 0]} rate={0.6} />
-				<Frost amount={0.35} />
+				{/* r01: d96 ran into pilots' faces under Pillai's name; his face is never shown, so the names sit over the machine they flew */}
+				<Clip name="d147b" dur={dur} startAt={4.5} from={[1.12, 0, 0]} to={[1.22, -30, 0]} />
+				<Frost amount={0.45} />
 				<Glass
 					y={330}
 					lines={[
@@ -31,18 +32,18 @@ export const p5: Part = {
 					whoAt={rel(w0(98, 'hari'), s0(97)) + 20}
 				/>
 			</AbsoluteFill>
-		), {tag: 'LCH COCKPIT · FILE', credit: 'VIDEO: DD INDIA'}),
+		), {tag: 'LCH IN THE HIMALAYA · FILE', credit: 'VIDEO: DD INDIA'}),
 		dd(s0(99), 'd128', {tag: FILE}),
 		dd(w0(99, 'ground'), 'd129', {tag: FILE}),
-		dd(s0(100), 'd134', {tag: FILE}),
+		dd(s0(100), 'd134', {tag: FILE, then: ['d135']}),
 		dd(s0(101), 'd19', {tag: 'ALH DHRUV · FILE'}),
-		dd(w0(101, 'similar'), 'd20', {tag: 'ALH DHRUV · FILE'}),
-		dd(s0(102), 'd82', {tag: FILE, startAt: 0.2, from: [1.15, 0, 0], to: [1.25, -40, 0]}),
-		dd(s0(103), 'd121', {credit: 'VIDEO: DD INDIA · HAL'}),
+		dd(w0(101, 'similar'), 'd20', {tag: 'ALH DHRUV · FILE', then: ['d21']}),
+		dd(s0(102), 'd82', {tag: FILE, startAt: 0.2, from: [1.15, 0, 0], to: [1.25, -40, 0], then: ['d83', 'd86', 'd90']}),
+		dd(s0(103), 'd121', {credit: 'VIDEO: DD INDIA · HAL', then: ['d122', 'd73']}),
 		ph(s0(106), LEH, {from: [1.12, 0, 0], to: [1.0, 0, 0]}),
 		dd(s0(109), 'd14', {tag: FILE}),
 		dd(s0(110), 'd23', {tag: FILE}),
-		dd(s0(111), 'd107', {tag: FILE}),
+		dd(s0(111), 'd107', {tag: FILE, then: ['d112']}),
 		dd(s0(112), 'd139', {tag: FILE}),
 		dd(s0(114), 'd147a', {tag: 'LCH IN THE HIMALAYA · FILE', startAt: 0.5}),
 		// "the landing you watched at the start": the opening's own shot comes back
@@ -58,7 +59,7 @@ export const p5: Part = {
 			/>
 		)),
 		dd(s0(125), 'd19', {tag: 'ALH DHRUV · FILE', grade: 'past', rate: 0.5}),
-		dd(s0(126), 'd20', {tag: 'ALH DHRUV · FILE', grade: 'past', rate: 0.5}),
+		dd(s0(126), 'd20', {tag: 'ALH DHRUV · FILE', grade: 'past', then: ['d21', 'd19']}),
 	],
 	overlays: [
 		lab(s0(94), s1(94) + 50, 'blr', <Place at={s0(94)} text="Bengaluru" sub="MARCH 2010" />),

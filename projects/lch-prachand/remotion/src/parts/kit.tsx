@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, random, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Easing, Freeze, Img, interpolate, OffthreadVideo, random, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../theme';
 import LENS from '../../../media/clip_durations.json';
 
@@ -64,7 +64,34 @@ const FILTER: Record<Grade, string | undefined> = {
 };
 
 /** a prepared footage excerpt (assets/media/clips/<name>.mp4, 1920x1080, 60 fps) */
-export const Clip: React.FC<{name: string; dur: number; from?: [number, number, number]; to?: [number, number, number]; startAt?: number; grade?: Grade; rate?: number; flip?: boolean}> = ({
+/** One clip's footage for `len` frames: plays at `r` while the source lasts (its last 0.15 s are never used: some
+ *  DD spans end on a white transition), then holds its last safe frame while the camera keeps moving (r01: a 1.2 s
+ *  factory clip over 6.4 s ran off its end into a white blowout). */
+const Footage: React.FC<{name: string; len: number; startAt: number; r: number; grade: Grade; flip?: boolean}> = ({name, len, startAt, r, grade, flip}) => {
+	const playable = Math.max(1, Math.floor(((clipLen(name) - startAt - 0.15) * 60) / r));
+	const v = (
+		<OffthreadVideo
+			src={staticFile(`assets/media/clips/${name}.mp4`)}
+			startFrom={Math.round(startAt * 60)}
+			playbackRate={r}
+			muted
+			style={{width: '100%', height: '100%', objectFit: 'cover', filter: FILTER[grade], transform: flip ? 'scaleX(-1)' : undefined}}
+		/>
+	);
+	if (len <= playable) return v;
+	return (
+		<>
+			<Sequence durationInFrames={playable} layout="none">{v}</Sequence>
+			<Sequence from={playable} layout="none">
+				<Freeze frame={playable - 1}>{v}</Freeze>
+			</Sequence>
+		</>
+	);
+};
+
+/** footage under a camera move; `then` chains more clips from the same scene, cut hard one after another, so a long
+ *  shot never runs out of picture (each clip at its own gentle rate, at most 4.8 s of source per use) */
+export const Clip: React.FC<{name: string; dur: number; from?: [number, number, number]; to?: [number, number, number]; startAt?: number; grade?: Grade; rate?: number; flip?: boolean; then?: string[]}> = ({
 	name,
 	dur,
 	from = [1.03, 0, 0],
@@ -73,17 +100,38 @@ export const Clip: React.FC<{name: string; dur: number; from?: [number, number, 
 	grade = 'air',
 	rate,
 	flip,
-}) => (
-	<Cam dur={dur} from={from} to={to}>
-		<OffthreadVideo
-			src={staticFile(`assets/media/clips/${name}.mp4`)}
-			startFrom={Math.round(startAt * 60)}
-			playbackRate={capRate(rate ?? fitRate(name, dur, startAt), dur)}
-			muted
-			style={{width: '100%', height: '100%', objectFit: 'cover', filter: FILTER[grade], transform: flip ? 'scaleX(-1)' : undefined}}
-		/>
-	</Cam>
-);
+	then = [],
+}) => {
+	if (!then.length) {
+		return (
+			<Cam dur={dur} from={from} to={to}>
+				<Footage name={name} len={dur} startAt={startAt} r={capRate(rate ?? fitRate(name, dur, startAt), dur)} grade={grade} flip={flip} />
+			</Cam>
+		);
+	}
+	const list = [{n: name, s: startAt}, ...then.map((n) => ({n, s: 0}))];
+	const nat = list.map((c) => Math.max(30, Math.floor((clipLen(c.n) - c.s - 0.15) * 60)));
+	const total = nat.reduce((a, b) => a + b, 0);
+	const k = Math.min(1, Math.max(0.5, total / dur)); // one shared rate: real time if the clips cover the shot, else up to 2x slower
+	let at = 0;
+	return (
+		<Cam dur={dur} from={from} to={to}>
+			{list.map((c, i) => {
+				const len = i === list.length - 1 ? dur - at : Math.min(Math.round(nat[i] / k), dur - at);
+				if (len <= 0) return null;
+				const el = (
+					<Sequence key={i} from={at} durationInFrames={len} layout="none">
+						<AbsoluteFill>
+							<Footage name={c.n} len={len} startAt={c.s} r={capRate(k, len)} grade={grade} flip={flip} />
+						</AbsoluteFill>
+					</Sequence>
+				);
+				at += len;
+				return el;
+			})}
+		</Cam>
+	);
+};
 
 /** a still with a slow push (never static over 1.5 s); 'contain' frames an odd-shaped photo over its own blur */
 export const Photo: React.FC<{src: string; dur: number; from?: [number, number, number]; to?: [number, number, number]; fit?: 'cover' | 'contain'; grade?: Grade; pos?: string}> = ({
@@ -221,4 +269,10 @@ export const Count: React.FC<{a: number; b: number; from: number; to: number; x:
 			) : null}
 		</div>
 	);
+};
+
+/** a made shot never holds still: a steady push of about 1.2% a second (r01 freeze scan: maps and diagrams held 2-4 s) */
+export const Drift: React.FC<{children: React.ReactNode; rate?: number; ox?: string}> = ({children, rate = 0.0002, ox = '50% 50%'}) => {
+	const f = useCurrentFrame();
+	return <AbsoluteFill style={{transform: `scale(${1 + rate * f})`, transformOrigin: ox}}>{children}</AbsoluteFill>;
 };

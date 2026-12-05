@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {IndiaMap, mapCam, project, type LonLat, type MapCamKey} from '../../../../../lib/remotion/map';
 import {C, F} from '../theme';
-import {ez, tw, useSpring} from './kit';
+import {Drift, ez, tw, useSpring} from './kit';
 
 // India with the official boundary (lib/remotion/map, India point-of-view file; PLAYBOOK §9.6), recoloured to the
 // film's cobalt and white: the shared map's gold edge turned to ice by a hue rotation on the map layer only.
@@ -62,6 +62,7 @@ export const MapScene: React.FC<{keys: MapCamKey[]; pins: Pin[]; routes?: Route[
 	const cam = mapCam(keys, f);
 	return (
 		<AbsoluteFill style={{background: `radial-gradient(ellipse 80% 70% at 50% 45%, #0b1a33, ${C.night})`}}>
+			<Drift rate={0.00025}>
 			<AbsoluteFill style={{filter: 'hue-rotate(170deg) saturate(1.7) brightness(2.3)'}}>
 				<IndiaMap cam={cam} reveal={tw(f, 0, 30, 0.3, 1, ez.arrive)} />
 			</AbsoluteFill>
@@ -78,6 +79,7 @@ export const MapScene: React.FC<{keys: MapCamKey[]; pins: Pin[]; routes?: Route[
 			{pins.map((p, i) => (
 				<PinMark key={i} p={p} cam={cam} />
 			))}
+			</Drift>
 		</AbsoluteFill>
 	);
 };

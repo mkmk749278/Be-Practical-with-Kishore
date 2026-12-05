@@ -52,8 +52,8 @@ const SignOff: React.FC<{dur: number}> = ({dur}) => {
 export const p7: Part = {
 	shots: [
 		dd(s0(148), 'd172', {tag: HIM, hard: true, from: [1.0, 0, 0], to: [1.1, 0, 0]}),
-		dd(s0(149), 'd86', {tag: FILE}),
-		dd(s0(151), 'd83', {tag: FILE, rate: 0.5}),
+		dd(s0(149), 'd86', {tag: FILE, then: ['d90']}),
+		dd(s0(151), 'd83', {tag: FILE, then: ['d82', 'd90']}),
 		dd(s0(152), 'd195', {tag: FILE}),
 		shot(s0(153), 'same air', (dur) => <Photo src="drass_13_dras-ladakh16-jpg.jpg" dur={dur} grade="past" from={[1.2, -120, 40]} to={[1.32, -160, 50]} />, {credit: 'PHOTO: DRASS VALLEY · CC BY-SA 4.0 · WIKIMEDIA COMMONS'}),
 		shot(s0(154), 'saying', (dur) => (

@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import type {Part} from '../Film';
-import {Clip, Label, Place, Photo} from '../parts/kit';
+import {Clip, Drift, Label, Place, Photo} from '../parts/kit';
 import {Frost, Glass} from '../parts/air';
 import {FourInTrail} from '../parts/made';
 import {LL, MapScene} from '../parts/map';
@@ -29,7 +29,7 @@ export const p2: Part = {
 		dd(s0(24), 'd67a', {tag: 'MI-17 · FILE', grade: 'past'}),
 		dd(s0(26), 'd56', {tag: 'MI-17 · FILE', grade: 'past'}),
 		shot(s0(27), 'four in trail', () => (
-			<FourInTrail start={rel(s0(27), s0(27))} noFlare={rel(s0(28), s0(27))} three={rel(s0(30), s0(27))} hit={rel(s0(31), s0(27))} stinger={rel(w0(32, 'stinger'), s0(27))} gone={rel(w0(32, 'last'), s0(27))} />
+			<Drift ox="60% 40%"><FourInTrail start={rel(s0(27), s0(27))} noFlare={rel(s0(28), s0(27))} three={rel(s0(30), s0(27))} hit={rel(s0(31), s0(27))} stinger={rel(w0(32, 'stinger'), s0(27))} gone={rel(w0(32, 'last'), s0(27))} /></Drift>
 		), {tag: ILL}),
 		shot(s0(33), 'names', (dur) => (
 			<AbsoluteFill>
