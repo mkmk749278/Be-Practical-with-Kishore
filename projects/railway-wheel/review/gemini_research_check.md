@@ -25,3 +25,14 @@ ourselves. Leads only; every film line needs its `claims.csv` row.
   high-speed network guaranteed the volume, ours was 70–100 km/h freight then.
 - **Honesty:** no accident is tied to cast wheels by any CRS report Gemini found; never imply one.
 - **Next:** open W13–W17 (TOI via another copy or the Termux queue), RWF history, then `research/landscape.md`.
+
+## Round 2 (pulled ~7:55 AM IST, `review/gemini_research_r2.md`)
+| Gemini point | Our check | Verdict |
+|---|---|---|
+| 128 wheels by road to Romania, flown to Chennai 11–14 MAY 2022 | Metro Rail News opened: verbatim; trials of two trains delayed; axles from RWF | CONFIRMED (W13) |
+| No supplier named in the 2022 reports | consistent with our search | CONFIRMED: never name Interpipe (W14) |
+| PAC 1988 report | Gemini could not open it either | NOT CONFIRMED: Termux or the owner (W15) |
+| RWF: cast wheels, forged axles, 1,96,265 wheels FY24, GM Rajgopal | PIB 2053278 opened, verbatim | CONFIRMED (W19) |
+| Aman Raj, CME, and Sanjeev Kumar Roy, RWP Bela, 24 SEP 2026 | DT Next opened, quotes verbatim | CONFIRMED (W20, W21) |
+| 300 trial wheels still under inspection (4 DEC); Titagarh BSE filing 13 NOV | not opened yet | PARTLY (W22); recheck at fresh facts |
+| Sudhanshu Mani quote, 24 APR 2022 | TOI blocked | PARTLY (W23) |
