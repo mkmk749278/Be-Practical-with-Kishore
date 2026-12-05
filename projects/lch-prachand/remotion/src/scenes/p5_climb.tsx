@@ -8,14 +8,14 @@ import {camFit} from '../../../../../lib/remotion/map';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
 import {CALC, dd, FILE, lab, ph, rel, shot} from './common';
-import {LCHPH, LEH} from './stills';
+import {LCHPH, LEH, have} from './stills';
 
 // S94-S128: Bengaluru 2010 (P04), the shared Shakti (P23, P24), Leh at 4,100 m and -18 °C (P05), Siachen at 4,800 m
 // (P06), Pillai's figures as his (P07, P08, P26), the Dhruv's grounding told plainly (P15).
 
 export const p5: Part = {
 	shots: [
-		ph(s0(94), LCHPH, {hard: true, from: [1.0, 0, 0], to: [1.1, -30, 0]}),
+		have(LCHPH) ? ph(s0(94), LCHPH, {hard: true, from: [1.0, 0, 0], to: [1.1, -30, 0]}) : dd(s0(94), 'd17', {tag: 'LCH · FILE', hard: true, from: [1.0, 0, 0], to: [1.1, -30, 0]}),
 		dd(s0(95), 'd104', {tag: 'LCH COCKPIT · FILE'}),
 		shot(s0(97), 'two pilots', (dur) => (
 			<AbsoluteFill>

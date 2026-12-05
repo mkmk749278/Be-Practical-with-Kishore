@@ -16,7 +16,7 @@ export const Sky: React.FC<{h: number; warm?: number}> = ({h, warm = 0}) => {
 };
 
 /** a side-on attack helicopter in white line: narrow body, stepped tandem canopy, tail boom, skids (generic, not a model of any type) */
-const Airframe: React.FC<{x: number; y: number; s?: number; op?: number}> = ({x, y, s = 1, op = 1}) => (
+export const Airframe: React.FC<{x: number; y: number; s?: number; op?: number}> = ({x, y, s = 1, op = 1}) => (
 	<g transform={`translate(${x} ${y}) scale(${s})`} opacity={op} fill="none" stroke={C.ink} strokeWidth={3 / s} strokeLinejoin="round">
 		<path d="M -230 10 C -230 -20 -200 -38 -150 -40 L -120 -62 L -60 -66 L -40 -46 L 0 -48 L 40 -40 C 70 -36 90 -20 92 0 L 92 18 C 60 30 -150 34 -200 28 C -222 26 -230 20 -230 10 Z" />
 		<path d="M -118 -60 L -96 -42 M -62 -64 L -44 -44" opacity={0.6} />
@@ -331,5 +331,91 @@ export const Dates: React.FC<{items: {at: number; year: number; text: string}[];
 				</text>
 			</g>
 		</svg>
+	);
+};
+
+/** Albania, spring 1999 (P22): twenty-four gunships parked on a flight line, drawn (generic outlines, not the type).
+ *  They land one by one on "twenty four"; the rotors turn while the crews train; on "never" they spin down and the
+ *  frost takes them. All frames local to the shot. */
+export const TwentyFour: React.FC<{count: number; train: number; never: number}> = ({count, train, never}) => {
+	const f = useCurrentFrame();
+	const cam = 1 + 0.08 * tw(f, 0, 600, 0, 1, ez.cam);
+	const spin = tw(f, train, train + 40, 0, 1, ez.arrive) * tw(f, never, never + 70, 1, 0, ez.leave);
+	const fog = tw(f, never + 10, never + 90, 0, 0.55, ez.arrive);
+	const rows = 3;
+	const cols = 8;
+	return (
+		<AbsoluteFill>
+			<Sky h={600} warm={0.35} />
+			<AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: '50% 62%'}}>
+				<svg width={1920} height={1080} style={{position: 'absolute'}}>
+					<defs>
+						<linearGradient id="apron" x1="0" y1="0" x2="0" y2="1">
+							<stop offset="0" stopColor="#2a3446" />
+							<stop offset="1" stopColor="#0b111c" />
+						</linearGradient>
+					</defs>
+					<path d="M 0 420 L 1920 390 L 1920 1080 L 0 1080 Z" fill="url(#apron)" />
+					<path d="M 0 420 L 1920 390" stroke={C.ice} strokeWidth={2} opacity={0.35} />
+					{Array.from({length: rows * cols}, (_, i) => {
+						const r = Math.floor(i / cols);
+						const c = i % cols;
+						const depth = 0.55 + r * 0.2;
+						const x = 950 + (c - (cols - 1) / 2) * 230 * depth + (r % 2 ? 45 : -25);
+						const y = 450 + r * 110;
+						const k = tw(f, count + i * 3, count + i * 3 + 14, 0, 1, ez.arrive);
+						const a = (f * 0.9 * spin + i * 17) % 360;
+						const blade = 230 * depth * 0.34 * Math.abs(Math.cos((a * Math.PI) / 180));
+						return (
+							<g key={i} opacity={k}>
+								<Airframe x={x} y={y - (1 - k) * 30} s={0.34 * depth} op={0.9} />
+								<line x1={x - 5 * depth - blade} y1={y - 72 * 0.34 * depth} x2={x - 5 * depth + blade} y2={y - 72 * 0.34 * depth} stroke={C.ink} strokeWidth={2} opacity={0.75} />
+							</g>
+						);
+					})}
+				</svg>
+			</AbsoluteFill>
+			<AbsoluteFill style={{background: `rgba(14,26,46,${fog})`, backdropFilter: `blur(${fog * 8}px)`}} />
+		</AbsoluteFill>
+	);
+};
+
+/** zero metres, drawn (until the Marina photo is in hand): a warm morning sky, the Bay of Bengal's swell rolling in
+ *  line after line onto wet sand, the air thick with motes (the full breath). Local frames. */
+export const SeaLevel: React.FC = () => {
+	const f = useCurrentFrame();
+	const cam = 1 + 0.07 * tw(f, 0, 540, 0, 1, ez.cam);
+	return (
+		<AbsoluteFill>
+			<AbsoluteFill style={{background: 'linear-gradient(180deg, #6fa6d6 0%, #a9cbe6 45%, #f1dcb6 70%)'}} />
+			<AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: '50% 60%'}}>
+				<svg width={1920} height={1080} style={{position: 'absolute'}}>
+					<defs>
+						<linearGradient id="bay" x1="0" y1="0" x2="0" y2="1">
+							<stop offset="0" stopColor="#3f6f9a" />
+							<stop offset="1" stopColor="#1d3d5c" />
+						</linearGradient>
+						<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+							<stop offset="0" stopColor="#b89a72" />
+							<stop offset="1" stopColor="#6d5841" />
+						</linearGradient>
+					</defs>
+					<circle cx={1460} cy={250} r={150} fill="#fff6dc" opacity={0.25} />
+					<circle cx={1460} cy={250} r={62} fill="#fffaf0" opacity={0.95} />
+					<rect x={0} y={470} width={1920} height={330} fill="url(#bay)" />
+					{Array.from({length: 9}, (_, i) => {
+						const ph = ((f / 150 + i / 9) % 1);
+						const y = 480 + ph * ph * 320;
+						const w = 3 + ph * 5;
+						let d = '';
+						for (let x = -40; x <= 1960; x += 40) d += `${x === -40 ? 'M' : 'L'} ${x} ${y + Math.sin(x / (90 + ph * 160) + i * 1.7 + f / 40) * (2 + ph * 9)} `;
+						return <path key={i} d={d} fill="none" stroke={C.snow} strokeWidth={w} opacity={0.15 + 0.5 * ph * (1 - ph) * 3} />;
+					})}
+					<path d={`M 0 ${800 + Math.sin(f / 45) * 10} C 500 ${780 + Math.sin(f / 45 + 1) * 14} 1300 ${815 + Math.sin(f / 45 + 2) * 12} 1920 ${790 + Math.sin(f / 45 + 3) * 10} L 1920 1080 L 0 1080 Z`} fill="url(#sand)" />
+					<path d={`M 0 ${800 + Math.sin(f / 45) * 10} C 500 ${780 + Math.sin(f / 45 + 1) * 14} 1300 ${815 + Math.sin(f / 45 + 2) * 12} 1920 ${790 + Math.sin(f / 45 + 3) * 10}`} fill="none" stroke={C.snow} strokeWidth={6} opacity={0.6} />
+				</svg>
+			</AbsoluteFill>
+			<Motes h={0} n={160} opacity={0.35} seed="sea" />
+		</AbsoluteFill>
 	);
 };

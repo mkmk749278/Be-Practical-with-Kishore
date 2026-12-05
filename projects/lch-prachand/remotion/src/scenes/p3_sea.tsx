@@ -3,11 +3,11 @@ import {useCurrentFrame} from 'remotion';
 import type {Part} from '../Film';
 import {ez, Label, Place, tw} from '../parts/kit';
 import {heightAt, TenBreaths} from '../parts/air';
-import {M1Rotor, M2Engine, M3Curves} from '../parts/made';
+import {M1Rotor, M2Engine, M3Curves, SeaLevel} from '../parts/made';
 import {s0, s1, w0, w1} from '../timing';
 import {HEIGHTS} from './heights';
 import {CALC, dd, FILE, ILL, lab, ph, rel, shot} from './common';
-import {LEH, SEA} from './stills';
+import {LEH, SEA, have} from './stills';
 
 // S46-S71: zero metres, Marina Beach, then the two starving breaths (blades, engines) and the name (P09, P20).
 // The one warm scene: the beach in the 'sea' grade. The made shots share one air (the tape's height).
@@ -62,7 +62,7 @@ const LightName: React.FC<{at: number}> = ({at}) => {
 
 export const p3: Part = {
 	shots: [
-		ph(s0(46), SEA, {grade: 'sea', hard: true, from: [1.0, 0, 0], to: [1.12, 0, -20]}),
+		have(SEA) ? ph(s0(46), SEA, {grade: 'sea', hard: true, from: [1.0, 0, 0], to: [1.12, 0, -20]}) : shot(s0(46), 'sea level', () => <SeaLevel />, {tag: ILL, hard: true}),
 		shot(s0(50), 'M1 rotor', () => <M1 at={s0(50)} />, {tag: ILL}),
 		shot(s0(57), 'M2 engine', () => <M2 at={s0(57)} />, {tag: ILL}),
 		shot(s0(60), 'M3 curves', () => <M3 at={s0(60)} />, {tag: ILL}),

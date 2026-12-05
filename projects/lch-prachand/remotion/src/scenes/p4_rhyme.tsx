@@ -3,19 +3,25 @@ import {AbsoluteFill} from 'remotion';
 import type {Part} from '../Film';
 import {Clip, Count, Label, Place} from '../parts/kit';
 import {Frost, Glass} from '../parts/air';
-import {Dates} from '../parts/made';
+import {Dates, TwentyFour} from '../parts/made';
 import {LL, MapScene} from '../parts/map';
 import {camFit} from '../../../../../lib/remotion/map';
 import {s0, s1, w0} from '../timing';
-import {CALC, CR, dd, FILE, lab, ph, rel, shot} from './common';
-import {HAWK} from './stills';
+import {CALC, CR, dd, FILE, ILL, lab, ph, rel, shot} from './common';
+import {HAWK, have} from './stills';
 
 // S72-S93: the same spring, half a world away (P22), the rhyme, the Himalaya, your summer of 1999, the minister's line
 // (P17, his words reported), the dates laid side by side. The tape is off: no height is spoken here.
 
 export const p4: Part = {
 	shots: [
-		ph(s0(72), HAWK, {hard: true, from: [1.0, 0, 0], to: [1.12, -40, 0]}),
+		// the real Task Force Hawk photo for "half a world away" when it is in hand, then the twenty-four drawn
+		...(have(HAWK) ? [ph(s0(72), HAWK, {hard: true, from: [1.0, 0, 0], to: [1.12, -40, 0]})] : []),
+		shot(have(HAWK) ? w0(72, 'america') : s0(72), 'twenty four', () => {
+			const at = have(HAWK) ? w0(72, 'america') : s0(72);
+			const hard = !have(HAWK);
+			return <TwentyFour count={rel(w0(72, 'twenty'), at, hard)} train={rel(w0(73, 'trained'), at, hard)} never={rel(w0(74, 'never'), at, hard)} />;
+		}, {tag: ILL, hard: !have(HAWK)}),
 		ph(s0(75), 'drass_17_kargilwarmemorialdarss-jpg.jpg', {grade: 'past', from: [1.1, 0, 0], to: [1.0, 0, 0]}),
 		dd(s0(76), 'd184', {tag: FILE}),
 		shot(s0(78), 'map himalaya', () => (
