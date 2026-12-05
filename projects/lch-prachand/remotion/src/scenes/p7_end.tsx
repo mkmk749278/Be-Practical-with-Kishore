@@ -64,7 +64,8 @@ export const p7: Part = {
 					y={330}
 					lines={[
 						{at: rel(s0(154), s0(154)), text: 'Thin air doesn’t shoot back.', size: 96},
-						{at: rel(w0(155, 'takes'), s0(154)), text: 'It just takes four parts in ten of your breath before the fight begins.', size: 64},
+						{at: rel(w0(155, 'takes'), s0(154)), text: 'It just takes four parts in ten of your breath', size: 64},
+							{at: rel(w0(155, 'before'), s0(154)), text: 'before the fight begins.', size: 64},
 					]}
 				/>
 			</AbsoluteFill>
