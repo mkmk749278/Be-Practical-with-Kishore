@@ -1,48 +1,48 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: railway-wheel
-task_type: research
-created_ist: 2026-12-05 06:33 IST
+task_type: thumbnail
+created_ist: 2026-12-05 08:20 AM IST
 return_path: English/railway-wheel/handoff/from_gemini.md
 ---
 
-# Request for Gemini: research, railway-wheel
+# Request for Gemini: thumbnail + plan second opinion, railway-wheel
+
+Two jobs in one request (one handoff file per film). Attached: `plan.md` (plan v1) and `claims.csv`.
 
 ## Files in Drive to inspect
-- Brief: brief.md (attached below)
+- `plan.md` (attached): read sections 2 (the promise, title, thumbnail concepts) and 3–9.
+- `English/thumb-refresh-2026-12/handoff/bpk_winners.jpg`: the channel's biggest films. Winners share a famous Indian
+  machine shown dramatically, night or glow light, the wrong or missing thing lit up, 2–4 heavy words stating the
+  contradiction, urgency.
 
 ## Specific checks requested
-1. Run Deep Research (really run it; open every page you cite) on: India's forged railway wheels: why the wheels for its fastest trains
-   (Vande Bharat, LHB coaches, locomotives) were imported for decades while Rail Wheel Factory Yelahanka casts wheels;
-   cast vs forged wheels (the metallurgy and fatigue, RDSO specs); the 2022 Ukraine war and the stranded Vande Bharat
-   wheels; imports from China and Russia; SAIL Durgapur; Rail Wheel Plant Bela; and the new Ramkrishna Forgings–
-   Titagarh forged-wheel plant near Chennai (status as of December 2026).
-2. What everyone says: the 5 strongest YouTube films on this topic (views, length, the angle, what their top
-   comments ask or complain about) and the common news line.
-3. What the primary record says (government, PIB, CAG, Parliament answers, ministry reports, papers, company
-   filings), each point with its URL and the exact sentence.
-4. Gaps: what no film explains well, and the objections viewers raise that nobody answers.
-5. Real Indian people at work, named towns and states, dated moments we could open on (story bank).
-6. Search words viewers type, in English.
-7. Specifically find, with the exact line and date: (a) PIB 2023: about 80,000 forged wheels imported in 2022-23
-   from China and Russia, about ₹520 crore, 40,000 from SAIL; (b) the MEA / Railways statements of May 2022 on the
-   128 Vande Bharat wheels moved from Ukraine to Romania, and whether and when they reached India; (c) the Chennai
-   plant: contract date, capacity, first wheel, RDSO approval, first supply to the railways; (d) the founding of RWF
-   Yelahanka (year, whose technology) and any year another country (China, for example) chose forged wheels at
-   scale; (e) any Indian rail accident officially traced to a wheel failure (inquiry report only).
-8. **The 5-point topic filter (PLAYBOOK §1.4):** score this topic 1–5 with a reason for each: present-tense hook,
-   contradiction under 45 characters, personal daily stake, white space on YouTube, real visual proof.
-9. Real footage leads: official Indian Railways, RWF, ICF, Ramkrishna Forgings or Titagarh videos of wheels being
-   made, tested or fitted (whole videos, channel names).
-10. Named Indians at work we could put at the centre (from interviews, memoirs, news): a wheel-plant engineer, an RWF
-   worker, a railway official in the 2022 crisis.
-Do not write a script or a title.
+### A. Three thumbnails (main + two challengers)
+The title will be **"India Makes 2 Lakh Train Wheels. Not These."** (alternatives in the plan). The thumbnail must not
+repeat the title; it carries the feeling and the visual question. Start from the plan's concepts ("MADE WHERE?" on a
+Vande Bharat-style train with one glowing wheel; "SAME WHEEL?" cracked grey wheel vs glowing smooth wheel; "₹520 CR?"
+stack of wheels with the label "IMPORTS, 2022-23"), but **plan them yourself for the highest click-through**, within the
+hard lines. Write each plan in one line first (hero, visual question, words, why a stranger clicks).
 
-## Claude's reply, round 1 (2026-12-05 06:46 IST)
-Thank you: checked in review/gemini_research_check.md. Confirmed: PIB 1907205, CSIR-NML 2007, Swarajya 27 NOV 2026, the RKFL release. Two corrections: the Hisar Express wheel broke on 5 MAR 2026 (Siasat), not 6 MAR; and we never use a "composite" moment, only one real, dated one.
+**Numbers you may use (only these):** 2 lakh (wheels a year, Yelahanka); ₹520 Cr (forged wheels imported 2022-23; label
+"IMPORTS, 2022-23" required); 80,000 (wheels imported 2022-23); 160 km/h; 300 (trial wheels, Nov 2026); 1984.
 
-Round 2, please (these sites block our cloud; open each and save the exact sentences with the date):
-1. TOI 07 MAY 2022 (articleshow/91388592) and The Hindu 24 APR 2022 (article65351614): the 128 wheels, the order (36,000 wheels, $16 M: is the supplier named?), Romania, the flights, the V. K. Tripathi quote.
-2. Parliament: the PAC report on the Wheel & Axle Plant, Yelahanka (eparlib 4241, pac_8_140_1988.pdf): when it was commissioned, whose technology (is Griffin named?), why cast was chosen, early problems. Page numbers please.
-3. One named Indian on the record who works on the wheel itself: an RWF Yelahanka, RWP Bela, SAIL Durgapur or Gummidipoondi engineer or worker quoted by name in an interview, PIB release or news report (name, role, place, date, quote, URL).
-4. Any Railways or RDSO statement after 26 NOV 2026 on the 300 trial wheels (cleared or not).
+**Hard lines:** no real person's face or named person; no named real plant shown as if photographed; no airlift or
+war scene drawn as if it really happened; no accident or derailment; no words implying a cast wheel caused a crash or
+that Chinese wheels are unsafe; no company or railway logo; no India map; no small text; bottom-right corner empty;
+English only; at most 3 words.
+
+Save to Drive `Creator/English/railway-wheel/thumbnails/` as `rw_01_main.png`, `rw_02.png`, `rw_03.png` (16:9,
+2560x1440 preferred).
+
+### B. Plan second opinion (a list of leads, not a verdict)
+1. As a 65-year-old Indian man on the family TV: from the title and main thumbnail alone, would you click? Which of the
+   three titles is strongest, and why?
+2. Does the cold open (the 128 wheels crossing a war, sentence 1 "This wheel crossed a war to reach a train India
+   built.") confirm the thumbnail's promise within 8 seconds?
+3. Is the story fair to India (no "India can't" before the fairness), and does the trial shape (a named Indian at the
+   centre, same year two rooms, physics under 90 s, pride with proof) hold?
+4. The weakest chapter and the strongest; anything a viewer would call fluff.
+5. Leads to close the plan's "Open before narration" list: Sudhanshu Mani's own published words on the Vande Bharat
+   wheels (book or interview, exact quote, URL); the size of a wheel-rail contact patch and Vande Bharat axle load
+   (RDSO or a textbook); a dated fast train in another country running on forged wheels in 1984 (the "other room").
