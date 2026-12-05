@@ -1,35 +1,35 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: lch-prachand
-task_type: narration-review
-created_ist: 2026-12-05 22:44 IST
+task_type: cut-audit
+created_ist: 2026-12-06 01:16 IST
 return_path: English/lch-prachand/handoff/from_gemini.md
 ---
 
-# Request for Gemini: narration-review, lch-prachand
+# Request for Gemini: cut-audit, lch-prachand
 
 ## Files in Drive to inspect
-- Narration: Drive `English/lch-prachand/repo/` → `vo.txt` (the recording text) and `narration.md` (chapters, claim map, the open items); facts: `claims.csv` in the same folder (attached here too)
-- Locked promise (title + thumbnail concept): "Kargil's Gunships Couldn't Climb. This Can." + "THIS HIGH?" (the LCH over a snow helipad at sunrise); challengers "40% LESS AIR", "BORN AT KARGIL"
+- 720p review cut: Drive `English/lch-prachand/renders/lch_r02_720p.mp4` (8:58; link: R02LINK)
+- Narration and facts: Drive `English/lch-prachand/repo/` → `narration.md`, `vo.txt`, `claims.csv`; our own review of r01 and what changed: `review.md` (same folder)
+- Locked promise: "Kargil's Gunships Couldn't Climb. This Can." + thumbnail "THIS HIGH?"; the audio is the owner's approved take, unenhanced, with ten designed pauses (0.5–1.8 s) between sentences
 
 ## Specific checks requested
-Read it as five viewers: a retired engineer of 68 on the family TV, a 50-year-old NRI in the Gulf, a 45-year-old
-government officer, a 30-year-old engineering graduate, and a 60-year-old who watches with English subtitles.
-1. Does sentence 1 keep the thumbnail's promise? Paradox by 0:25, open loop by 0:45?
-2. Where would each viewer stop watching or check the phone? Quote the line.
-3. Every line over 25 words, every jargon word, Hindi tag, hype word, "Welcome" or "In this video".
-4. Is the objection ledger answered? Is there a saying to take home and a date to watch?
-5. Scores 1–10 per viewer: would you watch to the end, would you subscribe.
-6. This is the **trial-shape test film** (feeling, not only physics): a named Indian at the centre (Unni Pillai, and
-   the 1999 crew of Sqn Ldr Rajiv Pundir), the viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms"
-   told fairly, pride with proof. Does each land? Is "two rooms" (our Mi-35s at Kargil vs 24 Apaches in Albania, not
-   ordered into combat) fair to both sides?
-7. Is the crew of 28 May 1999 treated with dignity? Is anything said about them, or the Dhruv crash, unfair?
-
-## Fact leads wanted (fact-check first pass, primary sources only, URL + verbatim quote)
-- **P14:** today (Dec 2026), has the Prachand fired an anti-tank missile in firing trials? Which missile, when, who said so?
-- **P23:** an HAL or PIB line that the LCH is derived from or based on the ALH Dhruv.
-- **P24:** an HAL or Safran line that the Shakti engine was co-developed by HAL and Safran (Turbomeca), and that it powers the LCH.
-- **Crew ranks** of the Mi-17 shot down on 28 May 1999 (Pundir, Muhilan, Prasad, Sahu) from an IAF, Gazette or Bharat Rakshak record.
-- **P09:** a standard-atmosphere table (ICAO/ISA) giving air density at 5,000 m (about 0.736 kg/m³).
-Our own reads close every fact; your leads tell us where to look.
+Watch it in full as the viewer on a family TV, then as a phone viewer.
+1. Any still over 1.5 s, hold over 5 s, a slide-deck look (cards, bullets, text over 15% of frame), or empty canvas.
+2. Every name, number, place and verb: does its picture land on its word? Drift over 100 ms between voice and
+   picture?
+3. Text too small to read on a phone or at 480p; maps of India without the official boundary.
+4. Music too loud under the voice, sudden sound changes, dead silence.
+5. The first 60 seconds: would you keep watching? Where in the film would you leave?
+6. Return a fix list as a Claude Code spec: timestamp, what is wrong, the exact change.
+7. **Fresh every film** (owner, 5 DEC): does this look and sound different in kind from the grid-7pm and chip-fab
+   films (the altitude tape, air motes, cold-glass serif text, cobalt maps, a different bed per height)? Where does it
+   still feel like our older films?
+8. **Honesty:** every DD India / Odisha TV excerpt credited and ≤ 5 s of source; FILE / OUR ILLUSTRATION / OUR
+   CALCULATION tags where a viewer could be misled. The drawn scenes (Marina Beach, the 24 Apaches in Albania, the
+   Kargil "four in trail") stand in for photos we could not fetch or that do not exist: do they read as honest drawings?
+9. **Dignity:** the Kargil shootdown (1:22–1:48: no fireball, the rotor cuts to wind, the four names on glass) and the
+   Dhruv crash at Porbandar. Anything that feels careless?
+10. **The designed pauses:** do the ten silences feel natural, or like gaps? Quote the timestamps that feel wrong.
+11. Is Unni Pillai's face ever implied by a caption over another person? (It must not be; his name sits over the
+    machine or hands only.)
