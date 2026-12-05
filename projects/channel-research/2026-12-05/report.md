@@ -30,3 +30,7 @@ Demand data: `demand/` (`scripts/yt_demand.py`). Hooks from news searches; every
 | **Forged railway wheel (#11)** | Titagarh–Ramkrishna Chennai forged-wheel plant: trial wheels made, partial output planned Nov–Dec 2026 (company plan); 2022: Vande Bharat wheels stuck in Ukraine | **white space**: no film on the wheel; top results are train-fan videos | daily stake (train), India has cast wheels for decades but forged ones were imported, a win in progress; named crews at Chennai, Yelahanka, Bela |
 | CE-20 cryogenic engine (#9) | uprated 22 t CE20 accepted Sep 2026 for LVM3 M7 (Q4 2026); Gaganyaan | **crowded**: "America blocked India's engine" films 46K–222K in the last months | perfect trial shape (1992 sanctions, same year two rooms, pride with proof) but the story is already told; engine fatigue |
 | Hypersonic nose cone (#6) | LR-AShM at Republic Day 2026; May 2026 test not confirmed by DRDO | crowded with news (DW 3.9M, DD 1.3M) | little primary record (classified) |
+
+## 5. Candidates after railway-wheel
+- **NavIC** (raised 4 DEC): fits the trial shape; a real door-shut moment from Kargil 1999 (the GPS denial story: to
+  verify from a primary source before it is used). Check against the alternate rule and the topic filter when picked.
