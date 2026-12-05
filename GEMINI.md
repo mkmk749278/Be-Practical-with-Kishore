@@ -50,6 +50,8 @@
 
 ## 3. Voice, Narration & Audio (`config/voice.yaml`, `config/pronunciation.csv`)
 
+- **Fresh every film, in every aspect (owner, 5 DEC 2026; PLAYBOOK §5.2a):** in every review (`narration-review`, `thumbnail`, `cut-audit`), check the film against the last three: shape, opening, voice, rhythm, devices, picture, music, thumbnail and ending must differ in kind. Flag any spoken label of a rule ("Here's your yardstick", "By the end, you'll see", "Here's the honest part"), more than one "You might ask me, Kishore", quiz tics ("Do you see…?", "Can you guess…?") and any line that could sit unchanged in another of our films. **Don't propose replacement wording built from the same stock forms**; propose the idea, from this film's story. Only the sign-off is fixed.
+
 - **Voice:** ElevenLabs `eleven_v4` — **"Akash - Confident and Natural"** (`voice_id: cQA1lL0fn7iAFW1w50SR`), **Stability `0.0` (Creative)**, **Similarity `0.5` (50%)**, format `mp3_44100_192`, `language_code: null`.
 - **Script Rules (`vo.txt`):**
   - **Zero ellipses (`...`)**, zero voice/emotion/pause tags or brackets.

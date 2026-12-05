@@ -1,5 +1,8 @@
 # Handoff · railway-wheel (started 5 DEC 2026)
 
+**PARKED (owner, 5 DEC, ~9 PM IST):** defence films first until 1,000 subscribers (PLAYBOOK §1.4). Plan v2 stays
+approved; the Gemini media-scout reply is saved but not checked or queued. Resume from "Next" below after the goal.
+
 **Where it stands (5 DEC, ~7:30 AM IST, session closed): Step 3 done, plan v2 APPROVED by the owner (title, three thumbnails, story). Next: step 4 facts, then the opening first.** Picked by the owner from the 5 DEC shortlist
 (`projects/channel-research/2026-12-05/report.md`). `brief.md` written. Gemini `research` request (with the 5-point
 topic filter) pushed.

@@ -1,0 +1,54 @@
+# Handoff · lch-prachand (started 5 DEC 2026)
+
+**Where it stands (5 DEC, ~10:05 PM IST): plan v2, title and three thumbnails APPROVED by the owner. Gemini media-scout requested the same day. Next: step 4 facts (P04, P12–P16, P22 open), then the opening first and its promise check.**
+`research` request pushed and the wake-up email sent (Drive `English/lch-prachand/handoff/to_gemini.md`, wake-up on
+PR #66).**
+
+## Next, in order
+1. Pull Gemini's research, check it (`review/gemini_research_check.md`), open every primary source ourselves (TOI and ET
+   refuse our fetcher: PIB first, else a Termux job).
+2. `research/landscape.md`: what everyone says vs the primary record, **our edge in one sentence**, the objection
+   ledger, the story bank, `search_terms.md`, `claims.csv`.
+3. The plan (§5) with the title and three thumbnails first. The title needs a contradiction from the record, not
+   "Apache fails" (unsourced). Release at 10:30–11:30 AM IST.
+
+## 5 DEC ~10:50 PM IST: full narration v1 written
+- `vo.txt` (1,615 words, about 11 min) and `narration.md` (chapters, claim map, open items). `spoken_english_check` passes.
+- Claims: P12 (Brahmand), P15 (DD News: 330 Dhruv grounded, 3 killed) and P22 (GAO: 24 Apaches, "not ordered into combat")
+  are confirmed by our own reads. New rows: P23 (built from Dhruv), P24 (Shakti with Safran), P25 (our ₹400 cr calc).
+- **Must close before recording:** P14, P23, P24, the crew's ranks, and a source for P09. Each one has a fallback line in narration.md.
+- The Gemini narration-review handoff, with fact leads, was pushed with `--pr 66` and the email sent. Next: pull, check, fix, then the owner approves the narration.
+
+## 5 DEC ~11:40 PM IST: narration v2 (fresh-every-film rewrite)
+- The owner: "our videos seem the same… show our creativity each video differently"; Gemini's review agreed (`review/gemini_narration-review.md`, check in `_check.md`).
+- v2 is rebuilt on height (the film climbs). Spoken-English and **sameness** checks pass (`scripts/sameness_check.py`, new). Rule added: PLAYBOOK §5.2a, CLAUDE.md, GEMINI.md.
+- Claims: P04 (Pillai and Hari Nair at the first flight), P09, P23, P24 confirmed by our reads; P26 (metres) added. **Open: P14** (fallback line in narration.md).
+- Next: the owner approves the narration, then the recording blocks.
+
+## 5 DEC ~11:55 PM IST: narration v2 APPROVED by the owner
+- One recording block (8,502 characters, under the 10,000 limit), given in the chat. Next: the owner generates the take in the ElevenLabs app (Akash, Eleven v4, Creative 0.0, similarity 50%) and uploads it with `upload_vo`; then the take check and Resemble Enhance on Modal.
+
+## 5 DEC ~11:25 PM IST: audio APPROVED and locked; overnight build begins
+- Owner: "Audio approved lock it and no enhances for this take use as it is." Take `assets/vo/lch_take01.mp3` (527.2 s), Drive `vo/raw/lch_take01.mp3`, `vo/lock.json` (SHA-256). `vo_take_check.py` OK (median 0.291 s a word); `align/` 169 sentences, 166 high confidence.
+- Owner's overnight mandate: fresh, cinematic visuals (§5.2a); use Termux and Gemini; complete as far as possible; the 4K is fine if Claude and Gemini both agree; questions wait for the morning. No YouTube upload without the owner.
+- In progress: `tools/word_times.py` → `vo/timing.json` (needs `faster-whisper==1.1.1` and `av==14.2.0`); footage pull into `assets/yt/`.
+- A check-in is scheduled for 4:41 AM IST 6 DEC (after the usage reset) to continue.
+
+## 6 DEC ~1:00 AM IST: the picture is built (overnight, no owner input)
+- **Designed silences in the voice** (`tools/vo_pauses.py`, new): 10 pauses between sentences, 0.5–1.8 s (after the
+  touchdown, the four names, "short of air", the saying, and the chapter turns). Room tone comes from the take itself,
+  and no word is touched or moved. `assets/vo/lch_film.wav` is 536.6 s (the take is 527.2 s); `vo/timing_film.json`
+  drives the picture. **Owner check:** if you'd rather have the take exactly as recorded, delete the `--pause` list and
+  rebuild. Nothing else changes.
+- **Remotion** `remotion/`: the "thin air" look (treatment.md). The altitude tape rolls with each spoken height; air
+  motes follow the true density ratio; quotes and names fog in on cold glass (EB Garamond, a new face for this film);
+  M1 (rotor, downwash, blade bite, power), M2 (engine starving), M3 (power needed vs available, the load); the Kargil
+  "four in trail" set piece; maps in cobalt with the official boundary. Seven scene files, one per height.
+- **Footage:** `footage_index.md`. DD India *Defence Dynamics* is the main source (cropped). The HELINA clip was
+  **dropped**: it's a GKToday re-upload, not DRDO's channel.
+- **Music:** eight library tracks, a different bed for each height and none from grid-7pm (`sound/score.json`).
+  There's no music under the names: wind only.
+- `remotion-render.yml` now plans from `vo/timing_film.json` when it exists (on this branch; it must reach `main` before the run).
+- **Waiting on:** Commons stills for Marina Beach by day, Task Force Hawk (Albania) and the Aero India LCH (Commons
+  rate-limited us; two fetch loops were running at once and are now one); Freesound CC0 sounds (rotor, wind, breath,
+  sea, turbine).

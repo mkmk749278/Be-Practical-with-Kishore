@@ -33,8 +33,11 @@ engineering behind India's biggest efforts.
   clipped piece of it ("No Shorts", 05 NOV, ended 1 DEC).
   **The best shot opens every Short** (owner, 4 DEC): the first frame is what the Shorts feed shows while it decides,
   so shot 1 is the clip most recognisable in one second (bright, one subject, a person or a striking machine), full
-  bleed, at full strength from frame 0 (no fade-in), and still true to sentence 1. **Two a day** (owner, 4 DEC): 8:30 AM
-  and 4:30 PM IST (the commute, when people scroll Shorts), six banked first, judged at 48 h (`projects/shorts-batch01/plan.md`). A film frame with burned-in
+  bleed, at full strength from frame 0 (no fade-in), and still true to sentence 1. **Shorts stopped** (owner, 5 DEC):
+  two a day (4 DEC) ended after three went out; the other three were taken off schedule and stay Private, Batch 02 is
+  cancelled, and no new Short is made unless the owner brings Shorts back. *Why:* Mohali fire 39.9% and Vikrant boiler
+  39.1% "stayed to watch" (110 engaged views in 12 h, 268 in 4 h), far under the plan's own 60% floor; six of ten
+  swiped away in the feed, and the owner's time (takes, approvals) goes to the weekly film. A film frame with burned-in
   16:9 type is never cropped through its words: it goes in whole over a blurred fill (`"fit"` in `build.py`).
 - **Not active:** Telugu films, Phone Consensus, 180-second explainers, money and rights explainers (rules and tools in
   `docs/archive/`; only if the owner brings them back).
@@ -124,6 +127,11 @@ from Indian life; never open on an object in a void.
   engineers who beat it. *Why:* after Tejas, AIP, the catapult and the Arjun engine, the owner asked "are we really
   encouraging India?"; the catapult's most-liked comments were mockery ("Super POWDER India"), and mockers don't
   return. Matsya (a win) stalled on its abstract title and dark thumbnail, not because it was a win.
+- **Defence first until 1,000 subscribers (owner, 5 DEC 2026):** every weekly film is a defence film until the
+  channel reaches 1,000 subscribers; other topics (railway-wheel, NavIC, power, chips) wait. The alternate rule still
+  holds inside defence (a win after a bottleneck). *Why:* views to date, defence middle film about 14K (Tejas 57K,
+  catapult 32.5K, Arjun 18K) against about 2K for the rest (Kavach 440, grid about 150); the two defence films that
+  stalled (jet engine, Matsya) went out in the evening, so defence goes with the 10:30–11:30 AM release.
 - **Choose by research, not the list order (owner, 2026-11-23):** before the owner picks, compare the candidates on
   audience demand, what already exists on YouTube, and our edge (§4).
 | # | Film | Mechanism |
@@ -327,6 +335,32 @@ Never blame our own engineers; never say "India can't" before the fairness is he
   What viewers keep is always **a true number or mechanism turned into a picture from their world, and an idea that
   returns with new meaning.**
 
+### 5.2a Fresh every film (owner, 5 DEC 2026: "our videos seem the same… show our creativity each video differently")
+Every film feels new in **every aspect**: its shape, way in, voice and rhythm, chapter devices, picture, motion, music
+and sound, thumbnail, title pattern, ending and question. **The rules are the floor and say *what* a film carries,
+never the words that carry it:** Kishore beside the viewer, the objection ledger, the paradox and the open loop, the
+yardstick and the date, the saying, the subscribe line and the question are each found anew from this film's story.
+Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixed: it's the brand.
+- **The shape comes from the story, not from the last film:** before the beat sheet, write how the last three films
+  were built (opening kind, spine, chapter devices, ending kind) and choose one that differs in kind. The spine is
+  found in this film's own material (a height, a sound, a countdown, an object, one day), never reused.
+- **Never say the architecture aloud:** no spoken labels for the rule a line serves ("Here's your yardstick", "Here's
+  the honest part", "a line to take home", "By the end, you'll see", "Room one… room two", "Remember these names").
+  The structure stays invisible; the viewer feels it.
+- **The objections come in this film's voice:** the "You might ask me, Kishore" form at most once a film, and not in
+  two films running; otherwise the question is simply asked, or answered before it's asked.
+- **No quiz tics:** "Do you see the trap?", "Can you guess…?", "You've got it now" talk down to a 68-year-old engineer.
+  A question to the viewer must be one he'd really wonder about.
+- **The gate:** `scripts/sameness_check.py projects/<slug>/vo.txt` runs with `spoken_english_check.py` before every
+  narration review. It fails on stock lines (its list grows with every habit we catch) and on more than three five-word
+  runs shared with an earlier film, and prints every film's first and last lines side by side. Picture, music and
+  thumbnail get the same look in the plan: the last three films' contact sheets and thumbnails beside the new ones.
+- *Why:* the six films of NOV–DEC 2026 had the same skeleton: date-and-place opener, "you'd think… so did I",
+  "By the end, you'll see A, B and C", "You might ask me, Kishore" two or three times, "Here's the honest part", "Here's
+  your yardstick", "Tell me in the comments. Would you X or Y?". The lch-prachand v1 narration carried twelve of these
+  (Gemini's review, 5 DEC; the check found 7 stock lines and 40 shared runs). Returning viewers feel a template fast,
+  and attachment, our real problem (§1), needs a voice that surprises.
+
 ### 5.3 Shape and the first minute
 - **The topic sets the length,** about 10–16 minutes as a guide; every minute earns its place.
 - **The first minute decides the film** (Studio, 2026-10-17): two thirds of the viewers we lose are gone by 0:45; the
@@ -420,7 +454,7 @@ recording, mark "check by ear" if unsure. The lint fails a listed term written a
    five candidates, keep the one a 70-year-old in Lucknow and an engineer in Houston both see at once.
 3. Someone in a moment: a person from the story bank, or the machine as the character; never invented.
 4. Plants and payoffs listed; a plant with no payoff is cut; the ending pays off the first minute.
-5. Varied devices (§5.2) and no repeated check-in phrase.
+5. Varied devices (§5.2), no repeated check-in phrase, and nothing reused from earlier films (§5.2a, `sameness_check.py`).
 6. Room for the picture: cut lines the picture says; mark the 2–4 places where voice stops for 2–6 s.
 7. The line they will repeat: one per chapter.
 8. The flattest half-minute found and rewritten; the swap test on every paragraph.
@@ -716,6 +750,10 @@ proxy does not restrict. The owner still sees every job and gets a notification 
   The session tries a fetch once; at the first 429, bot check, "Sign in to confirm", timeout from a video site or a
   proxy refusal of the Actions API, it stops retrying and queues the job instead. Anything from YouTube goes to the
   queue from the start. A hand-run Termux line is only for what no job covers.
+- **A job stays in `pending/` while it runs** (5 DEC 2026: eight videos took over 10 minutes and the session took the
+  waiting file for a stopped worker; the owner's restart only met the lock, "Another studio worker is already running").
+  Judge a job by `logs/<job>.log` or the film's Drive folder filling, never by `pending/` alone; ask for a restart only
+  when the log hasn't moved for 10 minutes.
 - **Queue a job with `scripts/studio_job.sh`** (it checks every field against the worker's own allowlist, names the file
   `<YYYYMMDD_HHMM IST>_<slug>_<action>.json` and uploads it; `--print` gives the JSON for the Drive connector).
   The session queues these; `repo` is always `Be-Practical-with-Kishore`:

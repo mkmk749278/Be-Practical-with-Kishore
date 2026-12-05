@@ -187,3 +187,9 @@ The new film shape (PLAYBOOK §5.1a) is trialled on the next film, not this one.
   2591–2688, 1375–1472 on 2752×1536). Corner checked at 100%. Set on `ch2i35mlOtE` by the API before release.
   The old main joins the challengers for Test & Compare. The v2 Gemini request (`handoff/to_gemini_thumbnail.md`) was
   stopped by the owner before the email; not sent.
+
+## 5 DEC ~8:50 PM IST: main thumbnail swapped to "SAME POWER?" (owner)
+- At 25 h: 148 views (10th of the last 10), CTR 2.4%, average view 3:29 of 9:52. Clicks are the problem, not the film.
+  No Test & Compare was running (owner). `thumb_02_challenger_same_power_clean.jpg` was set as main through the API.
+- **Freeze:** title, description and thumbnail stay as they are until the 7 d check (11 DEC). If CTR is still under 3%
+  then, bring the owner two title options without the word "Short" (it can read as a YouTube Short).

@@ -21,18 +21,23 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   (topic filter, media scout, ear and eye audits, analytics).
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
-  (1.5K impressions, 2.0% CTR), so the thumbnail swaps to "SAME POWER?" at 10:30 AM IST 5 DEC (owner).
-- **Next film: railway-wheel** (`projects/railway-wheel/handoff.md`): plan v2 APPROVED by the owner 5 DEC (title "India
-  Makes 2 Lakh Train Wheels. Not These.", thumbnails "MADE WHERE?" + 2); the trial-shape test film; next: facts, then the opening.
+  (1.5K impressions, 2.0% CTR), so the main thumbnail was swapped to "SAME POWER?" at about 8:50 PM IST 5 DEC (owner; 2.4% CTR at 25 h), then frozen until the 7 d check.
+- **Defence first until 1,000 subscribers (owner, 5 DEC):** "First we do some defence films till we get subscribers,
+  then we do others." Defence films' middle view count is about 14K against about 2K for the rest (Kavach, our one rail
+  film, 440). **Next film: lch-prachand** (owner, 5 DEC, after Gemini's open search of all defence; `projects/lch-prachand/brief.md`);
+  **plan v2 APPROVED by the owner 5 DEC (~10:05 PM IST)**: title "Kargil's Gunships Couldn't Climb. This Can.", thumbnails
+  "THIS HIGH?" + "40% LESS AIR" + "BORN AT KARGIL"; **narration v2 APPROVED 5 DEC (~11:55 PM IST)**, rebuilt on height after the owner's "fresh every film" call; next: the owner's ElevenLabs take, then the take check and enhance. **railway-wheel is parked** with its approved plan v2 (`projects/railway-wheel/handoff.md`); it returns
+  after the subscriber goal.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
   viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);
-  judged after one film: **railway-wheel is that test film** (owner, 4 DEC: "test once first"; judged by subscribers per
+  judged after one film: **the next defence film is that test film** (railway-wheel parked 5 DEC; owner, 4 DEC: "test once first"; judged by subscribers per
   1,000 views and average view). grid-7pm keeps its approved voice; feeling added in the picture (real people on screen).
 - **Subscriber push (owner, 3 DEC):** 627 subscribers (702 on 4 DEC), 373 to go at the start; watch hours met. The 30 NOV manifesto Short is
   promoted; ad Short A `short-three-questions` uploaded 3 DEC (`Giqi0x1Xur8`); ad A public 3 DEC 1:30 PM IST; ad B (`b/`) approved and uploaded 3 DEC (`NYoF8abz6ok`), public 2:20 PM IST (`projects/short-three-questions/handoff.md`).
   Ad: India, 35+, ₹2,000 cap, check at ₹600 (over ₹10 a subscriber = pause), stop at 1,000.
-- **Shorts two a day (owner, 4 DEC):** 8:30 AM and 4:30 PM IST (commute hours), six banked before the first goes out, judged at 48 h
-  (`projects/shorts-batch01/plan.md`). Batch 01: six scripts written, waiting on the owner's approval and takes.
+- **Shorts stopped (owner, 5 DEC):** after three of batch 01 went out (4–5 DEC) at about 39% "stayed to watch" against
+  a 60% floor; the other three (`Db-lVAPSb0E`, `ZZFnrgc3XRc`, `YV_wdOpJxfk`) are Private and unscheduled, Batch 02 is
+  cancelled. No new Shorts unless the owner says so (`projects/shorts-batch01/handoff.md`).
 - **Rebuilt 2026-11-23** after GitHub disabled the old `Creator` repo: what is missing is in
   `docs/RECOVERY_2026-11-23.md`. To rebuild before they are needed: `scripts/yt_audience.py` and the Modal
   port for heavy renders (§14.1; `tools/modal/enhance.py` is its first piece). `vo_rejoin.py` was rebuilt on 25 NOV, `yt_upload.py` on 27 NOV.
@@ -51,6 +56,10 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   never the ceiling** (owner: "creativity has no limit"): every creative choice runs the method of §5.2 (set the
   obvious answer aside, diverge by kind, the swap test, choose for the viewer), and a bolder idea that serves the viewer
   wins, written up in `treatment.md`.
+- **Fresh every film, in every aspect** (owner, 5 DEC; §5.2a): shape, opening, voice, rhythm, devices, picture, music,
+  thumbnail and ending each differ in kind from the last films. The rules say *what* a film carries, never the words:
+  no spoken labels ("Here's your yardstick", "By the end, you'll see"), "You might ask me, Kishore" at most once;
+  `sameness_check.py` passes before any narration review. Only the sign-off is fixed.
 - **Free in the form, zero in the facts:** creative material is found in the research, never invented.
 - **Hard lines never bend:** facts only from sources, honesty labels, licences, respect for India and every community,
   no fakes of real people or voices, polished work only, the owner's decisions.

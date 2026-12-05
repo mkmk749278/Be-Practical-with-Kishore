@@ -1,4 +1,10 @@
 # Handoff · shorts-batch01 (4 DEC 2026)
+**STOPPED (owner, 5 DEC, 8:30 PM IST):** "It's better to stop posting reels." Out: s1 carrier (4 DEC 5:30 PM),
+s4 Mohali fire (5 DEC 8:30 AM: 110 engaged views in 12 h, 39.9% stayed), s2 Vikrant boiler (5 DEC 4:30 PM: 268 in
+4 h, 39.1% stayed). Taken off schedule through the API, now Private with no publish date: s3 chip 28 nm
+`Db-lVAPSb0E`, s5 Canada walkout `ZZFnrgc3XRc`, s6 Kakrapar tubes `YV_wdOpJxfk`. Batch 02 cancelled. Nothing below
+is open work. Still worth reading once at 48 h: subscribers gained from the three that went out (the record of why).
+
 **Where it stands (4 DEC, 5:20 PM IST):** all six uploaded Private and scheduled (ids in `s*/youtube/upload.json`; finals in Drive `shorts-batch01/final/`). Owner sets Related Video and cover in Studio for each.
 Takes in, enhanced and timed (`s*/align/words_raw.json`). Built with `build.py` → `remotion/` (composition per Short,
 1080×1920, 60 fps). **Six 720p review cuts are in Drive `Creator/English/shorts-batch01/cuts/`** (32.4–38.5 s,

@@ -1,0 +1,1692 @@
+[
+ {
+  "line": 1,
+  "start": 0.0,
+  "end": 0.552,
+  "te": "Breathe in.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 1.369,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "start": 1.226,
+  "end": 7.307,
+  "te": "Nearly five kilometres up, on Siachen, four parts in ten of your breath simply aren't there.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.3,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "start": 7.909,
+  "end": 9.154,
+  "te": "September twenty fifteen.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.3,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "start": 9.696,
+  "end": 15.763,
+  "te": "A helicopter is coming down into that air, and it's breathing it too, through its blades and through its engines.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.521,
+  "confidence": "high"
+ },
+ {
+  "line": 5,
+  "start": 16.339,
+  "end": 18.373,
+  "te": "It touches the snow, and it stays.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 6,
+  "start": 18.897,
+  "end": 22.862,
+  "te": "Its makers tell you no attack helicopter had ever landed up here before.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "start": 23.421,
+  "end": 25.782,
+  "te": "You'll remember Kargil, sixteen years earlier.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.788,
+  "confidence": "high"
+ },
+ {
+  "line": 8,
+  "start": 26.278,
+  "end": 28.267,
+  "te": "India's gunships couldn't climb this high.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.788,
+  "confidence": "high"
+ },
+ {
+  "line": 9,
+  "start": 28.743,
+  "end": 30.479,
+  "te": "Not for a single mission of that war.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.682,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "start": 30.888,
+  "end": 34.973,
+  "te": "The men who went up in their place flew a transport helicopter carrying rockets.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.292,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "start": 35.383,
+  "end": 37.084,
+  "te": "Four of them never came home.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.292,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "start": 37.672,
+  "end": 40.666,
+  "te": "So how does a helicopter learn to breathe air this thin?",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.233,
+  "confidence": "high"
+ },
+ {
+  "line": 13,
+  "start": 41.076,
+  "end": 43.163,
+  "te": "India took sixteen years to answer that.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.233,
+  "confidence": "high"
+ },
+ {
+  "line": 14,
+  "start": 43.655,
+  "end": 46.835,
+  "te": "And a test pilot had to say out loud what went wrong.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.233,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "start": 47.427,
+  "end": 49.736,
+  "te": "Five thousand one hundred and forty metres.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.233,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "start": 50.112,
+  "end": 53.778,
+  "te": "Drass, Ladakh, the twenty eighth of May, nineteen ninety nine.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.246,
+  "confidence": "high"
+ },
+ {
+  "line": 17,
+  "start": 54.222,
+  "end": 56.231,
+  "te": "Intruders held the heights above the town.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.503,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "start": 56.663,
+  "end": 59.543,
+  "te": "A peak called Point fifty one forty was one of them.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 19,
+  "start": 59.975,
+  "end": 61.621,
+  "te": "Our infantry had to climb to it.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 1.349,
+  "confidence": "high"
+ },
+ {
+  "line": 20,
+  "start": 62.161,
+  "end": 64.47,
+  "te": "Imagine climbing with them, in the open.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.272,
+  "confidence": "high"
+ },
+ {
+  "line": 21,
+  "start": 64.98,
+  "end": 66.098,
+  "te": "Who could help you from the air?",
+  "en": "",
+  "speech_vs_text": 0.71,
+  "boundary_margin": 0.272,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "start": 66.489,
+  "end": 68.939,
+  "te": "On paper, the Air Force had the right helicopter.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.508,
+  "confidence": "high"
+ },
+ {
+  "line": 23,
+  "start": 69.277,
+  "end": 71.948,
+  "te": "Heavy Russian gunships, the M-I thirty fives.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.498,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "start": 72.272,
+  "end": 75.468,
+  "te": "Fully fuelled and armed, they were too heavy for that sky.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.476,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "start": 75.883,
+  "end": 77.193,
+  "te": "They never flew a mission there.",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.476,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "start": 77.6,
+  "end": 80.266,
+  "te": "So what do you send when your best gunship can't climb?",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.693,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "start": 80.683,
+  "end": 85.272,
+  "te": "Four M-I seventeens went instead, one behind the other, carrying rockets.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.345,
+  "confidence": "high"
+ },
+ {
+  "line": 28,
+  "start": 85.591,
+  "end": 87.535,
+  "te": "The last of the four had no flares.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.345,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "start": 87.909,
+  "end": 91.251,
+  "te": "Flares are the hot decoys that pull a heat-seeking missile off you.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.36,
+  "confidence": "high"
+ },
+ {
+  "line": 30,
+  "start": 91.634,
+  "end": 92.672,
+  "te": "The other three had them.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 1.104,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "start": 93.05,
+  "end": 93.985,
+  "te": "They hit their target.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.302,
+  "confidence": "high"
+ },
+ {
+  "line": 32,
+  "start": 94.293,
+  "end": 97.567,
+  "te": "On the way out, a Stinger missile found the last helicopter.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.302,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "start": 97.98,
+  "end": 99.63,
+  "te": "Squadron Leader Rajiv Pundir.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 2.262,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "start": 100.02,
+  "end": 101.261,
+  "te": "Flight Lieutenant Muhilan.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "start": 101.56,
+  "end": 102.485,
+  "te": "Sergeant Prasad.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "start": 102.846,
+  "end": 104.389,
+  "te": "Sergeant Raj Kishore Sahu.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.486,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "start": 104.82,
+  "end": 109.273,
+  "te": "After that day, the Air Force stopped sending armed M-I seventeens into those hills.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.195,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "start": 109.615,
+  "end": 114.85,
+  "te": "Years later, Unni Pillai, H-A-L's chief test pilot, said it without softening a word.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.195,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "start": 115.261,
+  "end": 118.219,
+  "te": "The M-I thirty five couldn't even cross the Banihal pass.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.485,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "start": 118.642,
+  "end": 119.528,
+  "te": "We were handicapped.",
+  "en": "",
+  "speech_vs_text": 0.67,
+  "boundary_margin": 0.167,
+  "confidence": "check"
+ },
+ {
+  "line": 41,
+  "start": 119.959,
+  "end": 121.998,
+  "te": "When I first read that, I stopped.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.167,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "start": 122.365,
+  "end": 123.191,
+  "te": "Maybe you will too.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.256,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "start": 123.65,
+  "end": 126.01,
+  "te": "Banihal is a pass on the road to Srinagar.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "start": 126.338,
+  "end": 127.854,
+  "te": "Maybe you've driven that road yourself.",
+  "en": "",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 0.675,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "start": 128.362,
+  "end": 130.755,
+  "te": "What is it about height that grounds a gunship?",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.675,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "start": 131.441,
+  "end": 132.313,
+  "te": "Zero metres.",
+  "en": "",
+  "speech_vs_text": 1.39,
+  "boundary_margin": 1.294,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "start": 132.692,
+  "end": 133.927,
+  "te": "Marina Beach, Chennai.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.42,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "start": 134.381,
+  "end": 136.873,
+  "te": "Stand on the sand with me and fill your lungs.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.276,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "start": 137.244,
+  "end": 140.325,
+  "te": "That's a full breath, the thickest air you'll ever get.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.276,
+  "confidence": "high"
+ },
+ {
+  "line": 50,
+  "start": 140.673,
+  "end": 146.174,
+  "te": "A helicopter's blades take that same breath over and over, every second, and throw it down.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.282,
+  "confidence": "high"
+ },
+ {
+  "line": 51,
+  "start": 146.584,
+  "end": 149.21,
+  "te": "The air thrown down is what holds the helicopter up.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.282,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "start": 149.707,
+  "end": 152.153,
+  "te": "Now carry your breath to five thousand metres.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.734,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "start": 152.393,
+  "end": 156.446,
+  "te": "It holds only six parts of air for every ten at Marina Beach.",
+  "en": "",
+  "speech_vs_text": 1.24,
+  "boundary_margin": 0.335,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "start": 156.936,
+  "end": 158.022,
+  "te": "What happens to the blades?",
+  "en": "",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 0.335,
+  "confidence": "high"
+ },
+ {
+  "line": 55,
+  "start": 158.56,
+  "end": 160.916,
+  "te": "Less air to throw down means less lift.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.142,
+  "confidence": "high"
+ },
+ {
+  "line": 56,
+  "start": 161.344,
+  "end": 165.053,
+  "te": "The blades must bite harder, and biting harder costs power.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.142,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "start": 165.596,
+  "end": 166.255,
+  "te": "And the engines?",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.388,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "start": 166.718,
+  "end": 169.458,
+  "te": "They breathe that same thin air to burn their fuel.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.341,
+  "confidence": "high"
+ },
+ {
+  "line": 59,
+  "start": 169.937,
+  "end": 171.926,
+  "te": "Less air in, less power out.",
+  "en": "",
+  "speech_vs_text": 1.25,
+  "boundary_margin": 0.341,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "start": 172.451,
+  "end": 173.843,
+  "te": "That's the cruelty of height.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.487,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "start": 174.319,
+  "end": 178.589,
+  "te": "It asks for more power and hands you less, at the very same moment.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.19,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "start": 179.068,
+  "end": 183.819,
+  "te": "Now add your fuel, a gun and rockets, and every kilo makes it worse.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.19,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "start": 184.288,
+  "end": 187.425,
+  "te": "If you've ever flown into Leh, you know the first few stairs.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.333,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "start": 187.86,
+  "end": 189.046,
+  "te": "Your chest goes tight.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 1.041,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "start": 189.572,
+  "end": 192.253,
+  "te": "A helicopter feels that in two places at once.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.34,
+  "confidence": "high"
+ },
+ {
+  "line": 66,
+  "start": 192.633,
+  "end": 195.872,
+  "te": "The crews of our heavy gunships at Kargil weren't short of courage.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.34,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "start": 196.317,
+  "end": 198.008,
+  "te": "Their machines were short of air.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.513,
+  "confidence": "high"
+ },
+ {
+  "line": 68,
+  "start": 198.468,
+  "end": 201.618,
+  "te": "So if you were designing one for these mountains, what would you do?",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.366,
+  "confidence": "high"
+ },
+ {
+  "line": 69,
+  "start": 202.176,
+  "end": 205.307,
+  "te": "You'd build it light, and give it engines made for thin air.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.366,
+  "confidence": "high"
+ },
+ {
+  "line": 70,
+  "start": 205.74,
+  "end": 207.181,
+  "te": "The name says the first part.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.194,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "start": 207.581,
+  "end": 209.207,
+  "te": "Light Combat Helicopter.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.194,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "start": 209.678,
+  "end": 216.509,
+  "te": "That same spring, half a world away, America flew twenty four Apache gunships into Albania, for the war in Kosovo.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.245,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "start": 216.958,
+  "end": 218.465,
+  "te": "Their crews trained for the mission.",
+  "en": "",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 0.245,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "start": 218.885,
+  "end": 220.516,
+  "te": "They were never ordered into combat.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.381,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "start": 220.897,
+  "end": 225.418,
+  "te": "It was a different war, for different reasons, and I won't pretend to you the two are the same.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.381,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "start": 225.954,
+  "end": 226.514,
+  "te": "But they rhyme.",
+  "en": "",
+  "speech_vs_text": 0.75,
+  "boundary_margin": 0.193,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "start": 226.932,
+  "end": 229.763,
+  "te": "A gunship only counts where it can actually fight.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.193,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "start": 230.183,
+  "end": 232.376,
+  "te": "And where does India fight its hardest battles?",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 2.063,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "start": 232.838,
+  "end": 233.416,
+  "te": "The Himalaya.",
+  "en": "",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.351,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "start": 233.826,
+  "end": 236.422,
+  "te": "Siachen, Kargil, the ridges of Ladakh.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.351,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "start": 237.003,
+  "end": 243.12,
+  "te": "If you're sixty five now, you were in your late thirties that summer, and you probably followed the Kargil news every night.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.236,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "start": 243.642,
+  "end": 248.687,
+  "te": "In twenty twenty two, the defence minister drew the line from your summer of ninety nine to now.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.16,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "start": 249.146,
+  "end": 251.987,
+  "te": "Since Kargil, he said, the need was felt more.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.16,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "start": 252.479,
+  "end": 254.989,
+  "te": "This helicopter came out of two decades of work.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.584,
+  "confidence": "high"
+ },
+ {
+  "line": 85,
+  "start": 255.618,
+  "end": 258.685,
+  "te": "Two decades is a long time, and you're right to ask why.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.543,
+  "confidence": "high"
+ },
+ {
+  "line": 86,
+  "start": 259.192,
+  "end": 261.452,
+  "te": "Lay the dates side by side, and you weigh them.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.459,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "start": 261.856,
+  "end": 263.542,
+  "te": "First flight, March twenty ten.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.459,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "start": 263.955,
+  "end": 265.457,
+  "te": "Siachen, twenty fifteen.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.209,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "start": 265.882,
+  "end": 267.583,
+  "te": "The Air Force, twenty twenty two.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.209,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "start": 268.063,
+  "end": 269.941,
+  "te": "The big order, twenty twenty five.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.601,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "start": 270.406,
+  "end": 271.394,
+  "te": "Do they look slow to you?",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.707,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "start": 271.898,
+  "end": 272.528,
+  "te": "They do to me.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 1.167,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "start": 272.95,
+  "end": 274.608,
+  "te": "I'd rather say that than hide it.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.385,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "start": 275.074,
+  "end": 276.841,
+  "te": "Bengaluru, March twenty ten.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.385,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "start": 277.35,
+  "end": 280.969,
+  "te": "Two test pilots climb into a helicopter nobody has ever flown.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.322,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "start": 281.52,
+  "end": 281.852,
+  "te": "Would you?",
+  "en": "",
+  "speech_vs_text": 0.66,
+  "boundary_margin": 0.322,
+  "confidence": "check"
+ },
+ {
+  "line": 97,
+  "start": 282.308,
+  "end": 287.641,
+  "te": "One of them is Unni Pillai, the same man who would one day call our Kargil gunships handicapped.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 1.034,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "start": 288.03,
+  "end": 289.248,
+  "te": "With him is Hari Nair.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 3.153,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "start": 289.675,
+  "end": 290.724,
+  "te": "They lift it off the ground.",
+  "en": "",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "start": 291.215,
+  "end": 296.407,
+  "te": "Look at it and you'll see it's narrow and light, built from what H-A-L already knew.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "start": 296.814,
+  "end": 300.653,
+  "te": "It shares the Dhruv's Shakti engine, with similar rotors and gearboxes.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.418,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "start": 301.072,
+  "end": 307.317,
+  "te": "The Shakti was designed by H-A-L with Turbomeca, a French engine maker, and tuned for extreme altitude.",
+  "en": "",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.13,
+  "confidence": "high"
+ },
+ {
+  "line": 103,
+  "start": 307.592,
+  "end": 309.437,
+  "te": "So is it Indian through and through?",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.13,
+  "confidence": "high"
+ },
+ {
+  "line": 104,
+  "start": 310.054,
+  "end": 310.569,
+  "te": "Not yet.",
+  "en": "",
+  "speech_vs_text": 1.37,
+  "boundary_margin": 1.446,
+  "confidence": "high"
+ },
+ {
+  "line": 105,
+  "start": 311.016,
+  "end": 313.505,
+  "te": "The plan to change that comes later in this story.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 1.01,
+  "confidence": "high"
+ },
+ {
+  "line": 106,
+  "start": 314.125,
+  "end": 315.914,
+  "te": "Four thousand one hundred metres.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.209,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "start": 316.326,
+  "end": 317.703,
+  "te": "Leh, twenty fifteen.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.209,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "start": 318.169,
+  "end": 323.182,
+  "te": "Minus eighteen degrees, the cold inside your home freezer, and the air thin.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.243,
+  "confidence": "high"
+ },
+ {
+  "line": 109,
+  "start": 323.777,
+  "end": 324.401,
+  "te": "Will it start?",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.243,
+  "confidence": "high"
+ },
+ {
+  "line": 110,
+  "start": 324.789,
+  "end": 325.403,
+  "te": "Will it fly?",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "start": 325.874,
+  "end": 327.833,
+  "te": "Will it still answer the pilot's hands?",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 112,
+  "start": 328.393,
+  "end": 328.833,
+  "te": "It does.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "start": 329.308,
+  "end": 331.108,
+  "te": "Four thousand eight hundred metres.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.165,
+  "confidence": "high"
+ },
+ {
+  "line": 114,
+  "start": 331.51,
+  "end": 338.342,
+  "te": "That September, the third prototype flies onto Siachen's helipads, the highest of them nearly five kilometres up.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.165,
+  "confidence": "high"
+ },
+ {
+  "line": 115,
+  "start": 338.866,
+  "end": 340.728,
+  "te": "That's the landing you watched at the start.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.282,
+  "confidence": "high"
+ },
+ {
+  "line": 116,
+  "start": 341.175,
+  "end": 343.023,
+  "te": "Now you know what it took to get there.",
+  "en": "",
+  "speech_vs_text": 0.64,
+  "boundary_margin": 0.256,
+  "confidence": "check"
+ },
+ {
+  "line": 117,
+  "start": 343.506,
+  "end": 346.209,
+  "te": "Pillai gives you his own figures, and they're bold.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.256,
+  "confidence": "high"
+ },
+ {
+  "line": 118,
+  "start": 346.635,
+  "end": 351.912,
+  "te": "About six thousand metres in six and a half minutes, in a Leh summer, depending on the load.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.182,
+  "confidence": "high"
+ },
+ {
+  "line": 119,
+  "start": 352.281,
+  "end": 357.751,
+  "te": "Its full weapon load carried to over four thousand metres, and landings at about four and a half thousand.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.182,
+  "confidence": "high"
+ },
+ {
+  "line": 120,
+  "start": 358.207,
+  "end": 360.288,
+  "te": "They're his numbers, and his to defend.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.389,
+  "confidence": "high"
+ },
+ {
+  "line": 121,
+  "start": 360.775,
+  "end": 363.011,
+  "te": "But ask yourself what Kargil needed.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.574,
+  "confidence": "high"
+ },
+ {
+  "line": 122,
+  "start": 363.458,
+  "end": 365.12,
+  "te": "It needed exactly these.",
+  "en": "",
+  "speech_vs_text": 1.33,
+  "boundary_margin": 0.702,
+  "confidence": "high"
+ },
+ {
+  "line": 123,
+  "start": 365.58,
+  "end": 367.754,
+  "te": "The Dhruv family ties cut both ways.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.523,
+  "confidence": "high"
+ },
+ {
+  "line": 124,
+  "start": 368.167,
+  "end": 373.981,
+  "te": "In January twenty twenty five, a Coast Guard Dhruv crashed at Porbandar, and all three on board died.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.387,
+  "confidence": "high"
+ },
+ {
+  "line": 125,
+  "start": 374.417,
+  "end": 377.16,
+  "te": "All three hundred and thirty Dhruvs were grounded.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.246,
+  "confidence": "high"
+ },
+ {
+  "line": 126,
+  "start": 377.605,
+  "end": 381.513,
+  "te": "A family of helicopters shares its strengths, and its questions too.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.246,
+  "confidence": "high"
+ },
+ {
+  "line": 127,
+  "start": 381.922,
+  "end": 383.978,
+  "te": "You'd want full answers to those questions.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.344,
+  "confidence": "high"
+ },
+ {
+  "line": 128,
+  "start": 384.464,
+  "end": 386.376,
+  "te": "So do I, and I'll be watching for them.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.378,
+  "confidence": "high"
+ },
+ {
+  "line": 129,
+  "start": 386.956,
+  "end": 389.668,
+  "te": "Jodhpur, the third of October, twenty twenty two.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.378,
+  "confidence": "high"
+ },
+ {
+  "line": 130,
+  "start": 390.108,
+  "end": 395.761,
+  "te": "The Air Force stands up a new unit for this helicopter, the one hundred and forty third Helicopter Unit.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.239,
+  "confidence": "high"
+ },
+ {
+  "line": 131,
+  "start": 396.13,
+  "end": 397.253,
+  "te": "You may remember the pictures.",
+  "en": "",
+  "speech_vs_text": 0.72,
+  "boundary_margin": 0.239,
+  "confidence": "high"
+ },
+ {
+  "line": 132,
+  "start": 397.709,
+  "end": 402.541,
+  "te": "The defence minister gives it its name, Prachand, then climbs in and flies.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.14,
+  "confidence": "high"
+ },
+ {
+  "line": 133,
+  "start": 402.917,
+  "end": 407.292,
+  "te": "The Air Chief says it matches or beats most attack helicopters in the world.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.14,
+  "confidence": "high"
+ },
+ {
+  "line": 134,
+  "start": 407.715,
+  "end": 410.124,
+  "te": "You and I know a chief's words are one thing.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.737,
+  "confidence": "high"
+ },
+ {
+  "line": 135,
+  "start": 410.588,
+  "end": 412.141,
+  "te": "A signed order is another.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.267,
+  "confidence": "high"
+ },
+ {
+  "line": 136,
+  "start": 412.531,
+  "end": 414.84,
+  "te": "The order came in March twenty twenty five.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.267,
+  "confidence": "high"
+ },
+ {
+  "line": 137,
+  "start": 415.284,
+  "end": 420.576,
+  "te": "One hundred and fifty six helicopters, sixty six for the Air Force and ninety for the Army.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.268,
+  "confidence": "high"
+ },
+ {
+  "line": 138,
+  "start": 420.945,
+  "end": 426.403,
+  "te": "Sixty two thousand seven hundred crore rupees before taxes, with training and equipment.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.268,
+  "confidence": "high"
+ },
+ {
+  "line": 139,
+  "start": 426.774,
+  "end": 427.61,
+  "te": "What does that buy you?",
+  "en": "",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 0.384,
+  "confidence": "high"
+ },
+ {
+  "line": 140,
+  "start": 427.976,
+  "end": 430.111,
+  "te": "About four hundred crore for each one.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.248,
+  "confidence": "high"
+ },
+ {
+  "line": 141,
+  "start": 430.544,
+  "end": 431.621,
+  "te": "Remember the French engine?",
+  "en": "",
+  "speech_vs_text": 0.75,
+  "boundary_margin": 0.248,
+  "confidence": "high"
+ },
+ {
+  "line": 142,
+  "start": 431.941,
+  "end": 439.982,
+  "te": "Over sixty five percent Indian is the plan, from more than two hundred and fifty Indian companies, with more than eight thousand five hundred jobs.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.114,
+  "confidence": "high"
+ },
+ {
+  "line": 143,
+  "start": 440.31,
+  "end": 446.504,
+  "te": "And if you drive past Tumakuru in Karnataka, H-A-L's new helicopter factory there is already building them.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.114,
+  "confidence": "high"
+ },
+ {
+  "line": 144,
+  "start": 446.846,
+  "end": 449.234,
+  "te": "B-E-M-L makes forty eight of the bodies.",
+  "en": "",
+  "speech_vs_text": 1.27,
+  "boundary_margin": 0.464,
+  "confidence": "high"
+ },
+ {
+  "line": 145,
+  "start": 449.535,
+  "end": 451.197,
+  "te": "Adani Defence makes forty two.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 146,
+  "start": 451.583,
+  "end": 452.881,
+  "te": "So when will you see them?",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 1.571,
+  "confidence": "high"
+ },
+ {
+  "line": 147,
+  "start": 453.233,
+  "end": 458.464,
+  "te": "The first are due from the third year of that contract, around twenty twenty seven or twenty twenty eight.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.983,
+  "confidence": "high"
+ },
+ {
+  "line": 148,
+  "start": 458.836,
+  "end": 461.839,
+  "te": "Five thousand one hundred and forty metres, once more.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.207,
+  "confidence": "high"
+ },
+ {
+  "line": 149,
+  "start": 462.151,
+  "end": 465.582,
+  "te": "One job decides what an attack helicopter is worth to you.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.207,
+  "confidence": "high"
+ },
+ {
+  "line": 150,
+  "start": 466.076,
+  "end": 467.094,
+  "te": "Stopping tanks.",
+  "en": "",
+  "speech_vs_text": 1.25,
+  "boundary_margin": 3.112,
+  "confidence": "high"
+ },
+ {
+  "line": 151,
+  "start": 467.45,
+  "end": 472.498,
+  "te": "Its next big test is firing its own anti-tank missile, in trials we can all see.",
+  "en": "",
+  "speech_vs_text": 1.22,
+  "boundary_margin": 0.272,
+  "confidence": "high"
+ },
+ {
+  "line": 152,
+  "start": 472.957,
+  "end": 476.344,
+  "te": "Until then, this story isn't finished, whatever you may hear.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.272,
+  "confidence": "high"
+ },
+ {
+  "line": 153,
+  "start": 476.786,
+  "end": 482.066,
+  "te": "Up at Point fifty one forty, the air you'd breathe is the same as it was in nineteen ninety nine.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.401,
+  "confidence": "high"
+ },
+ {
+  "line": 154,
+  "start": 482.482,
+  "end": 483.909,
+  "te": "Thin air doesn't shoot back.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 1.838,
+  "confidence": "high"
+ },
+ {
+  "line": 155,
+  "start": 484.199,
+  "end": 487.747,
+  "te": "It just takes four parts in ten of your breath before the fight begins.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.714,
+  "confidence": "high"
+ },
+ {
+  "line": 156,
+  "start": 488.143,
+  "end": 488.951,
+  "te": "So what's changed?",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.714,
+  "confidence": "high"
+ },
+ {
+  "line": 157,
+  "start": 489.299,
+  "end": 489.894,
+  "te": "The machine.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 1.075,
+  "confidence": "high"
+ },
+ {
+  "line": 158,
+  "start": 490.305,
+  "end": 494.215,
+  "te": "India now has a gunship built to fight above five thousand metres.",
+  "en": "",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.834,
+  "confidence": "high"
+ },
+ {
+  "line": 159,
+  "start": 494.474,
+  "end": 498.316,
+  "te": "That's the height where Rajiv Pundir's crew went up in the helicopter we had.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.834,
+  "confidence": "high"
+ },
+ {
+  "line": 160,
+  "start": 498.66,
+  "end": 502.788,
+  "te": "You watch for the day the first of the one hundred and fifty six reach a squadron.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 161,
+  "start": 503.131,
+  "end": 505.034,
+  "te": "Watch for the day that missile flies.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.281,
+  "confidence": "high"
+ },
+ {
+  "line": 162,
+  "start": 505.361,
+  "end": 508.771,
+  "te": "On those two days, the gap Kargil exposed is closed.",
+  "en": "",
+  "speech_vs_text": 1.23,
+  "boundary_margin": 0.281,
+  "confidence": "high"
+ },
+ {
+  "line": 163,
+  "start": 509.141,
+  "end": 510.169,
+  "te": "I'll be watching for both.",
+  "en": "",
+  "speech_vs_text": 0.82,
+  "boundary_margin": 1.492,
+  "confidence": "high"
+ },
+ {
+  "line": 164,
+  "start": 510.607,
+  "end": 512.574,
+  "te": "If you'd like to watch with me, subscribe.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.38,
+  "confidence": "high"
+ },
+ {
+  "line": 165,
+  "start": 512.897,
+  "end": 516.636,
+  "te": "Every week I open up one machine India depends on, honestly.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.108,
+  "confidence": "high"
+ },
+ {
+  "line": 166,
+  "start": 516.965,
+  "end": 519.142,
+  "te": "Write and tell me one thing, below this film.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.108,
+  "confidence": "high"
+ },
+ {
+  "line": 167,
+  "start": 519.495,
+  "end": 523.622,
+  "te": "In the summer of nineteen ninety nine, where were you when the Kargil news came on?",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.397,
+  "confidence": "high"
+ },
+ {
+  "line": 168,
+  "start": 524.02,
+  "end": 525.811,
+  "te": "This is Be Practical with Kishore.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 1.404,
+  "confidence": "high"
+ },
+ {
+  "line": 169,
+  "start": 526.211,
+  "end": 526.882,
+  "te": "Stay practical.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ }
+]
