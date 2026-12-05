@@ -1,0 +1,59 @@
+*
+
+```
+repo: Be-Practical-with-Kishore
+slug: railway-wheel
+task_type: media-scout
+completed_ist: 2026-12-05 07:13 IST
+verdict: APPROVED
+```
+
+# **Whole-Video Media Scout — `railway-wheel`**
+
+**Files inspected:**`to_gemini.md` and `plan.md` (v2).
+**Policy applied:** Whole official videos first (Indian Railways / Ministry of Railways, PIB, ICF, RWF, SAIL, SMS group, Titagarh/RKFL), zero AI-generated visuals, rough timestamp hints only (you download whole and scrub), and **no Termux line** (per brief).
+---
+
+# **Master Shot-List Table (Items 1–8: Whole Videos)**
+
+| # | Shot-List Item | Whole Video URL | Channel | Licence / Use Note | What Is In It & Rough Timestamp Hints |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| **1a** | Vande Bharat in motion, bogies & ICF shop floor | [Vande Bharat Express - India's First Semi High Speed Train](https://www.youtube.com/watch?v=0rg1SgcW0vw) | Ministry of Railways / Official Release | Govt of India Official Film (≤ 5 s excerpts w/ credit `VIDEO: INDIAN RAILWAYS`) | Vande Bharat exterior runs, station pull-ins, coach bogie/wheel passes, ICF assembly glimpses (scrub `00:10–01:40`). |
+| **1b** | ICF Chennai shop floor building coaches & bogies | [Integral Coach Factory - Indian Railways' manufacturing powerhouse](https://www.youtube.com/watch?v=wgrAiGhzJNY) | Ministry of Railways - India (`@MinistryofRailwaysIndia`) | Govt of India Official Channel (≤ 5 s excerpts w/ credit `VIDEO: MINISTRY OF RAILWAYS`) | Official ICF Chennai shop-floor tour: bogie assembly, wheelset fitting, stainless-steel shells (scrub `00:30–03:00`). |
+| **1c** | ICF Chennai bogie/coach heritage & shop floor | [ICF - Innovations Continue Forever](https://www.youtube.com/watch?v=b6T1QEdpC-c) | Ministry of Railways - India (`@MinistryofRailwaysIndia`) | Govt of India Official Channel (≤ 5 s excerpts w/ credit `VIDEO: MINISTRY OF RAILWAYS`) | Official ICF Chennai manufacturing and testing clips (scrub `00:20–02:30`). |
+| **1d** | Close-up Vande Bharat bogie & wheelset anatomy | [Vande Bharat: Bogie Overview](https://www.youtube.com/watch?v=iDB_BH-OhiM) | Trainset Engineers (Indian Railways technical walkaround) | Standard YouTube (≤ 5 s technical excerpt w/ credit) | Close-up on Vande Bharat bolsterless bogie, wheel-mounted disc brakes, axle box, primary springs (scrub `00:25–02:30`). |
+| **2a** | Rail Wheel Factory, Yelahanka (Bengaluru) — Official | [Rail Wheel Factory: An indigenous & state-of-the-art wheel manufacturing plant in Bengaluru](https://www.youtube.com/watch?v=qmeCVrhBn5M) | Ministry of Railways - India (`@MinistryofRailwaysIndia`) | Govt of India Official Channel (≤ 5 s excerpts w/ credit `VIDEO: MINISTRY OF RAILWAYS / RWF`) | Official RWF Yelahanka plant film: cast wheels, forged axles, wheelset assembly, quality checks (scrub throughout). |
+| **2b** | RWF Yelahanka — Full casting & 1,600°C melting | [Rail Wheel Factory](https://www.youtube.com/watch?v=MGt1QlBMFTI) | Indian Railways / RWF Profile | Official PSU/Railway Profile (≤ 5 s excerpts w/ credit `VIDEO: RWF BENGALURU`) | Full Yelahanka overview: scrap melting, upward-pressure casting, axle forging, wheelset pressing (scrub throughout). |
+| **2c** | RWF Yelahanka — 1,600°C furnace, ultrasonic & crews | [Inside Bengaluru's Rail Wheel Factory: The world's only integrated plant](https://www.youtube.com/watch?v=X_-cz8i2Fyo) | Press Trust of India (`PTI Videos`) | Wire Agency News (≤ 5 s excerpts w/ credit `VIDEO: PTI`) | Clean 2025 HD footage of molten scrap pouring at 1,600°C, glowing cast wheels, ultrasonic inspection, workers at consoles (scrub `00:15–02:45`). |
+| **3a** | Rail Wheel Plant, Bela (Saran, Bihar) — Casting & crews | [Indian Railways Train Wheels Manufacturing Process | Rail Wheel Plant Bela](https://www.youtube.com/watch?v=dU5CAbL5ySo) | Mr. Informative (plant walkthrough) | Standard YouTube (≤ 5 s excerpt w/ credit) | Bela Saran Bihar casting shop, molten metal pouring, finished wagon/ICF cast wheels (scrub `00:30–03:00`). |
+| **3b** | Rail Wheel Plant, Bela — Official on-camera interview | [Indian Railways: Rail Wheel Production Surges by 60% at Bela's Rail Wheel Plant](https://www.youtube.com/watch?v=hBH2aPKkfYU) | News Station (`@NewsStation`) | News Excerpt (≤ 5 s w/ credit `VIDEO: NEWS STATION`) | RWP Bela officer S. K. Singh explaining Bela's three cast-wheel types & plant output (scrub `00:20–02:30`). |
+| **4a** | Forged wheel production — SAIL Durgapur Wheel & Axle Plant | [Durgapur Steel Plant | Wheel & Axle Department Industrial Tour](https://www.youtube.com/watch?v=QtFbi9Efizs) | Ariyen Technical World (DSP industrial tour) | Standard YouTube (≤ 5 s excerpt w/ credit `VIDEO: SAIL DURGAPUR TOUR`) | Real inside-shop views of SAIL Durgapur's forged wheel & axle line (scrub `00:30–03:30`). |
+| **4b** | Forged wheel production — Billet pressed & rolled (SMS group) | [SMS group - Forging and pressing - Mood video forging plants](https://www.youtube.com/watch?v=-bf64Td_v4o) | SMS group GmbH (`@SMSgroupGmbH`) | Official Equipment OEM Channel (SMS built RINL Raebareli's forging line; ≤ 5 s w/ credit `VIDEO: SMS GROUP`) | High-production-value industrial forging press squashing glowing steel billets & ring rolling (scrub `00:15–02:30`). |
+| **4c** | Forged wheel production — Heavy forging & ring rolling | [SMS group - Forging and pressing - Ring rolling machine](https://www.youtube.com/watch?v=l6kQjQaKdIo) | SMS group GmbH (`@SMSgroupGmbH`) | Official OEM Channel (≤ 5 s w/ credit `VIDEO: SMS GROUP`) | Clean close-ups of glowing hot steel rings/blanks being forged and rolled under hydraulic pressure (scrub `00:20–02:00`). |
+| **4d** | Ramkrishna–Titagarh JV — Company leadership & plant | [Metro coaches to Vande Bharat sleepers: Titagarh's role in transforming rail manufacturing](https://www.youtube.com/watch?v=TrJsdXNitZQ) | The Hindu BusinessLine | News/Corporate Interview (≤ 5 s w/ credit `VIDEO: THE HINDU BUSINESSLINE`) | Titagarh DMD Prithish Chowdhary at Uttarpara plant discussing the Gummidipoondi 2.28-lakh forged-wheel JV (chapter `05:22–06:47`). |
+| **5** | Minister's Gummidipoondi visit (26 Nov 2026 & Jan 2025 site visits) | [Rail Minister Ashwini Vaishnaw Visits Ramakrishna Titagarh Rail Wheels Factory Site in Chennai](https://www.youtube.com/watch?v=ONIGzwDhzn0) & [Rail Minister Launches Domestic Forged Wheel Factory in Chennai](https://www.youtube.com/watch?v=ICcR3sK2vrc) | News Station / Official Press Pool | Official / Press Excerpt (≤ 5 s w/ credit) | **Important honest note:** No standalone official YouTube upload of the **26 Nov 2026** Gummidipoondi walk-through was indexed on YouTube as of 05 Dec 2026 (only Swarajya/print coverage); the Jan 2025 site-visit videos above show Ashwini Vaishnaw on-site at Gummidipoondi explaining cast vs. forged wheels (`00:20–01:30`). Label the year accurately (`2025`) if using those clips, and check `@AshwiniVaishnaw` / `@MinistryofRailwaysIndia` X/YouTube directly for the 26 Nov 2026 clip before cut lock. |
+| **6a** | Sudhanshu Mani on camera (Oct 2026 — crispest recent interview) | [The Story Behind Vande Bharat | Sudhanshu Mani Exclusive Interview](https://www.youtube.com/watch?v=sozE2B1rQ_U) | Ek Mulakat (ITM University Gwalior) | Standard YouTube (≤ 5 s w/ credit `VIDEO: EK MULAKAT`) | Clean studio camera of Sudhanshu Mani discussing Train 18 / Vande Bharat engineering (scrub `01:00–08:00`). |
+| **6b** | Sudhanshu Mani on camera (Aug 2024 — rail podcast) | [In Conversation with the creator of Vande Bharat Express - Sudhanshu Mani](https://www.youtube.com/watch?v=H_zQuYKMdzU) | Lets Talk Trains | Standard YouTube (≤ 5 s w/ credit `VIDEO: LETS TALK TRAINS`) | Direct interview with Sudhanshu Mani on ICF Chennai and Train 18 hurdles (scrub `00:30–05:00`). |
+| **6c** | Sudhanshu Mani on camera (Jun 2023 — TBCY) | [Sudhanshu Mani | Fmr General Manager, ICF Chennai](https://www.youtube.com/watch?v=7IhKZExVW4M) | The Brand Called You (`TBCY`) | Standard YouTube (≤ 5 s w/ credit `VIDEO: TBCY`) | Crisp headshot interview covering his RWF Yelahanka CME + ICF GM journey (`00:37–04:00`, `10:15–12:00`). |
+| **7** | Loco pilot in cab at night & train passing at night | [Loco Pilot Night Duty Job Vlog in Indian Railways](https://www.youtube.com/watch?v=8QvKcNAqZyQ) & [Locopilot Job Night Duty in Locomotive](https://www.youtube.com/watch?v=RZ3HzhfpfA0) | Railway wala Chinku / The Train Chalak | Standard YouTube (≤ 5 s muted B-roll w/ credit; also check `@MinistryofRailwaysIndia` Vande Bharat night runs) | Real Indian electric locomotive cab interior at night, headlight beam on steel tracks ahead, pilot at throttle (scrub `01:00–04:00`). *(Note: no standalone clean Ministry of Railways night-cab video was indexed; scrub for clean 5 s frames with zero text overlays.)* |
+| **8a** | Wheel inspection — Automated Ultrasonic & Magnetic Particle Testing | [Magnetic Particle and Ultrasonic Inspection System for testing of railway wheel rim, hub, web](https://www.youtube.com/watch?v=eGdCYWV2uOg) | OKOndt Group (Official NDT OEM) | Official OEM Demo (≤ 5 s w/ credit `VIDEO: OKONDT`) | Crystal-clear industrial close-up of automated ultrasonic probes scanning railway wheel rim, hub, and web for internal cracks (scrub `00:20–02:00`). |
+| **8b** | Indian Railways ultrasonic wheel-disc testing | [Indian Railways UST Testing of Wheel Disc Practical Ultrasonic Testing](https://m.youtube.com/shorts/9FDS5s63DGw) | Er. Babar Shaikh (Indian NDT training) | Standard YouTube (vertical — use only as reference or crop/frame inside technical card if needed) | Real Indian technician running a handheld ultrasonic probe across an Indian Railways wheel disc. *(Prefer `X_-cz8i2Fyo` RWF Yelahanka ultrasonic station or `eGdCYWV2uOg` for widescreen 16:9.)* |
+
+---
+
+# **Item 9: Verified Freesound SFX Links (CC0 — Public Domain Only)**
+
+| Sound Need | Freesound URL | Creator | Licence | Notes |
+| :---- | :---- | :---- | :---- | :---- |
+| **Train wheels over rail joints ("dhak-dhak" / passing rail)** | [Freight Train Passing (849911)](https://freesound.org/s/849911/) | RdmnPrd | **CC0 (Creative Commons 0)** | 8:00 stereo 48 kHz WAV recorded right at the tracks — clean wheel-on-rail rhythm. |
+| **Backup train/loco rail pass** | [Bigboy 4014 Excursion Train (746322)](https://freesound.org/people/Ratspeed/sounds/746322/) | Ratspeed | **CC0 (Creative Commons 0)** | 2:18 stereo 48 kHz 24-bit WAV raw field recording. |
+| **Furnace roar (molten steel / forge)** | [Sound of Work - Blacksmith ed1. - Forge (Pack 21684)](https://freesound.org/people/ldezem/packs/21684/) | ldezem | **CC0 (Creative Commons 0)** | Includes *"Forge - Coal burning with fan on close"* (authentic continuous furnace roar). |
+| **Backup furnace flame + forging press/hammer thuds** | [Blacksmithing (Pack 22266)](https://freesound.org/people/jokallset/packs/22266/) | jokallset | **CC0 (Creative Commons 0)** | Includes *"flame in furnace.wav"* and heavy metal-forging impacts (low-pass to `0.5–1.6 kHz` for deep hydraulic press thud). |
+| **Coin dropped on steel/metal** | [Coin Sounds (Pack 27440)](https://freesound.org/people/SpaceJoe/packs/27440/) | SpaceJoe | **CC0 (Creative Commons 0)** | 61 CC0 WAV coin drops, clinks, and metallic slides. |
+
+---
+
+# **Gaps Flagged Honestly**
+
+1. **26 Nov 2026 Gummidipoondi visit official video:** Not yet indexed on YouTube as of 05 Dec 2026 — check `@AshwiniVaishnaw` / `@MinistryofRailwaysIndia` X handles directly if you want a 26 Nov clip; otherwise use the verified Jan 2025 Gummidipoondi site footage (`ONIGzwDhzn0` / `ICcR3sK2vrc`) clearly dated `2025` + SMS group's real forging press (`-bf64Td_v4o`) for H2.
+2. **Official Indian Railways night-cab footage:** No standalone `@MinistryofRailwaysIndia` night-cab video surfaced in search; the two real Indian loco-pilot cab videos above (`8QvKcNAqZyQ`, `RZ3HzhfpfA0`) provide authentic night track/cab shots if scrubbed for clean 5 s windows without vlog overlays.
