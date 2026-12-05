@@ -34,6 +34,8 @@ can't do.
 - Alt 2 (35, name + number): `India's ₹62,700 Cr Answer to Kargil` (P11; the news line: safe, less curious)
 - Rejected: "Why Apache Fails at 16,400 ft" (no source; knocks a partner). "World's only..." (HAL's claim, not ours).
 
+**Owner, 5 DEC ~10:45 PM IST:** "BORN AT KARGIL" is liked; "THIS HIGH?" stays main (the title already says Kargil); all three go in Test & Compare from day one.
+
 **Thumbnails (Gemini `thumbnail`, made before the owner sees this plan; a real machine type drawn, no real person or
 event drawn as if photographed, §15.2):**
 - **Main, "THIS HIGH?":** a slim olive-green tandem-cockpit attack helicopter (the LCH's narrow shape) hovering just
