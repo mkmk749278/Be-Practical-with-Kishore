@@ -22,7 +22,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
   (1.5K impressions, 2.0% CTR), so the thumbnail swaps to "SAME POWER?" at 10:30 AM IST 5 DEC (owner).
-- **Next film (owner, 5 DEC): the forged railway wheel** (`projects/railway-wheel/`), the first in the trial shape; Step 1.
+- **Next film: railway-wheel** (`projects/railway-wheel/handoff.md`): plan v2 APPROVED by the owner 5 DEC (title "India
+  Makes 2 Lakh Train Wheels. Not These.", thumbnails "MADE WHERE?" + 2); the trial-shape test film; next: facts, then the opening.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
   viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);
   judged after one film: **railway-wheel is that test film** (owner, 4 DEC: "test once first"; judged by subscribers per

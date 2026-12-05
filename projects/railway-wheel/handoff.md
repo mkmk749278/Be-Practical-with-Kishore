@@ -1,6 +1,6 @@
 # Handoff · railway-wheel (started 5 DEC 2026)
 
-**Where it stands (5 DEC, ~8:45 AM IST): Step 3 done, plan v2 APPROVED by the owner (title, three thumbnails, story).** Picked by the owner from the 5 DEC shortlist
+**Where it stands (5 DEC, ~7:30 AM IST, session closed): Step 3 done, plan v2 APPROVED by the owner (title, three thumbnails, story). Next: step 4 facts, then the opening first.** Picked by the owner from the 5 DEC shortlist
 (`projects/channel-research/2026-12-05/report.md`). `brief.md` written. Gemini `research` request (with the 5-point
 topic filter) pushed.
 
@@ -31,3 +31,20 @@ topic filter) pushed.
 - Gemini media-scout sent the same day (whole official videos; we queue `fetch_media` ourselves).
 - **Next:** step 4 facts (W15, W22, W28–W30, the 1984 "other room"), then the opening first through the promise check,
   then narration v1 → Gemini narration-review + fact-check → the owner approves the narration.
+
+## Session close (5 DEC ~7:30 AM IST): start here next time
+1. `scripts/bridge_inbox.sh`; read the grid-7pm 24 h Studio numbers (thumbnail swapped to "SAME POWER?" at 10:30 AM IST
+   by a scheduled check-in, if it fired: confirm on `ch2i35mlOtE`; if not, swap it, owner approved).
+2. **Media scout:** `review/gemini_media-scout.md` (18 whole videos, 5 CC0 sounds) is saved but **not checked or
+   queued**: check licences, then `scripts/studio_job.sh fetch_media railway-wheel URL ...` (owner's phone), then
+   scrub the videos ourselves for every beat.
+3. **Step 4 facts still open:** W29 axle load (the ICF/IRIMEE driver's manual is downloaded fine with curl:
+   `grep "Maximum permissible axle load"`, line ~372), W30 contact patch ≈ 1 cm² (the Sheffield thesis failed from the
+   cloud: try the KTH thesis link in `review/gemini_thumbnail.md`), W15 RWF 1984 (PAC 1988 report, eparlib blocked:
+   ask the owner or Termux), W22 Titagarh BSE filing, W28 Mani's RINL ₹2,500 Cr figure, the 1984 "other room"
+   (Shinkansen since 1964, TGV Paris–Lyon 1981–83, forged wheels: primary sources).
+4. **Narration, the opening first** (plan §3): the viewer's own assumption (owner, 5 DEC; PLAYBOOK §6.1 #16):
+   "Vande Bharat… built in Bharat, all of it, right? If you thought that, so did I." → axle forged in Bengaluru (W19),
+   wheel from Ukraine (W13, W25) → the Chennai team built the train (W24) → "India makes two lakh wheels a year. Not
+   this one." Promise check, then the rest (trial shape §5.1a; Mani's words as quotes, never his voice).
+5. Then Gemini `narration-review` + `fact-check` in one request → the owner approves the narration → recording blocks.
