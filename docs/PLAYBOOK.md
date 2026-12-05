@@ -365,6 +365,11 @@ don't name it. 11. Plant and pay off. 12. Leave room for the picture: never desc
 carry 2–6 s at big moments. 13. Anchor dates in lived memory ("three weeks before the lockdown"), sourced, never a
 tragedy for colour. 14. One layer deeper than common knowledge, carried by one everyday analogy that stays true to the
 mechanism. 15. Kishore beside the viewer, their own life, the honour defended with facts, a saying (§1.3).
+16. **Catch the viewer's own assumption (owner, 5 DEC 2026):** name what nearly everyone believes when they hear the
+famous name ("Vande Bharat: built in Bharat, all of it, right?"), let it stand a beat, then turn it with one sourced fact
+("If you thought that, so did I. Not quite."). Kishore is caught too, so it never sneers; the turn is "almost right",
+never "you're stupid", and the rest of the belief is honoured with proof. *Why:* the owner's ear: a belief the viewer
+holds is a stronger open loop than a fact they don't know yet.
 
 ### 6.2 Words and rhythm
 - **Simple, warm Indian English, English only** (owner, 2026-11-09): pay, money, heat, steel, crack; "about", "but",

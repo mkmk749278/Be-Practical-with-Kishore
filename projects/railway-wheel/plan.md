@@ -51,7 +51,11 @@ for the railways' verdict this month.
 3. **The failure, one person:** 5 MAR 2026, 2:30 AM, Jammikunta, Telangana: a loco pilot feels the engine wrong and
    stops; a wheel had broken; no one hurt (W17). Kept as chapter 2's set piece, not the open: the wheel's origin is
    unknown and the open must confirm the thumbnail's Vande Bharat.
-Paradox by 0:25: "India makes two lakh train wheels a year. Not this one." Loop by 0:45: "By the end you'll know why a
+**The viewer's own assumption (owner, 5 DEC; PLAYBOOK §6.1 #16), by 0:25:** "Vande Bharat. The name says it: built in
+Bharat. All of it, right? If you thought that, so did I." The turn, sourced: the axle under it is forged in Bengaluru
+(W19: RWF made 4,037 Vande Bharat axles); the wheel on that axle came from Ukraine (W13, W25). Honour kept: an Indian
+team built the train in Chennai (W24). Never "you're wrong" alone: Kishore is caught too.
+Paradox by 0:25: "India makes two lakh train wheels a year. Not this one."  Loop by 0:45: "By the end you'll know why a
 wheel can't simply be poured, what India chose in 1984, and where the first Indian ones are this week."
 
 ## 4. Endings (differ in kind)
