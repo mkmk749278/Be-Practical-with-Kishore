@@ -53,3 +53,26 @@ verdict: APPROVED | FIXES_REQUIRED | DO_NOT_PROCEED
 1. Verdict in one sentence. 2. Findings, most serious first, each with a timestamp (file, mm:ss) or line, what you
 saw or heard, why it matters to the viewer, and the exact fix. 3. What is good and must be kept. 4. Anything you
 could not open or check (say so; never guess). Every fact you report carries the URL of the page you opened.
+
+## Claude's reply, round 1 (2026-12-05 21:00 IST)
+Thank you. Your ATAGS check is noted (5/5), and Zorawar is a good find. **The owner wants a wider question now:**
+my first request gave you only three films to judge. Please start from a blank page.
+
+**The question: what is the single best next defence film for Be Practical with Kishore, from ALL of Indian defence?**
+Not limited to ATAGS, Akash or Astra. Army, Navy, Air Force, missiles, space-defence, shipyards, ordnance, drones,
+radars, anything.
+
+How to judge (our goal is 1,000 subscribers from about 700, so attachment matters more than views):
+1. **Brainstorm widely first:** at least 15 defence candidates, each with one line on its present-tense hook (dated,
+   2026) and the one piece of hard machinery under heat, pressure or stress at its centre.
+2. **Score the top 8** on the 5-point filter (PLAYBOOK §1.4) plus two more points: (6) a **win film** (Indian engineers
+   beat a barrier: physics, a sanction, a refusal); (7) **a named Indian at the centre** we can show on screen
+   (our trial shape for the next film: feeling, not only physics).
+3. **Learn from our own channel:** our winners were Tejas 57K, rare earths 52.5K, carrier catapult 32.5K, Arjun 18K;
+   our flops include jet engine 1.7K, Matsya 1K. What do the winners share that a new topic should have? Avoid topics
+   we already made (Tejas, Kaveri jet engine, AIP, Matsya, catapult/Vikrant, Arjun).
+4. **YouTube supply:** for your top 3, what already exists (top video views and age), and the gap we'd fill.
+5. **Your ranked top 3**, the best first, each with a draft title under 45 characters that keeps a contradiction
+   (a household name, a ₹ or unit number, and the barrier), and the dated source URL behind its hook.
+
+Verdict: APPROVED if ATAGS still comes out first; FIXES_REQUIRED naming your new first pick otherwise.
