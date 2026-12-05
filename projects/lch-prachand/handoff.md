@@ -83,3 +83,6 @@ PR #66).**
 - **720p r03** dispatched ~2:20 AM IST (run 47567649056) → Drive `renders/lch_r03_720p.mp4`. Next: check the fixes
   in motion, then the 4K master (owner's overnight mandate: allowed if Claude and Gemini agree; Gemini agreed
   conditional on these four fixes).
+- **r03 checked (~2:55 AM IST):** every fix in, mix unchanged. **4K master dispatched ~3:00 AM IST** (run
+  47571673580, 18 runners) → Drive `renders/lch_master_4k.mp4`. Then: check the 4K (length, loudness, seams), and
+  the owner approves the 4K and the upload slot. Proposed slot: 9 DEC, 11:00 AM IST.
