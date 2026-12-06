@@ -6,8 +6,8 @@
 ---
 
 ## 1. Locked Creative & Technical Standard
-- **Working Title:** `How BrahMos Flips Mid-Air & Hits Mach 3` (39 chars)
-- **Thumbnails First (before full render):** Render 3 hero 3/4 Blender Cycles stills (Main: `90° FLIP` mid-air vertical-to-horizontal snap with glowing nose thrusters over dark ocean; Challenger A: `INSIDE MACH 3` glowing cutaway; Challenger B: `2 ENGINES` booster-to-ramjet split). Bottom-right empty for duration badge.
+- **Working Title:** `How BrahMos Flips Mid-Air at Nearly Mach 3` (42 chars; owner, 6 DEC: "Nearly Mach 3", because BrahMos Aerospace says closer to Mach 2.8)
+- **Thumbnails First (before full render):** Render 3 hero 3/4 Blender Cycles stills (Main: `90° FLIP` mid-air vertical-to-horizontal snap with glowing nose thrusters over dark ocean; Challenger A: `NEARLY MACH 3` glowing cutaway; Challenger B: `2 ENGINES` booster-to-ramjet split). Bottom-right empty for duration badge.
 - **Visual Baseline (carry forward from `xray_modal.mp4` v2):**
   - Keep the front-facing quadrant cutaway (dorsal fin 100% intact), brushed-steel internal pipes/flanges, circular bulkhead ribs, metallic cutaway rim, yellow hazard band, longitudinal panel seams, and cool-rim / warm-interior 3-point lighting.
   - **2 mandatory upgrades from v2 audit:** (a) ease top key light ~20% so the white upper hull spine never clips pure white; (b) frame `H2` in a **3/4 hero perspective** showing the nose shock cone and tail nozzle alongside the cutaway.

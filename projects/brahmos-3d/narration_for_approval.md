@@ -1,6 +1,6 @@
-# BrahMos 3D · Narration v1 for your approval (6 DEC 2026)
+# BrahMos 3D · Narration v1, APPROVED by the owner (6 DEC 2026)
 
-**Title:** How BrahMos Flips Mid-Air & Hits Mach 3
+**Title:** How BrahMos Flips Mid-Air at Nearly Mach 3 (owner: "Nearly Mach 3")
 **Length:** 751 words, about 4:40–4:50 at Akash's pace. If it runs long, the radar paragraph or the scooter lines can be trimmed.
 **Every fact is sourced** in `claims.csv`. Labels on screen: every cutaway says **3D ILLUSTRATION**; the radar and speed sums say **OUR CALCULATION**.
 

@@ -1,6 +1,12 @@
 # Handoff · brahmos-3d (started 6 DEC 2026)
 
-**Where it stands (6 DEC, ~6:15 PM IST):** all eight shots and three thumbnail bases are built in code and
+**Where it stands (6 DEC, ~5:15 PM IST):** **narration v1 APPROVED by the owner**; title "How BrahMos Flips Mid-Air at
+Nearly Mach 3" (owner chose "Nearly Mach 3"; BrahMos Aerospace says closer to Mach 2.8); thumbnail 2 reads "NEARLY MACH 3".
+One-take recording block in `vo_blocks.md` sent to the owner; waiting for the take `bm_b01.mp3` (ElevenLabs app) in
+Drive `brahmos-3d/vo/raw/`, then `vo_take_check.py` and the enhance on Modal. No named Indian on screen (owner approved
+the narration without one). Second preview batch on the runners.
+
+**Earlier (6 DEC, ~6:15 PM IST draft note):** all eight shots and three thumbnail bases are built in code and
 checked in CPU previews; a preview run is on the runners. Earlier (~2:30 PM IST): the owner's production spec is the plan (`plan.md`, given 6 DEC: "treat
 this as the fully polished version"; "polish everything in code first, then only render"). Facts gathered
 (`claims.csv`, gate passes), narration v1 written (`vo.txt`, `narration.md`), awaiting the owner's approval. The 3D

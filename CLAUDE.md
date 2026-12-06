@@ -31,7 +31,7 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Second track (owner, 6 DEC: "continue the BrahMos 3D track"):** a reusable 3D cutaway pipeline (Sketchfab
   CC0/CC-BY models, Poly Haven, Modal Blender Cycles) piloted on BrahMos. `scripts/fetch_3d_assets.py` and the drawn
   missile with the H2 cutaway (`scripts/blender/brahmos_hero.py`) are built; the Sketchfab BrahMos was rejected (looks
-  generated); then the owner's spec made it a 4–5 min film, `brahmos-3d` (6 DEC): claims and narration v1 done (awaiting approval); all shots (H1a–H5c) and three thumbnail bases built in `scripts/blender/brahmos_film.py`; previews on the GitHub runners (`projects/brahmos-3d/handoff.md`).
+  generated); then the owner's spec made it a 4–5 min film, `brahmos-3d` (6 DEC): claims done, narration v1 APPROVED 6 DEC (title "...at Nearly Mach 3"), one-take block sent, awaiting the owner's take; all shots (H1a–H5c) and three thumbnail bases built in `scripts/blender/brahmos_film.py`; previews on the GitHub runners (`projects/brahmos-3d/handoff.md`).
   `SKETCHFAB_API_TOKEN` is in the Full cloud environment and the repo secrets.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
   viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);

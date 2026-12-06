@@ -2,7 +2,7 @@
 
 `vo.txt`: about 750 words, about 4:50 at 150 words a minute (the take sets the real length; the spec wants 4:15–4:45,
 so expect the owner's take near 4:40 at Akash's pace, or trim the radar or scooter paragraph). Spoken-English,
-sameness and fact gates pass. **Awaiting the owner's approval; no audio before it.**
+sameness and fact gates pass. **APPROVED by the owner 6 DEC 2026** (with the title and thumbnail changed to "Nearly Mach 3"). One take, `vo_blocks.md`.
 
 ## Shape (fresh against the last films)
 - Opens on pure motion, no date or place ("Straight up. Then sideways."): every earlier film opened on a date, a
