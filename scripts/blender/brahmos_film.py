@@ -217,6 +217,58 @@ def sea(near=True, colour=(0.008, 0.030, 0.042), size=200.0, rough=0.04):
     return out
 
 
+def aerial_sea(s, haze=(0.70, 0.77, 0.85), radius=200000.0):
+    """the far sea seen from kilometres up (h4): swells and wind streaks big enough to read from height, and a haze
+    that thickens with distance into the sky's colour, so the sea meets the sky at a soft horizon, not a flat edge"""
+    far = s["far"]
+    far.scale = (radius / 30000.0, radius / 30000.0, 1.0)
+    nt = far.data.materials[0].node_tree
+    p = nt.nodes["Principled BSDF"]
+    out = nt.nodes["Material Output"]
+    small = p.inputs["Normal"].links[0].from_node            # the near ripple bump
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (1.0, 3.5, 1.0)       # swells stretched across the wind
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    big = nt.nodes.new("ShaderNodeTexNoise")
+    big.noise_dimensions = "4D"
+    big.inputs["Scale"].default_value = 0.012 * (30000.0 / radius) * 6.6
+    big.inputs["Detail"].default_value = 10
+    big.inputs["Roughness"].default_value = 0.62
+    nt.links.new(mp.outputs["Vector"], big.inputs["Vector"])
+    b2 = nt.nodes.new("ShaderNodeBump")
+    b2.inputs["Strength"].default_value = 1.0
+    nt.links.new(big.outputs["Fac"], b2.inputs["Height"])
+    nt.links.new(small.outputs["Normal"], b2.inputs["Normal"])
+    nt.links.new(b2.outputs["Normal"], p.inputs["Normal"])
+    p.inputs["Roughness"].default_value = 0.12               # a broad sun glitter from height
+    p.inputs["Specular IOR Level"].default_value = 0.35      # the bright sky's sheen washed the swells out
+    tint = nt.nodes.new("ShaderNodeMapRange")                # wind patches: darker and lighter water
+    nt.links.new(big.outputs["Fac"], tint.inputs["Value"])
+    tint.inputs["From Min"].default_value, tint.inputs["From Max"].default_value = 0.35, 0.65
+    ramp = nt.nodes.new("ShaderNodeMix")
+    ramp.data_type = "RGBA"
+    ramp.inputs["A"].default_value = (0.004, 0.018, 0.030, 1)
+    ramp.inputs["B"].default_value = (0.014, 0.046, 0.066, 1)
+    nt.links.new(tint.outputs["Result"], ramp.inputs["Factor"])
+    nt.links.new(ramp.outputs["Result"], p.inputs["Base Color"])
+    cd = nt.nodes.new("ShaderNodeCameraData")
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value, mr.inputs["From Max"].default_value = 3500.0, 140000.0
+    mr.inputs["To Min"].default_value, mr.inputs["To Max"].default_value = 0.0, 1.0
+    mr.interpolation_type = "SMOOTHSTEP"
+    nt.links.new(cd.outputs["View Distance"], mr.inputs["Value"])
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (*haze, 1)
+    em.inputs["Strength"].default_value = 1.0
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(mr.outputs["Result"], mx.inputs["Fac"])
+    nt.links.new(p.outputs["BSDF"], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    s["w_big"] = big.inputs["W"]
+
+
 def sea_frame(s, f):
     s["w"].default_value = f / 60 * 0.15
     if s["ocean"] is not None:
@@ -934,6 +986,7 @@ def build_h4(a):
     noon(sc)
     s = sea(near=False)
     s["far"].location.z = -4000.0
+    aerial_sea(s)
     cut = bh.make_cutter(skin, sp, trims, inner)
     cut.location = (-0.05, 0, 0)
     by = {o.name: o for o in inner}
@@ -1036,6 +1089,7 @@ def build_h4(a):
         for o in diamonds:
             o.scale = (2.4 * max(boost, 1e-4), max(boost, 1e-4), max(boost, 1e-4))
         sea_frame(s, f)
+        s["far"].location.x = -600.0 * f / 60   # the sea slides past: the missile flies along +x (about Mach 2)
         cam_keys = [(0, ((2.6, 3.0, 0.85), (1.5, 0, 0), 35)),
                     (h["burnout"] - 20, ((1.6, 3.2, 0.95), (0.6, 0, 0), 35)),
                     (h["eject"] + 60, ((0.4, 4.2, 1.2), (-0.7, 0, -0.1), 35)),
@@ -1053,6 +1107,7 @@ def build_h4(a):
                 (smoke_w, "default_value"), (nodes["T"].outputs[0], "default_value"),
                 (nodes["burn"].outputs[0], "default_value")] + [(k, "default_value") for k in diamond_k]
     tracked += [(sk, "default_value") for _, sk in sprays] + [(j, "scale") for j, _ in sprays] + sea_tracked(s)
+    tracked += track_obj(s["far"], props=("location",))
     render(sc, a, frame, tracked)
 
 
