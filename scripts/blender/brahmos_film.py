@@ -584,7 +584,434 @@ def build_h2(a):
     bh.build_xray(a, cam_fn=hero_cam, key_scale=0.8, hdri=0.04)
 
 
-SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2,
+# ---------------------------------------------------------------- H3: the ramjet, air as the compressor
+H3 = {"len": 900, "ignite": 570}
+TAN_SHOCK = 0.30 / (L - bh.X_LIP + 0.02)          # the drawn shock cone: from the spike tip to just outside the lip
+
+
+def ghost(o, name="ghost"):
+    """an x-ray ghost of a part the air path runs past: mostly transparent, a faint cool edge"""
+    m = bpy.data.materials.get(name)
+    if m is None:
+        m = bpy.data.materials.new(name)
+        m.use_nodes = True
+        nt = m.node_tree
+        nt.nodes.clear()
+        out = nt.nodes.new("ShaderNodeOutputMaterial")
+        em = nt.nodes.new("ShaderNodeEmission")
+        em.inputs["Color"].default_value = (0.35, 0.55, 0.85, 1)
+        em.inputs["Strength"].default_value = 0.35
+        tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+        lw = nt.nodes.new("ShaderNodeLayerWeight")
+        lw.inputs["Blend"].default_value = 0.25
+        mx = nt.nodes.new("ShaderNodeMixShader")
+        nt.links.new(bh._math(nt, "SUBTRACT", 1.0, lw.outputs["Facing"]), mx.inputs["Fac"])
+        nt.links.new(em.outputs[0], mx.inputs[1])
+        nt.links.new(tr.outputs[0], mx.inputs[2])
+        nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    o.data.materials.clear()
+    o.data.materials.append(m)
+    o.visible_shadow = False
+
+
+def stream_path(q, ang, x_end=-1.6):
+    """one streamline of the drawn air path, as (x, r) samples: from ahead of the nose, through the shock cone, into
+    the annular intake, down the central duct, into the chamber and out of the nozzle. q in 0..1 picks the line's
+    place across the stream tube; the speeds are relative (1 = flight speed), for the dash motion only."""
+    r_far = 0.05 + q * 0.24
+    x_s = L - r_far / TAN_SHOCK
+    r_ann = 0.185 + q * 0.08
+    r_duct = 0.025 + q * 0.085
+    r_ch = 0.04 + q * 0.17
+    r_noz = 0.03 + q * 0.11
+    pts = []
+
+    def ease(a, b, u):
+        return a + (b - a) * smooth(u)
+    xs = [L + 3.2 - i * 0.02 for i in range(int((L + 3.2 - x_end) / 0.02) + 1)]
+    for x in xs:
+        if x >= x_s:
+            r, v = r_far, 1.0
+        elif x >= bh.X_LIP - 0.05:
+            u = (x_s - x) / max(x_s - (bh.X_LIP - 0.05), 1e-3)
+            r, v = ease(r_far, r_ann, u), ease(0.62, 0.5, u)
+        elif x >= bh.X_LIP - 0.5:
+            r, v = r_ann, 0.5
+        elif x >= bh.Z_FUEL[1] + 0.1:
+            u = (bh.X_LIP - 0.5 - x) / (bh.X_LIP - 0.5 - bh.Z_FUEL[1] - 0.1)
+            r, v = ease(r_ann, r_duct, u), ease(0.5, 0.36, u)
+        elif x >= bh.Z_CHAM[1] + 0.05:
+            r, v = r_duct, 0.34
+        elif x >= 1.9:
+            u = (bh.Z_CHAM[1] + 0.05 - x) / (bh.Z_CHAM[1] + 0.05 - 1.9)
+            r, v = ease(r_duct, r_ch, u), ease(0.34, 0.3, u)
+        elif x >= 0.5:
+            r, v = r_ch, 0.3
+        elif x >= 0.06:
+            u = (0.5 - x) / 0.44
+            r, v = ease(r_ch, r_noz, u), ease(0.3, 0.9, u)
+        else:
+            u = min(1.0, -x / 1.0)
+            r, v = r_noz * (1 + 0.5 * u), ease(0.9, 1.4, u)
+        pts.append((x, r, v))
+    return pts
+
+
+def stream_tube(name, q, ang, mat_, radius=0.0045, travel=8.4):
+    """a thin tube along stream_path with two UV maps: flow = (tau, temperature), zone = (behind the injectors, q);
+    tau is the time of flight in seconds of screen time, scaled so the front reaches the nozzle in `travel` s"""
+    import bmesh
+    pts = stream_path(q, ang)
+    # time of flight: sum of ds / v, normalised
+    tau = [0.0]
+    for (x0, r0, v0), (x1, r1, v1) in zip(pts, pts[1:]):
+        ds = math.hypot(x1 - x0, r1 - r0)
+        tau.append(tau[-1] + ds / (0.5 * (v0 + v1)))
+    i_noz = next(i for i, (x, _, _) in enumerate(pts) if x < 0.06)
+    k = travel / tau[i_noz]
+    tau = [t * k for t in tau]
+    temp = []
+    for x, r, v in pts:
+        temp.append(min(1.0, max(0.0, (1.0 - v) / 0.7)))      # slower = more squeezed = warmer, in this drawing
+    bm = bmesh.new()
+    uv_f = bm.loops.layers.uv.new("flow")
+    uv_z = bm.loops.layers.uv.new("zone")
+    ca, sa = math.cos(ang), math.sin(ang)
+    n = 6
+    rings = []
+    for i, (x, r, v) in enumerate(pts):
+        c = Vector((x, r * ca, r * sa))
+        if i + 1 < len(pts):
+            x2, r2, _ = pts[i + 1]
+            t = (Vector((x2, r2 * ca, r2 * sa)) - c).normalized()
+        a_ = t.orthogonal().normalized()
+        b_ = t.cross(a_)
+        rings.append([bm.verts.new(c + radius * (math.cos(j / n * math.tau) * a_ + math.sin(j / n * math.tau) * b_))
+                      for j in range(n)])
+    for i in range(len(rings) - 1):
+        for j in range(n):
+            f = bm.faces.new((rings[i][j], rings[i][(j + 1) % n], rings[i + 1][(j + 1) % n], rings[i + 1][j]))
+            f.smooth = True
+            for lp in f.loops:
+                ii = i if lp.vert in rings[i] else i + 1
+                lp[uv_f].uv = (tau[ii], temp[ii])
+                lp[uv_z].uv = (1.0 if pts[ii][0] < bh.Z_CHAM[1] - 0.12 else 0.0, q)
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    o = bpy.data.objects.new(name, me)
+    bpy.context.collection.objects.link(o)
+    o.data.materials.append(mat_)
+    o.visible_shadow = False
+    return o
+
+
+def stream_mat():
+    """the streamlines' light: dashes that move at the local air speed (they bunch up where the air is squeezed),
+    revealed from the front as the air arrives; cool blue ahead, warm when squeezed, flame-hot behind the injectors
+    once lit. Two driven values: T (screen seconds) and burn (0..1)."""
+    m = bpy.data.materials.new("streams")
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    uvf, uvz = nt.nodes.new("ShaderNodeUVMap"), nt.nodes.new("ShaderNodeUVMap")
+    uvf.uv_map, uvz.uv_map = "flow", "zone"
+    sf, sz = nt.nodes.new("ShaderNodeSeparateXYZ"), nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(uvf.outputs[0], sf.inputs[0])
+    nt.links.new(uvz.outputs[0], sz.inputs[0])
+    T = nt.nodes.new("ShaderNodeValue")
+    T.name = "T"
+    burn = nt.nodes.new("ShaderNodeValue")
+    burn.name = "burn"
+    tau, temp, behind = sf.outputs[0], sf.outputs[1], sz.outputs[0]
+    # dashes: 4 a second of flight, 40% lit, soft ends
+    ph = bh._math(nt, "FRACT", bh._math(nt, "MULTIPLY", bh._math(nt, "SUBTRACT", tau, T.outputs[0]), 4.0))
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.interpolation_type = "SMOOTHSTEP"
+    mr.inputs["From Min"].default_value, mr.inputs["From Max"].default_value = 0.55, 0.75
+    mr.inputs["To Min"].default_value, mr.inputs["To Max"].default_value = 0.0, 1.0
+    nt.links.new(ph, mr.inputs["Value"])
+    dash = bh._math(nt, "ADD", 0.18, bh._math(nt, "MULTIPLY", mr.outputs[0], 0.82))
+    # reveal: the line exists where the air has already reached
+    rv = nt.nodes.new("ShaderNodeMapRange")
+    rv.inputs["From Min"].default_value, rv.inputs["From Max"].default_value = 0.0, 0.25
+    nt.links.new(bh._math(nt, "SUBTRACT", T.outputs[0], tau), rv.inputs["Value"])
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    cr = ramp.color_ramp
+    cr.elements[0].color = (0.25, 0.62, 1.0, 1)
+    cr.elements[1].color = (1.0, 0.70, 0.30, 1)
+    e = cr.elements.new(0.45)
+    e.color = (0.75, 0.92, 1.0, 1)
+    nt.links.new(temp, ramp.inputs[0])
+    hot = bh._math(nt, "MULTIPLY", behind, burn.outputs[0])
+    mx = nt.nodes.new("ShaderNodeMix")
+    mx.data_type = "RGBA"
+    nt.links.new(hot, mx.inputs["Factor"])
+    nt.links.new(ramp.outputs[0], mx.inputs[6])
+    mx.inputs[7].default_value = (1.0, 0.42, 0.10, 1)
+    em = nt.nodes.new("ShaderNodeEmission")
+    nt.links.new(mx.outputs[2], em.inputs["Color"])
+    k = bh._math(nt, "MULTIPLY", dash, bh._math(nt, "ADD", 2.2, bh._math(nt, "MULTIPLY", hot, 3.0)))
+    nt.links.new(k, em.inputs["Strength"])
+    # where the air hasn't arrived the line is not there at all (transparent, not a dark tube)
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    ms = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(rv.outputs[0], ms.inputs["Fac"])
+    nt.links.new(tr.outputs[0], ms.inputs[1])
+    nt.links.new(em.outputs[0], ms.inputs[2])
+    nt.links.new(ms.outputs[0], out.inputs["Surface"])
+    return m, T.outputs[0], burn.outputs[0]
+
+
+def shock_cone():
+    """the drawn oblique shock: a faint glowing cone from the spike tip to just outside the lip, its edge brightest"""
+    m = bpy.data.materials.new("shock")
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (0.55, 0.85, 1.0, 1)
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.4
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    k = nt.nodes.new("ShaderNodeValue")
+    k.name = "k"
+    nt.links.new(bh._math(nt, "SUBTRACT", 1.0, bh._math(nt, "MULTIPLY", lw.outputs["Facing"], k.outputs[0]),
+                          clamp=True), mx.inputs["Fac"])
+    em.inputs["Strength"].default_value = 1.6
+    nt.links.new(em.outputs[0], mx.inputs[1])
+    nt.links.new(tr.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    depth = 0.30 / TAN_SHOCK
+    bpy.ops.mesh.primitive_cone_add(radius1=0.30, radius2=0.0, depth=depth, vertices=96, end_fill_type="NOTHING",
+                                    location=(L - depth / 2, 0, 0), rotation=(0, math.pi / 2, 0))
+    o = bpy.context.object
+    o.name = "shock_cone"
+    for poly in o.data.polygons:
+        poly.use_smooth = True
+    o.data.materials.append(m)
+    o.visible_shadow = False
+    return o, k.outputs[0]
+
+
+def build_h3(a):
+    """the ramjet: the open missile in the studio of H2, booster gone; the air arrives from ahead, crosses the shock
+    cone, is squeezed down the duct, meets the fuel at the injectors and burns; no fan anywhere"""
+    sc, cam, skin, sp, surfaces, trims, inner = bh.build(a, 0.6, inside=True, hdri=0.04)
+    sc.view_settings.exposure = -0.35
+    sc.cycles.transparent_max_bounces = 64
+    cut = bh.make_cutter(skin, sp, trims, inner)
+    cut.location = (-0.05, 0, 0)
+    for o in inner:
+        nm = o.name
+        if nm.startswith(("booster_grain", "star")):
+            o.hide_render = True
+        elif nm.startswith(("seek_", "warhead", "war_", "fuel_f", "fuel_r")) and o.type == "MESH":
+            ghost(o)
+    for k, xl in enumerate((bh.Z_SEEK[0] + 0.5, (bh.Z_WAR[0] + bh.Z_WAR[1]) / 2, 3.2, 4.6, 1.2)):
+        lamp = light("POINT", (xl, 0.10, 0.20), None, 6.0, (1.0, 0.66, 0.36), size=0.05)
+        lamp.visible_glossy = False
+    m_s, T, burn = stream_mat()
+    lines = []
+    for ring, q in enumerate((0.25, 0.75)):
+        for j in range(9):
+            ang = math.radians(-24 + j * 40 + ring * 20)
+            lines.append(stream_tube(f"stream_{ring}_{j}", q, ang, m_s, radius=0.0035))
+    shock, shock_k = shock_cone()
+    # the fuel spray at the injectors and the flame in the chamber, lit at H3["ignite"]
+    xi = bh.Z_CHAM[1] - 0.09
+    sprays = []
+    for k in range(12):
+        t = k / 12 * math.tau
+        j, s = jet(f"spray_{k}", Vector((xi - 0.06, 0.19 * math.cos(t), 0.19 * math.sin(t))), Vector((-1, 0, 0)),
+                   length=0.35, r=0.03)
+        sprays.append((j, s))
+    flame, flame_k = flame_mat("chamber_flame", (1.0, 0.55, 0.20), 0.0)
+    bpy.ops.mesh.primitive_cone_add(radius1=0.24, radius2=0.12, depth=xi - 0.3, vertices=64,
+                                    location=((xi - 0.3) / 2 + 0.2, 0, 0), rotation=(0, math.pi / 2, 0))
+    fl = bpy.context.object
+    fl.name = "chamber_flame"
+    fl.data.materials.append(flame)
+    fl.visible_shadow = False
+    pl, pl_k = plume("exhaust", (1.0, 0.60, 0.30), 0.0, 0.15, 2.4)
+    pl.location = (-1.2, 0, 0)
+    glow = light("POINT", (1.2, 0.0, 0.0), None, 0.0, (1.0, 0.55, 0.25), size=0.15)
+    ig = H3["ignite"]
+
+    def frame(f):
+        t = f / 60
+        m_s.node_tree.nodes["T"].outputs[0].default_value = t + 0.25
+        b = smooth((f - ig - 20) / 50)
+        m_s.node_tree.nodes["burn"].outputs[0].default_value = b
+        shock.material_slots[0].material.node_tree.nodes["k"].outputs[0].default_value = 0.30 * smooth((f - 30) / 60)
+        for j, s in sprays:
+            on = smooth((f - ig) / 15)
+            s.default_value = 8.0 * on
+            j.scale = (max(on, 1e-4),) * 3
+        flame_k.default_value = 3.2 * b
+        pl_k.default_value = 4.0 * b
+        on_b = max(b, 1e-4)
+        pl.scale = (on_b, on_b, 2.4 * on_b)
+        pl.location = (-1.2 * on_b, 0, 0)
+        fl.scale = (on_b, on_b, 1)
+        glow.data.energy = 22.0 * b
+        cam_keys = [(0, ((L + 2.3, 2.1, 0.75), (L - 0.4, 0, 0), 35)),
+                    (200, ((L - 0.4, 2.3, 0.95), (bh.X_LIP - 1.1, 0, 0), 35)),
+                    (ig - 40, ((3.3, 2.3, 0.95), (2.3, 0, 0), 35)),
+                    (ig + 90, ((2.4, 2.5, 1.0), (1.2, 0, 0), 35)),
+                    (H3["len"] - 1, ((L / 2 + 0.9, 6.6, 2.0), (L / 2 - 0.5, 0, -0.05), 32))]
+        loc = keys(f, [(k_, v[0]) for k_, v in cam_keys])
+        aim = keys(f, [(k_, v[1]) for k_, v in cam_keys])
+        lens = keys(f, [(k_, v[2]) for k_, v in cam_keys])
+        aim_cam(cam, loc, aim, lens)
+
+    nodes = m_s.node_tree.nodes
+    tracked = track_cam(cam) + [(nodes["T"].outputs[0], "default_value"), (nodes["burn"].outputs[0], "default_value"),
+                                (shock.material_slots[0].material.node_tree.nodes["k"].outputs[0], "default_value"),
+                                (flame_k, "default_value"), (pl_k, "default_value"), (glow.data, "energy")]
+    tracked += track_obj(pl, fl, props=("location", "scale"))
+    tracked += [(s, "default_value") for _, s in sprays] + [(j, "scale") for j, _ in sprays]
+    render(sc, a, frame, tracked)
+
+
+# ---------------------------------------------------------------- H4: the handover, booster out, ramjet lit
+H4 = {"len": 780, "burnout": 300, "eject": 340, "air": 352, "spray": 430, "light": 455}
+
+
+def build_h4(a):
+    """in flight, high over the sea, the missile still cut open: the solid booster burns inside the chamber (its
+    star bore widening), burns out, its nozzle drops out of the tail, air comes down the duct, the injectors spray
+    and the same chamber lights as a ramjet. The camera rides alongside (the missile holds still in frame)."""
+    sc, cam, skin, sp, surfaces, trims, inner = bh.build(a, 0.6, inside=True, room=False)
+    sc.cycles.transparent_max_bounces = 64      # many stacked streamlines: never run out of transparent bounces
+    noon(sc)
+    s = sea(near=False)
+    s["far"].location.z = -4000.0
+    cut = bh.make_cutter(skin, sp, trims, inner)
+    cut.location = (-0.05, 0, 0)
+    by = {o.name: o for o in inner}
+    grain, star = by["booster_grain"], bpy.data.objects["star"]
+    for k, xl in enumerate((bh.Z_SEEK[0] + 0.5, (bh.Z_WAR[0] + bh.Z_WAR[1]) / 2, 3.2, 4.6, 1.2)):
+        lamp = light("POINT", (xl, 0.10, 0.20), None, 5.0, (1.0, 0.66, 0.36), size=0.05)
+        lamp.visible_glossy = False
+    # the booster's fire inside its star bore: a glowing core the same shape, growing with the bore
+    core_m, core_k = flame_mat("bore_fire", (1.0, 0.50, 0.16), 0.0)
+    xc = (bh.Z_CHAM[0] + bh.Z_CHAM[1]) / 2 + 0.12
+    core = cyl("bore_fire", (xc, 0, 0), 0.075, bh.Z_CHAM[1] - bh.Z_CHAM[0] - 0.35, core_m, rot=(0, math.pi / 2, 0),
+               verts=48)
+    core.visible_shadow = False
+    # the booster's own nozzle, set in the tail; dropped out after burnout
+    m_noz = mat("boost_nozzle", (0.08, 0.075, 0.07), 0.45, metal=0.6)
+    bpy.ops.mesh.primitive_cone_add(radius1=0.175, radius2=0.10, depth=0.42, vertices=64, end_fill_type="NOTHING",
+                                    location=(0.05, 0, 0), rotation=(0, math.pi / 2, 0))
+    noz = bpy.context.object
+    noz.name = "boost_nozzle"
+    noz.data.materials.append(m_noz)
+    so = noz.modifiers.new("wall", "SOLIDIFY")
+    so.thickness = 0.015
+    noz_home = noz.matrix_basis.copy()
+    # plumes: the booster's (big, smoky orange with diamonds) and the ramjet's (cleaner, longer, a hotter core)
+    rocket, rocket_k = plume("rocket_plume", (1.0, 0.60, 0.28), 0.0, 0.16, 6.0)
+    rocket.location = (-3.0, 0, 0)
+    diamonds, diamond_k = shock_diamonds()
+    ram, ram_k = plume("ram_plume", (1.0, 0.52, 0.22), 0.0, 0.15, 7.5)
+    ram.location = (-3.75, 0, 0)
+    ram_core, ram_core_k = plume("ram_core", (0.70, 0.80, 1.0), 0.0, 0.06, 2.2)
+    ram_core.location = (-1.1, 0, 0)
+    smoke_o, smoke_w = smoke_skin("boost_smoke", 0.7, color=(0.92, 0.92, 0.90))
+    smoke_o.rotation_euler = (0, math.pi / 2, 0)
+    smoke_o.location = (-39.0, 0, 0)          # starts behind the bright end of the plume, so its open end is hidden
+    smoke_o.scale = (0.7, 0.7, 60.0)
+    # the air path and the ramjet's fire, as in H3
+    m_s, T, burn = stream_mat()
+    for ring, q in enumerate((0.25, 0.75)):
+        for j in range(9):
+            ang = math.radians(-24 + j * 40 + ring * 20)
+            stream_tube(f"stream_{ring}_{j}", q, ang, m_s, radius=0.0035, travel=3.0)
+    xi = bh.Z_CHAM[1] - 0.09
+    sprays = []
+    for k in range(12):
+        t = k / 12 * math.tau
+        j, sk = jet(f"spray_{k}", Vector((xi - 0.06, 0.19 * math.cos(t), 0.19 * math.sin(t))), Vector((-1, 0, 0)),
+                    length=0.35, r=0.03)
+        sprays.append((j, sk))
+    flame, flame_k = flame_mat("chamber_flame", (1.0, 0.55, 0.20), 0.0)
+    bpy.ops.mesh.primitive_cone_add(radius1=0.24, radius2=0.12, depth=xi - 0.3, vertices=64,
+                                    location=((xi - 0.3) / 2 + 0.2, 0, 0), rotation=(0, math.pi / 2, 0))
+    fl = bpy.context.object
+    fl.name = "chamber_flame"
+    fl.data.materials.append(flame)
+    fl.visible_shadow = False
+    glow = light("POINT", (1.2, 0.0, 0.0), None, 0.0, (1.0, 0.55, 0.25), size=0.15)
+    h = H4
+
+    def frame(f):
+        boost = 1 - smooth((f - h["burnout"]) / 24)
+        # the bore widens as the grain burns: the star's points grow from 0.13 m towards the case (0.25 m)
+        w = 1.0 + 0.85 * smooth(f / h["burnout"])
+        star.scale = (1, w, w)
+        cr = w * 1.1 * max(boost, 1e-4)          # the core lies along x (rotated): its local x and y are the radius
+        core.scale = (cr, cr, 1)
+        core_k.default_value = 2.5 * boost
+        grain.hide_render = f >= h["burnout"] + 20
+        rocket_k.default_value = 26.0 * boost
+        on_r = max(boost, 1e-4)                  # off means gone: an unlit flame cone renders as a dark disc
+        rocket.scale = (on_r, on_r, 6.0 * on_r)
+        rocket.location = (-3.0 * max(boost, 0.02), 0, 0)
+        for i, k in enumerate(diamond_k):
+            k.default_value = 14.0 * boost
+        smoke_w.default_value = f / 60 * 0.6
+        smoke_o.color = (boost, boost, boost, 1)
+        # the nozzle: out of the tail, falling behind fast, tumbling slowly
+        if f >= h["eject"]:
+            t = (f - h["eject"]) / 60
+            noz.matrix_basis = Matrix.Translation((-0.6 * t - 14.0 * t * t, 0.15 * t, -0.9 * t * t)) @ noz_home
+            noz.rotation_euler = (0.0, math.pi / 2 + 1.6 * t * t, 0.7 * t)
+        else:
+            noz.matrix_basis = noz_home
+        # air: the front leaves the intake as the chamber opens and reaches the chamber about 1 s later
+        m_s.node_tree.nodes["T"].outputs[0].default_value = (f - h["air"]) / 60
+        b = smooth((f - h["light"]) / 30)
+        m_s.node_tree.nodes["burn"].outputs[0].default_value = b
+        for j, sk in sprays:
+            on = smooth((f - h["spray"]) / 15)
+            sk.default_value = 8.0 * on
+            j.scale = (max(on, 1e-4),) * 3
+        flame_k.default_value = 3.2 * b
+        fl.scale = (max(b, 1e-4), max(b, 1e-4), 1)
+        glow.data.energy = 22.0 * b + 30.0 * boost
+        ram_k.default_value = 14.0 * b
+        on_b = max(b, 1e-4)
+        ram.scale = (on_b, on_b, 7.5 * on_b)
+        ram.location = (-3.75 * max(b, 0.02), 0, 0)
+        ram_core_k.default_value = 30.0 * b
+        ram_core.scale = (max(b, 1e-4), max(b, 1e-4), 2.2 * max(b, 1e-4))
+        for o in diamonds:
+            o.scale = (2.4 * max(boost, 1e-4), max(boost, 1e-4), max(boost, 1e-4))
+        sea_frame(s, f)
+        cam_keys = [(0, ((2.6, 3.0, 0.85), (1.5, 0, 0), 35)),
+                    (h["burnout"] - 20, ((1.6, 3.2, 0.95), (0.6, 0, 0), 35)),
+                    (h["eject"] + 60, ((0.4, 4.2, 1.2), (-0.7, 0, -0.1), 35)),
+                    (h["light"] + 120, ((-2.6, 5.4, 1.9), (2.0, 0, 0), 32)),
+                    (h["len"] - 1, ((-3.0, 5.6, 2.0), (2.3, 0, 0), 32))]
+        aim_cam(cam, keys(f, [(k_, v[0]) for k_, v in cam_keys]), keys(f, [(k_, v[1]) for k_, v in cam_keys]),
+                keys(f, [(k_, v[2]) for k_, v in cam_keys]))
+
+    nodes = m_s.node_tree.nodes
+    tracked = track_cam(cam) + track_obj(star, core, noz, rocket, ram, ram_core, *diamonds)
+    tracked += [(grain, "hide_render"), (smoke_o, "color")] + track_obj(fl, props=("scale",))
+    tracked += [(core_k, "default_value"), (rocket_k, "default_value"), (ram_k, "default_value"),
+                (ram_core_k, "default_value"), (flame_k, "default_value"), (glow.data, "energy"),
+                (smoke_w, "default_value"), (nodes["T"].outputs[0], "default_value"),
+                (nodes["burn"].outputs[0], "default_value")] + [(k, "default_value") for k in diamond_k]
+    tracked += [(sk, "default_value") for _, sk in sprays] + [(j, "scale") for j, _ in sprays] + sea_tracked(s)
+    render(sc, a, frame, tracked)
+
+
+SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2, "h3": build_h3, "h4": build_h4,
          "thumb_flip": lambda a: build_h1b(a, thumb=True)}
 
 

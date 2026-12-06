@@ -419,9 +419,10 @@ def studio(sc, key_scale=1.0, hdri=0.10):
     light("AREA", (L / 2, 0.5, 5.0), (L / 2, 0, 0), 25 * key_scale, (0.9, 0.93, 1.0), size=8.0)              # top fill
 
 
-def build(a, key_scale=1.0, inside=None, hdri=0.10):
+def build(a, key_scale=1.0, inside=None, hdri=0.10, room=True):
     sc, cam = setup(a)
-    studio(sc, key_scale, hdri)
+    if room:
+        studio(sc, key_scale, hdri)
     m_skin = hull_paint("skin", (0.34, 0.355, 0.365))
     m_wing = hull_paint("wingpaint", (0.34, 0.355, 0.365), seams=False)
     m_dark = mat("primer", (0.045, 0.05, 0.045), 0.55, metal=0.3)   # dark inner skin, so the zone colours lead
@@ -450,8 +451,9 @@ def build_orbit(a):
     render(sc, a, frame, track_cam(cam))
 
 
-def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10):
-    sc, cam, skin, sp, surfaces, trims, inner = build(a, key_scale, inside=True, hdri=hdri)
+def make_cutter(skin, sp, trims, inner):
+    """the cutaway wedge (see build_xray), applied to the shell and the enclosing inner parts; returns the cutter,
+    whose x sets how far the cut has run (L + 0.05: closed, -0.05: open nose to tail)"""
     # the cutter: a wedge between the X wings facing the camera (CUT_LO..CUT_HI round the axis); its rear face
     # sweeps nose to tail. Faces the cut makes take the cutter's material: a bright machined-metal rim.
     span, rb = L + 1.0, 2.0
@@ -476,6 +478,12 @@ def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10):
             bv = o.modifiers.new("rim", "BEVEL")
             bv.width, bv.segments, bv.limit_method, bv.angle_limit = 0.003, 2, "ANGLE", math.radians(50)
             bv.harden_normals = False
+    return cut
+
+
+def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10):
+    sc, cam, skin, sp, surfaces, trims, inner = build(a, key_scale, inside=True, hdri=hdri)
+    cut = make_cutter(skin, sp, trims, inner)
     for k, xl in enumerate((Z_SEEK[0] + 0.5, (Z_WAR[0] + Z_WAR[1]) / 2, 3.2, 4.6, (Z_CHAM[0] + Z_CHAM[1]) / 2)):
         lamp = light("POINT", (xl, 0.10, 0.20), None, 9.0, (1.0, 0.66, 0.36), size=0.05)
         lamp.name = f"interior_key_{k}"
