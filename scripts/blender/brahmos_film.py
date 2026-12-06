@@ -98,15 +98,7 @@ def jet(name, at, direction, length=0.9, r=0.05):
     """a short, hot rocket jet leaving `at` along `direction`: brightest at the motor, fading along its length and
     towards its edges, so it reads as gas, not a solid blade"""
     m, k = flame_mat(name, (1.0, 0.80, 0.55), 0.0)
-    nt = m.node_tree
-    mx = next(n for n in nt.nodes if n.type == "MIX_SHADER")
-    lw = next(n for n in nt.nodes if n.type == "LAYER_WEIGHT")
-    tc = nt.nodes.new("ShaderNodeTexCoord")
-    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
-    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
-    fade = bh._math(nt, "POWER", bh._math(nt, "SUBTRACT", 1.0, sep.outputs[2], clamp=True), 1.7)
-    core = bh._math(nt, "SUBTRACT", 1.0, lw.outputs["Facing"], clamp=True)
-    nt.links.new(bh._math(nt, "SUBTRACT", 1.0, bh._math(nt, "MULTIPLY", core, fade), clamp=True), mx.inputs["Fac"])
+    fade_along(m, 1.7)
     bpy.ops.mesh.primitive_cone_add(radius1=r * 0.5, radius2=r * 1.8, depth=length, vertices=24,
                                     location=at + direction.normalized() * (length / 2))
     o = bpy.context.object
@@ -115,6 +107,19 @@ def jet(name, at, direction, length=0.9, r=0.05):
     o.data.materials.append(m)
     o.visible_shadow = False
     return o, k
+
+
+def fade_along(m, power):
+    """a flame cone's light: brightest at its base (the nozzle), fading along its length and towards its edges"""
+    nt = m.node_tree
+    mx = next(n for n in nt.nodes if n.type == "MIX_SHADER")
+    lw = next(n for n in nt.nodes if n.type == "LAYER_WEIGHT")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+    fade = bh._math(nt, "POWER", bh._math(nt, "SUBTRACT", 1.0, sep.outputs[2], clamp=True), power)
+    core = bh._math(nt, "SUBTRACT", 1.0, lw.outputs["Facing"], clamp=True)
+    nt.links.new(bh._math(nt, "SUBTRACT", 1.0, bh._math(nt, "MULTIPLY", core, fade), clamp=True), mx.inputs["Fac"])
 
 
 def set_jet(ms, i, strength, full=90.0):
@@ -127,7 +132,9 @@ def set_jet(ms, i, strength, full=90.0):
 def plume(name, color, strength, r0, length):
     """the rocket plume behind the nozzle: a long soft cone of light along -x, its length scaled per frame"""
     m, k = flame_mat(name, color, strength)
-    bpy.ops.mesh.primitive_cone_add(radius1=r0, radius2=r0 * 2.6, depth=1.0, vertices=48)
+    fade_along(m, 0.8)
+    # open ends: a capped cone shows its end as a glowing disc ("a bulb") when seen from ahead or behind
+    bpy.ops.mesh.primitive_cone_add(radius1=r0, radius2=r0 * 2.6, depth=1.0, vertices=48, end_fill_type="NOTHING")
     o = bpy.context.object
     o.name = name
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=False)
@@ -584,6 +591,26 @@ def build_h2(a):
     bh.build_xray(a, cam_fn=hero_cam, key_scale=0.8, hdri=0.04)
 
 
+# ---------------------------------------------------------------- thumbnails from the film's own shots
+# shot: (frame, camera, aim, lens). The bottom-right quarter stays quiet for the words; no photo, no AI image.
+THUMBS = {"thumb_inside": (700, (L + 0.6, 3.3, 1.7), (L * 0.42, 0, -0.25), 30),     # H3, the ramjet lit
+          "thumb_engines": (362, (6.0, 4.2, 1.6), (1.0, 0, -0.6), 32)}            # H4, the booster nozzle just out
+
+
+def thumb_cam(a, cam):
+    if a.shot in THUMBS:
+        _, loc, aim, lens = THUMBS[a.shot]
+        aim_cam(cam, loc, aim, lens)
+
+
+def thumb_shot(build):
+    def run(a):
+        f = THUMBS[a.shot][0]
+        a.frames = f"{f}-{f}"
+        build(a)
+    return run
+
+
 # ---------------------------------------------------------------- H3: the ramjet, air as the compressor
 H3 = {"len": 900, "ignite": 570}
 TAN_SHOCK = 0.30 / (L - bh.X_LIP + 0.02)          # the drawn shock cone: from the spike tip to just outside the lip
@@ -867,6 +894,7 @@ def build_h3(a):
         aim = keys(f, [(k_, v[1]) for k_, v in cam_keys])
         lens = keys(f, [(k_, v[2]) for k_, v in cam_keys])
         aim_cam(cam, loc, aim, lens)
+        thumb_cam(a, cam)
 
     nodes = m_s.node_tree.nodes
     tracked = track_cam(cam) + [(nodes["T"].outputs[0], "default_value"), (nodes["burn"].outputs[0], "default_value"),
@@ -999,6 +1027,7 @@ def build_h4(a):
                     (h["len"] - 1, ((-3.0, 5.6, 2.0), (2.3, 0, 0), 32))]
         aim_cam(cam, keys(f, [(k_, v[0]) for k_, v in cam_keys]), keys(f, [(k_, v[1]) for k_, v in cam_keys]),
                 keys(f, [(k_, v[2]) for k_, v in cam_keys]))
+        thumb_cam(a, cam)
 
     nodes = m_s.node_tree.nodes
     tracked = track_cam(cam) + track_obj(star, core, noz, rocket, ram, ram_core, *diamonds)
@@ -1011,8 +1040,378 @@ def build_h4(a):
     render(sc, a, frame, tracked)
 
 
-SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2, "h3": build_h3, "h4": build_h4,
-         "thumb_flip": lambda a: build_h1b(a, thumb=True)}
+# ---------------------------------------------------------------- H5a: low over the sea at dusk
+H5A = {"len": 480, "speed": 950.0}                 # m/s: Mach 2.8 at sea level (B06; our 1 km/s rounding is B14)
+
+
+def build_h5a(a):
+    """the missile skimming the sea at 5 m (B17) at dusk. The missile and the camera really fly at flight speed, so
+    the motion blur on the water is true; the ocean patch hops forward a whole wave tile at a time between frames
+    (the simulation repeats every tile, so a hop changes nothing on screen)"""
+    sc, cam = setup(a, exposure=-0.15)
+    sc.render.motion_blur_shutter = 0.2
+    sun_az, sun_el = math.radians(25), math.radians(3.5)
+    world_hdri(sc, "belfast_sunset_puresky", strength=0.75, rot=math.radians(324) - sun_az)
+    S = Vector((math.cos(sun_az) * math.cos(sun_el), math.sin(sun_az) * math.cos(sun_el), math.sin(sun_el)))
+    loc = Vector((0, 0, 50))
+    light("SUN", tuple(loc), tuple(loc - S), 5.0, (1.0, 0.62, 0.36), size=0.02)
+    s = sea(near=True, colour=(0.006, 0.020, 0.030), size=720.0)
+    s["ocean"].modifiers["ocean"].wave_scale = 1.1
+    ms = missile(cap=False)
+    set_plume(ms, 1.8, 6.0)
+    for k in ms["shock_k"]:
+        k.default_value = 0.0
+    for o in ms["shock"]:
+        o.scale = (1e-4,) * 3
+    v = H5A["speed"]
+    tile = 60.0
+
+    def x_at(f):
+        return v * f / 60
+
+    def frame(f):
+        x = x_at(f)
+        pose(ms["root"], (x, 0, 5.0), 0.0)
+        sea_frame(s, f)
+        cam_keys = [(0, ((10.0, -7.5, 2.4), (0.5, 0, 4.6), 32)),
+                    (240, ((2.0, -10.5, 2.8), (0.0, 0, 4.4), 35)),
+                    (H5A["len"] - 1, ((-13.0, -6.0, 3.2), (4.0, 0, 4.2), 40))]
+        c = keys(f, [(k, c_[0]) for k, c_ in cam_keys])
+        t_ = keys(f, [(k, c_[1]) for k, c_ in cam_keys])
+        aim_cam(cam, (c[0] + x, c[1], c[2]), (t_[0] + x, t_[1], t_[2]), keys(f, [(k, c_[2]) for k, c_ in cam_keys]))
+
+    tracked = track_cam(cam) + track_obj(ms["root"], props=("location",)) + sea_tracked(s)
+    # the ocean's hops: keyed half-way between frames with constant interpolation, outside every shutter window
+    lo, hi = map(int, a.frames.split("-"))
+    oc = s["ocean"]
+    for f in range(lo - 3, hi + 3):
+        oc.location = (tile * math.floor(x_at(f + 0.5) / tile), 0, 0)
+        oc.keyframe_insert("location", frame=f + 0.5)
+    for fc in _fcurves(oc):
+        for kp in fc.keyframe_points:
+            kp.interpolation = "CONSTANT"
+    render(sc, a, frame, tracked)
+
+
+def _fcurves(o):
+    """the object's location F-curves (Blender 5 keeps them in a layered action's channelbag)"""
+    act = o.animation_data.action
+    if hasattr(act, "fcurves"):
+        return list(act.fcurves)
+    out = []
+    for layer in act.layers:
+        for strip in layer.strips:
+            for bag in strip.channelbags:
+                out += list(bag.fcurves)
+    return out
+
+
+# ---------------------------------------------------------------- H5b: the curve of the Earth hides it (a diagram)
+# Drawn, curve exaggerated (Remotion labels it): an Earth of radius 100 units, the radar 4 units up, the missile at
+# the height that keeps the true ratio of the two horizon distances (B18: 20.6 km for a 25 m mast, 9.2 km for 5 m,
+# 4/3 Earth), so the point where it comes into view sits where the real numbers put it.
+RS, HM = 100.0, 4.0
+YF = -30.0                                         # the slab's front face; everything stands just behind it
+D1 = RS * math.acos(RS / (RS + HM))               # the radar's horizon along the curve
+D2 = D1 * (math.sqrt(5.0) / math.sqrt(25.0))      # the missile's: horizon distance goes with sqrt(height)
+HT = RS / math.cos(D2 / RS) - RS
+H5B = {"len": 720, "start": 75.0, "speed": 0.106, "go": 60}
+
+
+def on_earth(d, h=0.0):
+    """the point d units along the curve from the ship, h above the surface; and the local slope angle"""
+    ph = d / RS
+    return Vector(((RS + h) * math.sin(ph), YF + 0.6, (RS + h) * math.cos(ph) - RS)), ph
+
+
+def flat_mesh(name, pts, m_):
+    from catapult_hero2 import mesh_obj
+    o = mesh_obj(name, [(x, 0.0, z) for x, z in pts], [tuple(range(len(pts)))], m_)
+    o.visible_shadow = False
+    return o
+
+
+def glow_mat(name, color, strength, alpha):
+    """an emissive film that is partly see-through (the beam, the radar's field)"""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (*color, 1)
+    em.inputs["Strength"].default_value = strength
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    mx.inputs["Fac"].default_value = alpha
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m, em.inputs["Strength"], mx.inputs["Fac"]
+
+
+def build_h5b(a):
+    sc, cam = setup(a, exposure=0.0)
+    world_hdri(sc, "belfast_sunset_puresky", strength=0.22, rot=math.radians(110))
+    light("SUN", (0, 0, 50), (0.3, 0.6, 0), 1.2, (1.0, 0.72, 0.5), size=0.03)
+    m_sea = mat("earth_sea", (0.010, 0.034, 0.055), 0.28, coat=0.3)
+    # a slab of the curve, not a whole globe: its front face is the cross-section the story happens on (y = YF)
+    earth = cyl("earth", (0, YF + 4.0, -RS), RS, 8.0, m_sea, rot=(math.pi / 2, 0, 0), verts=2048)
+    for poly in earth.data.polygons:
+        poly.use_smooth = abs(poly.normal.y) < 0.5
+    # the sea's surface on the cut face: a thin bright line, so the curve reads at a glance
+    from catapult_hero2 import torus
+    m_line, _, _ = glow_mat("sea_line", (0.55, 0.80, 1.0), 2.5, 1.0)
+    torus("sea_line", (0, YF - 0.02, -RS), RS, 0.07, m_line, rot=(math.pi / 2, 0, 0), seg=2048)
+    # a soft key from the camera's side for the ship and the missile
+    key = light("AREA", (30.0, YF - 60.0, 25.0), (25.0, YF, 0.0), 9000.0, (1.0, 0.9, 0.8), size=30.0)
+    # the ship, drawn small and simple; its mast puts the radar HM up
+    m_ship = mat("ship", (0.42, 0.44, 0.46), 0.5, metal=0.2)
+    y0 = YF + 0.9
+    box("d_hull", (-1.0, y0, 0.25), (9.0, 1.2, 0.9), m_ship, bevel=0.1)
+    box("d_super", (-2.2, y0, 1.15), (2.6, 0.9, 1.0), m_ship, bevel=0.06)
+    cyl("d_mast", (-2.2, y0, 2.8), 0.10, 2.6, m_ship, verts=12)
+    box("d_radar", (-2.2, y0, HM), (0.16, 0.9, 0.45), m_ship, bevel=0.03)
+    src = Vector((-2.2, y0, HM))
+    # the radar's line of sight: from the radar, touching the curve at D1, and on into the sky
+    tp, _ = on_earth(D1)
+    tp.y = src.y
+    dirv = (tp - src).normalized()
+    far = src + dirv * 140.0
+    m_beam, beam_k, _ = glow_mat("beam", (0.45, 0.95, 1.0), 6.0, 0.9)
+    beam = cyl("beam", (0, 0, 0), 0.06, 1.0, m_beam, verts=12)
+    beam.visible_shadow = False
+    # what the radar can see: the region above the line, out to the ray 10 degrees above it
+    up = Vector((dirv.x * math.cos(0.17) - dirv.z * math.sin(0.17), 0, dirv.x * math.sin(0.17) + dirv.z * math.cos(0.17)))
+    m_field, field_k, field_a = glow_mat("field", (0.35, 0.85, 1.0), 0.6, 0.0)
+    field = flat_mesh("field", [(src.x, src.z), (far.x, far.z), ((src + up * 140).x, (src + up * 140).z)], m_field)
+    field.location.y = YF + 1.2
+    # the missile: the film's own, small, flying the curve at HT toward the ship
+    ms = missile(cap=False)
+    k_s = 0.8
+    ms["root"].scale = (k_s, k_s, k_s)
+    set_plume(ms, 2.0, 10.0)
+    m_ring, ring_k, ring_a = glow_mat("seen_ring", (1.0, 0.85, 0.35), 8.0, 0.0)
+    from catapult_hero2 import torus
+    ring = torus("seen_ring", (0, 0, 0), 1.0, 0.03, m_ring, rot=(math.pi / 2, 0, 0))
+    ring.visible_shadow = False
+    h = H5B
+    seen_at = h["go"] + (h["start"] - (D1 + D2)) / h["speed"]
+
+    def frame(f):
+        d = h["start"] - h["speed"] * max(0, f - h["go"])
+        at, ph = on_earth(d, HT)
+        ms["root"].location = at
+        ms["root"].rotation_euler = (0, -ph, math.pi)
+        # the beam draws out from the radar (30-120)
+        u = smooth((f - 30) / 90)
+        ln = max(140.0 * u, 0.01)
+        beam.location = src + dirv * (ln / 2)
+        beam.rotation_euler = dirv.to_track_quat("Z", "Y").to_euler()
+        beam.scale = (1, 1, ln)
+        field_a.default_value = 0.10 * smooth((f - 100) / 40)
+        # the moment it comes over the line: a ring opens round it and the beam flares
+        t = (f - seen_at) / 60
+        ring.location = at + Vector((0, -0.3, 0))
+        rr = 1.0 + 4.0 * smooth(t / 0.8) if t >= 0 else 1.0
+        ring.scale = (rr, rr, rr)
+        ring_a.default_value = 0.0 if t < 0 else 0.9 * (1 - smooth((t - 0.4) / 0.8))
+        beam_k.default_value = 6.0 + (10.0 * (1 - smooth(t / 1.2)) if t >= 0 else 0.0)
+        cam_keys = [(0, ((36.0, YF - 105.0, 6.0), (36.0, YF, -9.0), 40)),
+                    (int(seen_at) - 30, ((30.0, YF - 82.0, 5.0), (30.0, YF, -5.5), 40)),
+                    (h["len"] - 1, ((17.0, YF - 58.0, 4.0), (16.0, YF, -2.4), 40))]
+        aim_cam(cam, keys(f, [(k, c[0]) for k, c in cam_keys]), keys(f, [(k, c[1]) for k, c in cam_keys]),
+                keys(f, [(k, c[2]) for k, c in cam_keys]))
+
+    tracked = track_cam(cam) + track_obj(ms["root"], beam, ring)
+    tracked += [(beam_k, "default_value"), (field_a, "default_value"), (ring_a, "default_value")]
+    render(sc, a, frame, tracked)
+
+
+
+# ---------------------------------------------------------------- H5c: thick air, the trade (a diagram)
+# Drawn, heights exaggerated: a flatter Earth (radius 400 units); 1 unit of path = 10/3 km, so the published figures
+# for the Russian parent missile (B20, attributed) draw as 90 units high-then-low and 36 units low all the way; the
+# air's glow falls with height as real air thins (scale height about 8.5 km drawn as 5 units; 15 km cruise as 9).
+RS2, KM = 400.0, 3.0 / 10.0
+H5C = {"len": 780, "go": 90, "speed": 0.13}
+
+
+def path_points(total, high):
+    """(x, z) along the curve every 0.1 unit: low = 0.5 up all the way; high = climb to 9, cruise, dive to 0.5"""
+    out = []
+    n = int(total / 0.1) + 1
+    for i in range(n):
+        d = i * 0.1
+        if high:
+            h = 0.5 + 8.5 * smooth(d / 10.0) * (1 - smooth((d - (total - 12.0)) / 10.0))
+        else:
+            h = 0.5
+        ph = d / RS2
+        out.append(Vector(((RS2 + h) * math.sin(ph), YF + 0.6, (RS2 + h) * math.cos(ph) - RS2)))
+    return out
+
+
+def path_tube(name, pts, radius, m_):
+    """a thin tube along pts with UV u = distance along it (units), for a reveal driven by one value"""
+    import bmesh
+    bm = bmesh.new()
+    uv = bm.loops.layers.uv.new("UVMap")
+    n = 8
+    rings, dist = [], [0.0]
+    for a_, b_ in zip(pts, pts[1:]):
+        dist.append(dist[-1] + (b_ - a_).length)
+    for i, c in enumerate(pts):
+        t = (pts[min(i + 1, len(pts) - 1)] - pts[max(i - 1, 0)]).normalized()
+        a_ = t.orthogonal().normalized()
+        b_ = t.cross(a_)
+        rings.append([bm.verts.new(c + radius * (math.cos(j / n * math.tau) * a_ + math.sin(j / n * math.tau) * b_))
+                      for j in range(n)])
+    for i in range(len(rings) - 1):
+        for j in range(n):
+            f = bm.faces.new((rings[i][j], rings[i][(j + 1) % n], rings[i + 1][(j + 1) % n], rings[i + 1][j]))
+            for lp in f.loops:
+                ii = i if lp.vert in rings[i] else i + 1
+                lp[uv].uv = (dist[ii], 0.0)
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    o = bpy.data.objects.new(name, me)
+    bpy.context.collection.objects.link(o)
+    o.data.materials.append(m_)
+    o.visible_shadow = False
+    return o, dist[-1]
+
+
+def reveal_mat(name, color, strength):
+    """emission where u < P (a driven value), transparent beyond: a path that draws itself"""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    uvn = nt.nodes.new("ShaderNodeUVMap")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(uvn.outputs[0], sep.inputs[0])
+    P = nt.nodes.new("ShaderNodeValue")
+    P.name = "P"
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["From Min"].default_value, mr.inputs["From Max"].default_value = 0.0, 0.3
+    nt.links.new(bh._math(nt, "SUBTRACT", P.outputs[0], sep.outputs[0]), mr.inputs["Value"])
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (*color, 1)
+    em.inputs["Strength"].default_value = strength
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(mr.outputs[0], mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    return m, P.outputs[0]
+
+
+def air_glow():
+    """the air as a glow over the curve, brightest at the sea and fading upward as real air thins"""
+    import bmesh
+    bm = bmesh.new()
+    seg, top = 720, 16.0
+    inner = [bm.verts.new((RS2 * math.sin(t), 0, RS2 * math.cos(t))) for t in
+             (i / seg * 0.5 - 0.1 for i in range(seg + 1))]
+    outer = [bm.verts.new(((RS2 + top) * math.sin(t), 0, (RS2 + top) * math.cos(t))) for t in
+             (i / seg * 0.5 - 0.1 for i in range(seg + 1))]
+    for i in range(seg):
+        bm.faces.new((inner[i], inner[i + 1], outer[i + 1], outer[i]))
+    me = bpy.data.meshes.new("air")
+    bm.to_mesh(me)
+    bm.free()
+    o = bpy.data.objects.new("air", me)
+    bpy.context.collection.objects.link(o)
+    o.location = (0, YF + 3.0, -RS2)
+    m = bpy.data.materials.new("air")
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    ln = nt.nodes.new("ShaderNodeVectorMath")
+    ln.operation = "LENGTH"
+    nt.links.new(tc.outputs["Object"], ln.inputs[0])
+    hgt = bh._math(nt, "SUBTRACT", ln.outputs["Value"], RS2)
+    dens = bh._math(nt, "EXPONENT", bh._math(nt, "MULTIPLY", hgt, -1.0 / 5.0))
+    k = nt.nodes.new("ShaderNodeValue")
+    k.name = "k"
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Color"].default_value = (0.45, 0.70, 1.0, 1)
+    nt.links.new(bh._math(nt, "MULTIPLY", dens, 1.6), em.inputs["Strength"])
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(bh._math(nt, "MULTIPLY", dens, k.outputs[0], clamp=True), mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    o.data.materials.append(m)
+    o.visible_shadow = False
+    return o, k.outputs[0]
+
+
+def build_h5c(a):
+    sc, cam = setup(a, exposure=0.0)
+    world_hdri(sc, "belfast_sunset_puresky", strength=0.18, rot=math.radians(110))
+    m_sea = mat("earth_sea", (0.010, 0.034, 0.055), 0.28, coat=0.3)
+    earth = cyl("earth", (0, YF + 4.0, -RS2), RS2, 8.0, m_sea, rot=(math.pi / 2, 0, 0), verts=8192)
+    for poly in earth.data.polygons:
+        poly.use_smooth = abs(poly.normal.y) < 0.5
+    from catapult_hero2 import torus
+    m_line, _, _ = glow_mat("sea_line", (0.55, 0.80, 1.0), 2.5, 1.0)
+    torus("sea_line", (0, YF - 0.02, -RS2), RS2, 0.07, m_line, rot=(math.pi / 2, 0, 0), seg=8192)
+    air, air_k = air_glow()
+    m_hi, P_hi = reveal_mat("path_high", (1.0, 0.72, 0.30), 6.0)
+    m_lo, P_lo = reveal_mat("path_low", (0.40, 0.90, 1.0), 6.0)
+    hi, len_hi = path_tube("path_high", path_points(300 * KM, True), 0.16, m_hi)
+    lo, len_lo = path_tube("path_low", path_points(120 * KM, False), 0.16, m_lo)
+    pts_hi, pts_lo = path_points(300 * KM, True), path_points(120 * KM, False)
+    heads = []
+    for name, col in (("head_hi", (1.0, 0.80, 0.45)), ("head_lo", (0.55, 0.95, 1.0))):
+        m_, k_, _ = glow_mat(name, col, 30.0, 1.0)
+        heads.append((sphere(name, (0, 0, 0), 0.45, m_), k_))
+    ends = []
+    for name, col in (("end_hi", (1.0, 0.80, 0.45)), ("end_lo", (0.55, 0.95, 1.0))):
+        m_, k_, a_ = glow_mat(name, col, 8.0, 0.0)
+        ends.append((torus(name, (0, 0, 0), 1.0, 0.06, m_, rot=(math.pi / 2, 0, 0)), a_))
+    h = H5C
+
+    def frame(f):
+        travelled = h["speed"] * max(0, f - h["go"])
+        air_k.default_value = 0.85 * smooth(f / 60)
+        for (P, total, pts, (head, hk), (ring, ra)) in (
+                (P_hi, len_hi, pts_hi, heads[0], ends[0]), (P_lo, len_lo, pts_lo, heads[1], ends[1])):
+            # both fly at the same pace along the drawing; each stops where its published range ends
+            dd = min(travelled, total)
+            P.default_value = dd
+            head.location = pts[min(int(dd / total * (len(pts) - 1)), len(pts) - 1)]
+            done = travelled >= total
+            hk.default_value = 30.0 if not done else 30.0 * (1 - smooth((travelled - total) / (h["speed"] * 40)))
+            sz = max(1e-4, 1.0 - (smooth((travelled - total) / (h["speed"] * 40)) if done else 0.0))
+            head.scale = (sz, sz, sz)
+            t = (travelled - total) / h["speed"] / 60 if done else -1
+            ring.location = head.location + Vector((0, -0.3, 0))
+            r_ = 0.6 + 1.6 * smooth(t / 0.6) if t >= 0 else 0.6
+            ring.scale = (r_, r_, r_)
+            ra.default_value = 0.0 if t < 0 else 0.9
+        span = keys(f, [(0, 0.0), (h["go"] + int(len_lo / h["speed"]), 0.0), (h["len"] - 60, 1.0)])
+        cx = 22.0 + 25.0 * span
+        dist = 62.0 + 50.0 * span
+        aim_cam(cam, (cx, YF - dist, 5.0 + 1.0 * span), (cx, YF, -1.5 - 3.5 * span), 40)
+
+    tracked = track_cam(cam) + [(P_hi, "default_value"), (P_lo, "default_value"), (air_k, "default_value")]
+    for (hd, hk), (rg, ra) in zip(heads, ends):
+        tracked += track_obj(hd, rg, props=("location", "scale")) + [(hk, "default_value"), (ra, "default_value")]
+    render(sc, a, frame, tracked)
+
+
+SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2, "h3": build_h3, "h4": build_h4, "h5a": build_h5a, "h5b": build_h5b, "h5c": build_h5c,
+         "thumb_flip": lambda a: build_h1b(a, thumb=True),
+         "thumb_inside": thumb_shot(build_h3), "thumb_engines": thumb_shot(build_h4)}
 
 
 def main():
