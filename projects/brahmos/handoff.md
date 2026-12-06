@@ -56,7 +56,10 @@ The owner's four notes, all done in `brahmos_hero.py` and checked in CPU preview
    fin is cut, nothing floats.
 4. A cool rectangular rim beam from behind (30° spread, so the floor isn't washed), a soft warm key, a faint top fill,
    and five small warm lamps on the axis inside the hull (hidden from reflections) that light only the open bays.
-Modal re-run of the same 10 frames: run 47624033007.
+Modal re-run of the same 10 frames: run 47624033007, success, **7.0 s a frame** (was 4.9; the shader detail, the
+plumbing and the interior lamps). Same Drive names, replaced in place (`renders/clips/xray_modal.mp4`).
+New cost at about US$0.80 an L4 hour: H2 at 1080p about US$0.75 (4K about US$3); 3 minutes of 3D about US$17 at
+1080p, about US$65–70 at 4K; every 2nd frame plus interpolation halves both.
 
 ## Next, in order
 1. The owner decides: go on with the track (which shots, at what resolution and budget), or park it again.
