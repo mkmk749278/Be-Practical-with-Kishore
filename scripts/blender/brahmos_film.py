@@ -591,9 +591,9 @@ def build_h2(a):
         # from ahead and to the side, high: the nose cone, the open hull and the tail nozzle all in frame; one
         # monotonic push-in while the cut runs, settling as it reaches the tail
         u = smooth(f / 479)
-        loc = Vector((L + 2.4 - 0.8 * u, 4.6 - 0.9 * u, 2.3 - 0.4 * u))
-        aim = Vector((L * 0.50 - 0.4 * u, 0, -0.05))
-        aim_cam(cam, tuple(loc), tuple(aim), 26 + 3 * u)
+        loc = Vector((L + 2.3 - 0.4 * u, 5.2 - 0.5 * u, 2.2 - 0.2 * u))
+        aim = Vector((L * 0.52 - 0.2 * u, 0, -0.2))
+        aim_cam(cam, tuple(loc), tuple(aim), 30)
 
     bh_cam["fn"] = hero_cam
     bh.build_xray(a, cam_fn=hero_cam, key_scale=0.8, hdri=0.04)
