@@ -363,8 +363,8 @@ def star_core(name, xc, length, points=6, r_in=0.06, r_out=0.13):
 
 
 # ---------------------------------------------------------------- the studio
-def studio(sc):
-    world_hdri(sc, "studio_small_09", strength=0.10, bg_strength=0.0)
+def studio(sc, key_scale=1.0, hdri=0.10):
+    world_hdri(sc, "studio_small_09", strength=hdri, bg_strength=0.0)
     m_floor = mat("floor", (0.012, 0.0125, 0.014), 0.42, coat=0.15)
     cyl("floor", (L / 2, 0, -0.91), 120.0, 0.02, m_floor, verts=128)
     # the floor fades to black with distance, so there is no horizon line behind the missile
@@ -411,17 +411,17 @@ def studio(sc):
         so.thickness = 0.006
     # three-point, dramatic: a strong cool rim from behind and above traces the silhouette; a warm key from the
     # camera's side, low and close, falls into the open bays; a faint top fill keeps the shadow side readable
-    rim = light("AREA", (L / 2, -3.2, 1.25), (L / 2, 0, 0.30), 1800, (0.50, 0.68, 1.0), size=1.0)
+    rim = light("AREA", (L / 2, -3.2, 1.25), (L / 2, 0, 0.30), 1800 * key_scale, (0.50, 0.68, 1.0), size=1.0)
     rim.data.shape, rim.data.size, rim.data.size_y = "RECTANGLE", 11.0, 0.35
     rim.data.spread = math.radians(30)          # a beam, so the rim traces the hull without washing the floor
-    key = light("AREA", (L / 2 + 0.6, 2.2, 2.6), (L / 2, 0, 0.0), 220, (1.0, 0.86, 0.70), size=1.0)
+    key = light("AREA", (L / 2 + 0.6, 2.2, 2.6), (L / 2, 0, 0.0), 220 * key_scale, (1.0, 0.86, 0.70), size=1.0)
     key.data.shape, key.data.size, key.data.size_y = "RECTANGLE", 8.0, 1.0
-    light("AREA", (L / 2, 0.5, 5.0), (L / 2, 0, 0), 25, (0.9, 0.93, 1.0), size=8.0)              # top fill
+    light("AREA", (L / 2, 0.5, 5.0), (L / 2, 0, 0), 25 * key_scale, (0.9, 0.93, 1.0), size=8.0)              # top fill
 
 
-def build(a):
+def build(a, key_scale=1.0, inside=None, hdri=0.10):
     sc, cam = setup(a)
-    studio(sc)
+    studio(sc, key_scale, hdri)
     m_skin = hull_paint("skin", (0.34, 0.355, 0.365))
     m_wing = hull_paint("wingpaint", (0.34, 0.355, 0.365), seams=False)
     m_dark = mat("primer", (0.045, 0.05, 0.045), 0.55, metal=0.3)   # dark inner skin, so the zone colours lead
@@ -431,7 +431,7 @@ def build(a):
     skin, trims = airframe(m_skin, m_dark, m_lip)
     sp = spike(m_cone, m_dark)
     surfaces = lifting_surfaces(m_wing)
-    inner = insides(m_steel, m_dark) if a.shot == "xray" else []
+    inner = insides(m_steel, m_dark) if (a.shot == "xray" if inside is None else inside) else []
     return sc, cam, skin, sp, surfaces, trims, inner
 
 
@@ -450,8 +450,8 @@ def build_orbit(a):
     render(sc, a, frame, track_cam(cam))
 
 
-def build_xray(a):
-    sc, cam, skin, sp, surfaces, trims, inner = build(a)
+def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10):
+    sc, cam, skin, sp, surfaces, trims, inner = build(a, key_scale, inside=True, hdri=hdri)
     # the cutter: a wedge between the X wings facing the camera (CUT_LO..CUT_HI round the axis); its rear face
     # sweeps nose to tail. Faces the cut makes take the cutter's material: a bright machined-metal rim.
     span, rb = L + 1.0, 2.0
@@ -497,6 +497,9 @@ def build_xray(a):
             g = 0.0 if passed < 0 else 6.0 * (1 - smooth(passed / 36)) + 1.2 * smooth(passed / 12)
             from catapult_hero2 import emit_socket
             emit_socket(m).default_value = g
+        if cam_fn:
+            cam_fn(cam, f)
+            return
         cx = keys(f, [(0, L - 0.6), (CUT_START, L - 0.8), (CUT_END, 0.9), (380, L / 2), (479, L / 2)])
         dist = keys(f, [(0, 3.2), (CUT_END, 3.6), (380, 7.6), (479, 7.2)])
         hgt = keys(f, [(0, 1.5), (CUT_END, 1.7), (380, 3.2), (479, 3.1)])
