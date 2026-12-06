@@ -816,7 +816,7 @@ def shock_cone():
     k.name = "k"
     nt.links.new(bh._math(nt, "SUBTRACT", 1.0, bh._math(nt, "MULTIPLY", lw.outputs["Facing"], k.outputs[0]),
                           clamp=True), mx.inputs["Fac"])
-    em.inputs["Strength"].default_value = 1.6
+    em.inputs["Strength"].default_value = 1.2
     nt.links.new(em.outputs[0], mx.inputs[1])
     nt.links.new(tr.outputs[0], mx.inputs[2])
     nt.links.new(mx.outputs[0], out.inputs["Surface"])
@@ -881,7 +881,7 @@ def build_h3(a):
         m_s.node_tree.nodes["T"].outputs[0].default_value = t + 0.25
         b = smooth((f - ig - 20) / 50)
         m_s.node_tree.nodes["burn"].outputs[0].default_value = b
-        shock.material_slots[0].material.node_tree.nodes["k"].outputs[0].default_value = 0.30 * smooth((f - 30) / 60)
+        shock.material_slots[0].material.node_tree.nodes["k"].outputs[0].default_value = 0.14 * smooth((f - 30) / 60)
         for j, s in sprays:
             on = smooth((f - ig) / 15)
             s.default_value = 8.0 * on
