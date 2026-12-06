@@ -35,6 +35,7 @@ from catapult_hero2 import (  # noqa: E402
     sphere, torus, track_cam, track_obj, world_hdri)
 
 L, R = bh.L, bh.R
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DECK_Z = 8.0                    # deck height above the sea, m (drawn)
 
 
@@ -1665,8 +1666,230 @@ def build_h5c(a):
     render(sc, a, frame, tracked)
 
 
+
+# ---------------------------------------------------------------- the scooter (S43-44): push-starting an old Chetak
+# A photo-scan of a real old Bajaj Chetak ("Scooter_Chetak_Old" by Amal.Kumar, Sketchfab, CC BY 4.0; credited in
+# projects/brahmos-3d/credits.md). The scan's floor patch and the stone under it are cut away, the wheels are cut out
+# of the scan so they can turn. Its schedule is in film frames (no keys): still, pushed from "push-starting", fires on
+# "fires" (a jolt and a puff of two-stroke smoke), then rides off on "rolling".
+CHETAK = os.path.join(ROOT_DIR, "library", "_cache", "model", "chetak_amalkumar.glb")
+SCOOT_W = {"front": (-0.69, -0.335, 0.212, 0.058), "rear": (0.50, -0.26, 0.232, 0.075)}  # (x, y, cut radius, half width)
+# in the scan the front (basket, fender) is at -x; the film turns it round so it rides to +x
+SCOOT_R = 0.22
+
+
+def chetak():
+    """the scan, cleaned, standing on z = 0, front to +x; returns (root, front wheel, rear wheel)"""
+    import bmesh
+    bpy.ops.import_scene.gltf(filepath=CHETAK)
+    imported = [o.name for o in bpy.context.selected_objects if o.type == "EMPTY"]
+    ms = [o for o in bpy.context.selected_objects if o.type == "MESH"]     # the import's own meshes only
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in ms:
+        o.select_set(True)
+    bpy.context.view_layer.objects.active = ms[0]
+    bpy.ops.object.join()
+    o = bpy.context.view_layer.objects.active
+    o.parent = None
+    bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
+    for n in imported:
+        if n in bpy.data.objects:
+            bpy.data.objects.remove(bpy.data.objects[n])
+    bm = bmesh.new()
+    bm.from_mesh(o.data)
+    z0 = min(v.co.z for v in bm.verts)
+
+    def cut(f):
+        c = f.calc_center_median()
+        return (c.z < z0 + 0.034                                     # the scanned floor
+                or (-0.32 < c.x < 0.10 and c.z < z0 + 0.235)         # the stone and the main stand (it rolls)
+                or ((c.x > 0.76 or c.x < -0.92) and c.z < z0 + 0.12))  # loose floor edges
+    bmesh.ops.delete(bm, geom=[f for f in bm.faces if cut(f)], context="FACES")
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context="VERTS")
+    bmesh.ops.translate(bm, vec=Vector((0, 0.27, -z0 + 0.0)), verts=bm.verts)   # centred on y = 0, tyres on z = 0
+    bm.to_mesh(o.data)
+    bm.free()
+    o.name = "chetak"
+    root = bpy.data.objects.new("scooter", None)
+    bpy.context.scene.collection.objects.link(root)
+    o.parent = root
+    wheels = {}
+    for k, (xc, yc, rc, hw) in SCOOT_W.items():
+        yc += 0.27
+        zc = 0.03 + SCOOT_R
+        bpy.ops.object.select_all(action="DESELECT")
+        o.select_set(True)
+        bpy.context.view_layer.objects.active = o
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.mesh.select_all(action="DESELECT")
+        bpy.ops.object.mode_set(mode="OBJECT")
+        for v in o.data.vertices:
+            v.select = math.hypot(v.co.x - xc, v.co.z - zc) < rc and abs(v.co.y - yc) < hw
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.mesh.separate(type="SELECTED")
+        bpy.ops.object.mode_set(mode="OBJECT")
+        w = [x for x in bpy.context.selected_objects if x is not o][0]
+        w.name = f"wheel_{k}"
+        bpy.context.scene.cursor.location = (xc, yc, zc)
+        bpy.ops.object.select_all(action="DESELECT")
+        w.select_set(True)
+        bpy.context.view_layer.objects.active = w
+        bpy.ops.object.origin_set(type="ORIGIN_CURSOR")
+        w.parent = root
+        w.matrix_parent_inverse.identity()
+        w.location = (xc, yc, zc)
+        wheels[k] = w
+    # the scan sits a little proud of the floor after the tyre bottoms went with it
+    root.location.z = -0.03
+    return root, wheels["front"], wheels["rear"], o
+
+
+def puff_mat(name):
+    """two-stroke smoke: a soft blue-grey ball, see-through at its edge; the object colour's red fades it"""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    bsdf = nt.nodes["Principled BSDF"]
+    bsdf.inputs["Base Color"].default_value = (0.30, 0.32, 0.36, 1)
+    bsdf.inputs["Roughness"].default_value = 1.0
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.45
+    core = bh._math(nt, "POWER", bh._math(nt, "SUBTRACT", 1.0, lw.outputs["Facing"], clamp=True), 2.6)
+    oi = nt.nodes.new("ShaderNodeObjectInfo")
+    sep = nt.nodes.new("ShaderNodeSeparateColor")
+    nt.links.new(oi.outputs["Color"], sep.inputs[0])
+    alpha = bh._math(nt, "MULTIPLY", core, sep.outputs[0], clamp=True)
+    tr, mx = nt.nodes.new("ShaderNodeBsdfTransparent"), nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(alpha, mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(bsdf.outputs["BSDF"], mx.inputs[2])
+    nt.links.new(mx.outputs["Shader"], nt.nodes["Material Output"].inputs["Surface"])
+    return m
+
+
+def build_scooter(a):
+    sc, cam = setup(a)
+    bg = CLIP.get("bg", (0.96, 0.56, 0.20))
+    bh.bright_world(sc, bg, hdri=0.9)
+    root, fw, rw, body = chetak()
+    bh.bright_floor("floor", bg, 0.0, centre=(8.0, 0.0), near=9.0, far=34.0, albedo=0.56)
+    # light: a soft warm key from the front-left and above, a white fill from the camera side, a cool rim behind;
+    # big enough to cover the whole ride
+    k1 = light("AREA", (6.0, -7.0, 6.0), (6.0, 0, 0.4), 2600, (1.0, 0.93, 0.84), size=14.0)
+    k2 = light("AREA", (8.0, 6.0, 4.0), (8.0, 0, 0.4), 700, (1.0, 1.0, 1.0), size=16.0)
+    # the floor takes only a high sun (a soft contact shadow under the scooter all along its ride) and the studio map,
+    # so it stays the background's colour; the two big areas light the scooter alone
+    fl = bpy.data.objects["floor"]
+    coll = bpy.data.collections.new("not_floor")
+    coll.objects.link(fl)
+    for lt in (k1, k2):
+        lt.light_linking.receiver_collection = coll
+    for co in coll.collection_objects:
+        co.light_linking.link_state = "EXCLUDE"
+    sun = light("SUN", (0, 0, 10), (0.6, 0.4, 0), 3.2, (1.0, 0.97, 0.92))
+    sun.data.angle = math.radians(14)
+    # a soft contact shadow under the scooter (the studio's light is too soft to draw one): a dark oval that fades
+    # to nothing at its edge, riding with the scooter
+    bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, 0, 0.012))
+    sh = bpy.context.object
+    sh.name = "contact_shadow"
+    sh.scale = (2.3, 0.95, 1)
+    m_sh = bpy.data.materials.new("contact_shadow")
+    m_sh.use_nodes = True
+    nt = m_sh.node_tree
+    nt.nodes.clear()
+    tc, ln = nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeVectorMath")
+    ln.operation = "LENGTH"
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Location"].default_value = (-1.0, -1.0, 0)   # scale then move: uv 0..1 to -1..1
+    mp.inputs["Scale"].default_value = (2.0, 2.0, 0)
+    nt.links.new(tc.outputs["UV"], mp.inputs["Vector"])
+    nt.links.new(mp.outputs["Vector"], ln.inputs[0])
+    fall = nt.nodes.new("ShaderNodeMapRange")
+    fall.interpolation_type = "SMOOTHSTEP"
+    fall.inputs["From Min"].default_value, fall.inputs["From Max"].default_value = 0.15, 1.0
+    fall.inputs["To Min"].default_value, fall.inputs["To Max"].default_value = 0.42, 0.0
+    nt.links.new(ln.outputs["Value"], fall.inputs["Value"])
+    tr, em, mx = nt.nodes.new("ShaderNodeBsdfTransparent"), nt.nodes.new("ShaderNodeEmission"), nt.nodes.new("ShaderNodeMixShader")
+    em.inputs["Color"].default_value = (0.0, 0.0, 0.0, 1)
+    nt.links.new(fall.outputs["Result"], mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    sh.data.materials.append(m_sh)
+    sh.visible_shadow = False
+    f_push, f_fire, f_roll = CLIP["push"], CLIP["fires"], CLIP["rolling"]
+    a1, a2 = 1.0, 3.2                              # m/s^2: pushed by hand, then on its own engine
+    t1 = (f_fire - f_push) / 60
+
+    def dist(f):
+        t = (f - f_push) / 60
+        if t <= 0:
+            return 0.0
+        if t <= t1:
+            return 0.5 * a1 * t * t
+        u = t - t1
+        return 0.5 * a1 * t1 * t1 + a1 * t1 * u + 0.5 * a2 * u * u
+    # the puff: eight soft balls out of the exhaust (behind the engine, low on the right) from "fires", left where
+    # they were made as the scooter goes; each grows and fades over about 1.2 s
+    m_p = puff_mat("puff")
+    puffs = []
+    for i in range(8):
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=1.0)
+        b = bpy.context.object
+        b.name = f"puff_{i}"
+        for poly in b.data.polygons:
+            poly.use_smooth = True
+        b.data.materials.append(m_p)
+        b.visible_shadow = False
+        puffs.append(b)
+    seeds = [(0.13 * i, 0.6 + 0.15 * ((i * 37) % 5), ((i * 53) % 7 - 3) * 0.05) for i in range(8)]
+    emit_at = {}
+    anchor("scooter", lambda: root.matrix_world @ Vector((0.0, 0.0, 0.75)))
+    anchor("exhaust", lambda: root.matrix_world @ Vector((0.80, -0.10, 0.25)))
+
+    def frame(f):
+        d = dist(f)
+        root.location.x = d
+        sh.location.x = d - 0.10
+        ang = d / SCOOT_R
+        fw.rotation_euler = (0, -ang, 0)      # turned round: forward is the scan's -x
+        rw.rotation_euler = (0, -ang, 0)
+        # the jolt when it fires: the body dips at the back and settles (a damped 4 Hz shake over 0.6 s)
+        t = (f - f_fire) / 60
+        jol = math.exp(-t / 0.18) * math.sin(2 * math.pi * 4 * t) if t > 0 else 0.0
+        root.rotation_euler = (0, math.radians(1.2) * jol, math.pi)
+        root.location.z = -0.03 + 0.012 * max(jol, 0)
+        for i, (b, (dt, size, dy)) in enumerate(zip(puffs, seeds)):
+            fe = f_fire + dt * 60
+            age = (f - fe) / 60
+            if age < 0:
+                b.scale = (0.001, 0.001, 0.001)
+                b.color = (0, 0, 0, 1)
+                b.location = (-5, 0, -5)
+                continue
+            if i not in emit_at:
+                emit_at[i] = None
+            x0 = dist(fe) - 0.85
+            k = 1 - math.exp(-age / 0.35)
+            b.location = (x0 - 0.9 * k, -0.05 + dy - 0.25 * k, 0.22 + 0.35 * k)
+            r = 0.06 + size * 0.32 * k
+            b.scale = (r * 1.3, r, r)
+            b.color = (0.45 * (1 - smooth(age / 1.3)), 0, 0, 1)
+        # the camera: low, at the scooter's side and a little ahead, close on the old scooter; it trails as the
+        # scooter rides off, so the scooter pulls ahead and the grid streams past
+        cx = 0.85 * d + keys(f, [(CLIP["start"], 0.0), (f_fire, 0.2), (CLIP["end"], 1.2)])
+        loc = (cx + 2.0, -2.9 + keys(f, [(CLIP["start"], 0.35), (f_fire, 0.0)]), 0.95)
+        aim = (cx + 0.05, 0.0, 0.50)
+        aim_cam(cam, loc, aim, keys(f, [(CLIP["start"], 36), (f_fire, 33), (CLIP["end"], 30)]))
+
+    tracked = track_cam(cam) + track_obj(root, fw, rw, props=("location", "rotation_euler")) + track_obj(sh, props=("location",))
+    tracked += track_obj(*puffs, props=("location", "scale", "color"))
+    render(sc, a, frame, tracked)
+
 SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2, "h3": build_h3, "h4": build_h4, "h5a": build_h5a, "h5b": build_h5b, "h5c": build_h5c,
-         "thumb_flip": lambda a: build_h1b(a, thumb=True),
+         "scooter": build_scooter, "thumb_flip": lambda a: build_h1b(a, thumb=True),
          "thumb_inside": thumb_shot(build_h3), "thumb_engines": thumb_shot(build_h4)}
 
 

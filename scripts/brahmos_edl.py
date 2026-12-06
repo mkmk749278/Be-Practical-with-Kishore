@@ -107,7 +107,8 @@ def clips():
     a7 = S(43)
     blend("c07_still", "h3", a6, a7, [(a6, 0), (a7, a7 - a6)], variant="still", bg=BLUE)
     a8 = S(45)
-    drawn("c08_scooter", "scooter", a7, a8)
+    blend("c08_scooter", "scooter", a7, a8, push=W(43, "push"), fires=W(44, "fires"), rolling=W(44, "rolling"),
+          bg=SAFFRON)
     a9 = S(46)
     blend("c09_fast", "h5a", a8, a9, [(a8, 520), (a9, 520 + a9 - a8)])
     # 4 the handover: booster, burnout, the nozzle out, air in, the ramjet lit in the same chamber

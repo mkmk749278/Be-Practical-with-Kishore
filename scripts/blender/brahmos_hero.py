@@ -389,11 +389,11 @@ def bright_world(sc, bg, hdri=0.8):
     nt.links.new(mx.outputs["Shader"], out.inputs["Surface"])
 
 
-def bright_floor(name, bg, z, centre=(0.0, 0.0), size=400.0, near=9.0, far=40.0, step=1.0):
+def bright_floor(name, bg, z, centre=(0.0, 0.0), size=400.0, near=9.0, far=40.0, step=1.0, albedo=0.86):
     """the floor in the background's own colour: lit near the subject (so it takes soft shadows), a faint grid every
     `step` metres, both melting into the flat colour between `near` and `far` metres from the centre"""
     col = srgb_lin(bg)
-    m = mat(name, tuple(c * 0.86 for c in col), 0.75)
+    m = mat(name, tuple(c * albedo for c in col), 0.75)
     nt = m.node_tree
     N = lambda kind: nt.nodes.new(kind)   # noqa: E731
     tc, sep = N("ShaderNodeTexCoord"), N("ShaderNodeSeparateXYZ")
@@ -425,8 +425,9 @@ def bright_floor(name, bg, z, centre=(0.0, 0.0), size=400.0, near=9.0, far=40.0,
     gw = N("ShaderNodeMath"); gw.operation = "MULTIPLY"
     nt.links.new(mxl.outputs[0], gw.inputs[0]); nt.links.new(gfade.outputs["Result"], gw.inputs[1])
     bsdf = nt.nodes["Principled BSDF"]
+    bsdf.inputs["Specular IOR Level"].default_value = 0.0   # a white sheen from the studio map washed the colour out
     cm = N("ShaderNodeMix"); cm.data_type = "RGBA"
-    cm.inputs[6].default_value = (*[c * 0.86 for c in col], 1)
+    cm.inputs[6].default_value = (*[c * albedo for c in col], 1)
     cm.inputs[7].default_value = (*[min(1.0, c * 1.5 + 0.08) for c in col], 1)
     nt.links.new(gw.outputs[0], cm.inputs["Factor"])
     nt.links.new(cm.outputs[2], bsdf.inputs["Base Color"])

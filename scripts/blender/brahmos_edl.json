@@ -516,10 +516,20 @@
   },
   {
    "name": "c08_scooter",
-   "kind": "remotion",
-   "what": "scooter",
+   "kind": "blender",
+   "shot": "scooter",
+   "variant": "",
    "start": 6387,
-   "end": 6684
+   "end": 6684,
+   "keys": [],
+   "push": 6411,
+   "fires": 6541,
+   "rolling": 6617,
+   "bg": [
+    0.96,
+    0.56,
+    0.2
+   ]
   },
   {
    "name": "c09_fast",
