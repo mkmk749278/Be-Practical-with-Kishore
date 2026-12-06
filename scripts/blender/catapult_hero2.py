@@ -53,6 +53,8 @@ def args():
     ap.add_argument("--noblur", action="store_true")
     ap.add_argument("--gpu", action="store_true", help="render on the NVIDIA GPU with OptiX (Modal; PLAYBOOK §14.1)")
     ap.add_argument("--noise", type=float, default=0.02, help="adaptive sampling noise threshold")
+    ap.add_argument("--clip", default="", help="a film clip from the scene script's edit list (brahmos_film)")
+    ap.add_argument("--jpeg", action="store_true", help="write 8-bit JPEG frames (review cuts: a tenth the bytes)")
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
     return ap.parse_args(argv)
 
@@ -500,18 +502,31 @@ def wing(name, outline_xy, thick, m, z=0.0, dihedral=0.0, side=1):
 
 
 # ---------------------------------------------------------------- render: keyframe every motion, then render
+# A film clip (brahmos_film --clip): REMAP turns an output frame into the scene's own frame, so a shot plays at the
+# pace of its words; ON_FRAME(f) runs after each output frame is set (label anchors); NAME names the files.
+REMAP = None
+ON_FRAME = None
+NAME = None
+
+
 def render(sc, a, frame_fn, tracked):
     """frame_fn(f) sets the scene for frame f; tracked = [(datablock, data_path)] gets a key on every frame, so
     Cycles' motion blur sees the motion between frames."""
     lo, hi = map(int, a.frames.split("-"))
     for f in range(lo - 2, hi + 3):
-        frame_fn(f)
+        frame_fn(REMAP(f) if REMAP else f)
+        if ON_FRAME:
+            ON_FRAME(f)
         for blk, path in tracked:
             blk.keyframe_insert(path, frame=f)
     os.makedirs(a.out, exist_ok=True)
+    if getattr(a, "jpeg", False):
+        sc.render.image_settings.file_format = "JPEG"
+        sc.render.image_settings.quality = 94
+    ext = "jpg" if getattr(a, "jpeg", False) else "png"
     for f in range(lo, hi + 1, a.step):
         sc.frame_set(f)
-        sc.render.filepath = os.path.join(a.out, f"{a.shot}_{f:04d}.png")
+        sc.render.filepath = os.path.join(a.out, f"{NAME or a.shot}_{f:04d}.{ext}")
         bpy.ops.render.render(write_still=True)
         print(f"frame {f}", flush=True)
 

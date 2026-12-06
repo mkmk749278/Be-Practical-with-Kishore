@@ -1,6 +1,7 @@
 # brahmos: second track, PARKED (owner, 6 DEC 2026)
 
-**Status:** parked as the second track. Not active; lch-prachand and the defence-first queue come first. The owner
+**Status (6 DEC, later):** the owner said "continue the BrahMos 3D track": the fetcher and the drawn missile with
+the H2 cutaway are built; see `handoff.md`. Earlier the same day it was parked as the second track. Not active; lch-prachand and the defence-first queue come first. The owner
 decides later whether we build it ("If we do, best will see later").
 
 **What is ready:** `SKETCHFAB_API_TOKEN` is saved in the owner's **Full** cloud environment (not in Default), so a

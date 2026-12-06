@@ -1,0 +1,69 @@
+# Handoff · brahmos-3d (started 6 DEC 2026)
+
+**Where it stands (6 DEC, ~5:15 PM IST):** **narration v1 APPROVED by the owner**; title "How BrahMos Flips Mid-Air at
+Nearly Mach 3" (owner chose "Nearly Mach 3"; BrahMos Aerospace says closer to Mach 2.8); thumbnail 2 reads "NEARLY MACH 3".
+**Audio APPROVED by the owner 6 DEC (~6:10 PM IST), "use as it is": no enhance.** The take `bm_b01.mp3` (4:13, MP3
+128 kbps, mono) is in Drive `brahmos-3d/vo/raw/` and `assets/vo/`; `vo_take_check.py` OK; timings in
+`align/align.json` (lines 35–36, INS Ranvir, to confirm by ear at the build). No named Indian on screen (owner approved
+the narration without one). Second preview batch on the runners.
+
+**Previews (6 DEC, ~6:45 PM IST):** all 8 shots checked on the runners and sent to the owner as one silent reel
+(Drive `brahmos-3d/previews/brahmos_3d_preview_reel.mp4`, 80 s) with the three thumbnails (Drive `thumbnails/`:
+`thumb_main_90_flip.jpg`, `thumb_b_nearly_mach3.jpg`, `thumb_c_2_engines.jpg`). Fixed on the way: the h1b smoke ribbon
+(degenerate segment rotation under motion blur), h5c heads ahead of their lines (now by distance).
+**Next:** the 720p review cut on the take (4:13): the shots run about 80 s at real time, so each is re-timed and
+lengthened to its narration lines from `align/align.json`, with Remotion labels and music.
+
+**Main thumbnail LOCKED by the owner (6 DEC ~7:30 PM IST): "NEARLY MACH 3"** (the inside cutaway,
+`thumb_b_nearly_mach3.jpg` → `thumbnails/thumb_main_nearly_mach3.jpg`); "90° FLIP" and "2 ENGINES" are the Test & Compare
+challengers. The owner: "continue to render in 720".
+
+**Gemini's reel review (owner's screenshot, 6 DEC ~7:02 PM IST): 9/10, two notes.** (1) Edit: cut h1a about 0.3 s
+earlier, into h1b before the missile leaves the top of the frame (do in the cut). (2) h4's sea was a flat gradient: fixed
+in code (`aerial_sea`: swells and wind patches readable from 4 km, haze to the horizon, the sea sliding past at about
+Mach 2), checked on CPU frames 100/400/700. Gemini's label list for the cut: SEEKER, WARHEAD, LIQUID FUEL, SOLID
+BOOSTER, 30 KM WARNING, 300 KM vs 120 KM.
+
+**Earlier (6 DEC, ~6:15 PM IST draft note):** all eight shots and three thumbnail bases are built in code and
+checked in CPU previews; a preview run is on the runners. Earlier (~2:30 PM IST): the owner's production spec is the plan (`plan.md`, given 6 DEC: "treat
+this as the fully polished version"; "polish everything in code first, then only render"). Facts gathered
+(`claims.csv`, gate passes), narration v1 written (`vo.txt`, `narration.md`), awaiting the owner's approval. The 3D
+shots are being built from `scripts/blender/brahmos_hero.py` (the pilot in `projects/brahmos/`), checked on CPU here.
+
+## Render plan (owner, 6 DEC: "can we use GitHub runners, all free now")
+- Measured: one final-quality 1080p frame (96 samples) takes about 170 s on a 4-core runner, 7 s on a Modal L4.
+- Previews and the 720p review cut on the GitHub runners (public repo: free), never more than 18 at once.
+- No GPU spend until the owner approves the 720p cut; then the 4K master on Modal (about US$40–45) or on runners
+  (about 3 days of waves): the owner's choice then.
+
+## Shots in code (`scripts/blender/brahmos_film.py`, polished in CPU previews 6 DEC)
+Every cutaway and diagram carries `3D ILLUSTRATION` in Remotion; the diagrams also `CURVE EXAGGERATED` /
+`HEIGHTS EXAGGERATED`, and H5b/H5c their claim labels (B18, B19 OUR CALCULATION; B20 attributed).
+- `h1a` (0–239): a ship's launcher deck at noon (drawn: cells, doors, portholes, mast), the hatch, the gas burst,
+  the missile thrown clear, the motor lights, the camera tilts up and lets it climb out of frame.
+- `h1b` (0–399): a crane rising beside the climb; the cap's jet pitches it flat (95–225), the cap is thrown off (250),
+  the booster lights (262); a long lens tracks it away; a soft trail along its true path.
+- `h2` (0–479): the cutaway in the 3/4 hero view, key eased 20%.
+- `h3` (0–899): the ramjet: the open missile, booster gone; streamlines arrive from ahead (dashes move at the local air
+  speed: they bunch where the air is squeezed, blue to warm), cross a drawn shock cone, go down the duct, meet the fuel
+  spray (570) and burn; no fan anywhere; the camera runs nose to chamber, then wide.
+- `h4` (0–779): in flight high over the sea, cut open: the booster burns inside the chamber (its star bore widening),
+  burns out (300), its nozzle drops out of the tail (340), air comes down the duct, the injectors spray (430), the same
+  chamber lights as a ramjet (455).
+- `h5a` (0–479): 5 m over the sea at dusk at 950 m/s; true motion blur on the water (the ocean hops whole tiles).
+- `h5b` (0–719): the radar-horizon diagram: a slab of the curve, the ship's radar 4 units up, the line of sight
+  touching the curve; the missile at the height that keeps the true 20.6 : 9.2 km ratio comes over the line where the
+  real numbers put it (a ring marks the moment).
+- `h5c` (0–779): thick air: the air's glow fading with height; two paths drawn at the published ranges (300 high then
+  low, 120 low), the same pace, the low one ending first.
+- Thumbnail bases from the film's own shots (no photo, no AI image): `thumb_flip` (H1b at 160, dusk, dark sea),
+  `thumb_inside` (H3 at 700), `thumb_engines` (H4 at 200: the whole missile open, the booster burning inside the ramjet's own tube). Words added after.
+
+## Runner preview (6 DEC, ~6:15 PM IST)
+Every shot at 960×540, 24 samples, every 4th frame, and the three thumbnails at 2560×1440, 128 samples: 18 jobs
+(`blender-render.yml`, branch `claude/brahmos-3d-track-uhtemz`); frames to Drive `English/brahmos-3d/renders/<shot>/`.
+
+## Next, in order
+1. The owner approves the narration (or asks for changes), then the take in the ElevenLabs app.
+2. Check the runner preview (contact sheets, clips), fix, send to the owner with the narration.
+3. The take fixes shot lengths; the 3D renders on runners at 720p for the review cut.

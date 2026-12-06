@@ -1,0 +1,94 @@
+# A film's Blender clips on Modal L4 GPUs from its edit list (brahmos-3d, 6 DEC 2026; PLAYBOOK §14.1): the runner only
+# launches, Modal renders every clip in chunks, the runner encodes each clip and puts it in Drive
+# Creator/English/<slug>/render-media/clips/ (where remotion-render pulls its media) with its label anchors.
+# Bench first (clips: one short clip) and state the cost; the owner approves any paid run.
+# Needs repo secrets MODAL_TOKEN_ID, MODAL_TOKEN_SECRET and GDRIVE_RCLONE_TOKEN.
+name: modal-film
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: film folder
+        default: brahmos-3d
+      script:
+        description: scripts/blender/<name>.py
+        default: brahmos_film
+      edl:
+        description: the edit list
+        default: scripts/blender/brahmos_edl.json
+      clips:
+        description: "all, or clip names joined by commas"
+        default: all
+      step:
+        description: "2 = 30 fps (review cut), 1 = 60 fps (master)"
+        default: "2"
+      chunk:
+        description: output frames per L4 container
+        default: "90"
+      extra:
+        description: extra args for the scene script
+        default: "--w 1280 --h 720 --samples 32 --bounces 6"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: modal-film-${{ inputs.slug }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+    steps:
+      - name: Secrets present
+        run: |
+          for s in MODAL_TOKEN_ID MODAL_TOKEN_SECRET GDRIVE_RCLONE_TOKEN; do
+            [ -n "${!s}" ] || { echo "::error::repo secret $s is missing"; miss=1; }
+          done
+          [ -z "${miss:-}" ]
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: "3.13"
+      - run: pip install modal==1.6.4
+      - name: Render on Modal
+        run: >
+          modal run tools/modal/blender.py::film --script "${{ inputs.script }}" --edl "${{ inputs.edl }}"
+          --clips "${{ inputs.clips }}" --step ${{ inputs.step }} --chunk ${{ inputs.chunk }}
+          --extra "${{ inputs.extra }}" --outdir out
+      - name: Encode each clip, anchors beside it
+        run: |
+          command -v ffmpeg > /dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          fps=$(( 60 / ${{ inputs.step }} ))
+          mkdir -p media/clips media/anchors
+          for d in out/*/; do
+            c=$(basename "$d")
+            ffmpeg -v error -framerate $fps -pattern_type glob -i "$d/*.jpg" -c:v libx264 -crf 16 -preset slow \
+              -pix_fmt yuv420p -g 30 -maxrate 14M -bufsize 28M -movflags +faststart "media/clips/$c.mp4"
+            python3 - "$d" "media/anchors/$c.json" <<'EOF'
+          import json, pathlib, sys
+          merged = {}
+          for p in sorted(pathlib.Path(sys.argv[1]).glob("*_anchors_*.json")):
+              for k, t in json.loads(p.read_text()).items():
+                  merged.setdefault(k, {}).update(t)
+          pathlib.Path(sys.argv[2]).write_text(json.dumps(merged))
+          EOF
+            echo "$c: $(ls "$d"/*.jpg | wc -l) frames, $(du -h "media/clips/$c.mp4" | cut -f1)"
+          done
+      - uses: actions/upload-artifact@v4.6.2
+        with:
+          name: anchors
+          path: media/anchors/
+      - uses: actions/upload-artifact@v4.6.2
+        with:
+          name: contact
+          path: out/*/*_0000.jpg
+      - name: Clips to Drive
+        run: |
+          scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/render-media/clips" media/clips/*.mp4
+          scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/render-media/anchors" media/anchors/*.json
