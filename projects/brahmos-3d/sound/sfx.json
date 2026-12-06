@@ -148,6 +148,14 @@
    "why": "it drops to five metres"
   },
   {
+   "at": "w:75:pulls-0.3",
+   "sfx": "roar",
+   "to": "e:76+0.4",
+   "gain_db": -31,
+   "lowpass": 1400,
+   "why": "thick air: the low missile ploughs through the crowd, its flame growing"
+  },
+  {
    "at": "s:83",
    "sfx": "glint",
    "gain_db": -35,

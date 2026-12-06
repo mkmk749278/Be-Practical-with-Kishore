@@ -45,11 +45,29 @@ export const anchorAt = (clip: string, name: string, f: number): {x: number; y: 
 	if (!a || !b) return null;
 	const t = hi > lo ? (rel - lo) / (hi - lo) : 0;
 	if (a[2] < 0.5 || b[2] < 0.5) return null;
-	return {x: (a[0] + (b[0] - a[0]) * t) * W, y: (a[1] + (b[1] - a[1]) * t) * H};
+	const s = driftAt(clip, rel);
+	return {x: W / 2 + ((a[0] + (b[0] - a[0]) * t) * W - W / 2) * s, y: H / 2 + ((a[1] + (b[1] - a[1]) * t) * H - H / 2) * s};
 };
 
-export type Pt = {clip: string; name: string} | {x: number; y: number};
-export const ptAt = (p: Pt, f: number): {x: number; y: number} | null => ('clip' in p ? anchorAt(p.clip, p.name, f) : p);
+/** a slow push-in on the diagram clips whose 3D camera holds still for seconds (r01 review: no still over 1.5 s);
+ * the clip's picture and its anchors scale together about the frame's centre */
+export const DRIFT: Record<string, number> = {c17_radar: 0.06, c19_trade: 0.05};
+export const driftAt = (clip: string, rel: number): number => {
+	const z = DRIFT[clip];
+	if (!z) return 1;
+	const c = clipOf(clip);
+	return 1 + z * Math.min(1, Math.max(0, rel / (c.end - c.start - 1)));
+};
+
+export type Pt = {clip: string; name: string} | {x: number; y: number} | {a: Pt; b: Pt; t: number};
+export const ptAt = (p: Pt, f: number): {x: number; y: number} | null => {
+	if ('a' in p) {
+		const pa = ptAt(p.a, f);
+		const pb = ptAt(p.b, f);
+		return pa && pb ? {x: pa.x + (pb.x - pa.x) * p.t, y: pa.y + (pb.y - pa.y) * p.t} : null;
+	}
+	return 'clip' in p ? anchorAt(p.clip, p.name, f) : p;
+};
 
 /** the honesty tag, top-left, all film long (every shot is our 3D illustration) */
 export const Honesty: React.FC<{text: string; y?: number}> = ({text, y = 52}) => (
@@ -61,7 +79,8 @@ export const Honesty: React.FC<{text: string; y?: number}> = ({text, y = 52}) =>
 export const Tag: React.FC<{at: number; on: Pt; text: string; sub?: string; dx?: number; dy?: number; size?: number}> = ({at, on, text, sub, dx = 150, dy = -120, size = 46}) => {
 	const f = useCurrentFrame();
 	const p = ptAt(on, f);
-	if (!p || f < at) return null;
+	// a point that has left the frame takes its tag with it (no line from off screen)
+	if (!p || f < at || p.x < 24 || p.x > W - 24 || p.y < 24 || p.y > H - 24) return null;
 	const line = tw(f, at, at + 12, 0, 1, ez.arrive);
 	const box = tw(f, at + 6, at + 20, 0, 1, ez.arrive);
 	const subK = tw(f, at + 14, at + 28, 0, 1, ez.arrive);

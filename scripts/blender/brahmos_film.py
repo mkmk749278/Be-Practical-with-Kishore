@@ -1667,6 +1667,162 @@ def build_h5c(a):
 
 
 
+# ---------------------------------------------------------------- thick air (S72-76), the Telly way (r01 review, 6 DEC)
+# A tall glass column of air standing in a bright sky-blue studio, sea level at its foot and 15 km at its top. Its
+# molecules thin out with height the way the real air does: the density falls six-fold from the foot to the top
+# (B21: more than six times thicker at sea level than 15 km up), so the dots crowd at the bottom. Two equal boxes, one
+# at each end, light up on "sea level" and "fifteen" so the count can be seen. Then two missiles cross at the same pace,
+# one low through the crowd, one high through the thin top: the low one shoulders the dots aside and burns a bigger
+# flame to keep its pace (S75-76). All drawn: 3D ILLUSTRATION; heights not to scale.
+AIR_W, AIR_H, AIR_D = 15.0, 9.0, 0.9          # the column, m (drawn)
+AIR_N = 560                                    # molecules in all
+AIR_HS = AIR_H / math.log(6.3)                 # scale height: the top is 6.3 times thinner than the foot
+
+
+def build_air(a):
+    import random
+    sc, cam = setup(a)
+    bg = CLIP.get("bg", (0.30, 0.62, 0.90))
+    bh.bright_world(sc, bg, hdri=0.9)
+    bh.bright_floor("floor", bg, 0.0, centre=(0.0, 0.0), near=12.0, far=40.0, albedo=0.56)
+    k1 = light("AREA", (-6.0, -12.0, 12.0), (0.0, 0, 3.0), 5200, (1.0, 0.95, 0.88), size=16.0)
+    k2 = light("AREA", (8.0, -10.0, 4.0), (0.0, 0, 3.0), 1600, (1.0, 1.0, 1.0), size=16.0)
+    fl = bpy.data.objects["floor"]
+    coll = bpy.data.collections.new("not_floor")
+    coll.objects.link(fl)
+    for lt in (k1, k2):
+        lt.light_linking.receiver_collection = coll
+    for co in coll.collection_objects:
+        co.light_linking.link_state = "EXCLUDE"
+    sun = light("SUN", (0, 0, 10), (0.4, 0.3, 0), 2.6, (1.0, 0.97, 0.92))
+    sun.data.angle = math.radians(14)
+    x0, z0 = -AIR_W / 2, 0.35
+    # the glass: a pale back panel and twelve bright edges
+    m_edge = mat("air_edge", (0.95, 0.97, 1.0), 0.3, emit=(0.85, 0.92, 1.0), strength=0.6)
+    m_back, _, _ = glow_mat("air_back", (0.80, 0.90, 1.0), 0.35, 0.18)
+    bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, AIR_D / 2 + 0.01, z0 + AIR_H / 2), rotation=(math.pi / 2, 0, 0))
+    back = bpy.context.object
+    back.name = "air_back"
+    back.scale = (AIR_W, AIR_H, 1)
+    back.data.materials.append(m_back)
+    back.visible_shadow = False
+    ex, ey, ez_ = AIR_W / 2, AIR_D / 2, AIR_H
+    corners = [Vector((sx * ex, sy * ey, z0 + sz * ez_)) for sx in (-1, 1) for sy in (-1, 1) for sz in (0, 1)]
+    for i, p in enumerate(corners):
+        for q in corners[i + 1:]:
+            d = q - p
+            if sum(1 for c in d if abs(c) > 1e-6) != 1:
+                continue
+            o = cyl(f"air_edge_{i}_{len(bpy.data.objects)}", tuple((p + q) / 2), 0.035, d.length, m_edge,
+                    rot=d.to_track_quat("Z", "Y").to_euler(), verts=12)
+            o.visible_shadow = False
+    # the plinth the column stands on (every object on a base)
+    box("air_plinth", (0, 0, z0 / 2), (AIR_W + 0.6, AIR_D + 0.6, z0), mat("plinth", (0.16, 0.20, 0.27), 0.5))
+    # height ticks on the left edge: five steps of 3 km
+    for k in range(1, 5):
+        cyl(f"air_tick_{k}", (x0 - 0.18, -ey, z0 + AIR_H * k / 5), 0.03, 0.36, m_edge, rot=(0, math.pi / 2, 0), verts=8)
+    # the molecules: heights drawn from the falling density (inverse of its cumulative), seeded
+    rnd = random.Random(29)
+    m_mol = mat("molecule", (0.95, 0.97, 1.0), 0.32, emit=(0.80, 0.90, 1.0), strength=0.25)
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=0.10)
+    proto = bpy.context.object
+    proto.data.materials.append(m_mol)
+    for poly in proto.data.polygons:
+        poly.use_smooth = True
+    top = 1 - math.exp(-AIR_H / AIR_HS)
+    mols = []
+    for i in range(AIR_N):
+        z = -AIR_HS * math.log(1 - rnd.random() * top)
+        home = Vector((x0 + 0.15 + rnd.random() * (AIR_W - 0.3), -ey + 0.12 + rnd.random() * (AIR_D - 0.24), z0 + 0.12 + min(z, AIR_H - 0.24)))
+        o = proto.copy()
+        o.name = f"mol_{i}"
+        sc.collection.objects.link(o)
+        o.visible_shadow = False
+        mols.append((o, home, rnd.random() * 6.28, rnd.random() * 6.28, 0.6 + 0.8 * rnd.random()))
+    bpy.data.objects.remove(proto)
+    # the two sample boxes (equal size): the bottom and the top 1.2 m of the column
+    m_box, box_k, box_a = glow_mat("sample", (1.0, 0.62, 0.12), 2.2, 0.0)
+    samples = []
+    BXC = -3.0
+    for nm, zc in (("sample_lo", z0 + 0.75), ("sample_hi", z0 + AIR_H - 0.75)):
+        parts = []
+        bx, bz = 1.8, 1.5
+        for sx in (-1, 1):
+            for sz_ in (-1, 1):
+                parts.append(cyl(f"{nm}_v{sx}{sz_}", (BXC + sx * bx / 2, -ey - 0.02, zc + sz_ * 0.0), 0.03, bz, m_box, verts=8))
+        for sz_ in (-1, 1):
+            parts.append(cyl(f"{nm}_h{sz_}", (BXC, -ey - 0.02, zc + sz_ * bz / 2), 0.03, bx, m_box, rot=(0, math.pi / 2, 0), verts=8))
+        for p_ in parts:
+            p_.visible_shadow = False
+        samples.append(parts)
+    # the two missiles, a third of full size, crossing at the same pace
+    lo, hi = missile(cap=False), missile(cap=False)
+    for ms in (lo, hi):
+        ms["root"].scale = (0.5, 0.5, 0.5)
+        for k in ms["shock_k"]:
+            k.default_value = 0.0
+        for o in ms["shock"]:
+            o.scale = (1e-4,) * 3
+    y_m = 0.0
+    z_lo, z_hi = z0 + 0.9, z0 + AIR_H - 0.9
+    f_sea, f_15, f_back, f_fuel = CLIP["sea"], CLIP["fifteen"], CLIP["back"], CLIP["fuel"]
+    f_go = f_back - 40
+    speed = (AIR_W / 2 + 4.0) / max(1, f_fuel - f_go)   # m a frame: the middle of the column on "burns"
+    anchor("sea", fixed(BXC - 0.7, -ey, z0 + 0.75))
+    anchor("high", fixed(BXC - 0.7, -ey, z0 + AIR_H - 0.75))
+    anchor("low_m", lambda: lo["root"].matrix_world.translation + Vector((-0.4, 0, 0.0)))
+    anchor("high_m", lambda: hi["root"].matrix_world.translation.copy())
+
+    def frame(f):
+        t = f / 60
+        xm = -ex - 4.0 + speed * max(0, f - f_go)
+        lo["root"].location = (xm, y_m, z_lo)
+        hi["root"].location = (xm, y_m, z_hi)
+        # the flames: the same pace, but the low one burns harder (S76 "fighting it burns fuel")
+        burn = smooth((f - f_fuel + 10) / 30)
+        set_plume(lo, 3.0 + 4.0 * burn, 10.0 + 16.0 * burn)
+        set_plume(hi, 3.0, 10.0)
+        for (o, home, p1, p2, amp) in mols:
+            # a gentle jiggle (air is never still), then the low missile's bow wave pushing the crowd aside
+            j = Vector((math.sin(t * 1.7 * amp + p1), 0.4 * math.sin(t * 1.3 + p2), math.cos(t * 1.9 * amp + p2))) * 0.06
+            d = home + j - Vector((xm + 2.1, y_m, z_lo))
+            if abs(home.z - z_lo) < 2.2:
+                ahead = d.x
+                w = math.exp(-(d.y * d.y + d.z * d.z) / 1.1) * (1 / (1 + math.exp(-ahead * 3)))
+                push = math.exp(-max(0, ahead) / 1.6) * w
+                rad = Vector((0, d.y, d.z))
+                if rad.length < 1e-3:
+                    rad = Vector((0, 0, 1))
+                j += rad.normalized() * 1.1 * push + Vector((0.9 * push, 0, 0))
+            o.location = home + j
+        for parts, f0 in ((samples[0], f_sea), (samples[1], f_15)):
+            on = smooth((f - f0) / 18) * (1 - smooth((f - f_go) / 30))
+            for p_ in parts:
+                p_.scale = (1.0, 1.0, max(1e-3, on))
+        box_a.default_value = 1.0
+        # the camera: close on the crowded foot ("thick air, the kind you breathe"), up to the whole column on "fifteen",
+        # then wide and a little lower for the two missiles
+        u1 = keys(f, [(CLIP["start"], 0.0), (f_sea, 0.35), (f_15 + 30, 1.0)])
+        u2 = keys(f, [(f_go - 20, 0.0), (CLIP["end"], 1.0)])
+        zc = 1.6 + 3.4 * u1 - 0.3 * u2
+        dist = 8.5 + 9.5 * u1 + 1.0 * u2
+        cx = -2.5 + 2.5 * u1 + 0.8 * u2
+        loc_w = Vector((cx + 1.5, -dist, zc + 0.6 + 0.8 * (1 - u1)))
+        aim_w = Vector((cx, 0, zc))
+        # from "pulls you back": alongside the low missile, close, so the crowd it shoulders aside is plain
+        u3 = keys(f, [(f_go - 10, 0.0), (f_go + 50, 1.0)])
+        loc_f = Vector((xm - 1.2, -7.0, z_lo + 1.4))
+        aim_f = Vector((xm - 0.4, 0, z_lo + 0.1))
+        aim_cam(cam, tuple(loc_w.lerp(loc_f, u3)), tuple(aim_w.lerp(aim_f, u3)), 35)
+
+    tracked = track_cam(cam) + track_obj(lo["root"], hi["root"], props=("location",))
+    tracked += track_obj(*[m[0] for m in mols], props=("location",))
+    tracked += track_obj(*[p_ for ps in samples for p_ in ps], props=("scale",))
+    for ms in (lo, hi):
+        tracked += track_obj(ms["plume"], props=("location", "scale")) + [(ms["plume_k"], "default_value")]
+    render(sc, a, frame, tracked)
+
+
 # ---------------------------------------------------------------- the scooter (S43-44): push-starting an old Chetak
 # A photo-scan of a real old Bajaj Chetak ("Scooter_Chetak_Old" by Amal.Kumar, Sketchfab, CC BY 4.0; credited in
 # projects/brahmos-3d/credits.md). The scan's floor patch and the stone under it are cut away, the wheels are cut out
@@ -2097,7 +2253,7 @@ def build_globe(a):
     render(sc, a, frame, tracked)
 
 SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2, "h3": build_h3, "h4": build_h4, "h5a": build_h5a, "h5b": build_h5b, "h5c": build_h5c,
-         "scooter": build_scooter, "globe": build_globe, "thumb_flip": lambda a: build_h1b(a, thumb=True),
+         "scooter": build_scooter, "globe": build_globe, "air": build_air, "thumb_flip": lambda a: build_h1b(a, thumb=True),
          "thumb_inside": thumb_shot(build_h3), "thumb_engines": thumb_shot(build_h4)}
 
 
