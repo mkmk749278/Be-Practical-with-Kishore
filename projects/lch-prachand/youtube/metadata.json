@@ -12,10 +12,10 @@
   }
  ],
  "thumbnails": {
-  "main": "assets/thumbs/thumb_a_this_high_clean.jpg (Drive)",
+  "main": "assets/thumbs/thumb_a_this_high_clean.jpg",
   "challengers": [
-   "assets/thumbs/thumb_b_less_air_clean.jpg (Drive)",
-   "assets/thumbs/thumb_c_born_at_kargil_clean.jpg (Drive)"
+   "assets/thumbs/thumb_b_less_air_clean.jpg",
+   "assets/thumbs/thumb_c_born_at_kargil_clean.jpg"
   ],
   "sources": "owner's Gemini thumbnails from the plan concept, mark removed (PLAYBOOK §15.2); not used inside the film"
  },
@@ -54,7 +54,7 @@
   "id": "PLYqsLgsTPCfg",
   "title": "Practical India | Hard Truths, Simply Explained"
  },
- "slot_ist": "PROPOSED 2026-12-09 11:00 (owner to confirm; no upload without the owner)",
+ "slot_ist": "2026-12-06 19:00 IST (owner, 6 DEC: \"4k approved, schedule for today 07:00pm\")",
  "category_id": "28",
  "default_language": "en",
  "default_audio_language": "en",
