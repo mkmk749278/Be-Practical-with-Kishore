@@ -365,7 +365,8 @@ def star_core(name, xc, length, points=6, r_in=0.06, r_out=0.13):
 # ---------------------------------------------------------------- the studio
 def studio(sc, key_scale=1.0, hdri=0.10):
     world_hdri(sc, "studio_small_09", strength=hdri, bg_strength=0.0)
-    m_floor = mat("floor", (0.012, 0.0125, 0.014), 0.42, coat=0.15)
+    # no clear coat: a sharp coat mirrored the studio map's ceiling grid as a dotted pattern at full resolution
+    m_floor = mat("floor", (0.012, 0.0125, 0.014), 0.55, coat=0.0)
     cyl("floor", (L / 2, 0, -0.91), 120.0, 0.02, m_floor, verts=128)
     # the floor fades to black with distance, so there is no horizon line behind the missile
     nt = m_floor.node_tree
