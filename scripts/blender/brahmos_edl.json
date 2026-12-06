@@ -429,6 +429,11 @@
    "cars": [
     1895,
     2239
+   ],
+   "bg": [
+    0.16,
+    0.64,
+    0.66
    ]
   },
   {
@@ -479,6 +484,11 @@
      6139,
      899
     ]
+   ],
+   "bg": [
+    0.2,
+    0.34,
+    0.78
    ]
   },
   {
@@ -497,14 +507,29 @@
      6387,
      248
     ]
+   ],
+   "bg": [
+    0.2,
+    0.34,
+    0.78
    ]
   },
   {
    "name": "c08_scooter",
-   "kind": "remotion",
-   "what": "scooter",
+   "kind": "blender",
+   "shot": "scooter",
+   "variant": "",
    "start": 6387,
-   "end": 6684
+   "end": 6684,
+   "keys": [],
+   "push": 6411,
+   "fires": 6541,
+   "rolling": 6617,
+   "bg": [
+    0.96,
+    0.56,
+    0.2
+   ]
   },
   {
    "name": "c09_fast",
@@ -590,10 +615,16 @@
   },
   {
    "name": "c12_ranvir",
-   "kind": "remotion",
-   "what": "ranvir",
+   "kind": "blender",
+   "shot": "globe",
+   "variant": "ranvir",
    "start": 8946,
-   "end": 9702
+   "end": 9702,
+   "keys": [],
+   "ranvir": 9327,
+   "bay": 9396,
+   "date": 9150,
+   "noon": 9479
   },
   {
    "name": "c13_up",
@@ -787,14 +818,22 @@
      13725,
      -0.05
     ]
+   ],
+   "bg": [
+    0.86,
+    0.3,
+    0.3
    ]
   },
   {
    "name": "c21_philippines",
-   "kind": "remotion",
-   "what": "philippines",
+   "kind": "blender",
+   "shot": "globe",
+   "variant": "philippines",
    "start": 13725,
-   "end": 13864
+   "end": 13864,
+   "keys": [],
+   "coast": 13829
   },
   {
    "name": "c22_rocket",
@@ -887,6 +926,11 @@
      15388,
      759.64
     ]
+   ],
+   "bg": [
+    0.2,
+    0.34,
+    0.78
    ]
   }
  ]

@@ -35,6 +35,7 @@ from catapult_hero2 import (  # noqa: E402
     sphere, torus, track_cam, track_obj, world_hdri)
 
 L, R = bh.L, bh.R
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DECK_Z = 8.0                    # deck height above the sea, m (drawn)
 
 
@@ -730,6 +731,34 @@ def build_h1b(a, thumb=False):
 
 
 # ---------------------------------------------------------------- H2: the cutaway, 3/4 hero view
+ROOMS = {"seeker": (bh.Z_SEEK, "seek"), "warhead": (bh.Z_WAR, "war"), "fuel": (bh.Z_FUEL, "fuel"),
+         "chamber": (bh.Z_CHAM, "cham"), "booster": ((0.25, 2.3), "boost")}
+ROOM_COL = {"seek": (0.15, 0.55, 1.0), "war": (1.0, 0.45, 0.05), "fuel": (0.10, 0.95, 0.45),
+            "cham": (1.0, 0.15, 0.10), "boost": (1.0, 0.85, 0.10)}
+
+
+def room_glow():
+    """the Telly way of naming a part: the room the voice names lights up in its own colour, a translucent glowing
+    sleeve inside the hull, on from its label's word to the end of its window (CLIP["labels"], film frames)"""
+    sleeves = []
+    for key, text, f0, f1 in CLIP.get("labels", []):
+        (xa, xb), z = ROOMS[key]
+        r = R - 0.035 if z != "boost" else 0.17
+        m_, k_, a_ = glow_mat(f"room_{key}", ROOM_COL[z], 2.2, 0.0)
+        o = cyl(f"room_{key}", ((xa + xb) / 2, 0, 0), r, (xb - xa) - 0.04, m_, rot=(0, math.pi / 2, 0), verts=96)
+        o.visible_shadow = False
+        sleeves.append((f0, f1, k_, a_))
+
+    def frame(f):
+        for f0, f1, k_, a_ in sleeves:
+            on = smooth((f - f0) / 14) * (1 - smooth((f - f1 + 20) / 20))
+            a_.default_value = 0.55 * on
+            k_.default_value = 2.2 * on
+
+    tracked = [(k_, "default_value") for *_, k_, a_ in sleeves] + [(a_, "default_value") for *_, a_ in sleeves]
+    return frame, tracked
+
+
 def build_h2(a):
     """bh.build_xray with the hero camera and the key eased 20% (the owner's two v2 upgrades)"""
     bh_cam = {}
@@ -756,7 +785,8 @@ def build_h2(a):
             loc, aim, lens = cam_path(f, cams)
             aim_cam(cam, loc, aim, lens)
 
-        bh.build_xray(a, cam_fn=walk_cam, key_scale=0.8, hdri=0.04, cut_fn=lambda f: keys(f, [tuple(c) for c in cuts]))
+        bh.build_xray(a, cam_fn=walk_cam, key_scale=0.8, hdri=0.04, cut_fn=lambda f: keys(f, [tuple(c) for c in cuts]),
+                      extra=room_glow)
         return
     bh.build_xray(a, cam_fn=hero_cam, key_scale=0.8, hdri=0.04)
 
@@ -1636,8 +1666,438 @@ def build_h5c(a):
     render(sc, a, frame, tracked)
 
 
+
+# ---------------------------------------------------------------- the scooter (S43-44): push-starting an old Chetak
+# A photo-scan of a real old Bajaj Chetak ("Scooter_Chetak_Old" by Amal.Kumar, Sketchfab, CC BY 4.0; credited in
+# projects/brahmos-3d/credits.md). The scan's floor patch and the stone under it are cut away, the wheels are cut out
+# of the scan so they can turn. Its schedule is in film frames (no keys): still, pushed from "push-starting", fires on
+# "fires" (a jolt and a puff of two-stroke smoke), then rides off on "rolling".
+CHETAK = os.path.join(ROOT_DIR, "library", "_cache", "model", "chetak_amalkumar.glb")
+SCOOT_W = {"front": (-0.69, -0.335, 0.212, 0.058), "rear": (0.50, -0.26, 0.232, 0.075)}  # (x, y, cut radius, half width)
+# in the scan the front (basket, fender) is at -x; the film turns it round so it rides to +x
+SCOOT_R = 0.22
+
+
+def chetak():
+    """the scan, cleaned, standing on z = 0, front to +x; returns (root, front wheel, rear wheel)"""
+    import bmesh
+    bpy.ops.import_scene.gltf(filepath=CHETAK)
+    imported = [o.name for o in bpy.context.selected_objects if o.type == "EMPTY"]
+    ms = [o for o in bpy.context.selected_objects if o.type == "MESH"]     # the import's own meshes only
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in ms:
+        o.select_set(True)
+    bpy.context.view_layer.objects.active = ms[0]
+    bpy.ops.object.join()
+    o = bpy.context.view_layer.objects.active
+    o.parent = None
+    bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
+    for n in imported:
+        if n in bpy.data.objects:
+            bpy.data.objects.remove(bpy.data.objects[n])
+    bm = bmesh.new()
+    bm.from_mesh(o.data)
+    z0 = min(v.co.z for v in bm.verts)
+
+    def cut(f):
+        c = f.calc_center_median()
+        return (c.z < z0 + 0.034                                     # the scanned floor
+                or (-0.32 < c.x < 0.10 and c.z < z0 + 0.235)         # the stone and the main stand (it rolls)
+                or ((c.x > 0.76 or c.x < -0.92) and c.z < z0 + 0.12))  # loose floor edges
+    bmesh.ops.delete(bm, geom=[f for f in bm.faces if cut(f)], context="FACES")
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context="VERTS")
+    bmesh.ops.translate(bm, vec=Vector((0, 0.27, -z0 + 0.0)), verts=bm.verts)   # centred on y = 0, tyres on z = 0
+    bm.to_mesh(o.data)
+    bm.free()
+    o.name = "chetak"
+    root = bpy.data.objects.new("scooter", None)
+    bpy.context.scene.collection.objects.link(root)
+    o.parent = root
+    wheels = {}
+    for k, (xc, yc, rc, hw) in SCOOT_W.items():
+        yc += 0.27
+        zc = 0.03 + SCOOT_R
+        bpy.ops.object.select_all(action="DESELECT")
+        o.select_set(True)
+        bpy.context.view_layer.objects.active = o
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.mesh.select_all(action="DESELECT")
+        bpy.ops.object.mode_set(mode="OBJECT")
+        for v in o.data.vertices:
+            v.select = math.hypot(v.co.x - xc, v.co.z - zc) < rc and abs(v.co.y - yc) < hw
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.mesh.separate(type="SELECTED")
+        bpy.ops.object.mode_set(mode="OBJECT")
+        w = [x for x in bpy.context.selected_objects if x is not o][0]
+        w.name = f"wheel_{k}"
+        bpy.context.scene.cursor.location = (xc, yc, zc)
+        bpy.ops.object.select_all(action="DESELECT")
+        w.select_set(True)
+        bpy.context.view_layer.objects.active = w
+        bpy.ops.object.origin_set(type="ORIGIN_CURSOR")
+        w.parent = root
+        w.matrix_parent_inverse.identity()
+        w.location = (xc, yc, zc)
+        wheels[k] = w
+    # the scan sits a little proud of the floor after the tyre bottoms went with it
+    root.location.z = -0.03
+    return root, wheels["front"], wheels["rear"], o
+
+
+def puff_mat(name):
+    """two-stroke smoke: a soft blue-grey ball, see-through at its edge; the object colour's red fades it"""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    bsdf = nt.nodes["Principled BSDF"]
+    bsdf.inputs["Base Color"].default_value = (0.30, 0.32, 0.36, 1)
+    bsdf.inputs["Roughness"].default_value = 1.0
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.45
+    core = bh._math(nt, "POWER", bh._math(nt, "SUBTRACT", 1.0, lw.outputs["Facing"], clamp=True), 2.6)
+    oi = nt.nodes.new("ShaderNodeObjectInfo")
+    sep = nt.nodes.new("ShaderNodeSeparateColor")
+    nt.links.new(oi.outputs["Color"], sep.inputs[0])
+    alpha = bh._math(nt, "MULTIPLY", core, sep.outputs[0], clamp=True)
+    tr, mx = nt.nodes.new("ShaderNodeBsdfTransparent"), nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(alpha, mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(bsdf.outputs["BSDF"], mx.inputs[2])
+    nt.links.new(mx.outputs["Shader"], nt.nodes["Material Output"].inputs["Surface"])
+    return m
+
+
+def build_scooter(a):
+    sc, cam = setup(a)
+    bg = CLIP.get("bg", (0.96, 0.56, 0.20))
+    bh.bright_world(sc, bg, hdri=0.9)
+    root, fw, rw, body = chetak()
+    bh.bright_floor("floor", bg, 0.0, centre=(8.0, 0.0), near=9.0, far=34.0, albedo=0.56)
+    # light: a soft warm key from the front-left and above, a white fill from the camera side, a cool rim behind;
+    # big enough to cover the whole ride
+    k1 = light("AREA", (6.0, -7.0, 6.0), (6.0, 0, 0.4), 2600, (1.0, 0.93, 0.84), size=14.0)
+    k2 = light("AREA", (8.0, 6.0, 4.0), (8.0, 0, 0.4), 700, (1.0, 1.0, 1.0), size=16.0)
+    # the floor takes only a high sun (a soft contact shadow under the scooter all along its ride) and the studio map,
+    # so it stays the background's colour; the two big areas light the scooter alone
+    fl = bpy.data.objects["floor"]
+    coll = bpy.data.collections.new("not_floor")
+    coll.objects.link(fl)
+    for lt in (k1, k2):
+        lt.light_linking.receiver_collection = coll
+    for co in coll.collection_objects:
+        co.light_linking.link_state = "EXCLUDE"
+    sun = light("SUN", (0, 0, 10), (0.6, 0.4, 0), 3.2, (1.0, 0.97, 0.92))
+    sun.data.angle = math.radians(14)
+    # a soft contact shadow under the scooter (the studio's light is too soft to draw one): a dark oval that fades
+    # to nothing at its edge, riding with the scooter
+    bpy.ops.mesh.primitive_plane_add(size=1.0, location=(0, 0, 0.012))
+    sh = bpy.context.object
+    sh.name = "contact_shadow"
+    sh.scale = (2.3, 0.95, 1)
+    m_sh = bpy.data.materials.new("contact_shadow")
+    m_sh.use_nodes = True
+    nt = m_sh.node_tree
+    nt.nodes.clear()
+    tc, ln = nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeVectorMath")
+    ln.operation = "LENGTH"
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Location"].default_value = (-1.0, -1.0, 0)   # scale then move: uv 0..1 to -1..1
+    mp.inputs["Scale"].default_value = (2.0, 2.0, 0)
+    nt.links.new(tc.outputs["UV"], mp.inputs["Vector"])
+    nt.links.new(mp.outputs["Vector"], ln.inputs[0])
+    fall = nt.nodes.new("ShaderNodeMapRange")
+    fall.interpolation_type = "SMOOTHSTEP"
+    fall.inputs["From Min"].default_value, fall.inputs["From Max"].default_value = 0.15, 1.0
+    fall.inputs["To Min"].default_value, fall.inputs["To Max"].default_value = 0.42, 0.0
+    nt.links.new(ln.outputs["Value"], fall.inputs["Value"])
+    tr, em, mx = nt.nodes.new("ShaderNodeBsdfTransparent"), nt.nodes.new("ShaderNodeEmission"), nt.nodes.new("ShaderNodeMixShader")
+    em.inputs["Color"].default_value = (0.0, 0.0, 0.0, 1)
+    nt.links.new(fall.outputs["Result"], mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(em.outputs[0], mx.inputs[2])
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    nt.links.new(mx.outputs[0], out.inputs["Surface"])
+    sh.data.materials.append(m_sh)
+    sh.visible_shadow = False
+    f_push, f_fire, f_roll = CLIP["push"], CLIP["fires"], CLIP["rolling"]
+    a1, a2 = 1.0, 3.2                              # m/s^2: pushed by hand, then on its own engine
+    t1 = (f_fire - f_push) / 60
+
+    def dist(f):
+        t = (f - f_push) / 60
+        if t <= 0:
+            return 0.0
+        if t <= t1:
+            return 0.5 * a1 * t * t
+        u = t - t1
+        return 0.5 * a1 * t1 * t1 + a1 * t1 * u + 0.5 * a2 * u * u
+    # the puff: eight soft balls out of the exhaust (behind the engine, low on the right) from "fires", left where
+    # they were made as the scooter goes; each grows and fades over about 1.2 s
+    m_p = puff_mat("puff")
+    puffs = []
+    for i in range(8):
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=1.0)
+        b = bpy.context.object
+        b.name = f"puff_{i}"
+        for poly in b.data.polygons:
+            poly.use_smooth = True
+        b.data.materials.append(m_p)
+        b.visible_shadow = False
+        puffs.append(b)
+    seeds = [(0.13 * i, 0.6 + 0.15 * ((i * 37) % 5), ((i * 53) % 7 - 3) * 0.05) for i in range(8)]
+    emit_at = {}
+    anchor("scooter", lambda: root.matrix_world @ Vector((0.0, 0.0, 0.75)))
+    anchor("exhaust", lambda: root.matrix_world @ Vector((0.80, -0.10, 0.25)))
+
+    def frame(f):
+        d = dist(f)
+        root.location.x = d
+        sh.location.x = d - 0.10
+        ang = d / SCOOT_R
+        fw.rotation_euler = (0, -ang, 0)      # turned round: forward is the scan's -x
+        rw.rotation_euler = (0, -ang, 0)
+        # the jolt when it fires: the body dips at the back and settles (a damped 4 Hz shake over 0.6 s)
+        t = (f - f_fire) / 60
+        jol = math.exp(-t / 0.18) * math.sin(2 * math.pi * 4 * t) if t > 0 else 0.0
+        root.rotation_euler = (0, math.radians(1.2) * jol, math.pi)
+        root.location.z = -0.03 + 0.012 * max(jol, 0)
+        for i, (b, (dt, size, dy)) in enumerate(zip(puffs, seeds)):
+            fe = f_fire + dt * 60
+            age = (f - fe) / 60
+            if age < 0:
+                b.scale = (0.001, 0.001, 0.001)
+                b.color = (0, 0, 0, 1)
+                b.location = (-5, 0, -5)
+                continue
+            if i not in emit_at:
+                emit_at[i] = None
+            x0 = dist(fe) - 0.85
+            k = 1 - math.exp(-age / 0.35)
+            b.location = (x0 - 0.9 * k, -0.05 + dy - 0.25 * k, 0.22 + 0.35 * k)
+            r = 0.06 + size * 0.32 * k
+            b.scale = (r * 1.3, r, r)
+            b.color = (0.45 * (1 - smooth(age / 1.3)), 0, 0, 1)
+        # the camera: low, at the scooter's side and a little ahead, close on the old scooter; it trails as the
+        # scooter rides off, so the scooter pulls ahead and the grid streams past
+        cx = 0.85 * d + keys(f, [(CLIP["start"], 0.0), (f_fire, 0.2), (CLIP["end"], 1.2)])
+        loc = (cx + 2.0, -2.9 + keys(f, [(CLIP["start"], 0.35), (f_fire, 0.0)]), 0.95)
+        aim = (cx + 0.05, 0.0, 0.50)
+        aim_cam(cam, loc, aim, keys(f, [(CLIP["start"], 36), (f_fire, 33), (CLIP["end"], 30)]))
+
+    tracked = track_cam(cam) + track_obj(root, fw, rw, props=("location", "rotation_euler")) + track_obj(sh, props=("location",))
+    tracked += track_obj(*puffs, props=("location", "scale", "color"))
+    render(sc, a, frame, tracked)
+
+
+# ---------------------------------------------------------------- the globe (S59-61 INS Ranvir; S83 the Philippines)
+# The Earth from space, the Telly way: a real-texture Earth (Solar System Scope, CC BY 4.0, from NASA data; it has no
+# borders) with India's official boundary drawn on it by us (Natural Earth's India point-of-view file, public domain),
+# lit by the Sun as it stood at noon IST on 18 DEC 2008 (declination about -23.4 deg, over about 82.5 deg E). The pin is
+# "the Bay of Bengal", not the ship's exact position (the record gives only the bay, B15).
+EARTH_TEX = os.path.join(ROOT_DIR, "library", "_cache", "tex", "earth_daymap_8k.jpg")
+INDIA_RINGS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "india_ind_rings.json")
+RE = 10.0                                       # the globe's radius (1 unit = 637 km)
+LL_BAY, LL_INDIA, LL_PHL = (85.6, 16.2), (79.0, 22.5), (120.2, 15.0)
+
+
+def ll_xyz(lon, lat, r=RE):
+    """lon/lat to the globe, matching the Image Texture node's sphere projection of an equirectangular map"""
+    lo, la = math.radians(lon), math.radians(lat)
+    # east is counter-clockwise seen from above the north pole; the Earth material maps the texture by the same rule
+    return Vector((math.cos(lo) * math.cos(la), math.sin(lo) * math.cos(la), math.sin(la))) * r
+
+
+def gc_points(a, b, n=64, lift=0.0):
+    """a great-circle arc from lon/lat a to b, lifted off the surface by up to `lift` in the middle"""
+    pa, pb = ll_xyz(*a, 1.0).normalized(), ll_xyz(*b, 1.0).normalized()
+    om = math.acos(max(-1.0, min(1.0, pa.dot(pb))))
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        v = (math.sin((1 - t) * om) * pa + math.sin(t * om) * pb) / math.sin(om)
+        pts.append(v.normalized() * (RE * 1.004 + lift * math.sin(math.pi * t)))
+    return pts
+
+
+def curve_obj(name, polylines, depth, m_, closed=False):
+    cu = bpy.data.curves.new(name, "CURVE")
+    cu.dimensions = "3D"
+    cu.bevel_depth = depth
+    cu.bevel_resolution = 2
+    cu.use_fill_caps = True
+    cu.bevel_factor_mapping_end = "SPLINE"
+    for pts in polylines:
+        sp = cu.splines.new("POLY")
+        sp.points.add(len(pts) - 1)
+        for p_, v in zip(sp.points, pts):
+            p_.co = (v.x, v.y, v.z, 1.0)
+        sp.use_cyclic_u = closed
+    o = bpy.data.objects.new(name, cu)
+    bpy.context.scene.collection.objects.link(o)
+    o.data.materials.append(m_)
+    return o
+
+
+def build_globe(a):
+    import json
+    sc, cam = setup(a)
+    sc.view_settings.view_transform, sc.view_settings.look = "Standard", "None"
+    # space: deep navy with a fine star field (Voronoi points on the view direction)
+    nt = sc.world.node_tree
+    bg = nt.nodes["Background"]
+    tc, vo = nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeTexVoronoi")
+    vo.inputs["Scale"].default_value = 260.0
+    vo.inputs["Randomness"].default_value = 1.0
+    nt.links.new(tc.outputs["Generated"], vo.inputs["Vector"])
+    st = bh._math(nt, "LESS_THAN", vo.outputs["Distance"], 0.045)
+    br = bh._math(nt, "MULTIPLY", st, bh._math(nt, "POWER", vo.outputs["Color"], 3.0) if False else 0.55)
+    mx = nt.nodes.new("ShaderNodeMix")
+    mx.data_type = "RGBA"
+    mx.inputs[6].default_value = (0.006, 0.010, 0.026, 1)
+    mx.inputs[7].default_value = (0.85, 0.88, 1.0, 1)
+    nt.links.new(br, mx.inputs["Factor"])
+    nt.links.new(mx.outputs[2], bg.inputs["Color"])
+    bg.inputs["Strength"].default_value = 1.0
+    # the Earth
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=256, ring_count=128, radius=RE)
+    earth = bpy.context.object
+    earth.name = "earth"
+    for poly in earth.data.polygons:
+        poly.use_smooth = True
+    m_e = bpy.data.materials.new("earth")
+    m_e.use_nodes = True
+    ne = m_e.node_tree
+    bs = ne.nodes["Principled BSDF"]
+    tx = ne.nodes.new("ShaderNodeTexImage")
+    tx.image = bpy.data.images.load(EARTH_TEX, check_existing=True)
+    tx.interpolation = "Cubic"
+    tx.extension = "REPEAT"
+    # u = 0.5 + lon / 2pi, v = 0.5 + lat / pi, from the point's own direction (the inverse of ll_xyz)
+    tc2 = ne.nodes.new("ShaderNodeTexCoord")
+    sp_ = ne.nodes.new("ShaderNodeSeparateXYZ")
+    ne.links.new(tc2.outputs["Object"], sp_.inputs[0])
+    lon_ = bh._math(ne, "ARCTAN2", sp_.outputs["Y"], sp_.outputs["X"])
+    ln_ = ne.nodes.new("ShaderNodeVectorMath")
+    ln_.operation = "LENGTH"
+    ne.links.new(tc2.outputs["Object"], ln_.inputs[0])
+    lat_ = bh._math(ne, "ARCSINE", bh._math(ne, "DIVIDE", sp_.outputs["Z"], ln_.outputs["Value"]))
+    u_ = bh._math(ne, "ADD", bh._math(ne, "DIVIDE", lon_, 2 * math.pi), 0.5)
+    v_ = bh._math(ne, "ADD", bh._math(ne, "DIVIDE", lat_, math.pi), 0.5)
+    cmb = ne.nodes.new("ShaderNodeCombineXYZ")
+    ne.links.new(u_, cmb.inputs["X"])
+    ne.links.new(v_, cmb.inputs["Y"])
+    ne.links.new(cmb.outputs[0], tx.inputs["Vector"])
+    ne.links.new(tx.outputs["Color"], bs.inputs["Base Color"])
+    bs.inputs["Roughness"].default_value = 0.62
+    bs.inputs["Specular IOR Level"].default_value = 0.2
+    earth.data.materials.append(m_e)
+    # the air: a thin blue rim that glows towards the limb
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=RE * 1.028)
+    air = bpy.context.object
+    air.name = "atmosphere"
+    for poly in air.data.polygons:
+        poly.use_smooth = True
+    m_a = bpy.data.materials.new("atmosphere")
+    m_a.use_nodes = True
+    na = m_a.node_tree
+    na.nodes.clear()
+    lw = na.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.35
+    rim = bh._math(na, "POWER", lw.outputs["Facing"], 4.0)
+    em, tr, mxs = na.nodes.new("ShaderNodeEmission"), na.nodes.new("ShaderNodeBsdfTransparent"), na.nodes.new("ShaderNodeMixShader")
+    em.inputs["Color"].default_value = (0.30, 0.58, 1.0, 1)
+    em.inputs["Strength"].default_value = 1.2
+    na.links.new(rim, mxs.inputs["Fac"])
+    na.links.new(tr.outputs[0], mxs.inputs[1])
+    na.links.new(em.outputs[0], mxs.inputs[2])
+    out = na.nodes.new("ShaderNodeOutputMaterial")
+    na.links.new(mxs.outputs[0], out.inputs["Surface"])
+    air.data.materials.append(m_a)
+    air.visible_shadow = False
+    # the Sun at noon IST, 18 DEC 2008, and a faint fill so the night side is not void
+    sun_dir = ll_xyz(82.5, -23.4, 1.0)
+    sun = light("SUN", tuple(sun_dir * 50), (0, 0, 0), 4.2, (1.0, 0.97, 0.92))
+    sun.data.angle = math.radians(0.6)
+    light("SUN", tuple(-sun_dir * 50), (0, 0, 0), 0.25, (0.55, 0.65, 1.0))
+    # India's official boundary, drawn on from the first word
+    rings = json.load(open(INDIA_RINGS))["rings"]
+    m_b, b_k, _ = glow_mat("india_line", (1.0, 0.70, 0.30), 5.0, 1.0)
+    india = curve_obj("india", [[ll_xyz(lo, la, RE * 1.002) for lo, la in r] for r in rings], 0.011, m_b, closed=True)
+    india.visible_shadow = False
+    # the pin in the bay: a glowing stem and a ring that opens
+    m_pin, pin_k, pin_a = glow_mat("pin", (1.0, 0.85, 0.35), 8.0, 0.0)
+    pin = cyl("pin", (0, 0, 0), 0.025, 0.5, m_pin, verts=16)
+    from catapult_hero2 import torus
+    pring = torus("pin_ring", (0, 0, 0), 1.0, 0.012, m_pin)
+    for o in (pin, pring):
+        o.visible_shadow = False
+    up_bay = ll_xyz(*LL_BAY, 1.0).normalized()
+    v = CLIP.get("variant", "ranvir")
+    arc = None
+    if v == "philippines":
+        m_arc, arc_k, _ = glow_mat("arc", (1.0, 0.85, 0.40), 6.0, 1.0)
+        arc = curve_obj("arc", [gc_points(LL_INDIA, LL_PHL, 96, lift=0.9)], 0.02, m_arc)
+        arc.visible_shadow = False
+        tgt = LL_PHL
+    else:
+        tgt = LL_BAY
+    up_t = ll_xyz(*tgt, 1.0).normalized()
+    anchor("india", fixed(*ll_xyz(*LL_INDIA, RE)))
+    anchor("bay", fixed(*ll_xyz(*LL_BAY, RE)))
+    anchor("philippines", fixed(*ll_xyz(*LL_PHL, RE)))
+    st0, st1 = CLIP["start"], CLIP["end"]
+
+    def look(lon, lat, dist, tilt):
+        """a camera over (lon, lat) at `dist` from the centre, tilted `tilt` degrees to the south, aimed at the
+        surface point, north up"""
+        tgt_ = ll_xyz(lon, lat, RE)
+        pos = ll_xyz(lon, lat - tilt, dist)
+        return pos, tgt_
+
+    def frame(f):
+        if v == "philippines":
+            # from over India out to the Philippines; the arc draws on and the pin lands on "coast"
+            lon = keys(f, [(st0, 86.0), (st1, 108.0)])
+            lat = keys(f, [(st0, 14.0), (st1, 11.0)])
+            dist = keys(f, [(st0, 24.0), (st1, 23.0)])
+            arc.data.bevel_factor_end = max(0.0, min(1.0, smooth((f - st0 - 6) / 100)))
+            arc_k.default_value = 6.0
+            pin_at, pll = CLIP["coast"] - 20, LL_PHL
+        else:
+            # wide on India as the boundary draws; in to the bay on "Ranvir", the pin on "Bay of Bengal", a slow
+            # push to the end
+            lon = keys(f, [(st0, 72.0), (CLIP["ranvir"], 80.0), (CLIP["bay"] + 30, 85.0), (st1, 85.5)])
+            lat = keys(f, [(st0, 14.0), (CLIP["ranvir"], 16.0), (CLIP["bay"] + 30, 14.5), (st1, 15.0)])
+            dist = keys(f, [(st0, 34.0), (CLIP["ranvir"], 29.0), (CLIP["bay"] + 30, 17.5), (st1, 15.8)])
+            pin_at, pll = CLIP["bay"], LL_BAY
+        india.data.bevel_factor_end = max(0.001, min(1.0, smooth((f - st0) / 70)))
+        u = smooth((f - pin_at) / 18)
+        base = ll_xyz(*pll, RE * 1.0)
+        nrm = base.normalized()
+        h = 0.5 * u
+        pin.location = base + nrm * (h / 2)
+        pin.scale = (1, 1, max(u, 0.001))
+        pin.rotation_euler = nrm.to_track_quat("Z", "Y").to_euler()
+        rr = 0.05 + 0.55 * smooth((f - pin_at) / 40)
+        pring.location = base + nrm * 0.01
+        pring.rotation_euler = nrm.to_track_quat("Z", "Y").to_euler()
+        pring.scale = (rr, rr, 1)
+        pin_a.default_value = 0.95 * u
+        pos, aim = look(lon, lat, dist, 14.0)
+        prev = cam.rotation_euler.copy()
+        aim_cam(cam, tuple(pos), tuple(aim), 35)
+        # north up, and an Euler compatible with the last frame's, so the keyed rotation never wraps a full turn
+        # between frames (a wrap smeared a whole frame with motion blur)
+        cam.rotation_euler = (aim - pos).to_track_quat("-Z", "Y").to_euler("XYZ", prev)
+
+    tracked = track_cam(cam) + track_obj(pin, pring, props=("location", "rotation_euler", "scale"))
+    tracked += [(india.data, "bevel_factor_end"), (pin_a, "default_value")]
+    if arc:
+        tracked += [(arc.data, "bevel_factor_end")]
+    render(sc, a, frame, tracked)
+
 SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2, "h3": build_h3, "h4": build_h4, "h5a": build_h5a, "h5b": build_h5b, "h5c": build_h5c,
-         "thumb_flip": lambda a: build_h1b(a, thumb=True),
+         "scooter": build_scooter, "globe": build_globe, "thumb_flip": lambda a: build_h1b(a, thumb=True),
          "thumb_inside": thumb_shot(build_h3), "thumb_engines": thumb_shot(build_h4)}
 
 
@@ -1652,6 +2112,9 @@ def run_clip(a):
     if c is None or c["kind"] != "blender":
         sys.exit(f"no Blender clip {a.clip}")
     CLIP.update(c)
+    bh.STYLE.clear()
+    if c.get("bg"):
+        bh.STYLE["bg"] = tuple(c["bg"])
     n = c["end"] - c["start"]
     if a.frames == "0-0":
         a.frames = f"0-{n - 1}"

@@ -175,6 +175,18 @@ def cmd_fetch(_):
             if library.sha256(dest) != r["sha256"]:
                 sys.exit(f"HASH MISMATCH {r['id']}")
             print(f"ok {r['id']}")
+        elif r["kind"] == "tex" and r["in_git"] == "no" and r["file_url"].startswith("https://"):
+            # a plain texture file kept out of git (the brahmos-3d Earth map): the same cache, checked by hash
+            dest = library.CACHE / "tex" / r["file"]
+            if not dest.exists():
+                print(f"fetch {r['id']}")
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                req = urllib.request.Request(r["file_url"], headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=300) as fh:
+                    dest.write_bytes(fh.read())
+            if library.sha256(dest) != r["sha256"]:
+                sys.exit(f"HASH MISMATCH {r['id']}")
+            print(f"ok {r['id']}")
 
 
 def main():

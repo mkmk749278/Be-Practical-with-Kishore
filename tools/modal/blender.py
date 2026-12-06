@@ -24,6 +24,10 @@ image = (
     .pip_install("bpy==5.2.2", "pillow==11.3.0")
     .add_local_dir(str(ROOT / "scripts" / "blender"), "/work/scripts/blender")
 )
+# the film's downloaded models and textures (scripts/fetch_3d_assets.py fetch puts them here on the runner; never in git)
+for _sub in ("model", "tex"):
+    if (ROOT / "library" / "_cache" / _sub).is_dir():
+        image = image.add_local_dir(str(ROOT / "library" / "_cache" / _sub), f"/work/library/_cache/{_sub}")
 app = modal.App("bpk-blender", image=image)
 
 

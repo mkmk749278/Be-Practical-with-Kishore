@@ -363,7 +363,89 @@ def star_core(name, xc, length, points=6, r_in=0.06, r_out=0.13):
 
 
 # ---------------------------------------------------------------- the studio
+# The explaining shots' bright studio (owner, 6 DEC 2026: "make this film like" the Telly films, mixed with our real
+# flight shots): one plain bright colour behind everything, the same colour on the floor with a faint metre grid that
+# melts into it far off, high-key soft light. Set by the film script per clip: STYLE["bg"] = (r, g, b), sRGB 0-1.
+STYLE = {}
+
+
+def srgb_lin(c):
+    return tuple(x / 12.92 if x <= 0.04045 else ((x + 0.055) / 1.055) ** 2.4 for x in c)
+
+
+def bright_world(sc, bg, hdri=0.8):
+    """the camera sees the flat colour; reflections and light come from the studio HDRI"""
+    sc.view_settings.view_transform, sc.view_settings.look = "Standard", "None"
+    world_hdri(sc, "studio_small_09", strength=hdri)
+    nt = sc.world.node_tree
+    out = nt.nodes["World Output"]
+    hd = out.inputs["Surface"].links[0].from_node
+    flat = nt.nodes.new("ShaderNodeBackground")
+    flat.inputs["Color"].default_value = (*srgb_lin(bg), 1)
+    lp, mx = nt.nodes.new("ShaderNodeLightPath"), nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(lp.outputs["Is Camera Ray"], mx.inputs["Fac"])
+    nt.links.new(hd.outputs["Background"], mx.inputs[1])
+    nt.links.new(flat.outputs["Background"], mx.inputs[2])
+    nt.links.new(mx.outputs["Shader"], out.inputs["Surface"])
+
+
+def bright_floor(name, bg, z, centre=(0.0, 0.0), size=400.0, near=9.0, far=40.0, step=1.0, albedo=0.86):
+    """the floor in the background's own colour: lit near the subject (so it takes soft shadows), a faint grid every
+    `step` metres, both melting into the flat colour between `near` and `far` metres from the centre"""
+    col = srgb_lin(bg)
+    m = mat(name, tuple(c * albedo for c in col), 0.75)
+    nt = m.node_tree
+    N = lambda kind: nt.nodes.new(kind)   # noqa: E731
+    tc, sep = N("ShaderNodeTexCoord"), N("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Object"], sep.inputs[0])
+    # the grid: distance to the nearest line in x or y, a line 1.6 cm wide
+    lines = []
+    for ax in ("X", "Y"):
+        d1 = N("ShaderNodeMath"); d1.operation = "DIVIDE"; d1.inputs[1].default_value = step
+        nt.links.new(sep.outputs[ax], d1.inputs[0])
+        fr = N("ShaderNodeMath"); fr.operation = "PINGPONG"; fr.inputs[1].default_value = 0.5
+        nt.links.new(d1.outputs[0], fr.inputs[0])
+        st = N("ShaderNodeMath"); st.operation = "LESS_THAN"; st.inputs[1].default_value = 0.008 / step
+        nt.links.new(fr.outputs[0], st.inputs[0])
+        lines.append(st)
+    mxl = N("ShaderNodeMath"); mxl.operation = "MAXIMUM"
+    nt.links.new(lines[0].outputs[0], mxl.inputs[0]); nt.links.new(lines[1].outputs[0], mxl.inputs[1])
+    # fade with distance from the centre
+    ln = N("ShaderNodeVectorMath"); ln.operation = "LENGTH"
+    nt.links.new(tc.outputs["Object"], ln.inputs[0])
+    fade = N("ShaderNodeMapRange")
+    fade.inputs["From Min"].default_value, fade.inputs["From Max"].default_value = near, far
+    fade.inputs["To Min"].default_value, fade.inputs["To Max"].default_value = 0.0, 1.0
+    fade.interpolation_type = "SMOOTHSTEP"
+    nt.links.new(ln.outputs["Value"], fade.inputs["Value"])
+    gfade = N("ShaderNodeMapRange")
+    gfade.inputs["From Min"].default_value, gfade.inputs["From Max"].default_value = near * 0.6, far * 0.8
+    gfade.inputs["To Min"].default_value, gfade.inputs["To Max"].default_value = 0.30, 0.0
+    nt.links.new(ln.outputs["Value"], gfade.inputs["Value"])
+    gw = N("ShaderNodeMath"); gw.operation = "MULTIPLY"
+    nt.links.new(mxl.outputs[0], gw.inputs[0]); nt.links.new(gfade.outputs["Result"], gw.inputs[1])
+    bsdf = nt.nodes["Principled BSDF"]
+    bsdf.inputs["Specular IOR Level"].default_value = 0.0   # a white sheen from the studio map washed the colour out
+    cm = N("ShaderNodeMix"); cm.data_type = "RGBA"
+    cm.inputs[6].default_value = (*[c * albedo for c in col], 1)
+    cm.inputs[7].default_value = (*[min(1.0, c * 1.5 + 0.08) for c in col], 1)
+    nt.links.new(gw.outputs[0], cm.inputs["Factor"])
+    nt.links.new(cm.outputs[2], bsdf.inputs["Base Color"])
+    flat = N("ShaderNodeEmission"); flat.inputs["Color"].default_value = (*col, 1)
+    ms = N("ShaderNodeMixShader")
+    nt.links.new(fade.outputs["Result"], ms.inputs["Fac"])
+    nt.links.new(bsdf.outputs["BSDF"], ms.inputs[1]); nt.links.new(flat.outputs["Emission"], ms.inputs[2])
+    nt.links.new(ms.outputs["Shader"], nt.nodes["Material Output"].inputs["Surface"])
+    fl = cyl(name, (centre[0], centre[1], z), size, 0.02, m, verts=128)
+    return fl
+
+
 def studio(sc, key_scale=1.0, hdri=0.10):
+    if STYLE.get("bg"):
+        bright_world(sc, STYLE["bg"])
+        bright_floor("floor", STYLE["bg"], -0.91, centre=(L / 2, 0))
+        _trestles_and_lights(key_scale * STYLE.get("key", 1.25), bright=True)
+        return
     world_hdri(sc, "studio_small_09", strength=hdri, bg_strength=0.0)
     # no clear coat: a sharp coat mirrored the studio map's ceiling grid as a dotted pattern at full resolution
     m_floor = mat("floor", (0.012, 0.0125, 0.014), 0.55, coat=0.0)
@@ -391,6 +473,10 @@ def studio(sc, key_scale=1.0, hdri=0.10):
     nt.links.new(blk.outputs["Emission"], ms.inputs[1])
     nt.links.new(bsdf.outputs["BSDF"], ms.inputs[2])
     nt.links.new(ms.outputs["Shader"], nt.nodes["Material Output"].inputs["Surface"])
+    _trestles_and_lights(key_scale)
+
+
+def _trestles_and_lights(key_scale, bright=False):
     m_tres = mat("trestle", (0.10, 0.105, 0.11), 0.45, metal=0.7)
     m_pad = mat("pad", (0.03, 0.03, 0.03), 0.85)
     for x in (2.0, 6.0):
@@ -418,6 +504,19 @@ def studio(sc, key_scale=1.0, hdri=0.10):
     key = light("AREA", (L / 2 + 0.6, 2.2, 2.6), (L / 2, 0, 0.0), 220 * key_scale, (1.0, 0.86, 0.70), size=1.0)
     key.data.shape, key.data.size, key.data.size_y = "RECTANGLE", 8.0, 1.0
     light("AREA", (L / 2, 0.5, 5.0), (L / 2, 0, 0), 25 * key_scale, (0.9, 0.93, 1.0), size=8.0)              # top fill
+    if bright:
+        # the rim and key are beams for the missile: on the bright floor they made hot slabs of light, so the floor
+        # takes only the soft fills and the studio HDRI (light linking)
+        fl = bpy.data.objects.get("floor")
+        if fl is not None:
+            coll = bpy.data.collections.new("not_floor")
+            coll.objects.link(fl)
+            for lt in (rim, key):
+                lt.light_linking.receiver_collection = coll
+            for co in coll.collection_objects:
+                co.light_linking.link_state = "EXCLUDE"
+        # high key: a big soft white front fill, so nothing falls to black against the bright colour
+        light("AREA", (L / 2 + 1.0, 6.0, 3.0), (L / 2, 0, 0), 900 * key_scale / 2.2, (1.0, 1.0, 1.0), size=6.0)
 
 
 def build(a, key_scale=1.0, inside=None, hdri=0.10, room=True):
@@ -482,8 +581,10 @@ def make_cutter(skin, sp, trims, inner):
     return cut
 
 
-def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10, cut_fn=None):
+def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10, cut_fn=None, extra=None):
+    """extra: a function called once the missile is built, returning (per-frame function, tracked properties)"""
     sc, cam, skin, sp, surfaces, trims, inner = build(a, key_scale, inside=True, hdri=hdri)
+    x_frame, x_tracked = extra() if extra else (None, [])
     cut = make_cutter(skin, sp, trims, inner)
     for k, xl in enumerate((Z_SEEK[0] + 0.5, (Z_WAR[0] + Z_WAR[1]) / 2, 3.2, 4.6, (Z_CHAM[0] + Z_CHAM[1]) / 2)):
         lamp = light("POINT", (xl, 0.10, 0.20), None, 9.0, (1.0, 0.66, 0.36), size=0.05)
@@ -506,6 +607,8 @@ def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10, cut_fn=None):
             g = 0.0 if passed < 0 else 6.0 * (1 - smooth(passed / 36)) + 1.2 * smooth(passed / 12)
             from catapult_hero2 import emit_socket
             emit_socket(m).default_value = g
+        if x_frame:
+            x_frame(f)
         if cam_fn:
             cam_fn(cam, f)
             return
@@ -518,7 +621,7 @@ def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10, cut_fn=None):
 
     tracked = track_cam(cam) + track_obj(cut, props=("location",))
     tracked += [(m.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"], "default_value") for _, m in rings]
-    render(sc, a, frame, tracked)
+    render(sc, a, frame, tracked + x_tracked)
 
 
 SHOTS = {"orbit": build_orbit, "xray": build_xray}
