@@ -28,6 +28,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   **plan v2 APPROVED by the owner 5 DEC (~10:05 PM IST)**: title "Kargil's Gunships Couldn't Climb. This Can.", thumbnails
   "THIS HIGH?" + "40% LESS AIR" + "BORN AT KARGIL"; **narration v2 APPROVED 5 DEC (~11:55 PM IST)**, rebuilt on height after the owner's "fresh every film" call; **audio APPROVED and locked 5 DEC (~11:25 PM IST), no enhance** (owner); picture and sound built overnight; r01–r03 720p reviewed, Gemini cut-audit fixes in; **4K master rendered and checked 6 DEC ~4:10 AM IST** (Drive `renders/lch_master_4k.mp4`); awaiting the owner's 4K and slot approval before the upload (`projects/lch-prachand/handoff.md`). **railway-wheel is parked** with its approved plan v2 (`projects/railway-wheel/handoff.md`); it returns
   after the subscriber goal.
+- **Second track, parked (owner, 6 DEC):** a reusable 3D cutaway pipeline (Sketchfab CC0/CC-BY models, Poly Haven,
+  Modal Blender Cycles) piloted on BrahMos; not started, the owner decides later (`projects/brahmos/brief.md`).
+  `SKETCHFAB_API_TOKEN` is in the Full cloud environment and the repo secrets.
 - **Trial shape for the next film (owner, 4 DEC):** feeling, not only physics: a named Indian at the centre, the
   viewer's lifetime as the timeline, physics ≤ 90 s, "same year, two rooms" told fairly, pride with proof (PLAYBOOK §5.1a);
   judged after one film: **the next defence film is that test film** (railway-wheel parked 5 DEC; owner, 4 DEC: "test once first"; judged by subscribers per
