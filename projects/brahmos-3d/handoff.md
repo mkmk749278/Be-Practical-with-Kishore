@@ -2,8 +2,9 @@
 
 **Where it stands (6 DEC, ~5:15 PM IST):** **narration v1 APPROVED by the owner**; title "How BrahMos Flips Mid-Air at
 Nearly Mach 3" (owner chose "Nearly Mach 3"; BrahMos Aerospace says closer to Mach 2.8); thumbnail 2 reads "NEARLY MACH 3".
-One-take recording block in `vo_blocks.md` sent to the owner; waiting for the take `bm_b01.mp3` (ElevenLabs app) in
-Drive `brahmos-3d/vo/raw/`, then `vo_take_check.py` and the enhance on Modal. No named Indian on screen (owner approved
+**Audio APPROVED by the owner 6 DEC (~6:10 PM IST), "use as it is": no enhance.** The take `bm_b01.mp3` (4:13, MP3
+128 kbps, mono) is in Drive `brahmos-3d/vo/raw/` and `assets/vo/`; `vo_take_check.py` OK; timings in
+`align/align.json` (lines 35–36, INS Ranvir, to confirm by ear at the build). No named Indian on screen (owner approved
 the narration without one). Second preview batch on the runners.
 
 **Earlier (6 DEC, ~6:15 PM IST draft note):** all eight shots and three thumbnail bases are built in code and
