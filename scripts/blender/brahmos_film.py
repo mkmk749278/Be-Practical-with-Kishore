@@ -329,7 +329,10 @@ def trail(name, n, density=0.8):
 def place_seg(o, p0, p1, r, k):
     d = p1 - p0
     o.location = (p0 + p1) / 2
-    o.rotation_euler = (d if d.length > 1e-4 else Vector((0, 0, 1))).to_track_quat("Z", "Y").to_euler()
+    # the shortest turn from +z, kept compatible with last frame's angles: rotations are keyed every frame for motion
+    # blur, and to_track_quat is degenerate straight up (its angles jumped, and the blur smeared a segment into a ribbon)
+    q = Vector((0, 0, 1)).rotation_difference(d if d.length > 1e-4 else Vector((0, 0, 1)))
+    o.rotation_euler = q.to_euler("XYZ", o.rotation_euler)
     o.scale = (r, r, max(d.length * 1.25, 0.05))
     o.color = (k, k, k, 1)
 
