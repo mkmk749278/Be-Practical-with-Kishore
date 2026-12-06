@@ -115,14 +115,14 @@ export const Tag: React.FC<{at: number; on: Pt; text: string; sub?: string; dx?:
 
 /** a big number or phrase, top centre: white with a dark edge, an optional saffron second line; it rises and sharpens
  * with its word */
-export const Big: React.FC<{at: number; text: string; sub?: string; y?: number; size?: number; x?: number}> = ({at, text, sub, y = 110, size = 112, x = W / 2}) => {
+export const Big: React.FC<{at: number; text: string; sub?: string; y?: number; size?: number; x?: number; scrim?: boolean}> = ({at, text, sub, y = 110, size = 112, x = W / 2, scrim = false}) => {
 	const f = useCurrentFrame();
 	if (f < at) return null;
 	const k = tw(f, at, at + 16, 0, 1, ez.arrive);
 	const s2 = tw(f, at + 10, at + 26, 0, 1, ez.arrive);
 	return (
 		<div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%, ${(1 - k) * 24}px) scale(${0.92 + 0.08 * k})`, opacity: k, textAlign: 'center', filter: `blur(${(1 - k) * 6}px)`}}>
-			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: size, color: C.ink, letterSpacing: 1, whiteSpace: 'nowrap', textShadow: '0 0 2px #000, 0 3px 0 rgba(0,0,0,0.55), 0 8px 30px rgba(0,0,0,0.55)', WebkitTextStroke: '2px rgba(0,0,0,0.55)'}}>{text}</div>
+			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: size, color: C.ink, letterSpacing: 1, whiteSpace: 'nowrap', textShadow: '0 0 2px #000, 0 3px 0 rgba(0,0,0,0.55), 0 8px 30px rgba(0,0,0,0.55)', WebkitTextStroke: '2px rgba(0,0,0,0.55)', ...(scrim ? {background: 'rgba(13,17,23,0.45)', borderRadius: 14, padding: '0 28px', boxShadow: '0 0 40px 18px rgba(13,17,23,0.3)'} : {})}}>{text}</div>
 			{sub ? (
 				<div style={{opacity: s2, marginTop: 6}}>
 					<span style={{display: 'inline-block', fontFamily: F.label, fontWeight: 800, fontSize: Math.round(size * 0.42), color: C.tagInk, background: C.tag, padding: '2px 16px', letterSpacing: 1, whiteSpace: 'nowrap'}}>{sub}</span>
