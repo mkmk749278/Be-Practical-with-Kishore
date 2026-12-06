@@ -65,9 +65,16 @@ export const Tag: React.FC<{at: number; on: Pt; text: string; sub?: string; dx?:
 	const line = tw(f, at, at + 12, 0, 1, ez.arrive);
 	const box = tw(f, at + 6, at + 20, 0, 1, ez.arrive);
 	const subK = tw(f, at + 14, at + 28, 0, 1, ez.arrive);
-	const ex = p.x + dx * line;
-	const ey = p.y + dy * line;
-	const left = dx < 0;
+	// keep the box inside the frame (owner's phone and TV: nothing cut at an edge) and clear of the honesty label:
+	// flip to the other side when the box would leave the frame, and keep its line's end between y 150 and H - 150
+	const est = Math.max(text.length * size * 0.6, sub ? sub.length * size * 0.68 * 0.62 : 0) + 40;
+	// decided once, at the tag's first frame, so a moving point never makes the tag jump sides
+	const p0 = ptAt(on, at) ?? p;
+	const sx = (dx < 0 && p0.x + dx - est < 60) || (dx > 0 && p0.x + dx + est > W - 60) ? -dx : dx;
+	const sy = Math.min(H - 150, Math.max(150 + size * 0.75, p0.y + dy)) - p0.y;
+	const ex = Math.max(sx < 0 ? 60 + est : 60, Math.min(sx < 0 ? W - 60 : W - 60 - est, p.x + sx * line));
+	const ey = Math.min(H - 150, Math.max(150 + size * 0.75, p.y + sy * line));
+	const left = sx < 0;
 	return (
 		<AbsoluteFill>
 			<svg width={W} height={H} style={{position: 'absolute'}}>

@@ -65,7 +65,7 @@ export const OVERLAYS: Overlay[] = [
 	o(W0(74, 'six'), S(75) - 4, 'six', <Big at={W0(74, 'six')} text="6× THICKER AIR" sub={'SEA LEVEL vs 15 KM UP · ' + CALC} />),
 	o(W0(74, 'sea'), S(75) - 4, 'sealevel', <Tag at={W0(74, 'sea')} on={A('c18_air', 'sea')} text="SEA LEVEL" dx={-140} dy={-110} size={40} />),
 	o(W0(74, 'fifteen'), S(75) - 4, 'fifteen', <Tag at={W0(74, 'fifteen')} on={A('c18_air', 'high')} text="15 KM UP" dx={-140} dy={-90} size={40} />),
-	o(S(77), S(80) - 4, 'parent', <Big at={S(77)} text="RUSSIAN PARENT MISSILE" sub="PUBLISHED FIGURES" size={72} y={70} />),
+	o(S(77), S(80) - 4, 'parent', <Big at={S(77)} text="RUSSIAN PARENT MISSILE" sub="PUBLISHED FIGURES" size={72} y={760} />),
 	o(W0(78, 'three'), S(82) - 4, 'hi', <Tag at={W0(78, 'three')} on={A('c19_trade', 'end_hi')} text="≈ 300 KM" sub="HIGH, THEN LOW" dx={-120} dy={-150} />),
 	o(W0(79, 'hundred'), S(82) - 4, 'lo', <Tag at={W0(79, 'hundred')} on={A('c19_trade', 'end_lo')} text="≈ 120 KM" sub="LOW ALL THE WAY" dx={-120} dy={-200} />),
 	o(W0(81, 'hide'), S(82) - 4, 'trade', <Big at={W0(81, 'hide')} text="HIDE LONGER, OR FLY FARTHER?" size={84} y={860} />),
