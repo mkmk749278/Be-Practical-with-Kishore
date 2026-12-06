@@ -62,8 +62,8 @@ export const OVERLAYS: Overlay[] = [
 	o(W0(69, 'thirty'), S(71) - 4, 'thirty', <Tag at={W0(69, 'thirty')} on={A('c17_radar', 'missile')} text="SEEN AT ≈ 30 KM" sub={CALC} dx={150} dy={-170} />),
 	o(W0(70, 'half'), S(72) - 4, 'warn', <Big at={W0(70, 'half')} text="≈ 30 SECONDS" sub={'OF WARNING · ' + CALC} />),
 	// 7 the price
-	o(W0(74, 'six'), S(75) - 4, 'six', <Big at={W0(74, 'six')} text="6× THICKER AIR" sub={'SEA LEVEL vs 15 KM UP · ' + CALC} y={860} />),
-	o(W0(75, 'pulls'), S(76) - 4, 'drag', <Tag at={W0(75, 'pulls')} on={A('c18_air', 'low_m')} text="THICK AIR PULLS BACK" dx={-160} dy={-190} />),
+	o(W0(74, 'six'), S(75) - 4, 'six', <Big at={W0(74, 'six')} text="6× THICKER AIR" sub={'SEA LEVEL vs 15 KM UP · ' + CALC} x={1100} />),
+	o(W0(75, 'back'), S(76) - 4, 'drag', <Tag at={W0(75, 'back')} on={A('c18_air', 'low_m')} text="THICK AIR PULLS BACK" dx={-160} dy={-190} />),
 	o(W0(76, 'burns'), end('c18_air') - 4, 'fuel', <Tag at={W0(76, 'burns')} on={A('c18_air', 'low_m')} text="MORE FUEL BURNED" sub="TO KEEP ITS PACE" dx={-160} dy={-190} />),
 	o(W0(74, 'sea'), S(75) - 4, 'sealevel', <Tag at={W0(74, 'sea')} on={A('c18_air', 'sea')} text="SEA LEVEL" dx={-140} dy={-110} size={40} />),
 	o(W0(74, 'fifteen'), S(75) - 4, 'fifteen', <Tag at={W0(74, 'fifteen')} on={A('c18_air', 'high')} text="15 KM UP" dx={-140} dy={-90} size={40} />),

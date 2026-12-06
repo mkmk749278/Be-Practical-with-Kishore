@@ -1767,7 +1767,7 @@ def build_air(a):
     z_lo, z_hi = z0 + 0.9, z0 + AIR_H - 0.9
     f_sea, f_15, f_back, f_fuel = CLIP["sea"], CLIP["fifteen"], CLIP["back"], CLIP["fuel"]
     f_go = f_back - 40
-    speed = (AIR_W / 2 + 4.0) / max(1, f_fuel - f_go)   # m a frame: the middle of the column on "burns"
+    speed = 0.055                                 # m a frame, steady: far off-frame in the wide shots, mid-column on "burns"
     anchor("sea", fixed(BXC - 0.7, -ey, z0 + 0.75))
     anchor("high", fixed(BXC - 0.7, -ey, z0 + AIR_H - 0.75))
     anchor("low_m", lambda: lo["root"].matrix_world.translation + Vector((-0.4, 0, 0.0)))
@@ -1775,7 +1775,7 @@ def build_air(a):
 
     def frame(f):
         t = f / 60
-        xm = -ex - 4.0 + speed * max(0, f - f_go)
+        xm = speed * (f - f_fuel)
         lo["root"].location = (xm, y_m, z_lo)
         hi["root"].location = (xm, y_m, z_hi)
         # the flames: the same pace, but the low one burns harder (S76 "fighting it burns fuel")
