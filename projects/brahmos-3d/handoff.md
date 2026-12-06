@@ -14,6 +14,12 @@ the narration without one). Second preview batch on the runners.
 **Next:** the 720p review cut on the take (4:13): the shots run about 80 s at real time, so each is re-timed and
 lengthened to its narration lines from `align/align.json`, with Remotion labels and music.
 
+**Gemini's reel review (owner's screenshot, 6 DEC ~7:02 PM IST): 9/10, two notes.** (1) Edit: cut h1a about 0.3 s
+earlier, into h1b before the missile leaves the top of the frame (do in the cut). (2) h4's sea was a flat gradient: fixed
+in code (`aerial_sea`: swells and wind patches readable from 4 km, haze to the horizon, the sea sliding past at about
+Mach 2), checked on CPU frames 100/400/700. Gemini's label list for the cut: SEEKER, WARHEAD, LIQUID FUEL, SOLID
+BOOSTER, 30 KM WARNING, 300 KM vs 120 KM.
+
 **Earlier (6 DEC, ~6:15 PM IST draft note):** all eight shots and three thumbnail bases are built in code and
 checked in CPU previews; a preview run is on the runners. Earlier (~2:30 PM IST): the owner's production spec is the plan (`plan.md`, given 6 DEC: "treat
 this as the fully polished version"; "polish everything in code first, then only render"). Facts gathered
