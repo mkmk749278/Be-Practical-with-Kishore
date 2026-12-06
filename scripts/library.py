@@ -94,6 +94,8 @@ def cmd_fetch(_):
     bad = 0
     for r in rows():
         p = path_of(r)
+        if not r["file_url"].startswith("http"):   # sketchfab:/polyhaven: rows: scripts/fetch_3d_assets.py fetch
+            continue
         if not p.exists():
             print(f"fetch {r['id']}")
             download(r["file_url"], p)
@@ -113,7 +115,7 @@ def cmd_check(_):
             problems.append(f"{r['id']}: missing source page or attribution")
         if r["in_git"] == "yes" and not p.exists():
             problems.append(f"{r['id']}: committed file missing ({p})")
-        elif p.exists() and sha256(p) != r["sha256"]:
+        elif p.exists() and r["sha256"] and sha256(p) != r["sha256"]:
             problems.append(f"{r['id']}: hash mismatch")
     print("\n".join(problems) or f"library ok ({len(rows())} items)")
     sys.exit(1 if problems else 0)
