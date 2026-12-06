@@ -12,4 +12,6 @@ Checks run: `tsc --noEmit` clean; Remotion stills at frames 11390, 11418, 11460,
 the title reads over the molecules. Gemini's other findings (sync, loudness, map boundary, no stills over 1.5 s) agree
 with our own review. Its `Math.sin` grep is not a rule here: every motion is a pure function of the frame.
 
-Next: r04 720p on the runners (overlays only changed), frames re-checked at 3:09–3:12 and 3:21–3:24, then to the owner.
+r04 720p (run 47688924243, Drive `renders/brahmos_r04_720p.mp4`, 7 DEC ~12:40 AM IST): 1280×720, picture and audio
+256.47 s, −14.2 LUFS, −2.4 dBFS peak; frames at 3:09.6–3:11.2 and 3:22.6–3:23.6 show both fixes, nothing else changed.
+Next: the owner approves the cut, then the 4K master.

@@ -1,5 +1,10 @@
 # Handoff · brahmos-3d (started 6 DEC 2026)
 
+**Where it stands (7 DEC, ~12:45 AM IST): r04 720p is the cut for the owner's approval**
+(https://drive.google.com/file/d/1XYi-EC8_Xn2Lif-bukKAftd4HihFVSrJ/view). Gemini's cut-audit (FIXES_REQUIRED, two
+overlay notes) checked and fixed (`review/gemini_cut-audit_check.md`); otherwise Gemini found it clean. After approval:
+the 4K master, Modal (about US$40–45) or the runners (about 3 days): ask the owner.
+
 **Where it stands (6 DEC, ~10:30 PM IST): r03 720p passed our review** (Drive `renders/brahmos_r03_720p.mp4`,
 https://drive.google.com/file/d/1fj6BKXi19zwIjOJS2GI5pI5LN6RfNkfk/view; `review/review.md`). Modal spend about US$4.30
 of the approved US$3–5. Gemini `cut-audit` handoff pushed (PR #72, email sent); check with
