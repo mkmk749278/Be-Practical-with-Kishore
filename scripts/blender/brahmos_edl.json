@@ -615,10 +615,16 @@
   },
   {
    "name": "c12_ranvir",
-   "kind": "remotion",
-   "what": "ranvir",
+   "kind": "blender",
+   "shot": "globe",
+   "variant": "ranvir",
    "start": 8946,
-   "end": 9702
+   "end": 9702,
+   "keys": [],
+   "ranvir": 9327,
+   "bay": 9396,
+   "date": 9150,
+   "noon": 9479
   },
   {
    "name": "c13_up",
@@ -821,10 +827,13 @@
   },
   {
    "name": "c21_philippines",
-   "kind": "remotion",
-   "what": "philippines",
+   "kind": "blender",
+   "shot": "globe",
+   "variant": "philippines",
    "start": 13725,
-   "end": 13864
+   "end": 13864,
+   "keys": [],
+   "coast": 13829
   },
   {
    "name": "c22_rocket",

@@ -120,7 +120,8 @@ def clips():
     blend("c11_second", "h5a", a10, a11, [(a10, 0), (a11, a11 - a10)], second=[W(56, "count"), W(58, "counted", end=True)])
     # 5 INS Ranvir, 18 DEC 2008: the place on the map, then the dance again in three cuts
     a12 = W(61, "watched")
-    drawn("c12_ranvir", "ranvir", a11, a12)
+    blend("c12_ranvir", "globe", a11, a12, variant="ranvir", ranvir=W(60, "ranvir"), bay=W(60, "bay"),
+          date=W(59, "eighteenth"), noon=W(60, "noon"))
     a13 = W(61, "turn")
     blend("c13_up", "h1a", a12, a13, [(a12, 96), (a13, 200)], hard=True)
     a14 = W(61, "and", 1)
@@ -143,7 +144,7 @@ def clips():
           cam=[(a19, (8.4 + 2.6, 5.6, 2.4), (8.4 * 0.5, 0, -0.2), 30), (a20, (8.4 + 1.0, 6.4, 2.0), (8.4 * 0.48, 0, -0.2), 30)],
           cut=[(a19, -0.05), (a20, -0.05)], bg=RED)
     a21 = S(84)
-    drawn("c21_philippines", "philippines", a20, a21)
+    blend("c21_philippines", "globe", a20, a21, variant="philippines", coast=W(83, "coast"))
     a22 = W(84, "a", 1)
     blend("c22_rocket", "h4", a21, a22, [(a21, 40), (a22, 40 + (a22 - a21))], hard=True)
     a23 = W(84, "and")

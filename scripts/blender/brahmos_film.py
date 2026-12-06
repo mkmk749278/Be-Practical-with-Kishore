@@ -1888,8 +1888,216 @@ def build_scooter(a):
     tracked += track_obj(*puffs, props=("location", "scale", "color"))
     render(sc, a, frame, tracked)
 
+
+# ---------------------------------------------------------------- the globe (S59-61 INS Ranvir; S83 the Philippines)
+# The Earth from space, the Telly way: a real-texture Earth (Solar System Scope, CC BY 4.0, from NASA data; it has no
+# borders) with India's official boundary drawn on it by us (Natural Earth's India point-of-view file, public domain),
+# lit by the Sun as it stood at noon IST on 18 DEC 2008 (declination about -23.4 deg, over about 82.5 deg E). The pin is
+# "the Bay of Bengal", not the ship's exact position (the record gives only the bay, B15).
+EARTH_TEX = os.path.join(ROOT_DIR, "library", "_cache", "tex", "earth_daymap_8k.jpg")
+INDIA_RINGS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "india_ind_rings.json")
+RE = 10.0                                       # the globe's radius (1 unit = 637 km)
+LL_BAY, LL_INDIA, LL_PHL = (85.6, 16.2), (79.0, 22.5), (120.2, 15.0)
+
+
+def ll_xyz(lon, lat, r=RE):
+    """lon/lat to the globe, matching the Image Texture node's sphere projection of an equirectangular map"""
+    lo, la = math.radians(lon), math.radians(lat)
+    # east is counter-clockwise seen from above the north pole; the Earth material maps the texture by the same rule
+    return Vector((math.cos(lo) * math.cos(la), math.sin(lo) * math.cos(la), math.sin(la))) * r
+
+
+def gc_points(a, b, n=64, lift=0.0):
+    """a great-circle arc from lon/lat a to b, lifted off the surface by up to `lift` in the middle"""
+    pa, pb = ll_xyz(*a, 1.0).normalized(), ll_xyz(*b, 1.0).normalized()
+    om = math.acos(max(-1.0, min(1.0, pa.dot(pb))))
+    pts = []
+    for i in range(n + 1):
+        t = i / n
+        v = (math.sin((1 - t) * om) * pa + math.sin(t * om) * pb) / math.sin(om)
+        pts.append(v.normalized() * (RE * 1.004 + lift * math.sin(math.pi * t)))
+    return pts
+
+
+def curve_obj(name, polylines, depth, m_, closed=False):
+    cu = bpy.data.curves.new(name, "CURVE")
+    cu.dimensions = "3D"
+    cu.bevel_depth = depth
+    cu.bevel_resolution = 2
+    cu.use_fill_caps = True
+    cu.bevel_factor_mapping_end = "SPLINE"
+    for pts in polylines:
+        sp = cu.splines.new("POLY")
+        sp.points.add(len(pts) - 1)
+        for p_, v in zip(sp.points, pts):
+            p_.co = (v.x, v.y, v.z, 1.0)
+        sp.use_cyclic_u = closed
+    o = bpy.data.objects.new(name, cu)
+    bpy.context.scene.collection.objects.link(o)
+    o.data.materials.append(m_)
+    return o
+
+
+def build_globe(a):
+    import json
+    sc, cam = setup(a)
+    sc.view_settings.view_transform, sc.view_settings.look = "Standard", "None"
+    # space: deep navy with a fine star field (Voronoi points on the view direction)
+    nt = sc.world.node_tree
+    bg = nt.nodes["Background"]
+    tc, vo = nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeTexVoronoi")
+    vo.inputs["Scale"].default_value = 260.0
+    vo.inputs["Randomness"].default_value = 1.0
+    nt.links.new(tc.outputs["Generated"], vo.inputs["Vector"])
+    st = bh._math(nt, "LESS_THAN", vo.outputs["Distance"], 0.045)
+    br = bh._math(nt, "MULTIPLY", st, bh._math(nt, "POWER", vo.outputs["Color"], 3.0) if False else 0.55)
+    mx = nt.nodes.new("ShaderNodeMix")
+    mx.data_type = "RGBA"
+    mx.inputs[6].default_value = (0.006, 0.010, 0.026, 1)
+    mx.inputs[7].default_value = (0.85, 0.88, 1.0, 1)
+    nt.links.new(br, mx.inputs["Factor"])
+    nt.links.new(mx.outputs[2], bg.inputs["Color"])
+    bg.inputs["Strength"].default_value = 1.0
+    # the Earth
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=256, ring_count=128, radius=RE)
+    earth = bpy.context.object
+    earth.name = "earth"
+    for poly in earth.data.polygons:
+        poly.use_smooth = True
+    m_e = bpy.data.materials.new("earth")
+    m_e.use_nodes = True
+    ne = m_e.node_tree
+    bs = ne.nodes["Principled BSDF"]
+    tx = ne.nodes.new("ShaderNodeTexImage")
+    tx.image = bpy.data.images.load(EARTH_TEX, check_existing=True)
+    tx.interpolation = "Cubic"
+    tx.extension = "REPEAT"
+    # u = 0.5 + lon / 2pi, v = 0.5 + lat / pi, from the point's own direction (the inverse of ll_xyz)
+    tc2 = ne.nodes.new("ShaderNodeTexCoord")
+    sp_ = ne.nodes.new("ShaderNodeSeparateXYZ")
+    ne.links.new(tc2.outputs["Object"], sp_.inputs[0])
+    lon_ = bh._math(ne, "ARCTAN2", sp_.outputs["Y"], sp_.outputs["X"])
+    ln_ = ne.nodes.new("ShaderNodeVectorMath")
+    ln_.operation = "LENGTH"
+    ne.links.new(tc2.outputs["Object"], ln_.inputs[0])
+    lat_ = bh._math(ne, "ARCSINE", bh._math(ne, "DIVIDE", sp_.outputs["Z"], ln_.outputs["Value"]))
+    u_ = bh._math(ne, "ADD", bh._math(ne, "DIVIDE", lon_, 2 * math.pi), 0.5)
+    v_ = bh._math(ne, "ADD", bh._math(ne, "DIVIDE", lat_, math.pi), 0.5)
+    cmb = ne.nodes.new("ShaderNodeCombineXYZ")
+    ne.links.new(u_, cmb.inputs["X"])
+    ne.links.new(v_, cmb.inputs["Y"])
+    ne.links.new(cmb.outputs[0], tx.inputs["Vector"])
+    ne.links.new(tx.outputs["Color"], bs.inputs["Base Color"])
+    bs.inputs["Roughness"].default_value = 0.62
+    bs.inputs["Specular IOR Level"].default_value = 0.2
+    earth.data.materials.append(m_e)
+    # the air: a thin blue rim that glows towards the limb
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=RE * 1.028)
+    air = bpy.context.object
+    air.name = "atmosphere"
+    for poly in air.data.polygons:
+        poly.use_smooth = True
+    m_a = bpy.data.materials.new("atmosphere")
+    m_a.use_nodes = True
+    na = m_a.node_tree
+    na.nodes.clear()
+    lw = na.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.35
+    rim = bh._math(na, "POWER", lw.outputs["Facing"], 4.0)
+    em, tr, mxs = na.nodes.new("ShaderNodeEmission"), na.nodes.new("ShaderNodeBsdfTransparent"), na.nodes.new("ShaderNodeMixShader")
+    em.inputs["Color"].default_value = (0.30, 0.58, 1.0, 1)
+    em.inputs["Strength"].default_value = 1.2
+    na.links.new(rim, mxs.inputs["Fac"])
+    na.links.new(tr.outputs[0], mxs.inputs[1])
+    na.links.new(em.outputs[0], mxs.inputs[2])
+    out = na.nodes.new("ShaderNodeOutputMaterial")
+    na.links.new(mxs.outputs[0], out.inputs["Surface"])
+    air.data.materials.append(m_a)
+    air.visible_shadow = False
+    # the Sun at noon IST, 18 DEC 2008, and a faint fill so the night side is not void
+    sun_dir = ll_xyz(82.5, -23.4, 1.0)
+    sun = light("SUN", tuple(sun_dir * 50), (0, 0, 0), 4.2, (1.0, 0.97, 0.92))
+    sun.data.angle = math.radians(0.6)
+    light("SUN", tuple(-sun_dir * 50), (0, 0, 0), 0.25, (0.55, 0.65, 1.0))
+    # India's official boundary, drawn on from the first word
+    rings = json.load(open(INDIA_RINGS))["rings"]
+    m_b, b_k, _ = glow_mat("india_line", (1.0, 0.70, 0.30), 5.0, 1.0)
+    india = curve_obj("india", [[ll_xyz(lo, la, RE * 1.002) for lo, la in r] for r in rings], 0.011, m_b, closed=True)
+    india.visible_shadow = False
+    # the pin in the bay: a glowing stem and a ring that opens
+    m_pin, pin_k, pin_a = glow_mat("pin", (1.0, 0.85, 0.35), 8.0, 0.0)
+    pin = cyl("pin", (0, 0, 0), 0.025, 0.5, m_pin, verts=16)
+    from catapult_hero2 import torus
+    pring = torus("pin_ring", (0, 0, 0), 1.0, 0.012, m_pin)
+    for o in (pin, pring):
+        o.visible_shadow = False
+    up_bay = ll_xyz(*LL_BAY, 1.0).normalized()
+    v = CLIP.get("variant", "ranvir")
+    arc = None
+    if v == "philippines":
+        m_arc, arc_k, _ = glow_mat("arc", (1.0, 0.85, 0.40), 6.0, 1.0)
+        arc = curve_obj("arc", [gc_points(LL_INDIA, LL_PHL, 96, lift=0.9)], 0.02, m_arc)
+        arc.visible_shadow = False
+        tgt = LL_PHL
+    else:
+        tgt = LL_BAY
+    up_t = ll_xyz(*tgt, 1.0).normalized()
+    anchor("india", fixed(*ll_xyz(*LL_INDIA, RE)))
+    anchor("bay", fixed(*ll_xyz(*LL_BAY, RE)))
+    anchor("philippines", fixed(*ll_xyz(*LL_PHL, RE)))
+    st0, st1 = CLIP["start"], CLIP["end"]
+
+    def look(lon, lat, dist, tilt):
+        """a camera over (lon, lat) at `dist` from the centre, tilted `tilt` degrees to the south, aimed at the
+        surface point, north up"""
+        tgt_ = ll_xyz(lon, lat, RE)
+        pos = ll_xyz(lon, lat - tilt, dist)
+        return pos, tgt_
+
+    def frame(f):
+        if v == "philippines":
+            # from over India out to the Philippines; the arc draws on and the pin lands on "coast"
+            lon = keys(f, [(st0, 86.0), (st1, 108.0)])
+            lat = keys(f, [(st0, 14.0), (st1, 11.0)])
+            dist = keys(f, [(st0, 24.0), (st1, 23.0)])
+            arc.data.bevel_factor_end = max(0.0, min(1.0, smooth((f - st0 - 6) / 100)))
+            arc_k.default_value = 6.0
+            pin_at, pll = CLIP["coast"] - 20, LL_PHL
+        else:
+            # wide on India as the boundary draws; in to the bay on "Ranvir", the pin on "Bay of Bengal", a slow
+            # push to the end
+            lon = keys(f, [(st0, 72.0), (CLIP["ranvir"], 80.0), (CLIP["bay"] + 30, 85.0), (st1, 85.5)])
+            lat = keys(f, [(st0, 14.0), (CLIP["ranvir"], 16.0), (CLIP["bay"] + 30, 14.5), (st1, 15.0)])
+            dist = keys(f, [(st0, 34.0), (CLIP["ranvir"], 29.0), (CLIP["bay"] + 30, 17.5), (st1, 15.8)])
+            pin_at, pll = CLIP["bay"], LL_BAY
+        india.data.bevel_factor_end = max(0.001, min(1.0, smooth((f - st0) / 70)))
+        u = smooth((f - pin_at) / 18)
+        base = ll_xyz(*pll, RE * 1.0)
+        nrm = base.normalized()
+        h = 0.5 * u
+        pin.location = base + nrm * (h / 2)
+        pin.scale = (1, 1, max(u, 0.001))
+        pin.rotation_euler = nrm.to_track_quat("Z", "Y").to_euler()
+        rr = 0.05 + 0.55 * smooth((f - pin_at) / 40)
+        pring.location = base + nrm * 0.01
+        pring.rotation_euler = nrm.to_track_quat("Z", "Y").to_euler()
+        pring.scale = (rr, rr, 1)
+        pin_a.default_value = 0.95 * u
+        pos, aim = look(lon, lat, dist, 14.0)
+        prev = cam.rotation_euler.copy()
+        aim_cam(cam, tuple(pos), tuple(aim), 35)
+        # north up, and an Euler compatible with the last frame's, so the keyed rotation never wraps a full turn
+        # between frames (a wrap smeared a whole frame with motion blur)
+        cam.rotation_euler = (aim - pos).to_track_quat("-Z", "Y").to_euler("XYZ", prev)
+
+    tracked = track_cam(cam) + track_obj(pin, pring, props=("location", "rotation_euler", "scale"))
+    tracked += [(india.data, "bevel_factor_end"), (pin_a, "default_value")]
+    if arc:
+        tracked += [(arc.data, "bevel_factor_end")]
+    render(sc, a, frame, tracked)
+
 SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2, "h3": build_h3, "h4": build_h4, "h5a": build_h5a, "h5b": build_h5b, "h5c": build_h5c,
-         "scooter": build_scooter, "thumb_flip": lambda a: build_h1b(a, thumb=True),
+         "scooter": build_scooter, "globe": build_globe, "thumb_flip": lambda a: build_h1b(a, thumb=True),
          "thumb_inside": thumb_shot(build_h3), "thumb_engines": thumb_shot(build_h4)}
 
 
