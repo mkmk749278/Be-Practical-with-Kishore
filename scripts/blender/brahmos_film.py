@@ -1242,7 +1242,7 @@ def build_h5b(a):
 # for the Russian parent missile (B20, attributed) draw as 90 units high-then-low and 36 units low all the way; the
 # air's glow falls with height as real air thins (scale height about 8.5 km drawn as 5 units; 15 km cruise as 9).
 RS2, KM = 400.0, 3.0 / 10.0
-H5C = {"len": 780, "go": 90, "speed": 0.13}
+H5C = {"len": 780, "go": 90, "speed": 0.15}   # the high path ends at about 700, its ring held to 780
 
 
 def path_points(total, high):
