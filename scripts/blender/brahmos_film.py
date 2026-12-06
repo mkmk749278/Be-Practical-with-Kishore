@@ -1299,6 +1299,16 @@ def path_tube(name, pts, radius, m_):
     return o, dist[-1]
 
 
+def at_dist(pts, dd):
+    """the point dd units along the polyline pts (the same measure path_tube writes into u)"""
+    for a_, b_ in zip(pts, pts[1:]):
+        seg = (b_ - a_).length
+        if dd <= seg:
+            return a_.lerp(b_, dd / seg if seg > 0 else 0.0)
+        dd -= seg
+    return pts[-1].copy()
+
+
 def reveal_mat(name, color, strength):
     """emission where u < P (a driven value), transparent beyond: a path that draws itself"""
     m = bpy.data.materials.new(name)
@@ -1404,7 +1414,7 @@ def build_h5c(a):
             # both fly at the same pace along the drawing; each stops where its published range ends
             dd = min(travelled, total)
             P.default_value = dd
-            head.location = pts[min(int(dd / total * (len(pts) - 1)), len(pts) - 1)]
+            head.location = at_dist(pts, dd)   # by distance, like the reveal (by point count it ran ahead in the climb)
             done = travelled >= total
             hk.default_value = 30.0 if not done else 30.0 * (1 - smooth((travelled - total) / (h["speed"] * 40)))
             sz = max(1e-4, 1.0 - (smooth((travelled - total) / (h["speed"] * 40)) if done else 0.0))
