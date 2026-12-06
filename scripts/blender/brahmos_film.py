@@ -268,7 +268,7 @@ def smoke(name, density=0.5, color=(0.86, 0.86, 0.84), per_object=False):
     return o, nz.inputs["W"], v.inputs["Density"]
 
 
-def smoke_skin(name, density=0.8, color=(0.90, 0.90, 0.88)):
+def smoke_skin(name, density=0.8, color=(0.90, 0.90, 0.88), world=False):
     """a smoke trail drawn as a soft surface, not a volume (a volume trail cost minutes a frame): an open tube whose
     opacity falls off towards its silhouette and is broken by moving noise; the object colour (red) fades it"""
     bpy.ops.mesh.primitive_cylinder_add(radius=1.0, depth=1.0, vertices=24, end_fill_type="NOTHING")
@@ -286,12 +286,17 @@ def smoke_skin(name, density=0.8, color=(0.90, 0.90, 0.88)):
     lw = nt.nodes.new("ShaderNodeLayerWeight")
     lw.inputs["Blend"].default_value = 0.5
     core = bh._math(nt, "POWER", bh._math(nt, "SUBTRACT", 1.0, lw.outputs["Facing"], clamp=True), 1.8)
-    tc = nt.nodes.new("ShaderNodeTexCoord")
     nz = nt.nodes.new("ShaderNodeTexNoise")
     nz.noise_dimensions = "4D"
-    nz.inputs["Scale"].default_value = 2.5
     nz.inputs["Detail"].default_value = 5
-    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    if world:   # a trail of sliding segments: the smoke stays where it was made (object coords stretched each frame)
+        geo = nt.nodes.new("ShaderNodeNewGeometry")
+        nz.inputs["Scale"].default_value = 1.6
+        nt.links.new(geo.outputs["Position"], nz.inputs["Vector"])
+    else:
+        tc = nt.nodes.new("ShaderNodeTexCoord")
+        nz.inputs["Scale"].default_value = 2.5
+        nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
     lumpy = bh._math(nt, "MULTIPLY", bh._math(nt, "SUBTRACT", nz.outputs["Fac"], 0.25, clamp=True), 1.9)
     oi = nt.nodes.new("ShaderNodeObjectInfo")
     sep = nt.nodes.new("ShaderNodeSeparateColor")
@@ -311,7 +316,7 @@ def smoke_skin(name, density=0.8, color=(0.90, 0.90, 0.88)):
 
 def trail(name, n, density=0.8):
     """a smoke trail as n short soft segments sharing one material, each placed along the missile's past path"""
-    o0, w = smoke_skin(f"{name}_0", density)
+    o0, w = smoke_skin(f"{name}_0", density, world=True)
     segs = [o0]
     for k in range(1, n):
         o = o0.copy()
@@ -557,7 +562,7 @@ def build_h1b(a, thumb=False):
             age = k * step
             emit = 0.55 + 0.45 * smooth((g0 - H1B["boost"]) / 12)
             fade = max(0.0, 1 - age / (len(segs) * step)) ** 1.3
-            place_seg(o, q0, q1, 0.32 + 0.016 * age, emit * fade if q1.z > 20 else 0.0)
+            place_seg(o, q0, q1, 0.32 + 0.016 * age, emit * fade * smooth((q1.z - 20.0) / 8.0))
         trail_w.default_value = f / 60 * 0.25
         sea_frame(s, f)
         if thumb:
