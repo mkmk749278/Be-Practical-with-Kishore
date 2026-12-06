@@ -56,6 +56,10 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install modal==1.6.4
+      - name: Models and textures (Sketchfab CC BY / CC0, the Earth map; hash-checked, never in git)
+        env:
+          SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
+        run: python3 scripts/fetch_3d_assets.py fetch
       - name: Render on Modal
         run: >
           modal run tools/modal/blender.py::film --script "${{ inputs.script }}" --edl "${{ inputs.edl }}"
