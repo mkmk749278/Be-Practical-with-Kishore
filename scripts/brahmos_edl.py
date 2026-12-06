@@ -43,6 +43,11 @@ def S(s):
     return T["sentences"][s]["startFrame"]
 
 
+# the explaining shots' studio colours (owner, 6 DEC: the Telly look, mixed with our real flight shots), sRGB
+TEAL, BLUE, SAFFRON, RED, SKY = (0.16, 0.64, 0.66), (0.20, 0.34, 0.78), (0.96, 0.56, 0.20), (0.86, 0.30, 0.30), \
+    (0.22, 0.52, 0.80)
+
+
 def clips():
     c = []
 
@@ -93,14 +98,14 @@ def clips():
                   ("fuel", "LIQUID FUEL", W(22, "liquid"), S(23)),
                   ("booster", "SOLID BOOSTER", W(24, "booster"), S(26)),
                   ("chamber", "RAMJET CHAMBER", W(24, "chamber"), S(26))],
-          cars=[S(13), S(15)])
+          cars=[S(13), S(15)], bg=TEAL)
     # 3 the cone, the squeeze, the fire; then the same missile standing still, with nothing
     a6 = S(41)
     blend("c06_ramjet", "h3", a5, a6, [(a5, 0), (W(30, "cone"), 30), (W(31, "air"), 90), (W(33, "presses"), 150),
                                        (W(34, "reaches"), 420), (W(35, "fuel"), 570), (W(35, "burns"), 620),
-                                       (S(36), 640), (S(38), 700), (a6, 899)])
+                                       (S(36), 640), (S(38), 700), (a6, 899)], bg=BLUE)
     a7 = S(43)
-    blend("c07_still", "h3", a6, a7, [(a6, 0), (a7, a7 - a6)], variant="still")
+    blend("c07_still", "h3", a6, a7, [(a6, 0), (a7, a7 - a6)], variant="still", bg=BLUE)
     a8 = S(45)
     drawn("c08_scooter", "scooter", a7, a8)
     a9 = S(46)
@@ -135,7 +140,7 @@ def clips():
     a20 = S(83)
     blend("c20_tube", "h2", a19, a20, variant="hero",
           cam=[(a19, (8.4 + 2.6, 5.6, 2.4), (8.4 * 0.5, 0, -0.2), 30), (a20, (8.4 + 1.0, 6.4, 2.0), (8.4 * 0.48, 0, -0.2), 30)],
-          cut=[(a19, -0.05), (a20, -0.05)])
+          cut=[(a19, -0.05), (a20, -0.05)], bg=RED)
     a21 = S(84)
     drawn("c21_philippines", "philippines", a20, a21)
     a22 = W(84, "a", 1)
@@ -146,7 +151,7 @@ def clips():
     blend("c24_cap", "h1b", a23, a24, [(a23, 150), (a24, 150 + (a24 - a23) * 0.6)], variant="close", hard=True)
     a25 = S(86)
     blend("c25_away", "h5a", a24, a25, [(a24, 300), (a25, 300 + a25 - a24)])
-    blend("c26_close", "h3", a25, END, [(a25, 640), (END, 640 + (END - a25) * 0.12)], variant="thumbcam")
+    blend("c26_close", "h3", a25, END, [(a25, 640), (END, 640 + (END - a25) * 0.12)], variant="thumbcam", bg=BLUE)
     return c
 
 

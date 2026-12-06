@@ -730,6 +730,34 @@ def build_h1b(a, thumb=False):
 
 
 # ---------------------------------------------------------------- H2: the cutaway, 3/4 hero view
+ROOMS = {"seeker": (bh.Z_SEEK, "seek"), "warhead": (bh.Z_WAR, "war"), "fuel": (bh.Z_FUEL, "fuel"),
+         "chamber": (bh.Z_CHAM, "cham"), "booster": ((0.25, 2.3), "boost")}
+ROOM_COL = {"seek": (0.15, 0.55, 1.0), "war": (1.0, 0.45, 0.05), "fuel": (0.10, 0.95, 0.45),
+            "cham": (1.0, 0.15, 0.10), "boost": (1.0, 0.85, 0.10)}
+
+
+def room_glow():
+    """the Telly way of naming a part: the room the voice names lights up in its own colour, a translucent glowing
+    sleeve inside the hull, on from its label's word to the end of its window (CLIP["labels"], film frames)"""
+    sleeves = []
+    for key, text, f0, f1 in CLIP.get("labels", []):
+        (xa, xb), z = ROOMS[key]
+        r = R - 0.035 if z != "boost" else 0.17
+        m_, k_, a_ = glow_mat(f"room_{key}", ROOM_COL[z], 2.2, 0.0)
+        o = cyl(f"room_{key}", ((xa + xb) / 2, 0, 0), r, (xb - xa) - 0.04, m_, rot=(0, math.pi / 2, 0), verts=96)
+        o.visible_shadow = False
+        sleeves.append((f0, f1, k_, a_))
+
+    def frame(f):
+        for f0, f1, k_, a_ in sleeves:
+            on = smooth((f - f0) / 14) * (1 - smooth((f - f1 + 20) / 20))
+            a_.default_value = 0.55 * on
+            k_.default_value = 2.2 * on
+
+    tracked = [(k_, "default_value") for *_, k_, a_ in sleeves] + [(a_, "default_value") for *_, a_ in sleeves]
+    return frame, tracked
+
+
 def build_h2(a):
     """bh.build_xray with the hero camera and the key eased 20% (the owner's two v2 upgrades)"""
     bh_cam = {}
@@ -756,7 +784,8 @@ def build_h2(a):
             loc, aim, lens = cam_path(f, cams)
             aim_cam(cam, loc, aim, lens)
 
-        bh.build_xray(a, cam_fn=walk_cam, key_scale=0.8, hdri=0.04, cut_fn=lambda f: keys(f, [tuple(c) for c in cuts]))
+        bh.build_xray(a, cam_fn=walk_cam, key_scale=0.8, hdri=0.04, cut_fn=lambda f: keys(f, [tuple(c) for c in cuts]),
+                      extra=room_glow)
         return
     bh.build_xray(a, cam_fn=hero_cam, key_scale=0.8, hdri=0.04)
 
@@ -1652,6 +1681,9 @@ def run_clip(a):
     if c is None or c["kind"] != "blender":
         sys.exit(f"no Blender clip {a.clip}")
     CLIP.update(c)
+    bh.STYLE.clear()
+    if c.get("bg"):
+        bh.STYLE["bg"] = tuple(c["bg"])
     n = c["end"] - c["start"]
     if a.frames == "0-0":
         a.frames = f"0-{n - 1}"
