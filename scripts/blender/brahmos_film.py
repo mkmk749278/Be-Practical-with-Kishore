@@ -11,8 +11,8 @@ two stages (B05), cruise near Mach 2.8 (B06), as low as 5 m at the end (B17). Dr
 launcher cells, the ship, the cap's small motors, the plume sizes.
 
 Shots (frames at 60 fps; lengths are set again once the owner's take fixes the words):
-  h1a   (0-359)  the deck: an open launcher cell, a gas burst, the missile out of the canister and up on a small
-                 flame; the camera tilts up after it. Noon, clear sky (the 18 DEC 2008 launch was at about noon).
+  h1a   (0-239)  the deck: an open launcher cell, a gas burst, the missile out of the canister and up on a small
+                 flame; the camera tilts up after it and lets it climb out of frame. Noon, clear sky (the 18 DEC 2008 launch was at about noon).
   h1b   (0-539)  in the air: the missile climbs into frame vertical, the cap's side jets pitch it flat (90-230), the cap
                  is thrown off (250) and tumbles behind, the booster lights full (262) and it goes.
   h2    (0-479)  the cutaway in a 3/4 hero view: nose cone and tail nozzle in frame with the opened hull; a monotonic
@@ -95,8 +95,18 @@ def nose_cap(paint):
 
 
 def jet(name, at, direction, length=0.9, r=0.05):
-    """a short, hot rocket jet (white core, orange edge) leaving `at` along `direction`"""
+    """a short, hot rocket jet leaving `at` along `direction`: brightest at the motor, fading along its length and
+    towards its edges, so it reads as gas, not a solid blade"""
     m, k = flame_mat(name, (1.0, 0.80, 0.55), 0.0)
+    nt = m.node_tree
+    mx = next(n for n in nt.nodes if n.type == "MIX_SHADER")
+    lw = next(n for n in nt.nodes if n.type == "LAYER_WEIGHT")
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+    fade = bh._math(nt, "POWER", bh._math(nt, "SUBTRACT", 1.0, sep.outputs[2], clamp=True), 1.7)
+    core = bh._math(nt, "SUBTRACT", 1.0, lw.outputs["Facing"], clamp=True)
+    nt.links.new(bh._math(nt, "SUBTRACT", 1.0, bh._math(nt, "MULTIPLY", core, fade), clamp=True), mx.inputs["Fac"])
     bpy.ops.mesh.primitive_cone_add(radius1=r * 0.5, radius2=r * 1.8, depth=length, vertices=24,
                                     location=at + direction.normalized() * (length / 2))
     o = bpy.context.object
@@ -150,7 +160,7 @@ def set_plume(ms, f_len, f_str):
     ms["plume_k"].default_value = f_str
     for i, (o, k) in enumerate(zip(ms["shock"], ms["shock_k"])):
         o.location = (-L / 2 - 0.45 - 0.62 * i, 0, 0)
-        k.default_value = f_str * 0.6 * (1 if f_len > 1.5 + 0.6 * i else 0)
+        k.default_value = f_str * 0.6 * min(1.0, f_len / 7.0) * (1 if f_len > 1.5 + 0.6 * i else 0)
 
 
 def pose(root, at, pitch):
@@ -160,10 +170,10 @@ def pose(root, at, pitch):
 
 
 # ---------------------------------------------------------------- sea, sky, smoke
-def sea(near=True, colour=(0.008, 0.030, 0.042), size=200.0):
+def sea(near=True, colour=(0.008, 0.030, 0.042), size=200.0, rough=0.04):
     """the sea: a near patch from Blender's ocean simulation (deterministic in time) and a far plane with a fine
     rippled bump out to the horizon"""
-    m = mat("water", colour, 0.04)
+    m = mat("water", colour, rough)
     p = m.node_tree.nodes["Principled BSDF"]
     p.inputs["IOR"].default_value = 1.333
     p.inputs["Specular IOR Level"].default_value = 0.6
@@ -212,8 +222,9 @@ def sea_tracked(s):
     return t
 
 
-def smoke(name, density=0.5, color=(0.86, 0.86, 0.84)):
-    """launch smoke: a unit cylinder of volume (noise-broken density, soft radial edge), placed and scaled per frame"""
+def smoke(name, density=0.5, color=(0.86, 0.86, 0.84), per_object=False):
+    """launch smoke: a unit cylinder of volume (noise-broken density, soft radial edge), placed and scaled per frame;
+    per_object: the density is also multiplied by the object's colour (red), so copies can fade one by one"""
     bpy.ops.mesh.primitive_cylinder_add(radius=1.0, depth=1.0, vertices=32)
     o = bpy.context.object
     o.name = name
@@ -237,6 +248,11 @@ def smoke(name, density=0.5, color=(0.86, 0.86, 0.84)):
     edge = bh._math(nt, "SUBTRACT", 1.0, rr, clamp=True)
     lumpy = bh._math(nt, "MULTIPLY", bh._math(nt, "SUBTRACT", nz.outputs["Fac"], 0.35, clamp=True), 2.4)
     dens = bh._math(nt, "MULTIPLY", bh._math(nt, "MULTIPLY", edge, lumpy), density)
+    if per_object:
+        oi = nt.nodes.new("ShaderNodeObjectInfo")
+        sc_ = nt.nodes.new("ShaderNodeSeparateColor")
+        nt.links.new(oi.outputs["Color"], sc_.inputs[0])
+        dens = bh._math(nt, "MULTIPLY", dens, sc_.outputs[0])
     nt.links.new(dens, v.inputs["Density"])
     nt.links.new(v.outputs["Volume"], nt.nodes["Material Output"].inputs["Volume"])
     o.data.materials.append(m)
@@ -244,9 +260,80 @@ def smoke(name, density=0.5, color=(0.86, 0.86, 0.84)):
     return o, nz.inputs["W"], v.inputs["Density"]
 
 
+def smoke_skin(name, density=0.8, color=(0.90, 0.90, 0.88)):
+    """a smoke trail drawn as a soft surface, not a volume (a volume trail cost minutes a frame): an open tube whose
+    opacity falls off towards its silhouette and is broken by moving noise; the object colour (red) fades it"""
+    bpy.ops.mesh.primitive_cylinder_add(radius=1.0, depth=1.0, vertices=24, end_fill_type="NOTHING")
+    o = bpy.context.object
+    o.name = name
+    for poly in o.data.polygons:
+        poly.use_smooth = True
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    bsdf = nt.nodes["Principled BSDF"]
+    bsdf.inputs["Base Color"].default_value = (*color, 1)
+    bsdf.inputs["Roughness"].default_value = 1.0
+    bsdf.inputs["Specular IOR Level"].default_value = 0.0
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.5
+    core = bh._math(nt, "POWER", bh._math(nt, "SUBTRACT", 1.0, lw.outputs["Facing"], clamp=True), 1.8)
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.noise_dimensions = "4D"
+    nz.inputs["Scale"].default_value = 2.5
+    nz.inputs["Detail"].default_value = 5
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    lumpy = bh._math(nt, "MULTIPLY", bh._math(nt, "SUBTRACT", nz.outputs["Fac"], 0.25, clamp=True), 1.9)
+    oi = nt.nodes.new("ShaderNodeObjectInfo")
+    sep = nt.nodes.new("ShaderNodeSeparateColor")
+    nt.links.new(oi.outputs["Color"], sep.inputs[0])
+    alpha = bh._math(nt, "MULTIPLY", bh._math(nt, "MULTIPLY", bh._math(nt, "MULTIPLY", core, lumpy), density),
+                     sep.outputs[0], clamp=True)
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent")
+    mx = nt.nodes.new("ShaderNodeMixShader")
+    nt.links.new(alpha, mx.inputs["Fac"])
+    nt.links.new(tr.outputs[0], mx.inputs[1])
+    nt.links.new(bsdf.outputs["BSDF"], mx.inputs[2])
+    nt.links.new(mx.outputs["Shader"], nt.nodes["Material Output"].inputs["Surface"])
+    o.data.materials.append(m)
+    o.visible_shadow = False
+    return o, nz.inputs["W"]
+
+
+def trail(name, n, density=0.8):
+    """a smoke trail as n short soft segments sharing one material, each placed along the missile's past path"""
+    o0, w = smoke_skin(f"{name}_0", density)
+    segs = [o0]
+    for k in range(1, n):
+        o = o0.copy()
+        o.name = f"{name}_{k}"
+        bpy.context.scene.collection.objects.link(o)
+        segs.append(o)
+    return segs, w
+
+
+def place_seg(o, p0, p1, r, k):
+    d = p1 - p0
+    o.location = (p0 + p1) / 2
+    o.rotation_euler = (d if d.length > 1e-4 else Vector((0, 0, 1))).to_track_quat("Z", "Y").to_euler()
+    o.scale = (r, r, max(d.length * 1.25, 0.05))
+    o.color = (k, k, k, 1)
+
+
+SUN_DIR = Vector((0.44, -0.58, 0.68)).normalized()   # noon sun, behind the cameras of H1 (matches the HDRI's sun)
+SUN_HDRI_ROT = math.radians(17)                        # puts kloofendal_43d's sun disc on SUN_DIR
+
+
+def noon(sc):
+    world_hdri(sc, "kloofendal_43d_clear_puresky", strength=1.0, rot=SUN_HDRI_ROT)
+    loc = Vector((0, 0, 50))
+    light("SUN", tuple(loc), tuple(loc - SUN_DIR), 4.2, (1.0, 0.96, 0.9), size=0.01)
+
+
 # ---------------------------------------------------------------- the ship's launcher deck (drawn, no one ship)
 def deck(sc):
-    m_deck = pbr("deck", "metal_plate_02", scale=1.6, tint=(0.36, 0.38, 0.40), rough=(0.45, 0.75), metal=0.25,
+    m_deck = pbr("deck", "metal_plate_02", scale=1.6, tint=(0.46, 0.55, 0.68), rough=(0.45, 0.75), metal=0.25,
                  nor=0.5, grime=0.25)
     m_grey = mat("ship_grey", (0.30, 0.32, 0.34), 0.5, metal=0.2)
     m_dark = mat("cell_dark", (0.015, 0.015, 0.016), 0.7)
@@ -279,9 +366,35 @@ def deck(sc):
             cyl(f"stanchion_{side}_{k}", (-16 + k * 1.9, side * 7.35, DECK_Z + 0.5), 0.02, 1.0, m_rail, verts=8)
         for h in (0.55, 1.0):
             cyl(f"rail_{side}_{h}", (0, side * 7.35, DECK_Z + h), 0.018, 34, m_rail, rot=(0, math.pi / 2, 0), verts=8)
-    sup = box("superstructure", (-11.5, 0, DECK_Z + 3.2), (7.0, 10.0, 6.4), m_grey, bevel=0.05)
-    box("bridge", (-10.8, 0, DECK_Z + 7.2), (4.6, 8.6, 1.8), m_grey, bevel=0.04)
+    m_sup = pbr("ship_side", "metal_plate_02", scale=0.8, tint=(0.50, 0.62, 0.80), rough=(0.45, 0.7), metal=0.2,
+                nor=0.6, grime=0.25)
+    m_door = mat("door", (0.16, 0.17, 0.18), 0.45, metal=0.3)
+    box("superstructure", (-11.5, 0, DECK_Z + 3.2), (7.0, 10.0, 6.4), m_sup, bevel=0.05)
+    box("bridge", (-10.8, 0, DECK_Z + 7.2), (4.6, 8.6, 1.8), m_sup, bevel=0.04)
     box("bridge_windows", (-8.48, 0, DECK_Z + 7.35), (0.04, 7.8, 0.6), m_glass)
+    # what a ship's front face carries: two watertight doors with frames, a row of portholes on each deck level,
+    # horizontal stiffener lips, a ladder and the side windows of the bridge
+    for k, y in enumerate((-2.6, 2.6)):
+        box(f"door_{k}", (-7.99, y, DECK_Z + 1.0), (0.04, 0.8, 1.8), m_door, bevel=0.06)
+        box(f"door_frame_{k}", (-7.985, y, DECK_Z + 1.0), (0.03, 0.95, 1.95), m_sup, bevel=0.03)
+    for lvl, z in enumerate((DECK_Z + 2.4, DECK_Z + 4.6)):
+        for k in range(7):
+            y = -4.2 + k * 1.4
+            cyl(f"port_{lvl}_{k}", (-7.98, y, z), 0.16, 0.05, m_glass, rot=(0, math.pi / 2, 0), verts=24)
+            torus(f"port_rim_{lvl}_{k}", (-7.96, y, z), 0.17, 0.02, m_rail, rot=(0, math.pi / 2, 0))
+        for k in range(5):
+            x = -14.5 + k * 1.5
+            cyl(f"sport_{lvl}_{k}", (x, -5.02, z), 0.16, 0.05, m_glass, rot=(math.pi / 2, 0, 0), verts=24)
+            torus(f"sport_rim_{lvl}_{k}", (x, -5.04, z), 0.17, 0.02, m_rail, rot=(math.pi / 2, 0, 0))
+    for z in (DECK_Z + 3.4, DECK_Z + 5.9):
+        box(f"lip_f_{z}", (-7.96, 0, z), (0.10, 10.0, 0.06), m_sup)
+        box(f"lip_s_{z}", (-11.5, -5.03, z), (7.0, 0.10, 0.06), m_sup)
+    for k in range(12):
+        cyl(f"ladder_rung_{k}", (-7.92, 4.3, DECK_Z + 0.3 + k * 0.3), 0.015, 0.45, m_rail, rot=(math.pi / 2, 0, 0),
+            verts=8)
+    for side in (-1, 1):
+        cyl(f"ladder_rail_{side}", (-7.92, 4.3 + side * 0.22, DECK_Z + 2.0), 0.02, 4.0, m_rail, verts=8)
+    box("bridge_side_windows", (-10.8, -4.32, DECK_Z + 7.35), (3.8, 0.04, 0.6), m_glass)
     cyl("mast", (-11.5, 0, DECK_Z + 11.5), 0.25, 7.0, m_grey, verts=16)
     box("mast_yard", (-11.5, 0, DECK_Z + 13.2), (0.25, 4.0, 0.2), m_grey)
     box("radar_panel", (-11.5, 0, DECK_Z + 14.4), (0.2, 1.8, 1.2), m_grey, bevel=0.02)
@@ -291,31 +404,30 @@ def deck(sc):
 # ---------------------------------------------------------------- H1a: out of the cell, from the deck
 def build_h1a(a):
     sc, cam = setup(a, exposure=-0.3)
-    world_hdri(sc, "kloofendal_43d_clear_puresky", strength=1.0, rot=math.radians(320))
-    light("SUN", (0, 0, 50), (-0.55, 0.35, 0), 4.2, (1.0, 0.96, 0.9), size=0.01)
-    s = sea(near=True)
+    noon(sc)
+    s = sea(near=False)
     fx, fy = deck(sc)
     ms = missile()
     gas, gas_w, gas_d = smoke("eject_gas", 1.2)
     trail, trail_w, trail_d = smoke("climb_smoke", 0.6)
-    lo_z = DECK_Z - L / 2 - 0.4           # the missile's middle while it sits in the canister
+    lo_z = DECK_Z - L / 2 - 1.2           # the missile's middle while it sits in the canister
 
     def mid_z(f):
-        """the middle's height: still in the cell to 60; thrown out by gas (60-84, about 30 m/s); a small motor
-        carries it up from 84, gathering speed"""
+        """the middle's height: still in the cell to 60; thrown clear by the gas (60-96, slowing as it rises 10 m);
+        the motor lights at 92 and carries it up from 96 at about 15 m/s^2 (drawn)"""
         if f < 60:
             return lo_z
-        t = (f - 60) / 60
-        if f < 84:
-            return lo_z + 30 * t - 3 * t * t
-        t2 = (f - 84) / 60
-        return lo_z + 30 * 0.4 - 3 * 0.16 + 18 * t2 + 22 * t2 * t2
+        if f < 96:
+            u = (f - 60) / 36
+            return lo_z + 10.0 * (1 - (1 - u) ** 2) * 0.85 + 1.5 * u
+        t = (f - 96) / 60
+        return lo_z + 10.0 + 3.0 * t + 7.5 * t * t
 
     def frame(f):
         z = mid_z(f)
         pose(ms["root"], (fx, fy, z), -math.pi / 2)
-        lit = smooth((f - 82) / 8)
-        set_plume(ms, 0.2 + 2.6 * lit, 30.0 * lit)
+        lit = smooth((f - 90) / 8)
+        set_plume(ms, 0.2 + 2.6 * lit, 14.0 * lit)
         for i in range(4):
             set_jet(ms, i, 0.0)
         # the ejection gas: a burst out of the cell at 60, spreading and thinning
@@ -330,14 +442,19 @@ def build_h1a(a):
         trail.location = (fx, fy, DECK_Z + h / 2)
         wide = 0.22 + 0.006 * h + 0.5 * smooth((f - 90) / 260)
         trail.scale = (wide, wide, h)
-        trail_d.default_value = 0.0 if f < 84 else 0.22 * smooth((f - 84) / 20)
+        trail_d.default_value = 0.0 if f < 92 else 0.22 * smooth((f - 92) / 20)
         trail_w.default_value = f / 60 * 0.3
         sea_frame(s, f)
-        # camera: low on the deck by the next cell, 22 mm; holds on the hatch, then tilts up after the missile
-        follow = smooth((f - 70) / 160)
-        tz = keys(f, [(0, DECK_Z + 0.6), (60, DECK_Z + 0.9)]) * (1 - follow) + (z + 1.0) * follow
-        aim_cam(cam, (fx - 4.6 + 0.7 * smooth(f / 359), fy - 3.4 + 0.5 * smooth(f / 359), DECK_Z + 1.05),
-                (fx + 0.6, fy + 0.4, tz), 24)
+        # camera: forward of the cell by the port rail, 35 mm, looking aft across it (the bridge and mast behind, the
+        # sea to the side); holds on the hatch, then tilts up after the missile to about 58 degrees and lets it climb
+        # out of the top of the frame (the cut to h1b); a slow creep in, monotonic
+        cx, cy, cz = fx + 7.0 - 0.8 * smooth(f / 239), -6.6 + 0.3 * smooth(f / 239), DECK_Z + 1.7
+        dist = math.hypot(fx - cx, fy - cy)
+        want = math.atan2(max(z + 2.0 - cz, 0.0), dist)
+        follow = smooth((f - 64) / 40)
+        el = min(keys(f, [(0, math.radians(-2)), (60, math.radians(1))]) * (1 - follow) + want * follow,
+                 math.radians(58))
+        aim_cam(cam, (cx, cy, cz), (fx, fy, cz + dist * math.tan(el)), 35)
 
     tracked = track_cam(cam) + track_obj(ms["root"], gas, trail, props=("location", "rotation_euler", "scale"))
     tracked += track_obj(ms["plume"], props=("location", "scale")) + track_obj(*ms["shock"], props=("location",))
@@ -379,17 +496,16 @@ def flight_h1b(f):
 
 
 def build_h1b(a, thumb=False):
-    sc, cam = setup(a, exposure=-0.2 if not thumb else 0.2)
+    sc, cam = setup(a, exposure=-0.2 if not thumb else -0.1)
     if thumb:
-        world_hdri(sc, "belfast_sunset_puresky", strength=0.6, rot=math.radians(200))
-        light("SUN", (0, 0, 50), (-0.4, 0.5, 0), 1.6, (1.0, 0.55, 0.32), size=0.02)
-        s = sea(near=False, colour=(0.004, 0.012, 0.02))
+        world_hdri(sc, "belfast_sunset_puresky", strength=0.28, rot=math.radians(200))
+        light("SUN", (0, 0, 50), (-0.4, 0.5, 0), 2.6, (1.0, 0.55, 0.32), size=0.02)
+        s = sea(near=False, colour=(0.002, 0.006, 0.010), rough=0.18)
     else:
-        world_hdri(sc, "kloofendal_43d_clear_puresky", strength=1.0, rot=math.radians(140))
-        light("SUN", (0, 0, 50), (0.3, -0.2, 0), 4.2, (1.0, 0.96, 0.9), size=0.01)
+        noon(sc)
         s = sea(near=False)
     ms = missile()
-    trail, trail_w, trail_d = smoke("trail", 0.35)
+    segs, trail_w = trail("trail", 48, 0.8)
     cap = ms["cap"]
     cap_home = cap.matrix_basis.copy()
 
@@ -415,26 +531,36 @@ def build_h1b(a, thumb=False):
             set_jet(ms, 3, 140.0 * (1 - smooth(t / 0.12)), 140.0)
         else:
             cap.matrix_basis = cap_home
-        # the smoke behind: a column below the climb, bending into the level path (drawn as one stretched volume)
-        tail = at - Vector((math.cos(pitch), 0, -math.sin(pitch))) * (L / 2)
-        trail.location = (tail.x - 30 * smooth((f - p0) / 200), 0, (tail.z + 160) / 2)
-        trail.scale = (1.4 + 3.0 * smooth(f / 539), 1.4 + 3.0 * smooth(f / 539), max(tail.z - 160, 0.5))
-        trail_d.default_value = 0.35
+        # the smoke behind: segments along the past path of the tail, widening and thinning with age
+        def tail_at(g):
+            p, pt = flight_h1b(g)
+            return p - Vector((math.cos(pt), 0, -math.sin(pt))) * (L / 2 + 0.6)
+        step = 5
+        for k, o in enumerate(segs):
+            g0, g1 = f - k * step, f - (k + 1) * step
+            q0, q1 = tail_at(g0), tail_at(g1)
+            age = k * step
+            emit = 0.55 + 0.45 * smooth((g0 - H1B["boost"]) / 12)
+            fade = max(0.0, 1 - age / (len(segs) * step)) ** 1.3
+            place_seg(o, q0, q1, 0.32 + 0.016 * age, emit * fade if q1.z > 20 else 0.0)
         trail_w.default_value = f / 60 * 0.25
         sea_frame(s, f)
         if thumb:
-            aim_cam(cam, (at.x + 5.5, at.y - 15.5, at.z + 7.5), (at.x + 2.2, at.y, at.z - 0.6), 45)
+            set_jet(ms, 0, 60.0)
+            ms["cap_jets"][0].scale = (1.6, 1.6, 1.9)
+            aim_cam(cam, (at.x + 2.0, at.y - 21.0, at.z + 13.0), (at.x + 1.8, at.y, at.z + 0.6), 45)
             return
-        # camera: holds a fixed point beside the climb (the missile rises into it), pans with the turn, then lets it
-        # go: monotonic eased pan and a slow pull back
-        cam_loc = Vector((-26.0 + 14.0 * smooth((f - 200) / 300), -42.0 - 10.0 * smooth((f - 180) / 340),
-                          214.0 + 4.0 * smooth(f / 539)))
-        look = at + Vector((0, 0, 3.0)) * (1 - smooth((f - p0) / 80))
-        aim_cam(cam, tuple(cam_loc), tuple(look), keys(f, [(0, 50), (230, 50), (539, 40)]))
+        # camera: a crane rising beside the climb (the horizon low, the sea below), settling as the turn starts; then
+        # a tracking long lens that pans and zooms with the missile as it goes (each move monotonic and eased)
+        cam_loc = Vector((-18.0 + 10.0 * smooth((f - 120) / 300), -34.0 - 6.0 * smooth((f - 150) / 340),
+                          keys(f, [(0, 132.0), (115, 206.0)])))
+        look = at + Vector((0, 0, 1.5)) * (1 - smooth((f - p0) / 80)) + Vector((4.0, 0, 0)) * smooth((f - p1) / 60)
+        aim_cam(cam, tuple(cam_loc), tuple(look), keys(f, [(0, 38), (230, 42), (340, 150), (539, 260)]))
 
-    tracked = track_cam(cam) + track_obj(ms["root"], cap, trail)
+    tracked = track_cam(cam) + track_obj(ms["root"], cap, *segs, props=("location", "rotation_euler", "scale"))
+    tracked += [(o, "color") for o in segs] + [(j, "scale") for j in ms["cap_jets"]]
     tracked += track_obj(ms["plume"], props=("location", "scale")) + track_obj(*ms["shock"], props=("location",))
-    tracked += [(ms["plume_k"], "default_value"), (trail_w, "default_value"), (trail_d, "default_value")]
+    tracked += [(ms["plume_k"], "default_value"), (trail_w, "default_value")]
     tracked += [(k, "default_value") for k in ms["cap_jet_k"] + ms["shock_k"]] + sea_tracked(s)
     if thumb:
         a.frames = "160-160"
