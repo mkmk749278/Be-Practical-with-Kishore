@@ -33,7 +33,7 @@ Every cutaway and diagram carries `3D ILLUSTRATION` in Remotion; the diagrams al
 - `h5c` (0–779): thick air: the air's glow fading with height; two paths drawn at the published ranges (300 high then
   low, 120 low), the same pace, the low one ending first.
 - Thumbnail bases from the film's own shots (no photo, no AI image): `thumb_flip` (H1b at 160, dusk, dark sea),
-  `thumb_inside` (H3 at 700), `thumb_engines` (H4 at 362, the booster nozzle just out). Words added after.
+  `thumb_inside` (H3 at 700), `thumb_engines` (H4 at 200: the whole missile open, the booster burning inside the ramjet's own tube). Words added after.
 
 ## Runner preview (6 DEC, ~6:15 PM IST)
 Every shot at 960×540, 24 samples, every 4th frame, and the three thumbnails at 2560×1440, 128 samples: 18 jobs

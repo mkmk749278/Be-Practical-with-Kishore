@@ -594,7 +594,7 @@ def build_h2(a):
 # ---------------------------------------------------------------- thumbnails from the film's own shots
 # shot: (frame, camera, aim, lens). The bottom-right quarter stays quiet for the words; no photo, no AI image.
 THUMBS = {"thumb_inside": (700, (L + 0.6, 3.3, 1.7), (L * 0.42, 0, -0.25), 30),     # H3, the ramjet lit
-          "thumb_engines": (362, (6.0, 4.2, 1.6), (1.0, 0, -0.6), 32)}            # H4, the booster nozzle just out
+          "thumb_engines": (200, (7.4, 5.6, 2.3), (3.2, 0, -0.7), 30)}            # H4, the booster burning in the ramjet
 
 
 def thumb_cam(a, cam):
