@@ -32,9 +32,20 @@ research and the plan approval all still come first, and lch-prachand's upload s
 - **Length and diameter:** no primary page found yet (brahmos.com gives none; drdo.gov.in returned 503). Wikipedia
   says 8.4 m and 0.6 m, CSIS says 8.2 m and 0.67 m: contested until a DRDO, PIB or BrahMos Aerospace source is opened.
 
+## Modal L4 bench (6 DEC, ~12:45 PM IST; run 47621588170, success)
+- `xray` frames 200–209 at 1920×1080, 96 samples, one L4: **4.9 s a frame** (54 s render, 60 s wall). Clip
+  `renders/clips/xray_modal.mp4`, frames in `renders/xray/` (Drive `English/brahmos/`).
+- Cost at about US$0.80 an L4 hour (2026 rate in `tools/modal/blender.py`):
+  - H2 `xray`, 480 frames: 1080p about 40 min, **about US$0.55**; 4K (4× the pixels) about **US$2**.
+  - Five hero shots totalling 3 minutes (10,800 frames at 60 fps): 1080p about 15 L4 hours, **about US$12**; 4K about
+    **US$45–50**. Rendering every 2nd frame and interpolating to 60 fps (the workflow already does it) halves both.
+  - The spec's "US$0.50–1.50 an episode" holds for one shot, not for 3 minutes of 3D. This goes to the owner before
+    any full run; anything past the Modal free credit is asked first.
+- This container's `GDRIVE_RCLONE_TOKEN` is refused by Google ("unauthorized_client"); the runner's works. Drive reads
+  from here go through the Drive connector.
+
 ## Next, in order
-1. Bench result (run 47621588170: 10 frames of `xray` at 1920×1080, 96 samples) → seconds a frame → the cost of each
-   hero shot, written here and sent to the owner before any full run (§14.1).
+1. The owner decides: go on with the track (which shots, at what resolution and budget), or park it again.
 2. The Gemini `3d-preview-audit` of the preview contact sheets (the spec's closed loop), once the owner wants the
    track to go on.
 3. H1 (the 90° turn after the vertical launch), H3 (the intake shock cone), H4 (booster out, ramjet lit), H5 (sea
