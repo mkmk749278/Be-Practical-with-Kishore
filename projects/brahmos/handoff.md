@@ -44,6 +44,20 @@ research and the plan approval all still come first, and lch-prachand's upload s
 - This container's `GDRIVE_RCLONE_TOKEN` is refused by Google ("unauthorized_client"); the runner's works. Drive reads
   from here go through the Drive connector.
 
+## v2 look (6 DEC, ~1:45 PM IST; the owner watched `xray_modal.mp4`: "still reads like smooth plastic CAD")
+The owner's four notes, all done in `brahmos_hero.py` and checked in CPU previews:
+1. Poly Haven `metal_plate_02` (CC0) roughness and bump under a light-grey paint with wear; recessed ring and long
+   seams with grime, rivet rows either side of every ring seam, four access hatches, and bands (yellow on the warhead
+   section, brown-red on the motor, dark behind the lip). All in the shader: crisp at 4K, no extra geometry.
+2. A machined-metal chamfered rim on the skin's cut edge; inside: three conduits with clips and flanges in the
+   warhead bay, frames with bolt circles at each bay end, tank hoops, two fuel feed lines to a 12-nozzle injector
+   ring at the chamber head. The inner skin is dark, so the zone colours lead.
+3. The cut is now a 70° wedge facing the camera (from −30° to +40° round the axis), between the X wings: no wing or
+   fin is cut, nothing floats.
+4. A cool rectangular rim beam from behind (30° spread, so the floor isn't washed), a soft warm key, a faint top fill,
+   and five small warm lamps on the axis inside the hull (hidden from reflections) that light only the open bays.
+Modal re-run of the same 10 frames: run 47624033007.
+
 ## Next, in order
 1. The owner decides: go on with the track (which shots, at what resolution and budget), or park it again.
 2. The Gemini `3d-preview-audit` of the preview contact sheets (the spec's closed loop), once the owner wants the
