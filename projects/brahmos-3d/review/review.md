@@ -35,5 +35,15 @@ Clips: Modal run 47662079914 (24 clips) + bench run 47657540079 (c04, c16).
   dissolving into the missile over the sea (1:51) is the best single moment; keep it.
 - The thick-air remake gives the "price of low" chapter its own picture: the viewer sees the crowd the missile pushes.
 
+## r02 and r03 (6 DEC, ~9:55–10:25 PM IST)
+- r02: c18 remade as the air room (three Modal passes while tuning: waiting missiles' noses in frame, the missile
+  outside the air on "pulls"); tags and titles moved as above. Freezes at the c17 and c19 starts remained: the drift
+  started too late.
+- r03 (Drive `renders/brahmos_r03_720p.mp4`): c17 and c19 re-rendered with their keys starting earlier; new tags
+  LOW AIR IS THICK AIR, THICK AIR PULLS BACK, MORE FUEL BURNED / TO KEEP ITS PACE. Measured: −14.2 LUFS, −2.4 dBFS
+  peak, picture and audio 256.47 s, claims gate 23/23. freezedetect still flags 209.2–211.5 s (c19), but frames every
+  0.5 s show both range paths drawing forward: small-area motion under the detector's threshold, judged a pass.
+- Modal spend for the whole cut: about US$4.30 (full run 3.55, c18 0.19 + 0.19, c17/c19 0.37), inside the approved US$3–5.
+
 ## Next
-r02 720p on the runners after the c18 clip lands in Drive; frames re-checked on the fixes; then the Gemini cut-audit.
+Gemini cut-audit on r03 (handoff pushed 6 DEC ~10:30 PM IST, PR #72); then the owner approves the cut; then the 4K.

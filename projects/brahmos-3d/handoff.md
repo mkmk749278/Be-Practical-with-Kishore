@@ -1,5 +1,12 @@
 # Handoff · brahmos-3d (started 6 DEC 2026)
 
+**Where it stands (6 DEC, ~10:30 PM IST): r03 720p passed our review** (Drive `renders/brahmos_r03_720p.mp4`,
+https://drive.google.com/file/d/1fj6BKXi19zwIjOJS2GI5pI5LN6RfNkfk/view; `review/review.md`). Modal spend about US$4.30
+of the approved US$3–5. Gemini `cut-audit` handoff pushed (PR #72, email sent); check with
+`scripts/gemini_handoff.sh pull brahmos-3d` → `review/gemini_cut-audit_check.md`. Then the owner approves the cut,
+then the 4K master (Modal about US$40–45 or runners: the owner's choice, asked first). Anchors: `scripts/brahmos_anchors.py`
+over the Modal anchors artifacts (bench, full, c18, c17/c19, later wins).
+
 **Where it stands (6 DEC, ~8:30 PM IST): a fully 3D film, "Mix like Telly" (owner, 6 DEC).** After studying three
 @telly-3d films (Tejas Mk1A, Oreshnik, AIM-9; Drive, the owner's Termux pull), the owner chose the mix: our
 real-looking launch, turn, sea-skim and radar shots stay; the explaining parts are remade the Telly way in bright
