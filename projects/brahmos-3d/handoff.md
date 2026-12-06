@@ -7,6 +7,13 @@ Nearly Mach 3" (owner chose "Nearly Mach 3"; BrahMos Aerospace says closer to Ma
 `align/align.json` (lines 35–36, INS Ranvir, to confirm by ear at the build). No named Indian on screen (owner approved
 the narration without one). Second preview batch on the runners.
 
+**Previews (6 DEC, ~6:45 PM IST):** all 8 shots checked on the runners and sent to the owner as one silent reel
+(Drive `brahmos-3d/previews/brahmos_3d_preview_reel.mp4`, 80 s) with the three thumbnails (Drive `thumbnails/`:
+`thumb_main_90_flip.jpg`, `thumb_b_nearly_mach3.jpg`, `thumb_c_2_engines.jpg`). Fixed on the way: the h1b smoke ribbon
+(degenerate segment rotation under motion blur), h5c heads ahead of their lines (now by distance).
+**Next:** the 720p review cut on the take (4:13): the shots run about 80 s at real time, so each is re-timed and
+lengthened to its narration lines from `align/align.json`, with Remotion labels and music.
+
 **Earlier (6 DEC, ~6:15 PM IST draft note):** all eight shots and three thumbnail bases are built in code and
 checked in CPU previews; a preview run is on the runners. Earlier (~2:30 PM IST): the owner's production spec is the plan (`plan.md`, given 6 DEC: "treat
 this as the fully polished version"; "polish everything in code first, then only render"). Facts gathered
