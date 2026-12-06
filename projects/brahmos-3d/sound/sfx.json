@@ -1,0 +1,165 @@
+{
+ "_why": "Every visual event has a sound (PLAYBOOK §12), synthesized in score_mix.py (deterministic, no licence needed); low-passed where it sits under the voice so 1-4 kHz stays the voice's. The owner's spec: a launch thump, a thruster hiss, a cutaway slide and a ramjet roar.",
+ "cues": [
+  {
+   "at": "s:0-0.05",
+   "sfx": "impact_low",
+   "gain_db": -20,
+   "lowpass": 900,
+   "why": "the launch thump on the first frame"
+  },
+  {
+   "at": "s:0",
+   "sfx": "roar",
+   "to": "s:2",
+   "gain_db": -27,
+   "lowpass": 1400,
+   "why": "the booster burning as it climbs"
+  },
+  {
+   "at": "s:1-0.1",
+   "sfx": "steam_hiss",
+   "gain_db": -30,
+   "why": "thrusters push the nose over: sideways"
+  },
+  {
+   "at": "s:5",
+   "sfx": "steam_hiss",
+   "gain_db": -32,
+   "why": "that's what turns it"
+  },
+  {
+   "at": "w:6:throws-0.05",
+   "sfx": "clang",
+   "gain_db": -30,
+   "lowpass": 2500,
+   "why": "the cap thrown off"
+  },
+  {
+   "at": "w:6:away",
+   "sfx": "whoosh",
+   "gain_db": -31,
+   "why": "the cap tumbling away"
+  },
+  {
+   "at": "s:12",
+   "sfx": "whoosh",
+   "gain_db": -26,
+   "lowpass": 3000,
+   "why": "the cutaway slides open"
+  },
+  {
+   "at": "s:16",
+   "sfx": "glint",
+   "gain_db": -33,
+   "why": "room one glows: seeker and guidance"
+  },
+  {
+   "at": "s:18",
+   "sfx": "glint",
+   "gain_db": -33,
+   "why": "room two: the warhead"
+  },
+  {
+   "at": "s:20",
+   "sfx": "glint",
+   "gain_db": -33,
+   "why": "room three: the fuel"
+  },
+  {
+   "at": "s:23",
+   "sfx": "glint",
+   "gain_db": -33,
+   "why": "room four: the booster inside the engine"
+  },
+  {
+   "at": "s:29",
+   "sfx": "whoosh",
+   "gain_db": -32,
+   "lowpass": 3000,
+   "why": "to the mouth of the missile"
+  },
+  {
+   "at": "s:31",
+   "sfx": "wind",
+   "to": "s:35",
+   "gain_db": -36,
+   "lowpass": 2000,
+   "why": "air piling up on the cone"
+  },
+  {
+   "at": "w:35:burns-0.1",
+   "sfx": "roar",
+   "to": "s:37",
+   "gain_db": -32,
+   "lowpass": 1200,
+   "why": "fuel goes in and burns"
+  },
+  {
+   "at": "w:44:fires-0.1",
+   "sfx": "two_stroke",
+   "to": "e:44+0.6",
+   "gain_db": -23,
+   "lowpass": 2200,
+   "why": "the scooter coughs and fires once it's rolling"
+  },
+  {
+   "at": "s:47-0.05",
+   "sfx": "impact_low",
+   "gain_db": -22,
+   "lowpass": 900,
+   "why": "the booster lights"
+  },
+  {
+   "at": "s:47",
+   "sfx": "roar",
+   "to": "s:49+0.8",
+   "gain_db": -30,
+   "lowpass": 1400,
+   "why": "solid fuel, burning hard, past the speed of sound"
+  },
+  {
+   "at": "s:51+0.3",
+   "sfx": "clang",
+   "gain_db": -32,
+   "lowpass": 2500,
+   "why": "it burns out and separates"
+  },
+  {
+   "at": "w:53:lights-0.05",
+   "sfx": "roar",
+   "to": "s:55-0.2",
+   "gain_db": -29,
+   "lowpass": 1600,
+   "why": "the ramjet lights: the roar"
+  },
+  {
+   "at": "w:61:up-0.2",
+   "sfx": "roar",
+   "to": "s:62",
+   "gain_db": -32,
+   "lowpass": 1200,
+   "why": "INS Ranvir: it goes up, turns, and goes"
+  },
+  {
+   "at": "s:64",
+   "sfx": "whoosh",
+   "gain_db": -30,
+   "why": "it drops to five metres"
+  },
+  {
+   "at": "w:75:pulls-0.3",
+   "sfx": "roar",
+   "to": "e:76+0.4",
+   "gain_db": -31,
+   "lowpass": 1400,
+   "why": "thick air: the low missile ploughs through the crowd, its flame growing"
+  },
+  {
+   "at": "s:83",
+   "sfx": "glint",
+   "gain_db": -35,
+   "why": "the pin on the Philippines' coast"
+  }
+ ]
+}

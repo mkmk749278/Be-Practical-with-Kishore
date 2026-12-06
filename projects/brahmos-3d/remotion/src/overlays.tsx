@@ -16,8 +16,8 @@ export const OVERLAYS: Overlay[] = [
 	// 1 the turn
 	o(W0(4, 'cap'), end('c03_nose') - 4, 'cap', <Tag at={W0(4, 'cap')} on={A('c03_nose', 'cap')} text="NOSE CAP" dx={170} dy={-130} />),
 	// 2 the lid, the help inside, four rooms
-	o(W0(8, 'lid'), S(9) - 4, 'lid', <Tag at={W0(8, 'lid')} on={A('c05_rooms', 'nose')} text="A LID" sub="OVER THE AIR INTAKE" dx={-170} dy={-150} />),
-	o(W0(9, 'mouth'), S(10) - 4, 'mouth', <Tag at={W0(9, 'mouth')} on={A('c05_rooms', 'nose')} text="ENGINE'S MOUTH" sub="THE AIR INTAKE" dx={-170} dy={-150} />),
+	o(W0(8, 'lid'), S(9) - 4, 'lid', <Tag at={W0(8, 'lid')} on={{a: A('c05_rooms', 'seeker'), b: A('c05_rooms', 'nose'), t: 0.5}} text="A LID" sub="OVER THE AIR INTAKE" dx={-170} dy={-150} />),
+	o(W0(9, 'mouth'), S(10) - 4, 'mouth', <Tag at={W0(9, 'mouth')} on={{a: A('c05_rooms', 'seeker'), b: A('c05_rooms', 'nose'), t: 0.5}} text="ENGINE'S MOUTH" sub="THE AIR INTAKE" dx={-170} dy={-150} />),
 	o(W0(10, 'mach'), S(11) - 4, 'mach', <Big at={W0(10, 'mach')} text="MACH 2.8" sub="NEEDS HELP TO GET THERE" />),
 	o(S(13), S(15) - 4, 'length', <Dim at={S(13) + 6} a={A('c05_rooms', 'tail')} b={A('c05_rooms', 'nose')} text="MORE THAN 8 M" lift={170} />),
 	o(W0(14, 'park'), S(15) - 4, 'cars', <Big at={W0(14, 'two')} text="≈ 2 FAMILY CARS" y={860} size={78} />),
@@ -36,7 +36,7 @@ export const OVERLAYS: Overlay[] = [
 	o(W0(35, 'burns'), S(36) - 4, 'burns', <Tag at={W0(35, 'burns')} on={A('c06_ramjet', 'chamber')} text="IT BURNS" dx={160} dy={-170} />),
 	o(S(36), S(38) - 4, 'nofan', <Big at={S(36)} text="NO FAN · NO BLADES" />),
 	o(S(38), S(41) - 4, 'nasa', <Big at={W0(39, 'no')} text="NO COMPRESSOR IN A RAMJET" sub="NASA" size={92} />),
-	o(W0(42, 'standing'), S(43) - 4, 'still', <Big at={W0(42, 'nothing')} text="STANDING STILL = NO THRUST" size={96} />),
+	o(W0(42, 'standing'), S(43) - 4, 'still', <Big at={W0(42, 'standing')} text="STANDING STILL = NO THRUST" size={96} />),
 	// the scooter
 	o(W0(43, 'push'), W0(44, 'fires') - 2, 'push', <Tag at={W0(43, 'push')} on={A('c08_scooter', 'scooter')} text="PUSH" dx={160} dy={-150} />),
 	o(W0(44, 'fires'), S(45) - 4, 'fires', <Tag at={W0(44, 'fires')} on={A('c08_scooter', 'exhaust')} text="IT FIRES" dx={-150} dy={-170} />),
@@ -51,7 +51,7 @@ export const OVERLAYS: Overlay[] = [
 	o(W0(56, 'count') - 10, S(59) - 4, 'second', <SecondCount a={W0(56, 'count')} b={W1(58, 'counted')} />),
 	o(W0(56, 'count') - 10, S(59) - 4, 'calc14', <Honesty text={CALC} y={100} />),
 	// 5 INS Ranvir
-	o(S(59) + 30, S(60) - 4, 'india', <Tag at={S(59) + 30} on={A('c12_ranvir', 'india')} text="INDIA" dx={-160} dy={-120} />),
+	o(S(59) + 30, S(60) - 4, 'india', <Tag at={S(59) + 30} on={A('c12_ranvir', 'india')} text="INDIA" dx={-200} dy={130} />),
 	o(W0(59, 'eighteenth'), S(60) - 4, 'date', <Big at={W0(59, 'eighteenth')} text="18 DEC 2008" sub="FROM A MOVING SHIP · A FIRST" />),
 	o(W0(60, 'bay'), end('c12_ranvir') - 4, 'ranvir', <Tag at={W0(60, 'bay')} on={A('c12_ranvir', 'bay')} text="INS RANVIR" sub="BAY OF BENGAL · AROUND NOON" dx={170} dy={-150} />),
 	o(S(61), end('c12_ranvir') - 4, 'watch', <Big at={S(61)} text="NAVAL OFFICERS + DRDO" sub="WATCHING" y={820} size={76} />),
@@ -62,10 +62,12 @@ export const OVERLAYS: Overlay[] = [
 	o(W0(69, 'thirty'), S(71) - 4, 'thirty', <Tag at={W0(69, 'thirty')} on={A('c17_radar', 'missile')} text="SEEN AT ≈ 30 KM" sub={CALC} dx={150} dy={-170} />),
 	o(W0(70, 'half'), S(72) - 4, 'warn', <Big at={W0(70, 'half')} text="≈ 30 SECONDS" sub={'OF WARNING · ' + CALC} />),
 	// 7 the price
-	o(W0(74, 'six'), S(75) - 4, 'six', <Big at={W0(74, 'six')} text="6× THICKER AIR" sub={'SEA LEVEL vs 15 KM UP · ' + CALC} />),
+	o(W0(74, 'six'), S(75) - 4, 'six', <Big at={W0(74, 'six')} text="6× THICKER AIR" sub={'SEA LEVEL vs 15 KM UP · ' + CALC} x={1100} />),
+	o(W0(75, 'back'), S(76) - 4, 'drag', <Tag at={W0(75, 'back')} on={A('c18_air', 'low_m')} text="THICK AIR PULLS BACK" dx={-160} dy={-190} />),
+	o(W0(76, 'burns'), end('c18_air') - 4, 'fuel', <Tag at={W0(76, 'burns')} on={A('c18_air', 'low_m')} text="MORE FUEL BURNED" sub="TO KEEP ITS PACE" dx={-160} dy={-190} />),
 	o(W0(74, 'sea'), S(75) - 4, 'sealevel', <Tag at={W0(74, 'sea')} on={A('c18_air', 'sea')} text="SEA LEVEL" dx={-140} dy={-110} size={40} />),
 	o(W0(74, 'fifteen'), S(75) - 4, 'fifteen', <Tag at={W0(74, 'fifteen')} on={A('c18_air', 'high')} text="15 KM UP" dx={-140} dy={-90} size={40} />),
-	o(S(77), S(80) - 4, 'parent', <Big at={S(77)} text="RUSSIAN PARENT MISSILE" sub="PUBLISHED FIGURES" size={72} y={70} />),
+	o(S(77), S(80) - 4, 'parent', <Big at={S(77)} text="RUSSIAN PARENT MISSILE" sub="PUBLISHED FIGURES" size={72} y={760} />),
 	o(W0(78, 'three'), S(82) - 4, 'hi', <Tag at={W0(78, 'three')} on={A('c19_trade', 'end_hi')} text="≈ 300 KM" sub="HIGH, THEN LOW" dx={-120} dy={-150} />),
 	o(W0(79, 'hundred'), S(82) - 4, 'lo', <Tag at={W0(79, 'hundred')} on={A('c19_trade', 'end_lo')} text="≈ 120 KM" sub="LOW ALL THE WAY" dx={-120} dy={-200} />),
 	o(W0(81, 'hide'), S(82) - 4, 'trade', <Big at={W0(81, 'hide')} text="HIDE LONGER, OR FLY FARTHER?" size={84} y={860} />),

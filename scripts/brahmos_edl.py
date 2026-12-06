@@ -135,7 +135,8 @@ def clips():
     blend("c17_radar", "h5b", a16, a17, [(a16, 0), (W(69, "thirty"), 387), (a17, 720)])
     # 7 the price: thick air, then the two published ranges drawn over the curve
     a18 = S(77)
-    blend("c18_air", "h5c", a17, a18, [(a17, 0), (a18, a18 - a17)], variant="air")
+    blend("c18_air", "air", a17, a18, sea=W(74, "sea"), fifteen=W(74, "fifteen"), back=W(75, "pulls"),
+          fuel=W(76, "burns"), bg=SKY)
     a19 = S(82)
     blend("c19_trade", "h5c", a18, a19, [(a18, 60), (W(79, "twenty"), 337), (W(81, "hide"), 723), (a19, 779)])
     # 8 one tube: the whole missile, the Philippines, the saying in three cuts, the speed and its price, the close
