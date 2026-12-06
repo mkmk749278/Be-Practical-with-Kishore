@@ -29,6 +29,7 @@ from mathutils import Euler, Matrix, Vector
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import brahmos_hero as bh  # noqa: E402
+import catapult_hero2 as ch2  # noqa: E402
 from catapult_hero2 import (  # noqa: E402
     aim_cam, args, box, cyl, finish, flame_mat, keys, light, loft, mat, parent, pbr, render, setup, smooth,
     sphere, torus, track_cam, track_obj, world_hdri)
@@ -38,6 +39,85 @@ DECK_Z = 8.0                    # deck height above the sea, m (drawn)
 
 
 # ---------------------------------------------------------------- the missile as one flying assembly
+# ---------------------------------------------------------------- film clips (--clip, scripts/brahmos_edl.py)
+CLIP = {}       # the edit-list clip being rendered; builders read its variant and its film-frame schedules
+ANCHORS = {}    # label name -> a function giving its world point now; projected every frame for Remotion's labels
+TRACK = {}
+
+
+def monotone(pts):
+    """a smooth, never-reversing curve through (x, y) points (Fritsch-Carlson), straight beyond the ends: a scene's
+    own time as a function of the film's frame, so a shot slows into the word that names its moment"""
+    xs = [float(x) for x, _ in pts]
+    ys = [float(y) for _, y in pts]
+    n = len(xs)
+    d = [(ys[i + 1] - ys[i]) / (xs[i + 1] - xs[i]) for i in range(n - 1)]
+    m = [d[0]] + [0.0 if d[i - 1] * d[i] <= 0 else (d[i - 1] + d[i]) / 2 for i in range(1, n - 1)] + [d[-1]]
+    for i in range(n - 1):
+        if d[i] == 0:
+            m[i] = m[i + 1] = 0.0
+            continue
+        a_, b_ = m[i] / d[i], m[i + 1] / d[i]
+        h = a_ * a_ + b_ * b_
+        if h > 9:
+            t = 3 / math.sqrt(h)
+            m[i], m[i + 1] = t * a_ * d[i], t * b_ * d[i]
+
+    def f(x):
+        if x <= xs[0]:
+            return ys[0] + m[0] * (x - xs[0])
+        if x >= xs[-1]:
+            return ys[-1] + m[-1] * (x - xs[-1])
+        i = max(k for k in range(n - 1) if xs[k] <= x)
+        hh = xs[i + 1] - xs[i]
+        t = (x - xs[i]) / hh
+        return (ys[i] * (2 * t ** 3 - 3 * t * t + 1) + hh * m[i] * (t ** 3 - 2 * t * t + t)
+                + ys[i + 1] * (-2 * t ** 3 + 3 * t * t) + hh * m[i + 1] * (t ** 3 - t * t))
+    return f
+
+
+def anchor(name, fn):
+    if CLIP:
+        ANCHORS[name] = fn
+
+
+def ob(name):
+    return bpy.data.objects[name]
+
+
+def wpos(name, off=(0, 0, 0)):
+    return lambda: ob(name).matrix_world @ Vector(off)
+
+
+def wcentre(name):
+    """the middle of an object's bounds, in the world, now"""
+    def f():
+        o = ob(name)
+        c = sum((Vector(b) for b in o.bound_box), Vector()) / 8
+        return o.matrix_world @ c
+    return f
+
+
+def fixed(*co):
+    return lambda: Vector(co)
+
+
+def on_frame(f):
+    from bpy_extras.object_utils import world_to_camera_view
+    sc = bpy.context.scene
+    bpy.context.view_layer.update()      # the camera was just moved: its matrix_world is stale until the update
+    for k, fn in ANCHORS.items():
+        c = world_to_camera_view(sc, sc.camera, fn())
+        TRACK.setdefault(k, {})[f] = [round(c.x, 4), round(1 - c.y, 4), 1 if c.z > 0 else 0]
+
+
+def cam_path(f, ks):
+    """camera keys [(film frame, loc, aim, lens)] in the edit list; eased between keys"""
+    loc = keys(f, [(k[0], tuple(k[1])) for k in ks])
+    aim = keys(f, [(k[0], tuple(k[2])) for k in ks])
+    return loc, aim, keys(f, [(k[0], k[3]) for k in ks])
+
+
 def missile(inside=False, cap=True, paint=(0.34, 0.355, 0.365)):
     """the pilot's drawn missile under one empty at its middle; returns a dict of the moving parts"""
     m_skin = bh.hull_paint("skin", paint)
@@ -582,6 +662,7 @@ def build_h1b(a, thumb=False):
     ms = missile()
     segs, trail_w = trail("trail", 48, 0.8)
     cap = ms["cap"]
+    anchor("cap", wcentre(cap.name))
     cap_home = cap.matrix_basis.copy()
 
     def frame(f):
@@ -620,6 +701,12 @@ def build_h1b(a, thumb=False):
             place_seg(o, q0, q1, 0.32 + 0.016 * age, emit * fade * smooth((q1.z - 20.0) / 8.0))
         trail_w.default_value = f / 60 * 0.25
         sea_frame(s, f)
+        if CLIP.get("variant") == "close":
+            # the nose close: from the side and a little below the climb, the cap and its jets large in frame
+            fwd = Vector((math.cos(pitch), 0, -math.sin(pitch)))
+            nose = at + fwd * (L / 2)
+            aim_cam(cam, tuple(at + Vector((1.5, -14.0, 1.0))), tuple(nose - fwd * 1.3), 55)
+            return
         if thumb:
             set_jet(ms, 0, 60.0)
             ms["cap_jets"][0].scale = (1.6, 1.6, 1.9)
@@ -656,6 +743,21 @@ def build_h2(a):
         aim_cam(cam, tuple(loc), tuple(aim), 30)
 
     bh_cam["fn"] = hero_cam
+    if CLIP.get("variant") in ("walk", "hero"):
+        # the film's walk along the missile: camera and cut on the edit list's film-frame schedule (its words)
+        cams, cuts = CLIP["cam"], CLIP["cut"]
+        for k, zone in (("seeker", bh.Z_SEEK), ("warhead", bh.Z_WAR), ("fuel", bh.Z_FUEL), ("chamber", bh.Z_CHAM)):
+            anchor(k, fixed((zone[0] + zone[1]) / 2, 0, 0.0))
+        anchor("booster", fixed(1.1, 0, 0.0))
+        anchor("nose", fixed(L, 0, -0.30))
+        anchor("tail", fixed(0.0, 0, -0.30))
+
+        def walk_cam(cam, f):
+            loc, aim, lens = cam_path(f, cams)
+            aim_cam(cam, loc, aim, lens)
+
+        bh.build_xray(a, cam_fn=walk_cam, key_scale=0.8, hdri=0.04, cut_fn=lambda f: keys(f, [tuple(c) for c in cuts]))
+        return
     bh.build_xray(a, cam_fn=hero_cam, key_scale=0.8, hdri=0.04)
 
 
@@ -935,10 +1037,16 @@ def build_h3(a):
     pl.location = (-1.2, 0, 0)
     glow = light("POINT", (1.2, 0.0, 0.0), None, 0.0, (1.0, 0.55, 0.25), size=0.15)
     ig = H3["ignite"]
+    var = CLIP.get("variant", "")
+    span = max(1, CLIP.get("end", 1) - CLIP.get("start", 0))
+    anchor("cone", fixed(L - 0.12, 0, 0))
+    anchor("inject", fixed(xi, 0, 0.19))
+    anchor("chamber", fixed(1.2, 0, 0))
 
-    def frame(f):
+    def frame(f0):
+        f = 0 if var == "still" else f0      # still: the same missile standing, no air and no fire
         t = f / 60
-        m_s.node_tree.nodes["T"].outputs[0].default_value = t + 0.25
+        m_s.node_tree.nodes["T"].outputs[0].default_value = -2.0 if var == "still" else t + 0.25
         b = smooth((f - ig - 20) / 50)
         m_s.node_tree.nodes["burn"].outputs[0].default_value = b
         shock.material_slots[0].material.node_tree.nodes["k"].outputs[0].default_value = 0.14 * smooth((f - 30) / 60)
@@ -963,6 +1071,15 @@ def build_h3(a):
         lens = keys(f, [(k_, v[2]) for k_, v in cam_keys])
         aim_cam(cam, loc, aim, lens)
         thumb_cam(a, cam)
+        if var == "still":
+            u = smooth(f0 / span)
+            aim_cam(cam, (L / 2 + 0.9 - 0.5 * u, 6.6 - 0.6 * u, 2.0 - 0.2 * u), (L / 2 - 0.5 + 0.1 * u, 0, -0.05), 32)
+        elif var == "thumbcam":
+            # the main thumbnail's own view, pushing in slowly as the film closes on it
+            _, tl, ta, tlens = THUMBS["thumb_inside"]
+            u = smooth((f0 - 640) / 120)
+            k = 1.22 - 0.22 * u
+            aim_cam(cam, tuple(Vector(ta) + (Vector(tl) - Vector(ta)) * k), ta, tlens)
 
     nodes = m_s.node_tree.nodes
     tracked = track_cam(cam) + [(nodes["T"].outputs[0], "default_value"), (nodes["burn"].outputs[0], "default_value"),
@@ -1044,6 +1161,9 @@ def build_h4(a):
     fl.visible_shadow = False
     glow = light("POINT", (1.2, 0.0, 0.0), None, 0.0, (1.0, 0.55, 0.25), size=0.15)
     h = H4
+    anchor("chamber", fixed(1.2, 0, 0))
+    anchor("nozzle", fixed(0.0, 0, 0))
+    anchor("inject", fixed(xi, 0, 0.19))
 
     def frame(f):
         boost = 1 - smooth((f - h["burnout"]) / 24)
@@ -1128,6 +1248,7 @@ def build_h5a(a):
     light("SUN", tuple(loc), tuple(loc - S), 5.0, (1.0, 0.62, 0.36), size=0.02)
     s = sea(near=True, colour=(0.006, 0.020, 0.030), size=720.0)
     s["ocean"].modifiers["ocean"].wave_scale = 1.1
+    s["far"].scale = (8.0, 8.0, 1.0)          # 240 km: the edit list flies some clips 25 km down range
     ms = missile(cap=False)
     set_plume(ms, 1.8, 6.0)
     for k in ms["shock_k"]:
@@ -1139,6 +1260,11 @@ def build_h5a(a):
 
     def x_at(f):
         return v * f / 60
+
+    rt = ms["root"]
+    anchor("belly", lambda: rt.matrix_world.translation + Vector((0, 0, -0.30)))
+    anchor("sea", lambda: Vector((rt.matrix_world.translation.x, 0, 0)))
+    anchor("missile", lambda: rt.matrix_world.translation.copy())
 
     def frame(f):
         x = x_at(f)
@@ -1156,7 +1282,8 @@ def build_h5a(a):
     lo, hi = map(int, a.frames.split("-"))
     oc = s["ocean"]
     for f in range(lo - 3, hi + 3):
-        oc.location = (tile * math.floor(x_at(f + 0.5) / tile), 0, 0)
+        g = ch2.REMAP(f + 0.5) if ch2.REMAP else f + 0.5      # the scene's own time in a film clip
+        oc.location = (tile * math.floor(x_at(g) / tile), 0, 0)
         oc.keyframe_insert("location", frame=f + 0.5)
     for fc in _fcurves(oc):
         for kp in fc.keyframe_points:
@@ -1268,6 +1395,9 @@ def build_h5b(a):
     ring.visible_shadow = False
     h = H5B
     seen_at = h["go"] + (h["start"] - (D1 + D2)) / h["speed"]
+    anchor("radar", fixed(src.x, src.y, src.z))
+    anchor("ship", fixed(-1.0, y0, 0.5))
+    anchor("missile", lambda: ms["root"].matrix_world.translation.copy())
 
     def frame(f):
         d = h["start"] - h["speed"] * max(0, f - h["go"])
@@ -1460,6 +1590,12 @@ def build_h5c(a):
         m_, k_, a_ = glow_mat(name, col, 8.0, 0.0)
         ends.append((torus(name, (0, 0, 0), 1.0, 0.06, m_, rot=(math.pi / 2, 0, 0)), a_))
     h = H5C
+    var = CLIP.get("variant", "")
+    span_c = max(1, CLIP.get("end", 1) - CLIP.get("start", 0))
+    for nm in ("end_hi", "end_lo", "head_hi", "head_lo"):
+        anchor(nm, wpos(nm))
+    anchor("sea", lambda: Vector((22.0, YF, 0.0)))
+    anchor("high", lambda: Vector((22.0, YF, 9.0)))
 
     def frame(f):
         travelled = h["speed"] * max(0, f - h["go"])
@@ -1483,6 +1619,16 @@ def build_h5c(a):
         cx = 22.0 + 25.0 * span
         dist = 62.0 + 50.0 * span
         aim_cam(cam, (cx, YF - dist, 5.0 + 1.0 * span), (cx, YF, -1.5 - 3.5 * span), 40)
+        if var == "air":
+            # only the air: no paths yet, the camera easing down over the glow at the sea
+            for P in (P_hi, P_lo):
+                P.default_value = 0.0
+            for (hd, hk) in heads:
+                hd.scale = (1e-4,) * 3
+            for (_, ra) in ends:
+                ra.default_value = 0.0
+            u = smooth(f / span_c)
+            aim_cam(cam, (18.0 + 4.0 * u, YF - 70.0 + 14.0 * u, 7.0 - 2.0 * u), (18.0 + 4.0 * u, YF, 1.0 - 2.0 * u), 40)
 
     tracked = track_cam(cam) + [(P_hi, "default_value"), (P_lo, "default_value"), (air_k, "default_value")]
     for (hd, hk), (rg, ra) in zip(heads, ends):
@@ -1495,8 +1641,39 @@ SHOTS = {"h1a": build_h1a, "h1b": build_h1b, "h2": build_h2, "h3": build_h3, "h4
          "thumb_inside": thumb_shot(build_h3), "thumb_engines": thumb_shot(build_h4)}
 
 
+EDL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "brahmos_edl.json")
+
+
+def run_clip(a):
+    """one clip of the edit list: output frames 0..n-1 of the clip, each set from the scene's own time (the clip's
+    keys, or the film frame itself for schedules written in film frames); the label anchors go next to the frames"""
+    import json
+    c = next((k for k in json.load(open(EDL))["clips"] if k["name"] == a.clip), None)
+    if c is None or c["kind"] != "blender":
+        sys.exit(f"no Blender clip {a.clip}")
+    CLIP.update(c)
+    n = c["end"] - c["start"]
+    if a.frames == "0-0":
+        a.frames = f"0-{n - 1}"
+    if c["keys"]:
+        ch2.REMAP = monotone([(f - c["start"], v) for f, v in c["keys"]])
+    else:
+        ch2.REMAP = lambda f: f + c["start"]
+    ch2.NAME = c["name"]
+    ch2.ON_FRAME = on_frame
+    a.shot = c["shot"]
+    SHOTS[c["shot"]](a)
+    os.makedirs(a.out, exist_ok=True)
+    lo, hi = map(int, a.frames.split("-"))
+    with open(os.path.join(a.out, f"{c['name']}_anchors_{lo:04d}.json"), "w") as fh:
+        json.dump({k: {str(f): v for f, v in t.items() if lo <= f <= hi} for k, t in TRACK.items()}, fh)
+
+
 def main():
     a = args()
+    if a.clip:
+        run_clip(a)
+        return
     if a.shot not in SHOTS:
         sys.exit(f"unknown shot {a.shot}")
     SHOTS[a.shot](a)

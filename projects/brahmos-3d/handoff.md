@@ -14,6 +14,10 @@ the narration without one). Second preview batch on the runners.
 **Next:** the 720p review cut on the take (4:13): the shots run about 80 s at real time, so each is re-timed and
 lengthened to its narration lines from `align/align.json`, with Remotion labels and music.
 
+**Main thumbnail LOCKED by the owner (6 DEC ~7:30 PM IST): "NEARLY MACH 3"** (the inside cutaway,
+`thumb_b_nearly_mach3.jpg` → `thumbnails/thumb_main_nearly_mach3.jpg`); "90° FLIP" and "2 ENGINES" are the Test & Compare
+challengers. The owner: "continue to render in 720".
+
 **Gemini's reel review (owner's screenshot, 6 DEC ~7:02 PM IST): 9/10, two notes.** (1) Edit: cut h1a about 0.3 s
 earlier, into h1b before the missile leaves the top of the frame (do in the cut). (2) h4's sea was a flat gradient: fixed
 in code (`aerial_sea`: swells and wind patches readable from 4 km, haze to the horizon, the sea sliding past at about

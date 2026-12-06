@@ -482,7 +482,7 @@ def make_cutter(skin, sp, trims, inner):
     return cut
 
 
-def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10):
+def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10, cut_fn=None):
     sc, cam, skin, sp, surfaces, trims, inner = build(a, key_scale, inside=True, hdri=hdri)
     cut = make_cutter(skin, sp, trims, inner)
     for k, xl in enumerate((Z_SEEK[0] + 0.5, (Z_WAR[0] + Z_WAR[1]) / 2, 3.2, 4.6, (Z_CHAM[0] + Z_CHAM[1]) / 2)):
@@ -498,7 +498,7 @@ def build_xray(a, cam_fn=None, key_scale=1.0, hdri=0.10):
         return keys(f, [(CUT_START, L + 0.05), (CUT_END, -0.05)])
 
     def frame(f):
-        x = cut_x(f)
+        x = cut_fn(f) if cut_fn else cut_x(f)
         cut.location = (x, 0.0, 0.0)
         for (ring, m), k in zip(rings, edge):
             # light for the 0.6 s after the cut passes the zone's front face, settling to a low glow
