@@ -1,5 +1,22 @@
 # Handoff · brahmos-3d (started 6 DEC 2026)
 
+**Where it stands (6 DEC, ~8:30 PM IST): a fully 3D film, "Mix like Telly" (owner, 6 DEC).** After studying three
+@telly-3d films (Tejas Mk1A, Oreshnik, AIM-9; Drive, the owner's Termux pull), the owner chose the mix: our
+real-looking launch, turn, sea-skim and radar shots stay; the explaining parts are remade the Telly way in bright
+coloured studios (four rooms glowing in turn, the ramjet, the handover, the scooter, 1 s ≈ 1 km, thin air vs range),
+the scooter as a 3D Chetak (Sketchfab scan, CC BY, credited), INS Ranvir and the Philippines on a 3D globe (Earth map
+CC BY 4.0, India's boundary as India sees it, Natural Earth). Tags in our own colours, not Telly's. All 26 clips of the
+edit list (`scripts/brahmos_edl.py` → `brahmos_edl.json`) are Blender; Remotion only adds tags and the honesty label.
+- **Render:** Modal L4, 720p at 30 fps, 32 samples, run 47662079914 (started 8:08 PM IST; bench ~3 s a frame,
+  estimate US$4–5, inside the owner-approved US$3–5). Clips and anchors go to Drive `render-media/`.
+- **Sound (done):** `sound/score.json` (Made in India → Silicon → Counter-offensive → Investigation → Stay Practical,
+  24 dB under the voice), `sound/sfx.json` (synthesized: launch thump, thruster hiss, cap, cutaway slide, room glints,
+  ramjet roar, a two-stroke scooter); mix −14.2 LUFS, −2.5 dBTP, in Drive `mix/mix.wav`.
+- **Next:** `scripts/brahmos_anchors.py <anchors artifact dir>` → commit → `remotion-render` (film brahmos-3d,
+  drive English/brahmos-3d, comp brahmos, scale 2/3, 18 runners, `brahmos_r01_720p.mp4`) → our review → Gemini
+  cut-audit → the owner. Trade-off to tell the owner: the main thumbnail (NEARLY MACH 3) is the cutaway, the cold open
+  is the flip.
+
 **Where it stands (6 DEC, ~5:15 PM IST):** **narration v1 APPROVED by the owner**; title "How BrahMos Flips Mid-Air at
 Nearly Mach 3" (owner chose "Nearly Mach 3"; BrahMos Aerospace says closer to Mach 2.8); thumbnail 2 reads "NEARLY MACH 3".
 **Audio APPROVED by the owner 6 DEC (~6:10 PM IST), "use as it is": no enhance.** The take `bm_b01.mp3` (4:13, MP3
