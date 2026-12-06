@@ -13,7 +13,7 @@ launcher cells, the ship, the cap's small motors, the plume sizes.
 Shots (frames at 60 fps; lengths are set again once the owner's take fixes the words):
   h1a   (0-239)  the deck: an open launcher cell, a gas burst, the missile out of the canister and up on a small
                  flame; the camera tilts up after it and lets it climb out of frame. Noon, clear sky (the 18 DEC 2008 launch was at about noon).
-  h1b   (0-539)  in the air: the missile climbs into frame vertical, the cap's side jets pitch it flat (90-230), the cap
+  h1b   (0-399)  in the air: the missile climbs into frame vertical, the cap's side jets pitch it flat (90-230), the cap
                  is thrown off (250) and tumbles behind, the booster lights full (262) and it goes.
   h2    (0-479)  the cutaway in a 3/4 hero view: nose cone and tail nozzle in frame with the opened hull; a monotonic
                  push-in while the cut sweeps nose to tail; the key eased 20% so the spine never clips.
@@ -163,10 +163,11 @@ def set_plume(ms, f_len, f_str):
     """plume length (m) and strength for this frame; the diamonds follow the plume"""
     p = ms["plume"]
     p.scale = (1, 1, max(f_len, 0.001))
-    p.location = (-f_len / 2 - L / 2, 0, 0)     # parented at the missile's middle: the nozzle is at local -L/2
+    # parented with the parent inverse kept, so the plume's own coordinates are the drawn missile's: nozzle at x = 0
+    p.location = (-f_len / 2, 0, 0)
     ms["plume_k"].default_value = f_str
     for i, (o, k) in enumerate(zip(ms["shock"], ms["shock_k"])):
-        o.location = (-L / 2 - 0.45 - 0.62 * i, 0, 0)
+        o.location = (-0.45 - 0.62 * i, 0, 0)
         k.default_value = f_str * 0.6 * min(1.0, f_len / 7.0) * (1 if f_len > 1.5 + 0.6 * i else 0)
 
 
@@ -347,6 +348,10 @@ def deck(sc):
     m_rim = mat("cell_rim", (0.22, 0.23, 0.24), 0.35, metal=0.8)
     m_glass = mat("bridge_glass", (0.02, 0.03, 0.035), 0.05, metal=0.0)
     m_rail = mat("rail", (0.55, 0.56, 0.57), 0.35, metal=0.9)
+    # the cell lids: worn deck-grey plate (not flat white tiles), each with a yellow-and-black hazard border
+    m_lid = pbr("cell_lid", "metal_plate_02", scale=0.9, tint=(0.40, 0.46, 0.54), rough=(0.4, 0.7), metal=0.3,
+                nor=0.7, grime=0.3)
+    m_haz = mat("hazard", (0.80, 0.56, 0.04), 0.5)
     # the deck slab with a hull below; the launcher block of 2 x 4 cells set into it
     box("deck", (0, 0, DECK_Z - 0.15), (34, 15, 0.3), m_deck)
     hull = box("hull", (0, 0, DECK_Z / 2 - 0.3), (34, 14.6, DECK_Z - 0.4), m_grey)
@@ -359,13 +364,16 @@ def deck(sc):
             if (i, j) == (1, 1):           # the cell that fires: open, a dark well with the canister's round mouth
                 well = box("cell_well", (x, y, DECK_Z - 3.0), (0.86, 0.86, 6.0), m_dark)
                 torus("canister_mouth", (x, y, DECK_Z + 0.02), 0.34, 0.025, m_rim)
-                lid = box("cell_lid_open", (x, y, DECK_Z), (0.92, 0.92, 0.06), m_grey, bevel=0.01)
+                lid = box("cell_lid_open", (x, y, DECK_Z), (0.92, 0.92, 0.06), m_lid, bevel=0.01)
                 lid.location = (x - 0.46, y, DECK_Z + 0.46)
                 lid.rotation_euler = (0, math.radians(-100), 0)
                 lids.append(lid)
                 fire_xy = (x, y)
             else:
-                box(f"cell_lid_{i}{j}", (x, y, DECK_Z + 0.09), (0.92, 0.92, 0.04), m_grey, bevel=0.008)
+                box(f"cell_lid_{i}{j}", (x, y, DECK_Z + 0.09), (0.92, 0.92, 0.04), m_lid, bevel=0.008)
+                for k, (dx, dy, sx, sy) in enumerate(((0, 0.43, 0.86, 0.04), (0, -0.43, 0.86, 0.04),
+                                                      (0.43, 0, 0.04, 0.86), (-0.43, 0, 0.04, 0.86))):
+                    box(f"haz_{i}{j}_{k}", (x + dx, y + dy, DECK_Z + 0.112), (sx, sy, 0.004), m_haz)
     # the cut-out in the deck for the open cell (the well shows through)
     # railings along the deck edge and a drawn superstructure behind
     for side in (-1, 1):
@@ -560,9 +568,9 @@ def build_h1b(a, thumb=False):
         # camera: a crane rising beside the climb (the horizon low, the sea below), settling as the turn starts; then
         # a tracking long lens that pans and zooms with the missile as it goes (each move monotonic and eased)
         cam_loc = Vector((-18.0 + 10.0 * smooth((f - 120) / 300), -34.0 - 6.0 * smooth((f - 150) / 340),
-                          keys(f, [(0, 132.0), (115, 206.0)])))
+                          keys(f, [(0, 132.0), (115, 206.0), (330, 296.0)])))   # level with the path, a touch above
         look = at + Vector((0, 0, 1.5)) * (1 - smooth((f - p0) / 80)) + Vector((4.0, 0, 0)) * smooth((f - p1) / 60)
-        aim_cam(cam, tuple(cam_loc), tuple(look), keys(f, [(0, 38), (230, 42), (340, 150), (539, 260)]))
+        aim_cam(cam, tuple(cam_loc), tuple(look), keys(f, [(0, 38), (230, 42), (399, 110)]))
 
     tracked = track_cam(cam) + track_obj(ms["root"], cap, *segs, props=("location", "rotation_euler", "scale"))
     tracked += [(o, "color") for o in segs] + [(j, "scale") for j in ms["cap_jets"]]

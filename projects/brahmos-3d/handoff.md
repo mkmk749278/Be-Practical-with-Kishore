@@ -17,7 +17,7 @@ Every cutaway and diagram carries `3D ILLUSTRATION` in Remotion; the diagrams al
 `HEIGHTS EXAGGERATED`, and H5b/H5c their claim labels (B18, B19 OUR CALCULATION; B20 attributed).
 - `h1a` (0–239): a ship's launcher deck at noon (drawn: cells, doors, portholes, mast), the hatch, the gas burst,
   the missile thrown clear, the motor lights, the camera tilts up and lets it climb out of frame.
-- `h1b` (0–539): a crane rising beside the climb; the cap's jet pitches it flat (95–225), the cap is thrown off (250),
+- `h1b` (0–399): a crane rising beside the climb; the cap's jet pitches it flat (95–225), the cap is thrown off (250),
   the booster lights (262); a long lens tracks it away; a soft trail along its true path.
 - `h2` (0–479): the cutaway in the 3/4 hero view, key eased 20%.
 - `h3` (0–899): the ramjet: the open missile, booster gone; streamlines arrive from ahead (dashes move at the local air
