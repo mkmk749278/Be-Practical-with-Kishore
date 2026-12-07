@@ -68,6 +68,32 @@ jobs:
         env:
           SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
         run: python3 scripts/fetch_3d_assets.py fetch
+      # 7 DEC: the Earth map's site served the runners a different file (hash mismatch); our checked copy is in Drive
+      # Creator/library-cache/<model|tex>/. Fill any missing file from there, only if its hash matches the manifest.
+      - name: Missing files from our Drive copy
+        env:
+          GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+        run: |
+          scripts/gdrive_pull.sh library-cache "$RUNNER_TEMP/lc" > /dev/null
+          python3 - "$RUNNER_TEMP/lc" <<'PY'
+          import csv, hashlib, pathlib, shutil, sys
+          src = pathlib.Path(sys.argv[1])
+          for r in csv.DictReader(open("library/manifest.csv")):
+              if r["kind"] not in ("tex", "model") or r["in_git"] != "no":
+                  continue
+              kind = r["kind"]
+              dst = pathlib.Path("library/_cache", kind, r["file"])
+              cand = src / kind / r["file"]
+              if dst.exists() or not cand.exists():
+                  continue
+              if hashlib.sha256(cand.read_bytes()).hexdigest() == r["sha256"]:
+                  dst.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copy(cand, dst)
+                  print(f"{r['file']}: from our Drive copy")
+              else:
+                  print(f"::warning::{r['file']}: our Drive copy does not match the manifest either")
+          PY
+          ls -la library/_cache/*/
       - uses: actions/upload-artifact@v4.6.2
         with:
           name: assets
