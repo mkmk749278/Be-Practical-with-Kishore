@@ -1,5 +1,14 @@
 # Handoff · brahmos-3d (started 6 DEC 2026)
 
+**Where it stands (7 DEC, ~12:20 PM IST): r04 APPROVED; the 4K master by option C on the free runners (owner, 7 DEC).**
+The 3D at 1920×1080, 30 fps, 48 samples (OIDN) on the runners, enlarged to 3840×2160 (Lanczos + light unsharp: plain
+upscaling), under Remotion's native 4K 60 fps labels. Bench (run 47759821349, 12 frames of six clips): 137–225 s a
+frame, about 175 s; frames clean. Full run **47766999985** (`runner-film.yml`: 80 shards, 18 at once, about 21 h;
+frames to Drive `render-media-1080/frames/<clip>/`, a re-run skips chunks already there; then the encode job puts
+the 4K clips in `render-media-4k/clips/`). Then: `remotion-render` film brahmos-3d, drive English/brahmos-3d, comp
+brahmos, **scale 2**, media `render-media-4k`, name `brahmos_master_4k.mp4`; check it; the owner approves the 4K;
+upload (§15). PR #72 merged 7 DEC.
+
 **Where it stands (7 DEC, ~12:45 AM IST): r04 720p is the cut for the owner's approval**
 (https://drive.google.com/file/d/1XYi-EC8_Xn2Lif-bukKAftd4HihFVSrJ/view). Gemini's cut-audit (FIXES_REQUIRED, two
 overlay notes) checked and fixed (`review/gemini_cut-audit_check.md`); otherwise Gemini found it clean. After approval:
