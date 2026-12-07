@@ -43,14 +43,19 @@ def _req(url, auth=True):
         if not tok:
             sys.exit("SKETCHFAB_API_TOKEN is not set (it lives in the Full cloud environment and the repo secrets)")
         h["Authorization"] = f"Token {tok}"
-    for k in range(4):
+    for k in range(6):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=120) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001 - retried, then raised
-            if k == 3:
+            if k == 5:
                 raise RuntimeError(f"fetch failed: {url.split('?')[0]}: {e}")
-            time.sleep(3 * (k + 1))
+            # 429 (7 DEC: many runners at once): wait as Sketchfab asks, else a growing pause
+            wait = 3 * (k + 1)
+            if getattr(e, "code", None) == 429:
+                ra = (getattr(e, "headers", None) or {}).get("Retry-After", "")
+                wait = int(ra) if ra.isdigit() else 30 * (k + 1)
+            time.sleep(min(wait, 300))
 
 
 def _json(url, auth=True):
