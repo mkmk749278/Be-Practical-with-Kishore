@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Freeze, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {loadFont} from '@remotion/fonts';
 import {continueRender, delayRender} from 'remotion';
-import {CLIPS, Honesty, ez, tw} from './kit';
+import {CLIPS, Honesty, driftAt, ez, tw} from './kit';
 import {OVERLAYS} from './overlays';
 import {DURATION} from './timing';
 
@@ -29,8 +29,9 @@ const ClipVideo: React.FC<{name: string; dur: number; fadeIn: number}> = ({name,
 	const f = useCurrentFrame();
 	const src = staticFile(`assets/media/clips/${name}.mp4`);
 	const op = fadeIn ? tw(f, 0, fadeIn, 0, 1, ez.sweep) : 1;
+	const s = driftAt(name, Math.min(f, dur - 1));
 	return (
-		<AbsoluteFill style={{opacity: op}}>
+		<AbsoluteFill style={{opacity: op, transform: s === 1 ? undefined : `scale(${s})`}}>
 			{f < dur ? <OffthreadVideo src={src} muted /> : <Freeze frame={dur - 2}><OffthreadVideo src={src} muted /></Freeze>}
 		</AbsoluteFill>
 	);

@@ -281,6 +281,22 @@ def synth(name: str, seed: int, dur: float = 0) -> np.ndarray:
         x[:fade] *= np.linspace(0, 1, fade)
         x[-fade:] *= np.linspace(1, 0, fade)
         return x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * 0.08
+    if name == "roar":  # a rocket or ramjet burn (brahmos-3d): a crackling low roar, swelling in, takes `dur`
+        n = int(max(dur, 0.8) * SR)
+        tt = np.arange(n) / SR
+        body = _low(np.cumsum(rng.standard_normal(n)) * 0.02, 700)
+        crackle = _band(rng.standard_normal(n) * (rng.random(n) < 0.04), 300, 2500) * 0.8
+        x = body / (np.sqrt(np.mean(body ** 2)) + 1e-9) * 0.25 + crackle
+        x *= np.minimum(1, tt / 0.12) * (0.85 + 0.15 * _low(rng.standard_normal(n), 3) / 0.02)
+        return _fade(x, max(dur, 0.8))
+    if name == "two_stroke":  # an old scooter push-started (brahmos-3d): silence, a cough, then a two-stroke putter
+        n = int(dur * SR)
+        tt = np.arange(n) / SR
+        on = np.clip((tt - 0.15) / 0.5, 0, 1)
+        f = 24 + 26 * on
+        firing = (np.sin(2 * np.pi * np.cumsum(f) / SR) > 0.7).astype(float) * (tt > 0.15)
+        x = _band(firing * rng.standard_normal(n), 150, 2200) + _band(rng.standard_normal(n), 80, 300) * 0.25 * on
+        return _fade(x, dur)
     if name == "steam_hiss":  # steam let go, 1.6 s
         n = int(1.6 * SR)
         return _band(rng.standard_normal(n), 2500, 11000) * _env(n, 0.02, 0.6) * 0.5

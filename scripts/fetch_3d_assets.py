@@ -185,7 +185,11 @@ def cmd_fetch(_):
                 with urllib.request.urlopen(req, timeout=300) as fh:
                     dest.write_bytes(fh.read())
             if library.sha256(dest) != r["sha256"]:
-                sys.exit(f"HASH MISMATCH {r['id']}")
+                # fail soft per source (6 DEC r01: the map's host served other bytes and stopped a render that did not
+                # need it): the bad file goes, a warning is printed, and a scene that needs it fails loudly on load
+                dest.unlink()
+                print(f"::warning::HASH MISMATCH {r['id']}: not cached; scenes that use it will stop", flush=True)
+                continue
             print(f"ok {r['id']}")
 
 
