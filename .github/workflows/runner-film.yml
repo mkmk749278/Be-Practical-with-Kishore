@@ -1,0 +1,177 @@
+# A film's Blender clips on the free GitHub runners from its edit list (brahmos-3d 4K master, owner 7 DEC 2026: "option C on
+# free runners": the 3D at 1080p 30 fps, enlarged to 4K, under Remotion's native 4K 60 fps labels; PLAYBOOK §14).
+# plan: every Blender clip's output frames (step 2 = 30 fps) cut into chunks, the chunks dealt to `shards` jobs, at most
+#   18 running at once (owner, 4 DEC). Each chunk's JPEG frames go to Drive <dest>/frames/<clip>/ as soon as it is done,
+#   and a re-run skips every chunk already in Drive, so a timed-out job loses at most one chunk.
+# encode (encode=true and every shard done): checks every frame is there, enlarges each clip to 3840x2160 (Lanczos and a
+#   light unsharp: plain upscaling, no generative AI) and puts it in Drive <up_dest>/clips/, where remotion-render
+#   (media input) pulls it for the master.
+# Bench first: clips=<a few>, limit=2, shards=1 gives seconds a frame on a 4-core runner.
+# Needs repo secrets GDRIVE_RCLONE_TOKEN and SKETCHFAB_API_TOKEN.
+name: runner-film
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: film folder
+        default: brahmos-3d
+      script:
+        description: scripts/blender/<name>.py
+        default: brahmos_film
+      edl:
+        description: the edit list
+        default: scripts/blender/brahmos_edl.json
+      clips:
+        description: "all, or clip names joined by commas"
+        default: all
+      limit:
+        description: "0 = every frame; N = only the first N output frames of each clip (bench)"
+        default: "0"
+      step:
+        description: "2 = 30 fps"
+        default: "2"
+      chunk:
+        description: output frames per chunk (one Drive upload each)
+        default: "12"
+      shards:
+        description: "jobs (at most 18 run at once; up to 250)"
+        default: "18"
+      extra:
+        description: extra args for the scene script
+        default: "--w 1920 --h 1080 --samples 48 --bounces 6"
+      dest:
+        description: Drive folder under English/<slug>/ for the frames
+        default: render-media-1080
+      encode:
+        description: "true = enlarge to 4K and upload clips after the render"
+        default: "false"
+      up_dest:
+        description: Drive folder under English/<slug>/ for the 4K clips
+        default: render-media-4k
+
+permissions:
+  contents: read
+
+concurrency:
+  group: runner-film-${{ inputs.slug }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      shards: ${{ steps.p.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - id: p
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json
+          want = None if "${{ inputs.clips }}" == "all" else set("${{ inputs.clips }}".split(","))
+          step, chunk, limit = int("${{ inputs.step }}"), int("${{ inputs.chunk }}"), int("${{ inputs.limit }}")
+          chunks = []
+          for c in json.load(open("${{ inputs.edl }}"))["clips"]:
+              if c["kind"] != "blender" or (want is not None and c["name"] not in want):
+                  continue
+              fr = list(range(0, c["end"] - c["start"], step))
+              if limit:
+                  fr = fr[:limit]
+              chunks += [(c["name"], fr[i:i + chunk]) for i in range(0, len(fr), chunk)]
+          n = max(1, min(250, int("${{ inputs.shards }}"), len(chunks)))
+          bins = [[] for _ in range(n)]
+          load = [0] * n
+          for name, part in sorted(chunks, key=lambda x: -len(x[1])):   # longest first onto the lightest shard
+              i = load.index(min(load))
+              bins[i].append(f"{name}:{part[0]}-{part[-1]}")
+              load[i] += len(part)
+          print("shards=" + json.dumps([" ".join(b) for b in bins]))
+          EOF
+
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        chunks: ${{ fromJson(needs.plan.outputs.shards) }}
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      DRIVE: English/${{ inputs.slug }}/${{ inputs.dest }}/frames
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: "3.13"
+      - name: Install Blender (bpy 5.2.2, as on Modal)
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q libxrender1 libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1
+          pip install --quiet bpy==5.2.2 pillow==11.3.0
+      - name: Models and textures (Sketchfab CC BY / CC0, the Earth map; hash-checked, never in git)
+        env:
+          SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
+        run: python3 scripts/fetch_3d_assets.py fetch
+      - name: Render chunks (each to Drive when done; chunks already in Drive are skipped)
+        timeout-minutes: 340
+        run: |
+          step=${{ inputs.step }}
+          for job in ${{ matrix.chunks }}; do
+            c=${job%%:*}; r=${job#*:}; lo=${r%-*}; hi=${r#*-}
+            n=$(( (hi - lo) / step + 1 ))
+            listing=$(scripts/gdrive_ls.sh "$DRIVE/$c" 2>/dev/null || true)
+            have=0
+            for f in $(seq "$lo" "$step" "$hi"); do
+              grep -q "_$(printf %04d "$f")\.jpg$" <<< "$listing" && have=$((have + 1))
+            done
+            if [ "$have" -ge "$n" ]; then echo "$job: in Drive, skipped"; continue; fi
+            out="out/$c"; rm -rf "$out"; mkdir -p "$out"
+            t=$(date +%s)
+            python scripts/blender/${{ inputs.script }}.py --clip "$c" --out "$out" --frames "$lo-$hi" --step "$step" \
+              --jpeg --threads 4 ${{ inputs.extra }} 2>&1 | grep --line-buffered -E "rror|Traceback" || true
+            got=$(ls "$out"/*.jpg 2>/dev/null | wc -l)
+            echo "$job: $got of $n frames in $(( $(date +%s) - t )) s ($(( ($(date +%s) - t) / (got > 0 ? got : 1) )) s a frame)"
+            [ "$got" -eq "$n" ] || { echo "::error::$job rendered $got of $n frames"; exit 1; }
+            scripts/upload_gdrive.sh --sub "$DRIVE/$c" "$out"/*.jpg > /dev/null
+          done
+
+  encode:
+    needs: render
+    if: inputs.encode == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Frames from Drive
+        run: scripts/gdrive_pull.sh English/${{ inputs.slug }}/${{ inputs.dest }}/frames frames > /dev/null
+      - name: Every frame there, then each clip enlarged to 4K
+        run: |
+          command -v ffmpeg > /dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          python3 - <<'EOF'
+          import json, pathlib, sys
+          want = None if "${{ inputs.clips }}" == "all" else set("${{ inputs.clips }}".split(","))
+          step, limit, bad = int("${{ inputs.step }}"), int("${{ inputs.limit }}"), []
+          for c in json.load(open("${{ inputs.edl }}"))["clips"]:
+              if c["kind"] != "blender" or (want is not None and c["name"] not in want):
+                  continue
+              fr = list(range(0, c["end"] - c["start"], step))[: limit or None]
+              have = {p.name for p in pathlib.Path("frames", c["name"]).glob("*.jpg")}
+              miss = [f for f in fr if not any(h.endswith(f"_{f:04d}.jpg") for h in have)]
+              if miss:
+                  bad.append(f"{c['name']}: {len(miss)} missing, first {miss[:5]}")
+          if bad:
+              print("::error::frames missing\n" + "\n".join(bad)); sys.exit(1)
+          EOF
+          fps=$(( 60 / ${{ inputs.step }} ))
+          mkdir -p clips
+          for d in frames/*/; do
+            c=$(basename "$d")
+            ffmpeg -v error -framerate $fps -pattern_type glob -i "$d/*.jpg" \
+              -vf "scale=3840:2160:flags=lanczos,unsharp=5:5:0.35:5:5:0" -c:v libx264 -crf 14 -preset medium \
+              -pix_fmt yuv420p -g 30 -maxrate 60M -bufsize 120M -movflags +faststart "clips/$c.mp4"
+            echo "$c: $(ls "$d"/*.jpg | wc -l) frames, $(du -h "clips/$c.mp4" | cut -f1)"
+          done
+      - name: Clips to Drive
+        run: scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/${{ inputs.up_dest }}/clips" clips/*.mp4
