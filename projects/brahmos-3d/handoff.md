@@ -1,6 +1,12 @@
 # Handoff · brahmos-3d (started 6 DEC 2026)
 
-**Where it stands (8 DEC, ~4:15 PM IST): 4K master rendered and checked; awaiting the owner's 4K approval.**
+**Where it stands (8 DEC, ~4:15 PM IST): RELEASED. 4K approved by the owner; uploaded `MGffCOyGR-k`, Private,
+scheduled 8 DEC 4:30 PM IST (owner: "schedule this brahmos now at 4:30pm; if processing is not finished I change the
+schedule"), with our SRT, the NEARLY MACH 3 thumbnail, the Practical India playlist and the AI answer No. Owner in
+Studio: Test & Compare (90° FLIP, 2 ENGINES), end screen (the LCH film), Kishore's pinned comment. Studio checks at
+24 h, 7 d, 28 d.**
+
+**Earlier (8 DEC, ~4:00 PM IST): 4K master rendered and checked.**
 Drive `renders/brahmos_master_4k.mp4` (remotion-render run 48035877068): 3840×2160, 60 fps, 256.47 s, −14.2 LUFS,
 −2.4 dBFS peak, 771 MB; no black frames; the one freezedetect flag (208.4–212.1 s, c19 range paths drawing slowly) is
 the same small-area motion judged a pass at r03/r04; frames every 8 s checked (tags, labels, both fixed spots).
