@@ -8,10 +8,10 @@
   }
  ],
  "thumbnails": {
-  "main": "youtube/thumbs/thumb_main_nearly_mach3.jpg",
+  "main": "assets/thumbs/thumb_main_nearly_mach3.jpg (Drive thumbnails/)",
   "challengers": [
-   "youtube/thumbs/thumb_main_90_flip.jpg",
-   "youtube/thumbs/thumb_c_2_engines.jpg"
+   "assets/thumbs/thumb_main_90_flip.jpg (Drive thumbnails/)",
+   "assets/thumbs/thumb_c_2_engines.jpg (Drive thumbnails/)"
   ],
   "sources": "our Blender renders of the film's own 3D (no photo, no AI image); Drive thumbnails/"
  },
