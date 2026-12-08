@@ -76,6 +76,8 @@ jobs:
       - name: Missing files from our Drive copy
         env:
           GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
         run: |
           scripts/gdrive_pull.sh library-cache "$RUNNER_TEMP/lc" > /dev/null
           python3 - "$RUNNER_TEMP/lc" <<'PY'
@@ -139,6 +141,8 @@ jobs:
         chunks: ${{ fromJson(needs.plan.outputs.shards) }}
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
       DRIVE: English/${{ inputs.slug }}/${{ inputs.dest }}/frames
     steps:
       - uses: actions/checkout@v4.2.2
@@ -186,6 +190,8 @@ jobs:
     timeout-minutes: 300
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4.2.2
       # 8 DEC: a 4-transfer pull of 1.5 GB hung for over 100 min (15 min expected): now 16 transfers and time-boxed
