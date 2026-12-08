@@ -169,9 +169,11 @@ jobs:
               --jpeg --threads 4 ${{ inputs.extra }} 2>&1 | grep --line-buffered -E "rror|Traceback" || true
             got=$(ls "$out"/*.jpg 2>/dev/null | wc -l)
             echo "$job: $got of $n frames in $(( $(date +%s) - t )) s ($(( ($(date +%s) - t) / (got > 0 ? got : 1) )) s a frame)"
-            [ "$got" -eq "$n" ] || { echo "::error::$job rendered $got of $n frames"; exit 1; }
+            # a failed chunk does not stop the shard's other chunks (7 DEC: shards stopped at a globe chunk left the rest)
+            if [ "$got" -ne "$n" ]; then echo "::error::$job rendered $got of $n frames"; failed="$failed $job"; continue; fi
             scripts/upload_gdrive.sh --sub "$DRIVE/$c" "$out"/*.jpg > /dev/null
           done
+          [ -z "${failed:-}" ] || { echo "::error::chunks failed:$failed"; exit 1; }
 
   encode:
     needs: render
