@@ -1,0 +1,367 @@
+1
+00:00:00,000 --> 00:00:00,815
+Straight up.
+
+2
+00:00:01,010 --> 00:00:02,322
+Then sideways.
+
+3
+00:00:02,594 --> 00:00:09,504
+A BrahMos missile leaves its ship pointing at the sky, and within seconds it's lying flat, heading for the horizon.
+
+4
+00:00:09,777 --> 00:00:10,696
+Watch the nose.
+
+5
+00:00:10,882 --> 00:00:12,278
+See that cap at the front?
+
+6
+00:00:12,508 --> 00:00:13,696
+That's what turns it.
+
+7
+00:00:13,950 --> 00:00:15,860
+Then the missile throws the cap away.
+
+8
+00:00:16,187 --> 00:00:18,553
+Why would anything fire off its own nose?
+
+9
+00:00:18,776 --> 00:00:20,670
+Because that nose is a lid.
+
+10
+00:00:20,898 --> 00:00:24,323
+Under it is the mouth of an engine that can't start itself.
+
+11
+00:00:24,567 --> 00:00:26,942
+It needs help to reach Mach two point eight.
+
+12
+00:00:27,201 --> 00:00:29,290
+And the help is hidden inside it.
+
+13
+00:00:29,510 --> 00:00:31,384
+So let's open it up, you and me.
+
+14
+00:00:31,590 --> 00:00:33,720
+More than eight metres of missile.
+
+15
+00:00:33,968 --> 00:00:37,096
+Park two family cars nose to tail, and you're close.
+
+16
+00:00:37,322 --> 00:00:39,180
+Four rooms, front to back.
+
+17
+00:00:39,444 --> 00:00:41,782
+Up front, the seeker and the guidance.
+
+18
+00:00:41,977 --> 00:00:44,376
+Think of them as its eyes and its brain.
+
+19
+00:00:44,618 --> 00:00:46,245
+Behind them, the warhead.
+
+20
+00:00:46,456 --> 00:00:48,961
+Up to two hundred kilos, its makers say.
+
+21
+00:00:49,177 --> 00:00:50,711
+Then the longest room.
+
+22
+00:00:50,968 --> 00:00:51,721
+What's in there?
+
+23
+00:00:51,994 --> 00:00:55,121
+Liquid fuel, for the engine that does the real flying.
+
+24
+00:00:55,292 --> 00:00:57,778
+And at the back, you'll find the strange part.
+
+25
+00:00:57,990 --> 00:01:03,883
+People who've studied the launches say the solid rocket booster sits inside that engine's own chamber.
+
+26
+00:01:04,126 --> 00:01:07,193
+One stage packed inside the other, to save space.
+
+27
+00:01:07,365 --> 00:01:10,314
+So the missile carries two engines in one tube.
+
+28
+00:01:10,472 --> 00:01:13,008
+One to get going, one to keep going.
+
+29
+00:01:13,225 --> 00:01:14,328
+Why not just one?
+
+30
+00:01:14,574 --> 00:01:17,659
+Now look at the mouth of the missile, where you'd expect a fan.
+
+31
+00:01:17,906 --> 00:01:20,133
+A cone sits in the middle of the opening.
+
+32
+00:01:20,329 --> 00:01:23,496
+At these speeds, air hits that cone and piles up.
+
+33
+00:01:23,627 --> 00:01:24,521
+Can you picture it?
+
+34
+00:01:24,687 --> 00:01:26,311
+It presses itself tight.
+
+35
+00:01:26,602 --> 00:01:30,412
+By the time it reaches the chamber, it's packed tight and slowed down.
+
+36
+00:01:30,699 --> 00:01:33,033
+Then fuel goes in and it burns.
+
+37
+00:01:33,232 --> 00:01:34,538
+There's no fan in here.
+
+38
+00:01:34,612 --> 00:01:35,836
+No spinning blades.
+
+39
+00:01:36,072 --> 00:01:37,474
+Nasa says it simply.
+
+40
+00:01:37,676 --> 00:01:39,645
+There's no compressor in a ramjet.
+
+41
+00:01:39,717 --> 00:01:42,112
+The speed of the missile is the compressor.
+
+42
+00:01:42,319 --> 00:01:43,489
+And that's the catch.
+
+43
+00:01:43,595 --> 00:01:46,203
+Standing still, a ramjet gives you nothing.
+
+44
+00:01:46,447 --> 00:01:48,448
+Remember push-starting your old scooter?
+
+45
+00:01:48,602 --> 00:01:51,165
+It only fires once you're already rolling, right?
+
+46
+00:01:51,399 --> 00:01:55,514
+A ramjet is that scooter, at nearly three times the speed of sound.
+
+47
+00:01:55,663 --> 00:01:57,715
+So something has to get it rolling.
+
+48
+00:01:57,897 --> 00:01:59,403
+The booster lights first.
+
+49
+00:01:59,472 --> 00:02:01,419
+Solid fuel, burning hard.
+
+50
+00:02:01,623 --> 00:02:04,205
+It drives the missile past the speed of sound.
+
+51
+00:02:04,415 --> 00:02:06,831
+Now it's faster than you could hear it coming.
+
+52
+00:02:07,052 --> 00:02:09,328
+Then it burns out and separates.
+
+53
+00:02:09,514 --> 00:02:10,894
+Now the chamber is free.
+
+54
+00:02:11,096 --> 00:02:12,986
+Fuel goes in, and it lights.
+
+55
+00:02:13,188 --> 00:02:18,620
+If those analysts are right, the same tube that held the rocket becomes the ramjet's fire room.
+
+56
+00:02:18,838 --> 00:02:23,462
+From here, BrahMos Aerospace says, it flies at closer to Mach two point eight.
+
+57
+00:02:23,673 --> 00:02:25,314
+Count one second in your head.
+
+58
+00:02:25,581 --> 00:02:26,036
+Done?
+
+59
+00:02:26,294 --> 00:02:28,833
+It went nearly a kilometre while you counted.
+
+60
+00:02:29,092 --> 00:02:34,793
+The first time this whole dance began from a moving ship was the eighteenth of December, two thousand eight.
+
+61
+00:02:34,817 --> 00:02:38,537
+I-N-S Ranvir, in the Bay of Bengal, around noon.
+
+62
+00:02:38,706 --> 00:02:44,348
+Senior naval officers and D-R-D-O scientists watched it go up, turn, and go.
+
+63
+00:02:44,531 --> 00:02:46,489
+Speed isn't its only trick.
+
+64
+00:02:46,629 --> 00:02:47,888
+Height is the other.
+
+65
+00:02:48,021 --> 00:02:52,201
+Its makers say it can come in as low as five metres above the water.
+
+66
+00:02:52,430 --> 00:02:53,273
+Why so low?
+
+67
+00:02:53,461 --> 00:02:56,780
+Because a ship's radar can't see through the curve of the Earth.
+
+68
+00:02:56,937 --> 00:02:58,282
+Imagine you're on that ship.
+
+69
+00:02:58,579 --> 00:03:01,707
+Your radar sits on a mast twenty five metres up.
+
+70
+00:03:01,799 --> 00:03:08,053
+Our calculation says a missile flying at five metres stays hidden until it's about thirty kilometres away.
+
+71
+00:03:08,213 --> 00:03:11,501
+At this speed, that gives you about half a minute of warning.
+
+72
+00:03:11,664 --> 00:03:13,513
+What would you do with thirty seconds?
+
+73
+00:03:13,705 --> 00:03:16,046
+But here's what the sales sheets don't tell you.
+
+74
+00:03:16,231 --> 00:03:19,227
+Low air is thick air, the kind you breathe.
+
+75
+00:03:19,402 --> 00:03:24,213
+At sea level, the air is more than six times thicker than fifteen kilometres up.
+
+76
+00:03:24,338 --> 00:03:25,965
+Thick air pulls you back.
+
+77
+00:03:26,135 --> 00:03:28,060
+And fighting it burns fuel.
+
+78
+00:03:28,186 --> 00:03:31,555
+Published figures for its Russian parent missile tell you the story.
+
+79
+00:03:31,663 --> 00:03:35,892
+About three hundred kilometres if it flies high and drops low at the end.
+
+80
+00:03:35,995 --> 00:03:39,423
+Only about a hundred and twenty if it stays low all the way.
+
+81
+00:03:39,571 --> 00:03:41,782
+So every mission is a trade for you.
+
+82
+00:03:41,949 --> 00:03:43,956
+Hide longer, or fly farther.
+
+83
+00:03:44,079 --> 00:03:48,677
+That's what India builds into one tube, with Russia, and now sells abroad.
+
+84
+00:03:48,755 --> 00:03:51,009
+The Philippines bought it to guard their coast.
+
+85
+00:03:51,059 --> 00:03:55,697
+A rocket to start it, a ramjet to carry it, and a cap that turns it.
+
+86
+00:03:55,773 --> 00:03:59,706
+Speed you can't stop, if you're willing to pay for it in fuel.
+
+87
+00:03:59,851 --> 00:04:04,044
+If you'd like more of India's hard machines opened up like this, subscribe.
+
+88
+00:04:04,163 --> 00:04:06,120
+One question for you, below the video.
+
+89
+00:04:06,250 --> 00:04:07,143
+You're the captain.
+
+90
+00:04:07,231 --> 00:04:10,239
+Do you send it high and far, or low and hidden?
+
+91
+00:04:10,400 --> 00:04:12,314
+This is Be Practical with Kishore.
+
+92
+00:04:12,467 --> 00:04:13,397
+Stay practical.
