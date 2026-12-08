@@ -42,6 +42,9 @@ on:
       dest:
         description: Drive folder under English/<slug>/ for the frames
         default: render-media-1080
+      render:
+        description: "false = skip rendering (every frame already in Drive) and only encode"
+        default: "true"
       encode:
         description: "true = enlarge to 4K and upload clips after the render"
         default: "false"
@@ -126,6 +129,7 @@ jobs:
 
   render:
     needs: plan
+    if: inputs.render != 'false'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     strategy:
@@ -177,14 +181,16 @@ jobs:
 
   encode:
     needs: render
-    if: inputs.encode == 'true'
+    if: always() && inputs.encode == 'true' && (needs.render.result == 'success' || needs.render.result == 'skipped')
     runs-on: ubuntu-24.04
     timeout-minutes: 300
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
     steps:
       - uses: actions/checkout@v4.2.2
+      # 8 DEC: a 4-transfer pull of 1.5 GB hung for over 100 min (15 min expected): now 16 transfers and time-boxed
       - name: Frames from Drive
+        timeout-minutes: 45
         run: scripts/gdrive_pull.sh English/${{ inputs.slug }}/${{ inputs.dest }}/frames frames > /dev/null
       - name: Every frame there, then each clip enlarged to 4K
         run: |
