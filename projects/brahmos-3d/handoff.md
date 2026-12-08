@@ -1,5 +1,30 @@
 # Handoff · brahmos-3d (started 6 DEC 2026)
 
+**Where it stands (8 DEC, ~4:15 PM IST): RELEASED. 4K approved by the owner; uploaded `MGffCOyGR-k`, Private,
+scheduled 8 DEC 4:30 PM IST (owner: "schedule this brahmos now at 4:30pm; if processing is not finished I change the
+schedule"), with our SRT, the NEARLY MACH 3 thumbnail, the Practical India playlist and the AI answer No. Owner in
+Studio: Test & Compare (90° FLIP, 2 ENGINES), end screen (the LCH film), Kishore's pinned comment. Studio checks at
+24 h, 7 d, 28 d.**
+
+**Earlier (8 DEC, ~4:00 PM IST): 4K master rendered and checked.**
+Drive `renders/brahmos_master_4k.mp4` (remotion-render run 48035877068): 3840×2160, 60 fps, 256.47 s, −14.2 LUFS,
+−2.4 dBFS peak, 771 MB; no black frames; the one freezedetect flag (208.4–212.1 s, c19 range paths drawing slowly) is
+the same small-area motion judged a pass at r03/r04; frames every 8 s checked (tags, labels, both fixed spots).
+Lessons: the runners' Drive pull of 7,700 frames hung twice (rclone's shared app key is throttled; ours is
+GDRIVE_CLIENT_ID/SECRET, now passed to runner-film and remotion-render if the repo secrets exist); the same pull took
+13 min in the session, and the 4K enlarge (26 clips) 20 min there, so big Drive pulls and encodes run in the session.
+`runner-film` gained `render=false` (encode only). Next: the owner's 4K approval and slot (lch-prachand is also
+waiting), then `yt_upload.py` Private + scheduled 10:30–11:30 AM IST (§15).
+
+**Where it stands (7 DEC, ~12:20 PM IST): r04 APPROVED; the 4K master by option C on the free runners (owner, 7 DEC).**
+The 3D at 1920×1080, 30 fps, 48 samples (OIDN) on the runners, enlarged to 3840×2160 (Lanczos + light unsharp: plain
+upscaling), under Remotion's native 4K 60 fps labels. Bench (run 47759821349, 12 frames of six clips): 137–225 s a
+frame, about 175 s; frames clean. Full run **47766999985** (`runner-film.yml`: 80 shards, 18 at once, about 21 h;
+frames to Drive `render-media-1080/frames/<clip>/`, a re-run skips chunks already there; then the encode job puts
+the 4K clips in `render-media-4k/clips/`). Then: `remotion-render` film brahmos-3d, drive English/brahmos-3d, comp
+brahmos, **scale 2**, media `render-media-4k`, name `brahmos_master_4k.mp4`; check it; the owner approves the 4K;
+upload (§15). PR #72 merged 7 DEC.
+
 **Where it stands (7 DEC, ~12:45 AM IST): r04 720p is the cut for the owner's approval**
 (https://drive.google.com/file/d/1XYi-EC8_Xn2Lif-bukKAftd4HihFVSrJ/view). Gemini's cut-audit (FIXES_REQUIRED, two
 overlay notes) checked and fixed (`review/gemini_cut-audit_check.md`); otherwise Gemini found it clean. After approval:

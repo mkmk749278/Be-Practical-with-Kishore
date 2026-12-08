@@ -42,6 +42,9 @@ on:
       dest:
         description: Drive folder under English/<slug>/ for the frames
         default: render-media-1080
+      render:
+        description: "false = skip rendering (every frame already in Drive) and only encode"
+        default: "true"
       encode:
         description: "true = enlarge to 4K and upload clips after the render"
         default: "false"
@@ -63,6 +66,45 @@ jobs:
       shards: ${{ steps.p.outputs.shards }}
     steps:
       - uses: actions/checkout@v4.2.2
+      # Fetched once here and handed to every shard (7 DEC: 15 of 80 shards fetching at once got Sketchfab's 429)
+      - name: Models and textures (Sketchfab CC BY / CC0, the Earth map; hash-checked, never in git)
+        env:
+          SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
+        run: python3 scripts/fetch_3d_assets.py fetch
+      # 7 DEC: the Earth map's site served the runners a different file (hash mismatch); our checked copy is in Drive
+      # Creator/library-cache/<model|tex>/. Fill any missing file from there, only if its hash matches the manifest.
+      - name: Missing files from our Drive copy
+        env:
+          GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+        run: |
+          scripts/gdrive_pull.sh library-cache "$RUNNER_TEMP/lc" > /dev/null
+          python3 - "$RUNNER_TEMP/lc" <<'PY'
+          import csv, hashlib, pathlib, shutil, sys
+          src = pathlib.Path(sys.argv[1])
+          for r in csv.DictReader(open("library/manifest.csv")):
+              if r["kind"] not in ("tex", "model") or r["in_git"] != "no":
+                  continue
+              kind = r["kind"]
+              dst = pathlib.Path("library/_cache", kind, r["file"])
+              cand = src / kind / r["file"]
+              if dst.exists() or not cand.exists():
+                  continue
+              if hashlib.sha256(cand.read_bytes()).hexdigest() == r["sha256"]:
+                  dst.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copy(cand, dst)
+                  print(f"{r['file']}: from our Drive copy")
+              else:
+                  print(f"::warning::{r['file']}: our Drive copy does not match the manifest either")
+          PY
+          ls -la library/_cache/*/
+      - uses: actions/upload-artifact@v4.6.2
+        with:
+          name: assets
+          path: library/_cache/
+          retention-days: 7
+          if-no-files-found: error
       - id: p
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
@@ -89,6 +131,7 @@ jobs:
 
   render:
     needs: plan
+    if: inputs.render != 'false'
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     strategy:
@@ -98,6 +141,8 @@ jobs:
         chunks: ${{ fromJson(needs.plan.outputs.shards) }}
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
       DRIVE: English/${{ inputs.slug }}/${{ inputs.dest }}/frames
     steps:
       - uses: actions/checkout@v4.2.2
@@ -108,10 +153,11 @@ jobs:
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q libxrender1 libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1
           pip install --quiet bpy==5.2.2 pillow==11.3.0
-      - name: Models and textures (Sketchfab CC BY / CC0, the Earth map; hash-checked, never in git)
-        env:
-          SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
-        run: python3 scripts/fetch_3d_assets.py fetch
+      - name: Models and textures from the plan job
+        uses: actions/download-artifact@v4.1.8
+        with:
+          name: assets
+          path: library/_cache/
       - name: Render chunks (each to Drive when done; chunks already in Drive are skipped)
         timeout-minutes: 340
         run: |
@@ -131,20 +177,26 @@ jobs:
               --jpeg --threads 4 ${{ inputs.extra }} 2>&1 | grep --line-buffered -E "rror|Traceback" || true
             got=$(ls "$out"/*.jpg 2>/dev/null | wc -l)
             echo "$job: $got of $n frames in $(( $(date +%s) - t )) s ($(( ($(date +%s) - t) / (got > 0 ? got : 1) )) s a frame)"
-            [ "$got" -eq "$n" ] || { echo "::error::$job rendered $got of $n frames"; exit 1; }
+            # a failed chunk does not stop the shard's other chunks (7 DEC: shards stopped at a globe chunk left the rest)
+            if [ "$got" -ne "$n" ]; then echo "::error::$job rendered $got of $n frames"; failed="$failed $job"; continue; fi
             scripts/upload_gdrive.sh --sub "$DRIVE/$c" "$out"/*.jpg > /dev/null
           done
+          [ -z "${failed:-}" ] || { echo "::error::chunks failed:$failed"; exit 1; }
 
   encode:
     needs: render
-    if: inputs.encode == 'true'
+    if: always() && inputs.encode == 'true' && (needs.render.result == 'success' || needs.render.result == 'skipped')
     runs-on: ubuntu-24.04
     timeout-minutes: 300
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4.2.2
+      # 8 DEC: a 4-transfer pull of 1.5 GB hung for over 100 min (15 min expected): now 16 transfers and time-boxed
       - name: Frames from Drive
+        timeout-minutes: 45
         run: scripts/gdrive_pull.sh English/${{ inputs.slug }}/${{ inputs.dest }}/frames frames > /dev/null
       - name: Every frame there, then each clip enlarged to 4K
         run: |
