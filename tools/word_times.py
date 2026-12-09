@@ -13,6 +13,8 @@ import argparse, difflib, json, re, subprocess
 ap = argparse.ArgumentParser()
 ap.add_argument("wav"); ap.add_argument("script"); ap.add_argument("out")
 ap.add_argument("--model", default="small.en"); ap.add_argument("--fps", type=int, default=60)
+# 0 = no prompt: on a 36 s Short take (9 DEC) the script prompt made Whisper skip the take's own first 10 s
+ap.add_argument("--prompt-lines", type=int, default=3)
 a = ap.parse_args()
 
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower().replace("’", "'"))
@@ -29,7 +31,7 @@ for line in lines:
 from faster_whisper import WhisperModel
 m = WhisperModel(a.model, device="cpu", compute_type="int8")
 segs, info = m.transcribe(a.wav, language="en", word_timestamps=True, beam_size=5, vad_filter=False,
-                          initial_prompt=" ".join(lines[:3]))
+                          initial_prompt=" ".join(lines[:a.prompt_lines]) or None)
 heard = [w for seg in segs for w in seg.words]
 H = [norm(w.word) for w in heard]; S = [norm(w["w"]) for w in words]
 sm = difflib.SequenceMatcher(None, S, H, autojunk=False)
