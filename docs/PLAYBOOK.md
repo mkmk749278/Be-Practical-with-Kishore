@@ -441,6 +441,26 @@ holds is a stronger open loop than a fact they don't know yet.
   digits, `₹`, `$`, `%`, `!`, quotes, brackets or semicolons. Captions and screen text keep the real forms.
 - A line with the wrong feeling is rewritten, never tagged.
 
+### 6.3a Expressive cues (owner, 9 DEC 2026; a refinement of §6.2–§6.3, which still win)
+The owner's v4 tests on Akash: a light vowel stretch or a hesitation word at a story turn gives breath, pace change
+and stress that a clean sentence doesn't; typed laughter makes v4 over-act a belly laugh. Taken as a refinement only:
+`...` stays banned (§6.3, measured), tags stay banned, the take is still enhanced and A/B checked (§7).
+- **Where:** only at a turn. A mental reset after a heavy stretch ("Okkkkk, so where does the heat go?"), right before
+  the catch ("Buttttt, that's only what the brochure says."), a story hook ("Hmm. Let me tell you about one pilot."),
+  a question held before its answer ("Hold on. Can it still climb? Yes."), the weight of effort ("Threeeee summers in
+  Leh."). Never inside a number, a name, a date or a rule: those sentences stay crisp (the clean zone).
+- **How much:** at most two cues in any 150 spoken words; most chapters need one or none. A cue is followed by a comma
+  or a full stop, never `...`. Stretch only these words: okay, but, so, now, well, see, right, never, ever, three,
+  all, very, long, no, yes, wait. Never "Haha", "Hahhaaa" or sitcom sarcasm.
+- **Fresh every film (§5.2a):** the cues change with the film; the same "Okkkkk" at every chapter turn is a template.
+- **Captions never show a stretch:** `vo_lock.py` writes `timing.json` and `captions.en.srt` with the plain word
+  ("Okay", "But", "So"; the spoken form is kept as `spoken`), `align_script.py` does the same for its SRT; the
+  YouTube SRT and every screen text use the plain word.
+- **Gates:** `scripts/expressive_cues.py` (run by `spoken_english_check.py`) fails on laughter, an unlisted stretch,
+  more than two cues in 150 words, and a stretch or "Hmm" in a sentence with a number. **Listen to every stretched
+  word in the take** before it goes for approval; a stretch that sounds forced is rewritten plain. New narration only:
+  approved and recorded films are not touched.
+
 ### 6.4 Pronunciation (`config/pronunciation.csv`, one list)
 Letter acronyms with hyphens (D-R-D-O, H-A-L, U-P-I); word acronyms as words (Isro, Nasa, Sebi, Bhel, Barc); misread
 names respelt (Sah-frahn, Naa-shik, Ghaa-tuk); units in words. A new term: find how Indians say it, add a row before
