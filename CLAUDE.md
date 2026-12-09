@@ -115,6 +115,8 @@ against them, everything else pays that promise. **Decide early, build once.** E
   something you can picture; no "Welcome", "In this video", hype words or Hindi tags; `spoken_english_check.py` passes.
 - **Voice: Akash on Eleven v4, Stability Creative (0.0), similarity 50%** (`config/voice.yaml`). `vo.txt` has no tags or
   brackets, never `...`, numbers and units in words, acronyms as in `config/pronunciation.csv` (D-R-D-O, Isro).
+  **Expressive cues** (owner, 9 DEC; §6.3a): a light stretch or "Hmm." only at a turn, at most 2 per 150 words,
+  never on a number or name, never "Haha"; captions show the plain word; `expressive_cues.py` gates it.
 - **No audio before the opening passes the promise check and the narration is approved.** Every take passes
   `vo_take_check.py`; never splice words into a take. Recording blocks go in the chat as click-to-copy blocks; **the owner generates the take in the ElevenLabs app and
   Claude enhances it with Resemble Enhance on Modal** (owner, 2 DEC; §7).

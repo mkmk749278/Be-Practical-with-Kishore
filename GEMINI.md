@@ -55,6 +55,7 @@
 - **Voice:** ElevenLabs `eleven_v4` — **"Akash - Confident and Natural"** (`voice_id: cQA1lL0fn7iAFW1w50SR`), **Stability `0.0` (Creative)**, **Similarity `0.5` (50%)**, format `mp3_44100_192`, `language_code: null`.
 - **Script Rules (`vo.txt`):**
   - **Zero ellipses (`...`)**, zero voice/emotion/pause tags or brackets.
+  - **Expressive cues (owner, 9 DEC 2026; PLAYBOOK §6.3a):** a light stretch (`Okkkkk,` `Buttttt,` `Sooooo,`) or `Hmm.` / `Hold on.` only at a story turn, at most 2 per 150 words, never in a sentence with a number, name or date; never `Haha`. In `narration-review` and `audio-audit`, flag a cue that sounds forced or theatrical, one repeated at every turn, and any stretch printed in captions or on screen.
   - All numbers, units, and currency in **spoken words** (no digits, `₹`, `$`, `%`, `!`, quotes, brackets, or semicolons in `vo.txt`).
   - Acronyms follow `config/pronunciation.csv` strictly (hyphenated letters like `D-R-D-O`, `H-A-L`, `U-P-I`; word acronyms like `Isro`, `Nasa`, `Bhel`, `Barc`).
   - Sentence length `<= 25` words; varied rhythm (never 3 same-length sentences in a row); no banned openers ("Welcome to...", "In this video...", "Hello friends") or Hindi tags ("na", "yaar").
