@@ -22,7 +22,7 @@ INDIAN_OK = {"rupee", "rupees", "lakh", "lakhs", "crore", "crores", "kirana", "c
              "debited", "credited", "shopkeeper", "recharge", "aadhaar", "pan", "kyc", "atm", "otp", "metro", "auto",
              "rickshaw", "scooty", "tiffin", "paise", "pin", "app", "apps", "paytm", "phonepe", "gpay", "bhim",
              # Indian places and brands every viewer knows, and the film's own subject words, said and shown (2026-10-21)
-             "pune", "kerala", "odisha", "nadu", "andhra", "visakhapatnam", "bajaj", "chetak", "chetaks", "scooter",
+             "pune", "kerala", "odisha", "nadu", "andhra", "visakhapatnam", "bajaj", "chetak", "chetaks", "scooter", "brahmos", "ramjet",
              "scooters", "magnet", "magnets", "earths",
              # jet engine film subject words (2026-10-22)
              "afterburner", "kaveri", "kilonewtons", "ghatak", "ilyushin", "compressor", "hangar", "hangars", "bengaluru",
