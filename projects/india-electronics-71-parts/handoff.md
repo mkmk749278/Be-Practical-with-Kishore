@@ -44,3 +44,6 @@
   9.5/10). Locked copy `review/vo_v7_approved.txt`; 9,034 characters = one recording block. **Next: the owner records
   `electronics_take01.mp3` (Akash, Eleven v4, Creative 0.0, similarity 50%), uploads it to Drive `vo/raw/`; then take
   check, enhance, A/B, audio-audit.**
+- **10 DEC ~12:50 PM IST: take01 in (9:33), enhanced on Modal; owner: "use it".** Take check OK, A/B clean, word check
+  clean except one soft "isn't" at 5:01 ("approval isn't production"), sent to the owner to hear
+  (`review/audio_check_take01.md`). Alignment in `align/` (196 lines). Next: footage (media-scout still pending), build.
