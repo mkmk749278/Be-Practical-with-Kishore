@@ -1,25 +1,26 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: india-electronics-71-parts
-task_type: research
-created_ist: 2026-12-10 10:47 IST
+task_type: thumbnail
+created_ist: 2026-12-10 11:02 IST
 return_path: English/india-electronics-71-parts/handoff/from_gemini.md
 ---
 
-# Request for Gemini: research, india-electronics-71-parts
+# Request for Gemini: thumbnail, india-electronics-71-parts
 
 ## Files in Drive to inspect
-- Brief: Creator/English/india-electronics-71-parts/repo/brief.md (the owner chose this film on 10 DEC; read the 'Dropped' line: your 9:41 AM spec's "71 parts inside your phone" is out, because 71 is Chapter 85 trade lines, not parts in one phone)
+- The plan with the locked promise: Creator/English/india-electronics-71-parts/repo/plan.md
+- Facts the thumbnail may show: Creator/English/india-electronics-71-parts/repo/claims.csv (E13: 800-1,000 MLCCs per phone)
 
 ## Specific checks requested
-1. Run Deep Research (really run it; open every page you cite) on: what is inside a phone made in India today, part by part: which parts and which machines are made in India (ECMS plants, cases, simple PCBs, assembly) and which are still imported, above all the HDI main board, MLCC capacitors and the capital machines that make them (laser drills, plating lines, pick-and-place, tape casters). Primary sources only for figures: PIB, MeitY scheme notifications and guidelines, Parliament answers, DGCI&S trade data, company filings (Dixon, Kaynes, Amber, Tata Electronics); name the HS code for every trade figure.
-2. What everyone says: the 5 strongest YouTube films on this topic (views, length, the angle, what their top
-   comments ask or complain about) and the common news line.
-3. What the primary record says (government, PIB, CAG, Parliament answers, ministry reports, papers, company
-   filings), each point with its URL and the exact sentence.
-4. Gaps: what no film explains well, and the objections viewers raise that nobody answers.
-5. Real Indian people at work, named towns and states, dated moments we could open on (story bank).
-6. Search words viewers type, in English.
-7. Re-check every figure in your 10 DEC spec's claims table (C01-C08) against its primary source: give the exact sentence and URL, and replace IMPRI and govtschemes.in with MeitY/PIB documents. Also find primary sources (or say none) for "Dholera first wafer mid-2028" and "Rs 5.34 lakh crore ECMS output".
-8. Facts we need for the board itself: layer count and micro-via size of a current Indian-assembled phone main board; number of MLCCs in a smartphone; who in India makes HDI boards or MLCCs today, or has an ECMS approval to, with town and state.
-Do not write a script or a title.
+Make the three thumbnail images for this film (owner, 2 DEC: Gemini makes them, Claude finishes them).
+1. Concepts, from the plan's locked promise: main "MADE IN INDIA?" (an Indian technician's gloved hand lifts a green phone motherboard out of an opened phone, warm factory light, words top-left); challenger 1 "WHOSE BOARD?" (the bare board in extreme close-up, copper layers glowing at a cut edge, a fingertip for scale); challenger 2
+   "1,000 TINY PARTS" (a fingertip holding a grain-sized capacitor beside the board). Same promise, different composition.
+2. 16:9, at least 1280x720 (2560x1440 preferred), bright and warm, one hero subject readable at phone size in one
+   second, at most 3 words exactly as given (spelled exactly, big, high contrast), bottom-right corner empty (the
+   duration badge), no small text.
+3. Honest: a generic scene of the real kind of machine or place, never a named real plant, landmark or person made
+   to look real, never a fake document, logo, record id or news screenshot; every number exactly as in claims.csv.
+4. Save the three images in Drive `Creator/English/india-electronics-71-parts/thumbnails/` as `thumb_01_main_<word>.png`,
+   `thumb_02_challenger_<word>.png`, `thumb_03_challenger_<word>.png`, and reply with their links.
+Claude removes the visible Gemini mark, checks every word and number, and exports 1280x720 JPG.

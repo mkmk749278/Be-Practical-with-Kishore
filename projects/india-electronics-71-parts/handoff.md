@@ -9,3 +9,11 @@
 2. `research/landscape.md`: what everyone says vs the record, our edge in one sentence, objection ledger, story bank.
 3. The plan with the title and three thumbnails first (a phone and its board as the hero; no "71 parts" claim).
 4. Release: 10:30 AM IST once ready and the last film has peaked (owner, 10 DEC: performance over fixed gaps).
+
+## 10 DEC ~11:35 AM IST
+- Gemini research pulled and checked (`review/gemini_research_check.md`); `claims.csv` E01–E21 (15 confirmed, 3 unverified:
+  E12 TradeStat, E19–E20 MeitY PDF, which fails TLS from the cloud → Termux job).
+- `research/landscape.md`: edge, objection ledger, story bank.
+- **Title locked by the owner:** "Your Phone Is Made in India. Its Motherboard Isn't." (51 characters, owner's choice).
+- `plan.md` v1 (teardown shape, beat sheet). Gemini `thumbnail` handoff pushed (`--pr 76`), email sent.
+- Next: check the thumbnails, then the owner approves plan + thumbnails; meanwhile the media-scout and the Termux job for E19/E20.
