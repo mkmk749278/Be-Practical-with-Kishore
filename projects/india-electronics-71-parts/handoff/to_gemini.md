@@ -1,29 +1,22 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: india-electronics-71-parts
-task_type: media-scout
-created_ist: 2026-12-10 11:17 IST
+task_type: narration-review
+created_ist: 2026-12-10 11:25 IST
 return_path: English/india-electronics-71-parts/handoff/from_gemini.md
 ---
 
-# Request for Gemini: media-scout, india-electronics-71-parts
+# Request for Gemini: narration-review, india-electronics-71-parts
 
 ## Files in Drive to inspect
-- The approved plan and shot list: Creator/English/india-electronics-71-parts/repo/plan.md (APPROVED 10 DEC; beats 0-6). Beats needing real footage: Indian smartphone assembly lines (Noida, Sriperumbudur, Hosur); SMT pick-and-place close-ups in Indian plants; PCB fabrication in India (AT&S Nanjangud, Kaynes, Ascent Hosur, Syrma Naidupeta): drilling, plating, lamination; ECMS approval events (MeitY, Ashwini Vaishnaw, 2025-26); capacitor or passive-component lines (Vishay Pune, TDK, Deki Noida); capital-equipment makers (Titan Engineering & Automation, ASM Technologies). Official MeitY, PIB, DD, Make in India and company channels first
+- Narration: Creator/English/india-electronics-71-parts/repo/vo.txt and narration.md (facts: repo/claims.csv)
+- Locked promise (title + thumbnail concept): "Your Phone Is Made in India. Its Motherboard Isn't." + MADE IN INDIA? (a gloved hand lifting the motherboard out of an opened phone)
 
 ## Specific checks requested
-1. For every beat in the shot list, find real footage or photos of the real Indian place, machine or people, in this
-   order: Indian government and agencies (PIB, GODL-India, ISRO, DRDO, Indian Navy/MoD, ministries, PSU corporate
-   films), Wikimedia Commons, YouTube videos marked Creative Commons ("Reuse allowed"), Pexels/Pixabay real footage
-   (never AI-generated), NASA/ESA. Only if nothing licensed shows the real Indian subject: a news or company video for
-   a short excerpt (at most 5 s, no logo or ticker in the span, credited on screen).
-2. **Name whole videos, not timestamps** (2 DEC lesson: 10 of 16 "verified" spans showed something else). For each
-   video: the URL, the uploader, its length, its licence, and which beats it can serve, with a rough "around MM:SS"
-   only as a hint. Claude scrubs the downloaded files and picks the exact clean seconds itself.
-3. Return ONE click-to-copy Termux line that downloads the whole videos (no @ranges), in exactly this form:
-   curl -sL https://raw.githubusercontent.com/mkmk749278/Be-Practical-with-Kishore/main/scripts/termux_fetch_to_drive.sh | bash -s -- English/india-electronics-71-parts "URL" "URL"
-   Prefer official corporate and government films (a few long ones beat many short ones). No individual creators'
-   vlogs, Instagram reposts, vertical clips or watermarked uploads.
-4. A table: beat, source URL, licence, length, what it shows (as far as you saw), the on-screen credit.
-5. For each Freesound sound you suggest: the page URL and its licence (CC0 only).
-Do not suggest AI-generated images or video for the film.
+Read it as five viewers: a retired engineer of 68 on the family TV, a 50-year-old NRI in the Gulf, a 45-year-old
+government officer, a 30-year-old engineering graduate, and a 60-year-old who watches with English subtitles.
+1. Does sentence 1 keep the thumbnail's promise? Paradox by 0:25, open loop by 0:45?
+2. Where would each viewer stop watching or check the phone? Quote the line.
+3. Every line over 25 words, every jargon word, Hindi tag, hype word, "Welcome" or "In this video".
+4. Is the objection ledger answered? Is there a saying to take home and a date to watch?
+5. Scores 1–10 per viewer: would you watch to the end, would you subscribe.
