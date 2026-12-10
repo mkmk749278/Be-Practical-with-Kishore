@@ -46,3 +46,21 @@ Does not hold, to fix before any plan:
    HDI motherboard and the laser drill that makes its micro-vias, or the MLCC fired in a kiln), not 71 trade lines.
 6. It is our third chip/electronics film; the first two did 9.9K and 4.9K.
 7. It breaks the owner's "defence first until 1,000" rule (5 DEC). The numbers above are a case for revisiting that rule.
+
+## 3. Best release time (owner, 10 DEC: "high CTR, AVD and views matter more than rules")
+First 7 days of views by publish time (IST):
+| Slot | Film (first 7 days → total) |
+|---|---|
+| 10:30–11:30 AM | Tejas Wed 10:30 (47,830 → 57,090) · Arjun Sun 10:30 (17,779 → 18,204) · API Sat 11:30 (13,437 → 17,024) · AIP Tue 11:00 (9,125 → 9,633) |
+| 12:20–4:45 PM | Catapult Tue 4:30 (25,282 → 33,228) · Chip fab Tue 4:44 (4,862) · Kavach Sat 12:21 (76 → 441) · BrahMos Tue 4:30 (218) |
+| 5:30–9 PM | Rare earths Thu 9:04 (26,728 → 52,578, started on day 4) · LCH Sun 7:00 (1,392 → 2,744) · Tata, AI, Matsya, PHWR, grid, jet engine (558–2,975) |
+
+- Morning median in the first 7 days: about 15,600. Evening median: about 1,000 (rare earths the one exception).
+- No weekday pattern: Wed, Sat, Sun and Tue all worked in the morning.
+- LCH went out at 7 PM, not in the morning slot; it is the eighth evening film to stall.
+- Confounded: the morning films were also our strongest titles. Strong lead, not proof.
+- The API has no "when your viewers are on YouTube" hours; that chart is only in Studio (Audience tab).
+
+**Decision (owner, 10 DEC):** go by what performs, not a fixed gap. Release the next film at **10:30 AM IST** as
+soon as it is ready and the last film has peaked (its daily views falling for 2 days); never on top of a film that is
+still climbing.
