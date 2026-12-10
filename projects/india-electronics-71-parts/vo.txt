@@ -60,14 +60,14 @@ Because if one sheet is uneven, two metal layers touch inside, and the part shor
 Then the whole stack is baked hard in an oven. And you know what's cruel? As it bakes, it shrinks. Murata warns that a thin film can crack right through as it shrinks.
 So you're not making one part. You're feeding a whole world of phones. You're making billions of them, and every single one has to be perfect.
 See, that's the real wall. Not one machine. Years of practice at a scale nobody starts with.
-The bare board is the same story. Line up many floors to a hair's width, drill thousands of holes, fill every one with copper. Miss on one floor, and every floor above it is scrap.
+The bare board is the same story. Line up many floors to a hair's width, drill hole after hole, fill every one with copper. Miss on one floor, and every floor above it is scrap.
 That's why India cracked the outside first. And why the inside takes longer.
 
 Now go one level deeper than the parts. Ask what makes them.
 The laser that drills the holes. The plating line that fills them. The ovens that bake the ceramic. The pick and place machine itself.
 Each of those machines is a factory's real secret. And if you walk into most Indian plants today, those machines are imported.
 In March twenty twenty six, the electronics secretary said it plainly. Opportunities remain open, particularly in capital equipment.
-That same day, six Indian firms were approved to start building such machines. Among them, Titan Engineering and Automation, A-S-M Technologies and I-F-B Industries.
+That same day, six firms in India were approved to start building such machines. Among them, Titan Engineering and Automation, A-S-M Technologies and I-F-B Industries.
 It's a start. A small one, you'd have to say.
 And there's a clock on it. The scheme's window for machine makers closes on the thirtieth of April, twenty twenty seven, unless it's extended.
 That's the fifth layer. The deepest one you'll find. And barely begun.
