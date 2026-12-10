@@ -5,10 +5,11 @@
 `research` request pushed with `--pr 76` and the wake-up email sent.
 
 ## Next, in order
-1. Pull Gemini's research, check it (`review/gemini_research_check.md`), open every primary source ourselves.
-2. `research/landscape.md`: what everyone says vs the record, our edge in one sentence, objection ledger, story bank.
-3. The plan with the title and three thumbnails first (a phone and its board as the hero; no "71 parts" claim).
-4. Release: 10:30 AM IST once ready and the last film has peaked (owner, 10 DEC: performance over fixed gaps).
+1. r01 720p (GitHub run 48519165315, started 10 DEC 3:23 PM IST, Drive `renders/electronics_r01_720p.mp4`): our
+   review (`/review-cut`), then the Gemini `cut-audit`, then the owner approves the cut.
+2. Before the 4K: redo every clip without `--fast` (true motion interpolation; `tools/prep_clips.py --force`), push
+   them to Drive `render-media`, open murata.com and titan.co.in for the source pages.
+3. Release: 10:30 AM IST once ready and the last film has peaked (owner, 10 DEC: performance over fixed gaps).
 
 ## 10 DEC ~11:35 AM IST
 - Gemini research pulled and checked (`review/gemini_research_check.md`); `claims.csv` E01–E21 (15 confirmed, 3 unverified:
@@ -53,3 +54,12 @@
   `to_gemini.md`). 10 official whole videos queued to the phone worker as one `fetch_media` job
   (`Studio-Queue/pending/20261210_1300_…`); Pexels 6755161, 7423951, 7609195, Wikimedia MLCC photo (CC BY 4.0) and
   diagram (CC0), 6 Freesound CC0 to fetch. Gaps: no plant film for Vishay, TDK, Deki, ASM.
+- **10 DEC ~3:25 PM IST: build v1 done, r01 rendering.** "The repair bench" (`treatment.md`): one teal ESD mat under
+  a lamp, a five-slot verdict tray (OURS, HALF OURS, COMING, NOT YET, JUST STARTING), brass = made here, steel =
+  shipped in. Remotion code in `remotion/src/` (parts: bench, stack, cap, map; scenes c1, c3, c4, c6), word timings
+  refined with faster-whisper (`scripts/vo_words_refine.py`, 92% of words placed). 66 footage clips
+  (`media/clips.tsv`, prepped with `--fast` blending for the review cut only), `media_manifest.csv`, `word_map.md`,
+  Pixabay verdicts in `review/footage_review_01.md`. Sound: seven library tracks none of the last films used
+  (`sound/score.json`), CC0 bench sounds reused from the chip and PHWR films (Freesound refuses the cloud: 403),
+  mix −14.1 LUFS, −2.5 dBTP (`scripts/score_mix.py`, now reads 0-based sentence ids). Drive: `render-media/clips`,
+  `vo-render`, `mix/mix.wav`.
