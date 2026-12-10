@@ -10,4 +10,4 @@
 - **Listen by ear:** 5:01, "But approval isn't production." Both models heard "approval is in production": the
   "-n't" is soft, and the meaning flips if a viewer hears it that way. Also 1:41 "And the cases?" (heard as "the case
   is"; harmless). Captions will show the written words.
-- Decision: the enhanced take is used (owner, 10 DEC: "Resemble enhance and use it").
+- Decision: the enhanced take is used (owner, 10 DEC: "Resemble enhance and use it"; 5:01 heard clearly by the owner). AUDIO APPROVED.

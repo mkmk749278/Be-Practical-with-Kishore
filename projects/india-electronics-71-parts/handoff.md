@@ -47,3 +47,4 @@
 - **10 DEC ~12:50 PM IST: take01 in (9:33), enhanced on Modal; owner: "use it".** Take check OK, A/B clean, word check
   clean except one soft "isn't" at 5:01 ("approval isn't production"), sent to the owner to hear
   (`review/audio_check_take01.md`). Alignment in `align/` (196 lines). Next: footage (media-scout still pending), build.
+- **10 DEC ~1:00 PM IST: AUDIO APPROVED (owner): the enhanced take01 as it is;** the owner heard "isn't" clearly at 5:01.
