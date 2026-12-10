@@ -48,3 +48,8 @@
   clean except one soft "isn't" at 5:01 ("approval isn't production"), sent to the owner to hear
   (`review/audio_check_take01.md`). Alignment in `align/` (196 lines). Next: footage (media-scout still pending), build.
 - **10 DEC ~1:00 PM IST: AUDIO APPROVED (owner): the enhanced take01 as it is;** the owner heard "isn't" clearly at 5:01.
+- **10 DEC ~1:00 PM IST: Gemini media-scout found** (saved 11:20 AM IST as Drive `handoff/from_gemini.docx`, text in
+  `review/gemini_media-scout.md`; `pull` missed it because the narration-review request, pushed 5 min later, replaced
+  `to_gemini.md`). 10 official whole videos queued to the phone worker as one `fetch_media` job
+  (`Studio-Queue/pending/20261210_1300_…`); Pexels 6755161, 7423951, 7609195, Wikimedia MLCC photo (CC BY 4.0) and
+  diagram (CC0), 6 Freesound CC0 to fetch. Gaps: no plant film for Vishay, TDK, Deki, ASM.
