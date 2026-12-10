@@ -30,3 +30,17 @@ span), used because nothing licensed shows these real Indian plants (CLAUDE.md, 
 | 6755161 open_phone (2560×1440, 12 s) | **USE** | the cold open: hands opening a phone on a bench, frame and board visible; also the close (reversed is not allowed: it would fake an action; use its first seconds as "putting back" only if it reads as closing) |
 | 7423951 board_macro (1440×2560, vertical) | **REJECT** | vertical; hand soldering a through-hole board, not a phone |
 | 7609195 board_glide (3840×2160, 23 s) | **USE for the old radio board only** | a power-supply board (big capacitors, transformer): right for "an old radio board… one sheet of copper", wrong for a phone motherboard |
+
+## Addendum 10 DEC: Pixabay stock (fetched from the cloud for shots with no company footage)
+
+| Pixabay id | Verdict | Use |
+|---|---|---|
+| 202987 | USE | hands_phone (S3): hands with a phone, warm grade |
+| 47214 | USE, labelled ILLUSTRATIVE FOOTAGE | board_rot, board_rot2: a phone board turning (not an Indian board) |
+| 13461 | USE, labelled ILLUSTRATIVE FOOTAGE | smd_macro: parts on a board, macro |
+| 37690 | USE, labelled ILLUSTRATIVE FOOTAGE | chip_lift: a chip lifted off a board |
+| 47218 | USE | old_board: an old board, the "nineteen nineties" beat |
+| 13370, 124091, 84086, 154902, 17085, 69994, 47220, 142641 | REJECT | generic, off-subject, or looks rendered |
+| 53774 | not used | fetched, no shot needs it |
+
+Every used clip is in `media_manifest.csv` with its licence and on-screen credit; the shot-by-word list is `word_map.md`.

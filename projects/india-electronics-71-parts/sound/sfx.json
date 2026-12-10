@@ -1,0 +1,205 @@
+{
+ "_why": "The repair bench (treatment.md): every bench event has a small real sound, CC0 Freesound recordings already licensed for the chip and PHWR films (licences read on their pages, media_manifest.csv), low-passed so 1-4 kHz stays the voice's; pencil marks on the verdict tray, coins for money, paper for tags. Factory footage gets a low plant hum (rooms in score.json).",
+ "cues": [
+  {
+   "at": "s:1+0.2",
+   "file": "assets/sfx/fs_unclip.mp3",
+   "gain_db": -33,
+   "why": "the cold open: the phone's back comes off on the teal mat",
+   "lowpass": 3000
+  },
+  {
+   "at": "w:2:august",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -37,
+   "why": "the factsheet tag lands",
+   "lowpass": 2000,
+   "dur": 0.8
+  },
+  {
+   "at": "w:13:secretary",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -37,
+   "why": "the secretary's tag lands",
+   "lowpass": 2000,
+   "dur": 0.8
+  },
+  {
+   "at": "w:14:twenty",
+   "file": "assets/sfx/coin_bag.mp3",
+   "gain_db": -35,
+   "why": "twenty two coins turn brass",
+   "lowpass": 2500,
+   "dur": 1.2
+  },
+  {
+   "at": "w:17:true",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "the pencil line: both true",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:28:thirty",
+   "file": "assets/sfx/coin_bag.mp3",
+   "gain_db": -33,
+   "why": "the thirty-fold tower rises",
+   "lowpass": 2500,
+   "dur": 1.6
+  },
+  {
+   "at": "w:36:tick",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "the case slot gets its tick",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:48:billion",
+   "file": "assets/sfx/coin_bag.mp3",
+   "gain_db": -33,
+   "why": "the board-exports tower rises",
+   "lowpass": 2500,
+   "dur": 1.6
+  },
+  {
+   "at": "w:62:forty",
+   "file": "assets/sfx/fs_objslide.mp3",
+   "gain_db": -37,
+   "why": "the drawers light",
+   "lowpass": 1600,
+   "dur": 1.2
+  },
+  {
+   "at": "w:68:half",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "the joined board: HALF OURS",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:86:laser",
+   "file": "assets/sfx/fs_spark.mp3",
+   "gain_db": -36,
+   "why": "the laser drills the stack",
+   "lowpass": 2400,
+   "dur": 0.9
+  },
+  {
+   "at": "w:89:scrap",
+   "file": "assets/sfx/fs_pendown.mp3",
+   "gain_db": -34,
+   "why": "one missed hole: the whole stack is scrap",
+   "lowpass": 2000
+  },
+  {
+   "at": "w:101:thirty",
+   "file": "assets/sfx/relay.mp3",
+   "gain_db": -37,
+   "why": "thirty eight washers light",
+   "lowpass": 2000,
+   "dur": 0.8
+  },
+  {
+   "at": "w:104:way",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "the bare board: COMING",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:133:dead",
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -34,
+   "why": "one short: the part is dead",
+   "lowpass": 2000
+  },
+  {
+   "at": "w:137:crack",
+   "file": "assets/sfx/fs_unclip.mp3",
+   "gain_db": -35,
+   "why": "the ceramic cracks",
+   "lowpass": 2200,
+   "dur": 0.5
+  },
+  {
+   "at": "w:146:laser",
+   "file": "assets/sfx/fs_spark.mp3",
+   "gain_db": -37,
+   "why": "AT&S laser footage",
+   "lowpass": 2400,
+   "dur": 0.9
+  },
+  {
+   "at": "w:160:hardest",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "the machines slot: NOT YET",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:162:barely",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "JUST STARTING",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:165:ours",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "score: OURS",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:166:half",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "score: HALF OURS",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:167:coming",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "score: COMING",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:168:not",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "score: NOT YET",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  },
+  {
+   "at": "w:169:just",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -35,
+   "why": "score: JUST STARTING",
+   "lowpass": 2200,
+   "dur": 0.6,
+   "fade_out": 0.15
+  }
+ ]
+}
