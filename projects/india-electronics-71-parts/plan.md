@@ -1,6 +1,7 @@
 # Plan v1 · india-electronics-71-parts (10 DEC 2026)
 
 ## The locked promise
+- **APPROVED by the owner 10 DEC ~12:15 PM IST: plan v1, title and the three thumbnails as made.**
 - **Title (owner, 10 DEC ~11:30 AM IST): "Your Phone Is Made in India. Its Motherboard Isn't."** 51 characters, over our 45 limit:
   the owner's choice; phones may cut it after "Its Mother…", the TV shows it whole.
 - **Thumbnails (Gemini makes, Claude finishes):**

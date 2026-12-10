@@ -23,3 +23,8 @@
   (mark removed; image 3 needed the bright board area masked from detection), 1280x720 JPG, Drive `thumbnails/`
   (originals as `raw_0*.png`). All three readable at 168 px; bottom-right empty.
 - Waiting: the owner approves plan v1 + thumbnails.
+
+## 10 DEC ~12:20 PM IST: PLAN APPROVED (plan v1, title, three thumbnails as made)
+- E22 added: six capital-equipment approvals (PIB 2247040), so the machines chapter has a start, not only a wall.
+- Gemini `media-scout` pushed (`--pr 76`), email sent. Next: the narration opening first and its promise check.
+- Still open: E12 (TradeStat), E19–E20 (MeitY PDF fails TLS from the cloud: the owner opens it on the phone, or a Gemini fact-check).
