@@ -39,3 +39,8 @@
   (`prompts/listener_review_v2.md`, `scripts/listener_pack.py`, PLAYBOOK §13.2). Narration v3 → v7 through four
   rounds: clarity held at 7, flow 7 → 7.5, keep-watching 8, trust 8–8.5, takeaway 8/8; E37, E38 added (our calc).
   **Next: owner approves v7 (and decides "Buttt"), then two recording blocks.**
+- **10 DEC ~12:35 PM IST (owner): NARRATION v7 APPROVED**, "Buttt" made plain "But hold on." (owner, after all eight
+  listener answers flagged it), and "from August this year" → "from August twenty twenty six" (owner's Gemini check,
+  9.5/10). Locked copy `review/vo_v7_approved.txt`; 9,034 characters = one recording block. **Next: the owner records
+  `electronics_take01.mp3` (Akash, Eleven v4, Creative 0.0, similarity 50%), uploads it to Drive `vo/raw/`; then take
+  check, enhance, A/B, audio-audit.**

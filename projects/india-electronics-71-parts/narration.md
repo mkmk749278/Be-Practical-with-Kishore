@@ -1,3 +1,4 @@
+> **APPROVED v7 by the owner, 10 DEC 2026 ~12:35 PM IST** (with "But hold on." and "August twenty twenty six").
 > **v7 (10 DEC 2026):** rebuilt through four rounds of the blind listener panel (`prompts/listener_review_v2.md`; `review/listener_round1_v3.md` … `listener_round4_v6.md`). `vo.txt` is the text to approve; the v3 notes below are history.
 
 # Narration v3 (v1, v2 kept in review/) · india-electronics-71-parts (10 DEC 2026)
