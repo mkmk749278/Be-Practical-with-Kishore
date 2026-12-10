@@ -28,6 +28,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   **plan v2 APPROVED by the owner 5 DEC (~10:05 PM IST)**: title "Kargil's Gunships Couldn't Climb. This Can.", thumbnails
   "THIS HIGH?" + "40% LESS AIR" + "BORN AT KARGIL"; **narration v2 APPROVED 5 DEC (~11:55 PM IST)**, rebuilt on height after the owner's "fresh every film" call; **audio APPROVED and locked 5 DEC (~11:25 PM IST), no enhance** (owner); picture and sound built overnight; r01–r03 720p reviewed, Gemini cut-audit fixes in; **4K master rendered and checked 6 DEC ~4:10 AM IST** (Drive `renders/lch_master_4k.mp4`); **on YouTube since about 6 DEC** (owner, 8 DEC; record its video id and Studio checks in `projects/lch-prachand/handoff.md`). **railway-wheel is parked** with its approved plan v2 (`projects/railway-wheel/handoff.md`); it returns
   after the subscriber goal.
+- **Next film (owner, 10 DEC): india-electronics-71-parts, reworked** (defence-first paused for this one film after the
+  10 DEC audit: defence 0.9–2.0 subs per 1,000 views, rare earths 3.3, API 5.7; `projects/channel-research/2026-12-10/report.md`).
+  Brief done, Gemini research requested on PR #76 (`projects/india-electronics-71-parts/handoff.md`).
 - **Second track (owner, 6 DEC: "continue the BrahMos 3D track"):** a reusable 3D cutaway pipeline (Sketchfab
   CC0/CC-BY models, Poly Haven, Modal Blender Cycles) piloted on BrahMos. `scripts/fetch_3d_assets.py` and the drawn
   missile with the H2 cutaway (`scripts/blender/brahmos_hero.py`) are built; the Sketchfab BrahMos was rejected (looks
@@ -89,7 +92,8 @@ against them, everything else pays that promise. **Decide early, build once.** E
    §15.2), cold opens and endings that differ in kind, the creative spine, the beat sheet, the hero shots; independent
    plan review; **the owner approves the plan, the title and the thumbnails** → 4. **Facts** (§8, `claims_check.py`) →
 5. **Narration** (§6): the opening first through the promise check, then the rest, the creative pass, the lean-in
-   test, the independent narration review; **the owner approves the narration** → 6. **Audio** (§7): one take where
+   test, the blind listener panel (§13.2: two viewers each holding a belief, hearing `vo.txt` only; gate 8+);
+   **the owner approves the narration** → 6. **Audio** (§7): one take where
    possible, the owner's from the ElevenLabs app; take check, Resemble Enhance on Modal, the A/B check and the Gemini
    `audio-audit` (MP3 copies: its Drive reader stops at 10 MB); **the owner approves the audio** → 7. **Footage** (§11)
    **in parallel from plan approval**: the Gemini `media-scout` the same day names whole official videos, one Termux
@@ -115,7 +119,7 @@ against them, everything else pays that promise. **Decide early, build once.** E
   something you can picture; no "Welcome", "In this video", hype words or Hindi tags; `spoken_english_check.py` passes.
 - **Voice: Akash on Eleven v4, Stability Creative (0.0), similarity 50%** (`config/voice.yaml`). `vo.txt` has no tags or
   brackets, never `...`, numbers and units in words, acronyms as in `config/pronunciation.csv` (D-R-D-O, Isro).
-  **Expressive cues** (owner, 9 DEC; §6.3a): a light stretch or "Hmm." only at a turn, at most 2 per 150 words,
+  **Expressive cues** (owner, 9 DEC; §6.3a): a light stretch, "Hold on." or "Wait." only at a turn (no "Hmm": owner, 10 DEC), at most 2 per 150 words,
   never on a number or name, never "Haha"; captions show the plain word; `expressive_cues.py` gates it.
 - **No audio before the opening passes the promise check and the narration is approved.** Every take passes
   `vo_take_check.py`; never splice words into a take. Recording blocks go in the chat as click-to-copy blocks; **the owner generates the take in the ElevenLabs app and

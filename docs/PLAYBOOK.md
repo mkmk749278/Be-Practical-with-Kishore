@@ -446,8 +446,7 @@ The owner's v4 tests on Akash: a light vowel stretch or a hesitation word at a s
 and stress that a clean sentence doesn't; typed laughter makes v4 over-act a belly laugh. Taken as a refinement only:
 `...` stays banned (§6.3, measured), tags stay banned, the take is still enhanced and A/B checked (§7).
 - **Where:** only at a turn. A mental reset after a heavy stretch ("Okkkkk, so where does the heat go?"), right before
-  the catch ("Buttttt, that's only what the brochure says."), a story hook ("Hmm. Let me tell you about one pilot."),
-  a question held before its answer ("Hold on. Can it still climb? Yes."), the weight of effort ("Threeeee summers in
+  the catch ("Buttttt, that's only what the brochure says."), a question held before its answer ("Hold on. Can it still climb? Yes."), the weight of effort ("Threeeee summers in
   Leh."). Never inside a number, a name, a date or a rule: those sentences stay crisp (the clean zone).
 - **How much:** at most two cues in any 150 spoken words; most chapters need one or none. A cue is followed by a comma
   or a full stop, never `...`. Stretch only these words: okay, but, so, now, well, see, right, never, ever, three,
@@ -460,6 +459,8 @@ and stress that a clean sentence doesn't; typed laughter makes v4 over-act a bel
   more than two cues in 150 words, and a stretch or "Hmm" in a sentence with a number. **Listen to every stretched
   word in the take** before it goes for approval; a stretch that sounds forced is rewritten plain. New narration only:
   approved and recorded films are not touched.
+- **No "Hmm"** (owner, 10 DEC 2026, on the electronics narration: "Remove that hmm, not so good"): in our voice it
+  reads as a put-on pause. Stretches and "Hold on." / "Wait." stay, at a turn only.
 
 ### 6.4 Pronunciation (`config/pronunciation.csv`, one list)
 Letter acronyms with hyphens (D-R-D-O, H-A-L, U-P-I); word acronyms as words (Isro, Nasa, Sebi, Bhel, Barc); misread
@@ -885,19 +886,31 @@ screen numbers agree with the voice and `claims.csv`, labels on illustrations ·
 stand-ins, no tickers · no welcome, sting or title card before the outro · all measurements and the smoothness audit
 pass · captions rebuilt after any timing change.
 
-### 13.2 Independent reviews (owner, 2026-11-05)
-A new cloud session **with no repo**, so it judges as an outsider, plays the five viewers of
-`prompts/audience_review_v1.md` (a retired engineer at the TV, an older Hindi-first viewer with subtitles, an NRI
-engineer in the US, a Malaysian Indian businessman, a Bengaluru commuter), and **compares us with the 3–5 strongest
-existing films**. Archived when done.
-- **At the plan:** the edge, the locked title and thumbnail concept, the beat sheet, the signature moments. Would they
-  click this over the others and stay? Which real questions are missing? What do others do better? Where is the
-  sodhi? Which idea have they never seen, and which have they seen everywhere? → `review_plan_vN.md`.
-- **At the narration:** the narration exactly as it will be voiced, with the locked package. Does sentence 1 confirm
-  the click? Topic clear in 10 s? Where would they swipe? Robotic lines? A lean-in map every ~30 s, what each will
-  remember and retell, lines that could be from any video → `review_audience_vN.md`.
-- **At the 720p cut:** the cut and the narration with times. Did it give viewers what they wanted, better than the
-  others? Where did attention drop; what was confusing; what was unforgettable?
+### 13.2 Independent reviews (owner, 2026-11-05; the listener panel v2, 10 DEC 2026)
+**The narration and every cut are judged by viewers who only hear the voice** (`prompts/listener_review_v2.md`).
+*Why (owner, 10 DEC):* narration v2 of the electronics film passed our reviews, yet the owner found the big failure
+still there: the film didn't connect with what the viewer already believes. Our sister course (`mkmk749278/caiib`)
+found the same on 7–8 DEC: reviews that read a script **with** its notes scored it 8, a real listener called it
+clumsy, and reviews of the spoken text alone scored it 5 and 4. Notes explain what the voice doesn't; our
+`narration-review` had been handing Gemini `narration.md`, with our own reasoning in it.
+- **At the narration (every version, before the owner sees it):** `scripts/listener_pack.py <slug> --version vN`
+  builds two packs from `vo.txt` alone. Two listeners, one each, in the first person and in separate sessions: L1
+  Rajan, 67, retired PSU engineer in Pune; L2 Venkatesh, 58, retired bank officer from Coimbatore living in Dubai;
+  both on the family TV with subtitles. **Each walks in holding a belief** from the film's
+  `research/audience_beliefs.md`, one from each camp, and says whether the film took it seriously and where it called
+  him right or wrong (the connection test). They answer recall first ("what do I remember, in my own words"), then
+  every jump, lost moment and scripted line with the quote, then scores. A third reader answers 4–8 takeaway
+  questions written from the plan beforehand, from the voice alone. Claude runs all three as fresh agents that open
+  only their pack; Gemini runs the two packs as the `narration-review` handoff (packs only). Claude does the content
+  half: `claims_check.py`, every factual line mapped, a diff against the last approved `vo.txt` (nothing sourced or
+  answering an objection lost; a rewrite never adds a fact). **Gate:** in all four listener answers clarity, flow and
+  keep-watching ≥ 8 and the belief taken seriously; takeaway all but one answered; content clean; at most four
+  rounds, then the owner decides. Fix by bridging and explaining, never by dropping a sourced fact. A real listener
+  (the owner or family at the TV) answers questions 1–3 where possible.
+- **At the plan:** a new no-repo session reads the edge, the locked title and thumbnail concept, the beat sheet and the
+  signature moments, and compares us with the 3–5 strongest existing films: would they click this over the others and
+  stay? Which real questions and beliefs are missing? Where is the sodhi? → `review_plan_vN.md`.
+- **At the 720p cut:** the same two listeners get the cut's narration with times plus the cut; and the `cut-audit`.
 - **Every round ends with `review_ack_rN.md`:** each item FIXED / FIXED NEXT / OPEN / CHECKED with evidence, plus what
   we found that the reviewer missed. **Outside notes are leads:** each checked against the composition, the word
   timings and a rendered frame (*why:* of twelve points in one review, five were right, five had another cause, two
@@ -919,7 +932,7 @@ Lyria music are not audits and stay).
 | Step 2 research | `research` | the owner pasting the Deep Research sweep (§4) |
 | Step 3, as soon as the concept is written | `thumbnail` | our HTML thumbnail builds: Gemini makes the main and two challengers, Claude removes the mark and finishes them (§15.2) |
 | Plan approved (same day) | `media-scout` | late footage hunting: every beat's real source as **whole official videos**, one Termux line; Claude picks the spans (§11) |
-| Plan and narration | `narration-review` | the no-repo audience session (§13.2); that session is the fallback |
+| Every narration version | `narration-review` | the blind listener packs of §13.2 only (never `narration.md`); our own three agents run the same packs |
 | Step 4 facts | `fact-check` | nothing: a first pass; every row is still checked by us at `max` against its source |
 | Step 6 audio, before the owner's approval | `audio-audit` | the owner listening for faults alone |
 | Step 11–12, every 720p cut | `cut-audit` | the no-repo viewer session (§13.2); that session is the fallback |

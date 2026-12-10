@@ -1,0 +1,11 @@
+TITLE: Your Phone Is Made in India. Its Motherboard Isn't.
+L1_BELIEF: I forward the news that 99 of every 100 phones we use are made in India now. I'm proud of it.
+L2_BELIEF: It's only assembly, screwdriver work. The real phone still comes from China. I say so at the dining table.
+Q: According to the film, in what sense is a phone "made in India", and in what sense isn't it?
+Q: What share of a phone's value is added in India today, and what is the target?
+Q: Which layer or part of the phone is the hardest for India to make, and why is it hard?
+Q: Is it fair to call Indian phone-making "just screwdriver work"? What evidence does the film give?
+Q: What has India started exporting to China, and why doesn't that mean the problem is solved?
+Q: Why can't a new chip fab like Dholera fix the motherboard problem?
+Q: What does India still import even to build the factories that make the parts?
+Q: What date should the viewer watch, and what happens on it?
