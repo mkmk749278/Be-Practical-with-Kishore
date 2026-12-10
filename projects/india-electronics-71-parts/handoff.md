@@ -28,3 +28,7 @@
 - E22 added: six capital-equipment approvals (PIB 2247040), so the machines chapter has a start, not only a wall.
 - Gemini `media-scout` pushed (`--pr 76`), email sent. Next: the narration opening first and its promise check.
 - Still open: E12 (TradeStat), E19–E20 (MeitY PDF fails TLS from the cloud: the owner opens it on the phone, or a Gemini fact-check).
+
+## 10 DEC ~12:55 PM IST: NARRATION v2 APPROVED (owner: "Give click to copy, I do record")
+- One recording block (9,013 characters, under 10,000) given in the chat. Akash, Eleven v4, Creative 0.0, similarity 50%.
+- Next: the owner uploads the take (`upload_vo` job or Drive `vo/raw/`); take check, listen to every cue (Buttt, Hmm, Wait), A/B, owner approves audio.
