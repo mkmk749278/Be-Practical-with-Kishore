@@ -12,7 +12,7 @@ Four screws. A thin blade along the edge. You hear a soft click, and the back co
 First layer, the outside. The case you hold, the frame, the glass, the box you threw away.
 You'd be surprised how new this is. Ten years ago, almost none of this happened here. In twenty fourteen, India had two units making mobile phones. By twenty twenty five, more than three hundred.
 Phone production went from eighteen thousand crore rupees a year to five lakh forty five thousand crore. Twenty eight times over. If you'd bet on that in twenty fourteen, people would have laughed.
-Even the aluminium bars that phone frames are cut from were all imported, until January this year. Now Hindalco is approved to make them here.
+Even the aluminium bars that phone frames are cut from were all imported, until January twenty twenty six. Now Hindalco is approved to make them here.
 And the ministry says Indian capacity for phone cases now meets about all of India's demand.
 So the first layer is ours. You can tick that one.
 But a case is a box. You didn't buy your phone for its box, did you?
@@ -20,7 +20,7 @@ But a case is a box. You didn't buy your phone for its box, did you?
 Lift the frame away, and there you have it. The motherboard.
 Green, flat, smaller than your palm. You'll see chips on it, and hundreds of little blocks, each smaller than a grain of rice.
 Who put them there? A machine called a pick and place. It plucks each part off a reel and drops it in its spot, faster than your eye can follow.
-Then the board rides through an oven, the solder flows, and every part locks in place.
+Then you'd see the board ride through an oven, the solder flow, and every part lock in place.
 This is the work you read about, the work that went to China. Clean rooms, steady hands, machines that must be right to the width of a hair. Real skill.
 Buttt, hold on. Ask one question. Where did the bare board come from, before the parts went on? And the parts themselves?
 Mostly, you'll find, abroad.
@@ -65,7 +65,7 @@ That's why India cracked the outside first. And why the inside takes longer.
 
 Now go one level deeper than the parts. Ask what makes them.
 The laser that drills the holes. The plating line that fills them. The ovens that bake the ceramic. The pick and place machine itself.
-Each of those machines is a factory's real secret. And if you walk into most Indian plants today, you'll find them imported.
+Each of those machines is a factory's real secret. And if you walk into most Indian plants today, those machines are imported.
 In March twenty twenty six, the electronics secretary said it plainly. Opportunities remain open, particularly in capital equipment.
 That same day, six Indian firms were approved to start building such machines. Among them, Titan Engineering and Automation, A-S-M Technologies and I-F-B Industries.
 It's a start. A small one, you'd have to say.
