@@ -42,17 +42,14 @@ Do not write a script or a title.
 
 ## task: narration-review
 ## Files in Drive to inspect
-- Narration: <fill: Drive link to narration.md>
-- Locked promise (title + thumbnail concept): <fill: one line>
+- Listener pack L1: <fill: Drive link to review/listener_L1_vN.txt>
+- Listener pack L2: <fill: Drive link to review/listener_L2_vN.txt>
 
 ## Specific checks requested
-Read it as five viewers: a retired engineer of 68 on the family TV, a 50-year-old NRI in the Gulf, a 45-year-old
-government officer, a 30-year-old engineering graduate, and a 60-year-old who watches with English subtitles.
-1. Does sentence 1 keep the thumbnail's promise? Paradox by 0:25, open loop by 0:45?
-2. Where would each viewer stop watching or check the phone? Quote the line.
-3. Every line over 25 words, every jargon word, Hindi tag, hype word, "Welcome" or "In this video".
-4. Is the objection ledger answered? Is there a saying to take home and a date to watch?
-5. Scores 1–10 per viewer: would you watch to the end, would you subscribe.
+Blind listener review (prompts/listener_review_v2.md, owner 10 DEC 2026). Open ONLY the two pack files above: no
+narration.md, plan, claims, rules, memory of earlier films or web search. Each pack is a prompt addressed to you as
+one viewer: answer it in full, as that viewer, in a fresh chat or a separate agent for each pack (never both viewers in
+one answer). Save both answers, one after the other, under "L1" and "L2" headings.
 
 ## task: audio-audit
 ## Files in Drive to inspect

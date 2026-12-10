@@ -57,6 +57,8 @@ def display(text: str) -> str:
 def check(text: str):
     """(fails, notes, cue_count) for a narration text."""
     fails, notes = [], []
+    for m in re.finditer(r"\bhm+\b", text, re.I):
+        fails.append(f"'{m.group(0)}': no Hmm in our voice (owner, 10 DEC 2026); use a plain turn, 'Hold on.' or 'Wait.'")
     for m in LAUGH.finditer(text):
         fails.append(f"typed laughter '{m.group(0)}': v4 turns it into a theatrical laugh; write the line without it")
     cues = []  # (word index, label)

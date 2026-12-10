@@ -92,7 +92,8 @@ against them, everything else pays that promise. **Decide early, build once.** E
    §15.2), cold opens and endings that differ in kind, the creative spine, the beat sheet, the hero shots; independent
    plan review; **the owner approves the plan, the title and the thumbnails** → 4. **Facts** (§8, `claims_check.py`) →
 5. **Narration** (§6): the opening first through the promise check, then the rest, the creative pass, the lean-in
-   test, the independent narration review; **the owner approves the narration** → 6. **Audio** (§7): one take where
+   test, the blind listener panel (§13.2: two viewers each holding a belief, hearing `vo.txt` only; gate 8+);
+   **the owner approves the narration** → 6. **Audio** (§7): one take where
    possible, the owner's from the ElevenLabs app; take check, Resemble Enhance on Modal, the A/B check and the Gemini
    `audio-audit` (MP3 copies: its Drive reader stops at 10 MB); **the owner approves the audio** → 7. **Footage** (§11)
    **in parallel from plan approval**: the Gemini `media-scout` the same day names whole official videos, one Termux
@@ -118,7 +119,7 @@ against them, everything else pays that promise. **Decide early, build once.** E
   something you can picture; no "Welcome", "In this video", hype words or Hindi tags; `spoken_english_check.py` passes.
 - **Voice: Akash on Eleven v4, Stability Creative (0.0), similarity 50%** (`config/voice.yaml`). `vo.txt` has no tags or
   brackets, never `...`, numbers and units in words, acronyms as in `config/pronunciation.csv` (D-R-D-O, Isro).
-  **Expressive cues** (owner, 9 DEC; §6.3a): a light stretch or "Hmm." only at a turn, at most 2 per 150 words,
+  **Expressive cues** (owner, 9 DEC; §6.3a): a light stretch, "Hold on." or "Wait." only at a turn (no "Hmm": owner, 10 DEC), at most 2 per 150 words,
   never on a number or name, never "Haha"; captions show the plain word; `expressive_cues.py` gates it.
 - **No audio before the opening passes the promise check and the narration is approved.** Every take passes
   `vo_take_check.py`; never splice words into a take. Recording blocks go in the chat as click-to-copy blocks; **the owner generates the take in the ElevenLabs app and
