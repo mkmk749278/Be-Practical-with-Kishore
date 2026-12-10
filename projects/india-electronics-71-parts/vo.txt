@@ -49,7 +49,7 @@ People say chips and batteries are everything. But hardly anyone talks about the
 Now, where does India stand?
 In March twenty twenty six, India approved its first plant for tiny surface mounted capacitors. A real first. But it's for a different kind, called tantalum.
 For the tiny ceramic ones in your phone? Across every approval announcement I checked, there isn't a single plant for them.
-Hmm. A thousand of them in every phone made in India, and almost all of them shipped in.
+A thousand of them in every phone made in India, and almost all of them shipped in.
 That's the fourth layer. And believe me, it's the hardest one.
 
 Wait. Why is it so hard? We have the engineers. We have the money. So why not just build the plant?

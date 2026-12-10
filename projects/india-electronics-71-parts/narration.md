@@ -32,7 +32,7 @@
 - **Shape:** five layers, five verdicts, the phone closed again at the end. The objection ("India has made boards for
   years") is answered in chapter 3. "You might ask me, Kishore" is not used: `sameness_check` flags it as a stock line
   from five earlier films.
-- **Cues (owner, 10 DEC: keep testing them):** "Buttt, hold on" at the catch in chapter 2, "Hmm." at the fourth layer, "Wait." opening the new chapter; none in a sentence with a number.
+- **Cues (owner, 10 DEC: keep testing them):** "Buttt, hold on" at the catch in chapter 2, "Wait." opening the new chapter; none in a sentence with a number.
 - **v2 changes (owner's Gemini review, owner's call):** new chapter on why layers 3 and 4 are hard; A-T-and-S Nanjangud in chapter 3; explicit years; "nearly seventeen hundred crore"; honest MLCC line; the ending question is now a real debate (machines first, or assembly first); the zoom-out with the 71 lines. Kept "Hmm" (owner overrides Gemini).
 - **Saying to take home:** "Assembly brings the jobs. The layers inside bring the power."
 - **Date to watch:** 30 April 2027, the machine makers' window (unless extended).
@@ -41,3 +41,5 @@
 ## Open
 - E12 (MLCC import ₹3,757 crore) is not used in the narration.
 - Not sourced, so not used: China/Japan/Taiwan market shares, MLCC prices.
+
+- **Owner, 10 DEC:** "Hmm" removed ("not so good"). Cues left: "Buttt, hold on" and "Wait."
