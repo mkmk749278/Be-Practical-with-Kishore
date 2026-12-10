@@ -28,6 +28,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   **plan v2 APPROVED by the owner 5 DEC (~10:05 PM IST)**: title "Kargil's Gunships Couldn't Climb. This Can.", thumbnails
   "THIS HIGH?" + "40% LESS AIR" + "BORN AT KARGIL"; **narration v2 APPROVED 5 DEC (~11:55 PM IST)**, rebuilt on height after the owner's "fresh every film" call; **audio APPROVED and locked 5 DEC (~11:25 PM IST), no enhance** (owner); picture and sound built overnight; r01–r03 720p reviewed, Gemini cut-audit fixes in; **4K master rendered and checked 6 DEC ~4:10 AM IST** (Drive `renders/lch_master_4k.mp4`); **on YouTube since about 6 DEC** (owner, 8 DEC; record its video id and Studio checks in `projects/lch-prachand/handoff.md`). **railway-wheel is parked** with its approved plan v2 (`projects/railway-wheel/handoff.md`); it returns
   after the subscriber goal.
+- **Next film (owner, 10 DEC): india-electronics-71-parts, reworked** (defence-first paused for this one film after the
+  10 DEC audit: defence 0.9–2.0 subs per 1,000 views, rare earths 3.3, API 5.7; `projects/channel-research/2026-12-10/report.md`).
+  Brief done, Gemini research requested on PR #76 (`projects/india-electronics-71-parts/handoff.md`).
 - **Second track (owner, 6 DEC: "continue the BrahMos 3D track"):** a reusable 3D cutaway pipeline (Sketchfab
   CC0/CC-BY models, Poly Haven, Modal Blender Cycles) piloted on BrahMos. `scripts/fetch_3d_assets.py` and the drawn
   missile with the H2 cutaway (`scripts/blender/brahmos_hero.py`) are built; the Sketchfab BrahMos was rejected (looks
