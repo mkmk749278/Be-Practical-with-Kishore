@@ -64,3 +64,14 @@ First 7 days of views by publish time (IST):
 **Decision (owner, 10 DEC):** go by what performs, not a fixed gap. Release the next film at **10:30 AM IST** as
 soon as it is ready and the last film has peaked (its daily views falling for 2 days); never on top of a film that is
 still climbing.
+
+## 4. Studio "When your viewers are on YouTube" (owner's screenshot, 10 DEC 10:57 AM IST, last 28 days)
+- Brightest: about **5 PM to 9 PM IST, every day**, strongest on Saturday and Sunday evenings. Medium from about
+  7 AM through the afternoon. Darkest: midnight to 5 AM.
+- Device: **TV 64.2% of watch time (co-view 1.51)**, mobile 23.4%, computer 9.0%, tablet 3.2%.
+- Why evening uploads still stalled: a film published at 7 PM meets the peak with no early clicks and no watch data,
+  then runs into the dead hours after midnight. A morning film has 6–8 hours of tests (CTR, average view) behind it
+  when the evening crowd arrives, so YouTube already knows whom to show it to.
+
+**Slot (updated): publish between 10:30 AM and 12:30 PM IST; 11:00 AM is the default.** Any day; a Friday or Saturday
+release puts the first two evenings on the strongest weekend peaks. Never after 3 PM.
