@@ -17,3 +17,9 @@
 - **Title locked by the owner:** "Your Phone Is Made in India. Its Motherboard Isn't." (51 characters, owner's choice).
 - `plan.md` v1 (teardown shape, beat sheet). Gemini `thumbnail` handoff pushed (`--pr 76`), email sent.
 - Next: check the thumbnails, then the owner approves plan + thumbnails; meanwhile the media-scout and the Termux job for E19/E20.
+
+## 10 DEC ~12:10 PM IST: thumbnails finished
+- The owner made the three in the Gemini app (Gemini's agent did not pick up the handoff). Finished with `thumb_finish.py`
+  (mark removed; image 3 needed the bright board area masked from detection), 1280x720 JPG, Drive `thumbnails/`
+  (originals as `raw_0*.png`). All three readable at 168 px; bottom-right empty.
+- Waiting: the owner approves plan v1 + thumbnails.
