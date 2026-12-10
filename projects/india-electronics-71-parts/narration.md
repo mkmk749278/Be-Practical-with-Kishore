@@ -1,6 +1,6 @@
-# Narration v2 (v1 kept as review/vo_v1.txt) · india-electronics-71-parts (10 DEC 2026)
+# Narration v3 (v1, v2 kept in review/) · india-electronics-71-parts (10 DEC 2026)
 
-`vo.txt` v2: 1,612 words, about 9 minutes at Akash's pace (LCH: 0.33 s a word with pauses). `spoken_english_check`,
+`vo.txt` v3: about 1,850 words, about 10 minutes. **Built on `research/audience_beliefs.md`** (owner, 10 DEC: feel ourselves as the audience first): the opening starts from the two lines the viewer already hears (99.2% made here; 'only assembly'), the brands he knows (Apple 2017 and iPhone 14, Samsung Noida, Xiaomi), and the secretary's 22–23% value added; each layer says which camp is right there; the landing gives the verdict for his dining-table argument at Akash's pace (LCH: 0.33 s a word with pauses). `spoken_english_check`,
 `expressive_cues` and `sameness_check` pass.
 
 ## Promise check (on the opening)
@@ -16,7 +16,9 @@
 ## Chapters and claim map
 | Chapter | Lines rest on |
 |---|---|
-| Opening | E03, E09, E18 |
+| Opening | E30, E33, E34, E35, E36, E31 |
+| 2 The joined board (adds) | E09, E36 |
+| Landing (adds) | E30, E31 |
 | 1 The case | E18, E23, E07 ("the ministry says") |
 | 2 The joined board | E09; the rest is how SMT works (no figures) |
 | 3 The bare board | E20, E27 (A-T-and-S, its own claim), E15, E24, E16, E29, E26 |
