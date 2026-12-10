@@ -137,10 +137,10 @@ const Six: React.FC<{dur: number}> = ({dur}) => (
 /** S191-S194: the closed phone on the bench; the tray beside it, one part still in the machines slot */
 const Close: React.FC<{dur: number}> = ({dur}) => (
 	<Mat zoom={[1.0, 1.08]} dur={dur}>
-		<OnMat x={560} y={500} w={380} h={780} scale={0.62} rot={-5}>
+		<OnMat x={560} y={650} w={380} h={780} scale={0.62} rot={-5}>
 			<PhoneBack sticker={1} />
 		</OnMat>
-		<Tray x={900} y={350} scale={0.62} marks={[['tick', -100], ['half', -100], ['coming', -100], ['not', -100], ['start', -100]]} held={[-1, -1, -1, -1, -100]} hilite={4} />
+		<Tray x={900} y={560} scale={0.62} marks={[['tick', -100], ['half', -100], ['coming', -100], ['not', -100], ['start', -100]]} held={[-1, -1, -1, -1, -100]} hilite={4} />
 	</Mat>
 );
 
@@ -275,7 +275,7 @@ export const c6: Part = {
 		</>),
 		lab(w0(155, 'titan'), s1(155) + 10, 'titan', <Label at={w0(155, 'titan')} text="TITAN ENGINEERING & AUTOMATION" x={190} y={900} size={42} color={C.brass} />),
 		lab(s0(156), s1(157) + 10, 'small', <Place at={s0(156)} text="A start. A small one." x={190} y={820} warm scrim />),
-		lab(w0(159, 'window'), s1(159) + 10, 'window', <Tag at={w0(159, 'window')} x={1520} y={260} text="WINDOW FOR MACHINE MAKERS CLOSES" sub="UNLESS EXTENDED" size={40} />),
+		lab(w0(159, 'window'), s1(159) + 10, 'window', <Tag at={w0(159, 'window')} x={1440} y={860} text="WINDOW FOR MACHINE MAKERS CLOSES" sub="UNLESS EXTENDED" size={40} />),
 		lab(s0(170), s1(172) + 10, 'ladder', <MatNumber at={w0(171, 'ladder')} x={960} y={120} text="That's how a ladder works." size={76} />),
 		lab(s0(174), s1(175) + 10, 'believe', <Tag at={w0(175, 'label')} x={1440} y={200} text="TRUE · ABOUT THE LABEL" size={50} color={C.brass} />),
 		lab(s0(177), s1(177) + 10, 'right', <Tag at={w0(177, 'right')} x={960} y={850} text="THE PARTS INSIDE: HE'S RIGHT" size={50} color={C.steel} />),
@@ -292,6 +292,7 @@ export const c6: Part = {
 			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 40, color: C.dim, letterSpacing: 2}}>YOUR ANSWER, BELOW THIS FILM</div>
 			<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 60, color: C.ink, lineHeight: 1.15, marginTop: 8}}>Machines first, or keep growing assembly and let the parts follow?</div>
 		</div>),
+		lab(s0(50), s0(50) + 210, 'mid pill', <SubscribePill at={s0(50)} press={s0(50) + 80} />),
 		lab(s0(191), s1(192) + 10, 'subscribe', <SubscribePill at={s0(191)} press={w0(191, 'subscribe')} />),
 	],
 };

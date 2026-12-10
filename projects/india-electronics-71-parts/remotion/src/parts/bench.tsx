@@ -273,7 +273,7 @@ const VERDICT_TEXT: Record<Verdict, string> = {tick: 'OURS', half: 'HALF OURS', 
 const VERDICT_COL: Record<Verdict, string> = {tick: C.brass, half: C.amber, coming: '#b9c46a', not: C.steel, start: '#d9a0ff', '': C.dim};
 
 /** the five-slot magnetic parts tray: each layer laid in its slot, each verdict pencilled under it as the voice
- *  gives it. `marks[i]` = [verdict, frame]; `held[i]` = frame the slot's part lands (or -1). */
+ *  gives it. `marks[i]` = [verdict, frame]; `held[i]` = frame the slot's part lands (-1: never; a negative frame: already there). */
 export const Tray: React.FC<{x: number; y: number; scale?: number; labels?: string[]; marks: [Verdict, number][]; held: number[]; hilite?: number}> = ({
 	x,
 	y,
@@ -290,10 +290,10 @@ export const Tray: React.FC<{x: number; y: number; scale?: number; labels?: stri
 			<svg width={SW * 5 + 40} height={330}>
 				<rect x={0} y={0} width={SW * 5 + 40} height={330} rx={26} fill="#2a2f33" stroke="#4f585e" strokeWidth={3} />
 				{labels.map((l, i) => {
-					const on = held[i] >= 0 && f >= held[i];
-					const k = held[i] >= 0 ? tw(f, held[i], held[i] + 24, 0, 1, ez.arrive) : 0;
+					const on = held[i] !== -1 && f >= held[i];
+					const k = held[i] !== -1 ? tw(f, held[i], held[i] + 24, 0, 1, ez.arrive) : 0;
 					const [v, at] = marks[i] ?? ['', -1];
-					const mk = v && at >= 0 ? tw(f, at, at + 26, 0, 1, ez.sweep) : 0;
+					const mk = v && at !== -1 ? tw(f, at, at + 26, 0, 1, ez.sweep) : 0;
 					const hl = hilite === i ? 0.5 + 0.5 * Math.sin(f / 8) : 0;
 					return (
 						<g key={i} transform={`translate(${20 + i * SW} 20)`}>
