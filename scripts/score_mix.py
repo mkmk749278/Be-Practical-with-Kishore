@@ -69,8 +69,10 @@ class Anchors:
     def __init__(self, timing: dict):
         # two timing formats: older films carry sentence "id" and word "s"; tools/word_times.py writes 0-based
         # "i" and "sent" (grid-7pm on): both read as 1-based sentence ids here, as in the word map
-        self.s = {(s["id"] if "id" in s else s["i"] + 1): s for s in timing["sentences"]}
-        self.words = [w if "s" in w else {**w, "s": w["sent"] + 1} for w in timing["words"]]
+        # vo_lock.py (india-electronics-71-parts on) writes 0-based "id" and word "s": shift those to 1-based too
+        z = 1 if min(s.get("id", 1) for s in timing["sentences"]) == 0 else 0
+        self.s = {(s["id"] + z if "id" in s else s["i"] + 1): s for s in timing["sentences"]}
+        self.words = [{**w, "s": w["s"] + z} if "s" in w else {**w, "s": w["sent"] + 1} for w in timing["words"]]
         self.dur = timing["duration"]
 
     def __call__(self, a) -> float:

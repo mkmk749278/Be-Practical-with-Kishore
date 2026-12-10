@@ -6,13 +6,16 @@
 Reads projects/<slug>/media/clips.tsv (name, source in assets/footage/, start, end, crop w:h:x:y, V (keep the shape, 1080 high) or both as w:h:x:y,V,
 note). Writes assets/media/clips/<name>.mp4: only the seconds used, cropped (watermarks, captions, letterbox), scaled
 to 1920x1080 (vertical sources to 608x1080 x 1.0 height), motion-interpolated to 60 fps when the source is not a
-divisor of 60, H.264 CRF 18 capped at 16 Mb/s, no audio. Skips clips already made unless --force.
+divisor of 60 (--fast: frame blending, for review cuts), H.264 CRF 18 capped at 16 Mb/s, no audio. Skips clips already made unless --force.
 """
 import argparse
 import csv
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+
+FAST = False
 
 
 def fps_of(p):
@@ -46,7 +49,8 @@ def make(film, row, force):
         vf.append("scale=1920:1080:flags=lanczos,setsar=1")
     fr = fps_of(srcp)
     if abs(60 / fr - round(60 / fr)) > 1e-3:
-        mi = "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        mi = ("framerate=fps=60:interp_start=0:interp_end=255:scene=100" if FAST else
+              "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
         if vertical or src_h(srcp) <= 1080:
             # interpolate before the upscale (crop first): same motion, a fraction of the pixels for small sources
             vf.insert(len(vf) - 1, mi)
@@ -68,7 +72,11 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--fast", action="store_true", help="frame blending instead of motion interpolation (review cuts: "
+                    "minterpolate ran ~0.02x realtime on 1080p sources in the cloud, 10 DEC); redo with --force before the 4K master")
     a = ap.parse_args()
+    global FAST
+    FAST = a.fast
     rows = [r for r in csv.reader((a.film / "media/clips.tsv").open(), delimiter="\t") if r and not r[0].startswith("#")]
     if a.only:
         keep = set(a.only.split(","))

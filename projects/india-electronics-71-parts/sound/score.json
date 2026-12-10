@@ -1,0 +1,102 @@
+{
+ "_why": "india-electronics-71-parts r01 (treatment.md, 'the repair bench'): seven tracks none of the last three films used (LCH, BrahMos, chip fab, grid). Small, mechanical and curious on the bench; the factories get the modern pulse; the hard layer (the bare board) gets doubt; the capacitor gets building-then-warm; the score gets reflection. About 24 dB under the voice in speech, up about 7 dB in pauses (owner-approved r03 balance, PLAYBOOK §12); levels from LCH, measured on the mix.",
+ "bed_rms_db": -34.3,
+ "duck_db": -15.5,
+ "bus_filter": "highpass=f=90,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -34.3,
+ "slots": [
+  {
+   "track": "Clockwork Mechanism",
+   "from": 0,
+   "to": "s:21-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "the cold open on the bench: a phone opened, the paradox, the loop; small gears"
+  },
+  {
+   "track": "How It Works",
+   "from": "s:21-0.5",
+   "to": "s:39-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "layer one, the case: light, friendly, how a thing is made"
+  },
+  {
+   "track": "New India",
+   "from": "s:39-0.5",
+   "to": "s:72-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "layer two, the joined board: Syrma's lines, scale today"
+  },
+  {
+   "track": "Against the Odds",
+   "from": "s:72-0.5",
+   "to": "s:105-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "layer three, the bare board: AT&S, the layer India nearly lost; doubt"
+  },
+  {
+   "track": "The Answer",
+   "from": "s:105-0.5",
+   "to": "s:144-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "the capacitors and inside one: a bucket, a sandwich, building then warm"
+  },
+  {
+   "track": "Ambition",
+   "from": "s:144-0.5",
+   "to": "s:163-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "layer five, the machines: TEAL in Hosur, the first risk"
+  },
+  {
+   "track": "Legacy",
+   "from": "s:163-0.5",
+   "to": "end",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 2.5,
+   "why": "the score, the calendar, the saying, the sign-off"
+  }
+ ],
+ "rooms": [
+  {
+   "from": 0,
+   "to": "s:21",
+   "what": "room",
+   "gain_db": -44,
+   "why": "the bench: a quiet room under the lamp"
+  },
+  {
+   "from": "s:42",
+   "to": "s:55",
+   "file": "assets/sfx/plant_hall.mp3",
+   "gain_db": -47,
+   "why": "Syrma's lines: a low hall hum under the footage"
+  },
+  {
+   "from": "s:79",
+   "to": "s:100",
+   "file": "assets/sfx/room_hvac.wav",
+   "gain_db": -46,
+   "why": "AT&S Nanjangud: the air handling of a board plant"
+  },
+  {
+   "from": "s:146",
+   "to": "s:160",
+   "file": "assets/sfx/plant_hall.mp3",
+   "gain_db": -47,
+   "why": "the machines: TEAL's floor in Hosur"
+  }
+ ]
+}
