@@ -2,7 +2,7 @@ Ninety nine of every hundred phones used in India are now made in India. That's 
 You've heard it on the news. And you've probably heard the other side too, maybe at your own dining table. It's only assembly. Screwdriver work. The real phone still comes from China.
 So who's right?
 The brands you know all build here now. Apple has made iPhones in Bengaluru since twenty seventeen. Samsung's Noida factory was opened by our Prime Minister in twenty eighteen. Xiaomi says almost all its phones are made in India.
-And yet the government's own electronics secretary says only about twenty two to twenty three percent of a phone's value is added in India.
+And yet the government's own electronics secretary says only about twenty two to twenty three percent of a phone's value is added in India. Of every hundred rupees your phone is worth, only about twenty two are added here.
 Ninety nine percent made here. Less than a quarter of the value added here. Both are true. And the gap is hiding on your phone's motherboard.
 So take your phone out of your pocket. Let's take it apart, layer by layer, and find the exact layer where Made in India stops.
 
@@ -10,7 +10,7 @@ A little heat, and you slide a thin blade along the edge. You hear a soft click,
 First layer, the outside. The case and the frame you hold.
 You'd be surprised how new this is. In twenty fourteen, India had two units making mobile phones. By twenty twenty five, more than three hundred.
 Phones made here are now worth about thirty times what they were in twenty fourteen.
-Even the aluminium bars that phone frames are cut from were all imported, until January twenty twenty six. Hindalco is now approved to make them here.
+Even the aluminium bars that phone frames are cut from were all imported, until January twenty twenty six. Hindalco is now approved to make them here. That part is on its way.
 And the cases? The ministry says Indian factories can now make about as many as India needs.
 The case in your hand is ours. On this one, the proud side is right. You can tick it.
 But a case is only a shell. You didn't buy your phone for its shell, did you?
@@ -23,7 +23,7 @@ You may have seen the news that India now sells phone parts to China. This is th
 Clean rooms, steady hands, machines that must be exact. That's not screwdriver work. That's real skill.
 Buttt, hold on. Ask yourself this. Where did the bare board come from, before the parts went on? And the parts themselves?
 Mostly from abroad. From where? You can guess. China comes up again and again.
-And more every year. In electrical goods, the family these parts belong to, China sent us four of every five imports in forty four kinds, seven years ago. Today, in seventy one.
+And we lean on China more every year. Seven years ago, China sent us most of our imports in forty four kinds of electrical goods, the family these parts belong to. Today, in seventy one kinds.
 So India buys a bare board, buys the parts, joins them beautifully, and sells the finished board onward.
 That's the motherboard in the title. Joined here, yes. But the bare board, and most of the parts on it, made elsewhere.
 So this layer is half ours. The hands are Indian. The pieces mostly aren't. Here, both sides are half right.
@@ -37,7 +37,7 @@ And every roti has to talk to the next. So a laser drills holes too small for yo
 Line them up perfectly, drill hole after hole, fill every one. Miss on one sheet, and every sheet above it is scrap.
 But India isn't starting from zero here.
 Near Mysuru, in Nanjangud, the Austrian company A-T-and-S has run a board plant for more than twenty five years. It took over an Indian maker, and it has nearly tripled the workforce since. It calls the plant India's first maker of these multi layer boards.
-So the skill is here. What's missing? Scale.
+So the skill is here. What's missing? Scale. One plant can't feed every phone in India.
 The government now has a scheme that pays firms to make parts here. Under it, the Indian firm Kaynes is approved for a board plant in Tamil Nadu of nearly seventeen hundred crore rupees.
 But approval isn't production. Across the whole scheme, a hundred and six projects are approved, and only thirty eight are producing. So don't let anyone tell you it's done.
 The bare board, then. Not ours yet, but on its way.
@@ -45,11 +45,10 @@ The bare board, then. Not ours yet, but on its way.
 Those tiny blocks we lifted off the board? They're capacitors.
 Think of a capacitor as a little bucket for electricity. It fills and drains, again and again, so your phone's chip gets smooth, steady power.
 How many are in the phone you're holding? Murata, a Japanese company that makes them, says about eight hundred to a thousand.
-In March twenty twenty six, India approved its first plant for tiny capacitors. A real first. But it's for a different kind, not the ceramic ones in your phone.
-For those ceramic ones, across every approval announcement I checked, there isn't a single plant.
+In March twenty twenty six, India approved its first plant for small capacitors. A real first. But not the ceramic kind your phone is full of.
+For those, across every approval announcement I checked, there isn't a single plant.
 Up to a thousand of them in a phone like yours, and almost all of them shipped in.
 And no, Tata's new chip plant at Dholera won't fix this. A chip plant makes chips. Not these buckets, and not the bare board.
-That's the hardest layer to crack.
 
 Wait. Why is it so hard? We have the engineers. We have the money. Why not just build the plant?
 Let's look inside one of these capacitors, you and me.
@@ -65,7 +64,7 @@ That's why India cracked the outside first. And why the inside takes longer.
 Go one level deeper than the parts. Ask what makes them.
 The laser that drills the holes. The line that fills them with copper. The ovens that bake the ceramic. Even the pick and place machine.
 Each of those machines is a factory's real secret. So who makes them? Here the dining-table side has a point. Walk into most Indian plants today, and you'll find those machines came from abroad.
-In March twenty twenty six, the electronics secretary said the chances still open are, above all, in the machines.
+In March twenty twenty six, the electronics secretary said India's big opening now is, above all, in the machines.
 That same day, six firms in India were approved to start building such machines, Titan's engineering arm among them.
 It's a start. A small one.
 And there's a clock on it. The scheme's window for machine makers closes on the thirtieth of April, twenty twenty seven, unless it's extended.

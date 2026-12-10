@@ -32,3 +32,10 @@
 ## 10 DEC ~12:55 PM IST: NARRATION v2 APPROVED (owner: "Give click to copy, I do record")
 - One recording block (9,013 characters, under 10,000) given in the chat. Akash, Eleven v4, Creative 0.0, similarity 50%.
 - Next: the owner uploads the take (`upload_vo` job or Drive `vo/raw/`); take check, listen to every cue (Buttt, Hmm, Wait), A/B, owner approves audio.
+
+- **10 DEC ~3:00 PM IST: "Hmm" removed (owner: "not so good"); the gate now fails on it. Review panel rebuilt** from the
+  CAIIB course's listener review (owner: "look at CAIIB repo about review panel"): blind packs from `vo.txt` only, two
+  listeners each holding a belief (proud / doubter), a takeaway reader, gate 8+, four rounds
+  (`prompts/listener_review_v2.md`, `scripts/listener_pack.py`, PLAYBOOK §13.2). Narration v3 → v7 through four
+  rounds: clarity held at 7, flow 7 → 7.5, keep-watching 8, trust 8–8.5, takeaway 8/8; E37, E38 added (our calc).
+  **Next: owner approves v7 (and decides "Buttt"), then two recording blocks.**

@@ -1,3 +1,5 @@
+> **v7 (10 DEC 2026):** rebuilt through four rounds of the blind listener panel (`prompts/listener_review_v2.md`; `review/listener_round1_v3.md` … `listener_round4_v6.md`). `vo.txt` is the text to approve; the v3 notes below are history.
+
 # Narration v3 (v1, v2 kept in review/) · india-electronics-71-parts (10 DEC 2026)
 
 `vo.txt` v3: about 1,850 words, about 10 minutes. **Built on `research/audience_beliefs.md`** (owner, 10 DEC: feel ourselves as the audience first): the opening starts from the two lines the viewer already hears (99.2% made here; 'only assembly'), the brands he knows (Apple 2017 and iPhone 14, Samsung Noida, Xiaomi), and the secretary's 22–23% value added; each layer says which camp is right there; the landing gives the verdict for his dining-table argument at Akash's pace (LCH: 0.33 s a word with pauses). `spoken_english_check`,
