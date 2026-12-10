@@ -23,3 +23,10 @@ span), used because nothing licensed shows these real Indian plants (CLAUDE.md, 
   through an oven".
 - The capacitor photo (Wikimedia, CC BY 4.0): rate-limited from the cloud; queue via the phone.
 - Hindalco aluminium, the ministry, Samsung Noida, Apple Bengaluru: to make in our own animation or find on PIB.
+
+## Pexels (10 DEC, via the phone)
+| Clip | Verdict | Use |
+|---|---|---|
+| 6755161 open_phone (2560×1440, 12 s) | **USE** | the cold open: hands opening a phone on a bench, frame and board visible; also the close (reversed is not allowed: it would fake an action; use its first seconds as "putting back" only if it reads as closing) |
+| 7423951 board_macro (1440×2560, vertical) | **REJECT** | vertical; hand soldering a through-hole board, not a phone |
+| 7609195 board_glide (3840×2160, 23 s) | **USE for the old radio board only** | a power-supply board (big capacitors, transformer): right for "an old radio board… one sheet of copper", wrong for a phone motherboard |
