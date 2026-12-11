@@ -2,7 +2,7 @@
  "_why": "india-electronics-71-parts r01 (treatment.md, 'the repair bench'): seven tracks none of the last three films used (LCH, BrahMos, chip fab, grid). Small, mechanical and curious on the bench; the factories get the modern pulse; the hard layer (the bare board) gets doubt; the capacitor gets building-then-warm; the score gets reflection. About 24 dB under the voice in speech, up about 7 dB in pauses (owner-approved r03 balance, PLAYBOOK §12); levels from LCH, measured on the mix.",
  "bed_rms_db": -34.3,
  "duck_db": -15.5,
- "bus_filter": "highpass=f=90,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_filter": "highpass=f=30,bass=g=4:f=110:w=0.7,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
  "bus_rms_db": -34.3,
  "slots": [
   {
@@ -97,6 +97,36 @@
    "file": "assets/sfx/plant_hall.mp3",
    "gain_db": -47,
    "why": "the machines: TEAL's floor in Hosur"
+  },
+  {
+   "from": 0,
+   "to": "end",
+   "what": "sub_bed",
+   "gain_db": -29,
+   "why": "the felt low floor of the film (reference study, 11 DEC)"
+  }
+ ],
+ "_why_low": "11 DEC (owner's references): the music bus high-pass moved from 90 Hz to 30 Hz, a sub bed under the whole film, and suck-outs before four reveals; r01's sub-bass share was -38 dB against -11/-17 dB in the references.",
+ "suckouts": [
+  {
+   "at": "w:18:motherboard",
+   "len": 0.45,
+   "why": "'Its motherboard isn't': the promise lands"
+  },
+  {
+   "at": "w:63:seventy",
+   "len": 0.45,
+   "why": "71 kinds: the drawers fill"
+  },
+  {
+   "at": "w:72:bare",
+   "len": 0.5,
+   "why": "the bare board: the layer India nearly lost"
+  },
+  {
+   "at": "w:137:crack",
+   "len": 0.5,
+   "why": "the capacitor cracks"
   }
  ]
 }
