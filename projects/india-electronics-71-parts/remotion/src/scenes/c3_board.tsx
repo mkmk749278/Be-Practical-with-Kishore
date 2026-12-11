@@ -103,7 +103,7 @@ const Flow: React.FC<{at: number}> = ({at}) => {
 	const py = 330 + 200 * join;
 	return (
 		<Mat zoom={[1.0, 1.03]} dur={400}>
-			<OnMat x={-260 + 1080 * bIn + 1000 * out} y={560} w={300} h={240} scale={1.3}>
+			<OnMat x={300 + 520 * bIn + 1100 * out} y={560} w={300} h={240} scale={1.3}>
 				<Board parts={join} tone={join > 0.5 ? 'amber' : 'steel'} />
 			</OnMat>
 			{join < 1 ? (
@@ -194,8 +194,8 @@ export const c3: Part = {
 		lab(s0(62), s1(63) + 20, 'kinds', <>
 			<MatNumber at={w0(62, 'forty')} x={960} y={830} text="44 kinds · 2018–19" size={84} color={C.ink} />
 		</>),
-		lab(s0(63), s1(63) + 30, 'kinds71', <MatNumber at={w0(63, 'seventy')} x={960} y={930} text="71 kinds · 2025–26" size={84} color="#9ec9ea" />),
-		lab(s0(62), s1(63) + 30, 'drawer key', <Tag at={w0(62, 'electrical')} x={960} y={70} text="EACH DRAWER: ONE KIND OF ELECTRICAL GOOD" sub="LIT: CHINA SENDS MOST OF OUR IMPORTS" size={40} color="#4f8fc0" />),
+		lab(s0(63), Math.min(s1(63) + 30, s0(64)), 'kinds71', <MatNumber at={w0(63, 'seventy')} x={960} y={930} text="71 kinds · 2025–26" size={84} color="#9ec9ea" />),
+		lab(s0(62), Math.min(s1(63) + 30, s0(64)), 'drawer key', <Tag at={w0(62, 'electrical')} x={960} y={70} text="EACH DRAWER: ONE KIND OF ELECTRICAL GOOD" sub="LIT: CHINA SENDS MOST OF OUR IMPORTS" size={40} color="#4f8fc0" />),
 		lab(s0(64), s1(64) + 10, 'flow tags', <>
 			<Tag at={w0(64, 'bare')} x={500} y={200} text="BUY THE BARE BOARD" size={44} color={C.steel} />
 			<Tag at={w0(64, 'parts')} x={1420} y={200} text="BUY THE PARTS" size={44} color={C.steel} />
