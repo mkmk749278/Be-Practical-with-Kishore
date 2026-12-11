@@ -17,6 +17,16 @@ recording blocks i do record and provide you audio in the morning. After audio y
   (10.4 s a frame at 2560×1440, 128 samples): about 2,760 frames ≈ 8 GPU-hours ≈ US$6.4. Clips land in Drive
   `English/tejas-kaveri/renders/clips/<shot>_modal.mp4` → copy to `assets/media/clips/hero_<shot>.mp4`.
 
+## 12 DEC ~4:25 AM IST: Modal refused, heroes moved to the runners for the review cut
+- `modal-blender` run 48892186939 failed: "Workspace … has exceeded its spend limit". Raising the limit is paid: the
+  owner's decision. It also blocks the Modal voice enhance (the take can be used as recorded: LCH and BrahMos were).
+- The studio worker sat 40 min on the fetch job, so the session dispatched directly (the Actions API answered) and
+  removed its seven queued `gh_workflow` jobs.
+- **Review-quality heroes on the runners** (`blender-render.yml`, now fetching library models): 1280×720, 32
+  samples, 8-bit PNG; 20.8 s a frame measured; 8 runs, 17 runners (owner's cap 18). Frames to Drive
+  `renders/<shot>/`; slow shots at step 2 (interpolated to 60 fps when the clip is made). The 4K master's heroes need
+  Modal (owner) or a long runner run at 2560×1440.
+
 ## Next, in order
 1. Owner's take arrives (Drive `vo/raw/` or an `upload_vo` job) → `vo_take_check.py`, enhance on Modal, A/B,
    owner approves the audio → `vo_lock.py projects/tejas-kaveri --audio …` (replaces the provisional timing).
