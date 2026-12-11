@@ -28,6 +28,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   **plan v2 APPROVED by the owner 5 DEC (~10:05 PM IST)**: title "Kargil's Gunships Couldn't Climb. This Can.", thumbnails
   "THIS HIGH?" + "40% LESS AIR" + "BORN AT KARGIL"; **narration v2 APPROVED 5 DEC (~11:55 PM IST)**, rebuilt on height after the owner's "fresh every film" call; **audio APPROVED and locked 5 DEC (~11:25 PM IST), no enhance** (owner); picture and sound built overnight; r01–r03 720p reviewed, Gemini cut-audit fixes in; **4K master rendered and checked 6 DEC ~4:10 AM IST** (Drive `renders/lch_master_4k.mp4`); **on YouTube since about 6 DEC** (owner, 8 DEC; record its video id and Studio checks in `projects/lch-prachand/handoff.md`). **railway-wheel is parked** with its approved plan v2 (`projects/railway-wheel/handoff.md`); it returns
   after the subscriber goal.
+- **Retention audit (11 DEC, `projects/channel-research/2026-12-11/report.md`, PR #79):** first-minute and landing rules
+  adopted (§5.3); **the next weekly film after electronics is a 7–8 min length test** (owner, 11 DEC). Electronics keeps
+  its approved narration as recorded (owner declined the 0:21–0:34 cut).
 - **Next film (owner, 10 DEC): india-electronics-71-parts, reworked** (defence-first paused for this one film after the
   10 DEC audit: defence 0.9–2.0 subs per 1,000 views, rare earths 3.3, API 5.7; `projects/channel-research/2026-12-10/report.md`).
   Brief done, Gemini research requested on PR #76 (`projects/india-electronics-71-parts/handoff.md`).
@@ -104,9 +107,11 @@ against them, everything else pays that promise. **Decide early, build once.** E
 
 ## Story and narration (§5, §6, §7)
 - **The first minute:** a cold open inside a real moment (no logo or greeting); the first frame is the thumbnail's
-  subject and **sentence 1 confirms the thumbnail's promise**; the paradox by 0:25; the open loop by 0:45. Chapters of
-  2–4 minutes, each with a question, a turn, a payoff and a set piece. The landing: what it means for India today, then
-  the subscribe line, one real question and **"This is Be Practical with Kishore. Stay practical."** No mid-film
+  subject and **sentence 1 confirms the thumbnail's promise** without paying it; the paradox at 0:18–0:22; the open loop by 0:45;
+  **no step back (history, dates, context, lists) before 1:00 and no place card at 0:45** (owner, 11 DEC: our two
+  retention cliffs on 15 of 17 films). Chapters of
+  2–4 minutes, each with a question, a turn, a payoff and a set piece. The landing (at most 35 s from the payoff): what it means
+  for India today, the saying, then the subscribe line, one real question and **"This is Be Practical with Kishore. Stay practical."** No mid-film
   subscribe slate or pause: only a silent 3.5 s pill over moving footage, and the subscribe line at the end.
   **Shorts (owner, 1 DEC):** the weekly long film is the flagship; one vertical Short per film may follow 48–72 h
   later (a channel-manifesto or one-fact Short) with **its own narration written for the Short**, never a cut of the

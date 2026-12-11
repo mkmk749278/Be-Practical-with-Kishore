@@ -362,27 +362,42 @@ Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixe
   and attachment, our real problem (§1), needs a voice that surprises.
 
 ### 5.3 Shape and the first minute
-- **The topic sets the length,** about 10–16 minutes as a guide; every minute earns its place.
+- **The topic sets the length,** about 10–16 minutes as a guide; every minute earns its place. **Length test (owner,
+  11 DEC 2026):** the next weekly film runs 7–8 minutes, judged on average view and subscribers per 1,000 at 7 days
+  against the 9–11 min films. *Why:* average view sat at 2:30–4:15 on every film from 8:38 to 13:07 long.
 - **The first minute decides the film** (Studio, 2026-10-17): two thirds of the viewers we lose are gone by 0:45; the
   jet-engine curve fell from 47% to 33% across a welcome line, a logo sting and a title card at 0:25–0:45.
   - **0:00–0:08:** a cold open inside a real moment, motion from the first frame, no logo or greeting. The first frame
     shows the thumbnail's subject; **sentence 1 confirms the thumbnail's promise** (names or points to its object and
     its extreme) without answering it.
-  - **By 0:25 the paradox,** in the title's words. **By 0:45 the open loop:** what the viewer will understand by the
-    end (a named minute must be true in the final cut).
-  - No background, definitions or history in the first two minutes.
+  - **The paradox at 0:18–0:22,** in the title's words: the opening's strongest line sits on the cliff. **By 0:45 the
+    open loop:** what the viewer will understand by the end (a named minute must be true in the final cut).
+  - **No step back before 1:00 (owner, 11 DEC 2026):** from 0:15 to 1:00 the film stays in the present moment and raises
+    the stakes: no history, date, context, list of names or "you'll remember…"; the title's promise is paid at the
+    payoff, never in the first 20 s. No background or definitions in the first two minutes either.
+  - **No reset at 0:45 (owner, 11 DEC 2026):** the cold open flows into chapter 1 with no place or date card and no
+    "Let me take you to…"; a sound or a match cut carries the move, and the new place arrives mid-sentence.
+  - *Why (retention audit, `projects/channel-research/2026-12-11/report.md`):* the first minute is our weakest stretch
+    (relative retention 0.24–0.45 against similar-length videos; the middle holds at 0.35–0.55). On 15 of 17 films one
+    of the three steepest drops falls at 0:18–0:28, exactly where the voice stepped back (LCH −19 points at 0:21 on
+    "You'll remember Kargil, sixteen years earlier", after its promise was paid at 0:16), and a second drop at
+    0:44–0:49 where the cold open reset to a place card (Tejas −17 at 0:46).
 - **The promise check** (on the opening, before the rest is written; result at the top of `narration.md`): (1) from the
   title, thumbnail concept and sentence 1 alone, does a stranger know they clicked the right film? (2) is sentence 1
-  inside a moment, not a topic statement? (3) does the first frame show the thumbnail's subject? (4) paradox by 0:25,
-  loop by 0:45? (5) confirms without answering? (6) do the challenger titles and thumbnails still match sentence 1? A
+  inside a moment, not a topic statement? (3) does the first frame show the thumbnail's subject? (4) paradox at
+  0:18–0:22, loop by 0:45, and from `estimate_vo.py` timings no sentence between 0:15 and 1:00 that steps back? (5) confirms without answering? (6) do the challenger titles and thumbnails still match sentence 1? A
   failure is fixed in the opening, or in the package with the owner.
 - **Chapters of 2–4 minutes,** each a scene with its question, turn, payoff and set piece. A shape that suits the
   formula: the machine at work → the stress it lives under → the bottleneck → why India is stuck → who is solving it →
   what it means today. Every film finds its own order.
 - **The ending:** a climax, then a landing on what it means for India today, on an image and a feeling, never a
-  summary; the saying; who is solving it and the date to watch; the closing line (§1.3). The channel is named only in
+  summary; the saying, then **the subscribe line straight after it**; who is solving it and the date to watch; the
+  question; the closing line (§1.3). **From the payoff to the sign-off at most 35 s (owner, 11 DEC 2026).** *Why:* about
+  half of the viewers still there at 90% leave before the end (kept at the end 0.07–0.23), so the ask came to about one
+  starter in eight; earlier and shorter, more of them hear it. The channel is named only in
   the outro; a small logo bug sits in a corner throughout.
-- **Targets:** ≥ 65% still watching at 0:30, 50% at 1:00, average view ≥ 35%.
+- **Targets:** ≥ 65% still watching at 0:30, 50% at 1:00, relative retention in the first minute ≥ 0.45 (median 0.35
+  on 11 DEC 2026), average view ≥ 35%.
 - **Series:** a film that continues an earlier one reads its script first, keeps its numbers and claims rows, never
   contradicts it, and still stands alone (a 15–25 s recap; glimpses labelled `FROM AN EARLIER FILM`).
 
@@ -1128,7 +1143,8 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   **freeze title, thumbnail and description while a Browse seed wave is running** (impressions still climbing from
   Browse features), whatever the 24-hour rule below says.
 - **At 24 hours:** impressions over 1,500 and CTR under 2.5% → the challenger thumbnail (unless Test & Compare runs).
-- **At 7 and 28 days:** CTR and impressions by source, retention at 0:30 and 1:00 against §5.3, cliffs with what was on
+- **At 7 and 28 days:** CTR and impressions by source, retention at 0:30 and 1:00 and relative retention in the first
+  minute against §5.3 (`scripts/yt_audience.py <dir>`, all long films in one pull), cliffs with what was on
   screen, search terms; **subscribers per 1,000 views** (3 on 2026-11-11; first target 10) and **likes per 100 views**
   (target 2). Read every comment: objections into the next ledger, requests into the topic list, §1.2 updated. Low CTR
   with good retention: the package failed. High CTR with an early cliff: the opening broke the promise.
@@ -1147,7 +1163,7 @@ with a reason.
   win. (The 25 NOV mid-film remote line, "On the T-V? Just press Subscribe with your remote", and the 23 NOV QR phone
   bridge are retired.) Never tell the viewer which arrow to press: the button sits in a different place on
   different TVs.
-- **The landing ask, earned:** after the payoff, tied to what was just given and to the next film, never in an open
+- **The landing ask, earned:** right after the saying (§5.3), tied to what was just given and to the next film, never in an open
   loop, never begging (§1.3 item 9).
 - **No fixed day or time, ever (owner, 2026-11-23):** films go up when ready, usually 3–5 days apart, so no VO,
   comment, description or banner promises "every Sunday" or a clock time. *Why:* a promise the schedule can't keep
