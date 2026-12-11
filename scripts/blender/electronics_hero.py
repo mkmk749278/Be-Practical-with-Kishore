@@ -1,0 +1,963 @@
+"""Hero shots for india-electronics-71-parts, "the repair bench" in Cycles (owner + Gemini cut audit, 11 DEC: the flat
+2D phone, board, layer stack and capacitor "feel generic"; give the core visuals depth). Every shot is labelled OUR
+ILLUSTRATION in Remotion (the stack and the capacitor also NOT TO SCALE). Text never comes from here, except the
+print on the phone's own sticker.
+
+  .venv-blender/bin/python scripts/blender/electronics_hero.py --shot NAME --out DIR --frames a-b --step 1 [--w --h]
+
+The phone is a generic slab Android phone (no brand, no logo), 74.5 x 162.5 x 8.5 mm, lying face down on a teal ESD
+mat under a warm lamp. Its board is drawn from common teardown anatomy: dark solder mask, gold pads, stamped steel
+shield cans, the processor package, board-to-board connectors, and several hundred 0201/0402 capacitors (tan bodies,
+silver ends) clustered round the chips, as Murata describes (800-1,000 in a phone, claims E-rows). The layout is ours.
+
+Shots (60 fps; one-way eased moves, keyframed so Cycles blurs them):
+  back_off   (0-299)  S22: three-quarter view; the back cover lifts (60), turns and slides off right (60-200),
+                      showing the frame, battery and board; the camera settles on the board.
+  laid_out   (0-359)  S20 (and reversed, S163): the phone splits into its layers, which glide into a row on the mat
+                      (back cover, frame, battery, board: 60-300); the camera pulls back to see the row.
+  board_macro(0-479)  S40-41, S105: a low dolly across the populated board at grazing angle, shallow focus, the
+                      capacitors like grains of rice; rises to a three-quarter view at the end.
+  board_strip(0-299)  S55, S72: top-down on the board; every part lifts off (60-200, small ones first) and leaves the
+                      bare board with its gold pads.
+  stack      (0-719)  S82-89: a cut-open block of a ten-layer board: layers drop in one by one (0-240); a laser drills
+                      a via down through each pair (300-520) and copper fills it (330-560); at 600 one layer is laid
+                      off line, its via misses and the block above it reddens (scrap).
+  mlcc       (0-599)  S124-133: one capacitor on the mat (0-90); its front half slides away (90-210) showing the
+                      layers of metal in ceramic; the camera pushes in (210-330); one sheet bumps (380), two metal
+                      films touch and spark (430-470).
+  mlcc_bake  (0-299)  S134-137: the capacitor glows in the kiln, shrinks about a tenth (40-180), and a crack runs
+                      through it (200-260).
+  still_*    (0)      plates for the bench: still_back (phone face down, sticker), still_frame (the bare frame),
+                      still_board (board out, on the mat), still_bare (bare board), still_row (the four layers).
+  sprite_*   (0)      transparent cut-outs for the tray: sprite_case, sprite_board, sprite_bare, sprite_caps.
+Deterministic: fixed seeds, no simulation.
+"""
+import math
+import os
+import random
+import sys
+
+import bpy
+from mathutils import Vector
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import catapult_hero2 as K  # noqa: E402
+from catapult_hero2 import aim_cam, args, box, keys, light, mat, render, setup, smooth, track_cam, track_obj  # noqa
+
+PW, PL, PT = 0.0745, 0.1625, 0.0085      # phone, metres
+MAT_Z = 0.0
+TEAL = (0.035, 0.20, 0.19)
+
+
+# ---------------------------------------------------------------- materials
+def mats():
+    M = {}
+    M["mask"] = None  # board materials are made per board (they carry its pad image)
+    M["alu"] = mat("alu", (0.80, 0.82, 0.84), 0.32, metal=1.0)
+    M["alu_dark"] = mat("alu_dark", (0.30, 0.31, 0.33), 0.55, metal=1.0)
+    M["glass_back"] = mat("glass_back", (0.016, 0.020, 0.024), 0.22, coat=0.6)
+    M["glass_front"] = mat("glass_front", (0.005, 0.005, 0.006), 0.05, coat=1.0)
+    M["lens"] = mat("lens", (0.01, 0.01, 0.012), 0.03, coat=1.0)
+    M["lens_ring"] = mat("lens_ring", (0.6, 0.62, 0.65), 0.25, metal=1.0)
+    M["steel"] = mat("steel", (0.78, 0.79, 0.80), 0.22, metal=1.0)
+    M["epoxy"] = mat("epoxy", (0.025, 0.026, 0.028), 0.55)
+    M["die"] = mat("die", (0.35, 0.37, 0.40), 0.18, metal=1.0)
+    M["cap_body"] = mat("cap_body", (0.20, 0.13, 0.07), 0.55)
+    M["cap_body2"] = mat("cap_body2", (0.14, 0.11, 0.07), 0.55)
+    M["cap_end"] = mat("cap_end", (0.82, 0.82, 0.80), 0.25, metal=1.0)
+    M["res_body"] = mat("res_body", (0.02, 0.02, 0.022), 0.5)
+    M["conn"] = mat("conn", (0.03, 0.03, 0.035), 0.45)
+    M["gold"] = mat("gold", (1.0, 0.72, 0.36), 0.22, metal=1.0)
+    M["batt"] = mat("batt", (0.03, 0.035, 0.04), 0.42)
+    M["batt_label"] = mat("batt_label", (0.30, 0.31, 0.33), 0.45, metal=0.5)
+    M["flex"] = mat("flex", (0.55, 0.30, 0.06), 0.35)
+    M["sticker"] = mat("sticker", (0.86, 0.84, 0.78), 0.55)
+    M["foam"] = mat("foam", (0.02, 0.02, 0.02), 0.9)
+    return M
+
+
+def esd_mat():
+    """the teal ESD mat: soft rubber with a faint grid of dots and handling marks"""
+    m = bpy.data.materials.new("esd")
+    m.use_nodes = True
+    nt, p = m.node_tree, K._bsdf(m)
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 40.0
+    nz.inputs["Detail"].default_value = 8
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    ramp = nt.nodes.new("ShaderNodeMapRange")
+    ramp.inputs["To Min"].default_value = 0.85
+    ramp.inputs["To Max"].default_value = 1.12
+    nt.links.new(nz.outputs["Fac"], ramp.inputs["Value"])
+    mix = nt.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.blend_type = "MULTIPLY"
+    mix.inputs["Factor"].default_value = 1.0
+    mix.inputs[6].default_value = (*TEAL, 1)
+    cr = nt.nodes.new("ShaderNodeCombineColor")
+    for k in ("Red", "Green", "Blue"):
+        nt.links.new(ramp.outputs["Result"], cr.inputs[k])
+    nt.links.new(cr.outputs["Color"], mix.inputs[7])
+    nt.links.new(mix.outputs[2], p.inputs["Base Color"])
+    # rubber sheen that varies with wear
+    n2 = nt.nodes.new("ShaderNodeTexNoise")
+    n2.inputs["Scale"].default_value = 3.0
+    nt.links.new(tc.outputs["Object"], n2.inputs["Vector"])
+    r2 = nt.nodes.new("ShaderNodeMapRange")
+    r2.inputs["To Min"].default_value = 0.55
+    r2.inputs["To Max"].default_value = 0.8
+    nt.links.new(n2.outputs["Fac"], r2.inputs["Value"])
+    nt.links.new(r2.outputs["Result"], p.inputs["Roughness"])
+    bump = nt.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.15
+    bump.inputs["Distance"].default_value = 0.0004
+    nt.links.new(nz.outputs["Fac"], bump.inputs["Height"])
+    nt.links.new(bump.outputs["Normal"], p.inputs["Normal"])
+    return m
+
+
+def stage(sc, a, lamp=1.0, haze=False):
+    """the bench: the mat, the lamp (warm key from upper left), a cool fill, the studio HDRI dimmed"""
+    K.world_hdri(sc, "studio_small_09", strength=0.08, rot=1.2, bg_strength=0.0)
+    bpy.ops.mesh.primitive_plane_add(size=3.0, location=(0, 0, MAT_Z))
+    pl = bpy.context.object
+    pl.name = "esd mat"
+    pl.data.materials.append(esd_mat())
+    light("AREA", (-0.35, 0.30, 0.55), (0, 0, 0), 9 * lamp, (1.0, 0.84, 0.64), size=0.22)
+    light("AREA", (0.45, -0.25, 0.30), (0, 0, 0), 1.6 * lamp, (0.70, 0.85, 1.0), size=0.6)
+    light("AREA", (0.10, 0.60, 0.15), (0, 0, 0.01), 1.2 * lamp, (1.0, 0.95, 0.9), size=0.4)  # rim along the edges
+    sc.view_settings.look = "AgX - Medium High Contrast"
+    return pl
+
+
+# ---------------------------------------------------------------- geometry helpers
+def rrect(name, w, l, h, r, m, loc=(0, 0, 0), segs=10):
+    """a rounded-corner slab (w along x, l along y), bottom at loc z"""
+    pts = []
+    for cx, cy, a0 in ((w / 2 - r, l / 2 - r, 0), (-w / 2 + r, l / 2 - r, 90), (-w / 2 + r, -l / 2 + r, 180), (w / 2 - r, -l / 2 + r, 270)):
+        for k in range(segs + 1):
+            t = math.radians(a0 + 90 * k / segs)
+            pts.append((cx + r * math.cos(t), cy + r * math.sin(t)))
+    n = len(pts)
+    v = [(x, y, 0) for x, y in pts] + [(x, y, h) for x, y in pts]
+    f = [tuple(range(n - 1, -1, -1)), tuple(range(n, 2 * n))] + [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)]
+    o = K.mesh_obj(name, v, f, m)
+    o.location = loc
+    K.finish(o, bevel=min(h, r) * 0.25, smooth_angle=40)
+    return o
+
+
+def ring(name, w, l, h, r, wall, m, loc=(0, 0, 0), segs=10):
+    """a rounded-rectangle wall (the phone's frame), bottom at loc z"""
+    def outline(w, l, r):
+        pts = []
+        for cx, cy, a0 in ((w / 2 - r, l / 2 - r, 0), (-w / 2 + r, l / 2 - r, 90), (-w / 2 + r, -l / 2 + r, 180), (w / 2 - r, -l / 2 + r, 270)):
+            for k in range(segs + 1):
+                t = math.radians(a0 + 90 * k / segs)
+                pts.append((cx + r * math.cos(t), cy + r * math.sin(t)))
+        return pts
+    o_, i_ = outline(w, l, r), outline(w - 2 * wall, l - 2 * wall, max(r - wall, 0.0005))
+    n = len(o_)
+    v = [(x, y, 0) for x, y in o_] + [(x, y, h) for x, y in o_] + [(x, y, 0) for x, y in i_] + [(x, y, h) for x, y in i_]
+    f = []
+    for i in range(n):
+        j = (i + 1) % n
+        f += [(i, j, n + j, n + i), (2 * n + j, 2 * n + i, 3 * n + i, 3 * n + j), (n + i, n + j, 3 * n + j, 3 * n + i), (j, i, 2 * n + i, 2 * n + j)]
+    o = K.mesh_obj(name, v, f, m)
+    o.location = loc
+    K.finish(o, bevel=wall * 0.3, smooth_angle=40)
+    return o
+
+
+def recenter(o):
+    """move a baked mesh's origin to its centre (K.box bakes location into the mesh)"""
+    me = o.data
+    c = sum((v.co for v in me.vertices), Vector()) / max(1, len(me.vertices))
+    for v in me.vertices:
+        v.co -= c
+    o.location = o.location + c
+    return o
+
+
+def link(name, mesh, loc, rot=(0, 0, 0), par=None):
+    o = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(o)
+    o.location = loc
+    o.rotation_euler = rot
+    if par is not None:
+        o.parent = par
+    return o
+
+
+def chip_mesh(name, w, l, h, body, ends, endfrac=0.22):
+    """an 0201/0402 chip part as one mesh: body in the middle, metal end caps (two materials)"""
+    bpy.ops.mesh.primitive_cube_add(size=1)
+    o = bpy.context.object
+    o.scale = (w, l, h)
+    bpy.ops.object.transform_apply(scale=True)
+    me = o.data
+    me.name = name
+    me.materials.append(body)
+    me.materials.append(ends)
+    import bmesh
+    bm = bmesh.new()
+    bm.from_mesh(me)
+    for cut in (-l / 2 + l * endfrac, l / 2 - l * endfrac):
+        bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, cut, 0), plane_no=(0, 1, 0))
+    for fc in bm.faces:
+        c = fc.calc_center_median()
+        fc.material_index = 1 if abs(c.y) > l / 2 - l * endfrac - 1e-7 else 0
+    bm.to_mesh(me)
+    bm.free()
+    b = o.modifiers.new("bevel", "BEVEL")
+    b.width = min(w, h) * 0.12
+    b.segments = 2
+    bpy.context.view_layer.objects.active = o
+    bpy.ops.object.modifier_apply(modifier="bevel")
+    for p in me.polygons:
+        p.use_smooth = True
+    me.set_sharp_from_angle(angle=math.radians(40))
+    bpy.data.objects.remove(o)
+    return me
+
+
+def box_mesh(name, w, l, h, m, bevel=0.0):
+    bpy.ops.mesh.primitive_cube_add(size=1)
+    o = bpy.context.object
+    o.scale = (w, l, h)
+    bpy.ops.object.transform_apply(scale=True)
+    me = o.data
+    me.name = name
+    me.materials.append(m)
+    bpy.data.objects.remove(o)
+    return me
+
+
+# ---------------------------------------------------------------- the board
+BOARD = dict(w=0.062, l=0.056, t=0.0008)
+
+
+def board_layout(seed=7):
+    """parts as (kind, x, y, rot, size) in board coordinates (metres, origin at the board's centre)"""
+    rnd = random.Random(seed)
+    W, L = BOARD["w"], BOARD["l"]
+    parts = []
+    big = [  # kind, x, y, w, l
+        ("soc", -0.004, 0.004, 0.0125, 0.0125),
+        ("shield", 0.018, 0.012, 0.020, 0.024),
+        ("shield", -0.019, -0.017, 0.018, 0.016),
+        ("ic", 0.012, -0.015, 0.0065, 0.0065),
+        ("ic", -0.022, 0.014, 0.005, 0.004),
+        ("ic", 0.003, -0.020, 0.004, 0.004),
+        ("conn", -0.026, 0.0, 0.0028, 0.010),
+        ("conn", 0.026, -0.006, 0.0028, 0.008),
+        ("conn", 0.004, 0.024, 0.009, 0.0028),
+        ("pad_row", 0.021, -0.024, 0.012, 0.002),
+    ]
+    rects = []
+    for k, x, y, w, l in big:
+        parts.append((k, x, y, 0.0, (w, l)))
+        rects.append((x - w / 2 - 0.0006, y - l / 2 - 0.0006, x + w / 2 + 0.0006, y + l / 2 + 0.0006))
+    holes = [(-0.028, 0.025), (0.028, 0.025), (-0.028, -0.025), (0.028, -0.025)]
+    for hx, hy in holes:
+        rects.append((hx - 0.0025, hy - 0.0025, hx + 0.0025, hy + 0.0025))
+
+    def free(x0, y0, x1, y1):
+        if x0 < -W / 2 + 0.0012 or x1 > W / 2 - 0.0012 or y0 < -L / 2 + 0.0012 or y1 > L / 2 - 0.0012:
+            return False
+        return all(x1 < a or x0 > c or y1 < b or y0 > d for a, b, c, d in rects)
+
+    # capacitors and resistors gather round the chips, in short rows, the way a phone board packs them
+    centres = [(-0.004, 0.004, 0.011), (0.012, -0.015, 0.0065), (-0.022, 0.014, 0.0045), (0.003, -0.020, 0.004), (0.018, 0.012, 0.014), (-0.019, -0.017, 0.012)]
+    tries = 0
+    while len(parts) < 760 and tries < 60000:
+        tries += 1
+        cx, cy, rad = rnd.choice(centres)
+        ang = rnd.uniform(0, 2 * math.pi)
+        d = rad * 0.55 + abs(rnd.gauss(0, 0.004)) + 0.001
+        x, y = cx + d * math.cos(ang), cy + d * math.sin(ang)
+        kind = rnd.choices(["c0201", "c0402", "r0201", "c0603"], [0.55, 0.25, 0.15, 0.05])[0]
+        w, l = {"c0201": (0.0003, 0.0006), "c0402": (0.0005, 0.001), "r0201": (0.0003, 0.0006), "c0603": (0.0008, 0.0016)}[kind]
+        rot = rnd.choice([0.0, math.pi / 2])
+        ex, ey = (w, l) if rot == 0 else (l, w)
+        g = 0.00018
+        x, y = round(x / 0.0004) * 0.0004, round(y / 0.0004) * 0.0004  # placed on a grid, like a real layout
+        r_ = (x - ex / 2 - g, y - ey / 2 - g, x + ex / 2 + g, y + ey / 2 + g)
+        if free(*r_):
+            parts.append((kind, x, y, rot, (w, l)))
+            rects.append(r_)
+    return parts, holes
+
+
+def board_images(parts, holes, res=4096, seed=3):
+    """the board's own artwork: solder mask with faint traces, gold pads under every part, silkscreen marks.
+    Returns (colour image path, metal-mask image path), cached by layout."""
+    from PIL import Image, ImageDraw
+    out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "library", "_cache", "tex")
+    os.makedirs(out, exist_ok=True)
+    pc, pm = os.path.join(out, f"elec_board_col_{res}.png"), os.path.join(out, f"elec_board_metal_{res}.png")
+    if os.path.exists(pc) and os.path.exists(pm):
+        return pc, pm
+    W, L = BOARD["w"], BOARD["l"]
+    sx, sy = res / W, res / L
+    rnd = random.Random(seed)
+    col = Image.new("RGB", (res, res), (8, 26, 16))
+    met = Image.new("L", (res, res), 0)
+    dc, dm = ImageDraw.Draw(col), ImageDraw.Draw(met)
+
+    def P(x, y):
+        return ((x + W / 2) * sx, (L / 2 - y) * sy)
+
+    # traces: faint raised copper under the mask, Manhattan runs with 45-degree turns
+    for _ in range(900):
+        x, y = rnd.uniform(-W / 2, W / 2), rnd.uniform(-L / 2, L / 2)
+        pts = [P(x, y)]
+        for _ in range(rnd.randint(2, 5)):
+            d = rnd.uniform(0.001, 0.008)
+            k = rnd.choice([(1, 0), (0, 1), (-1, 0), (0, -1), (0.707, 0.707), (-0.707, 0.707)])
+            x, y = x + k[0] * d, y + k[1] * d
+            pts.append(P(x, y))
+        dc.line(pts, fill=(22, 52, 36), width=max(2, int(0.00012 * sx)))
+    # vias: small rings
+    for _ in range(1400):
+        x, y = P(rnd.uniform(-W / 2, W / 2), rnd.uniform(-L / 2, L / 2))
+        r = 0.00011 * sx
+        dc.ellipse((x - r, y - r, x + r, y + r), fill=(30, 60, 40))
+    gold = (196, 150, 70)
+    for kind, x, y, rot, (w, l) in parts:
+        if kind.startswith(("c", "r")):
+            ew, el = (w * 1.15, l * 0.32)
+            for s in (-1, 1):
+                ox, oy = (0, s * l * 0.42) if rot == 0 else (s * l * 0.42, 0)
+                pw, pl = (ew, el) if rot == 0 else (el, ew)
+                a, b = P(x + ox - pw / 2, y + oy + pl / 2)
+                c, d = P(x + ox + pw / 2, y + oy - pl / 2)
+                dc.rectangle((a, b, c, d), fill=gold)
+                dm.rectangle((a, b, c, d), fill=255)
+        elif kind == "soc":
+            for i in range(26):
+                for j in range(26):
+                    px, py = x - w / 2 + (i + 0.5) * w / 26, y - l / 2 + (j + 0.5) * l / 26
+                    a, b = P(px, py)
+                    r = 0.00014 * sx
+                    dc.ellipse((a - r, b - r, a + r, b + r), fill=gold)
+                    dm.ellipse((a - r, b - r, a + r, b + r), fill=255)
+        elif kind in ("shield",):
+            # the shield's solder fence: a gold frame
+            a, b = P(x - w / 2 - 0.0003, y + l / 2 + 0.0003)
+            c, d = P(x + w / 2 + 0.0003, y - l / 2 - 0.0003)
+            dc.rectangle((a, b, c, d), outline=gold, width=int(0.0005 * sx))
+            dm.rectangle((a, b, c, d), outline=255, width=int(0.0005 * sx))
+            # what sits under the shield (visible on the bare board)
+            for _ in range(60):
+                px, py = rnd.uniform(x - w / 2 + 0.001, x + w / 2 - 0.001), rnd.uniform(y - l / 2 + 0.001, y + l / 2 - 0.001)
+                a, b = P(px - 0.0003, py + 0.00015)
+                c, d = P(px + 0.0003, py - 0.00015)
+                dc.rectangle((a, b, c, d), fill=gold)
+                dm.rectangle((a, b, c, d), fill=255)
+        elif kind in ("ic", "conn", "pad_row"):
+            n = 10 if kind != "pad_row" else 6
+            horiz = w >= l
+            for i in range(n):
+                t = (i + 0.5) / n
+                for s in (-1, 1):
+                    if kind == "pad_row":
+                        px, py = x - w / 2 + t * w, y
+                        pw, pl = w / n * 0.7, l
+                    elif horiz:
+                        px, py = x - w / 2 + t * w, y + s * l * 0.45
+                        pw, pl = w / n * 0.55, l * 0.25
+                    else:
+                        px, py = x + s * w * 0.45, y - l / 2 + t * l
+                        pw, pl = w * 0.25, l / n * 0.55
+                    a, b = P(px - pw / 2, py + pl / 2)
+                    c, d = P(px + pw / 2, py - pl / 2)
+                    dc.rectangle((a, b, c, d), fill=gold)
+                    dm.rectangle((a, b, c, d), fill=255)
+            # silkscreen outline
+            a, b = P(x - w / 2 - 0.0005, y + l / 2 + 0.0005)
+            c, d = P(x + w / 2 + 0.0005, y - l / 2 - 0.0005)
+            dc.rectangle((a, b, c, d), outline=(150, 160, 150), width=3)
+    for hx, hy in holes:
+        a, b = P(hx, hy)
+        r1, r2 = 0.0021 * sx, 0.0010 * sx
+        dc.ellipse((a - r1, b - r1, a + r1, b + r1), fill=gold)
+        dm.ellipse((a - r1, b - r1, a + r1, b + r1), fill=255)
+        dc.ellipse((a - r2, b - r2, a + r2, b + r2), fill=(8, 8, 8))
+        dm.ellipse((a - r2, b - r2, a + r2, b + r2), fill=0)
+    col.save(pc)
+    met.save(pm)
+    return pc, pm
+
+
+def board_material(pc, pm):
+    m = bpy.data.materials.new("board")
+    m.use_nodes = True
+    nt, p = m.node_tree, K._bsdf(m)
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    ic = nt.nodes.new("ShaderNodeTexImage")
+    ic.image = bpy.data.images.load(pc, check_existing=True)
+    im = nt.nodes.new("ShaderNodeTexImage")
+    im.image = bpy.data.images.load(pm, check_existing=True)
+    im.image.colorspace_settings.name = "Non-Color"
+    for n in (ic, im):
+        nt.links.new(tc.outputs["UV"], n.inputs["Vector"])
+    nt.links.new(ic.outputs["Color"], p.inputs["Base Color"])
+    nt.links.new(im.outputs["Color"], p.inputs["Metallic"])
+    rr = nt.nodes.new("ShaderNodeMapRange")
+    rr.inputs["To Min"].default_value = 0.38   # matte-ish mask
+    rr.inputs["To Max"].default_value = 0.2    # bright pads
+    nt.links.new(im.outputs["Color"], rr.inputs["Value"])
+    nt.links.new(rr.outputs["Result"], p.inputs["Roughness"])
+    p.inputs["Coat Weight"].default_value = 0.12
+    p.inputs["Coat Roughness"].default_value = 0.25
+    bump = nt.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.25
+    bump.inputs["Distance"].default_value = 0.00003
+    nt.links.new(ic.outputs["Color"], bump.inputs["Height"])
+    nt.links.new(bump.outputs["Normal"], p.inputs["Normal"])
+    return m
+
+
+def build_board(M, name="board", parts_on=True, loc=(0, 0, 0)):
+    """the main logic board; returns (root empty, board slab, [part objects with their kind])"""
+    parts, holes = board_layout()
+    pc, pm = board_images(parts, holes)
+    root = bpy.data.objects.new(name, None)
+    bpy.context.collection.objects.link(root)
+    root.location = loc
+    W, L, T = BOARD["w"], BOARD["l"], BOARD["t"]
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, T / 2))
+    slab = bpy.context.object
+    slab.name = name + " slab"
+    slab.scale = (W, L, T)
+    bpy.ops.object.transform_apply(scale=True)
+    # UVs: top face maps the artwork; the edges show the mask colour
+    me = slab.data
+    uv = me.uv_layers.new(name="UV")
+    for poly in me.polygons:
+        for li in poly.loop_indices:
+            v = me.vertices[me.loops[li].vertex_index].co
+            uv.data[li].uv = ((v.x + W / 2) / W, (v.y + L / 2) / L)
+    me.materials.append(board_material(pc, pm))
+    slab.parent = root
+    for hx, hy in holes:
+        c = K.cyl("hole", (hx, hy, T / 2), 0.001, T * 3, M["foam"], verts=24)
+        c.hide_render = True
+        K.boolean(slab, c)
+    objs = []
+    if not parts_on:
+        return root, slab, objs
+    meshes = {
+        "c0201": chip_mesh("c0201", 0.0003, 0.0006, 0.0003, M["cap_body"], M["cap_end"]),
+        "c0402": chip_mesh("c0402", 0.0005, 0.001, 0.0005, M["cap_body"], M["cap_end"]),
+        "c0603": chip_mesh("c0603", 0.0008, 0.0016, 0.0008, M["cap_body2"], M["cap_end"]),
+        "r0201": chip_mesh("r0201", 0.0003, 0.0006, 0.00025, M["res_body"], M["cap_end"]),
+    }
+    rnd = random.Random(11)
+    for kind, x, y, rot, (w, l) in parts:
+        z = T
+        if kind in meshes:
+            h = {"c0201": 0.0003, "c0402": 0.0005, "c0603": 0.0008, "r0201": 0.00025}[kind]
+            o = link(kind, meshes[kind], (x, y, z + h / 2), (0, 0, rot), root)
+            objs.append((kind, o))
+        elif kind == "soc":
+            sub = K.box("soc sub", (x, y, z + 0.0004), (w, l, 0.0008), M["gold"], bevel=0.00005)
+            sub.data.materials[0] = mat("soc_sub", (0.10, 0.14, 0.10), 0.4)
+            top = K.box("soc top", (x, y, z + 0.0013), (w * 0.86, l * 0.86, 0.001), M["epoxy"], bevel=0.0002)
+            for o in (sub, top):
+                recenter(o)
+                o.parent = root
+                objs.append((kind, o))
+        elif kind == "shield":
+            o = shield(M, w, l, 0.0011, (x, y, z), None)
+            recenter(o)
+            o.parent = root
+            objs.append((kind, o))
+        elif kind == "ic":
+            o = recenter(K.box("ic", (x, y, z + 0.00035), (w, l, 0.0007), M["epoxy"], bevel=0.00008))
+            o.parent = root
+            objs.append((kind, o))
+        elif kind == "conn":
+            o = recenter(K.box("conn", (x, y, z + 0.0005), (w, l, 0.001), M["conn"], bevel=0.0001))
+            o.parent = root
+            objs.append((kind, o))
+            horiz = w >= l
+            n = 10
+            for i in range(n):
+                t = (i + 0.5) / n
+                for s in (-1, 1):
+                    px, py = (x - w / 2 + t * w, y + s * l * 0.52) if horiz else (x + s * w * 0.52, y - l / 2 + t * l)
+                    pin = K.box("pin", (px, py, z + 0.00015), (0.0003 if horiz else 0.0006, 0.0006 if horiz else 0.0003, 0.0003), M["gold"])
+                    recenter(pin)
+                    pin.parent = root
+                    objs.append((kind, pin))
+    return root, slab, objs
+
+
+def shield(M, w, l, h, loc, par):
+    """a stamped steel shield can: a shallow lidded box with a dimple field and a fence of fingers"""
+    x, y, z = loc
+    o = K.box("shield", (x, y, z + h / 2), (w, l, h), M["steel"], bevel=0.00025)
+    o.parent = par
+    m = bpy.data.materials.new("shield_dimples")
+    m.use_nodes = True
+    nt, p = m.node_tree, K._bsdf(m)
+    p.inputs["Base Color"].default_value = (0.36, 0.37, 0.38, 1)
+    p.inputs["Metallic"].default_value = 1.0
+    p.inputs["Roughness"].default_value = 0.26
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    vor = nt.nodes.new("ShaderNodeTexVoronoi")
+    vor.inputs["Scale"].default_value = 450.0
+    nt.links.new(tc.outputs["Object"], vor.inputs["Vector"])
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 4000.0
+    nz.inputs["Detail"].default_value = 2
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    rr = nt.nodes.new("ShaderNodeMapRange")
+    rr.inputs["To Min"].default_value = 0.40
+    rr.inputs["To Max"].default_value = 0.48
+    nt.links.new(nz.outputs["Fac"], rr.inputs["Value"])
+    nt.links.new(rr.outputs["Result"], p.inputs["Roughness"])
+    bump = nt.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.5
+    bump.inputs["Distance"].default_value = 0.00006
+    nt.links.new(vor.outputs["Distance"], bump.inputs["Height"])
+    nt.links.new(bump.outputs["Normal"], p.inputs["Normal"])
+    o.data.materials[0] = m
+    return o
+
+
+# ---------------------------------------------------------------- the phone
+def build_phone(M, sticker=True):
+    """returns dict of layer roots: back, frame (with the screen), battery, board, sub"""
+    L = {}
+    # frame and screen
+    fr = bpy.data.objects.new("frame", None)
+    bpy.context.collection.objects.link(fr)
+    scr = rrect("screen", PW - 0.0008, PL - 0.0008, 0.0012, 0.0085, M["glass_front"])
+    scr.parent = fr
+    wall = ring("frame wall", PW, PL, PT - 0.0008, 0.0095, 0.0021, M["alu"])
+    wall.parent = fr
+    plate = rrect("mid plate", PW - 0.003, PL - 0.003, 0.0007, 0.008, M["alu_dark"], loc=(0, 0, 0.0016))
+    plate.parent = fr
+    for i, (bx, by) in enumerate(((PW / 2, 0.035), (PW / 2, 0.015), (PW / 2, -0.004))):
+        b = K.box("button", (bx + 0.0004, by, PT / 2 - 0.0004), (0.0012, 0.012 if i else 0.008, 0.0022), M["alu"], bevel=0.0004)
+        b.parent = fr
+    # the USB-C port and speaker holes on the bottom edge
+    port = K.box("usb", (0, -PL / 2 + 0.0008, PT / 2 - 0.0004), (0.009, 0.0025, 0.0032), M["foam"], bevel=0.0012)
+    port.parent = fr
+    for k in range(6):
+        h = K.cyl("grille", (0.012 + k * 0.0022, -PL / 2 + 0.0006, PT / 2 - 0.0004), 0.0006, 0.002, M["foam"], rot=(math.pi / 2, 0, 0), verts=16)
+        h.parent = fr
+    L["frame"] = fr
+    # battery
+    bt = bpy.data.objects.new("battery", None)
+    bpy.context.collection.objects.link(bt)
+    bb = rrect("battery body", 0.058, 0.080, 0.0045, 0.002, M["batt"], loc=(0, -0.026, 0.0024))
+    bb.parent = bt
+    bl = rrect("battery label", 0.044, 0.050, 0.0002, 0.001, M["batt_label"], loc=(0, -0.022, 0.0069))
+    bl.parent = bt
+    L["battery"] = bt
+    # boards
+    root, slab, objs = build_board(M, "board", True, loc=(0, 0.044, 0.0024))
+    L["board"] = root
+    L["board_parts"] = objs
+    sub = bpy.data.objects.new("sub", None)
+    bpy.context.collection.objects.link(sub)
+    sb = K.box("sub slab", (0, -0.071, 0.0028), (0.060, 0.012, 0.0008), mat("sub_mask", (0.05, 0.13, 0.09), 0.38, coat=0.3))
+    sb.parent = sub
+    for k in range(14):
+        c = K.box("sub cap", (-0.024 + k * 0.0035, -0.068, 0.0034), (0.0005, 0.001, 0.0005), M["cap_body"])
+        c.parent = sub
+    L["sub"] = sub
+    # back cover with its camera island (the outside face up, +z)
+    bk = bpy.data.objects.new("back", None)
+    bpy.context.collection.objects.link(bk)
+    g = rrect("back glass", PW - 0.0002, PL - 0.0002, 0.0008, 0.0094, M["glass_back"], loc=(0, 0, PT - 0.0008))
+    g.parent = bk
+    isl = rrect("camera island", 0.024, 0.036, 0.0013, 0.006, M["glass_back"], loc=(-0.020, 0.054, PT))
+    isl.parent = bk
+    for k, (cx, cy) in enumerate(((-0.020, 0.064), (-0.020, 0.050))):
+        r1 = K.cyl("lens ring", (cx, cy, PT + 0.0016), 0.0055, 0.0008, M["lens_ring"], verts=64, bevel=0.0002)
+        r2 = K.cyl("lens", (cx, cy, PT + 0.0020), 0.0042, 0.0004, M["lens"], verts=64)
+        r1.parent, r2.parent = bk, bk
+    fl = K.cyl("flash", (-0.012, 0.057, PT + 0.0013), 0.0016, 0.0004, mat("flash", (0.9, 0.85, 0.6), 0.2), verts=32)
+    fl.parent = bk
+    if sticker:
+        st = rrect("sticker", 0.030, 0.012, 0.00008, 0.0008, M["sticker"], loc=(0.0, -0.050, PT))
+        st.parent = bk
+        txt(st, "MADE IN INDIA", (0.0, -0.0485, PT + 0.00009), 0.0032, bk)
+        txt(st, "MODEL  ·  IMEI  ·  ··········", (0.0, -0.0530, PT + 0.00009), 0.0013, bk)
+    L["back"] = bk
+    return L
+
+
+def txt(_, body, loc, size, par):
+    """the sticker's printed line (the one place a word is part of the object itself)"""
+    bpy.ops.object.text_add(location=loc)
+    t = bpy.context.object
+    t.data.body = body
+    t.data.size = size
+    t.data.align_x = "CENTER"
+    t.data.align_y = "CENTER"
+    t.data.materials.append(mat("ink", (0.04, 0.04, 0.05), 0.6))
+    t.parent = par
+    return t
+
+
+# ---------------------------------------------------------------- shots
+def frame_scene(a, exposure=0.0):
+    sc, cam = setup(a, exposure)
+    sc.cycles.caustics_reflective = False
+    sc.cycles.caustics_refractive = False
+    cam.data.clip_start = 0.0005
+    return sc, cam
+
+
+def shot_back_off(a):
+    sc, cam = frame_scene(a)
+    stage(sc, a)
+    M = mats()
+    L = build_phone(M)
+    bk = L["back"]
+    tracked = track_cam(cam) + track_obj(bk, props=("location", "rotation_euler"))
+
+    def fn(f):
+        lift = keys(f, [(60, 0.0), (110, 0.018)])
+        slide = keys(f, [(90, 0.0), (210, 0.20)])
+        bk.location = (slide, 0.02 * smooth((f - 90) / 120), lift + 0.03 * math.sin(math.pi * min(1, max(0, (f - 90) / 120))))
+        bk.rotation_euler = (0, keys(f, [(70, 0.0), (200, -0.35)]), keys(f, [(90, 0.0), (210, 0.25)]))
+        cl = keys(f, [(0, (0.15, -0.27, 0.24)), (299, (0.08, -0.15, 0.17))])
+        aim = keys(f, [(0, (0.0, 0.0, 0.004)), (299, (0.0, 0.030, 0.004))])
+        aim_cam(cam, cl, aim, keys(f, [(0, 50.0), (299, 58.0)]), fstop=2.8)
+    render(sc, a, fn, tracked)
+
+
+ROW_X = (-0.135, -0.045, 0.045, 0.135)
+
+
+def shot_laid_out(a):
+    sc, cam = frame_scene(a)
+    stage(sc, a)
+    M = mats()
+    L = build_phone(M)
+    bk, fr, bt, bd, sb = L["back"], L["frame"], L["battery"], L["board"], L["sub"]
+    tracked = track_cam(cam) + track_obj(bk, fr, bt, bd, sb, props=("location", "rotation_euler"))
+    base_bd = bd.location.copy()
+
+    def glide(f, f0, f1, x1, y1=0.0, hop=0.025):
+        t = smooth((f - f0) / (f1 - f0))
+        return x1 * t, y1 * t, hop * math.sin(math.pi * t)
+
+    def fn(f):
+        x, y, z = glide(f, 60, 200, ROW_X[0])
+        bk.location = (x, y, z - (PT - 0.0008) * smooth((f - 60) / 140))  # comes down to the mat
+        x, y, z = glide(f, 120, 260, ROW_X[1])
+        fr.location = (x, y, z)
+        x, y, z = glide(f, 150, 280, ROW_X[2], 0.026)
+        bt.location = (x, y, z - 0.0024 * smooth((f - 150) / 130))
+        x, y, z = glide(f, 170, 300, ROW_X[3], -0.044)
+        bd.location = (base_bd.x + x, base_bd.y + y, base_bd.z + z - 0.0024 * smooth((f - 170) / 130))
+        sb.location = (x, y + 0.06 * smooth((f - 170) / 130), z - 0.0024 * smooth((f - 170) / 130))
+        cl = keys(f, [(0, (0.0, -0.20, 0.24)), (330, (0.0, -0.30, 0.42))])
+        aim = keys(f, [(0, (0.0, 0.0, 0.0)), (330, (0.0, 0.0, 0.0))])
+        aim_cam(cam, cl, aim, keys(f, [(0, 50.0), (330, 42.0)]), fstop=5.6)
+    render(sc, a, fn, tracked)
+
+
+def lone_board(a, parts_on=True):
+    sc, cam = frame_scene(a)
+    stage(sc, a)
+    M = mats()
+    root, slab, objs = build_board(M, "board", parts_on)
+    return sc, cam, root, objs
+
+
+def shot_board_macro(a):
+    sc, cam, root, objs = lone_board(a)
+    tracked = track_cam(cam)
+
+    def fn(f):
+        cl = keys(f, [(0, (-0.012, -0.034, 0.024)), (360, (0.006, -0.032, 0.024)), (479, (0.012, -0.075, 0.065))])
+        aim = keys(f, [(0, (-0.010, -0.008, 0.0010)), (360, (0.008, -0.006, 0.0010)), (479, (0.0, 0.0, 0.0))])
+        aim_cam(cam, cl, aim, keys(f, [(0, 90.0), (360, 90.0), (479, 50.0)]), fstop=keys(f, [(0, 11.0), (360, 11.0), (479, 11.0)]))
+    render(sc, a, fn, tracked)
+
+
+def shot_board_strip(a):
+    sc, cam, root, objs = lone_board(a)
+    rnd = random.Random(5)
+    order = {"c0201": 0, "r0201": 0, "c0402": 1, "c0603": 1, "ic": 2, "conn": 2, "soc": 3, "shield": 3}
+    plan = []
+    for kind, o in objs:
+        t0 = 60 + order.get(kind, 2) * 30 + rnd.uniform(0, 40)
+        plan.append((o, o.location.copy(), t0))
+    tracked = track_cam(cam) + [(o, "location") for o, _, _ in plan] + [(o, "scale") for o, _, _ in plan]
+
+    def fn(f):
+        for o, p0, t0 in plan:
+            t = smooth((f - t0) / 50)
+            o.location = (p0.x, p0.y, p0.z + 0.03 * t * t)
+            s = 1 - t
+            o.scale = (max(s, 0.001),) * 3
+        cl = keys(f, [(0, (0.0, -0.055, 0.105)), (299, (0.0, -0.045, 0.098))])
+        aim_cam(cam, cl, (0.0, 0.0, 0.0), 50.0, fstop=8.0)
+    render(sc, a, fn, tracked)
+
+
+# ---- the ten-layer board, cut open
+def shot_stack(a):
+    sc, cam = frame_scene(a)
+    stage(sc, a)
+    cu = mat("copper", (0.95, 0.55, 0.32), 0.25, metal=1.0)
+    pre = mat("prepreg", (0.62, 0.55, 0.30), 0.55)          # glass-weave and resin, the insulation
+    core = mat("core", (0.48, 0.42, 0.22), 0.5)
+    mask = mat("mask_top", (0.05, 0.16, 0.10), 0.35, coat=0.4)
+    beam = mat("beam", (1, 1, 1), 0.5, emit=(1.0, 0.25, 0.85), strength=0.0)
+    BW, BD = 0.12, 0.06
+    n = 10
+    th_cu, th_in = 0.0012, 0.0036     # drawn thick: NOT TO SCALE in Remotion
+    pitch = th_cu + th_in
+    layers = []
+    rnd = random.Random(2)
+    up = {"pre": mat("prepreg_up", (0.62, 0.55, 0.30), 0.55, emit=(1.0, 0.08, 0.03)),
+          "core": mat("core_up", (0.48, 0.42, 0.22), 0.5, emit=(1.0, 0.08, 0.03)),
+          "cu": mat("copper_up", (0.95, 0.55, 0.32), 0.25, metal=1.0, emit=(1.0, 0.08, 0.03))}
+    for i in range(n):
+        z0 = i * pitch
+        root = bpy.data.objects.new(f"layer {i}", None)
+        bpy.context.collection.objects.link(root)
+        hi = i >= 6
+        ins = K.box("ins", (0, 0, z0 + pitch / 2), (BW, BD, pitch), (up["core"] if hi else core) if i % 2 else (up["pre"] if hi else pre), bevel=0.00015)
+        ins.parent = root
+        # the copper sheet, broken into its etched pattern (strips with gaps, seen at the cut face)
+        x = -BW / 2
+        while x < BW / 2:
+            w = min(rnd.uniform(0.004, 0.018), BW / 2 - x)
+            if w > 0.0015:
+                c = K.box("cu", (x + w / 2, -0.0002, z0 + th_in + th_cu / 2 - 0.0002), (w, BD, th_cu), up["cu"] if hi else cu, bevel=0.0001)
+                c.parent = root
+            x += w + rnd.uniform(0.0012, 0.004)
+        layers.append((root, z0))
+    top = K.box("mask", (0, 0, n * pitch + 0.0004), (BW, BD, 0.0008), mask, bevel=0.0002)
+    # vias: stacked microvias at three x positions, one per layer pair; each a copper cone that grows
+    vias = []
+    for k, vx in enumerate((-0.03, 0.005, 0.034)):
+        col = []
+        for i in range(n):
+            z0 = i * pitch
+            bpy.ops.mesh.primitive_cone_add(radius1=0.0011, radius2=0.0017, depth=pitch, vertices=32, location=(vx, -BD / 2 + 0.0004, z0 + pitch / 2))
+            v = bpy.context.object
+            v.data.materials.append(cu)
+            K.finish(v, 0, 40)
+            col.append(v)
+        vias.append(col)
+    bm = K.cyl("laser", (0.005, -BD / 2 + 0.0004, 0.1), 0.0005, 0.2, beam, verts=16)
+    lay_obj = [r for r, _ in layers]
+    tracked = track_cam(cam) + track_obj(*lay_obj, top, bm, props=("location", "scale")) + [(o, "scale") for col in vias for o in col]
+    socks = [K.emit_socket(beam)] + [K.emit_socket(m) for m in up.values()] + [K._bsdf(m).inputs["Base Color"] for m in up.values()]
+    tracked += [(sk, "default_value") for sk in socks]
+    base_cols = {k: tuple(K._bsdf(m).inputs["Base Color"].default_value) for k, m in up.items()}
+
+    def fn(f):
+        for i, (r, z0) in enumerate(layers):
+            t0 = i * 22
+            t = smooth((f - t0) / 30)
+            off = 0.0
+            if i == 6:  # the one laid off line (600-640)
+                off = 0.006 * smooth((f - 600) / 40)
+            r.location = (off, 0, (1 - t) * 0.06)
+            r.scale = (1, 1, 1) if t > 0 else (0.001,) * 3
+        tt = smooth((f - n * 22) / 30)
+        top.location = (0, 0, (1 - tt) * 0.06)
+        top.scale = (1, 1, 1) if tt > 0 else (0.001,) * 3
+        for k, col in enumerate(vias):
+            for i, v in enumerate(col):
+                t0 = 300 + k * 70 + i * 6
+                g = smooth((f - t0 - 20) / 16)
+                v.scale = (max(g, 0.001), max(g, 0.001), max(g, 0.001))
+        # the laser: on while drilling each column
+        k = min(2, max(0, int((f - 300) // 70)))
+        on = 1.0 if 300 <= f < 520 and (f - 300) % 70 < 50 else 0.0
+        bm.location = ((-0.03, 0.005, 0.034)[k], -BD / 2 + 0.0004, n * pitch + 0.1)
+        bm.scale = (1, 1, 1) if on else (0.001, 0.001, 0.001)
+        K.emit_socket(beam).default_value = 40.0 * on
+        rr = smooth((f - 620) / 50)
+        for k, m in up.items():
+            c0 = base_cols[k]
+            K._bsdf(m).inputs["Base Color"].default_value = (c0[0] * (1 - rr) + 0.16 * rr, c0[1] * (1 - rr) + 0.03 * rr, c0[2] * (1 - rr) + 0.025 * rr, 1)
+            K.emit_socket(m).default_value = 0.06 * rr
+        cl = keys(f, [(0, (0.12, -0.26, 0.14)), (280, (0.09, -0.24, 0.10)), (560, (0.05, -0.21, 0.08)), (719, (0.06, -0.23, 0.09))])
+        aim = keys(f, [(0, (0.0, 0.0, 0.02)), (719, (0.0, -0.02, 0.022))])
+        aim_cam(cam, cl, aim, 50.0, fstop=4.0)
+    render(sc, a, fn, tracked)
+
+
+# ---- one capacitor, enlarged (drawn 1,000 times life size: NOT TO SCALE)
+def mlcc_parts(n_layers=38):
+    body = mat("ceramic", (0.62, 0.50, 0.36), 0.55)
+    ni = mat("nickel", (0.70, 0.71, 0.72), 0.3, metal=1.0)
+    tin = mat("tin_end", (0.85, 0.85, 0.84), 0.2, metal=1.0)
+    spark = mat("spark", (1, 1, 1), 0.5, emit=(1.0, 0.55, 0.2), strength=0.0)
+    return body, ni, tin, spark
+
+
+def build_mlcc(cut_y=0.0, n_layers=38):
+    """a 0402-shaped capacitor 0.10 x 0.05 x 0.05 m (x long). The front half (y < cut_y) is a separate object so it
+    can slide away; the electrodes are thin plates inside, alternately joined to the left and right ends."""
+    body, ni, tin, spark = mlcc_parts()
+    Lx, Wy, Hz = 0.10, 0.05, 0.05
+    endw = 0.016
+    back = K.box("body back", (0, Wy / 4, Hz / 2), (Lx - 2 * endw, Wy / 2, Hz), body)
+    front = K.box("body front", (0, -Wy / 4, Hz / 2), (Lx - 2 * endw, Wy / 2, Hz), body)
+    ends, fends = [], []
+    for s in (-1, 1):
+        e = K.box("end", (s * (Lx / 2 - endw / 2), Wy / 4 + 0.0005, Hz / 2), (endw, Wy / 2 + 0.001, Hz + 0.002), tin, bevel=0.003)
+        ends.append(e)
+        e2 = K.box("end front", (s * (Lx / 2 - endw / 2), -Wy / 4 - 0.0005, Hz / 2), (endw, Wy / 2 + 0.001, Hz + 0.002), tin, bevel=0.003)
+        e2.parent = front
+        fends.append(e2)
+    plates, zs = [], []
+    gap = (Hz - 0.008) / n_layers
+    for i in range(n_layers):
+        z = 0.004 + (i + 0.5) * gap
+        s = -1 if i % 2 == 0 else 1
+        dep = Wy / 2 - 0.003
+        pl = K.box("electrode", (s * 0.004, -0.0001 + dep / 2, z), (Lx - 2 * endw + 0.006, dep, gap * 0.30), ni)
+        plates.append(pl)
+        zs.append(z)
+    return dict(zs=zs, back=back, front=front, ends=ends + fends, plates=plates, spark=spark, body_mat=body, gap=gap)
+
+
+def shot_mlcc(a):
+    sc, cam = frame_scene(a)
+    stage(sc, a, lamp=0.6)
+    C = build_mlcc()
+    front, plates = C["front"], C["plates"]
+    # the bump: one plate gets a raised bulge (a scaled sphere merged visually), hidden until 380
+    bump_i = 19
+    pb = plates[bump_i]
+    g = C["gap"]
+    zb = C["zs"][bump_i]
+    bump = K.sphere("bump", (0.006, -0.0004, zb + g * 0.25), g * 0.75, pb.data.materials[0], scale=(1.6, 0.6, 1.0))
+    spark = K.sphere("spark", (0.006, -0.0010, zb + g * 0.85), g * 0.6, C["spark"])
+    tracked = track_cam(cam) + track_obj(front, props=("location",)) + track_obj(bump, spark, props=("scale",)) + [(K.emit_socket(C["spark"]), "default_value")]
+    # the front face of the plates is hidden by the body until the front half leaves
+
+    def fn(f):
+        t = smooth((f - 90) / 120)
+        front.location = (-0.20 * t, 0.02 * t, 0.015 * math.sin(math.pi * t))
+        b = smooth((f - 380) / 40)
+        bump.scale = (1.6 * b + 0.001, 0.6 * b + 0.001, b + 0.001)
+        sp = smooth((f - 430) / 15) * (1 - smooth((f - 480) / 40))
+        spark.scale = (2.2 * sp + 0.001,) * 3
+        K.emit_socket(C["spark"]).default_value = 120.0 * sp
+        cl = keys(f, [(0, (0.16, -0.32, 0.20)), (210, (0.06, -0.26, 0.12)), (330, (0.02, -0.20, 0.06)), (599, (0.012, -0.12, 0.040))])
+        aim = keys(f, [(0, (0.0, 0.0, 0.02)), (330, (0.0, 0.0, 0.025)), (599, (0.006, 0.0, 0.026))])
+        aim_cam(cam, cl, aim, 50.0, fstop=keys(f, [(0, 5.6), (330, 4.0)]))
+    render(sc, a, fn, tracked)
+
+
+def shot_mlcc_bake(a):
+    sc, cam = frame_scene(a, exposure=-0.3)
+    stage(sc, a, lamp=0.4)
+    C = build_mlcc()
+    allp = [C["back"], C["front"], *C["ends"], *C["plates"]]
+    root = bpy.data.objects.new("cap", None)
+    bpy.context.collection.objects.link(root)
+    for o in allp:
+        o.parent = root
+    glow = C["body_mat"]
+    K._bsdf(glow).inputs["Emission Color"].default_value = (1.0, 0.28, 0.05, 1)
+    crack_m = mat("crack", (0.01, 0.01, 0.01), 0.9)
+    # the crack: a thin jagged dark sheet through the body, grown from the top
+    pts = [(-0.010, -0.0262, 0.050), (-0.006, -0.0262, 0.038), (-0.011, -0.0262, 0.027), (-0.004, -0.0262, 0.016), (-0.008, -0.0262, 0.004)]
+    crack = K.crack_curve("crack", crack_m, pts, r=0.0009) if hasattr(K, "crack_curve") else None
+    tracked = track_cam(cam) + track_obj(root, props=("scale",)) + [(K.emit_socket(glow), "default_value")]
+    if crack:
+        tracked += track_obj(crack, props=("scale", "location"))
+
+    def fn(f):
+        s = 1 - 0.1 * smooth((f - 40) / 140)
+        root.scale = (s, s, s)
+        K.emit_socket(glow).default_value = 0.7 * smooth((f - 10) / 40) * (1 - smooth((f - 180) / 60))
+        if crack:
+            g = smooth((f - 200) / 60)
+            crack.scale = (1, 1, max(g, 0.001))
+            crack.location = (0, 0, 0.05 * (1 - g))
+        cl = keys(f, [(0, (0.08, -0.20, 0.09)), (299, (0.05, -0.16, 0.07))])
+        aim_cam(cam, cl, (0, 0, 0.024), 50.0, fstop=4.0)
+    render(sc, a, fn, tracked)
+
+
+# ---- plates and sprites
+def shot_still(a, which):
+    sc, cam = frame_scene(a)
+    stage(sc, a)
+    M = mats()
+    if which in ("back", "row"):
+        L = build_phone(M)
+        if which == "back":
+            aim_cam(cam, (0.05, -0.17, 0.20), (0.0, -0.01, 0.0), 50.0, fstop=4.0)
+        else:
+            for k, key in enumerate(("back", "frame", "battery")):
+                L[key].location.x = ROW_X[k]
+            L["back"].location.z -= PT - 0.0008
+            L["battery"].location = (ROW_X[2], 0.026, -0.0024)
+            L["board"].location = (ROW_X[3], 0.0, 0.0)
+            L["sub"].location = (ROW_X[3], 0.06, -0.0024)
+            aim_cam(cam, (0.0, -0.30, 0.42), (0.0, 0.0, 0.0), 42.0, fstop=5.6)
+    elif which == "frame":
+        L = build_phone(M)
+        for key in ("back", "battery", "board", "sub"):
+            L[key].hide_render = True
+            for ch in L[key].children_recursive:
+                ch.hide_render = True
+        aim_cam(cam, (0.06, -0.15, 0.22), (0.0, 0.0, 0.0), 50.0, fstop=4.0)
+    elif which in ("board", "bare"):
+        build_board(M, "board", which == "board")
+        aim_cam(cam, (0.03, -0.10, 0.12), (0.0, 0.0, 0.0), 50.0, fstop=11.0)
+    render(sc, a, lambda f: None, [])
+
+
+def shot_sprite(a, which):
+    sc, cam = frame_scene(a)
+    sc.render.film_transparent = True
+    K.world_hdri(sc, "studio_small_09", strength=0.8, rot=1.2, bg_strength=0.0)
+    light("AREA", (-0.35, 0.30, 0.55), (0, 0, 0), 40, (1.0, 0.9, 0.75), size=0.3)
+    M = mats()
+    if which == "case":
+        L = build_phone(M)
+        for key in ("back", "battery", "board", "sub"):
+            for ch in [L[key], *L[key].children_recursive]:
+                ch.hide_render = True
+        aim_cam(cam, (0.0, -0.001, 0.45), (0, 0, 0), 50.0)
+    elif which in ("board", "bare"):
+        build_board(M, "board", which == "board")
+        aim_cam(cam, (0.0, -0.0005, 0.16), (0, 0, 0), 50.0)
+    elif which == "caps":
+        meshes = chip_mesh("c0402", 0.0005, 0.001, 0.0005, M["cap_body"], M["cap_end"])
+        for i in range(6):
+            for j in range(4):
+                link("cap", meshes, (-0.0035 + i * 0.0014, -0.0021 + j * 0.0014, 0.00025), (0, 0, math.pi / 2))
+        aim_cam(cam, (0.0, -0.004, 0.022), (0, 0, 0), 50.0)
+    render(sc, a, lambda f: None, [])
+
+
+def main():
+    a = args()
+    K.NAME = None
+    s = a.shot
+    if s.startswith("still_"):
+        shot_still(a, s[6:])
+    elif s.startswith("sprite_"):
+        shot_sprite(a, s[7:])
+    else:
+        {"back_off": shot_back_off, "laid_out": shot_laid_out, "board_macro": shot_board_macro, "board_strip": shot_board_strip,
+         "stack": shot_stack, "mlcc": shot_mlcc, "mlcc_bake": shot_mlcc_bake}[s](a)
+
+
+if __name__ == "__main__":
+    main()
