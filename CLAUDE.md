@@ -67,7 +67,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
    Act on what fits; the radar is our only memory between sessions, so write every owner decision in its
    decisions log, move each running thread's status (NEW, WATCHING, ACTING, DONE, DROPPED: never dropped silently), add a
    line under this channel's "Claude's notes", `scripts/radar.sh push`; refresh the numbers
-   with `scripts/portfolio_status.py`. The aim is to grow every day against the competition, not to follow habits.
+   with `scripts/portfolio_status.py`, and see where YouTube is short of videos with `scripts/vacuum_scan.py` (a topic
+   with few fresh videos and small channels lifted past their own audience is one the algorithm is hungry for). The aim is to grow every day against the competition, not to follow habits.
    Opportunities beat habits. Then the channel's latest numbers and comments against §1.2, then the open film's `handoff.md`.
 2. Work on a branch; **commit and push at least every 30–45 minutes** and at every stage's end; merge to `main` through
    a PR the same day; tell the owner which branches to delete.
