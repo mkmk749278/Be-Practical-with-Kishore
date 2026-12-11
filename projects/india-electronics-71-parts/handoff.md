@@ -121,3 +121,8 @@
   drawer push stopped at frame 500 of 781), fixed in code for r03.
 - **~7:30 PM IST: Gemini cut-audit requested** (PR #78 wake, email sent, 10 min check-in). **Gate 4: stop.** No 4K until
   the audit is checked and the owner approves the cut.
+- **11 DEC ~7:35 PM IST: Gemini r02 cut-audit FIXES_REQUIRED** (checked: `review/gemini_cut-audit_r02_check.md`); both P0s
+  confirmed and fixed (Syrma "250+ ENGINEERS" shot cut; Titan fade-to-black span replaced), plus the P1s.
+- **~8:25 PM IST: r03 720p** (Drive `renders/electronics_r03_720p.mp4`, run 48799884783): 9:54.8, −14.2 LUFS, −2.3 dBTP,
+  no freeze, no black, no flash; the fixed spots checked by eye. **Waiting for the owner's cut approval (Gate 4).**
+  Then the 4K: re-render the plates at 2× first (session CPU), upload to `render-media-4k`, then the master.
