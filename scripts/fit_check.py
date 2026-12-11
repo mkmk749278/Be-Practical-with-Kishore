@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Fit check: does a planned film match what made our Browse waves? (11 DEC 2026; PLAYBOOK §1.4a)
+"""Fit check: does a planned film match what made our Browse waves? (11 DEC 2026; PLAYBOOK §1.4)
+
+It checks what the viewer needs (a gap he feels, a daytime slot, an opening that doesn't step back), never the
+wording. The title words are a hint; the gap is judged from the --gap sentence, so a title with no "can't" or
+"has no" in it passes when the gap is real. A title that copies an earlier one's shape fails §5.2a whatever it scores.
 
 Scores a title, a release time and a topic family against the pattern of our five films over 15K views
 (rare earths, Tejas, API medicines, carrier catapult, Arjun) and the twelve that stalled. Run it at the plan, before
@@ -28,7 +32,7 @@ def score(title, slot, family, peaked):
     rows = [
         ("household name in the title", bool(re.search(HOUSEHOLD, t))),
         ("a number (₹, count or unit) in the title", bool(re.search(NUMBER, title))),
-        ("the gap: has X, can't / has no Y", bool(re.search(GAP, t))),
+        ("the gap (word hint only; the --gap sentence is the real check)", bool(re.search(GAP, t))),
         ("under 45 characters", len(title) <= 45),
         ("released 10:30 AM–12:30 PM IST", slot is not None and "10:30" <= slot <= "12:30"),
     ]
@@ -91,6 +95,7 @@ if __name__ == "__main__":
     ap.add_argument("--slot", help="planned release time IST, HH:MM")
     ap.add_argument("--family", default="other", choices=list(FAMILIES))
     ap.add_argument("--peaked", default="no", choices=["yes", "no"])
+    ap.add_argument("--gap", help="in one plain sentence: what the viewer believes India has, and what is missing")
     ap.add_argument("--history", action="store_true")
     ap.add_argument("--opening", help="sentences.json from align/, or vo.txt")
     a = ap.parse_args()
@@ -105,7 +110,11 @@ if __name__ == "__main__":
         for name, ok in rows:
             print(("PASS " if ok else "FAIL ") + name)
         print(("PASS " if FAMILIES[a.family] else "FAIL ") + f"topic family: {a.family}")
-        gap = rows[2][1]
+        gap = bool(a.gap) or rows[2][1]
+        pts += bool(a.gap) and not rows[2][1]
+        if a.gap:
+            print(f"GAP  (judged, not matched): {a.gap}")
+        print("FRESH: the gap can be said any way at all. If this title reads like an earlier one, rewrite it (§5.2a).")
         print(f"{pts}/{n}: " + ("fits the wave pattern" if gap and pts >= 5 else
               "the gap is missing: every film over 15K had it, none without it passed 10K" if not gap else
               "below our hits (all five scored 4+, and both 5+ films passed 18K); fix the fails or say why"))

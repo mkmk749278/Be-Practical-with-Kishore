@@ -133,8 +133,9 @@ from Indian life; never open on an object in a void.
   catapult 32.5K, Arjun 18K) against about 2K for the rest (Kavach 440, grid about 150); the two defence films that
   stalled (jet engine, Matsya) went out in the evening, so defence goes with the 10:30–11:30 AM release.
 - **The fit check (11 DEC 2026; `scripts/fit_check.py`):** at the plan, before the owner sees the title, and again
-  before upload. (1) **The gap, required:** a famous national thing (or one in the viewer's hand) and the part or
-  ability it lacks, open in the present tense; a win film keeps the gap open in the title and pays it in the film, never
+  before upload. (1) **The gap, required, in any words:** the viewer feels that a famous national thing (or one in his hand)
+  lacks something, still open in the present tense; judged from a one-line `--gap` sentence, never from the title's
+  wording, and a title that reads like an earlier one's shape fails §5.2a whatever it scores; a win film keeps the gap open in the title and pays it in the film, never
   in the title ("…Couldn't Climb. This Can." closed it). (2) A household name, a number, under 45 characters, the
   topic family (China dependency first, then defence), the 10:30 AM–12:30 PM slot: 5 of 6 to pass. (3) The release is
   held while the last film is still climbing, and no Short or ad goes out in the same 72 hours. (4) `--opening` on
