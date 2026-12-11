@@ -36,8 +36,10 @@ and what they did better this week, and one upgrade for today.
   machines, global English.
 
 === PROJECT: Lumin Futures ===
-- **Now (12 DEC):** 1 subscriber, 0 views, 1 video (30 NOV). Crypto futures forensics for the Lumin app; ep01
-  ("5-Minute Scalping Was No Better Than a Coin Flip") waits for the owner's review notes since 23 NOV.
+- **Now (12 DEC):** 1 subscriber, 0 views, 1 video. Crypto futures forensics on public Binance data. ep01 ("5-Minute
+  Scalping Was No Better Than a Coin Flip") 4K master and package done 30 NOV (lumin-studio `main`); 0 views since:
+  check whether it is public. ep02 direction (owner, 30 NOV): limit vs market orders, or stop hunts, on public data;
+  no app promotion in the first videos.
 
 === PROJECT: CAIIB ===
 - **Now (12 DEC):** YouTube is the product (owner, 8 DEC): BFM public, the other papers members-only; memberships open
