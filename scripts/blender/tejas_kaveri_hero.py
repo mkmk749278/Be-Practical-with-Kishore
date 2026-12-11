@@ -19,6 +19,7 @@ import os
 import sys
 
 import bpy
+import bmesh  # noqa: E402  (registered by bpy)
 import mathutils
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -69,6 +70,36 @@ def heat_mat(name):
     return m
 
 
+def eng_mat(name, cols):
+    """Engine casing: grey titanium at the front, heat-browned in the middle, blue-grey at the hot end, along local Z,
+    with a fine noise in the roughness so it reads as worked metal."""
+    m = mat(name, cols[0], 1.0, 0.3)
+    nt = m.node_tree
+    bsdf = nt.nodes["Principled BSDF"]
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    cr = ramp.color_ramp
+    cr.elements[0].color = (*cols[0], 1)
+    cr.elements[1].position = 1.0
+    cr.elements[1].color = (*cols[2], 1)
+    mid = cr.elements.new(0.62)
+    mid.color = (*cols[1], 1)
+    cr.elements.new(0.3).color = (*cols[0], 1)
+    nt.links.new(tc.outputs["Generated"], sep.inputs[0])
+    nt.links.new(sep.outputs["Z"], ramp.inputs[0])
+    nt.links.new(ramp.outputs[0], bsdf.inputs["Base Color"])
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 60
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["To Min"].default_value = 0.22
+    mr.inputs["To Max"].default_value = 0.42
+    nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+    nt.links.new(nz.outputs["Fac"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], bsdf.inputs["Roughness"])
+    return m
+
+
 def add(obj, parent=None, coll=None):
     (coll or bpy.context.scene.collection).objects.link(obj)
     if parent:
@@ -88,65 +119,165 @@ def prim(kind, name, mtl, parent=None, **kw):
     return o
 
 
-def engine(name, L, D, M, tint=0.0):
-    """A turbofan along local +Z (front face at z=0, nozzle at z=L), centred on the axis."""
+def lathe(name, prof, mtl, parent, segs=96):
+    """Spin a (z, r) profile about local Z into a smooth shell."""
+    bm = bmesh.new()
+    rings = []
+    for z, r in prof:
+        rings.append([bm.verts.new((math.cos(k / segs * math.tau) * r, math.sin(k / segs * math.tau) * r, z))
+                      for k in range(segs)])
+    for a, b in zip(rings, rings[1:]):
+        for k in range(segs):
+            bm.faces.new((a[k], a[(k + 1) % segs], b[(k + 1) % segs], b[k]))
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    for p in me.polygons:
+        p.use_smooth = True
+    o = add(bpy.data.objects.new(name, me), parent)
+    o.data.materials.append(mtl)
+    sol = o.modifiers.new("t", "SOLIDIFY")
+    sol.thickness = 0.008
+    return o
+
+
+def blade_ring(name, n, r0, r1, chord, twist0, twist1, z, mtl, parent, sweep=0.0):
+    """n thin twisted blades from radius r0 to r1 at axial station z (one mesh)."""
+    bm = bmesh.new()
+    S = 8
+    for i in range(n):
+        a0 = i / n * math.tau
+        rows = []
+        for s in range(S + 1):
+            u = s / S
+            r = r0 + (r1 - r0) * u
+            tw = twist0 + (twist1 - twist0) * u
+            c = chord * (1.0 - 0.25 * u)
+            a = a0 + sweep * u
+            # blade chord lies in the tangent-axial plane, pitched by tw
+            tx, ty = -math.sin(a), math.cos(a)
+            cx, cz = math.cos(tw) * c / 2, math.sin(tw) * c / 2
+            px, py = math.cos(a) * r, math.sin(a) * r
+            rows.append([bm.verts.new((px - tx * cx, py - ty * cx, z - cz)),
+                         bm.verts.new((px + tx * cx, py + ty * cx, z + cz))])
+        for p, q in zip(rows, rows[1:]):
+            bm.faces.new((p[0], p[1], q[1], q[0]))
+    me = bpy.data.meshes.new(name)
+    bm.to_mesh(me)
+    bm.free()
+    for p in me.polygons:
+        p.use_smooth = True
+    o = add(bpy.data.objects.new(name, me), parent)
+    o.data.materials.append(mtl)
+    o.modifiers.new("t", "SOLIDIFY").thickness = 0.006
+    return o
+
+
+def pipe(name, pts, radius, mtl, parent):
+    cu = bpy.data.curves.new(name, "CURVE")
+    cu.dimensions = "3D"
+    cu.bevel_depth = radius
+    cu.bevel_resolution = 3
+    sp = cu.splines.new("POLY")
+    sp.points.add(len(pts) - 1)
+    for p, xyz in zip(sp.points, pts):
+        p.co = (*xyz, 1)
+    o = add(bpy.data.objects.new(name, cu), parent)
+    o.data.materials.append(mtl)
+    return o
+
+
+def engine(name, L, D, M, kaveri=False):
+    """A low-bypass afterburning turbofan along local +Z (front face at z=0, nozzle at z=L)."""
     root = bpy.data.objects.new(name, None)
     add(root)
     r = D / 2
-    case = prim("cylinder", f"{name}_case", M["ti"], root, vertices=64, radius=r * 0.96, depth=L * 0.62,
-                location=(0, 0, L * 0.31))
-    prim("cylinder", f"{name}_ab", M["steel"], root, vertices=64, radius=r * 0.88, depth=L * 0.30,
-         location=(0, 0, L * 0.77))
-    prim("cone", f"{name}_noz", M["heat"], root, vertices=48, radius1=r * 0.86, radius2=r * 0.66, depth=L * 0.09,
-         location=(0, 0, L * 0.955))
-    # nozzle petals
-    for k in range(18):
-        a = k / 18 * math.tau
-        p = prim("cube", f"{name}_petal{k}", M["heat"], root, size=1,
-                 location=(math.cos(a) * r * 0.72, math.sin(a) * r * 0.72, L * 0.97))
-        p.scale = (0.05, 0.16, L * 0.05)
-        p.rotation_euler = (0, 0, a + math.pi / 2)
-    # flanges and rings
-    for z in (0.02, 0.18, 0.33, 0.47, 0.6, 0.63, 0.92):
-        prim("torus", f"{name}_ring{z}", M["steel"], root, major_radius=r * (0.97 if z < 0.62 else 0.89),
-             minor_radius=0.018, major_segments=64, minor_segments=8, location=(0, 0, L * z))
-    # fan face: spinner and blades
-    prim("cone", f"{name}_spin", M["steel"], root, vertices=32, radius1=r * 0.28, radius2=0.01, depth=r * 0.55,
-         location=(0, 0, -r * 0.2), rotation=(math.pi, 0, 0))
-    for k in range(20):
-        a = k / 20 * math.tau
-        b = prim("cube", f"{name}_blade{k}", M["ti"], root, size=1,
-                 location=(math.cos(a) * r * 0.6, math.sin(a) * r * 0.6, 0.03))
-        b.scale = (r * 0.62, 0.11, 0.012)
-        b.rotation_euler = (0.55, 0, a)
-    # external plumbing and the gearbox
-    for k, a in enumerate((0.4, 1.3, 2.2, 3.6, 4.4, 5.3)):
-        pp = prim("cylinder", f"{name}_pipe{k}", M["brass"] if k % 2 else M["steel"], root, vertices=12,
-                  radius=0.016 + 0.006 * (k % 3), depth=L * 0.55,
-                  location=(math.cos(a) * (r + 0.02), math.sin(a) * (r + 0.02), L * (0.3 + 0.03 * k)))
-    gb = prim("cube", f"{name}_gearbox", M["dark"], root, size=1, location=(0, -r - 0.07, L * 0.22))
-    gb.scale = (r * 0.7, 0.14, L * 0.16)
-    if tint:
-        case.data.materials[0] = M["ti_k"]
+    # outer casing profile, as fractions of (L, r): fan case, compressor waist, combustor bulge, afterburner, nozzle
+    if kaveri:
+        prof = [(0, .93), (.015, 1.0), (.17, 1.0), (.22, .95), (.36, .9), (.42, .94), (.56, .95), (.6, .9),
+                (.9, .88), (.93, .84), (1.0, .7)]
+    else:
+        prof = [(0, .92), (.012, 1.0), (.14, 1.0), (.19, .96), (.31, .89), (.45, .92), (.6, .93), (.64, .9),
+                (.91, .88), (.94, .85), (1.0, .72)]
+    pr = [(z * L, f * r) for z, f in prof]
+    lathe(f"{name}_case", pr, M["eng_k"] if kaveri else M["eng"], root)
+    # nozzle: dark petals inside the exit, a hot-tinted inner liner
+    lathe(f"{name}_liner", [(L * .9, r * .8), (L * .995, r * .66)], M["heat"], root, segs=48)
+    blade_ring(f"{name}_flame", 6, r * .08, r * .62, .05, 0, 0, L * .9, M["dark"], root)
+    # fan face: spinner, inlet guide vanes, twisted first-stage blades
+    lathe(f"{name}_spin", [(-r * .25, .005), (-r * .18, r * .1), (-r * .05, r * .2), (r * .06, r * .26)], M["dark"],
+          root, segs=48)
+    blade_ring(f"{name}_igv", 20, r * .24, r * .97, .09, math.radians(88), math.radians(80), -0.01, M["eng"], root)
+    blade_ring(f"{name}_fan", 26, r * .26, r * .95, .14, math.radians(55), math.radians(28), r * .12, M["blade"],
+               root, sweep=0.08)
+    lathe(f"{name}_hub", [(-0.02, r * .24), (r * .25, r * .3), (L * .2, r * .34)], M["dark"], root, segs=48)
+    # flanges: raised bolt rings at the module joints
+    for z in (.012, .17 if kaveri else .14, .36 if kaveri else .31, .6 if kaveri else .64, .9 if kaveri else .91):
+        rr = _interp(prof, z) * r
+        lathe(f"{name}_fl{z}", [(L * z - .012, rr), (L * z - .012, rr + .014), (L * z + .012, rr + .014),
+                                (L * z + .012, rr)], M["steel"], root, segs=96)
+    # dressing: pipes running along the casing at several angles, with clamps
+    rng = __import__("random").Random(404 if not kaveri else 2008)
+    for k in range(14):
+        a = rng.uniform(0, math.tau)
+        z0, z1 = rng.uniform(.04, .3), rng.uniform(.45, .88)
+        off = rng.uniform(.012, .03)
+        pts = []
+        for s in range(13):
+            z = z0 + (z1 - z0) * s / 12
+            aa = a + 0.25 * math.sin(s / 12 * math.pi) * (1 if k % 2 else -1)
+            rr = _interp(prof, z) * r + off
+            pts.append((math.cos(aa) * rr, math.sin(aa) * rr, z * L))
+        pipe(f"{name}_pipe{k}", pts, rng.choice((.008, .011, .015, .02)),
+             M[rng.choice(("steel", "steel", "brass", "dark"))], root)
+    # accessory gearbox and boxes under the front
+    for k, (zz, w, h, d) in enumerate(((.2, .5, .16, .55), (.33, .22, .12, .18), (.12, .2, .1, .14))):
+        b = prim("cube", f"{name}_acc{k}", M["dark"] if k else M["gb"], root, size=1,
+                 location=(0, (_interp(prof, zz) * r + h / 2 - .02), L * zz))
+        b.scale = (w * r * 2 * .6, h, d * L * .3)
+        bev = b.modifiers.new("b", "BEVEL")
+        bev.width = .012
+        bev.segments = 2
     return root
 
 
+def _interp(prof, u):
+    for (z0, f0), (z1, f1) in zip(prof, prof[1:]):
+        if z0 <= u <= z1:
+            return f0 + (f1 - f0) * (u - z0) / max(z1 - z0, 1e-6)
+    return prof[-1][1]
+
+
 def cradle(name, L, M):
+    """A low engine dolly: a frame on four caster wheels, two yokes holding the engine at its side trunnions."""
     root = bpy.data.objects.new(name, None)
     add(root)
-    for x in (-0.45, 0.45):
-        rail = prim("cube", f"{name}_rail{x}", M["yellow"], root, size=1, location=(x, L / 2, 0.42))
-        rail.scale = (0.08, L * 0.9, 0.1)
-        for y in (0.15, L - 0.15):
-            prim("cylinder", f"{name}_w{x}{y}", M["rubber"], root, vertices=24, radius=0.17, depth=0.12,
-                 location=(x * 1.25, y, 0.17), rotation=(0, math.pi / 2, 0))
-            leg = prim("cube", f"{name}_leg{x}{y}", M["yellow"], root, size=1, location=(x, y, 0.62))
-            leg.scale = (0.07, 0.07, 0.5)
-    for y in (L * 0.22, L * 0.7):
-        sad = prim("torus", f"{name}_saddle{y}", M["yellow"], root, major_radius=0.5, minor_radius=0.04,
-                   major_segments=48, location=(0, y, AXIS_Z), rotation=(math.pi / 2, 0, 0))
-    bar = prim("cube", f"{name}_tow", M["yellow"], root, size=1, location=(0, L + 0.6, 0.42))
-    bar.scale = (0.05, 1.0, 0.05)
+    W = 0.62
+    def bar(n, loc, sc):
+        b = prim("cube", f"{name}_{n}", M["yellow"], root, size=1, location=loc)
+        b.scale = sc
+        bev = b.modifiers.new("b", "BEVEL")
+        bev.width = .008
+        return b
+    for x in (-W, W):
+        bar(f"rail{x}", (x, L / 2, .3), (.07, L * .95, .09))
+        for y in (L * .08, L * .92):
+            # caster: fork and a wheel turning about X
+            bar(f"fork{x}{y}", (x, y, .21), (.05, .06, .1))
+            w = prim("cylinder", f"{name}_w{x}{y}", M["rubber"], root, vertices=32, radius=.1, depth=.06,
+                     location=(x, y, .1), rotation=(0, math.pi / 2, 0))
+            w.data.polygons.foreach_set("use_smooth", [False] * len(w.data.polygons))
+            prim("cylinder", f"{name}_hubc{x}{y}", M["steel"], root, vertices=24, radius=.045, depth=.065,
+                 location=(x, y, .1), rotation=(0, math.pi / 2, 0))
+    for y in (L * .08, L * .5, L * .92):
+        bar(f"x{y}", (0, y, .3), (2 * W, .07, .07))
+    for y in (L * .2, L * .66):
+        for x in (-1, 1):
+            post = bar(f"post{x}{y}", (x * W, y, (.3 + AXIS_Z) / 2), (.08, .1, AXIS_Z - .3))
+            pad = prim("cylinder", f"{name}_pad{x}{y}", M["steel"], root, vertices=24, radius=.05,
+                       depth=W - .44, location=(x * (W + .44) / 2, y, AXIS_Z), rotation=(0, math.pi / 2, 0))
+        bar(f"brace{y}", (0, y, .55), (2 * W, .06, .06))
+    bar("tow", (0, L + .5, .3), (.05, 1.0, .05))
     return root
 
 
@@ -160,8 +291,12 @@ def materials():
         dark=mat("dark", (0.05, 0.05, 0.055), 0.6, 0.45),
         yellow=mat("yellow", (0.95, 0.62, 0.05), 0.0, 0.42, coat=0.4),
         rubber=mat("rubber", (0.02, 0.02, 0.02), 0.0, 0.7),
-        bay=mat("bay", (0.16, 0.17, 0.18), 0.8, 0.45),
+        bay=mat("bay", (0.38, 0.39, 0.4), 0.9, 0.38),
         cut=mat("cut", (0.75, 0.2, 0.08), 0.0, 0.5),
+        eng=eng_mat("eng", ((0.55, 0.55, 0.56), (0.5, 0.42, 0.3), (0.26, 0.27, 0.33))),
+        eng_k=eng_mat("eng_k", ((0.6, 0.58, 0.53), (0.55, 0.45, 0.3), (0.3, 0.27, 0.3))),
+        blade=mat("blade", (0.7, 0.7, 0.72), 1.0, 0.22),
+        gb=mat("gb", (0.18, 0.2, 0.17), 0.3, 0.5),
     )
 
 
@@ -242,15 +377,38 @@ def tejas(M, cutaway=True):
             m.use_hole_tolerant = True
             m.use_self = False
         # the bay: a dark ribbed tunnel the engine sits in
-        tun = prim("cylinder", "bay_tunnel", M["bay"], None, vertices=64, radius=0.52, depth=CUT_Y[1] - CUT_Y[0] - 0.3,
-                   location=(0, (CUT_Y[0] + CUT_Y[1]) / 2 + 0.1, AXIS_Z), rotation=(math.pi / 2, 0, 0))
+        # open on the cut side (+X) so the eye looks into it
+        y0, y1 = CUT_Y[0] + 0.25, CUT_Y[1] - 0.05
+        bm = bmesh.new()
+        segs = 40
+        rows = []
+        for y in (y0, y1):
+            row = []
+            for k in range(segs + 1):
+                a = math.radians(35 + k / segs * 290)
+                row.append(bm.verts.new((math.cos(a) * 0.52, y, AXIS_Z + math.sin(a) * 0.52)))
+            rows.append(row)
+        for k in range(segs):
+            bm.faces.new((rows[0][k], rows[0][k + 1], rows[1][k + 1], rows[1][k]))
+        me = bpy.data.meshes.new("bay_tunnel")
+        bm.to_mesh(me)
+        bm.free()
+        for pg in me.polygons:
+            pg.use_smooth = True
+        tun = add(bpy.data.objects.new("bay_tunnel", me))
+        tun.data.materials.append(M["bay"])
         tun.modifiers.new("s", "SOLIDIFY").thickness = 0.02
-        for n in bpy.context.object.data.polygons:
-            pass
         for k in range(9):
             y = CUT_Y[0] + 0.4 + k * 0.62
             prim("torus", f"rib{k}", M["steel"], None, major_radius=0.51, minor_radius=0.014, major_segments=48,
                  location=(0, y, AXIS_Z), rotation=(math.pi / 2, 0, 0))
+        # a warm work light inside the bay so the cut reads as a lit space, not a dark pipe
+        ld = bpy.data.lights.new("bay_light", "AREA")
+        ld.energy, ld.size, ld.color = 70, 0.5, (1.0, 0.78, 0.55)
+        lo = add(bpy.data.objects.new("bay_light", ld))
+        lo.location = (0.15, (CUT_Y[0] + CUT_Y[1]) / 2, AXIS_Z + 0.35)
+        lo.scale = (1, 10, 1)
+        lo.rotation_euler = (0, math.radians(30), 0)
     return meshes
 
 
@@ -301,7 +459,7 @@ def run(a):
                          fstop=5.6)
         frames(a, sc, state)
     elif s == "swap":
-        kv = engine("Kaveri", KAVERI["L"], KAVERI["D"], M, tint=1.0)
+        kv = engine("Kaveri", KAVERI["L"], KAVERI["D"], M, kaveri=True)
         cr = cradle("cradle_kaveri", KAVERI["L"], M)
 
         def state(f):
@@ -314,7 +472,7 @@ def run(a):
         frames(a, sc, state)
     elif s == "twin":
         f4 = engine("F404", F404["L"], F404["D"], M)
-        kv = engine("Kaveri", KAVERI["L"], KAVERI["D"], M, tint=1.0)
+        kv = engine("Kaveri", KAVERI["L"], KAVERI["D"], M, kaveri=True)
         c1, c2 = cradle("c1", F404["L"], M), cradle("c2", KAVERI["L"], M)
         place_engine(f4, 0.0, x=-0.85)
         place_engine(kv, 0.0, x=0.85)
