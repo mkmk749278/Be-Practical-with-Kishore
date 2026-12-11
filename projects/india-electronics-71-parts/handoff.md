@@ -116,3 +116,8 @@
   in `kit.tsx` `Hero`. For the 4K master, re-render the plates at twice the size while the owner reviews r02.
 - E12 (MLCC imports, unverified) is used nowhere: moved to `research_unused_claims.csv`; the facts gate passes.
 - Next: plates final → stills check → upload → 720p r02 on the runners → our review → Gemini cut-audit → **Gate 4, stop**.
+- **11 DEC ~7:30 PM IST: r02 720p rendered and reviewed** (`review/review.md`, seven fixes, re-rendered; Drive
+  `renders/electronics_r02_720p.mp4`). The fifth missing hero (board close-up) is 2.5D plates too. One hold left (the
+  drawer push stopped at frame 500 of 781), fixed in code for r03.
+- **~7:30 PM IST: Gemini cut-audit requested** (PR #78 wake, email sent, 10 min check-in). **Gate 4: stop.** No 4K until
+  the audit is checked and the owner approves the cut.
