@@ -57,7 +57,7 @@ def mats():
     M["mask"] = None  # board materials are made per board (they carry its pad image)
     M["alu"] = mat("alu", (0.80, 0.82, 0.84), 0.32, metal=1.0)
     M["alu_dark"] = mat("alu_dark", (0.30, 0.31, 0.33), 0.55, metal=1.0)
-    M["glass_back"] = mat("glass_back", (0.016, 0.020, 0.024), 0.12, coat=0.6)
+    M["glass_back"] = mat("glass_back", (0.016, 0.020, 0.024), 0.38, coat=0.15)
     M["glass_front"] = mat("glass_front", (0.005, 0.005, 0.006), 0.05, coat=1.0)
     M["lens"] = mat("lens", (0.01, 0.01, 0.012), 0.03, coat=1.0)
     M["lens_ring"] = mat("lens_ring", (0.6, 0.62, 0.65), 0.25, metal=1.0)
@@ -1026,9 +1026,9 @@ def shot_scan(a):
 
     def fn(f):
         F = f + st
-        cl = keys(F, [(st, (-0.45, -1.55, 1.25)), (en, (0.15, -1.30, 1.05))])
-        aim = keys(F, [(st, (-0.20, -0.22, 0.05)), (en, (0.10, -0.02, 0.05))])
-        aim_cam(cam, cl, aim, 52.0, fstop=4.0)
+        cl = keys(F, [(st, (-0.25, -1.50, 1.20)), (en, (0.30, -1.28, 1.02))])
+        aim = keys(F, [(st, (0.0, -0.20, 0.05)), (en, (0.22, 0.0, 0.05))])
+        aim_cam(cam, cl, aim, 62.0, fstop=4.0)
     render(sc, a, fn, tracked)
 
 
@@ -1065,6 +1065,8 @@ def shot_still(a, which):
 SPRITES = {  # name: (width m, length m) of the ortho frame; the Remotion bench parts draw these in place of the old SVGs
     "back": (PW, PL), "back_sticker": (PW, PL), "case": (PW, PL), "battery": (0.058, 0.080),
     "board": (BOARD["w"], BOARD["l"]), "bare": (BOARD["w"], BOARD["l"]), "board_glow": (BOARD["w"], BOARD["l"]), "caps": (0.0090, 0.0078),
+    # S111: the three kinds India approved a plant for (film, power, tantalum), each about 800 px wide
+    "film": (0.016, 0.009), "electro": (0.020, 0.008), "tantalum": (0.0050, 0.0040),
 }
 
 
@@ -1073,7 +1075,7 @@ def shot_sprite(a, which):
     same warm bench lamp; 2 px per 0.1 mm"""
     w, l = SPRITES[which]
     pad = 1.04
-    dens = 80000 if which == "caps" else 20000
+    dens = {"caps": 80000, "film": 50000, "electro": 40000, "tantalum": 160000}.get(which, 20000)
     a.w, a.h = int(round(w * pad * dens / 2) * 2), int(round(l * pad * dens / 2) * 2)
     sc, cam = frame_scene(a)
     sc.render.film_transparent = True
@@ -1092,6 +1094,26 @@ def shot_sprite(a, which):
                     ch.hide_render = True
         if which == "battery":
             L["battery"].location = (0, 0.026, 0)
+    elif which == "film":
+        # a box film capacitor: moulded plastic case, two tinned leads out of one long side
+        K.box("film case", (0, 0.0012, 0.003), (0.0115, 0.0045, 0.006), mat("film_case", (0.85, 0.62, 0.08), 0.42, coat=0.2), bevel=0.0006)
+        for x in (-0.0035, 0.0035):
+            K.cyl("lead", (x, -0.0022, 0.0006), 0.0003, 0.0045, M["solder"] if "solder" in M else mat("tin", (0.8, 0.8, 0.78), 0.3, metal=1.0), rot=(math.pi / 2, 0, 0), verts=16)
+    elif which == "electro":
+        # an aluminium electrolytic (a power capacitor) lying on its side: dark sleeve, a white stripe, the bare end, two leads
+        sleeve = mat("sleeve", (0.04, 0.06, 0.14), 0.35, coat=0.5)
+        K.cyl("can", (0.0005, 0, 0.0028), 0.0028, 0.0105, sleeve, rot=(0, math.pi / 2, 0), verts=64, bevel=0.0005)
+        K.cyl("can end", (0.0059, 0, 0.0028), 0.0024, 0.0004, mat("can_end", (0.82, 0.83, 0.85), 0.28, metal=1.0), rot=(0, math.pi / 2, 0), verts=64)
+        K.box("stripe", (0.0005, 0.0, 0.0055), (0.0098, 0.0016, 0.0003), mat("stripe", (0.85, 0.86, 0.88), 0.4))
+        tin = mat("tin", (0.8, 0.8, 0.78), 0.3, metal=1.0)
+        for y in (-0.0011, 0.0011):
+            K.cyl("lead", (-0.0078, y, 0.0028), 0.0003, 0.0056, tin, rot=(0, math.pi / 2, 0), verts=16)
+    elif which == "tantalum":
+        # a moulded tantalum chip: amber body, a darker band at the plus end, folded metal terminals
+        K.box("ta body", (0, 0, 0.0009), (0.0028, 0.0030, 0.0018), mat("ta_body", (0.80, 0.50, 0.06), 0.45), bevel=0.0002)
+        K.box("ta band", (-0.0009, 0, 0.00182), (0.0005, 0.0030, 0.00006), mat("ta_band", (0.25, 0.14, 0.03), 0.5))
+        for x in (-0.0016, 0.0016):
+            K.box("ta end", (x, 0, 0.00045), (0.0006, 0.0024, 0.0009), M["cap_end"], bevel=0.0001)
     elif which == "caps":
         meshes = chip_mesh("c0402", 0.0005, 0.001, 0.0005, M["cap_body"], M["cap_end"])
         for i in range(6):
