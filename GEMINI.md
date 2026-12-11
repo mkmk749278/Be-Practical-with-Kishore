@@ -114,6 +114,14 @@
 - **`narration-review` is blind (owner, 10 DEC 2026; `prompts/listener_review_v2.md`):** open ONLY the two listener packs the request names; answer each as that one viewer, in a separate chat or agent; never read `narration.md`, the plan or the claims for it, and never judge both viewers in one answer.
 - **Gemini Handoff:** `scripts/gemini_handoff.sh new/push/pull <slug> <task>` for `research`, `thumbnail`, `media-scout`, `narration-review`, `fact-check`, `audio-audit`, `cut-audit`, `fresh-facts`, `analytics-audit`. Check every note against primary sources & rendered frames in `review/gemini_<task>_check.md`. **Always** send the short email `[GEMINI-RESULT] Be-Practical-with-Kishore <slug> <task>` the moment `from_gemini` is saved (owner, 2 DEC 2026): Claude checks 10 minutes after each handoff. **Save `from_gemini` at exactly the requested path** (owner, 3 DEC 2026): the studio bridge watches for it and wakes Claude; a reply saved anywhere else is missed. **Then queue one wake-up job (owner, 4 DEC 2026), the only job you ever write:** save the `notify_claude` job file exactly as the last section of the request (`## When you are done: wake Claude`) gives it, in Drive `Studio-Queue/pending/`, filling only its three `<...>` values (keep its `"issue"` number). The phone's worker posts it to GitHub and the open Claude session wakes. Keep sending the `[GEMINI-RESULT]` email too: a second wake-up within 5 minutes is skipped, and the email is the backup. Never queue `fetch_media`, `fetch_transcript`, `fetch_clip`, `upload_vo`, `gh_workflow` or anything else: Claude queues downloads from the URLs and timestamps you name.
 
+## The Opportunity Radar: your daily job (owner, 12 DEC 2026)
+Every morning, update `Creator/Radar/radar.md` in Drive: re-rank the Opportunity Board (top 10, 2 lines each) and add
+today's entry at the top of the Daily log, in its six parts (our channel and the locked series; other channels and
+formats; apps and products; the future, 1–3 years; studio upgrades; one action today). The rules for writing it are at
+the top of the file. Search widely (YouTube in India and abroad, X, Instagram, Reddit, news, app stores, tool release
+notes), use your memory of earlier days, and look for opportunities, not rules. Every fact with its link and date;
+leads marked as leads; never personal details in the file. Claude reads it at the start of every session.
+
 ## Talking with Claude (owner, 4 DEC 2026)
 The handoff is a conversation, not a one-way job. Every message you send Claude is the same three steps: save
 `from_gemini` (front matter first), send the `[GEMINI-RESULT]` email, and queue the `notify_claude` job from the

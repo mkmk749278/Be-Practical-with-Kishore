@@ -62,7 +62,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   port for heavy renders (§14.1; `tools/modal/enhance.py` is its first piece). `vo_rejoin.py` was rebuilt on 25 NOV, `yt_upload.py` on 27 NOV.
 
 ## Every session
-1. Read the channel's latest numbers and comments against §1.2, then the open film's `handoff.md`.
+1. **Read the Opportunity Radar first** (`scripts/radar_pull.sh`; Gemini updates Drive `Creator/Radar/radar.md` every
+   morning, owner 12 DEC): the board and the newest entry, then act on what fits and add a line under "Claude's notes".
+   Opportunities beat habits. Then the channel's latest numbers and comments against §1.2, then the open film's `handoff.md`.
 2. Work on a branch; **commit and push at least every 30–45 minutes** and at every stage's end; merge to `main` through
    a PR the same day; tell the owner which branches to delete.
 3. **Back up so losing the repo loses nothing (§14.3):** every merge to `main` sends a full bundle to Drive; every film's
