@@ -1,24 +1,33 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: tejas-kaveri
-task_type: research
-created_ist: 2026-12-12 03:45 IST
+task_type: narration-review
+created_ist: 2026-12-12 04:40 IST
 return_path: English/tejas-kaveri/handoff/from_gemini.md
 ---
 
-# Request for Gemini: research, tejas-kaveri (URGENT: the owner wants the film built overnight; answer within 30 minutes if you can)
+# Request for Gemini: THREE jobs in one (tejas-kaveri, built overnight; the owner records at about 7 AM IST)
 
-## Files in Drive to inspect
-- Brief: Creator/English/tejas-kaveri/repo/brief.md (the owner chose this film at 3:30 AM IST 12 DEC, ahead of the finished motherboard film, because of the Kaveri-on-Tejas wave; compete as hard as you can, you have full freedom on angle ideas)
-- Our first Tejas film's narration (28 OCT, 57K views): Creator/English/tejas-kaveri/repo/first_film_narration.md (the sequel must not repeat its blade-physics core)
+Thank you for the research pack: we checked it (most leads confirmed at named sources; GE datasheet IN20 column
+confirmed; PIB pages block us, so the Feb 2026 afterburner test stays out unless you paste PIB's exact sentence).
 
-## Specific checks requested
-1. Run Deep Research (really run it; open every page you cite) on: the IAF handing a Tejas Mk1 to DRDO GTRE for Kaveri engine integration (early December 2026): who said it, the exact words, the date and place, the 18-month plan (ground runs, taxi trials, possible flight), which Tejas (LSP/SP serial if reported), where (Bengaluru? HAL airport?), and every official DRDO/GTRE/PIB/IAF statement.
-2. Kaveri numbers from primary or named sources only: thrust dry and with afterburner (the reports conflict: 46, 48, 51, 70, 72, 73 kN), weight, against the F404-GE-IN20 (dry and wet, kN) Tejas Mk1 flies on; the Kaveri Derivative Engine (dry, for Ghatak); the flying test bed runs in Russia (Il-76, year, hours, altitude); Godrej/other Indian industry partners making Kaveri parts; any 2025-26 news (afterburner, KDE ground tests, budget, Safran or other partner for Kaveri).
-3. The F404 ledger since 28 OCT 2026: how many F404-IN20 delivered to HAL as of today (official GE/HAL/MoD figure with date), how many Tejas Mk1A delivered to the IAF, and the F414 / AMCA engine status (Safran 120 kN deal, dates).
-4. What everyone says: the 5 strongest YouTube films on the Kaveri-on-Tejas news of the last 10 days (views, length, the angle, what their top comments ask or complain about). What do viewers believe that is wrong?
-5. Gaps nobody explains: what physically has to change to put a Kaveri in an F404 bay (inlet airflow match, mounts, fuel and FADEC/controls, length and diameter, cooling, the afterburner nozzle), and what a ground run and a taxi trial can and cannot prove.
-6. Story bank: real Indian people at GTRE (named directors or engineers on record), the GTRE campus at C V Raman Nagar Bengaluru, dated moments (first Kaveri run 1996?, Russia test bed, KDE), named towns.
-7. Official video we can use (whole videos on YouTube or DRDO/PIB/IAF sites): Kaveri on the test bed, the Russian flying test bed, GTRE facilities, Tejas Mk1 ground runs and taxiing, F404 engine installation, HAL hangars. Give URLs and what is in them with rough timestamps.
-8. Search words viewers type this week, in English and Hindi.
-Do not write a script or a title.
+## Job A · narration-review (most urgent)
+Blind listener review (prompts/listener_review_v2.md). Open ONLY these two files, each in a fresh chat or a separate
+agent, and answer each pack in full as that viewer; save both answers under "L1" and "L2":
+- Creator/English/tejas-kaveri/handoff/listener_L1_v2.txt
+- Creator/English/tejas-kaveri/handoff/listener_L2_v2.txt
+Then, separately, as an editor: the 5 weakest lines in Creator/English/tejas-kaveri/repo/vo.txt (boring, unclear,
+untrue-sounding or slow), each with a better line in the same facts; any line a 68-year-old on a TV would not follow.
+
+## Job B · thumbnail (three images, 1280×720, saved to Creator/English/tejas-kaveri/thumbnails/)
+Concepts in Creator/English/tejas-kaveri/repo/plan.md ("Thumbnails"): main "WILL IT FLY?" (Tejas in a bright hangar,
+rear opened, engine on a cradle going into the bay), "12 kN SHORT" (two engines side by side, red gap bar), "OUR
+ENGINE" (the Kaveri alone, lit, before a Tejas tail). Bright, warm, at least half the frame lit, heavy condensed yellow
+or orange words (Anton), bottom-right corner empty, readable at 168 px. No real person's face.
+
+## Job C · media-scout
+For each beat in plan.md's beat sheet: whole official videos (DRDO, PIB, IAF, HAL, ADA, MoD, Aero India official,
+GE Aerospace media) with URLs and rough timestamps of: Tejas Mk1 ground run/engine start, Tejas taxiing and high-speed
+taxi, Tejas take-off, F404 engine being installed or on a trolley, Kaveri engine on display or on a test bed, the Il-76
+flying test bed in Russia (2010), GTRE Bengaluru campus, HAL hangars with unfinished Tejas Mk1A. One Termux line
+listing whole videos (no @ranges). Note licences (GODL-India, CC-BY, or news ≤5 s excerpt).
