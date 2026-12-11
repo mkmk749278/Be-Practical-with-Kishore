@@ -580,6 +580,13 @@ look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets
 - **Text at most 15% of the screen:** labels, numbers, dates, places; never paragraphs, bullet lists, full-screen
   cards, icon grids or summary slides (*why:* the first film was rejected as "a boring PowerPoint"). Builds follow the
   words: each part enters on its own word; a meter agrees with the picture beside it.
+- **Fill the screen** (owner, 11 DEC 2026: "we are not fully utilising the display screen"): the subject fills 60–80%
+  of the frame height or runs off an edge; small only when smallness is the point, and then the camera pushes in to
+  it; the frame's edges carry depth (out-of-focus foreground parts, the desk behind), never empty base; cameras start
+  close and push, not wide on a bare surface. One hero number or word the voice is saying may fill the frame
+  (≤ 3 s, the one exception to the 15% text rule). *Why:* r01 of india-electronics-71-parts sat 60% of its runtime
+  on a bare mat with the subject a quarter of the screen; the owner's two reference films (`projects/
+  india-electronics-71-parts/review/reference_study.md`) almost never float a small object in empty space.
 - **No void** (owner, 2026-11-05): every model, specimen or blueprint sits on a physical base (a Cycles steel plate, a
   drafting grid on a desk, a satellite plate, the factory floor); documents share one surface, tilt, paper tone and
   shadow per film. Never open on an object in a void.

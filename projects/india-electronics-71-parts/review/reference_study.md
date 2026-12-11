@@ -56,3 +56,11 @@ Ours is a bench-and-factory story about a phone, not a night battle, so we take 
 **Leave:** radar and HUD chrome, red war maps, night-blue everywhere, and crushing the real factory footage into
 murk (our hard line is real Indian people at work, visible). We hold no licensed own-voice interview audio for this
 film, so (7) waits for a film that has it.
+
+## The owner's main point (11 DEC, after this study): fill the screen
+"Main thing is that we are not fully utilising the display screen." Measured on r01: 60% of the runtime sits on the
+bare teal mat, with the subject covering a median 27% of the screen (phone a small tile, capacitor rows in the top
+quarter, a thin bar for $1.50 billion, sticker labels). The references either bleed the scene edge to edge or make
+the word or number giant ("300 KM AWAY", "26 KILLED", "314 KM" on a full-width ruler). r02 fix (now PLAYBOOK §9.2
+"Fill the screen"): subjects at 60–80% of frame height or off an edge; the big numbers as full-frame type; depth at the
+edges (out-of-focus parts, the dark desk); cameras start close and push; the 3D heroes framed tight.
