@@ -56,7 +56,7 @@ jobs:
       - run: pip install modal==1.6.4
       - name: Render on Modal
         run: >
-          modal run tools/modal/blender.py --script "${{ inputs.script }}" --shot "${{ inputs.shot }}"
+          modal run tools/modal/blender.py::main --script "${{ inputs.script }}" --shot "${{ inputs.shot }}"
           --frames "${{ inputs.frames }}" --step ${{ inputs.step }} --shards ${{ inputs.shards }}
           --extra "${{ inputs.extra }}" --outdir out
       # 1 DEC: 135 16-bit PNGs took over an hour to reach Drive from the runner, so the prepared 60 fps clip goes first
