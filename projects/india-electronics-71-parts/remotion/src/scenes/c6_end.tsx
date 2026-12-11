@@ -2,19 +2,12 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import type {Part} from '../Film';
 import {Battery, Board, CoinGrid, CoinTower, Mat, MatNumber, MidFrame, OnMat, PhoneBack, Tag, Tray, Washers, type Verdict} from '../parts/bench';
-import {Sandwich} from '../parts/cap';
 import {ez, Label, Place, tw, useSpring} from '../parts/kit';
 import {C, F} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {ft, lab, mk, rel, shot} from './common';
+import {ft, hero, lab, mk, NTS, rel, shot} from './common';
 
 // S119-S143 inside one capacitor; S144-S162 the machines; S163-S196 the score, the saying, the date, the sign-off.
-
-const Sand: React.FC<{at: number; dur: number; t: Parameters<typeof Sandwich>[0]['t']; z?: [number, number]}> = ({dur, t, z = [1.0, 1.06]}) => (
-	<Mat zoom={z} dur={dur}>
-		<Sandwich t={t} />
-	</Mat>
-);
 
 /** S122: we have the money (a tall coin tower, our picture of it) */
 const Money: React.FC<{dur: number}> = ({dur}) => (
@@ -58,28 +51,6 @@ const Calendar: React.FC<{dur: number; flip?: number}> = ({dur, flip = 0}) => {
 					<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 300, color: '#222', lineHeight: 1.05}}>30</div>
 					<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 40, color: '#666', letterSpacing: 2}}>FRIDAY</div>
 				</div>
-			</OnMat>
-		</Mat>
-	);
-};
-
-/** S163: the phone goes back together */
-const BackTogether: React.FC<{dur: number}> = ({dur}) => {
-	const f = useCurrentFrame();
-	const k = tw(f, 0, Math.min(dur - 10, 120), 0, 1, ez.cam);
-	return (
-		<Mat zoom={[1.0, 1.05]} dur={dur}>
-			<OnMat x={960 - 520 * (1 - k)} y={540} w={380} h={780} scale={0.62}>
-				<MidFrame />
-			</OnMat>
-			<OnMat x={960 + 520 * (1 - k)} y={540 - 120 * k} w={300} h={240} scale={0.62} lift={0.6 * (1 - k)}>
-				<Board />
-			</OnMat>
-			<OnMat x={960 + 260 * (1 - k)} y={600 + 60 * k + 200 * (1 - k)} w={296} h={412} scale={0.62} lift={0.6 * (1 - k)}>
-				<Battery />
-			</OnMat>
-			<OnMat x={960 - 200 * (1 - k)} y={540 + 300 * (1 - k)} w={380} h={780} scale={0.62} op={tw(f, 60, 120, 0, 1)} lift={0.8 * (1 - tw(f, 60, 130, 0, 1))}>
-				<PhoneBack sticker={1} />
 			</OnMat>
 		</Mat>
 	);
@@ -188,16 +159,16 @@ export const c6: Part = {
 		mk(s0(122), 'money', (dur) => <Money dur={dur} />, {tag: ''}),
 		ft(s0(123), 'te_machine', {}),
 		ft(s0(124), 'mu_chip', {}),
-		mk(s0(125), 'sandwich', (dur) => <Sand at={s0(125)} dur={dur} t={{at: 0, open: 6, labels: rel(s0(126), s0(125))}} />),
-		ft(s0(127), 'mu_stack', {}),
-		mk(s0(128), 'hair', (dur) => <Sand at={s0(128)} dur={dur} t={{at: 0, open: -100, hundreds: -100, hair: rel(w0(129, 'hair'), s0(128)) - 30}} z={[1.0, 1.1]} />),
+		hero(s0(125), 'mlcc_a', {tag: NTS}),
+		hero(s0(127), 'scan', {tag: 'A REAL ONE, BROKEN OPEN · ABOUT 1 MM ACROSS', credit: 'SCAN: RIK LITTLEFIELD · CC BY 4.0'}),
+		hero(s0(128), 'mlcc_b', {tag: NTS}),
 		ft(s0(130), 'mu_sheet', {}),
 		ft(s0(131), 'mu_print', {}),
 		ft(w0(131, 'hundreds'), 'mu_grid', {}),
-		mk(s0(132), 'short', (dur) => <Sand at={s0(132)} dur={dur} t={{at: 0, open: -100, bump: rel(w0(132, 'uneven'), s0(132)), short: rel(w0(132, 'touch'), s0(132))}} />),
+		hero(s0(132), 'mlcc_c', {tag: NTS}),
 		ft(s0(134), 'mu_bake', {}),
 		ft(s0(135), 'mu_grains', {}),
-		mk(s0(136), 'crack', (dur) => <Sand at={s0(136)} dur={dur} t={{at: 0, open: -100, bake: 0, crack: rel(w0(137, 'crack'), s0(136))}} />),
+		hero(s0(136), 'mlcc_bake', {tag: NTS}),
 		ft(s0(138), 'mu_cut', {}),
 		mk(s0(139), 'wall', (dur) => <TrayAt at={s0(139)} dur={dur} marks={[V('tick', -1), V('half', -1), V('coming', -1)]} held={[-100, -100, -100, s0(139) + 20, -1]} hilite={3} />, {tag: ''}),
 		mk(s0(142), 'outside first', (dur) => <TrayAt at={s0(142)} dur={dur} marks={[V('tick', -1), V('half', -1), V('coming', -1)]} held={[-100, -100, -100, -100, -1]} hilite={0} />, {tag: ''}),
@@ -215,7 +186,7 @@ export const c6: Part = {
 		ft(s0(156), 'te_woman', {}),
 		mk(s0(158), 'calendar', (dur) => <Calendar dur={dur} flip={rel(w0(159, 'thirtieth'), s0(158))} />, {tag: ''}),
 		mk(s0(160), 'hardest', (dur) => <TrayAt at={s0(160)} dur={dur} marks={[V('tick', -1), V('half', -1), V('coming', -1), V('not', w0(160, 'hardest')), V('start', w0(162, 'barely'))]} held={[-100, -100, -100, -100, w0(161, 'machines')]} hilite={4} />, {tag: ''}),
-		mk(s0(163), 'back together', (dur) => <BackTogether dur={dur} />, {tag: ''}),
+		hero(s0(163), 'back_together'),
 		mk(s0(164), 'score', (dur) => (
 			<TrayAt
 				at={s0(164)}
@@ -250,7 +221,7 @@ export const c6: Part = {
 			<Tag at={w0(126, 'metal')} x={1420} y={150} text="METAL" size={52} color={C.steel} />
 		</>),
 		lab(s0(127), s1(127) + 10, 'hundreds', <Label at={w0(127, 'several')} text="SEVERAL HUNDRED SHEETS · MURATA" x={190} y={860} size={48} />),
-		lab(w0(129, 'hundredth'), s1(129) + 20, 'hair', <Tag at={w0(129, 'hundredth')} x={960} y={150} text="EACH SHEET: ABOUT 1/100 OF A HAIR" sub="MURATA · DRAWING NOT TO SCALE" size={52} />),
+		lab(w0(129, 'hundredth'), s1(129) + 20, 'hair', <Tag at={w0(129, 'hundredth')} x={960} y={150} text="EACH SHEET: ABOUT 1/100 OF A HAIR" sub="MURATA" size={52} />),
 		lab(w0(131, 'bump'), s1(131) + 6, 'no bump', <Label at={w0(131, 'bump')} text="WITHOUT A SINGLE BUMP" x={190} y={860} size={50} />),
 		lab(w0(132, 'shorts'), s1(133) + 10, 'dead', <Tag at={w0(133, 'dead')} x={1560} y={820} text="DEAD." size={80} color={C.fail} />),
 		lab(s0(136), s1(137) + 10, 'shrinks', <>

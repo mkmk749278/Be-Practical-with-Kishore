@@ -57,7 +57,7 @@ def mats():
     M["mask"] = None  # board materials are made per board (they carry its pad image)
     M["alu"] = mat("alu", (0.80, 0.82, 0.84), 0.32, metal=1.0)
     M["alu_dark"] = mat("alu_dark", (0.30, 0.31, 0.33), 0.55, metal=1.0)
-    M["glass_back"] = mat("glass_back", (0.016, 0.020, 0.024), 0.22, coat=0.6)
+    M["glass_back"] = mat("glass_back", (0.016, 0.020, 0.024), 0.12, coat=0.6)
     M["glass_front"] = mat("glass_front", (0.005, 0.005, 0.006), 0.05, coat=1.0)
     M["lens"] = mat("lens", (0.01, 0.01, 0.012), 0.03, coat=1.0)
     M["lens_ring"] = mat("lens_ring", (0.6, 0.62, 0.65), 0.25, metal=1.0)
@@ -544,6 +544,21 @@ def build_phone(M, sticker=True):
     wall.parent = fr
     plate = rrect("mid plate", PW - 0.003, PL - 0.003, 0.0007, 0.008, M["alu_dark"], loc=(0, 0, 0.0016))
     plate.parent = fr
+    # the bays a real mid-frame has: a raised rim round the battery, the board bay with its screw bosses, a graphite
+    # heat sheet, and the flex connector pads (so the bare frame reads as machined metal, not a tray)
+    for nm, w_, l_, y_ in (("battery bay", 0.0605, 0.0825, -0.026), ("board bay", 0.0645, 0.0585, 0.044)):
+        rim = ring(nm, w_, l_, 0.0006, 0.0025, 0.0008, M["alu"], loc=(0, y_, 0.0023))
+        rim.parent = fr
+    gr = rrect("graphite sheet", 0.050, 0.068, 0.00008, 0.002, mat("graphite", (0.035, 0.035, 0.038), 0.45, metal=0.3), loc=(0, -0.026, 0.0023))
+    gr.parent = fr
+    for bx, by in ((-0.029, 0.070), (0.029, 0.070), (-0.029, 0.018), (0.029, 0.018), (0.0, -0.070)):
+        bo = K.cyl("screw boss", (bx, by, 0.0026), 0.0016, 0.0008, M["alu"], verts=32, bevel=0.0002)
+        bo.parent = fr
+        sh = K.cyl("screw hole", (bx, by, 0.0030), 0.0007, 0.0002, M["foam"], verts=24)
+        sh.parent = fr
+    for cx, cy, cw in ((0.018, 0.012, 0.010), (-0.016, 0.012, 0.007), (0.0, -0.064, 0.012)):
+        pad = K.box("flex pad", (cx, cy, 0.00245), (cw, 0.003, 0.0003), M["foam"], bevel=0.0002)
+        pad.parent = fr
     for i, (bx, by) in enumerate(((PW / 2, 0.035), (PW / 2, 0.015), (PW / 2, -0.004))):
         b = K.box("button", (bx + 0.0004, by, PT / 2 - 0.0004), (0.0012, 0.012 if i else 0.008, 0.0022), M["alu"], bevel=0.0004)
         b.parent = fr
@@ -658,7 +673,7 @@ def span(name):
         "board_macro": (S0(40) - LEAD, S0(42) + LEAD),
         "board_strip": (S0(72) - LEAD, S0(73) + LEAD),
         "stack": (S0(82) - LEAD, S0(90) + LEAD),
-        "mlcc_a": (S0(126) - LEAD, S0(127) + LEAD),
+        "mlcc_a": (S0(125) - LEAD, S0(127) + LEAD),
         "scan": (S0(127) - LEAD, S0(128) + LEAD),
         "mlcc_b": (S0(128) - LEAD, S0(130) + LEAD),
         "mlcc_c": (S0(132) - LEAD, S0(134) + LEAD),
@@ -764,7 +779,7 @@ def shot_board_macro(a):
         # down among them; "a grain of rice": as close as it gets
         cl = keys(F, [(st, (0.010, -0.080, 0.070)), (h - 20, (-0.008, -0.040, 0.030)), (r, (0.004, -0.032, 0.022)), (en, (0.008, -0.031, 0.021))])
         aim = keys(F, [(st, (0.0, 0.0, 0.0)), (h - 20, (-0.008, -0.008, 0.001)), (r, (0.006, -0.006, 0.001)), (en, (0.009, -0.005, 0.001))])
-        aim_cam(cam, cl, aim, keys(F, [(st, 50.0), (h - 20, 80.0), (r, 90.0)]), fstop=11.0)
+        aim_cam(cam, cl, aim, keys(F, [(st, 50.0), (h - 20, 80.0), (r, 90.0)]), fstop=keys(F, [(st, 11.0), (h - 20, 16.0)]))
     render(sc, a, fn, tracked)
 
 
@@ -928,7 +943,7 @@ def _mlcc_scene(a):
     bump_i = 19
     g = C["gap"]
     zb = C["zs"][bump_i]
-    bump = K.sphere("bump", (0.006, -0.0004, zb + g * 0.25), g * 0.75, plates[bump_i].data.materials[0], scale=(1.6, 0.6, 1.0))
+    bump = K.sphere("bump", (0.006, -0.0004, zb + g * 0.3), g * 1.0, plates[bump_i].data.materials[0], scale=(5.0, 0.6, 1.0))
     spark = K.sphere("spark", (0.006, -0.0010, zb + g * 0.85), g * 0.6, C["spark"])
     return sc, cam, C, bump, spark, zb
 
@@ -940,7 +955,7 @@ def shot_mlcc_part(a, name):
     sc, cam, C, bump, spark, zb = _mlcc_scene(a)
     front = C["front"]
     tracked = track_cam(cam) + track_obj(front, props=("location",)) + track_obj(bump, spark, props=("scale",)) + [(K.emit_socket(C["spark"]), "default_value")]
-    cut0 = S0(126) - 4                      # the front half leaves on "A sheet of ceramic"
+    cut0 = S0(125) + 6                      # the front half leaves on "It's a sandwich"
     uneven, touch, dead = W0(132, "uneven"), W0(132, "touch"), S0(133)
 
     def fn(f):
@@ -948,14 +963,14 @@ def shot_mlcc_part(a, name):
         t = smooth((F - cut0) / 110)
         front.location = (-0.20 * t, 0.02 * t, 0.015 * math.sin(math.pi * t))
         b = smooth((F - uneven + 10) / 40)
-        bump.scale = (1.6 * b + 0.001, 0.6 * b + 0.001, b + 0.001)
+        bump.scale = (5.0 * b + 0.001, 0.6 * b + 0.001, b + 0.001)
         sp = smooth((F - touch + 4) / 12) * (1 - smooth((F - dead - 10) / 30))
         spark.scale = (2.2 * sp + 0.001,) * 3
         K.emit_socket(C["spark"]).default_value = 120.0 * sp
-        cl = keys(F, [(S0(126) - 30, (0.12, -0.30, 0.17)), (S1(126), (0.02, -0.21, 0.065)),
-                      (S0(128) - 12, (0.02, -0.19, 0.06)), (W0(129, "hair"), (0.008, -0.075, 0.032)), (S0(130) + 12, (0.007, -0.070, 0.031)),
-                      (S0(132) - 12, (0.03, -0.17, 0.055)), (touch, (0.014, -0.10, 0.036)), (en, (0.012, -0.09, 0.034))])
-        aim = keys(F, [(S0(126) - 30, (0.0, 0.0, 0.02)), (S1(126), (0.0, 0.0, 0.025)),
+        cl = keys(F, [(S0(125) - 12, (0.12, -0.30, 0.17)), (S1(126), (0.02, -0.20, 0.10)),
+                      (S0(128) - 12, (0.02, -0.18, 0.095)), (W0(129, "hair"), (0.008, -0.075, 0.032)), (S0(130) + 12, (0.007, -0.070, 0.031)),
+                      (S0(132) - 12, (0.03, -0.16, 0.09)), (touch, (0.014, -0.095, 0.055)), (en, (0.012, -0.085, 0.052))])
+        aim = keys(F, [(S0(125) - 12, (0.0, 0.0, 0.02)), (S1(126), (0.0, 0.0, 0.025)),
                        (S0(128) - 12, (0.0, 0.0, 0.025)), (W0(129, "hair"), (0.004, 0.0, zb)),
                        (S0(132) - 12, (0.004, 0.0, 0.025)), (touch, (0.006, 0.0, zb))])
         aim_cam(cam, cl, aim, 50.0, fstop=keys(F, [(S0(126), 5.6), (S1(126), 4.0), (W0(129, "hair"), 2.8), (S0(132) - 12, 4.0), (touch, 2.8)]))
@@ -985,7 +1000,7 @@ def shot_mlcc_bake(a):
         F = f + st
         s = 1 - 0.1 * smooth((F - b0) / (b1 - b0))
         root.scale = (s, s, s)
-        K.emit_socket(glow).default_value = 0.7 * smooth((F - st) / 30) * (1 - smooth((F - b1) / 50))
+        K.emit_socket(glow).default_value = 0.35 * smooth((F - st) / 30) * (1 - smooth((F - b1) / 50))
         g = smooth((F - ck + 6) / 40)
         crack.scale = (1, 1, max(g, 0.001))
         crack.location = (0, 0, 0.05 * (1 - g))
@@ -1012,8 +1027,8 @@ def shot_scan(a):
     def fn(f):
         F = f + st
         cl = keys(F, [(st, (-0.45, -1.55, 1.25)), (en, (0.15, -1.30, 1.05))])
-        aim = keys(F, [(st, (-0.20, -0.15, 0.12)), (en, (0.10, 0.05, 0.12))])
-        aim_cam(cam, cl, aim, 40.0, fstop=4.0)
+        aim = keys(F, [(st, (-0.20, -0.22, 0.05)), (en, (0.10, -0.02, 0.05))])
+        aim_cam(cam, cl, aim, 52.0, fstop=4.0)
     render(sc, a, fn, tracked)
 
 
@@ -1047,27 +1062,53 @@ def shot_still(a, which):
     render(sc, a, lambda f: None, [])
 
 
+SPRITES = {  # name: (width m, length m) of the ortho frame; the Remotion bench parts draw these in place of the old SVGs
+    "back": (PW, PL), "back_sticker": (PW, PL), "case": (PW, PL), "battery": (0.058, 0.080),
+    "board": (BOARD["w"], BOARD["l"]), "bare": (BOARD["w"], BOARD["l"]), "board_glow": (BOARD["w"], BOARD["l"]), "caps": (0.0090, 0.0078),
+}
+
+
 def shot_sprite(a, which):
+    """a part seen straight from above, on transparency, filling its frame edge to edge (orthographic), lit by the
+    same warm bench lamp; 2 px per 0.1 mm"""
+    w, l = SPRITES[which]
+    pad = 1.04
+    dens = 80000 if which == "caps" else 20000
+    a.w, a.h = int(round(w * pad * dens / 2) * 2), int(round(l * pad * dens / 2) * 2)
     sc, cam = frame_scene(a)
     sc.render.film_transparent = True
-    K.world_hdri(sc, "studio_small_09", strength=0.8, rot=1.2, bg_strength=0.0)
-    light("AREA", (-0.35, 0.30, 0.55), (0, 0, 0), 40, (1.0, 0.9, 0.75), size=0.3)
+    K.world_hdri(sc, "studio_small_09", strength=0.35, rot=1.2, bg_strength=0.0)
+    light("AREA", (-0.35, 0.30, 0.55), (0, 0, 0), 9, (1.0, 0.84, 0.64), size=0.22)
+    light("AREA", (0.45, -0.25, 0.30), (0, 0, 0), 1.6, (0.70, 0.85, 1.0), size=0.6)
+    sc.view_settings.look = "AgX - Medium High Contrast"
     M = mats()
-    if which == "case":
-        L = build_phone(M)
-        for key in ("back", "battery", "board", "sub"):
-            for ch in [L[key], *L[key].children_recursive]:
-                ch.hide_render = True
-        aim_cam(cam, (0.0, -0.001, 0.45), (0, 0, 0), 50.0)
-    elif which in ("board", "bare"):
-        build_board(M, "board", which == "board")
-        aim_cam(cam, (0.0, -0.0005, 0.16), (0, 0, 0), 50.0)
+    cy = 0.0
+    if which in ("back", "back_sticker", "case", "battery"):
+        L = build_phone(M, sticker=(which == "back_sticker"))
+        keep = {"back": ("back", "frame"), "back_sticker": ("back", "frame"), "case": ("frame",), "battery": ("battery",)}[which]
+        for key in ("back", "frame", "battery", "board", "sub"):
+            if key not in keep:
+                for ch in [L[key], *L[key].children_recursive]:
+                    ch.hide_render = True
+        if which == "battery":
+            L["battery"].location = (0, 0.026, 0)
     elif which == "caps":
         meshes = chip_mesh("c0402", 0.0005, 0.001, 0.0005, M["cap_body"], M["cap_end"])
         for i in range(6):
-            for j in range(4):
-                link("cap", meshes, (-0.0035 + i * 0.0014, -0.0021 + j * 0.0014, 0.00025), (0, 0, math.pi / 2))
-        aim_cam(cam, (0.0, -0.004, 0.022), (0, 0, 0), 50.0)
+            for j in range(5):
+                link("cap", meshes, (-0.0035 + i * 0.0014, -0.0028 + j * 0.0014, 0.00025), (0, 0, math.pi / 2))
+    else:
+        build_board(M, "board", which != "bare")
+        if which == "board_glow":
+            b = K._bsdf(M["cap_body"])
+            b.inputs["Emission Color"].default_value = (1.0, 0.62, 0.30, 1)
+            b.inputs["Emission Strength"].default_value = 9.0
+    cam.data.type = "ORTHO"
+    cam.data.ortho_scale = max(w, l) * pad
+    cam.location = (0, cy, 0.3)
+    cam.rotation_euler = (0, 0, 0)
+    cam.data.dof.use_dof = False
+    cam.data.clip_start = 0.01
     render(sc, a, lambda f: None, [])
 
 
@@ -1082,9 +1123,16 @@ def main():
     elif s in ("mlcc_a", "mlcc_b", "mlcc_c"):
         shot_mlcc_part(a, s)
     elif s == "frames":
+        out = {}
         for k in ("laid_out", "back_off", "board_macro", "board_strip", "stack", "mlcc_a", "scan", "mlcc_b", "mlcc_c", "mlcc_bake", "back_together"):
             a0, a1 = span(k)
+            out[k] = [a0, a1]
             print(f"{k}: film {a0}-{a1}, render 0-{a1 - a0}")
+        # the Remotion Hero component reads this: clip frame 0 is film frame a0
+        dst = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "projects", "india-electronics-71-parts", "remotion", "src", "hero_spans.json")
+        if os.path.isdir(os.path.dirname(dst)):
+            with open(dst, "w") as fh:
+                json.dump(out, fh, indent=1)
     else:
         {"back_off": shot_back_off, "laid_out": shot_laid_out, "back_together": shot_back_together, "board_macro": shot_board_macro,
          "board_strip": shot_board_strip, "stack": shot_stack, "mlcc_bake": shot_mlcc_bake, "scan": shot_scan}[s](a)

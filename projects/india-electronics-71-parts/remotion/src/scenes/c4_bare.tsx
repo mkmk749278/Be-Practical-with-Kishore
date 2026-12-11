@@ -5,11 +5,11 @@ import {Board, Mat, MatNumber, OnMat, Tag, Tray, Washers} from '../parts/bench';
 import {Bucket} from '../parts/cap';
 import {Count, ez, Label, Place, tw} from '../parts/kit';
 import {LL, MapScene} from '../parts/map';
-import {BoardStack, OneSheet} from '../parts/stack';
+import {OneSheet} from '../parts/stack';
 import {camFit} from '../../../../../lib/remotion/map';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {ft, lab, mk, rel} from './common';
+import {ft, hero, lab, mk, NTS, rel} from './common';
 
 // S72-S104: the third layer, the bare board (the stack of rotis); S105-S118: the fourth, the capacitors.
 
@@ -23,8 +23,8 @@ const Bare: React.FC<{dur: number; z?: [number, number]}> = ({dur, z = [2.4, 2.7
 );
 
 /** S77: an old radio board in one hand, this one in the other: big and sparse against small and dense */
-const TwoBoards: React.FC = () => (
-	<Mat zoom={[1.0, 1.05]} dur={200}>
+const TwoBoards: React.FC<{dur: number}> = ({dur}) => (
+	<Mat zoom={[1.0, 1.06]} dur={dur}>
 		<OnMat x={560} y={540} w={600} h={420} rot={-4}>
 			<svg width={600} height={420}>
 				<rect x={2} y={2} width={596} height={416} rx={8} fill="#c9a96a" stroke="#8a6a32" strokeWidth={4} />
@@ -46,23 +46,6 @@ const TwoBoards: React.FC = () => (
 const One: React.FC<{at: number}> = ({at}) => (
 	<Mat zoom={[1.0, 1.04]} dur={200}>
 		<OneSheet at={rel(w0(78, 'one'), at)} />
-	</Mat>
-);
-
-/** S82-S89: the stack, the laser, the fill, the scrap */
-const Stack: React.FC<{at: number}> = ({at}) => (
-	<Mat zoom={[1.0, 1.08]} dur={1700}>
-		<BoardStack
-			t={{
-				build: rel(s0(82), at),
-				buildEnd: rel(w0(83, 'pressed'), at),
-				laser: rel(w0(86, 'laser'), at),
-				fill: rel(w0(87, 'filled'), at),
-				more: rel(w0(88, 'drill'), at),
-				miss: rel(w0(89, 'miss'), at),
-				scrap: rel(w0(89, 'scrap'), at),
-			}}
-		/>
 	</Mat>
 );
 
@@ -157,18 +140,16 @@ const dhKeys = (at: number) => [
 
 export const c4: Part = {
 	shots: [
-		ft(s0(72), 'chip_lift', {grade: 'warm'}),
-		mk(w0(72, 'bare'), 'bare', (dur) => <Bare dur={dur} />, {tag: ''}),
+		hero(s0(72), 'board_strip'),
 		ft(s0(73), 'old_board', {grade: 'warm'}),
 		mk(s0(74), 'bare 2', (dur) => <Bare dur={dur} z={[2.7, 2.9]} />, {tag: ''}),
-		ft(s0(75), 'old_glide', {grade: 'warm'}),
-		mk(s0(77), 'two boards', () => <TwoBoards />, {tag: ''}),
+		mk(s0(75), 'two boards', (dur) => <TwoBoards dur={dur} />, {tag: ''}),
 		mk(s0(78), 'one sheet', () => <One at={s0(78)} />),
 		ft(s0(79), 'old_board', {grade: 'warm', startAt: 8, from: [1.2, 0, 0], to: [1.3, -30, 0]}),
 		mk(s0(80), 'bare 3', (dur) => <Bare dur={dur} z={[3.0, 3.3]} />, {tag: ''}),
-		mk(s0(82), 'stack', () => <Stack at={s0(82)} />),
+		hero(s0(82), 'stack', {tag: NTS}),
 		ft(w0(86, 'laser'), 'at_laser', {}),
-		mk(s0(87), 'stack 2', () => <Stack at={s0(87)} />),
+		hero(s0(87), 'stack', {tag: NTS}),
 		ft(s0(90), 'at_walk', {}),
 		mk(s0(91), 'nanjangud', () => <MapScene keys={nKeys(s0(91))} pins={[{ll: LL.nanjangud, at: w0(91, 'nanjangud') - s0(91) + 12, label: 'Nanjangud', sub: 'NEAR MYSURU · AT&S', side: 'right', color: C.brass}]} />, {tag: ''}),
 		ft(w0(91, 'board'), 'at_hall', {}),
@@ -193,15 +174,14 @@ export const c4: Part = {
 	overlays: [
 		lab(w0(72, 'bare'), s1(72) + 10, 'layer 3', <Tag at={w0(72, 'bare')} x={1480} y={160} text="LAYER 3" sub="THE BARE BOARD" size={60} />),
 		lab(s0(73), s1(73) + 10, 'years', <Tag at={w0(73, 'circuit')} x={1440} y={820} text="“WE'VE MADE BOARDS FOR YEARS”" size={46} color={C.steel} />),
-		lab(s0(77), s1(77) + 10, 'radio', <>
-			<Tag at={s0(77)} x={560} y={860} text="OLD RADIO BOARD" size={46} />
-			<Tag at={s0(77) + 10} x={1380} y={860} text="PHONE BOARD" size={46} />
+		lab(w0(76, 'radio'), s1(77) + 10, 'radio', <>
+			<Tag at={w0(76, 'radio')} x={560} y={860} text="OLD RADIO BOARD" size={46} />
+			<Tag at={w0(76, 'this')} x={1380} y={860} text="PHONE BOARD" size={46} />
 		</>),
 		lab(s0(78), s1(78) + 10, 'one copper', <Tag at={w0(78, 'one')} x={960} y={240} text="ONE SHEET OF COPPER" size={54} />),
 		lab(s0(84), s1(85) + 10, 'rotis', <Tag at={w0(84, 'rotis')} x={960} y={150} text="LIKE A TALL STACK OF ROTIS" size={54} rot={-1} />),
 		lab(w0(86, 'small'), s1(86) + 6, 'too small', <Label at={w0(86, 'small')} text="HOLES TOO SMALL TO SEE" x={190} y={860} size={50} />),
 		lab(w0(89, 'scrap'), s1(89) + 20, 'scrap', <Tag at={w0(89, 'scrap')} x={1560} y={560} text="SCRAP" size={70} color={C.fail} />),
-		lab(s0(87), s1(89) + 10, 'not to scale', <Tag at={s0(87)} x={400} y={150} text="NOT TO SCALE" size={34} color={C.dim} />),
 		lab(w0(91, 'board'), s1(91) + 10, 'ats 25', <Label at={w0(91, 'twenty')} text="A BOARD PLANT FOR 25+ YEARS" x={190} y={860} size={50} />),
 		lab(s0(92), s1(92) + 10, 'workforce', <Count a={w0(92, 'tripled')} b={w0(92, 'tripled') + 50} from={380} to={1100} x={190} y={760} size={110} sub="PEOPLE · AT&S'S OWN FIGURES" />),
 		lab(s0(93), s1(93) + 10, 'first', <Label at={w0(93, 'first')} text="“INDIA'S FIRST” · AT&S'S OWN CLAIM" x={190} y={860} size={46} />),

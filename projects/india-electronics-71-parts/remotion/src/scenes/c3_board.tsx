@@ -5,7 +5,7 @@ import {Board, CoinTower, Drawers, Mat, MatNumber, MidFrame, OnMat, Pencil, Tag,
 import {ez, Label, Place, tw} from '../parts/kit';
 import {C, F} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {CALC, ft, lab, mk, rel} from './common';
+import {CALC, ft, hero, lab, mk, rel} from './common';
 
 // S39-S71: the second layer, the stuffed (joined) board. Indian hands join it; the bare board and the parts come in.
 
@@ -117,8 +117,7 @@ const TrayHalf: React.FC<{at: number; landed: number; mark: number}> = ({landed,
 export const c3: Part = {
 	shots: [
 		mk(s0(39), 'lift frame', () => <LiftFrame at={s0(39)} />, {tag: ''}),
-		ft(s0(40), 'board_rot', {grade: 'warm'}),
-		ft(w0(41, 'hundreds'), 'smd_macro', {grade: 'warm'}),
+		hero(s0(40), 'board_macro'),
 		ft(s0(42), 'sy_mach', {}),
 		ft(w0(43, 'machine'), 'sy_head', {}),
 		ft(w0(44, 'reel'), 'sy_reel', {}),

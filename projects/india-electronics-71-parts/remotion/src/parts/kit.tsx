@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Easing, Freeze, Img, interpolate, OffthreadVideo, random, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../theme';
 import LENS from '../../../media/clip_durations.json';
+import SPANS from '../hero_spans.json';
 
 // The film's small kit: every value is a function of the frame (PLAYBOOK §10.2).
 
@@ -129,6 +130,37 @@ export const Clip: React.FC<{name: string; dur: number; from?: [number, number, 
 				at += len;
 				return el;
 			})}
+		</Cam>
+	);
+};
+
+/** a Blender hero (scripts/blender/electronics_hero.py), rendered on the film's own frames: clip frame 0 is film frame
+ *  SPANS[name][0], so its events land on their words wherever the edit cuts in. `seqStart` is the film frame the
+ *  shot's sequence starts on. Past the clip's end the last frame holds under a gentle push (never a dead hold: the
+ *  spans run 12 frames past their last sentence). */
+export const Hero: React.FC<{name: keyof typeof SPANS; seqStart: number; dur: number; from?: [number, number, number]; to?: [number, number, number]}> = ({
+	name,
+	seqStart,
+	dur,
+	from = [1.0, 0, 0],
+	to = [1.025, 0, 0],
+}) => {
+	const [a, b] = SPANS[name];
+	const off = Math.max(0, seqStart - a);
+	const playable = Math.max(1, b - a - off);
+	const v = <OffthreadVideo src={staticFile(`assets/media/clips/hero_${name}.mp4`)} startFrom={off} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
+	return (
+		<Cam dur={dur} from={from} to={to}>
+			{dur <= playable ? (
+				v
+			) : (
+				<>
+					<Sequence durationInFrames={playable} layout="none">{v}</Sequence>
+					<Sequence from={playable} layout="none">
+						<Freeze frame={playable - 1}>{v}</Freeze>
+					</Sequence>
+				</>
+			)}
 		</Cam>
 	);
 };
