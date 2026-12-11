@@ -187,7 +187,7 @@ export const Tag: React.FC<{at: number; x: number; y: number; text: string; sub?
 			}}
 		>
 			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: size, color: '#26292b', letterSpacing: 0.5, lineHeight: 1.1}}>{text}</div>
-			{sub ? <div style={{fontFamily: F.label, fontWeight: 700, fontSize: size * 0.62, color: '#5a5f62', marginTop: 4}}>{sub}</div> : null}
+			{sub ? <div style={{fontFamily: F.label, fontWeight: 700, fontSize: Math.max(size * 0.8, 36), color: '#4a4f52', marginTop: 4}}>{sub}</div> : null}
 		</div>
 	);
 };

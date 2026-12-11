@@ -14,8 +14,8 @@ sy_bench	03_4x9-fB3GWuk.mp4	34.0	37.0		Syrma SGS: workers at benches down a long
 sy_feeder	03_4x9-fB3GWuk.mp4	45.5	49.0		Syrma SGS: machine and feeders
 sy_head	03_4x9-fB3GWuk.mp4	78.5	81.8		Syrma SGS: placement head macro
 sy_parts	03_4x9-fB3GWuk.mp4	81.8	85.0		Syrma SGS: a board with parts on it, macro
-sy_glove	03_4x9-fB3GWuk.mp4	166.6	168.5		Syrma SGS: gloved hand with a stencil
-sy_mach	03_4x9-fB3GWuk.mp4	168.5	171.5		Syrma SGS: inside a placement machine
+sy_glove	03_4x9-fB3GWuk.mp4	166.9	170.4		SYRMA: gloved hands hold a board, one shot (Gemini r02: the start held 0.24 s of the shot before)
+sy_mach	03_4x9-fB3GWuk.mp4	170.55	171.8	S0.85	SYRMA: the pick-and-place head, one shot at 0.85x (Gemini r02: 168.5-171.5 held the source dissolve)
 sy_aoi	03_4x9-fB3GWuk.mp4	253.0	256.0		Syrma SGS: operator at the inspection machine
 sy_women	03_4x9-fB3GWuk.mp4	256.0	259.0		Syrma SGS: women at a line, hands
 sy_line	03_4x9-fB3GWuk.mp4	259.5	262.5		Syrma SGS: clean room line, operator
@@ -55,7 +55,7 @@ mu_layers	07_YU3-NTSQW-k.mp4	120.5	125.0	1536:864:384:216	Murata animation: the 
 mu_onboard	07_YU3-NTSQW-k.mp4	143.0	147.5		Murata animation: chips on a board
 mu_phone	07_YU3-NTSQW-k.mp4	148.0	152.0		Murata animation: inside a phone
 te_robot	09_-IKILLYjS4A.mp4	9.0	12.0	1422:800:249:140	TEAL: robot cell (letterbox cropped)
-te_line	09_-IKILLYjS4A.mp4	12.0	15.0	1422:800:249:140	TEAL: workers at a line
+te_line	09_-IKILLYjS4A.mp4	12.9	15.4	1422:800:249:140	TEAL: technicians building a line, one shot (on "approved")
 te_team	09_-IKILLYjS4A.mp4	15.0	18.0	1422:800:249:140	TEAL: engineers in helmets
 te_floor	09_-IKILLYjS4A.mp4	53.5	56.5	1422:800:249:140	TEAL: a floor of machines they build
 te_woman	09_-IKILLYjS4A.mp4	60.0	63.0	1422:800:249:140	TEAL: engineer at a machine
@@ -64,4 +64,4 @@ te_robot2	09_-IKILLYjS4A.mp4	78.0	81.0	1422:800:249:140	TEAL: robot arm in a cel
 te_pneu	09_-IKILLYjS4A.mp4	122.5	125.5	1422:800:249:140	TEAL: machine detail
 te_cam	09_-IKILLYjS4A.mp4	26.1	28.38	1422:800:249:140,S0.86	TEAL: Titan robot cells (26.1-28.4 s, unused elsewhere), played at 0.86x (r02 review: 129-132 s carried their "FINAL : 2.1 SECONDS" caption)
 te_cells	09_-IKILLYjS4A.mp4	135.0	138.0	1422:800:249:140	TEAL: robot cells
-te_build	09_-IKILLYjS4A.mp4	139.6	143.6	1422:800:249:140	TEAL: machine frames being built
+te_build	09_-IKILLYjS4A.mp4	20.2	22.5	1422:800:249:140	TEAL: engineers in hard hats, one shot (Gemini r02: 139.6-143.6 ran into a fade to black)

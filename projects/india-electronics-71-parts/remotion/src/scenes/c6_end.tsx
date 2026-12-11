@@ -190,9 +190,9 @@ const WatchNext: React.FC<{dur: number}> = ({dur}) => {
 					</div>
 					<div style={{position: 'absolute', inset: 0, background: 'linear-gradient(135deg, rgba(255,255,255,0.07) 0%, transparent 40%)'}} />
 				</div>
-				<div style={{position: 'absolute', left: TX, top: TY + TH + 34, fontFamily: F.label, fontWeight: 700, fontSize: 26, letterSpacing: 2, color: C.dim, opacity: power * 0.8}}>FROM OUR FILM ON RARE EARTHS · OUR ILLUSTRATION</div>
+				<div style={{position: 'absolute', left: TX, top: TY + TH + 30, fontFamily: F.label, fontWeight: 700, fontSize: 38, letterSpacing: 1.5, color: C.dim, opacity: power * 0.9}}>FROM OUR FILM ON RARE EARTHS · OUR ILLUSTRATION</div>
 				{/* the title beside it */}
-				<div style={{position: 'absolute', left: 1310, top: 250, width: 520}}>
+				<div style={{position: 'absolute', left: 1310, top: 150, width: 540}}>
 					<div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 40, letterSpacing: 6, color: C.brass, opacity: t1, transform: `translateY(${(1 - t1) * 20}px)`}}>WATCH NEXT</div>
 					<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 64, lineHeight: 1.06, color: C.ink, marginTop: 26, opacity: t1, transform: `translateY(${(1 - t1) * 24}px)`, letterSpacing: -1}}>India Has 7M Tons of Rare Earths.</div>
 					<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 64, lineHeight: 1.06, color: C.brass, marginTop: 22, opacity: t2, transform: `translateY(${(1 - t2) * 24}px)`, letterSpacing: -1}}>Why Can't We Make Magnets?</div>
@@ -235,6 +235,7 @@ export const c6: Part = {
 		ft(w0(153, 'walk'), 'at_op', {}),
 		shot(s0(154), 'quote', (dur) => <Quote at={s0(154)} dur={dur} />, {credit: CR.teal}),
 		ft(s0(155), 'te_build', {}),
+		ft(w0(155, 'approved'), 'te_line', {}),
 		ft(w0(155, 'titan'), 'te_cam', {}),
 		ft(s0(156), 'te_woman', {}),
 		mk(s0(158), 'calendar', (dur) => <Calendar dur={dur} flip={rel(w0(159, 'thirtieth'), s0(158))} />, {tag: ''}),

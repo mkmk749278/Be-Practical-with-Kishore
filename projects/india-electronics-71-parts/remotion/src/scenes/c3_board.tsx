@@ -163,7 +163,6 @@ export const c3: Part = {
 		ft(s0(47), 'sy_line', {}),
 		mk(w0(48, 'march'), 'forty', () => <Forty at={w0(48, 'march')} />, {tag: CALC}),
 		ft(s0(50), 'sy_glove', {}),
-		ft(w0(50, 'steady'), 'sy_aoi', {}),
 		ft(w0(50, 'machines'), 'sy_feeder', {}),
 		ft(s0(51), 'sy_line2', {}),
 		mk(s0(53), 'hold on', (dur) => <BoardShot at={s0(53)} dur={dur} z={[2.3, 2.8]} strip={rel(w0(55, 'bare'), s0(53))} lift={rel(s0(56), s0(53))} />, {tag: ''}),
