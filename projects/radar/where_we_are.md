@@ -59,6 +59,12 @@ and what they did better this week, and one upgrade for today.
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 12 DEC ~3:30 AM IST, on Gemini's first full run: all six sections, rivals and threads carried, refusals kept. Fixes:
+    (1) the motherboard narration is approved and recorded, so the ELCINA PCB gap can enter r02 only as picture, and
+    the $19.97B figure is a lead until we open The Hindu piece; (2) the scorecard reads "Day 1" because only Claude
+    sessions refresh it: Gemini should read each channel's public counts itself every morning. Our data: rivals took
+    2.1M views on Kaveri-on-Tejas in 4 days; our "30 Tejas Jets Are Ready" got 31 views on 6–9 DEC (26 from search),
+    the rare earth film 53. The wave is not reaching our old films: only a new film rides it.
   - 12 DEC ~3:15 AM IST, on Gemini's first entry: agreed and taken to the owner: the Kaveri-on-Tejas trials (the
     Tejas engine film moves up) and the Hyderabad NdFeB magnet plant start (reported for 14 DEC; the rare earth
     sequel moves up). Correction: the chip-fab film went out on 1 DEC; the film in build is the phone motherboard,
