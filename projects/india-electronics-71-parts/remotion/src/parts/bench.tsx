@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, getInputProps, Img, staticFile, useCurrentFrame} from 'remotion';
 import {C, F} from '../theme';
 import {ez, tw, useSpring} from './kit';
 
@@ -7,6 +7,8 @@ import {ez, tw, useSpring} from './kit';
 // with a contact shadow; lifting it grows and softens the shadow. All values are functions of the frame.
 
 /** the mat: teal rubber with a faint grid and a ruler edge, a warm lamp pool, a slow camera drift (never still) */
+const MEASURE_FIT = Boolean((getInputProps() as {measure?: boolean}).measure);
+
 export const Mat: React.FC<{children?: React.ReactNode; drift?: number; lamp?: [number, number]; zoom?: [number, number]; dur?: number; ox?: string}> = ({
 	children,
 	drift = 1,
@@ -17,15 +19,25 @@ export const Mat: React.FC<{children?: React.ReactNode; drift?: number; lamp?: [
 }) => {
 	const f = useCurrentFrame();
 	const z = tw(f, 0, dur, zoom[0], zoom[1], ez.lin);
-	const dx = Math.sin(f / 170) * 6 * drift;
-	const dy = Math.cos(f / 210) * 4 * drift;
+	// no sway (handoff 11 DEC: one-way camera moves only); `drift` is kept for old call sites and ignored
+	void drift;
+	const dx = 0;
+	const dy = 0;
+	if (MEASURE_FIT) {
+		// fit measurement: a flat key colour, so everything not the mat is the subject
+		return (
+			<AbsoluteFill style={{background: '#00ff00', overflow: 'hidden'}}>
+				<AbsoluteFill style={{transform: `scale(${z})`, transformOrigin: ox}}>{children}</AbsoluteFill>
+			</AbsoluteFill>
+		);
+	}
 	return (
 		<AbsoluteFill style={{background: C.matDark, overflow: 'hidden'}}>
 			<AbsoluteFill style={{transform: `translate(${dx}px, ${dy}px) scale(${z})`, transformOrigin: ox}}>
 				<svg width={1920} height={1080} style={{position: 'absolute'}}>
 					<defs>
 						<radialGradient id="matlamp" cx={lamp[0]} cy={lamp[1]} r={1300} gradientUnits="userSpaceOnUse">
-							<stop offset="0" stopColor="#2f8a84" />
+							<stop offset="0" stopColor={C.matLamp} />
 							<stop offset="0.45" stopColor={C.mat} />
 							<stop offset="1" stopColor={C.matDark} />
 						</radialGradient>
@@ -206,7 +218,7 @@ export const Tray: React.FC<{x: number; y: number; scale?: number; labels?: stri
 					const k = held[i] !== -1 ? tw(f, held[i], held[i] + 24, 0, 1, ez.arrive) : 0;
 					const [v, at] = marks[i] ?? ['', -1];
 					const mk = v && at !== -1 ? tw(f, at, at + 26, 0, 1, ez.sweep) : 0;
-					const hl = hilite === i ? 0.5 + 0.5 * Math.sin(f / 8) : 0;
+					const hl = hilite === i ? tw(f, 6, 30, 0, 1, ez.arrive) : 0; // lights once and stays (no blinking)
 					return (
 						<g key={i} transform={`translate(${20 + i * SW} 20)`}>
 							<rect x={6} y={0} width={SW - 12} height={200} rx={16} fill="#1b1f22" stroke={hl ? C.brass : '#3d4549'} strokeWidth={hl ? 4 : 2} />
@@ -419,8 +431,9 @@ export const Pencil: React.FC<{d: string; at: number; dur?: number; color?: stri
 };
 
 /** a big number set on the mat in the serif (for counts the voice says) */
-export const MatNumber: React.FC<{at: number; x: number; y: number; text: string; sub?: string; size?: number; color?: string; align?: 'left' | 'center' | 'right'}> = ({
+export const MatNumber: React.FC<{at: number; x: number; y: number; text: string; sub?: string; size?: number; color?: string; align?: 'left' | 'center' | 'right'; bold?: boolean}> = ({
 	at,
+	bold = false,
 	x,
 	y,
 	text,
@@ -435,8 +448,8 @@ export const MatNumber: React.FC<{at: number; x: number; y: number; text: string
 	const tx = align === 'center' ? '-50%' : align === 'right' ? '-100%' : '0';
 	return (
 		<div style={{position: 'absolute', left: x, top: y, transform: `translate(${tx}, ${(1 - s) * 30}px)`, opacity: Math.min(1, s * 1.4), textAlign: align, textShadow: '0 6px 30px rgba(0,10,10,0.6)'}}>
-			<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: size, color, lineHeight: 1}}>{text}</div>
-			{sub ? <div style={{fontFamily: F.label, fontWeight: 800, fontSize: Math.max(44, size * 0.3), color: C.dim, letterSpacing: 2, marginTop: 10}}>{sub}</div> : null}
+			<div style={{fontFamily: bold ? F.label : F.serif, fontWeight: bold ? 800 : 600, fontSize: size, color, lineHeight: 1, letterSpacing: bold ? -size * 0.02 : 0, whiteSpace: 'nowrap'}}>{text}</div>
+			{sub ? <div style={{fontFamily: F.label, fontWeight: 800, fontSize: Math.min(56, Math.max(44, size * 0.3)), color: C.dim, letterSpacing: 2, marginTop: 10, whiteSpace: 'nowrap'}}>{sub}</div> : null}
 		</div>
 	);
 };

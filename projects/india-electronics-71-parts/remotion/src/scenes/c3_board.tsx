@@ -55,7 +55,7 @@ const Oven: React.FC<{at: number; dur: number}> = ({at, dur}) => {
 	const x = tw(f, 0, dur, 520, 1380, ez.lin);
 	const heat = tw(f, rel(w0(45, 'oven'), at) - 20, rel(w0(45, 'oven'), at) + 20, 0, 1, ez.arrive);
 	const flow = tw(f, rel(w0(45, 'solder'), at), rel(w0(45, 'flows'), at) + 30, 0, 1, ez.cam);
-	const flicker = 0.92 + 0.08 * Math.sin(f / 5) * Math.sin(f / 11);
+	const flicker = tw(f, 0, dur, 0.9, 1, ez.lin); // the heaters warm up, one way (no flicker: handoff 11 DEC)
 	return (
 		<Mat zoom={[1.9, 2.05]} dur={dur} lamp={[960, 540]}>
 			<OnMat x={x} y={540} w={300} h={240}>
@@ -182,7 +182,7 @@ export const c3: Part = {
 		lab(w0(48, 'march'), s1(49) + 10, 'dollars', <>
 			<Tag at={w0(48, 'march')} x={620} y={300} text="$35.8 MILLION" size={52} color={C.amber} />
 			<Tag at={w0(48, 'billion')} x={1240} y={150} text="$1.50 BILLION" size={60} color={C.amber} />
-			<MatNumber at={w0(49, 'forty')} x={960} y={460} text="40×" sub="IN ONE YEAR" size={140} color={C.amber} />
+			<MatNumber at={w0(49, 'forty')} x={960} y={360} text="40×" sub="IN ONE YEAR" size={300} bold color={C.amber} />
 		</>),
 		lab(s0(51), s1(52) + 20, 'skill', <Place at={w0(52, 'skill')} text="That's real skill." x={190} y={820} warm scrim />),
 		lab(w0(55, 'bare'), s1(56) + 10, 'where from', <Tag at={w0(55, 'bare')} x={500} y={860} text="THE BARE BOARD?" size={50} color={C.steel} />),
@@ -192,9 +192,9 @@ export const c3: Part = {
 			<Tag at={w0(60, 'china')} x={1460} y={160} text="CHINA, AGAIN AND AGAIN" size={46} color={C.steel} rot={3} />
 		</>),
 		lab(s0(62), s1(63) + 20, 'kinds', <>
-			<MatNumber at={w0(62, 'forty')} x={960} y={830} text="44 kinds · 2018–19" size={84} color={C.ink} />
+			<MatNumber at={w0(62, 'forty')} x={960} y={830} text="44 kinds · 2018–19" size={120} bold color={C.ink} />
 		</>),
-		lab(s0(63), Math.min(s1(63) + 30, s0(64)), 'kinds71', <MatNumber at={w0(63, 'seventy')} x={960} y={930} text="71 kinds · 2025–26" size={84} color="#9ec9ea" />),
+		lab(s0(63), Math.min(s1(63) + 30, s0(64)), 'kinds71', <MatNumber at={w0(63, 'seventy')} x={960} y={930} text="71 kinds · 2025–26" size={120} bold color="#9ec9ea" />),
 		lab(s0(62), Math.min(s1(63) + 30, s0(64)), 'drawer key', <Tag at={w0(62, 'electrical')} x={960} y={70} text="EACH DRAWER: ONE KIND OF ELECTRICAL GOOD" sub="LIT: CHINA SENDS MOST OF OUR IMPORTS" size={40} color="#4f8fc0" />),
 		lab(s0(64), s1(64) + 10, 'flow tags', <>
 			<Tag at={w0(64, 'bare')} x={500} y={200} text="BUY THE BARE BOARD" size={44} color={C.steel} />

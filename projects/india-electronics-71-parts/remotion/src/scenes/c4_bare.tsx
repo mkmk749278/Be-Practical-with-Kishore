@@ -25,7 +25,7 @@ const Bare: React.FC<{dur: number; z?: [number, number]}> = ({dur, z = [2.4, 2.7
 /** S77: an old radio board in one hand, this one in the other: big and sparse against small and dense */
 const TwoBoards: React.FC<{dur: number}> = ({dur}) => (
 	<Mat zoom={[1.0, 1.06]} dur={dur}>
-		<OnMat x={560} y={540} w={600} h={420} rot={-4}>
+		<OnMat x={560} y={530} w={600} h={420} rot={-4} scale={1.35}>
 			<svg width={600} height={420}>
 				<rect x={2} y={2} width={596} height={416} rx={8} fill="#c9a96a" stroke="#8a6a32" strokeWidth={4} />
 				{Array.from({length: 8}, (_, i) => (
@@ -36,7 +36,7 @@ const TwoBoards: React.FC<{dur: number}> = ({dur}) => (
 				))}
 			</svg>
 		</OnMat>
-		<OnMat x={1380} y={540} w={300} h={240} rot={3} scale={1.1}>
+		<OnMat x={1390} y={530} w={300} h={240} rot={3} scale={1.9}>
 			<Board parts={0} bare={1} />
 		</OnMat>
 	</Mat>
@@ -109,6 +109,7 @@ const NoneCeramic: React.FC<{at: number}> = ({at}) => {
 	return (
 		<Mat zoom={[1.0, 1.06]} dur={700}>
 			<svg width={1920} height={1080} style={{position: 'absolute'}}>
+				<g transform="translate(1060 250) scale(1.43) translate(-1180 -330)">
 				{Array.from({length: 40}, (_, j) => {
 					const x = 1180 + (j % 8) * 70;
 					const y = 330 + Math.floor(j / 8) * 70;
@@ -121,6 +122,7 @@ const NoneCeramic: React.FC<{at: number}> = ({at}) => {
 						</g>
 					);
 				})}
+				</g>
 			</svg>
 		</Mat>
 	);
@@ -129,16 +131,16 @@ const NoneCeramic: React.FC<{at: number}> = ({at}) => {
 /** S118: a chip plant makes chips; the buckets and the bare board are other plants */
 const ChipVs: React.FC = () => (
 	<Mat zoom={[1.0, 1.05]} dur={300}>
-		<OnMat x={520} y={520} w={200} h={200}>
+		<OnMat x={520} y={520} w={200} h={200} scale={1.8}>
 			<svg width={200} height={200}>
 				<rect x={10} y={10} width={180} height={180} rx={10} fill="#16191b" stroke={C.brass} strokeWidth={6} />
 				<rect x={60} y={60} width={80} height={80} rx={4} fill="#3a3f43" />
 			</svg>
 		</OnMat>
-		<OnMat x={1100} y={520} w={300} h={240}>
+		<OnMat x={1100} y={520} w={300} h={240} scale={1.6}>
 			<Board parts={0} bare={1} tone="steel" />
 		</OnMat>
-		<OnMat x={1560} y={520} w={160} h={90}>
+		<OnMat x={1560} y={520} w={160} h={90} scale={2}>
 			<svg width={160} height={90}>
 				<rect x={4} y={4} width={152} height={82} rx={8} fill="#d8c6a2" stroke={C.steel} strokeWidth={6} />
 				<rect x={4} y={4} width={30} height={82} fill="#b9c2c8" />
@@ -210,25 +212,25 @@ export const c4: Part = {
 		lab(w0(86, 'small'), s1(86) + 6, 'too small', <Label at={w0(86, 'small')} text="HOLES TOO SMALL TO SEE" x={190} y={860} size={50} />),
 		lab(w0(89, 'scrap'), s1(89) + 20, 'scrap', <Tag at={w0(89, 'scrap')} x={1560} y={560} text="SCRAP" size={70} color={C.fail} />),
 		lab(w0(91, 'board'), s1(91) + 10, 'ats 25', <Label at={w0(91, 'twenty')} text="A BOARD PLANT FOR 25+ YEARS" x={190} y={860} size={50} />),
-		lab(s0(92), s1(92) + 10, 'workforce', <Count a={w0(92, 'tripled')} b={w0(92, 'tripled') + 50} from={380} to={1100} x={190} y={760} size={110} sub="PEOPLE · AT&S'S OWN FIGURES" />),
+		lab(s0(92), s1(92) + 10, 'workforce', <Count a={w0(92, 'tripled')} b={w0(92, 'tripled') + 50} from={380} to={1100} x={190} y={760} size={190} sub="PEOPLE · AT&S'S OWN FIGURES" />),
 		lab(s0(93), s1(93) + 10, 'first', <Label at={w0(93, 'first')} text="“INDIA'S FIRST” · AT&S'S OWN CLAIM" x={190} y={860} size={46} />),
 		lab(s0(94), s1(94) + 10, 'skill here', <Place at={s0(94)} text="The skill is here." x={190} y={820} warm scrim />),
-		lab(w0(96, 'scale'), s1(97) + 10, 'scale', <MatNumber at={w0(96, 'scale')} x={1440} y={420} text="Scale." size={130} color={C.brass} />),
+		lab(w0(96, 'scale'), s1(97) + 10, 'scale', <MatNumber at={w0(96, 'scale')} x={1440} y={420} text="Scale." size={220} color={C.brass} />),
 		lab(s0(98), s1(98) + 10, 'scheme', <Label at={w0(98, 'scheme')} text="A SCHEME THAT PAYS FIRMS TO MAKE PARTS HERE" x={190} y={860} size={42} />),
 		lab(s0(100), s1(102) + 10, 'approved', <>
-			<MatNumber at={w0(101, 'hundred')} x={600} y={800} text="106 approved" size={86} color={C.dim} />
-			<MatNumber at={w0(101, 'thirty')} x={1340} y={800} text="38 producing" size={86} color={C.brass} />
+			<MatNumber at={w0(101, 'hundred')} x={600} y={860} text="106 approved" size={110} bold color={C.dim} />
+			<MatNumber at={w0(101, 'thirty')} x={1340} y={860} text="38 producing" size={110} bold color={C.brass} />
 			<Tag at={s0(100)} x={960} y={110} text="APPROVAL ISN'T PRODUCTION" sub="AS OF AUGUST 2026" size={48} />
 		</>),
 		lab(s0(106), s1(106) + 10, 'capacitors', <Label at={w0(106, 'capacitors')} text="CAPACITORS" x={190} y={860} size={60} />),
 		lab(s0(105), s1(105) + 10, 'layer 4', <Tag at={s0(105)} x={1480} y={160} text="LAYER 4" sub="THE TINY BLOCKS" size={60} />),
 		lab(s0(107), s1(108) + 10, 'bucket', <Tag at={w0(107, 'bucket')} x={600} y={150} text="A LITTLE BUCKET FOR ELECTRICITY" size={48} />),
 		lab(w0(108, 'smooth'), s1(108) + 10, 'steady', <Tag at={w0(108, 'smooth')} x={1380} y={740} text="SMOOTH, STEADY POWER" size={46} />),
-		lab(w0(110, 'eight'), s1(110) + 10, '800', <MatNumber at={w0(110, 'eight')} x={1440} y={430} text="800–1,000" sub="IN ONE PHONE · MURATA" size={120} />),
+		lab(w0(110, 'eight'), s1(110) + 10, '800', <MatNumber at={w0(110, 'eight')} x={1300} y={330} text="800–1,000" sub="IN ONE PHONE · MURATA" size={200} bold />),
 		lab(s0(111), s1(112) + 10, 'first cap', <Label at={w0(111, 'march')} text="MARCH 2026 · FIRST PLANT FOR SMALL CAPACITORS" sub="FILM, POWER AND TANTALUM TYPES" x={190} y={820} size={42} />),
 		lab(w0(113, 'ceramic'), s1(115) + 10, 'ceramic', <>
 			<Tag at={w0(113, 'ceramic')} x={1450} y={150} text="THE CERAMIC KIND" size={50} color={C.steel} />
-			<MatNumber at={w0(114, 'single')} x={560} y={330} text="0" sub="CERAMIC CAPACITOR PLANTS" size={200} color={C.steel} />
+			<MatNumber at={w0(114, 'single')} x={560} y={220} text="0" sub="CERAMIC CAPACITOR PLANTS" size={360} bold color={C.steel} />
 			<Tag at={w0(114, 'single')} x={560} y={760} text="OUR READING OF EVERY APPROVAL" size={34} color={C.dim} />
 			<Tag at={w0(115, 'shipped')} x={1450} y={800} text="ALMOST ALL SHIPPED IN" size={50} color={C.steel} />
 		</>),

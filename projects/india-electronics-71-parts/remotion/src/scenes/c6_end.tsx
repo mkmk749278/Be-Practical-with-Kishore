@@ -260,12 +260,12 @@ export const c6: Part = {
 		lab(s0(177), s1(177) + 10, 'right', <Tag at={w0(177, 'right')} x={960} y={850} text="THE PARTS INSIDE: HE'S RIGHT" size={50} color={C.steel} />),
 		lab(w0(178, 'work'), s1(178) + 10, 'wrong', <Label at={w0(178, 'wrong')} text="THE WORK: HE'S WRONG" x={190} y={860} size={52} />),
 		lab(s0(180), s1(182) + 10, 'honest', <>
-			<MatNumber at={w0(181, 'quarter')} x={600} y={810} text="22% today" size={84} color={C.brass} />
-			<MatNumber at={w0(182, 'thirty')} x={1340} y={810} text="aim: 35–40%" size={84} color={C.dim} />
+			<MatNumber at={w0(181, 'quarter')} x={600} y={800} text="22% today" size={130} bold color={C.brass} />
+			<MatNumber at={w0(182, 'thirty')} x={1340} y={800} text="aim: 35–40%" size={130} bold color={C.dim} />
 		</>),
 		lab(s0(185), s1(185) + 6, 'jobs', <Label at={w0(185, 'jobs')} text="ASSEMBLY: THE JOBS" x={190} y={860} size={54} />),
 		lab(s0(186), s1(186) + 10, 'power', <Label at={w0(186, 'power')} text="THE LAYERS INSIDE: THE POWER" x={190} y={860} size={54} />),
-		lab(s0(188), s1(188) + 10, 'six today', <MatNumber at={w0(188, 'six')} x={960} y={200} text="6 machine makers today" size={84} color={C.brass} />),
+		lab(s0(188), s1(188) + 10, 'six today', <MatNumber at={w0(188, 'six')} x={960} y={150} text="6 machine makers today" size={110} bold color={C.brass} />),
 		lab(s0(189), s1(189) + 10, 'how many more', <Tag at={w0(189, 'many')} x={1520} y={260} text="HOW MANY MORE?" size={52} />),
 		lab(s0(193), s1(194) + 20, 'question', <div style={{position: 'absolute', left: 190, top: 120, width: 1540, background: 'rgba(6,24,23,0.86)', padding: '24px 36px', borderLeft: `8px solid ${C.brass}`}}>
 			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 40, color: C.dim, letterSpacing: 2}}>YOUR ANSWER, BELOW THIS FILM</div>

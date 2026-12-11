@@ -1,5 +1,6 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, getInputProps, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import FIT from './fit.json';
 import {loadFont} from '@remotion/fonts';
 import {continueRender, delayRender} from 'remotion';
 import {Atmos, ez, tw} from './parts/kit';
@@ -20,6 +21,20 @@ export type Overlay = {from: number; to: number; name: string; el: React.ReactNo
 export type Part = {shots: Shot[]; overlays: Overlay[]};
 
 export const LEAD = 12;
+
+// "Fill the screen" (PLAYBOOK §9.2, owner 11 DEC): each made shot's subject, measured with the labels hidden
+// (scripts: fit_measure), is scaled to about three-quarters of the screen height and centred. {s, x, y}: scale and
+// the subject's centre in film pixels. A pure function of the shot, not of the frame.
+const FITS = FIT as Record<string, {s: number; x: number; y: number}>;
+const MEASURE = Boolean((getInputProps() as {measure?: boolean}).measure);
+const Fit: React.FC<{name: string; children: React.ReactNode}> = ({name, children}) => {
+	const k = FITS[name];
+	if (!k || MEASURE) return <>{children}</>;
+	// translate so the subject centre lands at the screen centre, clamped so the 1920×1080 canvas still covers it
+	const tx = Math.min(0, Math.max(1920 - 1920 * k.s, 960 - k.x * k.s));
+	const ty = Math.min(0, Math.max(1080 - 1080 * k.s, 540 - k.y * k.s));
+	return <AbsoluteFill style={{transform: `translate(${tx}px, ${ty}px) scale(${k.s})`, transformOrigin: '0 0'}}>{children}</AbsoluteFill>;
+};
 
 let fontsStarted = false;
 const loadFonts = () => {
@@ -79,7 +94,7 @@ export const Film: React.FC<{parts: Part[]; from?: number; to?: number; audio?: 
 				const dur = end - start;
 				return (
 					<Sequence key={s.name + i} from={start - from} durationInFrames={dur} name={s.name}>
-						<FadeIn lead={lead}>{s.el(dur, lead)}</FadeIn>
+						<FadeIn lead={lead}><Fit name={s.name}>{s.el(dur, lead)}</Fit></FadeIn>
 						<FixedFade
 							lead={lead}
 							dur={dur}
@@ -87,20 +102,20 @@ export const Film: React.FC<{parts: Part[]; from?: number; to?: number; audio?: 
 							prevSame={i > 0 && shots[i - 1].fixedKey === s.fixedKey}
 							nextSame={i + 1 < shots.length && shots[i + 1].fixedKey === s.fixedKey}
 						>
-							{s.fixed}
+							{MEASURE ? null : s.fixed}
 						</FixedFade>
 					</Sequence>
 				);
 			})}
 			{overlays.map((o, i) =>
-				o.to <= from || o.from >= to ? null : (
+				MEASURE || o.to <= from || o.from >= to ? null : (
 					// overlays read the film's own frame numbers (their words' frames), so they sit in a film-long sequence
 					<Sequence key={o.name + i} from={-from} durationInFrames={DURATION} name={o.name} layout="none">
 						<OverlayWin a={o.from} b={o.to}>{o.el}</OverlayWin>
 					</Sequence>
 				),
 			)}
-			<Atmos />
+			{MEASURE ? null : <Atmos />}
 			{audio ? <Audio src={staticFile('assets/vo/' + AUDIO)} startFrom={from} /> : null}
 		</AbsoluteFill>
 	);
