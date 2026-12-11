@@ -24,6 +24,8 @@ same hour they are made. A thread is never silently dropped: it ends as DONE or 
 - Never: AI-made realistic images or video, fakes of real people, mocking any community, blaming our engineers.
 
 **Decisions log (newest first; date, decision, why):**
+- 12 DEC: Tejas engine sequel moved to #2 (22 DEC) as the 7–8 min test, rare earth sequel #3, ATAGS #4, MRI #9: the
+  Kaveri-on-Tejas wave (rivals 2.1M views in 4 days; our old Tejas film 31) and the 14 DEC magnet plant start.
 - 12 DEC: Radar moved out of Creator to My Drive/Radar; one COMMON section + one section per project.
 - 12 DEC: Series "India's Missing Parts" locked (10 films); 7–8 min length test kept; replaces defence-first.
 - 12 DEC: Revenue sign-in for the Analytics token: later (owner).
@@ -51,9 +53,8 @@ and what they did better this week, and one upgrade for today.
   (10 films, `projects/channel-research/2026-12-11/slate.md`); the phone motherboard film is in build.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** ACTING (11 DEC) phone motherboard film, r02 cut next · NEW (12 DEC) Kaveri-on-Tejas trials:
-  Tejas engine sequel may move to #2 (owner to decide) · NEW (12 DEC) Hyderabad NdFeB plant start 14 DEC: rare earth
-  sequel may move up (owner to decide) · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
+- **Running threads:** ACTING (11 DEC) phone motherboard film, r02 cut next · ACTING (12 DEC) Tejas engine sequel, #2 for 22 DEC: brief and
+  Gemini research next · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
