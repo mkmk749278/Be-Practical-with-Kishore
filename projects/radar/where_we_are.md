@@ -24,6 +24,7 @@ same hour they are made. A thread is never silently dropped: it ends as DONE or 
 - Never: AI-made realistic images or video, fakes of real people, mocking any community, blaming our engineers.
 
 **Decisions log (newest first; date, decision, why):**
+- 12 DEC ~11:30 PM IST (11 DEC): owner: "Tejas first": the Tejas engine sequel jumps ahead of the motherboard film (the motherboard waits at r03); owner records the narration in the morning.
 - 12 DEC: Tejas engine sequel moved to #2 (22 DEC) as the 7–8 min test, rare earth sequel #3, ATAGS #4, MRI #9: the
   Kaveri-on-Tejas wave (rivals 2.1M views in 4 days; our old Tejas film 31) and the 14 DEC magnet plant start.
 - 12 DEC: Radar moved out of Creator to My Drive/Radar; one COMMON section + one section per project.
@@ -60,6 +61,10 @@ and what they did better this week, and one upgrade for today.
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 12 DEC ~4:35 AM IST: tejas-kaveri built overnight before the audio: narration v2 (one recording block), claims
+    T01–T33, plan with the bet (a ladder of five tests), Remotion edit on a provisional timing, 13 footage clips,
+    ten music tracks, eight Blender heroes. **Modal is at its spend limit** (hero GPU renders and the voice enhance
+    both blocked; raising it is the owner's paid decision): review-quality heroes moved to the runners (17).
   - 12 DEC ~3:30 AM IST, on Gemini's first full run: all six sections, rivals and threads carried, refusals kept. Fixes:
     (1) the motherboard narration is approved and recorded, so the ELCINA PCB gap can enter r02 only as picture, and
     the $19.97B figure is a lead until we open The Hindu piece; (2) the scorecard reads "Day 1" because only Claude
