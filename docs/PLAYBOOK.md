@@ -5,7 +5,47 @@ rule exists, so a session can tell when it applies. Each topic lives in one plac
 belongs to (with its why and date); only lessons that fit no rule go in §16. Never a new doc file. The full earlier
 versions are in `docs/archive/` (05 NOV and 23 NOV); the 2026-11-23 rebuild is recorded in `docs/RECOVERY_2026-11-23.md`.
 
-**Contents** 1 The channel and its audience · 2 Working with the owner · 3 How we make a film · 4 Research ·
+## 0. Three kinds of rule (rule audit, owner, 11 DEC 2026: "always stick to rules, then everything came out same only… where is the creativity?")
+Every rule in this file is one of three kinds. Read a rule by its kind before obeying it.
+
+**A. Hard lines: never bend, whatever the creative gain.**
+1. Facts only from collected sources; every factual line a `claims.csv` row; contested figures attributed; the
+   fresh-facts gate (§8). Creative material is found in the research, never invented.
+2. Honesty labels, licences, `media_manifest.csv`, the ≤ 5 s credited excerpt rule (§8, §11).
+3. No realistic or photoreal AI images or video; YouTube's AI answer stays No; no fakes of real people or voices (§8).
+4. Respect for India and every community; tragedies with dignity; never blame our own engineers (§5.1, §8).
+5. The owner's gates and decisions: plan with title and thumbnails, narration, audio, cut; ask before anything paid,
+   outward-facing or destructive; polished only, never a draft to the owner (§2, §3).
+6. Production decisions the owner made: the voice (Akash, `config/voice.yaml`) recorded by the owner in the app and
+   enhanced on Modal; banned sounds and tics (`...`, "Hmm", "Haha", spoken labels); English only; the one subscribe
+   ask at the end and no mid-film ask; the fixed sign-off; thumbnails from Gemini; Claude uploads; no new Shorts
+   unless the owner asks.
+7. The studio's safety: secrets, backups, render caps, one working session, times in IST (§2, §14).
+
+**B. Proven needs: what our own numbers show the viewer needs. Stated as a need, never as wording or a shape.**
+1. **He feels a gap before he clicks:** something India has or should have, and what's missing, still open (§1.4,
+   fit check). How the title and thumbnail make him feel it is free, and must differ from the last films.
+2. **YouTube gets quiet daytime hours to test the film:** 10:30 AM–12:30 PM IST, alone, the last film peaked (§15.4).
+3. **The first 20 seconds tell him this film is going somewhere:** the first frame and sentence keep the thumbnail's
+   promise without paying it; nothing steps back into history or context before 1:00; no reset at 0:45 (§5.3).
+4. **The ending is short:** at most 35 s from the payoff to the sign-off (§5.3).
+5. **It reads on the family TV and the phone** (TV 64% of watch time): the size floors of §9.6.
+How each need is met is a creative choice, and should be met differently every film.
+
+**C. Defaults: everything else.** Every other rule here (the shape of the plan, the ingredients of §1.3, the
+narration habits of §6, the picture and motion numbers of §9, the engines of §10, the music level of §12, the package
+habits of §15) is what has worked so far, a starting point. **A default is broken on purpose whenever a bolder
+choice serves the viewer better:** the break and its reason go in `treatment.md`, and the release is judged on it.
+A default the owner named with a date is changed only with the owner (ask with choices).
+
+**The bet (every film, from 11 DEC 2026):** `plan.md` names one choice this channel has never made, different in
+kind (a shape, a way in, a world on screen, a voice device, a sound), why it serves the viewer, and which default it
+breaks. The owner sees it with the plan. At the 7-day check, `handoff.md` records whether it worked (average view,
+first-minute relative retention, subscribers per 1,000). One bet a film, so we can learn what each one did.
+*Why:* the hard lines protect trust and the proven needs protect reach; neither says what a film looks or sounds
+like. When the defaults were read as hard lines, every film came out the same (owner, 5 DEC and 11 DEC).
+
+**Contents** 0 Three kinds of rule · 1 The channel and its audience · 2 Working with the owner · 3 How we make a film · 4 Research ·
 5 The plan and the story · 6 Narration · 7 Audio and timing · 8 Facts and honesty · 9 The picture · 10 Picture tools ·
 11 Media sourcing · 12 Sound and music · 13 Review · 14 Render, backup and deliver · 15 Package and release ·
 16 Lessons log
@@ -92,8 +132,10 @@ mobile data (§9.6).
 - **Matsya, 24 h (2026-11-14):** CTR 4.7% but 25% average view: a dark-sea thumbnail and an abstract noun didn't travel,
   and retention was the bigger problem.
 
-### 1.3 What our best films did, now rules (watched as an Indian viewer, 2026-11-11; owner agreed)
-The two 50,000-view films won on their words. So every film has:
+### 1.3 What our best films did: ingredients, not a checklist (2026-11-11; owner agreed; kind C since 11 DEC)
+The two 50,000-view films won on their words. These are the ingredients they used. Each film uses the ones its story
+calls for, in its own way; none is required except 9 and 10 (owner decisions, kind A). A film that leaves one out
+says why in `treatment.md`:
 1. **Kishore beside the viewer:** one or two moments in his voice, always the viewer's own objection ("You might ask
    me, Kishore, we built cryogenic engines…"). People subscribe to a person.
 2. **The viewer's own life at the start and the end** ("There's a magnet in your pocket right now").
@@ -286,7 +328,8 @@ Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-
 ## 5. The plan and the story
 
 ### 5.1 The plan (`plan.md`, the most important step)
-1. **Angles that differ in kind** (3+), the chosen one and why.
+1. **Angles that differ in kind** (3+), the chosen one and why; and **the bet** (§0): one choice this channel has
+   never made, different in kind, why it serves the viewer, and the default it breaks.
 2. **The promise, locked first:** the promise in one sentence (the paradox the viewer will have explained); **the
    title** and 2 alternatives that keep the same promise (§15.2); **the thumbnail concept** and 3+ alternatives (hero,
    visual question, ≤ 3 words, real photo or our render), as written frame descriptions.
@@ -303,6 +346,10 @@ Then the independent plan review (§13.2), the fixes, and a short phone-readable
 promise at the top.
 
 ### 5.1a Trial: feeling, not only physics (owner, 4 DEC 2026; one film, then judged)
+**Result (11 DEC 2026):** the test film was LCH: 2,141 views, average view 2:32, 1.4 subscribers per 1,000, first-
+minute relative retention 0.24 (our lowest), all below the November films. Its 7 PM release and its closed title
+("…Couldn't Climb. This Can.") confound it. Until the owner decides, the shape is one option a plan may choose (kind
+C), never the default shape.
 *Why:* physics alone is a textbook. The films that turned viewers into subscribers were about the viewer's own life
 (API Paradox 5.6 per 1,000); the abstract ones lost them (Matsya 25% average view). Our viewers lived through these
 decades, and people subscribe to people. Gemini proposed "Same Starting Line, Different Choices"; we keep it, fairly
