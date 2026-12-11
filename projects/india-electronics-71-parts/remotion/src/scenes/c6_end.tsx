@@ -30,14 +30,16 @@ const Quote: React.FC<{at: number; dur: number}> = ({dur}) => {
 	// over a machine cell being built (r01 7:31: six seconds of a paper card on an empty mat)
 	const f = useCurrentFrame();
 	const k = tw(f, 14, 40, 0, 1, ez.arrive);
+	const hl = tw(f, 60, 100, 0, 100, ez.sweep); // a marker sweeps the key phrase (reference study, 11 DEC)
 	return (
 		<AbsoluteFill>
 			<Clip name="te_robot" dur={dur} from={[1.04, 0, 0]} to={[1.12, -30, 0]} />
 			<AbsoluteFill style={{background: 'linear-gradient(180deg, transparent 35%, rgba(4,16,15,0.55) 100%)'}} />
-			<div style={{position: 'absolute', left: 230, top: 560 + (1 - k) * 30, width: 1460, opacity: k, transform: 'rotate(-1deg)', boxShadow: '10px 16px 30px rgba(0,10,10,0.55)'}}>
+			<div style={{position: 'absolute', left: 170, top: 520 + (1 - k) * 30, width: 1580, opacity: k, transform: 'rotate(-1deg)', boxShadow: '10px 16px 30px rgba(0,10,10,0.55)'}}>
 				<div style={{background: C.paper, padding: '40px 70px', boxSizing: 'border-box'}}>
-					<div style={{fontFamily: F.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 60, color: '#262626', lineHeight: 1.2}}>
-						“…opportunities remain open, particularly in capital equipment…”
+					<div style={{fontFamily: F.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 72, color: '#262626', lineHeight: 1.2}}>
+						“…opportunities remain open,{' '}
+						<span style={{backgroundImage: 'linear-gradient(#f2d16b, #f2d16b)', backgroundRepeat: 'no-repeat', backgroundSize: `${hl}% 78%`, backgroundPosition: '0 70%', boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>particularly in capital equipment</span>…”
 					</div>
 					<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 34, color: '#5a5f62', marginTop: 26}}>S. KRISHNAN, ELECTRONICS SECRETARY · MARCH 2026 · AS PUBLISHED BY PIB</div>
 				</div>
