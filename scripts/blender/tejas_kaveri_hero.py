@@ -385,6 +385,7 @@ def stage(a):
 def tejas(M, cutaway=True):
     bpy.ops.import_scene.gltf(filepath=MODEL)
     meshes = [o for o in bpy.context.scene.objects if o.type == "MESH" and o.name.startswith("Object_")]
+    hide_serial()
     if cutaway:
         # a window cut in the starboard (+X) side of the rear fuselage, over the engine
         bpy.ops.mesh.primitive_cube_add(size=1, location=(0.9, (CUT_Y[0] + CUT_Y[1]) / 2, AXIS_Z + 0.05))
@@ -433,6 +434,20 @@ def tejas(M, cutaway=True):
         lo.scale = (1, 10, 1)
         lo.rotation_euler = (0, math.radians(30), 0)
     return meshes
+
+
+def hide_serial():
+    """Cover the model's tail number (LA-5017, a real airframe's): it is a painted decal we can't reach in the
+    textures, so a thin patch of the fin's own grey (Image_2, sRGB 112,119,127) sits on each side over it. No serial
+    appears on screen (plan.md, Honesty)."""
+    m = mat("fin_patch", (0.19, 0.212, 0.24), 0.35, 0.5)
+    for x in (0.075, -0.075):
+        bpy.ops.mesh.primitive_cube_add(size=1, location=(x, 5.33, 3.31))
+        o = bpy.context.object
+        o.name = "fin_patch"
+        o.scale = (0.002, 0.82, 0.2)
+        o.rotation_euler = (0, 0, math.copysign(math.radians(2.2), x))
+        o.data.materials.append(m)
 
 
 def place_engine(root, y_front, x=0.0, z=AXIS_Z, yaw=0.0):
