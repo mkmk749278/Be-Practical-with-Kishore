@@ -64,7 +64,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 ## Every session
 1. **Read the Opportunity Radar first** (`scripts/radar.sh pull`; Drive `My Drive/Radar/`, outside Creator; owner,
    12 DEC): Gemini's daily Doc and Claude's `where_we_are.md`, COMMON + this channel's section, and `scorecard.csv`.
-   Act on what fits, add a line under this channel's "Claude's notes", `scripts/radar.sh push`; refresh the numbers
+   Act on what fits; the radar is our only memory between sessions, so write every owner decision in its
+   decisions log, move each running thread's status (NEW, WATCHING, ACTING, DONE, DROPPED: never dropped silently), add a
+   line under this channel's "Claude's notes", `scripts/radar.sh push`; refresh the numbers
    with `scripts/portfolio_status.py`. The aim is to grow every day against the competition, not to follow habits.
    Opportunities beat habits. Then the channel's latest numbers and comments against §1.2, then the open film's `handoff.md`.
 2. Work on a branch; **commit and push at least every 30–45 minutes** and at every stage's end; merge to `main` through
