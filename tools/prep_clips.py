@@ -40,15 +40,18 @@ def make(film, row, force):
     vf = []
     parts = [c for c in crop.split(",") if c]
     vertical = "V" in parts  # V: keep the source's shape at 1080 high (4:3 archive, vertical phone clips)
+    speed = [float(c[1:]) for c in parts if c.startswith("S")]  # S0.88: play at 0.88x (a clean span a little short)
     for c in parts:
-        if c != "V":
+        if c != "V" and not c.startswith("S"):
             vf.append(f"crop={c}")
+    if speed:
+        vf.insert(0, f"setpts=PTS/{speed[0]}")
     if vertical:
         vf.append("scale=-2:1080:flags=lanczos")
     else:
         vf.append("scale=1920:1080:flags=lanczos,setsar=1")
     fr = fps_of(srcp)
-    if abs(60 / fr - round(60 / fr)) > 1e-3:
+    if speed or abs(60 / fr - round(60 / fr)) > 1e-3:
         mi = ("framerate=fps=60:interp_start=0:interp_end=255:scene=100" if FAST else
               "minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1")
         if vertical or src_h(srcp) <= 1080:

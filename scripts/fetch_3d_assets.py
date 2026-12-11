@@ -4,7 +4,7 @@
   python3 scripts/fetch_3d_assets.py search "brahmos missile" [--n 12]
   python3 scripts/fetch_3d_assets.py sketchfab 11c2fead2d564384b93527e6871211ed --slug brahmos --id brahmos_chenzoss
   python3 scripts/fetch_3d_assets.py polyhaven hdri:kloofendal_48d_partly_cloudy_puresky tex:metal_plate_02 --res 2k
-  python3 scripts/fetch_3d_assets.py fetch            # re-download every model in library/manifest.csv (runners)
+  python3 scripts/fetch_3d_assets.py fetch [id ...]   # re-download models in library/manifest.csv (runners)
 
 Models are cached across films in library/_cache/model/<id>.glb (gitignored; media never in git) and recorded once in
 library/manifest.csv (kind model, file_url "sketchfab:<uid>": Sketchfab download links expire after 300 s, so `fetch`
@@ -170,8 +170,11 @@ def cmd_polyhaven(a):
     library.save(rows)
 
 
-def cmd_fetch(_):
+def cmd_fetch(a):
+    only = set(getattr(a, "ids", None) or [])
     for r in library.rows():
+        if only and r["id"] not in only:
+            continue
         if r["file_url"].startswith("sketchfab:"):
             dest = MODEL_DIR / r["file"]
             if not dest.exists():
@@ -211,7 +214,8 @@ def main():
     p = sub.add_parser("polyhaven")
     p.add_argument("assets", nargs="+")
     p.add_argument("--res", default="2k")
-    sub.add_parser("fetch")
+    p = sub.add_parser("fetch")
+    p.add_argument("ids", nargs="*", help="only these library ids (default: every model)")
     a = ap.parse_args()
     {"search": cmd_search, "sketchfab": cmd_sketchfab, "polyhaven": cmd_polyhaven, "fetch": cmd_fetch}[a.cmd](a)
 

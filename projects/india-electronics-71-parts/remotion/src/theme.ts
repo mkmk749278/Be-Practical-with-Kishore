@@ -4,9 +4,11 @@
 //   fail  = a failure only (a scrapped stack, a shorted capacitor)
 export const C = {
 	night: '#071312',
-	mat: '#1d6a66',
-	matDark: '#0f3d3b',
-	grid: 'rgba(210,245,238,0.07)',
+	// the dark desk (owner, 11 DEC: one dark cinematic world; the teal ESD mat kept only as a deep tint)
+	matLamp: '#21403d',
+	mat: '#122725',
+	matDark: '#060d0d',
+	grid: 'rgba(210,245,238,0.045)',
 	lamp: '#ffd9a0',
 	ink: '#f6f3ec',
 	dim: '#c9d6d2',

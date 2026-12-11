@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, random, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, getInputProps, Img, staticFile, useCurrentFrame} from 'remotion';
 import {C, F} from '../theme';
 import {ez, tw, useSpring} from './kit';
 
@@ -7,6 +7,8 @@ import {ez, tw, useSpring} from './kit';
 // with a contact shadow; lifting it grows and softens the shadow. All values are functions of the frame.
 
 /** the mat: teal rubber with a faint grid and a ruler edge, a warm lamp pool, a slow camera drift (never still) */
+const MEASURE_FIT = Boolean((getInputProps() as {measure?: boolean}).measure);
+
 export const Mat: React.FC<{children?: React.ReactNode; drift?: number; lamp?: [number, number]; zoom?: [number, number]; dur?: number; ox?: string}> = ({
 	children,
 	drift = 1,
@@ -17,15 +19,25 @@ export const Mat: React.FC<{children?: React.ReactNode; drift?: number; lamp?: [
 }) => {
 	const f = useCurrentFrame();
 	const z = tw(f, 0, dur, zoom[0], zoom[1], ez.lin);
-	const dx = Math.sin(f / 170) * 6 * drift;
-	const dy = Math.cos(f / 210) * 4 * drift;
+	// no sway (handoff 11 DEC: one-way camera moves only); `drift` is kept for old call sites and ignored
+	void drift;
+	const dx = 0;
+	const dy = 0;
+	if (MEASURE_FIT) {
+		// fit measurement: a flat key colour, so everything not the mat is the subject
+		return (
+			<AbsoluteFill style={{background: '#00ff00', overflow: 'hidden'}}>
+				<AbsoluteFill style={{transform: `scale(${z})`, transformOrigin: ox}}>{children}</AbsoluteFill>
+			</AbsoluteFill>
+		);
+	}
 	return (
 		<AbsoluteFill style={{background: C.matDark, overflow: 'hidden'}}>
 			<AbsoluteFill style={{transform: `translate(${dx}px, ${dy}px) scale(${z})`, transformOrigin: ox}}>
 				<svg width={1920} height={1080} style={{position: 'absolute'}}>
 					<defs>
 						<radialGradient id="matlamp" cx={lamp[0]} cy={lamp[1]} r={1300} gradientUnits="userSpaceOnUse">
-							<stop offset="0" stopColor="#2f8a84" />
+							<stop offset="0" stopColor={C.matLamp} />
 							<stop offset="0.45" stopColor={C.mat} />
 							<stop offset="1" stopColor={C.matDark} />
 						</radialGradient>
@@ -87,157 +99,69 @@ export const OnMat: React.FC<{x: number; y: number; w: number; h: number; rot?: 
 	);
 };
 
-/** the phone's back cover, from above (generic: no brand) */
+// The phone's parts are our Blender Cycles renders, seen straight from above on transparency
+// (scripts/blender/electronics_hero.py sprite_*; Gemini cut audit r01: the flat drawings read as a slide deck).
+// The old drawings' box sizes are kept, so every shot that lays them on the mat is unchanged.
+const sprite = (n: string) => staticFile(`assets/media/sprites/${n}.png`);
+const SpriteImg: React.FC<{n: string; w: number; h: number; op?: number; glow?: string}> = ({n, w, h, op = 1, glow}) => (
+	<Img
+		src={sprite(n)}
+		style={{position: 'absolute', left: 0, top: 0, width: w, height: h, objectFit: 'contain', opacity: op, filter: glow ? `drop-shadow(0 0 5px ${glow}) drop-shadow(0 0 2px ${glow})` : undefined}}
+	/>
+);
+
+/** any rendered part by name, at a box size (S111: the capacitor kinds) */
+export const Sprite: React.FC<{n: string; w: number; h: number; op?: number}> = ({n, w, h, op}) => (
+	<div style={{position: 'relative', width: w, height: h}}>
+		<SpriteImg n={n} w={w} h={h} op={op} />
+	</div>
+);
+
+/** the phone's back cover, from above (generic: no brand); `sticker` fades in its Made in India label */
 export const PhoneBack: React.FC<{w?: number; h?: number; sticker?: number}> = ({w = 380, h = 780, sticker = 0}) => (
-	<svg width={w} height={h} viewBox="0 0 380 780">
-		<defs>
-			<linearGradient id="pbk" x1="0" y1="0" x2="1" y2="1">
-				<stop offset="0" stopColor="#2b3236" />
-				<stop offset="0.5" stopColor="#1b2023" />
-				<stop offset="1" stopColor="#111416" />
-			</linearGradient>
-			<linearGradient id="pbsheen" x1="0" y1="0" x2="1" y2="0">
-				<stop offset="0" stopColor="rgba(255,255,255,0)" />
-				<stop offset="0.35" stopColor="rgba(255,255,255,0.10)" />
-				<stop offset="0.45" stopColor="rgba(255,255,255,0)" />
-			</linearGradient>
-		</defs>
-		<rect x={4} y={4} width={372} height={772} rx={52} fill="url(#pbk)" stroke="#5d676c" strokeWidth={5} />
-		<rect x={4} y={4} width={372} height={772} rx={52} fill="url(#pbsheen)" />
-		<rect x={36} y={40} width={128} height={150} rx={34} fill="#0c0f10" stroke="#3a4246" strokeWidth={4} />
-		<circle cx={100} cy={84} r={26} fill="#05070a" stroke="#4a545a" strokeWidth={5} />
-		<circle cx={100} cy={148} r={26} fill="#05070a" stroke="#4a545a" strokeWidth={5} />
-		<circle cx={92} cy={76} r={7} fill="rgba(160,200,255,0.35)" />
-		{sticker > 0 ? (
-			<g opacity={sticker} transform="translate(80 600)">
-				<rect width={220} height={74} rx={6} fill={C.paper} />
-				<text x={110} y={34} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={24} fill="#2a2a2a" letterSpacing={1}>
-					MADE IN INDIA
-				</text>
-				<text x={110} y={60} textAnchor="middle" fontFamily={F.mono} fontWeight={700} fontSize={14} fill="#666">
-					MODEL · IMEI ••••••
-				</text>
-			</g>
-		) : null}
-	</svg>
+	<div style={{position: 'relative', width: w, height: h}}>
+		<SpriteImg n="back" w={w} h={h} />
+		{sticker > 0 ? <SpriteImg n="back_sticker" w={w} h={h} op={sticker} /> : null}
+	</div>
 );
 
 /** the aluminium mid-frame with the battery and board bays empty (what you hold) */
-export const MidFrame: React.FC<{w?: number; h?: number; tone?: 'brass' | 'steel' | 'plain'}> = ({w = 380, h = 780, tone = 'plain'}) => {
-	const edge = tone === 'brass' ? C.brass : tone === 'steel' ? C.steel : '#c3cbd0';
-	return (
-		<svg width={w} height={h} viewBox="0 0 380 780">
-			<defs>
-				<linearGradient id={`mf${tone}`} x1="0" y1="0" x2="1" y2="0">
-					<stop offset="0" stopColor="#8d979d" />
-					<stop offset="0.5" stopColor="#d6dde1" />
-					<stop offset="1" stopColor="#7d878d" />
-				</linearGradient>
-			</defs>
-			<rect x={4} y={4} width={372} height={772} rx={52} fill={`url(#mf${tone})`} stroke={edge} strokeWidth={6} />
-			<rect x={26} y={26} width={328} height={728} rx={34} fill="#5f686e" />
-			<rect x={40} y={300} width={300} height={420} rx={14} fill="#4b5359" stroke="#757f85" strokeWidth={3} />
-			<rect x={40} y={40} width={300} height={240} rx={14} fill="#4b5359" stroke="#757f85" strokeWidth={3} />
-			{[60, 320, 60, 320].map((cx, i) => (
-				<circle key={i} cx={cx} cy={i < 2 ? 290 : 730} r={7} fill="#2c3236" stroke="#9aa3a8" strokeWidth={2} />
-			))}
-		</svg>
-	);
-};
+export const MidFrame: React.FC<{w?: number; h?: number; tone?: 'brass' | 'steel' | 'plain'}> = ({w = 380, h = 780, tone = 'plain'}) => (
+	<div style={{position: 'relative', width: w, height: h}}>
+		<SpriteImg n="case" w={w} h={h} glow={tone === 'brass' ? C.brass : tone === 'steel' ? C.steel : undefined} />
+	</div>
+);
 
 /** the battery (a plain pouch) */
 export const Battery: React.FC<{w?: number; h?: number}> = ({w = 296, h = 412}) => (
-	<svg width={w} height={h} viewBox="0 0 296 412">
-		<rect x={2} y={2} width={292} height={408} rx={14} fill="#2a2e31" stroke="#50585d" strokeWidth={3} />
-		<rect x={30} y={150} width={236} height={110} rx={6} fill="#f2f0ea" opacity={0.9} />
-		<text x={148} y={200} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={26} fill="#333">
-			Li-ion
-		</text>
-		<text x={148} y={232} textAnchor="middle" fontFamily={F.mono} fontWeight={700} fontSize={16} fill="#777">
-			3.87 V
-		</text>
-	</svg>
+	<div style={{position: 'relative', width: w, height: h}}>
+		<SpriteImg n="battery" w={w} h={h} />
+	</div>
 );
 
-type Chip = {x: number; y: number; w: number; h: number; c: string};
-const CHIPS: Chip[] = [
-	{x: 70, y: 50, w: 120, h: 120, c: '#16191b'},
-	{x: 206, y: 56, w: 74, h: 74, c: '#1e2225'},
-	{x: 206, y: 146, w: 74, h: 44, c: '#22272a'},
-	{x: 40, y: 190, w: 64, h: 40, c: '#22272a'},
-	{x: 120, y: 190, w: 90, h: 34, c: '#1a1d1f'},
-	{x: 230, y: 206, w: 50, h: 50, c: '#a9b1b6'}, // a shield can
-];
-
-/** the stuffed board (motherboard) for the top bay: chips and hundreds of grain-sized capacitors.
+/** the stuffed board (motherboard): chips and hundreds of grain-sized capacitors.
  *  `parts` 0..1 lets the parts land (pick and place) or be stripped; `bare` shows only copper and holes;
- *  `glowCaps` lights the capacitors; `tone` tints the board edge (amber = half ours). */
+ *  `glowCaps` lights the capacitors; `tone` rims the board (amber = half ours). */
 export const Board: React.FC<{w?: number; h?: number; parts?: number; bare?: number; glowCaps?: number; seed?: string; tone?: 'amber' | 'steel' | 'none'}> = ({
 	w = 300,
 	h = 240,
 	parts = 1,
 	bare = 0,
 	glowCaps = 0,
-	seed = 'mb',
 	tone = 'none',
 }) => {
-	const caps = React.useMemo(() => {
-		const out: {x: number; y: number; r: number; k: number}[] = [];
-		for (let i = 0; i < 260; i++) {
-			const x = 10 + random(`${seed}x${i}`) * 278;
-			const y = 10 + random(`${seed}y${i}`) * 218;
-			if (CHIPS.some((c) => x > c.x - 4 && x < c.x + c.w + 4 && y > c.y - 4 && y < c.y + c.h + 4)) continue;
-			out.push({x, y, r: random(`${seed}r${i}`) > 0.5 ? 1 : 0, k: random(`${seed}k${i}`)});
-		}
-		return out;
-	}, [seed]);
-	const edge = tone === 'amber' ? C.amber : tone === 'steel' ? C.steel : '#2f8f55';
+	const full = Math.min(1, Math.max(0, parts)) * (1 - bare);
+	const rim = tone === 'amber' ? C.amber : tone === 'steel' ? C.steel : undefined;
 	return (
-		<svg width={w} height={h} viewBox="0 0 300 240">
-			<defs>
-				<linearGradient id={`bd${seed}`} x1="0" y1="0" x2="1" y2="1">
-					<stop offset="0" stopColor="#24864b" />
-					<stop offset="1" stopColor="#145a31" />
-				</linearGradient>
-			</defs>
-			<rect x={2} y={2} width={296} height={236} rx={12} fill={`url(#bd${seed})`} stroke={edge} strokeWidth={4} />
-			{/* copper traces and via dots */}
-			{Array.from({length: 26}, (_, i) => {
-				const y = 14 + i * 8.6;
-				const x0 = 10 + random(`${seed}t${i}`) * 80;
-				const x1 = x0 + 60 + random(`${seed}u${i}`) * 160;
-				return <path key={i} d={`M${x0} ${y} H${(x0 + x1) / 2} l8 6 H${x1}`} stroke="#c9a54a" strokeOpacity={0.35 + bare * 0.4} strokeWidth={1.4} fill="none" />;
-			})}
-			{Array.from({length: 90}, (_, i) => (
-				<circle key={i} cx={12 + random(`${seed}vx${i}`) * 276} cy={12 + random(`${seed}vy${i}`) * 216} r={1.6} fill="#d8b860" opacity={0.5 + bare * 0.4} />
-			))}
-			{/* parts */}
-			<g opacity={1 - bare}>
-				{CHIPS.map((c, i) => {
-					const k = Math.min(1, Math.max(0, parts * 1.6 - i * 0.1));
-					return k > 0 ? <rect key={i} x={c.x} y={c.y - (1 - k) * 30} width={c.w} height={c.h} rx={4} fill={c.c} opacity={k} stroke="#3c4246" strokeWidth={1.5} /> : null;
-				})}
-				{caps.map((c, i) => {
-					const k = Math.min(1, Math.max(0, parts * 1.25 - c.k * 0.25));
-					if (k <= 0) return null;
-					const g = glowCaps * (0.6 + 0.4 * Math.sin(i));
-					return (
-						<rect
-							key={i}
-							x={c.x}
-							y={c.y - (1 - k) * 18}
-							width={c.r ? 7 : 4}
-							height={c.r ? 4 : 7}
-							rx={0.8}
-							fill={g > 0.05 ? `rgba(255,${190 + 50 * g},${120 + 60 * g},1)` : '#b9a27a'}
-							stroke="#6d5f45"
-							strokeWidth={0.6}
-							opacity={k}
-						/>
-					);
-				})}
-			</g>
-		</svg>
+		<div style={{position: 'relative', width: w, height: h, filter: rim ? `drop-shadow(0 0 4px ${rim}) drop-shadow(0 0 2px ${rim})` : undefined}}>
+			<SpriteImg n="bare" w={w} h={h} />
+			{full > 0 ? (
+				<div style={{position: 'absolute', inset: 0, opacity: full, transform: `translateY(${(1 - full) * -10}px) scale(${1 + (1 - full) * 0.02})`}}>
+					<SpriteImg n="board" w={w} h={h} />
+					{glowCaps > 0 ? <SpriteImg n="board_glow" w={w} h={h} op={glowCaps} /> : null}
+				</div>
+			) : null}
+		</div>
 	);
 };
 
@@ -263,7 +187,7 @@ export const Tag: React.FC<{at: number; x: number; y: number; text: string; sub?
 			}}
 		>
 			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: size, color: '#26292b', letterSpacing: 0.5, lineHeight: 1.1}}>{text}</div>
-			{sub ? <div style={{fontFamily: F.label, fontWeight: 700, fontSize: size * 0.62, color: '#5a5f62', marginTop: 4}}>{sub}</div> : null}
+			{sub ? <div style={{fontFamily: F.label, fontWeight: 700, fontSize: Math.max(size * 0.8, 36), color: '#4a4f52', marginTop: 4}}>{sub}</div> : null}
 		</div>
 	);
 };
@@ -294,7 +218,7 @@ export const Tray: React.FC<{x: number; y: number; scale?: number; labels?: stri
 					const k = held[i] !== -1 ? tw(f, held[i], held[i] + 24, 0, 1, ez.arrive) : 0;
 					const [v, at] = marks[i] ?? ['', -1];
 					const mk = v && at !== -1 ? tw(f, at, at + 26, 0, 1, ez.sweep) : 0;
-					const hl = hilite === i ? 0.5 + 0.5 * Math.sin(f / 8) : 0;
+					const hl = hilite === i ? tw(f, 6, 30, 0, 1, ez.arrive) : 0; // lights once and stays (no blinking)
 					return (
 						<g key={i} transform={`translate(${20 + i * SW} 20)`}>
 							<rect x={6} y={0} width={SW - 12} height={200} rx={16} fill="#1b1f22" stroke={hl ? C.brass : '#3d4549'} strokeWidth={hl ? 4 : 2} />
@@ -318,42 +242,24 @@ export const Tray: React.FC<{x: number; y: number; scale?: number; labels?: stri
 	);
 };
 
-/** what lies in each tray slot, small */
+/** what lies in each tray slot, small: the same Blender parts (the case, the joined board, the bare board, a few
+ *  capacitors), so the tray reads as the real bench */
+const SLOT: Record<number, [string, number, number, number, number]> = {
+	0: ['case', 104, 16, 92, 176],
+	1: ['board', 50, 20, 188, 164],
+	2: ['bare', 50, 20, 188, 164],
+	3: ['caps', 54, 22, 180, 156],
+};
 const SlotPart: React.FC<{i: number; k: number}> = ({i, k}) => {
 	const t = `translate(0 ${(1 - k) * -40}) `;
-	if (i === 0)
+	const sl = SLOT[i];
+	if (sl)
 		return (
-			<g transform={t + 'translate(92 18) scale(0.21)'} opacity={k}>
-				<rect x={4} y={4} width={372} height={772} rx={52} fill="#c8d0d4" stroke={C.brass} strokeWidth={14} />
-				<rect x={26} y={26} width={328} height={728} rx={34} fill="#69737a" />
-			</g>
-		);
-	if (i === 1)
-		return (
-			<g transform={t + 'translate(40 30)'} opacity={k}>
-				<rect width={208} height={140} rx={8} fill="#1f7a43" stroke={C.amber} strokeWidth={4} />
-				<rect x={30} y={24} width={64} height={64} rx={3} fill="#16191b" />
-				<rect x={110} y={30} width={44} height={44} rx={3} fill="#22272a" />
-				{Array.from({length: 40}, (_, j) => (
-					<rect key={j} x={20 + ((j * 37) % 170)} y={100 + ((j * 13) % 30)} width={6} height={3} fill="#b9a27a" />
-				))}
-			</g>
-		);
-	if (i === 2)
-		return (
-			<g transform={t + 'translate(40 30)'} opacity={k}>
-				<rect width={208} height={140} rx={8} fill="#2c7f4c" stroke="#b9c46a" strokeWidth={4} />
-				{Array.from({length: 9}, (_, j) => (
-					<path key={j} d={`M10 ${16 + j * 14} H${70 + ((j * 53) % 120)}`} stroke="#d8b860" strokeWidth={2} />
-				))}
-			</g>
-		);
-	if (i === 3)
-		return (
-			<g transform={t + 'translate(70 60)'} opacity={k}>
-				{Array.from({length: 18}, (_, j) => (
-					<rect key={j} x={(j % 6) * 26} y={Math.floor(j / 6) * 26} width={16} height={9} rx={1.5} fill="#c9b48a" stroke={C.steel} strokeWidth={1.5} />
-				))}
+			<g transform={t} opacity={k}>
+				{/* an <Img> (not an SVG <image>), so the render waits for the picture to load */}
+				<foreignObject x={sl[1]} y={sl[2]} width={sl[3]} height={sl[4]}>
+					<Img src={sprite(sl[0])} style={{width: sl[3], height: sl[4], objectFit: 'contain'}} />
+				</foreignObject>
 			</g>
 		);
 	return (
@@ -525,8 +431,9 @@ export const Pencil: React.FC<{d: string; at: number; dur?: number; color?: stri
 };
 
 /** a big number set on the mat in the serif (for counts the voice says) */
-export const MatNumber: React.FC<{at: number; x: number; y: number; text: string; sub?: string; size?: number; color?: string; align?: 'left' | 'center' | 'right'}> = ({
+export const MatNumber: React.FC<{at: number; x: number; y: number; text: string; sub?: string; size?: number; color?: string; align?: 'left' | 'center' | 'right'; bold?: boolean}> = ({
 	at,
+	bold = false,
 	x,
 	y,
 	text,
@@ -541,8 +448,8 @@ export const MatNumber: React.FC<{at: number; x: number; y: number; text: string
 	const tx = align === 'center' ? '-50%' : align === 'right' ? '-100%' : '0';
 	return (
 		<div style={{position: 'absolute', left: x, top: y, transform: `translate(${tx}, ${(1 - s) * 30}px)`, opacity: Math.min(1, s * 1.4), textAlign: align, textShadow: '0 6px 30px rgba(0,10,10,0.6)'}}>
-			<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: size, color, lineHeight: 1}}>{text}</div>
-			{sub ? <div style={{fontFamily: F.label, fontWeight: 800, fontSize: Math.max(44, size * 0.3), color: C.dim, letterSpacing: 2, marginTop: 10}}>{sub}</div> : null}
+			<div style={{fontFamily: bold ? F.label : F.serif, fontWeight: bold ? 800 : 600, fontSize: size, color, lineHeight: 1, letterSpacing: bold ? -size * 0.02 : 0, whiteSpace: 'nowrap'}}>{text}</div>
+			{sub ? <div style={{fontFamily: F.label, fontWeight: 800, fontSize: Math.min(56, Math.max(44, size * 0.3)), color: C.dim, letterSpacing: 2, marginTop: 10, whiteSpace: 'nowrap'}}>{sub}</div> : null}
 		</div>
 	);
 };

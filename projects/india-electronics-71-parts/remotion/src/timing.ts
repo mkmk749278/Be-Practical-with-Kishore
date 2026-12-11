@@ -10,7 +10,11 @@ const words = T.words as Word[];
 export const FPS = T.fps;
 export const AUDIO = T.audio;
 export const VO_FRAMES = T.voDurationInFrames;
-export const DURATION = T.durationInFrames;
+// the film runs 20 s past the sign-off for the watch-next bridge (owner, 11 DEC: a closing TV bridge to an earlier film;
+// the YouTube end screen sits over it); FILM_END is where the sign-off ends
+export const BRIDGE = 1200;
+export const FILM_END = T.durationInFrames;
+export const DURATION = T.durationInFrames + BRIDGE;
 export const N_SENT = sentences.length;
 
 const norm = (t: string): string => t.toLowerCase().replace(/[^a-z0-9]+/g, '');

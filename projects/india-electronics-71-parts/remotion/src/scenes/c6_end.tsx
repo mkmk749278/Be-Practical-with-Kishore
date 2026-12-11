@@ -2,19 +2,13 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import type {Part} from '../Film';
 import {Battery, Board, CoinGrid, CoinTower, Mat, MatNumber, MidFrame, OnMat, PhoneBack, Tag, Tray, Washers, type Verdict} from '../parts/bench';
-import {Sandwich} from '../parts/cap';
-import {ez, Label, Place, tw, useSpring} from '../parts/kit';
+import {Clip, ez, Label, Place, tw, useSpring} from '../parts/kit';
 import {C, F} from '../theme';
-import {s0, s1, w0} from '../timing';
-import {ft, lab, mk, rel, shot} from './common';
+import {FILM_END, s0, s1, w0} from '../timing';
+import {CR, ft, hero, lab, mk, NTS, rel, shot} from './common';
+import {MlccShort, ScanPlates} from '../parts/plates';
 
 // S119-S143 inside one capacitor; S144-S162 the machines; S163-S196 the score, the saying, the date, the sign-off.
-
-const Sand: React.FC<{at: number; dur: number; t: Parameters<typeof Sandwich>[0]['t']; z?: [number, number]}> = ({dur, t, z = [1.0, 1.06]}) => (
-	<Mat zoom={z} dur={dur}>
-		<Sandwich t={t} />
-	</Mat>
-);
 
 /** S122: we have the money (a tall coin tower, our picture of it) */
 const Money: React.FC<{dur: number}> = ({dur}) => (
@@ -33,18 +27,27 @@ const TrayAt: React.FC<{at: number; marks: [Verdict, number][]; held: number[]; 
 );
 
 /** S154: the secretary's words as published (E17), on paper on the mat */
-const Quote: React.FC<{at: number; dur: number}> = ({dur}) => (
-	<Mat zoom={[1.0, 1.06]} dur={dur}>
-		<OnMat x={960} y={500} w={1460} h={420} rot={-1.5}>
-			<div style={{width: 1460, height: 420, background: C.paper, padding: '50px 80px', boxSizing: 'border-box'}}>
-				<div style={{fontFamily: F.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 64, color: '#262626', lineHeight: 1.2}}>
-					“…opportunities remain open, particularly in capital equipment…”
+const Quote: React.FC<{at: number; dur: number}> = ({dur}) => {
+	// over a machine cell being built (r01 7:31: six seconds of a paper card on an empty mat)
+	const f = useCurrentFrame();
+	const k = tw(f, 14, 40, 0, 1, ez.arrive);
+	const hl = tw(f, 60, 100, 0, 100, ez.sweep); // a marker sweeps the key phrase (reference study, 11 DEC)
+	return (
+		<AbsoluteFill>
+			<Clip name="te_robot" dur={dur} from={[1.04, 0, 0]} to={[1.12, -30, 0]} />
+			<AbsoluteFill style={{background: 'linear-gradient(180deg, transparent 35%, rgba(4,16,15,0.55) 100%)'}} />
+			<div style={{position: 'absolute', left: 170, top: 520 + (1 - k) * 30, width: 1580, opacity: k, transform: 'rotate(-1deg)', boxShadow: '10px 16px 30px rgba(0,10,10,0.55)'}}>
+				<div style={{background: C.paper, padding: '40px 70px', boxSizing: 'border-box'}}>
+					<div style={{fontFamily: F.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 72, color: '#262626', lineHeight: 1.2}}>
+						“…opportunities remain open,{' '}
+						<span style={{backgroundImage: 'linear-gradient(#f2d16b, #f2d16b)', backgroundRepeat: 'no-repeat', backgroundSize: `${hl}% 78%`, backgroundPosition: '0 70%', boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>particularly in capital equipment</span>…”
+					</div>
+					<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 34, color: '#5a5f62', marginTop: 26}}>S. KRISHNAN, ELECTRONICS SECRETARY · MARCH 2026 · AS PUBLISHED BY PIB</div>
 				</div>
-				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 36, color: '#5a5f62', marginTop: 34}}>S. KRISHNAN, ELECTRONICS SECRETARY · MARCH 2026 · AS PUBLISHED BY PIB</div>
 			</div>
-		</OnMat>
-	</Mat>
-);
+		</AbsoluteFill>
+	);
+};
 
 /** S158-S159, S189: a desk calendar on the mat, the page that matters */
 const Calendar: React.FC<{dur: number; flip?: number}> = ({dur, flip = 0}) => {
@@ -58,28 +61,6 @@ const Calendar: React.FC<{dur: number; flip?: number}> = ({dur, flip = 0}) => {
 					<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 300, color: '#222', lineHeight: 1.05}}>30</div>
 					<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 40, color: '#666', letterSpacing: 2}}>FRIDAY</div>
 				</div>
-			</OnMat>
-		</Mat>
-	);
-};
-
-/** S163: the phone goes back together */
-const BackTogether: React.FC<{dur: number}> = ({dur}) => {
-	const f = useCurrentFrame();
-	const k = tw(f, 0, Math.min(dur - 10, 120), 0, 1, ez.cam);
-	return (
-		<Mat zoom={[1.0, 1.05]} dur={dur}>
-			<OnMat x={960 - 520 * (1 - k)} y={540} w={380} h={780} scale={0.62}>
-				<MidFrame />
-			</OnMat>
-			<OnMat x={960 + 520 * (1 - k)} y={540 - 120 * k} w={300} h={240} scale={0.62} lift={0.6 * (1 - k)}>
-				<Board />
-			</OnMat>
-			<OnMat x={960 + 260 * (1 - k)} y={600 + 60 * k + 200 * (1 - k)} w={296} h={412} scale={0.62} lift={0.6 * (1 - k)}>
-				<Battery />
-			</OnMat>
-			<OnMat x={960 - 200 * (1 - k)} y={540 + 300 * (1 - k)} w={380} h={780} scale={0.62} op={tw(f, 60, 120, 0, 1)} lift={0.8 * (1 - tw(f, 60, 130, 0, 1))}>
-				<PhoneBack sticker={1} />
 			</OnMat>
 		</Mat>
 	);
@@ -136,11 +117,9 @@ const Six: React.FC<{dur: number}> = ({dur}) => (
 
 /** S191-S194: the closed phone on the bench; the tray beside it, one part still in the machines slot */
 const Close: React.FC<{dur: number}> = ({dur}) => (
-	<Mat zoom={[1.0, 1.08]} dur={dur}>
-		<OnMat x={560} y={650} w={380} h={780} scale={0.62} rot={-5}>
-			<PhoneBack sticker={1} />
-		</OnMat>
-		<Tray x={900} y={560} scale={0.62} marks={[['tick', -100], ['half', -100], ['coming', -100], ['not', -100], ['start', -100]]} held={[-1, -1, -1, -1, -100]} hilite={4} />
+	// the tray at full size with every part in its slot (r01 9:15: slots empty, labels 19 px at 0.62 scale)
+	<Mat zoom={[1.0, 1.08]} dur={dur} ox="50% 60%">
+		<Tray x={182} y={430} marks={[['tick', -100], ['half', -100], ['coming', -100], ['not', -100], ['start', -100]]} held={[-100, -100, -100, -100, -100]} hilite={4} />
 	</Mat>
 );
 
@@ -161,19 +140,63 @@ const SubscribePill: React.FC<{at: number; press: number}> = ({at, press}) => {
 const SignOff: React.FC<{dur: number}> = ({dur}) => {
 	const f = useCurrentFrame();
 	const k = tw(f, 10, 50, 0, 1, ez.arrive);
-	const out = tw(f, dur - 40, dur, 1, 0, ez.leave);
+	const out = tw(f, dur - 60, dur, 1, 0, ez.leave);
+	// the phone keeps turning under the name to the last frame (r01: a 3.9 s still frame in silence)
+	const rot = tw(f, 0, dur, -9, 3, ez.lin);
 	return (
 		<AbsoluteFill style={{opacity: out}}>
-			<Mat zoom={[1.04, 1.1]} dur={dur} lamp={[960, 500]}>
-				<OnMat x={960} y={560} w={380} h={780} scale={0.5} rot={-4} op={0.5}>
-					<PhoneBack />
+			<Mat zoom={[1.0, 1.16]} dur={dur} lamp={[960, 500]}>
+				<OnMat x={960} y={560} w={380} h={780} scale={0.95} rot={rot} op={0.4}>
+					<PhoneBack sticker={1} />
 				</OnMat>
 			</Mat>
-			<AbsoluteFill style={{background: 'rgba(4,16,15,0.55)'}} />
-			<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: k}}>
-				<Img src={staticFile('brand/logo_square.png')} style={{width: 120, height: 120, borderRadius: 999, marginBottom: 28}} />
-				<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 88, color: C.ink, letterSpacing: 4}}>Be Practical with Kishore</div>
-				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 40, color: C.brass, letterSpacing: 8, marginTop: 10}}>STAY PRACTICAL</div>
+			<AbsoluteFill style={{background: 'rgba(4,16,15,0.5)'}} />
+			<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: k, transform: `scale(${tw(f, 0, dur, 0.97, 1.05, ez.lin)})`}}>
+				<Img src={staticFile('brand/logo_square.png')} style={{width: 170, height: 170, borderRadius: 999, marginBottom: 32}} />
+				<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 116, color: C.ink, letterSpacing: 4}}>Be Practical with Kishore</div>
+				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 52, color: C.brass, letterSpacing: 10, marginTop: 14}}>STAY PRACTICAL</div>
+			</AbsoluteFill>
+		</AbsoluteFill>
+	);
+};
+
+/** after the sign-off (owner, 11 DEC): the family TV on a dark wall plays the opening of our rare-earth film, its title
+ *  beside it; the YouTube end screen's video element goes over the screen (handoff.md). 20 s, one slow push, no words */
+const WatchNext: React.FC<{dur: number}> = ({dur}) => {
+	const f = useCurrentFrame();
+	const room = tw(f, 0, 40, 0, 1, ez.arrive);
+	const power = tw(f, 34, 56, 0, 1, ez.arrive);
+	const t1 = tw(f, 70, 100, 0, 1, ez.arrive);
+	const t2 = tw(f, 100, 130, 0, 1, ez.arrive);
+	const z = tw(f, 0, dur, 1.0, 1.04, ez.lin);
+	const TX = 120;
+	const TY = 170;
+	const TW = 1120;
+	const TH = 630;
+	return (
+		<AbsoluteFill style={{background: '#050909', opacity: room}}>
+			<AbsoluteFill style={{transform: `scale(${z})`, transformOrigin: '50% 50%'}}>
+				{/* the wall, lit by one warm lamp on the right and by the screen itself */}
+				<AbsoluteFill style={{background: 'radial-gradient(ellipse 900px 700px at 1640px 260px, rgba(255,200,130,0.16), transparent 70%), linear-gradient(180deg, #0d1615 0%, #0a1110 78%, #070b0b 100%)'}} />
+				<div style={{position: 'absolute', left: TX - 260, top: TY - 200, width: TW + 520, height: TH + 400, background: `radial-gradient(ellipse at 50% 50%, rgba(120,170,220,${0.22 * power}), transparent 65%)`}} />
+				{/* the console the TV stands on */}
+				<div style={{position: 'absolute', left: 0, top: 880, width: 1920, height: 200, background: 'linear-gradient(180deg, #3a2618 0%, #26180f 40%, #120b07 100%)', boxShadow: '0 -6px 24px rgba(0,0,0,0.6)'}} />
+				<div style={{position: 'absolute', left: TX + TW / 2 - 160, top: TY + TH + 20, width: 320, height: 70, background: 'linear-gradient(180deg, #1b1d1f, #0c0d0e)', borderRadius: 8}} />
+				{/* the TV */}
+				<div style={{position: 'absolute', left: TX - 22, top: TY - 22, width: TW + 44, height: TH + 44, background: '#0b0c0d', borderRadius: 18, boxShadow: '0 30px 60px rgba(0,0,0,0.7), inset 0 0 0 2px #222528'}} />
+				<div style={{position: 'absolute', left: TX, top: TY, width: TW, height: TH, overflow: 'hidden', background: '#000'}}>
+					<div style={{position: 'absolute', inset: 0, opacity: power}}>
+						<Clip name="next_magnet" dur={dur} grade="none" from={[1.0, 0, 0]} to={[1.04, 0, 0]} />
+					</div>
+					<div style={{position: 'absolute', inset: 0, background: 'linear-gradient(135deg, rgba(255,255,255,0.07) 0%, transparent 40%)'}} />
+				</div>
+				<div style={{position: 'absolute', left: TX, top: TY + TH + 30, fontFamily: F.label, fontWeight: 700, fontSize: 38, letterSpacing: 1.5, color: C.dim, opacity: power * 0.9}}>FROM OUR FILM ON RARE EARTHS · OUR ILLUSTRATION</div>
+				{/* the title beside it */}
+				<div style={{position: 'absolute', left: 1310, top: 150, width: 540}}>
+					<div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 40, letterSpacing: 6, color: C.brass, opacity: t1, transform: `translateY(${(1 - t1) * 20}px)`}}>WATCH NEXT</div>
+					<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 64, lineHeight: 1.06, color: C.ink, marginTop: 26, opacity: t1, transform: `translateY(${(1 - t1) * 24}px)`, letterSpacing: -1}}>India Has 7M Tons of Rare Earths.</div>
+					<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 64, lineHeight: 1.06, color: C.brass, marginTop: 22, opacity: t2, transform: `translateY(${(1 - t2) * 24}px)`, letterSpacing: -1}}>Why Can't We Make Magnets?</div>
+				</div>
 			</AbsoluteFill>
 		</AbsoluteFill>
 	);
@@ -188,16 +211,16 @@ export const c6: Part = {
 		mk(s0(122), 'money', (dur) => <Money dur={dur} />, {tag: ''}),
 		ft(s0(123), 'te_machine', {}),
 		ft(s0(124), 'mu_chip', {}),
-		mk(s0(125), 'sandwich', (dur) => <Sand at={s0(125)} dur={dur} t={{at: 0, open: 6, labels: rel(s0(126), s0(125))}} />),
-		ft(s0(127), 'mu_stack', {}),
-		mk(s0(128), 'hair', (dur) => <Sand at={s0(128)} dur={dur} t={{at: 0, open: -100, hundreds: -100, hair: rel(w0(129, 'hair'), s0(128)) - 30}} z={[1.0, 1.1]} />),
+		hero(s0(125), 'mlcc_a', {tag: NTS}),
+		shot(s0(127), 'plates scan', (d, lead) => <ScanPlates seqStart={s0(127) - lead} dur={d} />, {tag: 'A REAL ONE, BROKEN OPEN · ABOUT 1 MM ACROSS', credit: 'SCAN: RIK LITTLEFIELD · CC BY 4.0'}),
+		hero(s0(128), 'mlcc_b', {tag: NTS}),
 		ft(s0(130), 'mu_sheet', {}),
 		ft(s0(131), 'mu_print', {}),
 		ft(w0(131, 'hundreds'), 'mu_grid', {}),
-		mk(s0(132), 'short', (dur) => <Sand at={s0(132)} dur={dur} t={{at: 0, open: -100, bump: rel(w0(132, 'uneven'), s0(132)), short: rel(w0(132, 'touch'), s0(132))}} />),
+		shot(s0(132), 'plates mlcc', (d, lead) => <MlccShort seqStart={s0(132) - lead} dur={d} />, {tag: NTS}),
 		ft(s0(134), 'mu_bake', {}),
 		ft(s0(135), 'mu_grains', {}),
-		mk(s0(136), 'crack', (dur) => <Sand at={s0(136)} dur={dur} t={{at: 0, open: -100, bake: 0, crack: rel(w0(137, 'crack'), s0(136))}} />),
+		hero(s0(136), 'mlcc_bake', {tag: NTS}),
 		ft(s0(138), 'mu_cut', {}),
 		mk(s0(139), 'wall', (dur) => <TrayAt at={s0(139)} dur={dur} marks={[V('tick', -1), V('half', -1), V('coming', -1)]} held={[-100, -100, -100, s0(139) + 20, -1]} hilite={3} />, {tag: ''}),
 		mk(s0(142), 'outside first', (dur) => <TrayAt at={s0(142)} dur={dur} marks={[V('tick', -1), V('half', -1), V('coming', -1)]} held={[-100, -100, -100, -100, -1]} hilite={0} />, {tag: ''}),
@@ -207,15 +230,17 @@ export const c6: Part = {
 		ft(s0(148), 'mu_bake', {startAt: 1.5}),
 		ft(s0(149), 'sy_head', {startAt: 1}),
 		ft(s0(150), 'at_drill2', {}),
-		ft(s0(151), 'sy_mach', {startAt: 1}),
-		ft(s0(152), 'sy_floor2', {startAt: 0.5}),
-		mk(s0(154), 'quote', (dur) => <Quote at={s0(154)} dur={dur} />, {tag: ''}),
+		ft(s0(151), 'te_pneu', {}),
+		ft(s0(152), 'at_awp', {}),
+		ft(w0(153, 'walk'), 'at_op', {}),
+		shot(s0(154), 'quote', (dur) => <Quote at={s0(154)} dur={dur} />, {credit: CR.teal}),
 		ft(s0(155), 'te_build', {}),
+		ft(w0(155, 'approved'), 'te_line', {}),
 		ft(w0(155, 'titan'), 'te_cam', {}),
 		ft(s0(156), 'te_woman', {}),
 		mk(s0(158), 'calendar', (dur) => <Calendar dur={dur} flip={rel(w0(159, 'thirtieth'), s0(158))} />, {tag: ''}),
 		mk(s0(160), 'hardest', (dur) => <TrayAt at={s0(160)} dur={dur} marks={[V('tick', -1), V('half', -1), V('coming', -1), V('not', w0(160, 'hardest')), V('start', w0(162, 'barely'))]} held={[-100, -100, -100, -100, w0(161, 'machines')]} hilite={4} />, {tag: ''}),
-		mk(s0(163), 'back together', (dur) => <BackTogether dur={dur} />, {tag: ''}),
+		hero(s0(163), 'back_together'),
 		mk(s0(164), 'score', (dur) => (
 			<TrayAt
 				at={s0(164)}
@@ -228,7 +253,7 @@ export const c6: Part = {
 		ft(s0(173), 'hands_phone', {grade: 'warm', startAt: 3}),
 		mk(s0(174), 'label', (dur) => <Mat zoom={[1.4, 1.9]} dur={dur} ox="50% 78%"><OnMat x={960} y={540} w={380} h={780}><PhoneBack sticker={1} /></OnMat></Mat>, {tag: ''}),
 		mk(s0(176), 'parts inside', (dur) => <Mat zoom={[2.4, 2.6]} dur={dur}><OnMat x={960} y={540} w={300} h={240}><Board tone="steel" /></OnMat></Mat>, {tag: ''}),
-		ft(w0(178, 'work'), 'sy_women', {startAt: 0.5}),
+		ft(w0(178, 'work'), 'at_woman', {}),
 		ft(s0(179), 'at_team', {}),
 		mk(s0(180), 'honest', (dur) => <Honest at={s0(180)} dur={dur} />, {tag: ''}),
 		mk(s0(183), 'saying', (dur) => <Saying dur={dur} />, {tag: ''}),
@@ -239,6 +264,7 @@ export const c6: Part = {
 		ft(s0(190), 'te_cells', {}),
 		mk(s0(191), 'close', (dur) => <Close dur={dur} />, {tag: ''}),
 		shot(s0(195), 'sign-off', (dur) => <SignOff dur={dur} />),
+		shot(FILM_END, 'watch next', (dur) => <WatchNext dur={dur} />, {hard: true}),
 	],
 	overlays: [
 		lab(s0(119), s1(119) + 30, 'wait', <Place at={s0(119)} text="Why is it so hard?" x={190} y={820} warm scrim />),
@@ -250,7 +276,7 @@ export const c6: Part = {
 			<Tag at={w0(126, 'metal')} x={1420} y={150} text="METAL" size={52} color={C.steel} />
 		</>),
 		lab(s0(127), s1(127) + 10, 'hundreds', <Label at={w0(127, 'several')} text="SEVERAL HUNDRED SHEETS · MURATA" x={190} y={860} size={48} />),
-		lab(w0(129, 'hundredth'), s1(129) + 20, 'hair', <Tag at={w0(129, 'hundredth')} x={960} y={150} text="EACH SHEET: ABOUT 1/100 OF A HAIR" sub="MURATA · DRAWING NOT TO SCALE" size={52} />),
+		lab(w0(129, 'hundredth'), s1(129) + 20, 'hair', <Tag at={w0(129, 'hundredth')} x={960} y={150} text="EACH SHEET: ABOUT 1/100 OF A HAIR" sub="MURATA" size={52} />),
 		lab(w0(131, 'bump'), s1(131) + 6, 'no bump', <Label at={w0(131, 'bump')} text="WITHOUT A SINGLE BUMP" x={190} y={860} size={50} />),
 		lab(w0(132, 'shorts'), s1(133) + 10, 'dead', <Tag at={w0(133, 'dead')} x={1560} y={820} text="DEAD." size={80} color={C.fail} />),
 		lab(s0(136), s1(137) + 10, 'shrinks', <>
@@ -281,12 +307,12 @@ export const c6: Part = {
 		lab(s0(177), s1(177) + 10, 'right', <Tag at={w0(177, 'right')} x={960} y={850} text="THE PARTS INSIDE: HE'S RIGHT" size={50} color={C.steel} />),
 		lab(w0(178, 'work'), s1(178) + 10, 'wrong', <Label at={w0(178, 'wrong')} text="THE WORK: HE'S WRONG" x={190} y={860} size={52} />),
 		lab(s0(180), s1(182) + 10, 'honest', <>
-			<MatNumber at={w0(181, 'quarter')} x={600} y={810} text="22% today" size={84} color={C.brass} />
-			<MatNumber at={w0(182, 'thirty')} x={1340} y={810} text="aim: 35–40%" size={84} color={C.dim} />
+			<MatNumber at={w0(181, 'quarter')} x={600} y={800} text="22% today" size={130} bold color={C.brass} />
+			<MatNumber at={w0(182, 'thirty')} x={1340} y={800} text="aim: 35–40%" size={130} bold color={C.dim} />
 		</>),
 		lab(s0(185), s1(185) + 6, 'jobs', <Label at={w0(185, 'jobs')} text="ASSEMBLY: THE JOBS" x={190} y={860} size={54} />),
 		lab(s0(186), s1(186) + 10, 'power', <Label at={w0(186, 'power')} text="THE LAYERS INSIDE: THE POWER" x={190} y={860} size={54} />),
-		lab(s0(188), s1(188) + 10, 'six today', <MatNumber at={w0(188, 'six')} x={960} y={200} text="6 machine makers today" size={84} color={C.brass} />),
+		lab(s0(188), s1(188) + 10, 'six today', <MatNumber at={w0(188, 'six')} x={960} y={150} text="6 machine makers today" size={110} bold color={C.brass} />),
 		lab(s0(189), s1(189) + 10, 'how many more', <Tag at={w0(189, 'many')} x={1520} y={260} text="HOW MANY MORE?" size={52} />),
 		lab(s0(193), s1(194) + 20, 'question', <div style={{position: 'absolute', left: 190, top: 120, width: 1540, background: 'rgba(6,24,23,0.86)', padding: '24px 36px', borderLeft: `8px solid ${C.brass}`}}>
 			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 40, color: C.dim, letterSpacing: 2}}>YOUR ANSWER, BELOW THIS FILM</div>

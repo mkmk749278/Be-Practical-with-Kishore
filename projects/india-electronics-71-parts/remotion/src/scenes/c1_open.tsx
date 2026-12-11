@@ -7,7 +7,8 @@ import {LL, MapScene} from '../parts/map';
 import {camFit} from '../../../../../lib/remotion/map';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {ft, lab, mk, rel} from './common';
+import {ft, hero, ILL, lab, mk, rel, shot} from './common';
+import {LaidOut} from '../parts/plates';
 
 // S1-S20: the cold open. The first frame is the thumbnail's subject (hands, an opened phone, its board); sentence 1
 // is the promise ("made in India"); the paradox (99% vs 22%) by 0:53; the loop (where does Made in India stop?).
@@ -47,36 +48,14 @@ const BothTrue: React.FC<{at: number}> = ({at}) => {
 	const bd = tw(f, rel(w0(18, 'motherboard'), at) - 10, rel(w0(18, 'motherboard'), at) + 20, 0, 1, ez.arrive);
 	return (
 		<Mat zoom={[1.02, 1.1]} dur={560}>
-			<OnMat x={960} y={600} w={300} h={240} scale={1.5} op={bd} lift={1 - bd}>
+			{/* the phone both numbers are about lies between them (r02 review: 7 s of bare mat); it dims on "value"
+			    and gives way to its motherboard */}
+			<OnMat x={960} y={660} w={380} h={780} scale={0.82} rot={-6} op={(1 - bd) * tw(f, rel(s0(16), at), rel(s0(16), at) + 30, 1, 0.55)}>
+				<PhoneBack sticker={1} />
+			</OnMat>
+			<OnMat x={960} y={700} w={300} h={240} scale={2.2} op={bd} lift={1 - bd}>
 				<Board tone="amber" />
 			</OnMat>
-		</Mat>
-	);
-};
-
-/** S20: the phone laid out in its layers, and the empty five-slot tray where the verdicts will go */
-const LaidOut: React.FC<{at: number}> = ({at}) => {
-	const f = useCurrentFrame();
-	const k = (w: string, n = 0) => tw(f, rel(w0(20, w, n), at), rel(w0(20, w, n), at) + 30, 0, 1, ez.cam);
-	const a = k('apart');
-	const b = k('layer', 0);
-	return (
-		<Mat zoom={[1.0, 1.04]} dur={420}>
-			<OnMat x={960 - 520 * a} y={420} w={380} h={780} scale={0.5}>
-				<PhoneBack />
-			</OnMat>
-			<OnMat x={960 - 170 * a} y={420} w={380} h={780} scale={0.5} op={a}>
-				<MidFrame />
-			</OnMat>
-			<OnMat x={960 + 170 * a} y={420} w={296} h={412} scale={0.6} op={a}>
-				<Battery />
-			</OnMat>
-			<OnMat x={960 + 520 * a} y={420} w={300} h={240} scale={0.9} op={a}>
-				<Board />
-			</OnMat>
-			<div style={{opacity: b}}>
-				<Tray x={182} y={760} scale={1.0} marks={[]} held={[-1, -1, -1, -1, -1]} />
-			</div>
 		</Mat>
 	);
 };
@@ -100,10 +79,10 @@ export const c1: Part = {
 		mk(s0(13), 'hundred rupees', () => <HundredRupees at={s0(13)} />, {tag: ''}),
 		mk(s0(15), 'both true', () => <BothTrue at={s0(15)} />),
 		ft(s0(19), 'hands_phone', {grade: 'warm', startAt: 6, from: [1.1, 0, 0], to: [1.02, 0, 0]}),
-		mk(s0(20), 'laid out', () => <LaidOut at={s0(20)} />),
+		shot(s0(20), 'plates laid_out', (_d, lead) => <LaidOut seqStart={s0(20) - lead} />, {tag: ILL}),
 	],
 	overlays: [
-		lab(w0(1, 'ninety'), s1(1) + 20, '99 of 100', <MatNumber at={w0(1, 'ninety')} x={1500} y={600} text="99 in 100" sub="PHONES USED IN INDIA" size={130} />),
+		lab(w0(1, 'ninety'), s1(1) + 20, '99 of 100', <MatNumber at={w0(1, 'ninety')} x={1340} y={330} text="99 in 100" sub="PHONES USED IN INDIA" size={200} bold />),
 		lab(w0(2, 'figure'), s1(2) + 10, 'factsheet', <Tag at={w0(2, 'august')} x={1460} y={820} text="GOVERNMENT FACTSHEET" sub="AUGUST 2026 · 99.2%" size={46} />),
 		lab(s0(5), s1(5) + 6, 'only assembly', <Tag at={w0(5, 'assembly')} x={1400} y={760} text="“IT'S ONLY ASSEMBLY.”" color={C.steel} size={56} />),
 		lab(s0(6), s1(6) + 6, 'screwdriver', <Tag at={w0(6, 'screwdriver')} x={1400} y={760} text="“SCREWDRIVER WORK.”" color={C.steel} size={56} />),
@@ -112,9 +91,9 @@ export const c1: Part = {
 			<Tag at={s0(8)} x={470} y={480} text="99% MADE HERE" color={C.brass} size={52} rot={-3} />
 			<Tag at={s0(8) + 10} x={1450} y={480} text="ONLY ASSEMBLY" color={C.steel} size={52} rot={2} />
 		</>),
-		lab(s0(12), s1(12) + 20, 'xiaomi', <Label at={w0(12, 'xiaomi')} text="XIAOMI: “ALMOST ALL MADE IN INDIA”" x={190} y={880} size={46} />),
+		lab(s0(12), s1(12) + 20, 'xiaomi', <Label at={w0(12, 'xiaomi')} text="XIAOMI: “ALMOST ALL MADE IN INDIA”" x={60} y={640} size={42} />),
 		lab(w0(13, 'secretary'), s1(13) + 10, 'secretary', <Tag at={w0(13, 'secretary')} x={960} y={150} text="ELECTRONICS SECRETARY, MARCH 2026" sub="VALUE ADDED IN INDIA: ABOUT 22–23%" size={46} />),
-		lab(w0(14, 'twenty'), s1(14) + 20, '22 of 100', <MatNumber at={w0(14, 'twenty')} x={960} y={790} text="₹22 of every ₹100" size={96} color={C.brass} />),
+		lab(w0(14, 'twenty'), s1(14) + 20, '22 of 100', <MatNumber at={w0(14, 'twenty')} x={960} y={830} text="₹22 of every ₹100" size={140} bold color={C.brass} />),
 		lab(s0(15), s1(18) + 20, 'two numbers', <>
 			<Tag at={s0(15)} x={480} y={300} text="99% MADE HERE" color={C.brass} size={58} rot={-3} />
 			<Tag at={s0(16)} x={1440} y={300} text="UNDER ¼ OF THE VALUE" color={C.steel} size={58} rot={2} />
@@ -122,28 +101,6 @@ export const c1: Part = {
 		</>),
 		lab(s0(20), s1(20) + 20, 'stops', <Tag at={w0(20, 'stops')} x={1500} y={690} text="WHERE DOES MADE IN INDIA STOP?" size={40} rot={-1} />),
 	],
-};
-
-/** S21-S38: the first layer, the case */
-const BackOff: React.FC<{at: number}> = ({at}) => {
-	const f = useCurrentFrame();
-	const off = tw(f, rel(w0(22, 'back'), at) - 10, rel(w0(22, 'back'), at) + 40, 0, 1, ez.cam);
-	return (
-		<Mat zoom={[1.06, 1.0]} dur={260}>
-			<OnMat x={960} y={540} w={380} h={780} scale={0.95}>
-				<MidFrame />
-			</OnMat>
-			<OnMat x={960} y={360} w={300} h={240} scale={0.95 * (300 / 300)}>
-				<Board />
-			</OnMat>
-			<OnMat x={960} y={660} w={296} h={412} scale={0.95}>
-				<Battery />
-			</OnMat>
-			<OnMat x={960 + off * 620} y={540 - off * 60} w={380} h={780} rot={off * 18} lift={Math.sin(off * Math.PI) * 0.9} scale={0.95}>
-				<PhoneBack />
-			</OnMat>
-		</Mat>
-	);
 };
 
 /** S23-S24, S32-S38: the bare frame, the case you hold */
@@ -204,7 +161,7 @@ const TrayCase: React.FC<{at: number}> = ({at}) => (
 export const c2: Part = {
 	shots: [
 		ft(s0(21), 'open_a', {startAt: 2.5, rate: 0.8, from: [1.2, -40, 0], to: [1.3, -60, 10]}),
-		mk(s0(22), 'back off', () => <BackOff at={s0(22)} />),
+		hero(s0(22), 'back_off'),
 		mk(s0(23), 'frame', () => <FrameShot at={s0(23)} outline={rel(w0(24, 'frame'), s0(23))} />),
 		ft(s0(25), 'sy_floor', {}),
 		ft(s0(27), 'sy_bench', {}),
@@ -216,8 +173,8 @@ export const c2: Part = {
 	],
 	overlays: [
 		lab(s0(23), s1(24) + 10, 'layer 1', <Tag at={s0(23)} x={1480} y={300} text="LAYER 1" sub="THE OUTSIDE" size={60} />),
-		lab(w0(26, 'twenty'), s1(27) + 20, 'units', <Count a={w0(26, 'two')} b={w0(27, 'three') + 40} from={2} to={300} x={190} y={760} size={120} unit="+ UNITS" sub="MAKING PHONES · 2014 → 2025" raw />),
-		lab(s0(28), s1(28) + 10, 'x30', <MatNumber at={w0(28, 'thirty')} x={960} y={110} text="about 30×" sub="PHONES MADE IN INDIA, BY VALUE" size={110} color={C.brass} />),
+		lab(w0(26, 'twenty'), s1(27) + 20, 'units', <Count a={s0(27)} b={w0(27, 'three') + 40} from={2} to={300} x={190} y={760} size={120} unit="+ UNITS" sub="MAKING PHONES · 2014 → 2025" raw />),
+		lab(s0(28), s1(28) + 10, 'x30', <MatNumber at={w0(28, 'thirty')} x={640} y={90} text="about 30×" sub="PHONES MADE IN INDIA, BY VALUE" size={150} bold color={C.brass} />),
 		lab(w0(29, 'imported'), s1(29) + 10, 'imported', <Tag at={w0(29, 'imported')} x={960} y={720} text="ALL IMPORTED" sub="UNTIL JANUARY 2026" color={C.steel} size={56} />),
 		lab(w0(30, 'hindalco'), s1(31) + 10, 'hindalco', <Tag at={w0(30, 'hindalco')} x={960} y={720} text="HINDALCO · APPROVED" sub="TO MAKE THEM HERE · ON ITS WAY" color={C.brass} size={56} />),
 		lab(s0(33), s1(33) + 10, 'ministry', <Tag at={w0(33, 'ministry')} x={1480} y={760} text="MINISTRY: CASES" sub="ABOUT 100% OF INDIA'S NEEDS" color={C.brass} size={50} />),

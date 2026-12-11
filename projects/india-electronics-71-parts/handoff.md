@@ -5,11 +5,38 @@
 `research` request pushed with `--pr 76` and the wake-up email sent.
 
 ## Next, in order
-1. r01 720p (GitHub run 48519165315, started 10 DEC 3:23 PM IST, Drive `renders/electronics_r01_720p.mp4`): our
-   review (`/review-cut`), then the Gemini `cut-audit`, then the owner approves the cut.
-2. Before the 4K: redo every clip without `--fast` (true motion interpolation; `tools/prep_clips.py --force`), push
-   them to Drive `render-media`, open murata.com and titan.co.in for the source pages.
+1. **r02 (11 DEC):** collect the Modal hero clips (Drive `renders/clips/<shot>_modal.mp4`, masters `_modal_master.mp4`)
+   into `render-media/clips/hero_<shot>.mp4`; the final sprites into `render-media/sprites/`; render `scan` and
+   `back_together` on Modal once GPUs free up (`scan` needs `models: mlcc_fracture_broad`); full clip prep (no
+   `--fast`) for the 25 fps sources (Syrma 03, TEAL 09, Pexels open) and the two re-cut spans; remix (music now runs to
+   the last frame); render r02 720p on the runners; our full review; then the Gemini `cut-audit`; then the owner.
+2. Before the 4K: hero masters (`_modal_master.mp4`, 2560×1440) in `render-media-4k`; open murata.com and
+   titan.co.in for the source pages.
 3. Release: 10:30 AM IST once ready and the last film has peaked (owner, 10 DEC: performance over fixed gaps).
+
+## 11 DEC ~1:30 PM IST: r01 not shown; core visuals rebuilt in Blender
+- Our review (`review/review.md`) and Gemini's cut audit (`review/gemini_cut-audit_check.md`) agree: the phone, case,
+  board, layer stack and capacitor were flat SVG and read as slides. Owner: "Treat even the first cut as polished one
+  only. Look at core visuals of our content." So r01 never goes to the owner.
+- **Blender Cycles heroes** (`scripts/blender/electronics_hero.py`), each rendered on the film's own frames so its
+  events land on their words (`scripts/blender/data/electronics_timing.json`, `remotion/src/hero_spans.json`): the
+  phone laid out (S20) and back together (S163), the back coming off (S22), the board macro (S40–41), the parts
+  stripped to the bare board (S72), the ten-layer stack with laser vias and the scrap (S82–89), one capacitor cut open
+  (S125–127), the hair close-up (S128–129), the bump and short (S132–133), the bake and crack (S136–137).
+- **A real capacitor:** Rik Littlefield's focus-stacked scan of a fractured MLCC (Sketchfab, CC BY 4.0, about
+  0.71 × 1.07 mm), lit and filmed unchanged at S127, credited on screen and in `media_manifest.csv`. The Sketchfab
+  iPhone 12 teardown was rejected (Apple logo, iOS screen, trade dress).
+- **Sprites:** the phone back (with and without the sticker), the case with its bays, the battery, the board (stuffed,
+  bare, glowing), capacitors, and film/power/tantalum parts, top-down on transparency; every bench shot and the tray
+  slots use them in place of the SVGs.
+- **Modal:** bench 10.4 s a frame at 2560×1440, 128 samples, one L4; the full set is about 4,000 frames (stack at
+  step 2), about 11.5 GPU-hours, about US$9 inside the free credit. The workflow now fetches library models on the
+  runner (`models` input) and can keep the 16-bit PNGs off Drive (`keep_frames: no`, plus a `_modal_master.mp4`).
+- **r01 fixes in the edit:** Xiaomi strap clear of the Bengaluru pin; units counter holds at 2 until S27; Syrma glove
+  span 166.6–168.5 (no executive), the mid-film pill over it; Flow (S64) on from its first frame; stack on screen on
+  "stack"; a made shot for India's first small-capacitor plant (S111); crack on "crack"; TEAL span 139.6–143.6
+  (no burned-in text); the end tray full and readable; the sign-off keeps moving; music to the last frame; an oven
+  (S45); the quote over TEAL footage; repeats at 7:22–7:29 and 8:37 replaced with unused AT&S/TEAL spans.
 
 ## 10 DEC ~11:35 AM IST
 - Gemini research pulled and checked (`review/gemini_research_check.md`); `claims.csv` E01–E21 (15 confirmed, 3 unverified:
@@ -63,3 +90,39 @@
   (`sound/score.json`), CC0 bench sounds reused from the chip and PHWR films (Freesound refuses the cloud: 403),
   mix −14.1 LUFS, −2.5 dBTP (`scripts/score_mix.py`, now reads 0-based sentence ids). Drive: `render-media/clips`,
   `vo-render`, `mix/mix.wav`.
+
+## 11 DEC ~3:55 PM IST: reference study and "fill the screen" (owner)
+- Owner's references (Drive, two "Blueprints of Power" films) studied: `review/reference_study.md`. Owner: take what
+  fits, not a blanket copy. Owner's main point: "we are not fully utilising the display screen" (now PLAYBOOK §9.2).
+- Done in Remotion: per-shot fit (`remotion/src/fit.json`, measured by `remotion/fit_measure.mjs` with labels hidden;
+  `Film.tsx` `<Fit>`), dark desk colours (`theme.ts` mat*), Mat sway removed, oven flicker and tray blink one-way,
+  the key numbers as giant bold type, hand-enlarged two boards / chip vs / none ceramic / both true.
+- Still to do for r02: the sound weight (sub bed, low hits, suck-outs; r01 sub-bass −38 dB vs −11/−17 in the
+  references), proof cards with highlighted quotes, the dark-desk Blender heroes framed tight (10-frame Modal bench and
+  cost first), a gentle shared footage grade, the 20 s watch-next bridge, audits, the 720p r02, the Gemini eye-audit.
+  No 4K before that.
+
+## 11 DEC ~5:40 PM IST: r02 build (sound, bridge, 2.5D heroes)
+- Done: sound weight (`sound/score.json`: a sub bed, eleven low hits, four suck-outs, bus high-pass 30 Hz; mix −14.1 LUFS,
+  sub < 60 Hz −18.7 dB, 594.767 s, on Drive `mix/mix.wav`); the Quote card enlarged with a marker sweep; the factory
+  grade with a top and bottom shade; the 20 s watch-next bridge (`c6_end.tsx` `WatchNext`, the TV plays our own
+  rare-earths film, `next_magnet.mp4` on Drive `render-media/clips`; **at upload, place the end-screen video element over
+  the TV**); the flow and first-plant shots enlarged.
+- **Modal is disabled** (workspace disabled after the free credit; the scan bench run failed with "workspace disabled").
+  Owner: "Why not 2.5D?" So the four missing heroes (laid_out, stack, mlcc_c, scan) are now **Cycles plates rendered once
+  on the session CPU** (`PLATES=1 … electronics_hero.py --shot <s>`; `PLATES_ONLY=a,b` re-renders some), summarised by
+  `scripts/plates_meta.py` into `remotion/src/plates.json` and moved in `remotion/src/parts/plates.tsx`. Plates live in
+  Drive `render-media/plates/` (runners pull them with the rest). The six older hero clips are graded into the dark desk
+  in `kit.tsx` `Hero`. For the 4K master, re-render the plates at twice the size while the owner reviews r02.
+- E12 (MLCC imports, unverified) is used nowhere: moved to `research_unused_claims.csv`; the facts gate passes.
+- Next: plates final → stills check → upload → 720p r02 on the runners → our review → Gemini cut-audit → **Gate 4, stop**.
+- **11 DEC ~7:30 PM IST: r02 720p rendered and reviewed** (`review/review.md`, seven fixes, re-rendered; Drive
+  `renders/electronics_r02_720p.mp4`). The fifth missing hero (board close-up) is 2.5D plates too. One hold left (the
+  drawer push stopped at frame 500 of 781), fixed in code for r03.
+- **~7:30 PM IST: Gemini cut-audit requested** (PR #78 wake, email sent, 10 min check-in). **Gate 4: stop.** No 4K until
+  the audit is checked and the owner approves the cut.
+- **11 DEC ~7:35 PM IST: Gemini r02 cut-audit FIXES_REQUIRED** (checked: `review/gemini_cut-audit_r02_check.md`); both P0s
+  confirmed and fixed (Syrma "250+ ENGINEERS" shot cut; Titan fade-to-black span replaced), plus the P1s.
+- **~8:25 PM IST: r03 720p** (Drive `renders/electronics_r03_720p.mp4`, run 48799884783): 9:54.8, −14.2 LUFS, −2.3 dBTP,
+  no freeze, no black, no flash; the fixed spots checked by eye. **Waiting for the owner's cut approval (Gate 4).**
+  Then the 4K: re-render the plates at 2× first (session CPU), upload to `render-media-4k`, then the master.

@@ -310,6 +310,16 @@ def synth(name: str, seed: int, dur: float = 0) -> np.ndarray:
         tone = np.sin(2 * np.pi * (2900 + 60 * np.sin(2 * np.pi * 7 * t)) * t) * 0.3
         air = _band(rng.standard_normal(n), 2000, 7000) * 0.35
         return (tone + air) * _env(n, 0.05, 0.5)
+    if name == "sub_bed":  # a felt low floor under the score (owner's references, 11 DEC: their sub-bass sits ~25 dB
+        # above ours): two soft sines a fifth apart under 60 Hz, a slow swell, no click; takes `dur`
+        n = int(dur * SR)
+        tt = np.arange(n) / SR
+        x = np.sin(2 * np.pi * 41.2 * tt) + 0.45 * np.sin(2 * np.pi * 61.7 * tt + 1.1)
+        x *= 0.8 + 0.2 * np.sin(2 * np.pi * tt / 23.0)  # breathes over 23 s, too slow to hear as a wobble
+        fade = int(min(2.0, dur / 4) * SR)
+        x[:fade] *= np.linspace(0, 1, fade)
+        x[-fade:] *= np.linspace(1, 0, fade)
+        return x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * 0.1
     if name in ("furnace_bed", "cabin", "room"):
         n = int(dur * SR)
         x = np.cumsum(rng.standard_normal(n))  # brown
@@ -377,6 +387,7 @@ def main() -> None:
     A = Anchors(timing)
     score = json.loads((film / "sound/score.json").read_text())
     n = int(round(timing["durationInFrames"] / timing["fps"] * SR))  # exactly the picture's length
+    n += int(round(float(score.get("tail_s", 0)) * SR))  # a picture tail past the timing file (electronics: the 20 s watch-next bridge)
 
     # ---- voice: peaks at −3 dBFS
     vpath = film / (args.voice or "assets/vo/vo_full.wav")
@@ -439,6 +450,16 @@ def main() -> None:
         else:
             place(bed, synth(r["what"], 7, t1 - t0), t0, db(r["gain_db"] + 20))
     bed *= duck[:, None]
+    # ---- suck-outs (owner's references, 11 DEC): the bed drops away for `len` seconds just before a reveal and comes
+    # back on the hit, so the hit lands in a held breath; 80 ms in, instant back
+    for so in score.get("suckouts", []):
+        t1 = A(so["at"])
+        i1 = int(t1 * SR)
+        i0 = max(0, i1 - int(so.get("len", 0.45) * SR))
+        g = np.full(i1 - i0, db(so.get("gain_db", -20)))
+        r = min(len(g), int(0.08 * SR))
+        g[:r] = np.linspace(1, g[0], r)
+        bed[i0:i1] *= g[:, None]
 
     # ---- SFX
     sfx = np.zeros((n, 2), np.float32)

@@ -1,11 +1,12 @@
 import React from 'react';
-import {useCurrentFrame} from 'remotion';
+import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import type {Part} from '../Film';
-import {Board, CoinTower, Drawers, Mat, MatNumber, MidFrame, OnMat, Pencil, Tag, Tray} from '../parts/bench';
+import {Board, CoinTower, Drawers, Mat, MatNumber, MidFrame, OnMat, Pencil, Sprite, Tag, Tray} from '../parts/bench';
 import {ez, Label, Place, tw} from '../parts/kit';
 import {C, F} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {CALC, ft, lab, mk, rel} from './common';
+import {CALC, ft, hero, ILL, lab, mk, rel, shot} from './common';
+import {BoardMacro} from '../parts/plates';
 
 // S39-S71: the second layer, the stuffed (joined) board. Indian hands join it; the bare board and the parts come in.
 
@@ -48,6 +49,29 @@ const BoardShot: React.FC<{at: number; dur: number; strip?: number; lift?: numbe
 	);
 };
 
+/** S45: the board rides through the reflow oven: it slides under a band of heat; the solder catches the glow (r01 2:17
+ *  had factory footage with no oven in it) */
+const Oven: React.FC<{at: number; dur: number}> = ({at, dur}) => {
+	const f = useCurrentFrame();
+	const x = tw(f, 0, dur, 800, 1120, ez.lin); // slow, under the heat band, never out of frame (r02 review: it raced off the edge)
+	const heat = tw(f, rel(w0(45, 'oven'), at) - 20, rel(w0(45, 'oven'), at) + 20, 0, 1, ez.arrive);
+	const flow = tw(f, rel(w0(45, 'solder'), at), rel(w0(45, 'flows'), at) + 30, 0, 1, ez.cam);
+	const flicker = tw(f, 0, dur, 0.9, 1, ez.lin); // the heaters warm up, one way (no flicker: handoff 11 DEC)
+	return (
+		<Mat zoom={[1.9, 2.05]} dur={dur} lamp={[960, 540]}>
+			<OnMat x={x} y={540} w={300} h={240}>
+				<Board glowCaps={0.6 * flow} />
+			</OnMat>
+			<AbsoluteFill
+				style={{
+					background: `radial-gradient(ellipse 360px 900px at 960px 540px, rgba(255,120,40,${0.55 * heat * flicker}), rgba(255,90,30,${0.18 * heat}) 45%, transparent 75%)`,
+					mixBlendMode: 'screen',
+				}}
+			/>
+		</Mat>
+	);
+};
+
 /** S48-S49: phone boards sold to China, one year to the next (E09; 40x is OUR CALCULATION, E38) */
 const Forty: React.FC<{at: number}> = ({at}) => (
 	<Mat zoom={[1.0, 1.05]} dur={600}>
@@ -57,11 +81,11 @@ const Forty: React.FC<{at: number}> = ({at}) => (
 );
 
 /** S61-S63: the organiser: one drawer per kind of electrical good; lit = China sends most of our imports */
-const DrawerShot: React.FC<{at: number}> = ({at}) => {
+const DrawerShot: React.FC<{at: number; dur: number}> = ({at, dur}) => {
 	const f = useCurrentFrame();
 	const lit = f < rel(s0(63), at) ? 44 : 71;
 	return (
-		<Mat zoom={[1.0, 1.06]} dur={500}>
+		<Mat zoom={[1.0, 1.16]} dur={dur}>
 			<Drawers x={300} y={170} cols={16} n={96} lit={lit} litAt={f < rel(s0(63), at) ? rel(w0(62, 'forty'), at) - 30 : rel(w0(63, 'seventy'), at) - 50} dur={50} cw={74} ch={46} />
 		</Mat>
 	);
@@ -71,19 +95,30 @@ const DrawerShot: React.FC<{at: number}> = ({at}) => {
 const Flow: React.FC<{at: number}> = ({at}) => {
 	const f = useCurrentFrame();
 	const t = (w: string, n = 0) => rel(w0(64, w, n), at);
-	const bIn = tw(f, t('bare') - 10, t('bare') + 30, 0, 1, ez.cam);
-	const pIn = tw(f, t('parts') - 10, t('parts') + 30, 0, 1, ez.cam);
+	// the bare board is already sliding in on the first frame (r01 3:13: an empty mat until "bare")
+	const bIn = tw(f, 0, t('bare') + 24, 0, 1, ez.cam);
+	const pIn = tw(f, t('parts') - 14, t('parts') + 30, 0, 1, ez.cam);
 	const join = tw(f, t('joins') - 6, t('beautifully') + 20, 0, 1, ez.cam);
 	const out = tw(f, t('sells'), t('onward') + 20, 0, 1, ez.cam);
+	const px = 2300 - 1000 * pIn - 420 * join;
+	const py = 450 + 110 * join;
 	return (
 		<Mat zoom={[1.0, 1.03]} dur={400}>
-			<OnMat x={-200 + 1160 * bIn + 900 * out} y={560} w={300} h={240} scale={1.3}>
+			<OnMat x={240 + 640 * bIn + 800 * out} y={560} w={300} h={240} scale={2.2}>
 				<Board parts={join} tone={join > 0.5 ? 'amber' : 'steel'} />
 			</OnMat>
-			{pIn > 0 && join < 1 ? (
-				<OnMat x={2100 - 1140 * pIn} y={330 + 230 * join} w={300} h={240} scale={1.3 * (1 - join * 0.05)} op={1 - join} lift={0.6 * (1 - join)}>
-					<Board parts={1} bare={0} tone="steel" seed="mb" />
-				</OnMat>
+			{join < 1 ? (
+				<>
+					<OnMat x={px} y={py} w={300} h={260} scale={1.5 * (1 - 0.4 * join)} op={1 - join} lift={0.6 * (1 - join)}>
+						<Sprite n="caps" w={300} h={260} />
+					</OnMat>
+					<OnMat x={px + 260} y={py + 40} w={250} h={200} scale={1.2 * (1 - 0.4 * join)} rot={8} op={1 - join} lift={0.6 * (1 - join)}>
+						<Sprite n="tantalum" w={250} h={200} />
+					</OnMat>
+					<OnMat x={px + 120} y={py + 190} w={500} h={200} scale={0.95 * (1 - 0.4 * join)} rot={-5} op={1 - join} lift={0.6 * (1 - join)}>
+						<Sprite n="electro" w={500} h={200} />
+					</OnMat>
+				</>
 			) : null}
 		</Mat>
 	);
@@ -117,23 +152,21 @@ const TrayHalf: React.FC<{at: number; landed: number; mark: number}> = ({landed,
 export const c3: Part = {
 	shots: [
 		mk(s0(39), 'lift frame', () => <LiftFrame at={s0(39)} />, {tag: ''}),
-		ft(s0(40), 'board_rot', {grade: 'warm'}),
-		ft(w0(41, 'hundreds'), 'smd_macro', {grade: 'warm'}),
+		shot(s0(40), 'plates board', (d, lead) => <BoardMacro seqStart={s0(40) - lead} dur={d} />, {tag: ILL}),
 		ft(s0(42), 'sy_mach', {}),
 		ft(w0(43, 'machine'), 'sy_head', {}),
 		ft(w0(44, 'reel'), 'sy_reel', {}),
 		ft(w0(44, 'drops'), 'sy_parts', {}),
-		ft(s0(45), 'sy_floor2', {}),
+		mk(s0(45), 'oven', (dur) => <Oven at={s0(45)} dur={dur} />),
 		mk(w0(45, 'every'), 'lock', (dur) => <BoardShot at={w0(45, 'every')} dur={dur} glow={12} tone="none" z={[2.5, 2.7]} />, {tag: ''}),
 		ft(s0(46), 'sy_women', {}),
 		ft(s0(47), 'sy_line', {}),
 		mk(w0(48, 'march'), 'forty', () => <Forty at={w0(48, 'march')} />, {tag: CALC}),
 		ft(s0(50), 'sy_glove', {}),
-		ft(w0(50, 'steady'), 'sy_aoi', {}),
 		ft(w0(50, 'machines'), 'sy_feeder', {}),
 		ft(s0(51), 'sy_line2', {}),
 		mk(s0(53), 'hold on', (dur) => <BoardShot at={s0(53)} dur={dur} z={[2.3, 2.8]} strip={rel(w0(55, 'bare'), s0(53))} lift={rel(s0(56), s0(53))} />, {tag: ''}),
-		mk(s0(61), 'drawers', () => <DrawerShot at={s0(61)} />, {tag: ''}),
+		mk(s0(61), 'drawers', (dur) => <DrawerShot at={s0(61)} dur={dur} />, {tag: ''}),
 		mk(s0(64), 'flow', () => <Flow at={s0(64)} />),
 		mk(s0(65), 'title', () => <TitlePaper at={s0(65)} />, {tag: ''}),
 		mk(s0(68), 'tray half', () => <TrayHalf at={s0(68)} landed={12} mark={rel(w0(68, 'half'), s0(68))} />, {tag: ''}),
@@ -149,7 +182,7 @@ export const c3: Part = {
 		lab(w0(48, 'march'), s1(49) + 10, 'dollars', <>
 			<Tag at={w0(48, 'march')} x={620} y={300} text="$35.8 MILLION" size={52} color={C.amber} />
 			<Tag at={w0(48, 'billion')} x={1240} y={150} text="$1.50 BILLION" size={60} color={C.amber} />
-			<MatNumber at={w0(49, 'forty')} x={960} y={460} text="40×" sub="IN ONE YEAR" size={140} color={C.amber} />
+			<MatNumber at={w0(49, 'forty')} x={960} y={360} text="40×" sub="IN ONE YEAR" size={300} bold color={C.amber} />
 		</>),
 		lab(s0(51), s1(52) + 20, 'skill', <Place at={w0(52, 'skill')} text="That's real skill." x={190} y={820} warm scrim />),
 		lab(w0(55, 'bare'), s1(56) + 10, 'where from', <Tag at={w0(55, 'bare')} x={500} y={860} text="THE BARE BOARD?" size={50} color={C.steel} />),
@@ -159,14 +192,14 @@ export const c3: Part = {
 			<Tag at={w0(60, 'china')} x={1460} y={160} text="CHINA, AGAIN AND AGAIN" size={46} color={C.steel} rot={3} />
 		</>),
 		lab(s0(62), s1(63) + 20, 'kinds', <>
-			<MatNumber at={w0(62, 'forty')} x={960} y={830} text="44 kinds · 2018–19" size={84} color={C.ink} />
+			<MatNumber at={w0(62, 'forty')} x={960} y={830} text="44 kinds · 2018–19" size={120} bold color={C.ink} />
 		</>),
-		lab(s0(63), s1(63) + 30, 'kinds71', <MatNumber at={w0(63, 'seventy')} x={960} y={930} text="71 kinds · 2025–26" size={84} color="#9ec9ea" />),
-		lab(s0(62), s1(63) + 30, 'drawer key', <Tag at={w0(62, 'electrical')} x={960} y={70} text="EACH DRAWER: ONE KIND OF ELECTRICAL GOOD" sub="LIT: CHINA SENDS MOST OF OUR IMPORTS" size={40} color="#4f8fc0" />),
+		lab(s0(63), Math.min(s1(63) + 30, s0(64)), 'kinds71', <MatNumber at={w0(63, 'seventy')} x={960} y={930} text="71 kinds · 2025–26" size={120} bold color="#9ec9ea" />),
+		lab(s0(62), Math.min(s1(63) + 30, s0(64)), 'drawer key', <Tag at={w0(62, 'electrical')} x={960} y={70} text="EACH DRAWER: ONE KIND OF ELECTRICAL GOOD" sub="LIT: CHINA SENDS MOST OF OUR IMPORTS" size={40} color="#4f8fc0" />),
 		lab(s0(64), s1(64) + 10, 'flow tags', <>
-			<Tag at={w0(64, 'bare')} x={500} y={200} text="BUY THE BARE BOARD" size={44} color={C.steel} />
-			<Tag at={w0(64, 'parts')} x={1420} y={200} text="BUY THE PARTS" size={44} color={C.steel} />
-			<Tag at={w0(64, 'joins')} x={960} y={850} text="JOIN THEM HERE" size={48} color={C.amber} />
+			<Tag at={w0(64, 'bare')} x={500} y={140} text="BUY THE BARE BOARD" size={44} color={C.steel} />
+			<Tag at={w0(64, 'parts')} x={1420} y={140} text="BUY THE PARTS" size={44} color={C.steel} />
+			<Tag at={w0(64, 'joins')} x={960} y={900} text="JOIN THEM HERE" size={48} color={C.amber} />
 			<Tag at={w0(64, 'sells')} x={1500} y={850} text="SELL IT ON" size={44} color={C.amber} />
 		</>),
 		lab(w0(66, 'joined'), s1(67) + 10, 'joined', <>

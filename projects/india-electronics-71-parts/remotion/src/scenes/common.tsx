@@ -1,6 +1,7 @@
 import React from 'react';
 import type {Overlay, Shot} from '../Film';
-import {Clip, Credit, Honesty, Photo, type Grade} from '../parts/kit';
+import {Clip, Credit, Hero, Honesty, Photo, type Grade} from '../parts/kit';
+import type SPANS from '../hero_spans.json';
 
 // Shot-list helpers. Every shot starts on its word (timing.ts); tags and credits ride outside the camera move.
 export const CR = {
@@ -60,3 +61,12 @@ export const ph = (at: number, file: string, credit: string, o: {tag?: string; g
 
 /** a global frame as a shot's local frame (a shot's sequence starts LEAD frames before its word, for the dissolve) */
 export const rel = (x: number, at: number, hard = false): number => x - at + (hard ? 0 : 12);
+
+export const NTS = 'OUR ILLUSTRATION · NOT TO SCALE';
+/** a Blender hero shot on the film clock (our illustration unless said) */
+export const hero = (at: number, name: keyof typeof SPANS, o: Opts & {from?: [number, number, number]; to?: [number, number, number]} = {}) =>
+	shot(at, `hero ${name}`, (_dur, lead) => <Hero name={name} seqStart={at - lead} dur={_dur} from={o.from} to={o.to} />, {
+		tag: o.tag === undefined ? ILL : o.tag || undefined,
+		credit: o.credit,
+		hard: o.hard,
+	});

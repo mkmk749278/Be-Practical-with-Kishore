@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Easing, Freeze, Img, interpolate, OffthreadVideo, random, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../theme';
 import LENS from '../../../media/clip_durations.json';
+import SPANS from '../hero_spans.json';
 
 // The film's small kit: every value is a function of the frame (PLAYBOOK §10.2).
 
@@ -57,7 +58,9 @@ export const Cam: React.FC<{dur: number; from?: [number, number, number]; to?: [
 /** grades: 'factory' (real plants, near neutral), 'warm' (the bench lamp), 'anim' (company animation) */
 export type Grade = 'factory' | 'warm' | 'anim' | 'none';
 const FILTER: Record<Grade, string | undefined> = {
-	factory: 'contrast(1.05) saturate(0.95) brightness(1.0)',
+	// one dark world (owner, 11 DEC): highlights pulled down (the white clean rooms no longer flare), a touch warm like
+	// the bench lamp; faces stay readable (our hard line: real Indian people at work, visible)
+	factory: 'contrast(1.14) brightness(0.86) saturate(0.9) sepia(0.06)',
 	warm: 'contrast(1.04) saturate(1.02) sepia(0.08) brightness(1.02)',
 	anim: 'contrast(1.02) saturate(0.95)',
 	none: undefined,
@@ -78,13 +81,17 @@ const Footage: React.FC<{name: string; len: number; startAt: number; r: number; 
 			style={{width: '100%', height: '100%', objectFit: 'cover', filter: FILTER[grade], transform: flip ? 'scaleX(-1)' : undefined}}
 		/>
 	);
-	if (len <= playable) return v;
+	// the factory grade's top and bottom fall into the dark (white clean-room ceilings stop flaring; the middle, where
+	// the people are, keeps its light)
+	const shade = grade === 'factory' ? <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(4,8,8,0.42) 0%, rgba(4,8,8,0) 32%, rgba(4,8,8,0) 72%, rgba(4,8,8,0.32) 100%)'}} /> : null;
+	if (len <= playable) return <>{v}{shade}</>;
 	return (
 		<>
 			<Sequence durationInFrames={playable} layout="none">{v}</Sequence>
 			<Sequence from={playable} layout="none">
 				<Freeze frame={playable - 1}>{v}</Freeze>
 			</Sequence>
+			{shade}
 		</>
 	);
 };
@@ -129,6 +136,38 @@ export const Clip: React.FC<{name: string; dur: number; from?: [number, number, 
 				at += len;
 				return el;
 			})}
+		</Cam>
+	);
+};
+
+/** a Blender hero (scripts/blender/electronics_hero.py), rendered on the film's own frames: clip frame 0 is film frame
+ *  SPANS[name][0], so its events land on their words wherever the edit cuts in. `seqStart` is the film frame the
+ *  shot's sequence starts on. Past the clip's end the last frame holds under a gentle push (never a dead hold: the
+ *  spans run 12 frames past their last sentence). */
+export const Hero: React.FC<{name: keyof typeof SPANS; seqStart: number; dur: number; from?: [number, number, number]; to?: [number, number, number]}> = ({
+	name,
+	seqStart,
+	dur,
+	from = [1.0, 0, 0],
+	to = [1.025, 0, 0],
+}) => {
+	const [a, b] = SPANS[name];
+	const off = Math.max(0, seqStart - a);
+	const playable = Math.max(1, b - a - off);
+	// these clips were lit on the old bright teal desk: graded down into the dark desk of the 2.5D plates (11 DEC)
+	const v = <OffthreadVideo src={staticFile(`assets/media/clips/hero_${name}.mp4`)} startFrom={off} muted style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'brightness(0.62) saturate(0.62) contrast(1.12)'}} />;
+	return (
+		<Cam dur={dur} from={from} to={to}>
+			{dur <= playable ? (
+				v
+			) : (
+				<>
+					<Sequence durationInFrames={playable} layout="none">{v}</Sequence>
+					<Sequence from={playable} layout="none">
+						<Freeze frame={playable - 1}>{v}</Freeze>
+					</Sequence>
+				</>
+			)}
 		</Cam>
 	);
 };
