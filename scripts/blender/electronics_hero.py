@@ -32,9 +32,11 @@ Shots (60 fps; one-way eased moves, keyframed so Cycles blurs them):
   sprite_*   (0)      transparent cut-outs for the tray: sprite_case, sprite_board, sprite_bare, sprite_caps.
 Deterministic: fixed seeds, no simulation.
 """
+import json
 import math
 import os
 import random
+import re
 import sys
 
 import bpy
@@ -616,29 +618,84 @@ def frame_scene(a, exposure=0.0):
     return sc, cam
 
 
+# ---- the film's clock: every shot is rendered on the voice's frames, so its events land on their words
+_T = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "electronics_timing.json")))
+
+
+def S0(i):
+    return _T["sentences"][i - 1][0]
+
+
+def S1(i):
+    return _T["sentences"][i - 1][1]
+
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9]+", "", t.lower())
+
+
+def W0(i, word, nth=0):
+    """the film frame where `word` starts in sentence i (1-based), matched like remotion/src/timing.ts"""
+    ws = [w for w in _T["words"] if w[0] == i - 1]
+    q = [_norm(x) for x in word.split(" ")]
+    seen = 0
+    for k in range(len(ws) - len(q) + 1):
+        if all(_norm(ws[k + j][1]).startswith(q[j]) for j in range(len(q))):
+            if seen == nth:
+                return ws[k][2]
+            seen += 1
+    raise SystemExit(f"timing: no {word!r} in S{i}")
+
+
+LEAD = 12  # Remotion's dissolve: a shot's sequence starts 12 frames before its word
+
+
+def span(name):
+    """(first film frame, last film frame) of each hero, as the Remotion shot list places it"""
+    return {
+        "laid_out": (S0(20) - LEAD, S0(21) + LEAD),
+        "back_off": (S0(22) - LEAD, S0(23) + LEAD),
+        "board_macro": (S0(40) - LEAD, S0(42) + LEAD),
+        "board_strip": (S0(72) - LEAD, S0(73) + LEAD),
+        "stack": (S0(82) - LEAD, S0(90) + LEAD),
+        "mlcc_a": (S0(126) - LEAD, S0(127) + LEAD),
+        "scan": (S0(127) - LEAD, S0(128) + LEAD),
+        "mlcc_b": (S0(128) - LEAD, S0(130) + LEAD),
+        "mlcc_c": (S0(132) - LEAD, S0(134) + LEAD),
+        "mlcc_bake": (S0(136) - LEAD, S0(138) + LEAD),
+        "back_together": (S0(163) - LEAD, S0(164) + LEAD),
+    }[name]
+
+
 def shot_back_off(a):
+    st, _ = span("back_off")
     sc, cam = frame_scene(a)
     stage(sc, a)
     M = mats()
     L = build_phone(M)
     bk = L["back"]
     tracked = track_cam(cam) + track_obj(bk, props=("location", "rotation_euler"))
+    b0 = W0(22, "back") - 14       # the click: the back lifts on "back"
+    b1 = W0(22, "off") + 50        # and is gone just after "off"
 
     def fn(f):
-        lift = keys(f, [(60, 0.0), (110, 0.018)])
-        slide = keys(f, [(90, 0.0), (210, 0.20)])
-        bk.location = (slide, 0.02 * smooth((f - 90) / 120), lift + 0.03 * math.sin(math.pi * min(1, max(0, (f - 90) / 120))))
-        bk.rotation_euler = (0, keys(f, [(70, 0.0), (200, -0.35)]), keys(f, [(90, 0.0), (210, 0.25)]))
-        cl = keys(f, [(0, (0.15, -0.27, 0.24)), (299, (0.08, -0.15, 0.17))])
-        aim = keys(f, [(0, (0.0, 0.0, 0.004)), (299, (0.0, 0.030, 0.004))])
-        aim_cam(cam, cl, aim, keys(f, [(0, 50.0), (299, 58.0)]), fstop=2.8)
+        F = f + st
+        lift = keys(F, [(b0, 0.0), (b0 + 30, 0.016)])
+        u = smooth((F - b0 - 10) / (b1 - b0 - 10))
+        bk.location = (0.22 * u, 0.02 * u, lift + 0.03 * math.sin(math.pi * u))
+        bk.rotation_euler = (0, keys(F, [(b0, 0.0), (b1, -0.35)]), keys(F, [(b0 + 10, 0.0), (b1, 0.25)]))
+        cl = keys(F, [(st, (0.15, -0.27, 0.24)), (b1 + 40, (0.08, -0.15, 0.17))])
+        aim = keys(F, [(st, (0.0, 0.0, 0.004)), (b1 + 40, (0.0, 0.030, 0.004))])
+        aim_cam(cam, cl, aim, keys(F, [(st, 50.0), (b1 + 40, 58.0)]), fstop=2.8)
     render(sc, a, fn, tracked)
 
 
 ROW_X = (-0.135, -0.045, 0.045, 0.135)
 
 
-def shot_laid_out(a):
+def _row(a, name, reverse):
+    """the phone splits into its four layers in a row on the mat (S20), or comes back together (S163)"""
+    st, en = span(name)
     sc, cam = frame_scene(a)
     stage(sc, a)
     M = mats()
@@ -646,25 +703,44 @@ def shot_laid_out(a):
     bk, fr, bt, bd, sb = L["back"], L["frame"], L["battery"], L["board"], L["sub"]
     tracked = track_cam(cam) + track_obj(bk, fr, bt, bd, sb, props=("location", "rotation_euler"))
     base_bd = bd.location.copy()
+    if reverse:
+        g0, g1 = st + 8, S1(163) + 22
+    else:
+        g0, g1 = W0(20, "apart") - 16, W0(20, "stops") + 10
+    d = (g1 - g0)
 
-    def glide(f, f0, f1, x1, y1=0.0, hop=0.025):
-        t = smooth((f - f0) / (f1 - f0))
-        return x1 * t, y1 * t, hop * math.sin(math.pi * t)
+    def glide(F, k, x1, y1=0.0, hop=0.025):
+        f0 = g0 + k * d * 0.16
+        f1 = f0 + d * 0.52
+        t = smooth((F - f0) / (f1 - f0))
+        if reverse:
+            t = 1 - smooth((F - (g1 - (f1 - g0))) / (f1 - f0))
+        return t, x1 * t, y1 * t, hop * math.sin(math.pi * t)
 
     def fn(f):
-        x, y, z = glide(f, 60, 200, ROW_X[0])
-        bk.location = (x, y, z - (PT - 0.0008) * smooth((f - 60) / 140))  # comes down to the mat
-        x, y, z = glide(f, 120, 260, ROW_X[1])
+        F = f + st
+        t, x, y, z = glide(F, 0, ROW_X[0])
+        bk.location = (x, y, z - (PT - 0.0008) * t)
+        t, x, y, z = glide(F, 1, ROW_X[1])
         fr.location = (x, y, z)
-        x, y, z = glide(f, 150, 280, ROW_X[2], 0.026)
-        bt.location = (x, y, z - 0.0024 * smooth((f - 150) / 130))
-        x, y, z = glide(f, 170, 300, ROW_X[3], -0.044)
-        bd.location = (base_bd.x + x, base_bd.y + y, base_bd.z + z - 0.0024 * smooth((f - 170) / 130))
-        sb.location = (x, y + 0.06 * smooth((f - 170) / 130), z - 0.0024 * smooth((f - 170) / 130))
-        cl = keys(f, [(0, (0.0, -0.20, 0.24)), (330, (0.0, -0.30, 0.42))])
-        aim = keys(f, [(0, (0.0, 0.0, 0.0)), (330, (0.0, 0.0, 0.0))])
-        aim_cam(cam, cl, aim, keys(f, [(0, 50.0), (330, 42.0)]), fstop=5.6)
+        t, x, y, z = glide(F, 2, ROW_X[2], 0.026)
+        bt.location = (x, y, z - 0.0024 * t)
+        t, x, y, z = glide(F, 3, ROW_X[3], -0.044)
+        bd.location = (base_bd.x + x, base_bd.y + y, base_bd.z + z - 0.0024 * t)
+        sb.location = (x, y + 0.06 * t, z - 0.0024 * t)
+        near, far = (0.0, -0.20, 0.24), (0.0, -0.30, 0.42)
+        cl = keys(F, [(st, far), (en, near)]) if reverse else keys(F, [(st, near), (g1, far)])
+        lens = keys(F, [(st, 42.0), (en, 50.0)]) if reverse else keys(F, [(st, 50.0), (g1, 42.0)])
+        aim_cam(cam, cl, (0.0, 0.0, 0.0), lens, fstop=5.6)
     render(sc, a, fn, tracked)
+
+
+def shot_laid_out(a):
+    _row(a, "laid_out", False)
+
+
+def shot_back_together(a):
+    _row(a, "back_together", True)
 
 
 def lone_board(a, parts_on=True):
@@ -676,39 +752,48 @@ def lone_board(a, parts_on=True):
 
 
 def shot_board_macro(a):
+    st, en = span("board_macro")
     sc, cam, root, objs = lone_board(a)
     tracked = track_cam(cam)
+    h = W0(41, "hundreds")
+    r = W0(41, "grain") + 40
 
     def fn(f):
-        cl = keys(f, [(0, (-0.012, -0.034, 0.024)), (360, (0.006, -0.032, 0.024)), (479, (0.012, -0.075, 0.065))])
-        aim = keys(f, [(0, (-0.010, -0.008, 0.0010)), (360, (0.008, -0.006, 0.0010)), (479, (0.0, 0.0, 0.0))])
-        aim_cam(cam, cl, aim, keys(f, [(0, 90.0), (360, 90.0), (479, 50.0)]), fstop=keys(f, [(0, 11.0), (360, 11.0), (479, 11.0)]))
+        F = f + st
+        # S40 "green, flat, smaller than your palm": the whole board, three-quarter; S41 "hundreds of little blocks":
+        # down among them; "a grain of rice": as close as it gets
+        cl = keys(F, [(st, (0.010, -0.080, 0.070)), (h - 20, (-0.008, -0.040, 0.030)), (r, (0.004, -0.032, 0.022)), (en, (0.008, -0.031, 0.021))])
+        aim = keys(F, [(st, (0.0, 0.0, 0.0)), (h - 20, (-0.008, -0.008, 0.001)), (r, (0.006, -0.006, 0.001)), (en, (0.009, -0.005, 0.001))])
+        aim_cam(cam, cl, aim, keys(F, [(st, 50.0), (h - 20, 80.0), (r, 90.0)]), fstop=11.0)
     render(sc, a, fn, tracked)
 
 
 def shot_board_strip(a):
+    st, en = span("board_strip")
     sc, cam, root, objs = lone_board(a)
     rnd = random.Random(5)
+    t_a, t_b = W0(72, "strip") - 6, W0(72, "bare") - 30
     order = {"c0201": 0, "r0201": 0, "c0402": 1, "c0603": 1, "ic": 2, "conn": 2, "soc": 3, "shield": 3}
     plan = []
     for kind, o in objs:
-        t0 = 60 + order.get(kind, 2) * 30 + rnd.uniform(0, 40)
+        t0 = t_a + order.get(kind, 2) * (t_b - t_a) * 0.2 + rnd.uniform(0, (t_b - t_a) * 0.25)
         plan.append((o, o.location.copy(), t0))
     tracked = track_cam(cam) + [(o, "location") for o, _, _ in plan] + [(o, "scale") for o, _, _ in plan]
 
     def fn(f):
+        F = f + st
         for o, p0, t0 in plan:
-            t = smooth((f - t0) / 50)
+            t = smooth((F - t0) / 40)
             o.location = (p0.x, p0.y, p0.z + 0.03 * t * t)
-            s = 1 - t
-            o.scale = (max(s, 0.001),) * 3
-        cl = keys(f, [(0, (0.0, -0.055, 0.105)), (299, (0.0, -0.045, 0.098))])
+            o.scale = (max(1 - t, 0.001),) * 3
+        cl = keys(F, [(st, (0.0, -0.055, 0.105)), (en, (0.0, -0.045, 0.096))])
         aim_cam(cam, cl, (0.0, 0.0, 0.0), 50.0, fstop=8.0)
     render(sc, a, fn, tracked)
 
 
 # ---- the ten-layer board, cut open
 def shot_stack(a):
+    st, en = span("stack")
     sc, cam = frame_scene(a)
     stage(sc, a)
     cu = mat("copper", (0.95, 0.55, 0.32), 0.25, metal=1.0)
@@ -732,7 +817,6 @@ def shot_stack(a):
         hi = i >= 6
         ins = K.box("ins", (0, 0, z0 + pitch / 2), (BW, BD, pitch), (up["core"] if hi else core) if i % 2 else (up["pre"] if hi else pre), bevel=0.00015)
         ins.parent = root
-        # the copper sheet, broken into its etched pattern (strips with gaps, seen at the cut face)
         x = -BW / 2
         while x < BW / 2:
             w = min(rnd.uniform(0.004, 0.018), BW / 2 - x)
@@ -742,9 +826,9 @@ def shot_stack(a):
             x += w + rnd.uniform(0.0012, 0.004)
         layers.append((root, z0))
     top = K.box("mask", (0, 0, n * pitch + 0.0004), (BW, BD, 0.0008), mask, bevel=0.0002)
-    # vias: stacked microvias at three x positions, one per layer pair; each a copper cone that grows
+    VX = (-0.03, 0.005, 0.034)
     vias = []
-    for k, vx in enumerate((-0.03, 0.005, 0.034)):
+    for k, vx in enumerate(VX):
         col = []
         for i in range(n):
             z0 = i * pitch
@@ -760,37 +844,42 @@ def shot_stack(a):
     socks = [K.emit_socket(beam)] + [K.emit_socket(m) for m in up.values()] + [K._bsdf(m).inputs["Base Color"] for m in up.values()]
     tracked += [(sk, "default_value") for sk in socks]
     base_cols = {k: tuple(K._bsdf(m).inputs["Base Color"].default_value) for k, m in up.items()}
+    # cues: half the stack is down before "stack"; the rest lands through "pressed together with insulation";
+    # S86 (the laser) is real footage; the first column fills on "filled", the next two on "drill hole after hole",
+    # "fill every one"; one sheet slips on "miss" and everything above it reddens on "scrap"
+    d0, d1 = S0(82) - 120, W0(83, "insulation")
+    drills = [(S0(86) + 40, W0(87, "filled")), (W0(88, "drill") - 10, W0(88, "fill") - 20), (W0(88, "hole", 1) - 10, W0(88, "fill") + 10)]
+    miss, scrap = W0(89, "miss") - 8, W0(89, "scrap") - 24
 
     def fn(f):
+        F = f + st
         for i, (r, z0) in enumerate(layers):
-            t0 = i * 22
-            t = smooth((f - t0) / 30)
-            off = 0.0
-            if i == 6:  # the one laid off line (600-640)
-                off = 0.006 * smooth((f - 600) / 40)
+            t0 = d0 + i * (d1 - d0) / (n + 1)
+            t = smooth((F - t0) / 26)
+            off = 0.006 * smooth((F - miss) / 30) if i == 6 else 0.0
             r.location = (off, 0, (1 - t) * 0.06)
             r.scale = (1, 1, 1) if t > 0 else (0.001,) * 3
-        tt = smooth((f - n * 22) / 30)
+        tt = smooth((F - d1) / 26)
         top.location = (0, 0, (1 - tt) * 0.06)
         top.scale = (1, 1, 1) if tt > 0 else (0.001,) * 3
+        on, kx = 0.0, VX[0]
         for k, col in enumerate(vias):
+            a0, a1 = drills[k]
+            if a0 <= F < a1 - 6:
+                on, kx = 1.0, VX[k]
             for i, v in enumerate(col):
-                t0 = 300 + k * 70 + i * 6
-                g = smooth((f - t0 - 20) / 16)
-                v.scale = (max(g, 0.001), max(g, 0.001), max(g, 0.001))
-        # the laser: on while drilling each column
-        k = min(2, max(0, int((f - 300) // 70)))
-        on = 1.0 if 300 <= f < 520 and (f - 300) % 70 < 50 else 0.0
-        bm.location = ((-0.03, 0.005, 0.034)[k], -BD / 2 + 0.0004, n * pitch + 0.1)
-        bm.scale = (1, 1, 1) if on else (0.001, 0.001, 0.001)
+                g = smooth((F - (a1 - 30 + i * 3)) / 14)
+                v.scale = (max(g, 0.001),) * 3
+        bm.location = (kx, -BD / 2 + 0.0004, n * pitch + 0.1)
+        bm.scale = (1, 1, 1) if on else (0.001,) * 3
         K.emit_socket(beam).default_value = 40.0 * on
-        rr = smooth((f - 620) / 50)
+        rr = smooth((F - scrap) / 40)
         for k, m in up.items():
             c0 = base_cols[k]
             K._bsdf(m).inputs["Base Color"].default_value = (c0[0] * (1 - rr) + 0.16 * rr, c0[1] * (1 - rr) + 0.03 * rr, c0[2] * (1 - rr) + 0.025 * rr, 1)
             K.emit_socket(m).default_value = 0.06 * rr
-        cl = keys(f, [(0, (0.12, -0.26, 0.14)), (280, (0.09, -0.24, 0.10)), (560, (0.05, -0.21, 0.08)), (719, (0.06, -0.23, 0.09))])
-        aim = keys(f, [(0, (0.0, 0.0, 0.02)), (719, (0.0, -0.02, 0.022))])
+        cl = keys(F, [(st, (0.12, -0.26, 0.14)), (S0(84), (0.10, -0.25, 0.11)), (S0(87), (0.06, -0.22, 0.085)), (S0(89), (0.05, -0.21, 0.08)), (en, (0.06, -0.23, 0.09))])
+        aim = keys(F, [(st, (0.0, 0.0, 0.02)), (en, (0.0, -0.02, 0.022))])
         aim_cam(cam, cl, aim, 50.0, fstop=4.0)
     render(sc, a, fn, tracked)
 
@@ -831,36 +920,50 @@ def build_mlcc(cut_y=0.0, n_layers=38):
     return dict(zs=zs, back=back, front=front, ends=ends + fends, plates=plates, spark=spark, body_mat=body, gap=gap)
 
 
-def shot_mlcc(a):
+def _mlcc_scene(a):
     sc, cam = frame_scene(a)
     stage(sc, a, lamp=0.6)
     C = build_mlcc()
-    front, plates = C["front"], C["plates"]
-    # the bump: one plate gets a raised bulge (a scaled sphere merged visually), hidden until 380
+    plates = C["plates"]
     bump_i = 19
-    pb = plates[bump_i]
     g = C["gap"]
     zb = C["zs"][bump_i]
-    bump = K.sphere("bump", (0.006, -0.0004, zb + g * 0.25), g * 0.75, pb.data.materials[0], scale=(1.6, 0.6, 1.0))
+    bump = K.sphere("bump", (0.006, -0.0004, zb + g * 0.25), g * 0.75, plates[bump_i].data.materials[0], scale=(1.6, 0.6, 1.0))
     spark = K.sphere("spark", (0.006, -0.0010, zb + g * 0.85), g * 0.6, C["spark"])
+    return sc, cam, C, bump, spark, zb
+
+
+def shot_mlcc_part(a, name):
+    """one capacitor across S126-S133 on one clock; the edit shows three windows of it (a, b, c) with Murata's own
+    animation and the real scan between them"""
+    st, en = span(name)
+    sc, cam, C, bump, spark, zb = _mlcc_scene(a)
+    front = C["front"]
     tracked = track_cam(cam) + track_obj(front, props=("location",)) + track_obj(bump, spark, props=("scale",)) + [(K.emit_socket(C["spark"]), "default_value")]
-    # the front face of the plates is hidden by the body until the front half leaves
+    cut0 = S0(126) - 4                      # the front half leaves on "A sheet of ceramic"
+    uneven, touch, dead = W0(132, "uneven"), W0(132, "touch"), S0(133)
 
     def fn(f):
-        t = smooth((f - 90) / 120)
+        F = f + st
+        t = smooth((F - cut0) / 110)
         front.location = (-0.20 * t, 0.02 * t, 0.015 * math.sin(math.pi * t))
-        b = smooth((f - 380) / 40)
+        b = smooth((F - uneven + 10) / 40)
         bump.scale = (1.6 * b + 0.001, 0.6 * b + 0.001, b + 0.001)
-        sp = smooth((f - 430) / 15) * (1 - smooth((f - 480) / 40))
+        sp = smooth((F - touch + 4) / 12) * (1 - smooth((F - dead - 10) / 30))
         spark.scale = (2.2 * sp + 0.001,) * 3
         K.emit_socket(C["spark"]).default_value = 120.0 * sp
-        cl = keys(f, [(0, (0.16, -0.32, 0.20)), (210, (0.06, -0.26, 0.12)), (330, (0.02, -0.20, 0.06)), (599, (0.012, -0.12, 0.040))])
-        aim = keys(f, [(0, (0.0, 0.0, 0.02)), (330, (0.0, 0.0, 0.025)), (599, (0.006, 0.0, 0.026))])
-        aim_cam(cam, cl, aim, 50.0, fstop=keys(f, [(0, 5.6), (330, 4.0)]))
+        cl = keys(F, [(S0(126) - 30, (0.12, -0.30, 0.17)), (S1(126), (0.02, -0.21, 0.065)),
+                      (S0(128) - 12, (0.02, -0.19, 0.06)), (W0(129, "hair"), (0.008, -0.075, 0.032)), (S0(130) + 12, (0.007, -0.070, 0.031)),
+                      (S0(132) - 12, (0.03, -0.17, 0.055)), (touch, (0.014, -0.10, 0.036)), (en, (0.012, -0.09, 0.034))])
+        aim = keys(F, [(S0(126) - 30, (0.0, 0.0, 0.02)), (S1(126), (0.0, 0.0, 0.025)),
+                       (S0(128) - 12, (0.0, 0.0, 0.025)), (W0(129, "hair"), (0.004, 0.0, zb)),
+                       (S0(132) - 12, (0.004, 0.0, 0.025)), (touch, (0.006, 0.0, zb))])
+        aim_cam(cam, cl, aim, 50.0, fstop=keys(F, [(S0(126), 5.6), (S1(126), 4.0), (W0(129, "hair"), 2.8), (S0(132) - 12, 4.0), (touch, 2.8)]))
     render(sc, a, fn, tracked)
 
 
 def shot_mlcc_bake(a):
+    st, en = span("mlcc_bake")
     sc, cam = frame_scene(a, exposure=-0.3)
     stage(sc, a, lamp=0.4)
     C = build_mlcc()
@@ -868,27 +971,49 @@ def shot_mlcc_bake(a):
     root = bpy.data.objects.new("cap", None)
     bpy.context.collection.objects.link(root)
     for o in allp:
-        o.parent = root
+        if o.parent is None:
+            o.parent = root
     glow = C["body_mat"]
     K._bsdf(glow).inputs["Emission Color"].default_value = (1.0, 0.28, 0.05, 1)
     crack_m = mat("crack", (0.01, 0.01, 0.01), 0.9)
-    # the crack: a thin jagged dark sheet through the body, grown from the top
-    pts = [(-0.010, -0.0262, 0.050), (-0.006, -0.0262, 0.038), (-0.011, -0.0262, 0.027), (-0.004, -0.0262, 0.016), (-0.008, -0.0262, 0.004)]
-    crack = K.crack_curve("crack", crack_m, pts, r=0.0009) if hasattr(K, "crack_curve") else None
-    tracked = track_cam(cam) + track_obj(root, props=("scale",)) + [(K.emit_socket(glow), "default_value")]
-    if crack:
-        tracked += track_obj(crack, props=("scale", "location"))
+    pts = [(-0.010, -0.0262, 0.050), (-0.006, -0.0262, 0.042), (-0.012, -0.0262, 0.033), (-0.005, -0.0262, 0.024), (-0.010, -0.0262, 0.014), (-0.006, -0.0262, 0.003)]
+    crack = K.crack_curve("crack", crack_m, pts, r=0.0006)
+    tracked = track_cam(cam) + track_obj(root, props=("scale",)) + [(K.emit_socket(glow), "default_value")] + track_obj(crack, props=("scale", "location"))
+    b0, b1, ck = W0(136, "bakes"), W0(136, "shrinks") + 50, W0(137, "crack")
 
     def fn(f):
-        s = 1 - 0.1 * smooth((f - 40) / 140)
+        F = f + st
+        s = 1 - 0.1 * smooth((F - b0) / (b1 - b0))
         root.scale = (s, s, s)
-        K.emit_socket(glow).default_value = 0.7 * smooth((f - 10) / 40) * (1 - smooth((f - 180) / 60))
-        if crack:
-            g = smooth((f - 200) / 60)
-            crack.scale = (1, 1, max(g, 0.001))
-            crack.location = (0, 0, 0.05 * (1 - g))
-        cl = keys(f, [(0, (0.08, -0.20, 0.09)), (299, (0.05, -0.16, 0.07))])
+        K.emit_socket(glow).default_value = 0.7 * smooth((F - st) / 30) * (1 - smooth((F - b1) / 50))
+        g = smooth((F - ck + 6) / 40)
+        crack.scale = (1, 1, max(g, 0.001))
+        crack.location = (0, 0, 0.05 * (1 - g))
+        cl = keys(F, [(st, (0.08, -0.20, 0.09)), (en, (0.05, -0.16, 0.07))])
         aim_cam(cam, cl, (0, 0, 0.024), 50.0, fstop=4.0)
+    render(sc, a, fn, tracked)
+
+
+def shot_scan(a):
+    """S127: a real capacitor, broken open and scanned under a microscope (Rik Littlefield, CC BY 4.0, Sketchfab
+    d9bb857a...: 20x objective, focus stacking, depth map; about 0.71 x 1.07 mm). Raking warm light across its
+    ridges, the metal layers; a slow one-way glide. The model is not changed; only lit and filmed."""
+    st, en = span("scan")
+    sc, cam = frame_scene(a)
+    K.world_hdri(sc, "studio_small_09", strength=0.15, rot=1.2, bg_strength=0.0)
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "library", "_cache", "model", "mlcc_fracture_broad.glb")
+    if not os.path.exists(path):
+        path = "/work/library/_cache/model/mlcc_fracture_broad.glb"
+    bpy.ops.import_scene.gltf(filepath=path)
+    light("AREA", (-2.5, 0.6, 1.2), (0, 0, 0.1), 900, (1.0, 0.85, 0.65), size=0.8)
+    light("AREA", (2.0, -1.5, 2.0), (0, 0, 0.1), 120, (0.7, 0.85, 1.0), size=2.0)
+    tracked = track_cam(cam)
+
+    def fn(f):
+        F = f + st
+        cl = keys(F, [(st, (-0.45, -1.55, 1.25)), (en, (0.15, -1.30, 1.05))])
+        aim = keys(F, [(st, (-0.20, -0.15, 0.12)), (en, (0.10, 0.05, 0.12))])
+        aim_cam(cam, cl, aim, 40.0, fstop=4.0)
     render(sc, a, fn, tracked)
 
 
@@ -954,9 +1079,15 @@ def main():
         shot_still(a, s[6:])
     elif s.startswith("sprite_"):
         shot_sprite(a, s[7:])
+    elif s in ("mlcc_a", "mlcc_b", "mlcc_c"):
+        shot_mlcc_part(a, s)
+    elif s == "frames":
+        for k in ("laid_out", "back_off", "board_macro", "board_strip", "stack", "mlcc_a", "scan", "mlcc_b", "mlcc_c", "mlcc_bake", "back_together"):
+            a0, a1 = span(k)
+            print(f"{k}: film {a0}-{a1}, render 0-{a1 - a0}")
     else:
-        {"back_off": shot_back_off, "laid_out": shot_laid_out, "board_macro": shot_board_macro, "board_strip": shot_board_strip,
-         "stack": shot_stack, "mlcc": shot_mlcc, "mlcc_bake": shot_mlcc_bake}[s](a)
+        {"back_off": shot_back_off, "laid_out": shot_laid_out, "back_together": shot_back_together, "board_macro": shot_board_macro,
+         "board_strip": shot_board_strip, "stack": shot_stack, "mlcc_bake": shot_mlcc_bake, "scan": shot_scan}[s](a)
 
 
 if __name__ == "__main__":
