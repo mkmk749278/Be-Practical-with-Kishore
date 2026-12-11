@@ -1,0 +1,212 @@
+import React from 'react';
+import type {Part} from '../Film';
+import {Label} from '../parts/kit';
+import {Calendar, EngineGrid, Ghat, Il76, JetGrid, Ladder, Lifetime, SignOff, SubscribePill, Thrust, WatchNext, Words} from '../parts/made';
+import {C} from '../theme';
+import {FILM_END, s0, s1, w0} from '../timing';
+import {CALC, ft, ILL, lab, mk, rel, shot, TODAY} from './common';
+
+// The whole film (vo.txt v2, 155 sentences). The spine is the ladder of five tests (plan.md, the bet): it opens the
+// film (S13-14), returns at every step, and closes it (S150-151). Heroes are our Blender shots (OUR ILLUSTRATION);
+// footage is PIB, DD India, DRDO and the Prime Minister's channel, each use <= 4.8 s of source, credited.
+
+const L = (id: number, word: string, text: string, x: number, y: number, o: {to?: number; size?: number; color?: string; sub?: string} = {}) =>
+	lab(w0(id, word), o.to ?? s1(id) + 40, `label ${text}`, <Label at={w0(id, word)} text={text} x={x} y={y} size={o.size ?? 56} color={o.color} sub={o.sub} />);
+
+const stepCard = (id: number, cur: number, done: number, extra: Partial<React.ComponentProps<typeof Ladder>> = {}) =>
+	mk(s0(id), `ladder ${cur}`, (dur) => <Ladder dur={dur} cur={cur} done={done} reveal={-100} {...extra} />, {tag: ''});
+
+export const open: Part = {
+	shots: [
+		// S1: the thumbnail's subject: a Tejas, its engine half out on the cradle
+		ft(0, 'hero_bay', {hard: true, from: [1.0, 0, 0], to: [1.06, 0, 0]}),
+		ft(s0(3), 'pm_apron', {tag: TODAY}),
+		ft(s0(4), 'hero_swap', {startAt: 1}),
+		ft(s0(5), 'pib_climb', {tag: TODAY}),
+		// S6-S10: the paradox, as a measured gap
+		mk(s0(6), 'thrust gap', (dur) => (
+			<Thrust
+				dur={dur}
+				max={100}
+				title="PUSH, IN KILONEWTONS"
+				rows={[
+					{label: 'WHAT THE TEJAS NEEDS', v: 83, v2: 85, color: C.steel, at: rel(w0(8, 'needs'), s0(6)), text: '83–85'},
+					{label: 'THE KAVERI, AS REPORTED', v: 72, color: C.amber, at: rel(w0(7, 'seventy'), s0(6)), text: '72', inside: true},
+				]}
+				gap={{from: 72, to: 84, at: rel(s0(9), s0(6)), text: '≈ 1 IN 7, MISSING'}}
+			/>
+		), {tag: CALC}),
+		ft(s0(11), 'hero_twin', {}),
+		ft(w0(12, 'leave'), 'pib_roll', {tag: TODAY}),
+		// S13-S14: the climb, all five steps, the bet laid out
+		mk(s0(13), 'ladder reveal', (dur) => <Ladder dur={dur} cur={-1} reveal={rel(w0(13, 'climb'), s0(13))} note="FROM THE HANGAR FLOOR TO THE SKY" noteAt={rel(w0(14, 'hangar'), s0(13))} />, {tag: ''}),
+	],
+	overlays: [
+		L(4, 'Kaveri', 'KAVERI', 190, 760, {size: 64, color: C.amber, sub: "INDIA'S OWN ENGINE"}),
+		L(4, 'Bengaluru', 'BENGALURU', 190, 640, {size: 48, to: s1(5)}),
+		L(5, 'Air', 'THE AIR CHIEF: IT MIGHT FLY', 190, 820, {size: 48}),
+	],
+};
+
+export const step1: Part = {
+	shots: [
+		stepCard(15, 0, -1),
+		ft(s0(17), 'pib_rear', {tag: TODAY, from: [1.02, 0, 0], to: [1.12, 0, 10]}),
+		ft(s0(18), 'hero_bay', {startAt: 0.2}),
+		ft(s0(22), 'hero_twin', {startAt: 0.5}),
+		ft(s0(25), 'hero_bay', {startAt: 5.0}),
+		ft(s0(29), 'hero_swap', {startAt: 0}),
+		ft(s0(31), 'hero_twin', {startAt: 2.5}),
+		ft(s0(33), 'hero_swap', {startAt: 5.0}),
+		// S35-S43: the engine's whole life on one ruler
+		mk(s0(35), 'lifetime', (dur) => (
+			<Lifetime
+				dur={dur}
+				endAt={rel(w0(38, 'nearly'), s0(35))}
+				age={{at: rel(w0(38, 'thirty'), s0(35)), at2: rel(w0(38, 'seventy'), s0(35))}}
+				marks={[
+					{year: 1989, text: 'KAVERI SANCTIONED · FOR THE TEJAS', at: rel(w0(37, 'nineteen'), s0(35)), color: C.amber},
+					{year: 2008, text: 'CUT LOOSE FROM THE TEJAS', at: rel(w0(43, 'two'), s0(35)), color: C.fail},
+				]}
+			/>
+		), {tag: ''}),
+		ft(s0(44), 'hal_hangar', {}),
+		ft(s0(45), 'hal_line', {}),
+		ft(s0(46), 'pib_roll', {tag: TODAY}),
+		ft(s0(47), 'swift_roll', {tag: "DRDO'S FLYING-WING DEMONSTRATOR"}),
+	],
+	overlays: [
+		L(19, 'G-E', 'GE F404', 1180, 200, {size: 64, color: C.steel, sub: 'AMERICAN'}),
+		L(21, 'eighty', '≈ 84 kN', 1180, 340, {size: 64}),
+		L(22, 'four', '≈ 4 m LONG', 190, 760, {size: 56}),
+		L(22, 'thousand', '1,000+ kg', 190, 860, {size: 56}),
+		L(23, 'seventy', '70 kg OF AIR A SECOND', 190, 760, {size: 56}),
+		L(24, 'own', 'ABOUT YOUR OWN WEIGHT', 190, 860, {size: 48, color: C.amber}),
+		L(28, 'full', 'FULL AUTHORITY DIGITAL ENGINE CONTROL', 190, 820, {size: 48}),
+		L(32, 'size', 'DIFFERENT SIZE', 1200, 220, {size: 52, color: C.amber}),
+		L(32, 'weight', 'DIFFERENT WEIGHT', 1200, 320, {size: 52, color: C.amber}),
+		L(32, 'mounting', 'DIFFERENT MOUNTING POINTS', 1200, 420, {size: 52, color: C.amber}),
+		L(34, 'brain', 'A DIFFERENT HEART, A DIFFERENT BRAIN', 190, 820, {size: 48}),
+	],
+};
+
+export const step2: Part = {
+	shots: [
+		stepCard(48, 1, 0),
+		ft(s0(50), 'hero_run', {}),
+		ft(s0(54), 'hero_run', {startAt: 3.5}),
+		ft(s0(57), 'hero_twin', {startAt: 1}),
+		ft(s0(59), 'hal_line', {}),
+		ft(s0(61), 'hal_taxi', {}),
+		shot(s0(62), 'quote', (dur) => <Words dur={dur} clip="hal_salute" at={rel(s0(63), s0(62))} size={84} text="“This will give us so much data that we’ll be able to go to the next stage.”" sub="AIR CHIEF MARSHAL ASHUTOSH DIXIT" />, {credit: 'VIDEO: DD INDIA'}),
+		ft(s0(64), 'hero_twin', {startAt: 3}),
+		ft(s0(66), 'hero_run', {startAt: 1.5}),
+		mk(s0(67), 'data', (dur) => <Words dur={dur} clip="hero_run" startAt={5} at={rel(s0(69), s0(67))} size={220} text="Data." />),
+	],
+	overlays: [
+		L(54, 'air', 'THE AIR?', 190, 700, {size: 60, to: s1(56) + 40}),
+		L(55, 'heat', 'THE HEAT?', 190, 800, {size: 60, to: s1(56) + 40}),
+		L(56, 'pipes', 'PIPES, WIRES, COMPUTERS?', 190, 900, {size: 60}),
+		L(58, 'test', 'A TEST STAND: THE CLASSROOM', 190, 820, {size: 52}),
+		L(59, 'fighter', 'INSIDE A FIGHTER: FIRST DAY AT WORK', 190, 820, {size: 52}),
+	],
+};
+
+export const flown: Part = {
+	shots: [
+		ft(s0(70), 'pm_cloud', {tag: TODAY}),
+		ft(s0(73), 'pm_cloud', {tag: TODAY, startAt: 1.5}),
+		mk(s0(76), 'il76', (dur) => <Il76 dur={dur} litAt={rel(w0(76, 'Kaveri'), s0(76))} altAt={rel(w0(77, 'six'), s0(76))} />),
+		mk(s0(78), 'dry thrust', (dur) => (
+			<Thrust
+				dur={dur}
+				max={60}
+				title="WITHOUT THE AFTERBURNER · HIGH ALTITUDE TRIALS, 2026 REPORTS"
+				rows={[
+					{label: 'EXPECTED', v: 46, color: C.steel, at: rel(s0(79), s0(78)), text: '46 kN'},
+					{label: 'REPORTED', v: 48.5, color: C.amber, at: rel(s0(80), s0(78)), text: '48.5 kN'},
+				]}
+			/>
+		), {tag: ''}),
+		ft(s0(81), 'swift_roll', {tag: "DRDO'S FLYING-WING DEMONSTRATOR"}),
+		ft(s0(82), 'swift_lift', {tag: "DRDO'S FLYING-WING DEMONSTRATOR"}),
+		ft(s0(83), 'hero_bay', {startAt: 7}),
+	],
+	overlays: [
+		L(81, 'Ghaa-tuk', 'GHATAK · ≈ 49 kN · NO PILOT', 190, 820, {size: 52, color: C.amber}),
+	],
+};
+
+export const taxi: Part = {
+	shots: [
+		stepCard(85, 2, 1),
+		ft(s0(88), 'hero_taxi', {}),
+		ft(s0(91), 'hero_taxi', {startAt: 4.5}),
+		ft(s0(94), 'pm_taxi', {tag: TODAY}),
+		stepCard(95, 2, 1, {note: 'THE TARGET: ONE AND A HALF YEARS', noteAt: 30}),
+		mk(s0(98), 'forty years', (dur) => (
+			<Lifetime dur={dur} end={2028} endAt={10} marks={[{year: 1989, text: 'SANCTIONED', at: 0, color: C.amber}, {year: 2028, text: 'CLIMB ENDS · NEARLY 40 YEARS', at: rel(w0(98, 'forty'), s0(98)), color: C.amber}]} />
+		), {tag: ''}),
+		stepCard(102, 3, 2),
+		ft(s0(104), 'hero_fast', {}),
+		ft(s0(106), 'pib_roll', {tag: TODAY}),
+	],
+	overlays: [],
+};
+
+export const sky: Part = {
+	shots: [
+		stepCard(107, 4, 3),
+		ft(s0(109), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN'}),
+		mk(s0(112), 'bar', (dur) => <Ladder dur={dur} cur={4} done={3} beyond={rel(w0(115, 'certification'), s0(112))} />, {tag: ''}),
+		mk(s0(116), 'ghat', (dur) => <Ghat dur={dur} goneAt={rel(w0(116, 'seven'), s0(116))} />, {tag: CALC}),
+		ft(s0(119), 'hal_hangar', {}),
+		ft(s0(121), 'hal_line', {}),
+		mk(s0(122), 'engines', (dur) => (
+			<EngineGrid
+				dur={dur}
+				inAt={rel(w0(122, 'ninety'), s0(122))}
+				head="99 ENGINES ORDERED FROM GE · 2021"
+				got={16}
+				gotAt={rel(w0(126, 'sixteen'), s0(122))}
+				soon={4}
+				soonAt={rel(w0(126, 'four'), s0(122))}
+				bad={12}
+				badAt={rel(w0(127, 'technical'), s0(122))}
+			/>
+		), {tag: ''}),
+		mk(s0(129), 'jets', (dur) => <JetGrid dur={dur} inAt={rel(w0(129, 'hundred'), s0(129))} zeroAt={rel(s0(131), s0(129))} />, {tag: ''}),
+		ft(s0(132), 'hero_nine', {}),
+		ft(s0(135), 'hero_nine', {startAt: 5}),
+	],
+	overlays: [
+		L(110, 'Perhaps', '“PERHAPS”', 190, 760, {size: 72, color: C.amber, to: s1(111) + 40}),
+		L(111, 'flight', 'IF EVERY FLIGHT SAFETY REQUIREMENT IS MET', 190, 880, {size: 44}),
+		L(124, 'March', 'FIRST ENGINE: MARCH 2025 · ABOUT 2 YEARS LATE', 190, 960, {size: 44, to: s1(125)}),
+		L(128, 'penalties', 'PENALTIES ON GE', 1300, 960, {size: 48, color: C.fail}),
+		L(132, 'nine', 'FEBRUARY: 9 FINISHED JETS, WAITING', 190, 820, {size: 52}),
+	],
+};
+
+export const end: Part = {
+	shots: [
+		ft(s0(137), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN', startAt: 1}),
+		ft(s0(141), 'hero_twin', {startAt: 1}),
+		ft(s0(144), 'hero_run', {startAt: 2}),
+		ft(s0(146), 'hero_swap', {startAt: 6}),
+		mk(s0(149), 'saying', (dur) => <Words dur={dur} clip="hero_swap" startAt={7.5} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />),
+		mk(s0(150), 'next engine', (dur) => <Ladder dur={dur} cur={4} done={3} mark={{i: 4, text: 'THE NEXT ENGINE STARTS HERE', at: rel(w0(151, 'five'), s0(150))}} />, {tag: ''}),
+		mk(s0(152), 'calendar', (dur) => <Calendar dur={dur} />, {tag: ''}),
+		ft(s0(153), 'pib_climb2', {tag: TODAY}),
+		shot(s0(154), 'sign-off', (dur) => <SignOff dur={dur} />, {credit: 'VIDEO: PIB INDIA'}),
+		shot(FILM_END, 'watch next', (dur) => <WatchNext dur={dur} />, {tag: ILL}),
+	],
+	overlays: [
+		L(146, 'leak', 'EVERY LEAK', 190, 700, {size: 60, to: s1(148) + 30}),
+		L(147, 'hot', 'EVERY HOT SPOT', 190, 800, {size: 60, to: s1(148) + 30}),
+		L(148, 'lesson', 'EVERY LESSON', 190, 900, {size: 60, color: C.amber}),
+		lab(s0(153), s1(153) + 30, 'subscribe', <SubscribePill at={s0(153)} press={w0(153, 'Subscribe') + 20} />),
+	],
+};
+
+export const PARTS: Part[] = [open, step1, step2, flown, taxi, sky, end];

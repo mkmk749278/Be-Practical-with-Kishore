@@ -1,0 +1,23 @@
+{
+ "hal_hangar": 1.8,
+ "hal_line": 3.0,
+ "hal_salute": 4.0,
+ "hal_taxi": 3.8,
+ "pib_climb": 5.0,
+ "pib_climb2": 5.0,
+ "pib_rear": 2.4,
+ "pib_roll": 2.6,
+ "pm_apron": 4.4,
+ "pm_cloud": 4.8,
+ "pm_taxi": 1.93,
+ "swift_lift": 4.6,
+ "swift_roll": 4.6,
+ "hero_bay": 10,
+ "hero_swap": 10,
+ "hero_twin": 6,
+ "hero_run": 8,
+ "hero_taxi": 10,
+ "hero_fast": 6,
+ "hero_sky": 8,
+ "hero_nine": 10
+}
