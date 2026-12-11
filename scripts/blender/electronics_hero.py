@@ -48,7 +48,7 @@ from catapult_hero2 import aim_cam, args, box, keys, light, mat, render, setup, 
 
 PW, PL, PT = 0.0745, 0.1625, 0.0085      # phone, metres
 MAT_Z = 0.0
-TEAL = (0.035, 0.20, 0.19)
+TEAL = (0.012, 0.045, 0.042)  # the dark desk (owner, 11 DEC: one dark world); r01's teal mat was (0.035, 0.20, 0.19)
 
 
 # ---------------------------------------------------------------- materials
@@ -170,6 +170,77 @@ def ring(name, w, l, h, r, wall, m, loc=(0, 0, 0), segs=10):
     o.location = loc
     K.finish(o, bevel=wall * 0.3, smooth_angle=40)
     return o
+
+
+# ---------------------------------------------------------------- 2.5D plates (owner, 11 DEC: "Why not 2.5D?")
+# Modal was disabled; a CPU frame costs about 2 minutes, so a moving hero is out of reach here. A shot can instead be
+# rendered as a few plates: the scene set by its own frame function at chosen film frames, the camera frozen at one
+# pose (or each plate at its own), written as a full still or as a cut-out of chosen objects on transparency with
+# their shadows (the desk a shadow catcher). Remotion moves the plates (PLATES below; remotion/src/parts/plates.tsx).
+PLATE = None  # set by main(): the shot's plate list
+
+
+def _roots(names):
+    """objects named in `names` (or starting with a name + '.'), with all their children"""
+    out = set()
+    for o in bpy.data.objects:
+        if any((o.name == n[1:]) if n.startswith("=") else (o.name == n or o.name.startswith(n + ".")) for n in names):
+            out.add(o)
+            out.update(o.children_recursive)
+    return out
+
+
+def _px(sc, cam, co):
+    from bpy_extras.object_utils import world_to_camera_view
+    v = world_to_camera_view(sc, cam, Vector(co))
+    return (round(v.x * 1920, 1), round((1 - v.y) * 1080, 1))
+
+
+def render(sc, a, fn, tracked):
+    if PLATE is None:
+        return K.render(sc, a, fn, tracked)
+    spec = plate_specs(a.shot)  # built now: the selectors read the scene's object names
+    st = span(a.shot)[0]
+    cam = sc.camera
+    meta = {"shot": a.shot, "plates": [], "points": {}}
+    fixed = None
+    if spec.get("cam") is not None:
+        fn(spec["cam"] - st)
+        bpy.context.view_layer.update()
+        fixed = (cam.matrix_world.copy(), cam.data.lens, cam.data.dof.focus_distance, cam.data.dof.aperture_fstop)
+    os.makedirs(a.out, exist_ok=True)
+    desk = bpy.data.objects.get("esd mat")
+    every = [o for o in bpy.data.objects if o.type not in ("CAMERA", "LIGHT")]
+    only = [n for n in os.environ.get("PLATES_ONLY", "").split(",") if n]  # re-render some plates, keep the rest
+    jpath = os.path.join(a.out, f"{a.shot}__plates.json")
+    if only and os.path.exists(jpath):
+        old = json.load(open(jpath))
+        meta["points"] = old["points"]
+        meta["plates"] = [p for p in old["plates"] if p["name"] not in only]
+    for pl in spec["plates"]:
+        if only and pl["name"] not in only:
+            continue
+        fn(pl["F"] - st)
+        if fixed:
+            cam.matrix_world, cam.data.lens, cam.data.dof.focus_distance, cam.data.dof.aperture_fstop = fixed
+        bpy.context.view_layer.update()
+        show = _roots(pl["show"]) if pl.get("show") is not None else None
+        hide = _roots(pl.get("hide", []))
+        for o in every:
+            o.hide_render = (o in hide) or (show is not None and o not in show and o is not desk)
+        cut = pl.get("cut", False)
+        sc.render.film_transparent = cut
+        if desk is not None:
+            desk.is_shadow_catcher = cut
+            desk.hide_render = cut and pl.get("shadow") is False  # a floating part: its shadow would darken the parts below
+        for name, fpt in pl.get("points", {}).items():  # named points to project, given as functions of the scene
+            meta["points"][name] = _px(sc, cam, fpt())
+        sc.render.filepath = os.path.join(a.out, f"{a.shot}__{pl['name']}.png")
+        bpy.ops.render.render(write_still=True)
+        meta["plates"].append({"name": pl["name"], "F": pl["F"], "cut": cut})
+        print(f"plate {pl['name']}", flush=True)
+    with open(jpath, "w") as fh:
+        json.dump(meta, fh, indent=1)
 
 
 def recenter(o):
@@ -1134,10 +1205,57 @@ def shot_sprite(a, which):
     render(sc, a, lambda f: None, [])
 
 
+def plate_specs(shot):
+    """the plates of each 2.5D shot, on the voice's clock (Remotion: remotion/src/parts/plates.tsx)"""
+    st, en = span(shot)
+    O = bpy.data.objects
+    if shot == "laid_out":
+        parts = ("back", "frame", "battery", "board", "sub")
+        pts = {k: (lambda k=k: tuple(O[k].matrix_world.translation)) for k in parts}
+        g1 = W0(20, "stops") + 10
+        return {"cam": en, "plates": [
+            {"name": "assembled", "F": st, "points": {k + "@a": f for k, f in pts.items()}},
+            {"name": "desk", "F": en, "show": []},
+            {"name": "frame", "F": en, "show": ["frame"], "cut": True, "points": {k + "@r": f for k, f in pts.items()}},
+            {"name": "board", "F": en, "show": ["board", "sub"], "cut": True},
+            {"name": "battery", "F": en, "show": ["battery"], "cut": True},
+            {"name": "back", "F": en, "show": ["back"], "cut": True},
+            {"name": "back_a", "F": st, "show": ["back"], "cut": True},  # the back where it lay: its sheen changes as it slides
+            {"name": "row", "F": max(g1, en - 2)}]}
+    if shot == "stack":
+        pitch = 0.0012 + 0.0036
+        d1 = W0(83, "insulation")
+        done, vias = d1 + 40, W0(88, "fill") + 40
+        red = W0(89, "scrap") - 24 + 60
+        cones = [o.name for o in O if o.name == "Cone" or o.name.startswith("Cone.")]
+        cones.sort(key=lambda n: 0 if n == "Cone" else int(n.split(".")[1]))
+        pl = [{"name": "desk", "F": done, "show": [], "points": {
+            **{f"L{i}": (lambda i=i: (0.0, 0.0, i * pitch + pitch)) for i in range(10)},
+            **{f"L{i}_up": (lambda i=i: (0.0, 0.0, i * pitch + pitch + 0.06)) for i in range(10)},
+            "L6_off": lambda: (0.006, 0.0, 6 * pitch + pitch), "top": lambda: (0.0, 0.0, 10 * pitch + 0.0004),
+            "top_up": lambda: (0.0, 0.0, 10 * pitch + 0.0604)}}]
+        pl += [{"name": f"L{i}", "F": done, "show": [f"=layer {i}"], "cut": True, "hide": ["laser"], "shadow": i == 0} for i in range(10)]
+        pl += [{"name": "top", "F": done, "show": ["=mask"], "cut": True, "hide": ["laser"], "shadow": False}]
+        pl += [{"name": f"via{k}", "F": vias, "show": ["=" + n for n in cones[k * 10:(k + 1) * 10]], "cut": True, "shadow": False} for k in range(3)]
+        pl += [{"name": f"L{i}_red", "F": red, "show": [f"=layer {i}"], "cut": True, "hide": ["laser"], "shadow": False} for i in range(6, 10)]
+        pl += [{"name": "full", "F": vias, "hide": ["laser"]}]
+        return {"cam": W0(87, "filled"), "plates": pl}
+    if shot == "mlcc_c":
+        return {"cam": None, "plates": [
+            {"name": "a", "F": st + 14}, {"name": "bump", "F": W0(132, "uneven") + 36},
+            {"name": "spark", "F": W0(132, "touch") + 8}, {"name": "dead", "F": en - 4}]}
+    if shot == "scan":
+        return {"cam": None, "plates": [{"name": "a", "F": st + 40}, {"name": "b", "F": en - 40}]}
+    raise ValueError(shot)
+
+
 def main():
     a = args()
     K.NAME = None
     s = a.shot
+    if os.environ.get("PLATES"):  # 2.5D: render this shot's plates instead of its frames
+        global PLATE
+        PLATE = {"lazy": s}
     if s.startswith("still_"):
         shot_still(a, s[6:])
     elif s.startswith("sprite_"):

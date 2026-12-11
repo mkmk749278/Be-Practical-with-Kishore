@@ -154,7 +154,8 @@ export const Hero: React.FC<{name: keyof typeof SPANS; seqStart: number; dur: nu
 	const [a, b] = SPANS[name];
 	const off = Math.max(0, seqStart - a);
 	const playable = Math.max(1, b - a - off);
-	const v = <OffthreadVideo src={staticFile(`assets/media/clips/hero_${name}.mp4`)} startFrom={off} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
+	// these clips were lit on the old bright teal desk: graded down into the dark desk of the 2.5D plates (11 DEC)
+	const v = <OffthreadVideo src={staticFile(`assets/media/clips/hero_${name}.mp4`)} startFrom={off} muted style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'brightness(0.62) saturate(0.62) contrast(1.12)'}} />;
 	return (
 		<Cam dur={dur} from={from} to={to}>
 			{dur <= playable ? (

@@ -6,6 +6,7 @@ import {Clip, ez, Label, Place, tw, useSpring} from '../parts/kit';
 import {C, F} from '../theme';
 import {FILM_END, s0, s1, w0} from '../timing';
 import {CR, ft, hero, lab, mk, NTS, rel, shot} from './common';
+import {MlccShort, ScanPlates} from '../parts/plates';
 
 // S119-S143 inside one capacitor; S144-S162 the machines; S163-S196 the score, the saying, the date, the sign-off.
 
@@ -211,12 +212,12 @@ export const c6: Part = {
 		ft(s0(123), 'te_machine', {}),
 		ft(s0(124), 'mu_chip', {}),
 		hero(s0(125), 'mlcc_a', {tag: NTS}),
-		hero(s0(127), 'scan', {tag: 'A REAL ONE, BROKEN OPEN · ABOUT 1 MM ACROSS', credit: 'SCAN: RIK LITTLEFIELD · CC BY 4.0'}),
+		shot(s0(127), 'plates scan', (d, lead) => <ScanPlates seqStart={s0(127) - lead} dur={d} />, {tag: 'A REAL ONE, BROKEN OPEN · ABOUT 1 MM ACROSS', credit: 'SCAN: RIK LITTLEFIELD · CC BY 4.0'}),
 		hero(s0(128), 'mlcc_b', {tag: NTS}),
 		ft(s0(130), 'mu_sheet', {}),
 		ft(s0(131), 'mu_print', {}),
 		ft(w0(131, 'hundreds'), 'mu_grid', {}),
-		hero(s0(132), 'mlcc_c', {tag: NTS}),
+		shot(s0(132), 'plates mlcc', (d, lead) => <MlccShort seqStart={s0(132) - lead} dur={d} />, {tag: NTS}),
 		ft(s0(134), 'mu_bake', {}),
 		ft(s0(135), 'mu_grains', {}),
 		hero(s0(136), 'mlcc_bake', {tag: NTS}),

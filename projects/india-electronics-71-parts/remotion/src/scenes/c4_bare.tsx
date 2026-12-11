@@ -9,7 +9,8 @@ import {OneSheet} from '../parts/stack';
 import {camFit} from '../../../../../lib/remotion/map';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {ft, hero, lab, mk, NTS, rel} from './common';
+import {ft, hero, lab, mk, NTS, rel, shot} from './common';
+import {StackPlates} from '../parts/plates';
 
 // S72-S104: the third layer, the bare board (the stack of rotis); S105-S118: the fourth, the capacitors.
 
@@ -176,9 +177,9 @@ export const c4: Part = {
 		mk(s0(78), 'one sheet', () => <One at={s0(78)} />),
 		ft(s0(79), 'old_board', {grade: 'warm', startAt: 8, from: [1.2, 0, 0], to: [1.3, -30, 0]}),
 		mk(s0(80), 'bare 3', (dur) => <Bare dur={dur} z={[3.0, 3.3]} />, {tag: ''}),
-		hero(s0(82), 'stack', {tag: NTS}),
+		shot(s0(82), 'plates stack', (d, lead) => <StackPlates seqStart={s0(82) - lead} dur={d} part="build" />, {tag: NTS}),
 		ft(w0(86, 'laser'), 'at_laser', {}),
-		hero(s0(87), 'stack', {tag: NTS}),
+		shot(s0(87), 'plates drill', (d, lead) => <StackPlates seqStart={s0(87) - lead} dur={d} part="drill" />, {tag: NTS}),
 		ft(s0(90), 'at_walk', {}),
 		mk(s0(91), 'nanjangud', () => <MapScene keys={nKeys(s0(91))} pins={[{ll: LL.nanjangud, at: w0(91, 'nanjangud') - s0(91) + 12, label: 'Nanjangud', sub: 'NEAR MYSURU · AT&S', side: 'right', color: C.brass}]} />, {tag: ''}),
 		ft(w0(91, 'board'), 'at_hall', {}),

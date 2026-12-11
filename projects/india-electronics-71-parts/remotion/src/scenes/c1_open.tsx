@@ -7,7 +7,8 @@ import {LL, MapScene} from '../parts/map';
 import {camFit} from '../../../../../lib/remotion/map';
 import {C} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {ft, hero, lab, mk, rel} from './common';
+import {ft, hero, ILL, lab, mk, rel, shot} from './common';
+import {LaidOut} from '../parts/plates';
 
 // S1-S20: the cold open. The first frame is the thumbnail's subject (hands, an opened phone, its board); sentence 1
 // is the promise ("made in India"); the paradox (99% vs 22%) by 0:53; the loop (where does Made in India stop?).
@@ -73,7 +74,7 @@ export const c1: Part = {
 		mk(s0(13), 'hundred rupees', () => <HundredRupees at={s0(13)} />, {tag: ''}),
 		mk(s0(15), 'both true', () => <BothTrue at={s0(15)} />),
 		ft(s0(19), 'hands_phone', {grade: 'warm', startAt: 6, from: [1.1, 0, 0], to: [1.02, 0, 0]}),
-		hero(s0(20), 'laid_out'),
+		shot(s0(20), 'plates laid_out', (_d, lead) => <LaidOut seqStart={s0(20) - lead} />, {tag: ILL}),
 	],
 	overlays: [
 		lab(w0(1, 'ninety'), s1(1) + 20, '99 of 100', <MatNumber at={w0(1, 'ninety')} x={1340} y={330} text="99 in 100" sub="PHONES USED IN INDIA" size={200} bold />),
