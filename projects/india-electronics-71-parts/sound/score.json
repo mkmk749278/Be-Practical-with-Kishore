@@ -62,11 +62,11 @@
   {
    "track": "Legacy",
    "from": "s:163-0.5",
-   "to": "end+2.0",
+   "to": "end+22.0",
    "offset": 0,
    "fade_in": 1.5,
-   "fade_out": 3.0,
-   "why": "the score, the calendar, the saying, the sign-off; runs to the picture's last frame (r01: 2 s of silence and a still frame at the end)"
+   "fade_out": 5.0,
+   "why": "the score, the calendar, the saying, the sign-off; runs to the picture's last frame (r01: 2 s of silence and a still frame at the end); 11 DEC: runs on under the 20 s watch-next bridge and fades over its last 5 s"
   }
  ],
  "rooms": [
@@ -128,5 +128,6 @@
    "len": 0.5,
    "why": "the capacitor cracks"
   }
- ]
+ ],
+ "tail_s": 20.0
 }

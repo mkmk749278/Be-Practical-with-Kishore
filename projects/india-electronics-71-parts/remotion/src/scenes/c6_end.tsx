@@ -4,7 +4,7 @@ import type {Part} from '../Film';
 import {Battery, Board, CoinGrid, CoinTower, Mat, MatNumber, MidFrame, OnMat, PhoneBack, Tag, Tray, Washers, type Verdict} from '../parts/bench';
 import {Clip, ez, Label, Place, tw, useSpring} from '../parts/kit';
 import {C, F} from '../theme';
-import {s0, s1, w0} from '../timing';
+import {FILM_END, s0, s1, w0} from '../timing';
 import {CR, ft, hero, lab, mk, NTS, rel, shot} from './common';
 
 // S119-S143 inside one capacitor; S144-S162 the machines; S163-S196 the score, the saying, the date, the sign-off.
@@ -145,15 +145,57 @@ const SignOff: React.FC<{dur: number}> = ({dur}) => {
 	return (
 		<AbsoluteFill style={{opacity: out}}>
 			<Mat zoom={[1.0, 1.16]} dur={dur} lamp={[960, 500]}>
-				<OnMat x={960} y={560} w={380} h={780} scale={0.55} rot={rot} op={0.75}>
+				<OnMat x={960} y={560} w={380} h={780} scale={0.95} rot={rot} op={0.4}>
 					<PhoneBack sticker={1} />
 				</OnMat>
 			</Mat>
 			<AbsoluteFill style={{background: 'rgba(4,16,15,0.5)'}} />
 			<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: k}}>
-				<Img src={staticFile('brand/logo_square.png')} style={{width: 120, height: 120, borderRadius: 999, marginBottom: 28}} />
-				<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 88, color: C.ink, letterSpacing: 4}}>Be Practical with Kishore</div>
-				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 40, color: C.brass, letterSpacing: 8, marginTop: 10}}>STAY PRACTICAL</div>
+				<Img src={staticFile('brand/logo_square.png')} style={{width: 170, height: 170, borderRadius: 999, marginBottom: 32}} />
+				<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 116, color: C.ink, letterSpacing: 4}}>Be Practical with Kishore</div>
+				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 52, color: C.brass, letterSpacing: 10, marginTop: 14}}>STAY PRACTICAL</div>
+			</AbsoluteFill>
+		</AbsoluteFill>
+	);
+};
+
+/** after the sign-off (owner, 11 DEC): the family TV on a dark wall plays the opening of our rare-earth film, its title
+ *  beside it; the YouTube end screen's video element goes over the screen (handoff.md). 20 s, one slow push, no words */
+const WatchNext: React.FC<{dur: number}> = ({dur}) => {
+	const f = useCurrentFrame();
+	const room = tw(f, 0, 40, 0, 1, ez.arrive);
+	const power = tw(f, 34, 56, 0, 1, ez.arrive);
+	const t1 = tw(f, 70, 100, 0, 1, ez.arrive);
+	const t2 = tw(f, 100, 130, 0, 1, ez.arrive);
+	const z = tw(f, 0, dur, 1.0, 1.04, ez.lin);
+	const TX = 120;
+	const TY = 170;
+	const TW = 1120;
+	const TH = 630;
+	return (
+		<AbsoluteFill style={{background: '#050909', opacity: room}}>
+			<AbsoluteFill style={{transform: `scale(${z})`, transformOrigin: '50% 50%'}}>
+				{/* the wall, lit by one warm lamp on the right and by the screen itself */}
+				<AbsoluteFill style={{background: 'radial-gradient(ellipse 900px 700px at 1640px 260px, rgba(255,200,130,0.16), transparent 70%), linear-gradient(180deg, #0d1615 0%, #0a1110 78%, #070b0b 100%)'}} />
+				<div style={{position: 'absolute', left: TX - 260, top: TY - 200, width: TW + 520, height: TH + 400, background: `radial-gradient(ellipse at 50% 50%, rgba(120,170,220,${0.22 * power}), transparent 65%)`}} />
+				{/* the console the TV stands on */}
+				<div style={{position: 'absolute', left: 0, top: 880, width: 1920, height: 200, background: 'linear-gradient(180deg, #3a2618 0%, #26180f 40%, #120b07 100%)', boxShadow: '0 -6px 24px rgba(0,0,0,0.6)'}} />
+				<div style={{position: 'absolute', left: TX + TW / 2 - 160, top: TY + TH + 20, width: 320, height: 70, background: 'linear-gradient(180deg, #1b1d1f, #0c0d0e)', borderRadius: 8}} />
+				{/* the TV */}
+				<div style={{position: 'absolute', left: TX - 22, top: TY - 22, width: TW + 44, height: TH + 44, background: '#0b0c0d', borderRadius: 18, boxShadow: '0 30px 60px rgba(0,0,0,0.7), inset 0 0 0 2px #222528'}} />
+				<div style={{position: 'absolute', left: TX, top: TY, width: TW, height: TH, overflow: 'hidden', background: '#000'}}>
+					<div style={{position: 'absolute', inset: 0, opacity: power}}>
+						<Clip name="next_magnet" dur={dur} grade="none" from={[1.0, 0, 0]} to={[1.04, 0, 0]} />
+					</div>
+					<div style={{position: 'absolute', inset: 0, background: 'linear-gradient(135deg, rgba(255,255,255,0.07) 0%, transparent 40%)'}} />
+				</div>
+				<div style={{position: 'absolute', left: TX, top: TY + TH + 34, fontFamily: F.label, fontWeight: 700, fontSize: 26, letterSpacing: 2, color: C.dim, opacity: power * 0.8}}>FROM OUR FILM ON RARE EARTHS · OUR ILLUSTRATION</div>
+				{/* the title beside it */}
+				<div style={{position: 'absolute', left: 1310, top: 250, width: 520}}>
+					<div style={{fontFamily: F.mono, fontWeight: 700, fontSize: 40, letterSpacing: 6, color: C.brass, opacity: t1, transform: `translateY(${(1 - t1) * 20}px)`}}>WATCH NEXT</div>
+					<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 64, lineHeight: 1.06, color: C.ink, marginTop: 26, opacity: t1, transform: `translateY(${(1 - t1) * 24}px)`, letterSpacing: -1}}>India Has 7M Tons of Rare Earths.</div>
+					<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 64, lineHeight: 1.06, color: C.brass, marginTop: 22, opacity: t2, transform: `translateY(${(1 - t2) * 24}px)`, letterSpacing: -1}}>Why Can't We Make Magnets?</div>
+				</div>
 			</AbsoluteFill>
 		</AbsoluteFill>
 	);
@@ -220,6 +262,7 @@ export const c6: Part = {
 		ft(s0(190), 'te_cells', {}),
 		mk(s0(191), 'close', (dur) => <Close dur={dur} />, {tag: ''}),
 		shot(s0(195), 'sign-off', (dur) => <SignOff dur={dur} />),
+		shot(FILM_END, 'watch next', (dur) => <WatchNext dur={dur} />, {hard: true}),
 	],
 	overlays: [
 		lab(s0(119), s1(119) + 30, 'wait', <Place at={s0(119)} text="Why is it so hard?" x={190} y={820} warm scrim />),

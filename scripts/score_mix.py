@@ -387,6 +387,7 @@ def main() -> None:
     A = Anchors(timing)
     score = json.loads((film / "sound/score.json").read_text())
     n = int(round(timing["durationInFrames"] / timing["fps"] * SR))  # exactly the picture's length
+    n += int(round(float(score.get("tail_s", 0)) * SR))  # a picture tail past the timing file (electronics: the 20 s watch-next bridge)
 
     # ---- voice: peaks at −3 dBFS
     vpath = film / (args.voice or "assets/vo/vo_full.wav")
