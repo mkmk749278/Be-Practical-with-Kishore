@@ -180,7 +180,9 @@ from Indian life; never open on an object in a void.
   wording, and a title that reads like an earlier one's shape fails §5.2a whatever it scores; a win film keeps the gap open in the title and pays it in the film, never
   in the title ("…Couldn't Climb. This Can." closed it). (2) A household name, a number, under 45 characters, the
   topic family (China dependency first, then defence), the 10:30 AM–12:30 PM slot: 5 of 6 to pass. (3) The release is
-  held while the last film is still climbing, and no Short or ad goes out in the same 72 hours. (4) `--opening` on
+  held while the last film is still climbing (every film peaks on day 1–3; a stalled film is spent by day 4–5,
+  so the next can go then; a film still pulling Browse waits, since catapult and API had second waves on days 5–8),
+  and no Short or ad goes out in the same 72 hours. (4) `--opening` on
   the narration: no step back between 0:15 and 1:00 (§5.3). *Why (retention audit 11 DEC, §4):* every film over 15K had
   the gap; no film without it passed 10K; four of five films after Arjun left the shape or the slot, while four long
   films, nine Shorts and ads went out in eight days, and Browse fell from 76K a week to about 2K.

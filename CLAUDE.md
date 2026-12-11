@@ -22,7 +22,11 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
   (1.5K impressions, 2.0% CTR), so the main thumbnail was swapped to "SAME POWER?" at about 8:50 PM IST 5 DEC (owner; 2.4% CTR at 25 h), then frozen until the 7 d check.
-- **Defence first until 1,000 subscribers (owner, 5 DEC):** "First we do some defence films till we get subscribers,
+- **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
+  motherboard → ATAGS barrel (7–8 min test) → CRGO transformer steel → MRI magnet → Tejas engine sequel → forged wheel →
+  turbine blade (Republic Day week) → bullet train (once confirmed) → rare earth sequel → open slot. It replaces
+  defence-first. Release when the last film has peaked: a stalled film frees the slot by day 4–5, a hit holds it 8–10 days.
+- *(Replaced 12 DEC by the series above)* **Defence first until 1,000 subscribers (owner, 5 DEC):** "First we do some defence films till we get subscribers,
   then we do others." Defence films' middle view count is about 14K against about 2K for the rest (Kavach, our one rail
   film, 440). **Next film: lch-prachand** (owner, 5 DEC, after Gemini's open search of all defence; `projects/lch-prachand/brief.md`);
   **plan v2 APPROVED by the owner 5 DEC (~10:05 PM IST)**: title "Kargil's Gunships Couldn't Climb. This Can.", thumbnails
