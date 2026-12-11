@@ -1,4 +1,23 @@
-# India's Missing Parts · the series slate (proposed 11 DEC 2026, for the owner to lock)
+# India's Missing Parts · the series slate
+
+## LOCKED by the owner, 12 DEC 2026 (~2:30 AM IST): the merged list (ours + Gemini's open second opinion)
+| # | Plan week | Film | Mood | Note |
+|---|---|---|---|---|
+| 1 | 15 DEC | Phone motherboard (in build) | lacks | bet: the teardown |
+| 2 | 22 DEC | ATAGS gun barrel | cracked | **7–8 min length test** (owner, 11 and 12 DEC; Gemini advised 8:30–10:30) |
+| 3 | 29 DEC | CRGO transformer steel | lacks | open the IPO prospectus and the DGTR notice; the 90% is of the steel, not of transformers |
+| 4 | 5 JAN | MRI magnet | cracking | |
+| 5 | 12 JAN | Tejas engine, sequel | lacks | |
+| 6 | 19 JAN | Forged railway wheel | cracked | plan v2 approved 5 DEC |
+| 7 | 26 JAN | Turbine blade | lacks | Republic Day week |
+| 8 | 2 FEB | Bullet train: India building its own line | cracking, open | only once JR East or NHSRCL confirms the E5 for India; never "why can't it carry passengers" |
+| 9 | 9 FEB | Rare earth magnet, sequel | lacks | |
+| 10 | 16 FEB | open: chosen from films 1–9's numbers | – | |
+Weeks are a plan only: each film goes out at 11:00 AM IST once the last has peaked (§15.4). The board of missing parts
+lives inside the films; thumbnails don't share a template (Gemini: banner blindness). Dropped: cataract lens, penicillin,
+EV cell. Defence-first (5 DEC) is replaced by this list. Check: `review/gemini_second-opinion_check.md`.
+
+## The proposal as first written (11 DEC), kept for the record
 
 One series, one promise: **each film opens one part of a machine India depends on, and tells you whether India can
 make it yet.** Demand from `slate/demand/` (`scripts/yt_demand.py`, YouTube India autocomplete and top 20 results,
