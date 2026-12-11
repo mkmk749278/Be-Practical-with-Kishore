@@ -316,7 +316,10 @@ def base_scene(a):
         sc.cycles.device = "GPU"
     sc.render.resolution_x, sc.render.resolution_y = a.w, a.h
     sc.render.image_settings.file_format = "PNG"
-    sc.render.image_settings.color_depth = "16"
+    sc.render.image_settings.color_depth = a.depth
+    if a.threads:
+        sc.render.threads_mode = "FIXED"
+        sc.render.threads = a.threads
     sc.view_settings.view_transform = "AgX"
     sc.view_settings.look = "AgX - Medium High Contrast"
     sc.view_settings.exposure = 0.0
@@ -339,7 +342,10 @@ def stage(a):
         sc.cycles.device = "GPU"
     sc.render.resolution_x, sc.render.resolution_y = a.w, a.h
     sc.render.image_settings.file_format = "PNG"
-    sc.render.image_settings.color_depth = "16"
+    sc.render.image_settings.color_depth = a.depth
+    if a.threads:
+        sc.render.threads_mode = "FIXED"
+        sc.render.threads = a.threads
     sc.view_settings.view_transform = "AgX"
     sc.view_settings.look = "AgX - Medium High Contrast"
     sc.view_settings.exposure = 0.35
@@ -736,7 +742,9 @@ def frames(a, sc, state):
     for f in range(lo, hi + 1, a.step):
         state(f)
         sc.render.filepath = os.path.join(a.out, f"{a.shot}_{f:05d}.png")
+        t = __import__("time").time()
         bpy.ops.render.render(write_still=True)
+        print(f"frame {f} {__import__('time').time() - t:.1f} s", flush=True)
 
 
 def main():
@@ -752,6 +760,8 @@ def main():
     p.add_argument("--bounces", type=int, default=8)
     p.add_argument("--hdri_rot", type=float, default=120.0)
     p.add_argument("--gpu", action="store_true")
+    p.add_argument("--threads", type=int, default=0, help="CPU threads (GitHub runners: 4)")
+    p.add_argument("--depth", default="16", help="PNG bit depth: 16 for the master, 8 for review renders")
     a = p.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:])
     bpy.ops.wm.read_factory_settings(use_empty=True)
     run(a)

@@ -25,6 +25,9 @@ on:
       shards:
         description: "parallel jobs (1-15: owner's cap, 26 NOV 2026)"
         default: "15"
+      models:
+        description: "library model ids the scene imports (space-separated; fetched on the runner)"
+        default: ""
       extra:
         description: "extra args, e.g. --samples 24 --bounces 12 --w 1920 --h 1080"
         default: "--w 1920 --h 1080 --samples 24 --bounces 12"
@@ -65,6 +68,12 @@ jobs:
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q libxrender1 libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1
           pip install --quiet bpy==5.2.2 pillow==11.3.0
+      - name: Models the scene imports
+        if: inputs.models != ''
+        env:
+          SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
+          MODELS: ${{ inputs.models }}
+        run: python3 scripts/fetch_3d_assets.py fetch $MODELS
       - name: Render
         timeout-minutes: 320  # leaves time to upload what was rendered (26 NOV: a timed-out shard lost all its frames)
         continue-on-error: true
