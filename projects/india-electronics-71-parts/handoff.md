@@ -90,3 +90,14 @@
   (`sound/score.json`), CC0 bench sounds reused from the chip and PHWR films (Freesound refuses the cloud: 403),
   mix −14.1 LUFS, −2.5 dBTP (`scripts/score_mix.py`, now reads 0-based sentence ids). Drive: `render-media/clips`,
   `vo-render`, `mix/mix.wav`.
+
+## 11 DEC ~3:55 PM IST: reference study and "fill the screen" (owner)
+- Owner's references (Drive, two "Blueprints of Power" films) studied: `review/reference_study.md`. Owner: take what
+  fits, not a blanket copy. Owner's main point: "we are not fully utilising the display screen" (now PLAYBOOK §9.2).
+- Done in Remotion: per-shot fit (`remotion/src/fit.json`, measured by `remotion/fit_measure.mjs` with labels hidden;
+  `Film.tsx` `<Fit>`), dark desk colours (`theme.ts` mat*), Mat sway removed, oven flicker and tray blink one-way,
+  the key numbers as giant bold type, hand-enlarged two boards / chip vs / none ceramic / both true.
+- Still to do for r02: the sound weight (sub bed, low hits, suck-outs; r01 sub-bass −38 dB vs −11/−17 in the
+  references), proof cards with highlighted quotes, the dark-desk Blender heroes framed tight (10-frame Modal bench and
+  cost first), a gentle shared footage grade, the 20 s watch-next bridge, audits, the 720p r02, the Gemini eye-audit.
+  No 4K before that.
