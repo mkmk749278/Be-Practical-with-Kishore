@@ -300,6 +300,29 @@ def materials():
     )
 
 
+def base_scene(a):
+    sc = bpy.context.scene
+    sc.render.engine = "CYCLES"
+    sc.cycles.samples = a.samples
+    sc.cycles.adaptive_threshold = a.noise
+    sc.cycles.use_denoising = True
+    sc.cycles.max_bounces = a.bounces
+    if a.gpu:
+        prefs = bpy.context.preferences.addons["cycles"].preferences
+        prefs.compute_device_type = "OPTIX"
+        prefs.get_devices()
+        for d in prefs.devices:
+            d.use = True
+        sc.cycles.device = "GPU"
+    sc.render.resolution_x, sc.render.resolution_y = a.w, a.h
+    sc.render.image_settings.file_format = "PNG"
+    sc.render.image_settings.color_depth = "16"
+    sc.view_settings.view_transform = "AgX"
+    sc.view_settings.look = "AgX - Medium High Contrast"
+    sc.view_settings.exposure = 0.0
+    return sc
+
+
 def stage(a):
     sc = bpy.context.scene
     sc.render.engine = "CYCLES"
@@ -438,9 +461,16 @@ def lerp(a, b, t):
 
 
 def run(a):
+    s = a.shot
+    if s in ("run", "taxi", "fast", "sky"):
+        sc = base_scene(a)
+        run_outdoor(a, sc, materials(), s)
+        return
     sc = stage(a)
     M = materials()
-    s = a.shot
+    if s == "nine":
+        run_nine(a, sc, M)
+        return
     if s in ("bay", "swap", "plate"):
         tejas(M, cutaway=(s != "plate"))
     if s == "bay":
@@ -486,6 +516,203 @@ def run(a):
     elif s == "plate":
         camera(sc, (-9.5, -11.0, 2.4), (0.0, 0.5, 1.6), lens=35, fstop=8.0)
         frames(a, sc, lambda f: None)
+
+
+# ---------------------------------------------------------------- outdoor shots: the airfield (steps two to five)
+def world_hdri(sc, name, strength=1.0, rot=0.0):
+    w = bpy.data.worlds.new("w_" + name)
+    sc.world = w
+    w.use_nodes = True
+    nt = w.node_tree
+    env = nt.nodes.new("ShaderNodeTexEnvironment")
+    env.image = bpy.data.images.load(ph_assets.hdri(name, "4k"))
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Rotation"].default_value = (0, 0, math.radians(rot))
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    nt.links.new(tc.outputs["Generated"], mp.inputs[0])
+    nt.links.new(mp.outputs[0], env.inputs[0])
+    nt.links.new(env.outputs[0], nt.nodes["Background"].inputs[0])
+    nt.nodes["Background"].inputs[1].default_value = strength
+
+
+def tex_mat(name, asset, scale, rough=0.8, tint=None):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    t = ph_assets.texture(asset, "2k")
+    ti = nt.nodes.new("ShaderNodeTexImage")
+    ti.image = bpy.data.images.load(t["diff"])
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (scale, scale, scale)
+    nt.links.new(tc.outputs["UV"], mp.inputs[0])
+    nt.links.new(mp.outputs[0], ti.inputs[0])
+    if tint:
+        mix = nt.nodes.new("ShaderNodeMix")
+        mix.data_type = "RGBA"
+        mix.blend_type = "MULTIPLY"
+        mix.inputs["Factor"].default_value = 1.0
+        mix.inputs["B"].default_value = (*tint, 1)
+        nt.links.new(ti.outputs[0], mix.inputs["A"])
+        nt.links.new(mix.outputs["Result"], b.inputs["Base Color"])
+    else:
+        nt.links.new(ti.outputs[0], b.inputs["Base Color"])
+    b.inputs["Roughness"].default_value = rough
+    return m
+
+
+def airfield(sc, a, sky, sun_rot, sun_energy, sun_col):
+    """An Indian airbase in the dry season: dry grass to the horizon, a 45 m runway along Y (centre line x=0), a
+    taxiway parallel at x=-120 with its yellow line. Sun from the sky's direction."""
+    world_hdri(sc, sky, 1.0, a.hdri_rot)
+    bpy.ops.object.light_add(type="SUN", rotation=sun_rot)
+    sun = bpy.context.object
+    sun.data.energy, sun.data.color, sun.data.angle = sun_energy, sun_col, math.radians(1.0)
+    bpy.ops.mesh.primitive_plane_add(size=6000, location=(0, 0, -0.02))
+    g = bpy.context.object
+    g.data.materials.append(tex_mat("grass", "withered_grass", 900, 0.95, (0.95, 0.85, 0.65)))
+    asph = tex_mat("asphalt", "asphalt_02", 60, 0.75)
+    white = mat("paint_w", (0.85, 0.85, 0.82), 0.0, 0.6)
+    yel = mat("paint_y", (0.9, 0.62, 0.05), 0.0, 0.6)
+    for x, wdt in ((0, 45), (-120, 23)):
+        bpy.ops.mesh.primitive_plane_add(size=1, location=(x, 0, 0))
+        r = bpy.context.object
+        r.scale = (wdt, 3000, 1)
+        r.data.materials.append(asph)
+    for k in range(-60, 60):  # runway centre line: 30 m dashes, 20 m gaps; edge lines
+        d = prim("cube", f"cl{k}", white, None, size=1, location=(0, k * 50, 0.005))
+        d.scale = (0.9, 30, 0.01)
+    for x in (-21.5, 21.5):
+        e = prim("cube", f"edge{x}", white, None, size=1, location=(x, 0, 0.005))
+        e.scale = (0.9, 3000, 0.01)
+    t = prim("cube", "taxi_line", yel, None, size=1, location=(-120, 0, 0.005))
+    t.scale = (0.3, 3000, 0.01)
+    for k in range(-40, 40):  # runway edge lights
+        for x in (-23.5, 23.5):
+            prim("cylinder", f"rl{k}{x}", mat(f"rlm{k}{x}", (0.9, 0.9, 0.8), 0, 0.3, ((1, 0.95, 0.8), 2.0)), None,
+                 vertices=8, radius=0.12, depth=0.35, location=(x, k * 60, 0.17))
+
+
+def jet_group(M):
+    """The Tejas as one movable empty (model: nose at -Y)."""
+    meshes = tejas(M, cutaway=False)
+    root = bpy.data.objects.new("jet", None)
+    add(root)
+    for o in bpy.context.scene.objects:
+        if o.parent is None and o is not root and o.type in ("MESH", "EMPTY") and o.name != "jet" and not o.name.startswith(("cl", "edge", "rl", "taxi", "Plane")):
+            if o in meshes or o.name.startswith("Object_") or o.type == "EMPTY":
+                o.parent = root
+    return root
+
+
+def burner(root, M, power):
+    """Glow inside the nozzle and on the ground behind it (the engine lit); `power` 0..1."""
+    hot = mat("hot", (1, 0.5, 0.2), 0.0, 0.5, ((1.0, 0.55, 0.22), 18.0 * power + 0.01))
+    d = prim("cylinder", "nozzle_glow", hot, root, vertices=32, radius=0.34, depth=0.02, location=(0, 6.42, AXIS_Z),
+             rotation=(math.pi / 2, 0, 0))
+    ld = bpy.data.lights.new("exhaust", "POINT")
+    ld.energy, ld.color, ld.shadow_soft_size = 4000 * power, (1.0, 0.6, 0.3), 0.5
+    lo = add(bpy.data.objects.new("exhaust", ld), root)
+    lo.location = (0, 8.2, 1.1)
+    return d, ld
+
+
+def run_outdoor(a, sc, M, s):
+    sc.render.use_motion_blur = s in ("fast", "sky", "taxi")
+    sc.render.motion_blur_shutter = 0.5
+    if s == "run":
+        # step two, the ground run: dusk, the jet tied down on the apron by the taxiway, the engine lit
+        airfield(sc, a, "qwantani_dusk_2_puresky", (math.radians(84), 0, math.radians(200)), 1.2, (1.0, 0.62, 0.4))
+        jet = jet_group(M)
+        jet.location = (-150, 0, 0)
+        glow, ld = burner(jet, M, 1.0)
+
+        def state(f):
+            t = f / 480
+            flick = 0.85 + 0.15 * math.sin(f * 0.9) * math.sin(f * 0.37)
+            ld.energy = 4000 * flick
+            ang = math.radians(150 - 50 * ease(t))
+            cx, cy = -150 + math.cos(ang) * 17, 4.0 + math.sin(ang) * 17
+            camera(sc, (cx, cy, 1.6 + 0.6 * ease(t)), (-150, 3.0, 1.6), lens=40, fstop=4.0)
+        frames(a, sc, state)
+    elif s == "taxi":
+        # step three, taxi: the jet rolls along the taxiway on its own; the camera keeps pace, low and in front
+        airfield(sc, a, "qwantani_late_afternoon_puresky", (math.radians(62), 0, math.radians(-40)), 3.0, (1.0, 0.86, 0.7))
+        jet = jet_group(M)
+        burner(jet, M, 0.15)
+
+        def pos(f):
+            return (-120, 30 - 6.0 * f / 60, 0)  # 6 m/s, nose first (-Y)
+
+        def state(f):
+            jet.location = pos(f)
+            t = f / 600
+            jx, jy, _ = pos(f)
+            camera(sc, (jx + 14 - 4 * ease(t), jy - 22 + 6 * ease(t), 1.1), (jx, jy + 0.5, 1.6), lens=50, fstop=2.8)
+        frames(a, sc, state)
+    elif s == "fast":
+        # step four, high speed taxi: a low camera at the runway edge; the jet races past and stays on the ground
+        airfield(sc, a, "qwantani_late_afternoon_puresky", (math.radians(62), 0, math.radians(-40)), 3.0, (1.0, 0.86, 0.7))
+        jet = jet_group(M)
+        burner(jet, M, 0.8)
+
+        def state(f):
+            t = f / 360
+            # 0 -> 55 m/s past the camera at about 3.2 s
+            y = 210 - 55.0 * (f / 60)
+            jet.location = (0, y, 0)
+            camera(sc, (30, 30, 0.9), (0, min(max(y, -40), 150), 1.5), lens=45, fstop=4.0)
+        frames(a, sc, state)
+    elif s == "sky":
+        # step five, the sky (ILLUSTRATION: it has not happened): rotation and lift-off, seen from behind and the side
+        airfield(sc, a, "qwantani_late_afternoon_puresky", (math.radians(62), 0, math.radians(-40)), 3.0, (1.0, 0.86, 0.7))
+        jet = jet_group(M)
+        burner(jet, M, 1.0)
+
+        def state(f):
+            t = f / 60
+            v = 70.0
+            y = 40 - v * t
+            lift = max(0.0, t - 2.2)
+            pitch = math.radians(11) * ease((t - 1.6) / 1.2)
+            jet.location = (0, y, 4.5 * lift * lift + 9 * lift)
+            jet.rotation_euler = (-pitch, 0, 0)
+            camera(sc, (30, -150, 1.4), (0, y - 4, 3 + jet.location.z * 0.9), lens=50, fstop=5.6)
+        frames(a, sc, state)
+
+
+def run_nine(a, sc, M):
+    """Nine finished Tejas jets in the hangar, nothing in their tails: the cutaway applied once, then shared."""
+    meshes = tejas(M, cutaway=True)
+    for o in meshes:
+        bpy.context.view_layer.objects.active = o
+        for m in list(o.modifiers):
+            bpy.ops.object.modifier_apply(modifier=m.name)
+    # everything of the jet (import hierarchy, bay, ribs, its work light) into one collection, instanced nine times
+    keep = {o for o in bpy.context.scene.objects if o.type in ("CAMERA",) or o.name.startswith(("Plane", "Sun"))}
+    jet = bpy.data.collections.new("jet9")
+    for o in list(bpy.context.scene.objects):
+        if o in keep:
+            continue
+        if o.type == "LIGHT" and o.name != "bay_light":
+            continue
+        jet.objects.link(o)
+        sc.collection.objects.unlink(o)
+    spots = [(-k * 9.6, -k * 2.2) for k in range(9)]  # one staggered line, like a finished-jet line
+    for i, (x, y) in enumerate(spots):
+        e = bpy.data.objects.new(f"jet{i}", None)
+        e.instance_type = "COLLECTION"
+        e.instance_collection = jet
+        e.location = (x, y, 0)
+        sc.collection.objects.link(e)
+
+    def state(f):
+        t = f / 600
+        # behind the tails, from the cut side, a long lens down the line: nine empty bays
+        camera(sc, lerp((9, 15, 2.2), (5, 12.5, 1.9), ease(t)), lerp((-20, -4.5, 2.1), (-32, -7.5, 2.0), ease(t)),
+               lens=lerp([40], [50], ease(t))[0], fstop=8.0)
+    frames(a, sc, state)
 
 
 def frames(a, sc, state):
