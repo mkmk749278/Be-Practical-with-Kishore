@@ -1,0 +1,134 @@
+{
+ "_why": "tejas-kaveri (treatment.md): ten tracks, none from the last three films (electronics, BrahMos, LCH). Precise in the hangar, industrial at the bay, strained at the ground run, rising on the runway, a countdown for the wait, warm at the end. About 24 dB under the voice in speech, up about 7 dB in pauses (owner-approved r03 balance, PLAYBOOK §12).",
+ "bed_rms_db": -34.3,
+ "duck_db": -15.5,
+ "bus_filter": "highpass=f=30,bass=g=4:f=110:w=0.7,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -34.3,
+ "slots": [
+  {
+   "track": "Tolerance",
+   "from": 0,
+   "to": "s:15-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "the cold open in the hangar: a jet given away, the gap, the climb laid out; exact, unhurried"
+  },
+  {
+   "track": "The Shop Floor",
+   "from": "s:15-0.5",
+   "to": "s:35-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "step one, the bay: two engines, hands-on hangar work"
+  },
+  {
+   "track": "Under Load",
+   "from": "s:35-0.5",
+   "to": "s:48-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "a working life on the ruler; cut loose in 2008; the long wait"
+  },
+  {
+   "track": "Stress Field",
+   "from": "s:48-0.5",
+   "to": "s:70-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "step two, the ground run: heat, air, the first day at work"
+  },
+  {
+   "track": "The Exhibit",
+   "from": "s:70-0.5",
+   "to": "s:85-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "the surprise: it has flown, on an Il-76; the evidence laid out"
+  },
+  {
+   "track": "The Rise",
+   "from": "s:85-0.5",
+   "to": "s:107-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "steps three and four: rolling, then racing down the runway"
+  },
+  {
+   "track": "The Cascade",
+   "from": "s:107-0.5",
+   "to": "s:119-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "step five, perhaps; the bar; the ghat road"
+  },
+  {
+   "track": "Time to Failure",
+   "from": "s:119-0.5",
+   "to": "s:137-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "why not wait: engines late, none of 180 jets, nine tails empty"
+  },
+  {
+   "track": "A Way Forward",
+   "from": "s:137-0.5",
+   "to": "s:154-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "the honest answer, the saying, June 2028, the subscribe line"
+  },
+  {
+   "track": "Sign-off",
+   "from": "s:154-0.5",
+   "to": "end",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.2,
+   "why": "the sign-off and the watch-next bridge"
+  }
+ ],
+ "rooms": [
+  {
+   "from": 0,
+   "to": "s:48",
+   "what": "room",
+   "gain_db": -44,
+   "why": "the hangar: a quiet big room"
+  },
+  {
+   "from": "s:85",
+   "to": "s:107",
+   "what": "room",
+   "gain_db": -46,
+   "why": "the airfield: open air under the runway shots"
+  }
+ ],
+ "_why_low": "Suckouts: the music dips under three lines that must land alone.",
+ "suckouts": [
+  {
+   "at": "s:6",
+   "len": 0.45,
+   "why": "'But hold on': the paradox lands"
+  },
+  {
+   "at": "s:131",
+   "len": 0.5,
+   "why": "'Not one.': the 180 jets"
+  },
+  {
+   "at": "w:151:five",
+   "len": 0.45,
+   "why": "'It'll start at step five': the turn of the ending"
+  }
+ ],
+ "tail_s": 20.0
+}

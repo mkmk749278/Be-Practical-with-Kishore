@@ -1,0 +1,49 @@
+{
+ "_why": "Synthesized cues only (score_mix.py, deterministic): no third-party sounds this film. Low and sparse: the hangar and the runway carry their own room tone.",
+ "cues": [
+  {
+   "at": "s:6",
+   "sfx": "impact_low",
+   "gain_db": -30,
+   "why": "'But hold on': the gap opens"
+  },
+  {
+   "at": "w:13:climb",
+   "sfx": "whoosh",
+   "gain_db": -34,
+   "why": "the ladder arrives, step by step"
+  },
+  {
+   "at": "s:50",
+   "sfx": "riser",
+   "to": "s:51",
+   "gain_db": -34,
+   "why": "the Kaveri lit inside the jet: you'd feel it in your chest"
+  },
+  {
+   "at": "w:104:race",
+   "sfx": "whoosh",
+   "gain_db": -30,
+   "why": "high speed taxi: the jet goes past"
+  },
+  {
+   "at": "s:107",
+   "sfx": "riser",
+   "to": "s:108",
+   "gain_db": -34,
+   "why": "into step five, the sky"
+  },
+  {
+   "at": "s:131",
+   "sfx": "counter_land",
+   "gain_db": -32,
+   "why": "0 delivered"
+  },
+  {
+   "at": "w:151:five",
+   "sfx": "glint",
+   "gain_db": -34,
+   "why": "the next engine starts at step five"
+  }
+ ]
+}
