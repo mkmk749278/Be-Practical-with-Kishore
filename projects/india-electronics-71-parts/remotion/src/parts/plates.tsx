@@ -56,12 +56,12 @@ export const LaidOut: React.FC<{seqStart: number}> = ({seqStart}) => {
 				const dy = (a[1] - r[1]) * (1 - k);
 				if (n !== 'back') return <P key={n} s="laid_out" n={n} op={swap} dx={dx} dy={dy} />;
 				// the back's sheen changes as it moves out from under the lamp: its two looks cross over the slide
-				const sheen = sm((k - 0.15) / 0.6);
+				const sheen = sm((k - 0.04) / 0.26); // quick, while it moves fast: the two looks never sit side by side
 				const ra = pt('laid_out', 'back@a');
 				return (
 					<React.Fragment key={n}>
+						<P s="laid_out" n="back_a" op={swap * (1 - sm((k - 0.12) / 0.26))} dx={(r[0] - ra[0]) * k} dy={(r[1] - ra[1]) * k} />
 						<P s="laid_out" n="back" op={swap * sheen} dx={dx} dy={dy} />
-						<P s="laid_out" n="back_a" op={swap * (1 - sheen)} dx={(r[0] - ra[0]) * k} dy={(r[1] - ra[1]) * k} />
 					</React.Fragment>
 				);
 			})}
