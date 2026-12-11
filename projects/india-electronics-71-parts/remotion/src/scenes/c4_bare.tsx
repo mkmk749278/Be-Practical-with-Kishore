@@ -45,7 +45,8 @@ const TwoBoards: React.FC<{dur: number}> = ({dur}) => (
 
 /** S78: the radio board, one copper sheet */
 const One: React.FC<{at: number}> = ({at}) => (
-	<Mat zoom={[1.0, 1.04]} dur={200}>
+	// close on the edge of the sheet so its one copper layer reads (r02 review: a thin line across an empty mat)
+	<Mat zoom={[1.4, 1.5]} dur={200} ox="50% 79%">
 		<OneSheet at={rel(w0(78, 'one'), at)} />
 	</Mat>
 );

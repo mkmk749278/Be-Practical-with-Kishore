@@ -1,3 +1,26 @@
+# Review · r02 720p (run 48788477315, reviewed 11 DEC ~7:40 PM IST)
+
+Measured: 9:54.77 picture = audio (35,686 frames, the 20 s watch-next bridge included); −14.2 LUFS, LRA 3.1 (mix
+−2.5 dBTP); no flash frames (dark or bright); eleven one-frame brightness jumps, all cuts inside the companies' own
+footage. Freezes (480p, n=0.002, d=1.5): two. Frames read every 3 s against the heard line.
+
+| Issue | Time · shot | Fix |
+|---|---|---|
+| Frozen 1.6 s: the drawer grid holds between its two lightings | 3:08 · drawers | push 1.0 → 1.14 over the shot |
+| Frozen 2.5 s: the sign-off card | 9:29–9:33 · sign-off | the name and logo grow 0.97 → 1.05 |
+| Void, 7 s: two tags on a bare mat until "motherboard" | 0:48–0:55 · both true | the phone lies between the two numbers, dims on "value", gives way to its board |
+| The Xiaomi line covers the Noida pin | 0:34 · brands map | moved over the Arabian Sea |
+| The board races across and leaves the frame mid-line | 2:19 · oven | slides 800 → 1120 under the heat band, always in frame |
+| A thin line on an empty mat | 3:49 · one sheet | close on the sheet's edge (≈2.9×): the one copper layer reads |
+| A burned-in company caption ("FINAL : 2.1 SECOND") | 7:42 · te_cam | a clean Titan robot-cell span, 26.1–28.4 s, at 0.86× (`prep_clips.py` gained `S<speed>`) |
+
+Seen and kept: the 2.5D heroes (laid_out, board close-up, stack, scan, capacitor short) read photoreal and move on
+their words; the graded older heroes sit in the same dark world; the factory grade keeps faces readable; the bridge
+title and TV are clear at 480p. Small and kept: the first coin alone for 3 s before the 40× stack rises (it is the
+point: one coin); the ceramic grid alone 5 s before the "0" lands on its word.
+
+---
+
 # Review · r01 720p (rendered 10 DEC, reviewed 11 DEC IST)
 
 Measured: −14.1 LUFS, −2.3 dBTP, LRA 2.9; 9:34.8 picture = audio; no flash frames, no dark frames; no freeze mid-film;

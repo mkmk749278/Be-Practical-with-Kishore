@@ -48,6 +48,11 @@ const BothTrue: React.FC<{at: number}> = ({at}) => {
 	const bd = tw(f, rel(w0(18, 'motherboard'), at) - 10, rel(w0(18, 'motherboard'), at) + 20, 0, 1, ez.arrive);
 	return (
 		<Mat zoom={[1.02, 1.1]} dur={560}>
+			{/* the phone both numbers are about lies between them (r02 review: 7 s of bare mat); it dims on "value"
+			    and gives way to its motherboard */}
+			<OnMat x={960} y={660} w={380} h={780} scale={0.82} rot={-6} op={(1 - bd) * tw(f, rel(s0(16), at), rel(s0(16), at) + 30, 1, 0.55)}>
+				<PhoneBack sticker={1} />
+			</OnMat>
 			<OnMat x={960} y={700} w={300} h={240} scale={2.2} op={bd} lift={1 - bd}>
 				<Board tone="amber" />
 			</OnMat>
@@ -86,7 +91,7 @@ export const c1: Part = {
 			<Tag at={s0(8)} x={470} y={480} text="99% MADE HERE" color={C.brass} size={52} rot={-3} />
 			<Tag at={s0(8) + 10} x={1450} y={480} text="ONLY ASSEMBLY" color={C.steel} size={52} rot={2} />
 		</>),
-		lab(s0(12), s1(12) + 20, 'xiaomi', <Label at={w0(12, 'xiaomi')} text="XIAOMI: “ALMOST ALL MADE IN INDIA”" x={190} y={140} size={46} />),
+		lab(s0(12), s1(12) + 20, 'xiaomi', <Label at={w0(12, 'xiaomi')} text="XIAOMI: “ALMOST ALL MADE IN INDIA”" x={60} y={640} size={42} />),
 		lab(w0(13, 'secretary'), s1(13) + 10, 'secretary', <Tag at={w0(13, 'secretary')} x={960} y={150} text="ELECTRONICS SECRETARY, MARCH 2026" sub="VALUE ADDED IN INDIA: ABOUT 22–23%" size={46} />),
 		lab(w0(14, 'twenty'), s1(14) + 20, '22 of 100', <MatNumber at={w0(14, 'twenty')} x={960} y={830} text="₹22 of every ₹100" size={140} bold color={C.brass} />),
 		lab(s0(15), s1(18) + 20, 'two numbers', <>

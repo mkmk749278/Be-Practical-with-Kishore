@@ -151,7 +151,7 @@ const SignOff: React.FC<{dur: number}> = ({dur}) => {
 				</OnMat>
 			</Mat>
 			<AbsoluteFill style={{background: 'rgba(4,16,15,0.5)'}} />
-			<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: k}}>
+			<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: k, transform: `scale(${tw(f, 0, dur, 0.97, 1.05, ez.lin)})`}}>
 				<Img src={staticFile('brand/logo_square.png')} style={{width: 170, height: 170, borderRadius: 999, marginBottom: 32}} />
 				<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 116, color: C.ink, letterSpacing: 4}}>Be Practical with Kishore</div>
 				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 52, color: C.brass, letterSpacing: 10, marginTop: 14}}>STAY PRACTICAL</div>

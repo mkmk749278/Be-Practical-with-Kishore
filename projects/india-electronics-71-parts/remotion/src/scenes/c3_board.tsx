@@ -53,7 +53,7 @@ const BoardShot: React.FC<{at: number; dur: number; strip?: number; lift?: numbe
  *  had factory footage with no oven in it) */
 const Oven: React.FC<{at: number; dur: number}> = ({at, dur}) => {
 	const f = useCurrentFrame();
-	const x = tw(f, 0, dur, 520, 1380, ez.lin);
+	const x = tw(f, 0, dur, 800, 1120, ez.lin); // slow, under the heat band, never out of frame (r02 review: it raced off the edge)
 	const heat = tw(f, rel(w0(45, 'oven'), at) - 20, rel(w0(45, 'oven'), at) + 20, 0, 1, ez.arrive);
 	const flow = tw(f, rel(w0(45, 'solder'), at), rel(w0(45, 'flows'), at) + 30, 0, 1, ez.cam);
 	const flicker = tw(f, 0, dur, 0.9, 1, ez.lin); // the heaters warm up, one way (no flicker: handoff 11 DEC)
@@ -85,7 +85,7 @@ const DrawerShot: React.FC<{at: number}> = ({at}) => {
 	const f = useCurrentFrame();
 	const lit = f < rel(s0(63), at) ? 44 : 71;
 	return (
-		<Mat zoom={[1.0, 1.06]} dur={500}>
+		<Mat zoom={[1.0, 1.14]} dur={500}>
 			<Drawers x={300} y={170} cols={16} n={96} lit={lit} litAt={f < rel(s0(63), at) ? rel(w0(62, 'forty'), at) - 30 : rel(w0(63, 'seventy'), at) - 50} dur={50} cw={74} ch={46} />
 		</Mat>
 	);
