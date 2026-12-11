@@ -4,14 +4,14 @@
 | # | Plan week | Film | Mood | Note |
 |---|---|---|---|---|
 | 1 | 15 DEC | Phone motherboard (in build) | lacks | bet: the teardown |
-| 2 | 22 DEC | ATAGS gun barrel | cracked | **7–8 min length test** (owner, 11 and 12 DEC; Gemini advised 8:30–10:30) |
-| 3 | 29 DEC | CRGO transformer steel | lacks | open the IPO prospectus and the DGTR notice; the 90% is of the steel, not of transformers |
-| 4 | 5 JAN | MRI magnet | cracking | |
-| 5 | 12 JAN | Tejas engine, sequel | lacks | |
+| 2 | 22 DEC | Tejas engine, sequel (Kaveri on Tejas) | lacks | **7–8 min length test**; moved up from #5 (owner, 12 DEC): rivals 2.1M views in 4 days on the Kaveri-in-Tejas trials, our old Tejas film 31; none shows the hardware |
+| 3 | 29 DEC | Rare earth magnet, sequel | lacks | moved up from #9 (owner, 12 DEC): the Hyderabad NdFeB plant start, reported for 14 DEC |
+| 4 | 5 JAN | ATAGS gun barrel | cracked | moved from #2 |
+| 5 | 12 JAN | CRGO transformer steel | lacks | open the IPO prospectus and the DGTR notice; the 90% is of the steel, not of transformers |
 | 6 | 19 JAN | Forged railway wheel | cracked | plan v2 approved 5 DEC |
 | 7 | 26 JAN | Turbine blade | lacks | Republic Day week |
 | 8 | 2 FEB | Bullet train: India building its own line | cracking, open | only once JR East or NHSRCL confirms the E5 for India; never "why can't it carry passengers" |
-| 9 | 9 FEB | Rare earth magnet, sequel | lacks | |
+| 9 | 9 FEB | MRI magnet | cracking | moved from #4 |
 | 10 | 16 FEB | open: chosen from films 1–9's numbers | – | |
 Weeks are a plan only: each film goes out at 11:00 AM IST once the last has peaked (§15.4). The board of missing parts
 lives inside the films; thumbnails don't share a template (Gemini: banner blindness). Dropped: cataract lens, penicillin,

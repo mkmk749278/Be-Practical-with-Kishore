@@ -23,8 +23,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
   (1.5K impressions, 2.0% CTR), so the main thumbnail was swapped to "SAME POWER?" at about 8:50 PM IST 5 DEC (owner; 2.4% CTR at 25 h), then frozen until the 7 d check.
 - **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
-  motherboard → ATAGS barrel (7–8 min test) → CRGO transformer steel → MRI magnet → Tejas engine sequel → forged wheel →
-  turbine blade (Republic Day week) → bullet train (once confirmed) → rare earth sequel → open slot. It replaces
+  motherboard → Tejas engine sequel (7–8 min test; moved up 12 DEC for the Kaveri-on-Tejas wave) → rare earth sequel →
+  ATAGS barrel → CRGO transformer steel → forged wheel → turbine blade (Republic Day week) → bullet train (once confirmed)
+  → MRI magnet → open slot. It replaces
   defence-first. Release when the last film has peaked: a stalled film frees the slot by day 4–5, a hit holds it 8–10 days.
 - *(Replaced 12 DEC by the series above)* **Defence first until 1,000 subscribers (owner, 5 DEC):** "First we do some defence films till we get subscribers,
   then we do others." Defence films' middle view count is about 14K against about 2K for the rest (Kavach, our one rail
