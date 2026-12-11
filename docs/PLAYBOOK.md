@@ -5,7 +5,47 @@ rule exists, so a session can tell when it applies. Each topic lives in one plac
 belongs to (with its why and date); only lessons that fit no rule go in §16. Never a new doc file. The full earlier
 versions are in `docs/archive/` (05 NOV and 23 NOV); the 2026-11-23 rebuild is recorded in `docs/RECOVERY_2026-11-23.md`.
 
-**Contents** 1 The channel and its audience · 2 Working with the owner · 3 How we make a film · 4 Research ·
+## 0. Three kinds of rule (rule audit, owner, 11 DEC 2026: "always stick to rules, then everything came out same only… where is the creativity?")
+Every rule in this file is one of three kinds. Read a rule by its kind before obeying it.
+
+**A. Hard lines: never bend, whatever the creative gain.**
+1. Facts only from collected sources; every factual line a `claims.csv` row; contested figures attributed; the
+   fresh-facts gate (§8). Creative material is found in the research, never invented.
+2. Honesty labels, licences, `media_manifest.csv`, the ≤ 5 s credited excerpt rule (§8, §11).
+3. No realistic or photoreal AI images or video; YouTube's AI answer stays No; no fakes of real people or voices (§8).
+4. Respect for India and every community; tragedies with dignity; never blame our own engineers (§5.1, §8).
+5. The owner's gates and decisions: plan with title and thumbnails, narration, audio, cut; ask before anything paid,
+   outward-facing or destructive; polished only, never a draft to the owner (§2, §3).
+6. Production decisions the owner made: the voice (Akash, `config/voice.yaml`) recorded by the owner in the app and
+   enhanced on Modal; banned sounds and tics (`...`, "Hmm", "Haha", spoken labels); English only; the one subscribe
+   ask at the end and no mid-film ask; the fixed sign-off; thumbnails from Gemini; Claude uploads; no new Shorts
+   unless the owner asks.
+7. The studio's safety: secrets, backups, render caps, one working session, times in IST (§2, §14).
+
+**B. Proven needs: what our own numbers show the viewer needs. Stated as a need, never as wording or a shape.**
+1. **He feels a gap before he clicks:** something India has or should have, and what's missing, still open (§1.4,
+   fit check). How the title and thumbnail make him feel it is free, and must differ from the last films.
+2. **YouTube gets quiet daytime hours to test the film:** 10:30 AM–12:30 PM IST, alone, the last film peaked (§15.4).
+3. **The first 20 seconds tell him this film is going somewhere:** the first frame and sentence keep the thumbnail's
+   promise without paying it; nothing steps back into history or context before 1:00; no reset at 0:45 (§5.3).
+4. **The ending is short:** at most 35 s from the payoff to the sign-off (§5.3).
+5. **It reads on the family TV and the phone** (TV 64% of watch time): the size floors of §9.6.
+How each need is met is a creative choice, and should be met differently every film.
+
+**C. Defaults: everything else.** Every other rule here (the shape of the plan, the ingredients of §1.3, the
+narration habits of §6, the picture and motion numbers of §9, the engines of §10, the music level of §12, the package
+habits of §15) is what has worked so far, a starting point. **A default is broken on purpose whenever a bolder
+choice serves the viewer better:** the break and its reason go in `treatment.md`, and the release is judged on it.
+A default the owner named with a date is changed only with the owner (ask with choices).
+
+**The bet (every film, from 11 DEC 2026):** `plan.md` names one choice this channel has never made, different in
+kind (a shape, a way in, a world on screen, a voice device, a sound), why it serves the viewer, and which default it
+breaks. The owner sees it with the plan. At the 7-day check, `handoff.md` records whether it worked (average view,
+first-minute relative retention, subscribers per 1,000). One bet a film, so we can learn what each one did.
+*Why:* the hard lines protect trust and the proven needs protect reach; neither says what a film looks or sounds
+like. When the defaults were read as hard lines, every film came out the same (owner, 5 DEC and 11 DEC).
+
+**Contents** 0 Three kinds of rule · 1 The channel and its audience · 2 Working with the owner · 3 How we make a film · 4 Research ·
 5 The plan and the story · 6 Narration · 7 Audio and timing · 8 Facts and honesty · 9 The picture · 10 Picture tools ·
 11 Media sourcing · 12 Sound and music · 13 Review · 14 Render, backup and deliver · 15 Package and release ·
 16 Lessons log
@@ -92,8 +132,10 @@ mobile data (§9.6).
 - **Matsya, 24 h (2026-11-14):** CTR 4.7% but 25% average view: a dark-sea thumbnail and an abstract noun didn't travel,
   and retention was the bigger problem.
 
-### 1.3 What our best films did, now rules (watched as an Indian viewer, 2026-11-11; owner agreed)
-The two 50,000-view films won on their words. So every film has:
+### 1.3 What our best films did: ingredients, not a checklist (2026-11-11; owner agreed; kind C since 11 DEC)
+The two 50,000-view films won on their words. These are the ingredients they used. Each film uses the ones its story
+calls for, in its own way; none is required except 9 and 10 (owner decisions, kind A). A film that leaves one out
+says why in `treatment.md`:
 1. **Kishore beside the viewer:** one or two moments in his voice, always the viewer's own objection ("You might ask
    me, Kishore, we built cryogenic engines…"). People subscribe to a person.
 2. **The viewer's own life at the start and the end** ("There's a magnet in your pocket right now").
@@ -132,6 +174,18 @@ from Indian life; never open on an object in a void.
   holds inside defence (a win after a bottleneck). *Why:* views to date, defence middle film about 14K (Tejas 57K,
   catapult 32.5K, Arjun 18K) against about 2K for the rest (Kavach 440, grid about 150); the two defence films that
   stalled (jet engine, Matsya) went out in the evening, so defence goes with the 10:30–11:30 AM release.
+- **The fit check (11 DEC 2026; `scripts/fit_check.py`):** at the plan, before the owner sees the title, and again
+  before upload. (1) **The gap, required, in any words:** the viewer feels that a famous national thing (or one in his hand)
+  lacks something, still open in the present tense; judged from a one-line `--gap` sentence, never from the title's
+  wording, and a title that reads like an earlier one's shape fails §5.2a whatever it scores; a win film keeps the gap open in the title and pays it in the film, never
+  in the title ("…Couldn't Climb. This Can." closed it). (2) A household name, a number, under 45 characters, the
+  topic family (China dependency first, then defence), the 10:30 AM–12:30 PM slot: 5 of 6 to pass. (3) The release is
+  held while the last film is still climbing (every film peaks on day 1–3; a stalled film is spent by day 4–5,
+  so the next can go then; a film still pulling Browse waits, since catapult and API had second waves on days 5–8),
+  and no Short or ad goes out in the same 72 hours. (4) `--opening` on
+  the narration: no step back between 0:15 and 1:00 (§5.3). *Why (retention audit 11 DEC, §4):* every film over 15K had
+  the gap; no film without it passed 10K; four of five films after Arjun left the shape or the slot, while four long
+  films, nine Shorts and ads went out in eight days, and Browse fell from 76K a week to about 2K.
 - **Choose by research, not the list order (owner, 2026-11-23):** before the owner picks, compare the candidates on
   audience demand, what already exists on YouTube, and our edge (§4).
 | # | Film | Mechanism |
@@ -276,7 +330,8 @@ Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-
 ## 5. The plan and the story
 
 ### 5.1 The plan (`plan.md`, the most important step)
-1. **Angles that differ in kind** (3+), the chosen one and why.
+1. **Angles that differ in kind** (3+), the chosen one and why; and **the bet** (§0): one choice this channel has
+   never made, different in kind, why it serves the viewer, and the default it breaks.
 2. **The promise, locked first:** the promise in one sentence (the paradox the viewer will have explained); **the
    title** and 2 alternatives that keep the same promise (§15.2); **the thumbnail concept** and 3+ alternatives (hero,
    visual question, ≤ 3 words, real photo or our render), as written frame descriptions.
@@ -293,6 +348,10 @@ Then the independent plan review (§13.2), the fixes, and a short phone-readable
 promise at the top.
 
 ### 5.1a Trial: feeling, not only physics (owner, 4 DEC 2026; one film, then judged)
+**Result (11 DEC 2026):** the test film was LCH: 2,141 views, average view 2:32, 1.4 subscribers per 1,000, first-
+minute relative retention 0.24 (our lowest), all below the November films. Its 7 PM release and its closed title
+("…Couldn't Climb. This Can.") confound it. Until the owner decides, the shape is one option a plan may choose (kind
+C), never the default shape.
 *Why:* physics alone is a textbook. The films that turned viewers into subscribers were about the viewer's own life
 (API Paradox 5.6 per 1,000); the abstract ones lost them (Matsya 25% average view). Our viewers lived through these
 decades, and people subscribe to people. Gemini proposed "Same Starting Line, Different Choices"; we keep it, fairly
@@ -362,27 +421,42 @@ Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixe
   and attachment, our real problem (§1), needs a voice that surprises.
 
 ### 5.3 Shape and the first minute
-- **The topic sets the length,** about 10–16 minutes as a guide; every minute earns its place.
+- **The topic sets the length,** about 10–16 minutes as a guide; every minute earns its place. **Length test (owner,
+  11 DEC 2026):** the next weekly film runs 7–8 minutes, judged on average view and subscribers per 1,000 at 7 days
+  against the 9–11 min films. *Why:* average view sat at 2:30–4:15 on every film from 8:38 to 13:07 long.
 - **The first minute decides the film** (Studio, 2026-10-17): two thirds of the viewers we lose are gone by 0:45; the
   jet-engine curve fell from 47% to 33% across a welcome line, a logo sting and a title card at 0:25–0:45.
   - **0:00–0:08:** a cold open inside a real moment, motion from the first frame, no logo or greeting. The first frame
     shows the thumbnail's subject; **sentence 1 confirms the thumbnail's promise** (names or points to its object and
     its extreme) without answering it.
-  - **By 0:25 the paradox,** in the title's words. **By 0:45 the open loop:** what the viewer will understand by the
-    end (a named minute must be true in the final cut).
-  - No background, definitions or history in the first two minutes.
+  - **The paradox at 0:18–0:22,** in the title's words: the opening's strongest line sits on the cliff. **By 0:45 the
+    open loop:** what the viewer will understand by the end (a named minute must be true in the final cut).
+  - **No step back before 1:00 (owner, 11 DEC 2026):** from 0:15 to 1:00 the film stays in the present moment and raises
+    the stakes: no history, date, context, list of names or "you'll remember…"; the title's promise is paid at the
+    payoff, never in the first 20 s. No background or definitions in the first two minutes either.
+  - **No reset at 0:45 (owner, 11 DEC 2026):** the cold open flows into chapter 1 with no place or date card and no
+    "Let me take you to…"; a sound or a match cut carries the move, and the new place arrives mid-sentence.
+  - *Why (retention audit, `projects/channel-research/2026-12-11/report.md`):* the first minute is our weakest stretch
+    (relative retention 0.24–0.45 against similar-length videos; the middle holds at 0.35–0.55). On 15 of 17 films one
+    of the three steepest drops falls at 0:18–0:28, exactly where the voice stepped back (LCH −19 points at 0:21 on
+    "You'll remember Kargil, sixteen years earlier", after its promise was paid at 0:16), and a second drop at
+    0:44–0:49 where the cold open reset to a place card (Tejas −17 at 0:46).
 - **The promise check** (on the opening, before the rest is written; result at the top of `narration.md`): (1) from the
   title, thumbnail concept and sentence 1 alone, does a stranger know they clicked the right film? (2) is sentence 1
-  inside a moment, not a topic statement? (3) does the first frame show the thumbnail's subject? (4) paradox by 0:25,
-  loop by 0:45? (5) confirms without answering? (6) do the challenger titles and thumbnails still match sentence 1? A
+  inside a moment, not a topic statement? (3) does the first frame show the thumbnail's subject? (4) paradox at
+  0:18–0:22, loop by 0:45, and from `estimate_vo.py` timings no sentence between 0:15 and 1:00 that steps back? (5) confirms without answering? (6) do the challenger titles and thumbnails still match sentence 1? A
   failure is fixed in the opening, or in the package with the owner.
 - **Chapters of 2–4 minutes,** each a scene with its question, turn, payoff and set piece. A shape that suits the
   formula: the machine at work → the stress it lives under → the bottleneck → why India is stuck → who is solving it →
   what it means today. Every film finds its own order.
 - **The ending:** a climax, then a landing on what it means for India today, on an image and a feeling, never a
-  summary; the saying; who is solving it and the date to watch; the closing line (§1.3). The channel is named only in
+  summary; the saying, then **the subscribe line straight after it**; who is solving it and the date to watch; the
+  question; the closing line (§1.3). **From the payoff to the sign-off at most 35 s (owner, 11 DEC 2026).** *Why:* about
+  half of the viewers still there at 90% leave before the end (kept at the end 0.07–0.23), so the ask came to about one
+  starter in eight; earlier and shorter, more of them hear it. The channel is named only in
   the outro; a small logo bug sits in a corner throughout.
-- **Targets:** ≥ 65% still watching at 0:30, 50% at 1:00, average view ≥ 35%.
+- **Targets:** ≥ 65% still watching at 0:30, 50% at 1:00, relative retention in the first minute ≥ 0.45 (median 0.35
+  on 11 DEC 2026), average view ≥ 35%.
 - **Series:** a film that continues an earlier one reads its script first, keeps its numbers and claims rows, never
   contradicts it, and still stands alone (a 15–25 s recap; glimpses labelled `FROM AN EARLIER FILM`).
 
@@ -1128,7 +1202,8 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   **freeze title, thumbnail and description while a Browse seed wave is running** (impressions still climbing from
   Browse features), whatever the 24-hour rule below says.
 - **At 24 hours:** impressions over 1,500 and CTR under 2.5% → the challenger thumbnail (unless Test & Compare runs).
-- **At 7 and 28 days:** CTR and impressions by source, retention at 0:30 and 1:00 against §5.3, cliffs with what was on
+- **At 7 and 28 days:** CTR and impressions by source, retention at 0:30 and 1:00 and relative retention in the first
+  minute against §5.3 (`scripts/yt_audience.py <dir>`, all long films in one pull), cliffs with what was on
   screen, search terms; **subscribers per 1,000 views** (3 on 2026-11-11; first target 10) and **likes per 100 views**
   (target 2). Read every comment: objections into the next ledger, requests into the topic list, §1.2 updated. Low CTR
   with good retention: the package failed. High CTR with an early cliff: the opening broke the promise.
@@ -1147,7 +1222,7 @@ with a reason.
   win. (The 25 NOV mid-film remote line, "On the T-V? Just press Subscribe with your remote", and the 23 NOV QR phone
   bridge are retired.) Never tell the viewer which arrow to press: the button sits in a different place on
   different TVs.
-- **The landing ask, earned:** after the payoff, tied to what was just given and to the next film, never in an open
+- **The landing ask, earned:** right after the saying (§5.3), tied to what was just given and to the next film, never in an open
   loop, never begging (§1.3 item 9).
 - **No fixed day or time, ever (owner, 2026-11-23):** films go up when ready, usually 3–5 days apart, so no VO,
   comment, description or banner promises "every Sunday" or a clock time. *Why:* a promise the schedule can't keep
