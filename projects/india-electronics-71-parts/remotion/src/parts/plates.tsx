@@ -199,3 +199,30 @@ export const ScanPlates: React.FC<{seqStart: number; dur: number}> = ({seqStart,
 		</AbsoluteFill>
 	);
 };
+
+/** S40-S41 "Green, flat, smaller than your palm… chips… hundreds of little blocks, each smaller than a grain of rice":
+ *  the dolly's three stops, each a Cycles still, joined by pushes and dissolves */
+export const BoardMacro: React.FC<{seqStart: number; dur: number}> = ({seqStart, dur}) => {
+	const G = seqStart + useCurrentFrame();
+	const h = w0(41, 'hundreds');
+	const r = w0(41, 'grain');
+	const b = tw(G, h - 22, h - 4, 0, 1, ez.lin);
+	const c = tw(G, r - 30, r - 10, 0, 1, ez.lin);
+	return (
+		<AbsoluteFill style={{overflow: 'hidden', background: '#060d0d'}}>
+			<Lens z={tw(G, seqStart, h - 4, 1.0, 1.22, ez.lin)} c={[860, 560]}>
+				<P s="board_macro" n="a" />
+			</Lens>
+			<AbsoluteFill style={{opacity: b}}>
+				<Lens z={tw(G, h - 22, r - 10, 1.0, 1.12, ez.lin)} c={[1100, 500]}>
+					<P s="board_macro" n="b" />
+				</Lens>
+			</AbsoluteFill>
+			<AbsoluteFill style={{opacity: c}}>
+				<Lens z={tw(G, r - 30, seqStart + dur, 1.0, 1.1, ez.lin)} c={[700, 520]}>
+					<P s="board_macro" n="c" />
+				</Lens>
+			</AbsoluteFill>
+		</AbsoluteFill>
+	);
+};

@@ -1244,6 +1244,9 @@ def plate_specs(shot):
         return {"cam": None, "plates": [
             {"name": "a", "F": st + 14}, {"name": "bump", "F": W0(132, "uneven") + 36},
             {"name": "spark", "F": W0(132, "touch") + 8}, {"name": "dead", "F": en - 4}]}
+    if shot == "board_macro":  # the dolly's three stops: wide, the chips, a block beside a grain of rice
+        return {"cam": None, "plates": [
+            {"name": "a", "F": st + 10}, {"name": "b", "F": W0(41, "hundreds") - 12}, {"name": "c", "F": en - 10}]}
     if shot == "scan":
         return {"cam": None, "plates": [{"name": "a", "F": st + 40}, {"name": "b", "F": en - 40}]}
     raise ValueError(shot)
