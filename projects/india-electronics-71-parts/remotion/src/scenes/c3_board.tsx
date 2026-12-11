@@ -99,22 +99,22 @@ const Flow: React.FC<{at: number}> = ({at}) => {
 	const pIn = tw(f, t('parts') - 14, t('parts') + 30, 0, 1, ez.cam);
 	const join = tw(f, t('joins') - 6, t('beautifully') + 20, 0, 1, ez.cam);
 	const out = tw(f, t('sells'), t('onward') + 20, 0, 1, ez.cam);
-	const px = 2200 - 1000 * pIn - 380 * join;
-	const py = 330 + 200 * join;
+	const px = 2300 - 1000 * pIn - 420 * join;
+	const py = 450 + 110 * join;
 	return (
 		<Mat zoom={[1.0, 1.03]} dur={400}>
-			<OnMat x={300 + 520 * bIn + 1100 * out} y={560} w={300} h={240} scale={1.3}>
+			<OnMat x={240 + 640 * bIn + 800 * out} y={560} w={300} h={240} scale={2.2}>
 				<Board parts={join} tone={join > 0.5 ? 'amber' : 'steel'} />
 			</OnMat>
 			{join < 1 ? (
 				<>
-					<OnMat x={px} y={py} w={300} h={260} scale={0.9 * (1 - 0.4 * join)} op={1 - join} lift={0.6 * (1 - join)}>
+					<OnMat x={px} y={py} w={300} h={260} scale={1.5 * (1 - 0.4 * join)} op={1 - join} lift={0.6 * (1 - join)}>
 						<Sprite n="caps" w={300} h={260} />
 					</OnMat>
-					<OnMat x={px + 260} y={py + 40} w={250} h={200} scale={0.7 * (1 - 0.4 * join)} rot={8} op={1 - join} lift={0.6 * (1 - join)}>
+					<OnMat x={px + 260} y={py + 40} w={250} h={200} scale={1.2 * (1 - 0.4 * join)} rot={8} op={1 - join} lift={0.6 * (1 - join)}>
 						<Sprite n="tantalum" w={250} h={200} />
 					</OnMat>
-					<OnMat x={px + 120} y={py + 190} w={500} h={200} scale={0.55 * (1 - 0.4 * join)} rot={-5} op={1 - join} lift={0.6 * (1 - join)}>
+					<OnMat x={px + 120} y={py + 190} w={500} h={200} scale={0.95 * (1 - 0.4 * join)} rot={-5} op={1 - join} lift={0.6 * (1 - join)}>
 						<Sprite n="electro" w={500} h={200} />
 					</OnMat>
 				</>
@@ -197,9 +197,9 @@ export const c3: Part = {
 		lab(s0(63), Math.min(s1(63) + 30, s0(64)), 'kinds71', <MatNumber at={w0(63, 'seventy')} x={960} y={930} text="71 kinds · 2025–26" size={120} bold color="#9ec9ea" />),
 		lab(s0(62), Math.min(s1(63) + 30, s0(64)), 'drawer key', <Tag at={w0(62, 'electrical')} x={960} y={70} text="EACH DRAWER: ONE KIND OF ELECTRICAL GOOD" sub="LIT: CHINA SENDS MOST OF OUR IMPORTS" size={40} color="#4f8fc0" />),
 		lab(s0(64), s1(64) + 10, 'flow tags', <>
-			<Tag at={w0(64, 'bare')} x={500} y={200} text="BUY THE BARE BOARD" size={44} color={C.steel} />
-			<Tag at={w0(64, 'parts')} x={1420} y={200} text="BUY THE PARTS" size={44} color={C.steel} />
-			<Tag at={w0(64, 'joins')} x={960} y={850} text="JOIN THEM HERE" size={48} color={C.amber} />
+			<Tag at={w0(64, 'bare')} x={500} y={140} text="BUY THE BARE BOARD" size={44} color={C.steel} />
+			<Tag at={w0(64, 'parts')} x={1420} y={140} text="BUY THE PARTS" size={44} color={C.steel} />
+			<Tag at={w0(64, 'joins')} x={960} y={900} text="JOIN THEM HERE" size={48} color={C.amber} />
 			<Tag at={w0(64, 'sells')} x={1500} y={850} text="SELL IT ON" size={44} color={C.amber} />
 		</>),
 		lab(w0(66, 'joined'), s1(67) + 10, 'joined', <>

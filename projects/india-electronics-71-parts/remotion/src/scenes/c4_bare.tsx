@@ -87,16 +87,16 @@ const FirstPlant: React.FC<{at: number; dur: number}> = ({at, dur}) => {
 	const cer = 0.5 * tw(f, 0, 30, 0, 1);
 	return (
 		<Mat zoom={[1.0, 1.06]} dur={dur}>
-			<OnMat x={400} y={430} w={480} h={270} rot={-6} op={a} lift={1 - a}>
+			<OnMat x={360} y={470} w={480} h={270} scale={1.2} rot={-6} op={a} lift={1 - a}>
 				<Sprite n="film" w={480} h={270} />
 			</OnMat>
-			<OnMat x={880} y={400} w={500} h={200} rot={4} op={b} lift={1 - b}>
+			<OnMat x={905} y={450} w={500} h={200} scale={1.2} rot={4} op={b} lift={1 - b}>
 				<Sprite n="electro" w={500} h={200} />
 			</OnMat>
-			<OnMat x={1270} y={440} w={250} h={200} rot={-3} op={c} lift={1 - c}>
+			<OnMat x={1375} y={480} w={250} h={200} scale={1.2} rot={-3} op={c} lift={1 - c}>
 				<Sprite n="tantalum" w={250} h={200} />
 			</OnMat>
-			<OnMat x={1640} y={430} w={300} h={260} op={cer}>
+			<OnMat x={1705} y={470} w={300} h={260} scale={1.2} op={cer}>
 				<Sprite n="caps" w={300} h={260} />
 			</OnMat>
 		</Mat>
