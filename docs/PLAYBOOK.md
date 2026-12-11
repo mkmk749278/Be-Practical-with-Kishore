@@ -132,6 +132,15 @@ from Indian life; never open on an object in a void.
   holds inside defence (a win after a bottleneck). *Why:* views to date, defence middle film about 14K (Tejas 57K,
   catapult 32.5K, Arjun 18K) against about 2K for the rest (Kavach 440, grid about 150); the two defence films that
   stalled (jet engine, Matsya) went out in the evening, so defence goes with the 10:30–11:30 AM release.
+- **The fit check (11 DEC 2026; `scripts/fit_check.py`):** at the plan, before the owner sees the title, and again
+  before upload. (1) **The gap, required:** a famous national thing (or one in the viewer's hand) and the part or
+  ability it lacks, open in the present tense; a win film keeps the gap open in the title and pays it in the film, never
+  in the title ("…Couldn't Climb. This Can." closed it). (2) A household name, a number, under 45 characters, the
+  topic family (China dependency first, then defence), the 10:30 AM–12:30 PM slot: 5 of 6 to pass. (3) The release is
+  held while the last film is still climbing, and no Short or ad goes out in the same 72 hours. (4) `--opening` on
+  the narration: no step back between 0:15 and 1:00 (§5.3). *Why (retention audit 11 DEC, §4):* every film over 15K had
+  the gap; no film without it passed 10K; four of five films after Arjun left the shape or the slot, while four long
+  films, nine Shorts and ads went out in eight days, and Browse fell from 76K a week to about 2K.
 - **Choose by research, not the list order (owner, 2026-11-23):** before the owner picks, compare the candidates on
   audience demand, what already exists on YouTube, and our edge (§4).
 | # | Film | Mechanism |

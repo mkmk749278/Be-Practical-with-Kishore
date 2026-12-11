@@ -46,3 +46,39 @@ Samsung… Xiaomi…"): the same step back, on the same cliff. Cutting those fou
 splicing, the take stays as recorded) brings the paradox ("And yet the government's own electronics secretary says
 only about twenty two percent…") to 0:21. The brands still show in the picture under the paradox line. The
 narration is approved, so this needs the owner's word.
+
+## 4. Where the 50K audience went (owner, 11 DEC: "why is YouTube not recommending us now?")
+**It was never a following: it was strangers YouTube tested our films on.** Of 246,548 views to date, 2,519 (1%) came
+from subscribers. Views by week, Browse features (home feed) against everything else (`yt_audience`-style pull,
+traffic source by day; the last week has about 2 days of lag):
+
+| Week from | Browse | Suggested | Search | Shorts | Ads | Total | Films out that week |
+|---|---|---|---|---|---|---|---|
+| 26 OCT | 76,151 | 5,375 | 444 | 18 | 0 | 83,895 | Tejas (Wed 10:30 AM), API (Sat 11:30 AM) |
+| 2 NOV | 35,606 | 2,739 | 356 | 9 | 0 | 39,796 | AI (eve), Tata (eve) |
+| 9 NOV | 11,881 | 931 | 327 | 0 | 0 | 13,465 | AIP (11 AM), Matsya (eve) |
+| 16 NOV | 28,364 | 1,926 | 425 | 802 | 0 | 32,123 | Catapult (4:30 PM), Arjun (Sun 10:30 AM) |
+| 23 NOV | 20,818 | 1,630 | 292 | 60 | 0 | 23,265 | PHWR (eve) |
+| 30 NOV | 7,770 | 306 | 616 | 8,802 | 20,671 | 38,701 | Chip fab (4:44 PM), grid (eve), LCH (eve), 9 Shorts, paid ads |
+| 7 DEC | 2,218 | 34 | 60 | 46 | 0 | 2,422 | BrahMos (4:30 PM) |
+
+What made a wave and what didn't (titles scored with `scripts/fit_check.py --history`):
+1. **Every film over 15K has the same title shape: a famous national thing, and the part or ability it lacks**
+   ("30 Tejas Jets Are Ready. Why Can't They Fly?", "₹20,000 Cr Aircraft Carrier Has No Catapult", "Arjun Tanks
+   Have No Engine", "7M Tons of Rare Earths. Why Can't We Make Magnets?", "Medicines Rely on China"). No film without
+   that gap passed 10K. Since Arjun only the chip fab had it, and it was our third chip film, out at 4:44 PM.
+2. **We left the shape:** PHWR told history ("When Canada Abandoned…"), grid was abstract, LCH answered its own gap in
+   the title ("Couldn't Climb. This Can." is a closed story; nothing left to click for), BrahMos was an explainer.
+   The alternate rule (§1.4, a win after a bottleneck) asks win films to keep the tension; LCH's title paid it off.
+3. **We left the slot:** four of the five films since Arjun went out at 4:30 PM or later; the morning films had
+   6–8 hours of tests behind them when the evening crowd came (§3 of the 10 DEC audit).
+4. **We crowded ourselves:** four long films, nine Shorts and an ad campaign in eight days (30 NOV–8 DEC). Each film
+   got a small test and was replaced before it could grow; the Shorts and ads brought 29,000 views from people who
+   watch Shorts, not 10-minute films. Whether that muddied who YouTube thinks our viewer is can't be measured; the
+   timing fits.
+5. **Not the cause:** retention. The hits kept no better in their first minute (Tejas 0.31, rare earths 0.27) than the
+   stalls; the package and the slot made the waves, the opening (§1 above) decides how far they go.
+
+**What comes back:** a gap title on a famous national thing, out at 11:00 AM, alone (no Short or ad near it), with the
+last film peaked. The electronics film fits that shape ("Your Phone Is Made in India. Its Motherboard Isn't.":
+household, gap, dependency family; it misses a number and is 51 characters, the owner's choice).
