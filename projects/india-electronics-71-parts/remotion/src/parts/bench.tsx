@@ -98,6 +98,13 @@ const SpriteImg: React.FC<{n: string; w: number; h: number; op?: number; glow?: 
 	/>
 );
 
+/** any rendered part by name, at a box size (S111: the capacitor kinds) */
+export const Sprite: React.FC<{n: string; w: number; h: number; op?: number}> = ({n, w, h, op}) => (
+	<div style={{position: 'relative', width: w, height: h}}>
+		<SpriteImg n={n} w={w} h={h} op={op} />
+	</div>
+);
+
 /** the phone's back cover, from above (generic: no brand); `sticker` fades in its Made in India label */
 export const PhoneBack: React.FC<{w?: number; h?: number; sticker?: number}> = ({w = 380, h = 780, sticker = 0}) => (
 	<div style={{position: 'relative', width: w, height: h}}>

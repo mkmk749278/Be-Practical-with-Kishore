@@ -62,11 +62,11 @@
   {
    "track": "Legacy",
    "from": "s:163-0.5",
-   "to": "end",
+   "to": "end+2.0",
    "offset": 0,
    "fade_in": 1.5,
-   "fade_out": 2.5,
-   "why": "the score, the calendar, the saying, the sign-off"
+   "fade_out": 3.0,
+   "why": "the score, the calendar, the saying, the sign-off; runs to the picture's last frame (r01: 2 s of silence and a still frame at the end)"
   }
  ],
  "rooms": [

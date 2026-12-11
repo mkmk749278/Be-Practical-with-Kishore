@@ -1,7 +1,7 @@
 import React from 'react';
-import {useCurrentFrame} from 'remotion';
+import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import type {Part} from '../Film';
-import {Board, CoinTower, Drawers, Mat, MatNumber, MidFrame, OnMat, Pencil, Tag, Tray} from '../parts/bench';
+import {Board, CoinTower, Drawers, Mat, MatNumber, MidFrame, OnMat, Pencil, Sprite, Tag, Tray} from '../parts/bench';
 import {ez, Label, Place, tw} from '../parts/kit';
 import {C, F} from '../theme';
 import {s0, s1, w0} from '../timing';
@@ -48,6 +48,29 @@ const BoardShot: React.FC<{at: number; dur: number; strip?: number; lift?: numbe
 	);
 };
 
+/** S45: the board rides through the reflow oven: it slides under a band of heat; the solder catches the glow (r01 2:17
+ *  had factory footage with no oven in it) */
+const Oven: React.FC<{at: number; dur: number}> = ({at, dur}) => {
+	const f = useCurrentFrame();
+	const x = tw(f, 0, dur, 520, 1380, ez.lin);
+	const heat = tw(f, rel(w0(45, 'oven'), at) - 20, rel(w0(45, 'oven'), at) + 20, 0, 1, ez.arrive);
+	const flow = tw(f, rel(w0(45, 'solder'), at), rel(w0(45, 'flows'), at) + 30, 0, 1, ez.cam);
+	const flicker = 0.92 + 0.08 * Math.sin(f / 5) * Math.sin(f / 11);
+	return (
+		<Mat zoom={[1.9, 2.05]} dur={dur} lamp={[960, 540]}>
+			<OnMat x={x} y={540} w={300} h={240}>
+				<Board glowCaps={0.6 * flow} />
+			</OnMat>
+			<AbsoluteFill
+				style={{
+					background: `radial-gradient(ellipse 360px 900px at 960px 540px, rgba(255,120,40,${0.55 * heat * flicker}), rgba(255,90,30,${0.18 * heat}) 45%, transparent 75%)`,
+					mixBlendMode: 'screen',
+				}}
+			/>
+		</Mat>
+	);
+};
+
 /** S48-S49: phone boards sold to China, one year to the next (E09; 40x is OUR CALCULATION, E38) */
 const Forty: React.FC<{at: number}> = ({at}) => (
 	<Mat zoom={[1.0, 1.05]} dur={600}>
@@ -71,19 +94,30 @@ const DrawerShot: React.FC<{at: number}> = ({at}) => {
 const Flow: React.FC<{at: number}> = ({at}) => {
 	const f = useCurrentFrame();
 	const t = (w: string, n = 0) => rel(w0(64, w, n), at);
-	const bIn = tw(f, t('bare') - 10, t('bare') + 30, 0, 1, ez.cam);
-	const pIn = tw(f, t('parts') - 10, t('parts') + 30, 0, 1, ez.cam);
+	// the bare board is already sliding in on the first frame (r01 3:13: an empty mat until "bare")
+	const bIn = tw(f, 0, t('bare') + 24, 0, 1, ez.cam);
+	const pIn = tw(f, t('parts') - 14, t('parts') + 30, 0, 1, ez.cam);
 	const join = tw(f, t('joins') - 6, t('beautifully') + 20, 0, 1, ez.cam);
 	const out = tw(f, t('sells'), t('onward') + 20, 0, 1, ez.cam);
+	const px = 2200 - 1000 * pIn - 380 * join;
+	const py = 330 + 200 * join;
 	return (
 		<Mat zoom={[1.0, 1.03]} dur={400}>
-			<OnMat x={-200 + 1160 * bIn + 900 * out} y={560} w={300} h={240} scale={1.3}>
+			<OnMat x={-260 + 1080 * bIn + 1000 * out} y={560} w={300} h={240} scale={1.3}>
 				<Board parts={join} tone={join > 0.5 ? 'amber' : 'steel'} />
 			</OnMat>
-			{pIn > 0 && join < 1 ? (
-				<OnMat x={2100 - 1140 * pIn} y={330 + 230 * join} w={300} h={240} scale={1.3 * (1 - join * 0.05)} op={1 - join} lift={0.6 * (1 - join)}>
-					<Board parts={1} bare={0} tone="steel" seed="mb" />
-				</OnMat>
+			{join < 1 ? (
+				<>
+					<OnMat x={px} y={py} w={300} h={260} scale={0.9 * (1 - 0.4 * join)} op={1 - join} lift={0.6 * (1 - join)}>
+						<Sprite n="caps" w={300} h={260} />
+					</OnMat>
+					<OnMat x={px + 260} y={py + 40} w={250} h={200} scale={0.7 * (1 - 0.4 * join)} rot={8} op={1 - join} lift={0.6 * (1 - join)}>
+						<Sprite n="tantalum" w={250} h={200} />
+					</OnMat>
+					<OnMat x={px + 120} y={py + 190} w={500} h={200} scale={0.55 * (1 - 0.4 * join)} rot={-5} op={1 - join} lift={0.6 * (1 - join)}>
+						<Sprite n="electro" w={500} h={200} />
+					</OnMat>
+				</>
 			) : null}
 		</Mat>
 	);
@@ -122,7 +156,7 @@ export const c3: Part = {
 		ft(w0(43, 'machine'), 'sy_head', {}),
 		ft(w0(44, 'reel'), 'sy_reel', {}),
 		ft(w0(44, 'drops'), 'sy_parts', {}),
-		ft(s0(45), 'sy_floor2', {}),
+		mk(s0(45), 'oven', (dur) => <Oven at={s0(45)} dur={dur} />),
 		mk(w0(45, 'every'), 'lock', (dur) => <BoardShot at={w0(45, 'every')} dur={dur} glow={12} tone="none" z={[2.5, 2.7]} />, {tag: ''}),
 		ft(s0(46), 'sy_women', {}),
 		ft(s0(47), 'sy_line', {}),

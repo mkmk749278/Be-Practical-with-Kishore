@@ -1,7 +1,7 @@
 import React from 'react';
 import {useCurrentFrame} from 'remotion';
 import type {Part} from '../Film';
-import {Board, Mat, MatNumber, OnMat, Tag, Tray, Washers} from '../parts/bench';
+import {Board, Mat, MatNumber, OnMat, Sprite, Tag, Tray, Washers} from '../parts/bench';
 import {Bucket} from '../parts/cap';
 import {Count, ez, Label, Place, tw} from '../parts/kit';
 import {LL, MapScene} from '../parts/map';
@@ -70,6 +70,33 @@ const CapsGlow: React.FC<{at: number}> = ({at}) => {
 		<Mat zoom={[2.6, 3.0]} dur={200}>
 			<OnMat x={960} y={540} w={300} h={240}>
 				<Board glowCaps={g} />
+			</OnMat>
+		</Mat>
+	);
+};
+
+/** S111-S112: India's first plant for small capacitors covers film, power and tantalum types: each lands on its word;
+ *  the ceramic kind lies apart, dim, for S113 (r01 had AT&S board footage here) */
+const FirstPlant: React.FC<{at: number; dur: number}> = ({at, dur}) => {
+	const f = useCurrentFrame();
+	const land = (g: number) => tw(f, rel(g, at), rel(g, at) + 26, 0, 1, ez.arrive);
+	const a = land(w0(111, 'first'));
+	const b = land(w0(111, 'plant'));
+	const c = land(w0(111, 'small'));
+	const cer = 0.5 * tw(f, 0, 30, 0, 1);
+	return (
+		<Mat zoom={[1.0, 1.06]} dur={dur}>
+			<OnMat x={400} y={430} w={480} h={270} rot={-6} op={a} lift={1 - a}>
+				<Sprite n="film" w={480} h={270} />
+			</OnMat>
+			<OnMat x={880} y={400} w={500} h={200} rot={4} op={b} lift={1 - b}>
+				<Sprite n="electro" w={500} h={200} />
+			</OnMat>
+			<OnMat x={1270} y={440} w={250} h={200} rot={-3} op={c} lift={1 - c}>
+				<Sprite n="tantalum" w={250} h={200} />
+			</OnMat>
+			<OnMat x={1640} y={430} w={300} h={260} op={cer}>
+				<Sprite n="caps" w={300} h={260} />
 			</OnMat>
 		</Mat>
 	);
@@ -166,7 +193,7 @@ export const c4: Part = {
 		mk(s0(107), 'bucket', (dur) => <Mat zoom={[1.0, 1.04]} dur={dur}><Bucket at={0} smooth={rel(w0(108, 'smooth'), s0(107)) - 30} /></Mat>),
 		ft(s0(109), 'hands_phone', {grade: 'warm', startAt: 9}),
 		ft(s0(110), 'mu_phone', {}),
-		ft(s0(111), 'at_inspect', {}),
+		mk(s0(111), 'first plant', (dur) => <FirstPlant at={s0(111)} dur={dur} />),
 		mk(w0(113, 'not'), 'none ceramic', () => <NoneCeramic at={w0(113, 'not')} />, {tag: ''}),
 		mk(s0(116), 'dholera', () => <MapScene keys={dhKeys(s0(116))} pins={[{ll: LL.dholera, at: w0(116, 'dholera') - s0(116) + 12, label: 'Dholera', sub: 'TATA CHIP PLANT · BEING BUILT', side: 'right', color: C.steel}]} />, {tag: ''}),
 		mk(s0(117), 'chip vs', () => <ChipVs />),

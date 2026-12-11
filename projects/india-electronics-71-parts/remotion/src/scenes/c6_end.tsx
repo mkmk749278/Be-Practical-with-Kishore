@@ -2,10 +2,10 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import type {Part} from '../Film';
 import {Battery, Board, CoinGrid, CoinTower, Mat, MatNumber, MidFrame, OnMat, PhoneBack, Tag, Tray, Washers, type Verdict} from '../parts/bench';
-import {ez, Label, Place, tw, useSpring} from '../parts/kit';
+import {Clip, ez, Label, Place, tw, useSpring} from '../parts/kit';
 import {C, F} from '../theme';
 import {s0, s1, w0} from '../timing';
-import {ft, hero, lab, mk, NTS, rel, shot} from './common';
+import {CR, ft, hero, lab, mk, NTS, rel, shot} from './common';
 
 // S119-S143 inside one capacitor; S144-S162 the machines; S163-S196 the score, the saying, the date, the sign-off.
 
@@ -26,18 +26,25 @@ const TrayAt: React.FC<{at: number; marks: [Verdict, number][]; held: number[]; 
 );
 
 /** S154: the secretary's words as published (E17), on paper on the mat */
-const Quote: React.FC<{at: number; dur: number}> = ({dur}) => (
-	<Mat zoom={[1.0, 1.06]} dur={dur}>
-		<OnMat x={960} y={500} w={1460} h={420} rot={-1.5}>
-			<div style={{width: 1460, height: 420, background: C.paper, padding: '50px 80px', boxSizing: 'border-box'}}>
-				<div style={{fontFamily: F.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 64, color: '#262626', lineHeight: 1.2}}>
-					“…opportunities remain open, particularly in capital equipment…”
+const Quote: React.FC<{at: number; dur: number}> = ({dur}) => {
+	// over a machine cell being built (r01 7:31: six seconds of a paper card on an empty mat)
+	const f = useCurrentFrame();
+	const k = tw(f, 14, 40, 0, 1, ez.arrive);
+	return (
+		<AbsoluteFill>
+			<Clip name="te_robot" dur={dur} from={[1.04, 0, 0]} to={[1.12, -30, 0]} />
+			<AbsoluteFill style={{background: 'linear-gradient(180deg, transparent 35%, rgba(4,16,15,0.55) 100%)'}} />
+			<div style={{position: 'absolute', left: 230, top: 560 + (1 - k) * 30, width: 1460, opacity: k, transform: 'rotate(-1deg)', boxShadow: '10px 16px 30px rgba(0,10,10,0.55)'}}>
+				<div style={{background: C.paper, padding: '40px 70px', boxSizing: 'border-box'}}>
+					<div style={{fontFamily: F.serif, fontStyle: 'italic', fontWeight: 500, fontSize: 60, color: '#262626', lineHeight: 1.2}}>
+						“…opportunities remain open, particularly in capital equipment…”
+					</div>
+					<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 34, color: '#5a5f62', marginTop: 26}}>S. KRISHNAN, ELECTRONICS SECRETARY · MARCH 2026 · AS PUBLISHED BY PIB</div>
 				</div>
-				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 36, color: '#5a5f62', marginTop: 34}}>S. KRISHNAN, ELECTRONICS SECRETARY · MARCH 2026 · AS PUBLISHED BY PIB</div>
 			</div>
-		</OnMat>
-	</Mat>
-);
+		</AbsoluteFill>
+	);
+};
 
 /** S158-S159, S189: a desk calendar on the mat, the page that matters */
 const Calendar: React.FC<{dur: number; flip?: number}> = ({dur, flip = 0}) => {
@@ -107,11 +114,9 @@ const Six: React.FC<{dur: number}> = ({dur}) => (
 
 /** S191-S194: the closed phone on the bench; the tray beside it, one part still in the machines slot */
 const Close: React.FC<{dur: number}> = ({dur}) => (
-	<Mat zoom={[1.0, 1.08]} dur={dur}>
-		<OnMat x={560} y={650} w={380} h={780} scale={0.62} rot={-5}>
-			<PhoneBack sticker={1} />
-		</OnMat>
-		<Tray x={900} y={560} scale={0.62} marks={[['tick', -100], ['half', -100], ['coming', -100], ['not', -100], ['start', -100]]} held={[-1, -1, -1, -1, -100]} hilite={4} />
+	// the tray at full size with every part in its slot (r01 9:15: slots empty, labels 19 px at 0.62 scale)
+	<Mat zoom={[1.0, 1.08]} dur={dur} ox="50% 60%">
+		<Tray x={182} y={430} marks={[['tick', -100], ['half', -100], ['coming', -100], ['not', -100], ['start', -100]]} held={[-100, -100, -100, -100, -100]} hilite={4} />
 	</Mat>
 );
 
@@ -132,15 +137,17 @@ const SubscribePill: React.FC<{at: number; press: number}> = ({at, press}) => {
 const SignOff: React.FC<{dur: number}> = ({dur}) => {
 	const f = useCurrentFrame();
 	const k = tw(f, 10, 50, 0, 1, ez.arrive);
-	const out = tw(f, dur - 40, dur, 1, 0, ez.leave);
+	const out = tw(f, dur - 60, dur, 1, 0, ez.leave);
+	// the phone keeps turning under the name to the last frame (r01: a 3.9 s still frame in silence)
+	const rot = tw(f, 0, dur, -9, 3, ez.lin);
 	return (
 		<AbsoluteFill style={{opacity: out}}>
-			<Mat zoom={[1.04, 1.1]} dur={dur} lamp={[960, 500]}>
-				<OnMat x={960} y={560} w={380} h={780} scale={0.5} rot={-4} op={0.5}>
-					<PhoneBack />
+			<Mat zoom={[1.0, 1.16]} dur={dur} lamp={[960, 500]}>
+				<OnMat x={960} y={560} w={380} h={780} scale={0.55} rot={rot} op={0.75}>
+					<PhoneBack sticker={1} />
 				</OnMat>
 			</Mat>
-			<AbsoluteFill style={{background: 'rgba(4,16,15,0.55)'}} />
+			<AbsoluteFill style={{background: 'rgba(4,16,15,0.5)'}} />
 			<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: k}}>
 				<Img src={staticFile('brand/logo_square.png')} style={{width: 120, height: 120, borderRadius: 999, marginBottom: 28}} />
 				<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 88, color: C.ink, letterSpacing: 4}}>Be Practical with Kishore</div>
@@ -178,9 +185,10 @@ export const c6: Part = {
 		ft(s0(148), 'mu_bake', {startAt: 1.5}),
 		ft(s0(149), 'sy_head', {startAt: 1}),
 		ft(s0(150), 'at_drill2', {}),
-		ft(s0(151), 'sy_mach', {startAt: 1}),
-		ft(s0(152), 'sy_floor2', {startAt: 0.5}),
-		mk(s0(154), 'quote', (dur) => <Quote at={s0(154)} dur={dur} />, {tag: ''}),
+		ft(s0(151), 'te_pneu', {}),
+		ft(s0(152), 'at_awp', {}),
+		ft(w0(153, 'walk'), 'at_op', {}),
+		shot(s0(154), 'quote', (dur) => <Quote at={s0(154)} dur={dur} />, {credit: CR.teal}),
 		ft(s0(155), 'te_build', {}),
 		ft(w0(155, 'titan'), 'te_cam', {}),
 		ft(s0(156), 'te_woman', {}),
@@ -199,7 +207,7 @@ export const c6: Part = {
 		ft(s0(173), 'hands_phone', {grade: 'warm', startAt: 3}),
 		mk(s0(174), 'label', (dur) => <Mat zoom={[1.4, 1.9]} dur={dur} ox="50% 78%"><OnMat x={960} y={540} w={380} h={780}><PhoneBack sticker={1} /></OnMat></Mat>, {tag: ''}),
 		mk(s0(176), 'parts inside', (dur) => <Mat zoom={[2.4, 2.6]} dur={dur}><OnMat x={960} y={540} w={300} h={240}><Board tone="steel" /></OnMat></Mat>, {tag: ''}),
-		ft(w0(178, 'work'), 'sy_women', {startAt: 0.5}),
+		ft(w0(178, 'work'), 'at_woman', {}),
 		ft(s0(179), 'at_team', {}),
 		mk(s0(180), 'honest', (dur) => <Honest at={s0(180)} dur={dur} />, {tag: ''}),
 		mk(s0(183), 'saying', (dur) => <Saying dur={dur} />, {tag: ''}),
