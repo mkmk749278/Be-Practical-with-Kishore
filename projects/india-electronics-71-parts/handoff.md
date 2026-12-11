@@ -101,3 +101,18 @@
   references), proof cards with highlighted quotes, the dark-desk Blender heroes framed tight (10-frame Modal bench and
   cost first), a gentle shared footage grade, the 20 s watch-next bridge, audits, the 720p r02, the Gemini eye-audit.
   No 4K before that.
+
+## 11 DEC ~5:40 PM IST: r02 build (sound, bridge, 2.5D heroes)
+- Done: sound weight (`sound/score.json`: a sub bed, eleven low hits, four suck-outs, bus high-pass 30 Hz; mix −14.1 LUFS,
+  sub < 60 Hz −18.7 dB, 594.767 s, on Drive `mix/mix.wav`); the Quote card enlarged with a marker sweep; the factory
+  grade with a top and bottom shade; the 20 s watch-next bridge (`c6_end.tsx` `WatchNext`, the TV plays our own
+  rare-earths film, `next_magnet.mp4` on Drive `render-media/clips`; **at upload, place the end-screen video element over
+  the TV**); the flow and first-plant shots enlarged.
+- **Modal is disabled** (workspace disabled after the free credit; the scan bench run failed with "workspace disabled").
+  Owner: "Why not 2.5D?" So the four missing heroes (laid_out, stack, mlcc_c, scan) are now **Cycles plates rendered once
+  on the session CPU** (`PLATES=1 … electronics_hero.py --shot <s>`; `PLATES_ONLY=a,b` re-renders some), summarised by
+  `scripts/plates_meta.py` into `remotion/src/plates.json` and moved in `remotion/src/parts/plates.tsx`. Plates live in
+  Drive `render-media/plates/` (runners pull them with the rest). The six older hero clips are graded into the dark desk
+  in `kit.tsx` `Hero`. For the 4K master, re-render the plates at twice the size while the owner reviews r02.
+- E12 (MLCC imports, unverified) is used nowhere: moved to `research_unused_claims.csv`; the facts gate passes.
+- Next: plates final → stills check → upload → 720p r02 on the runners → our review → Gemini cut-audit → **Gate 4, stop**.
