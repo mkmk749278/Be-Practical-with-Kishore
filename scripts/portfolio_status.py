@@ -2,9 +2,11 @@
 """Live numbers for every YouTube channel we hold a token for, and the last commit of every active repo, as a
 markdown table for the Opportunity Radar's "Where we are" (owner, 12 DEC 2026). Read-only.
 Usage: python3 scripts/portfolio_status.py [repos_dir]   (repos cloned under repos_dir, default /home/user/mkmk749278)
+Also appends one row per channel per day to projects/radar/scorecard.csv (date, channel, subscribers, views, videos),
+so the radar can measure growth day by day; upload it with the radar files.
 Personal-finance repos are never read (Credit-cards: private identity and debt records).
 """
-import json, os, subprocess, sys, urllib.parse, urllib.request
+import csv, datetime, json, os, subprocess, sys, urllib.parse, urllib.request
 
 TOKENS = ["BEPRACTICALWITHKISHORE", "MARGINOFERROR", "THEMECHANICALPARADOX", "BEPRACTICALWITHKISHORETELUGU"]
 REPOS = ["360-v2", "lumin-app", "360ce-ops", "lumin-studio", "margin-of-error", "the-mechanical-paradox", "caiib",
@@ -41,6 +43,17 @@ def main():
             last = get(t, "https://www.googleapis.com/youtube/v3/playlistItems", part="snippet", playlistId=up,
                        maxResults=1).get("items", [])
             s = c["statistics"]
+            log = os.path.join(os.path.dirname(__file__), "..", "projects", "radar", "scorecard.csv")
+            new = not os.path.exists(log)
+            today = datetime.date.today().isoformat()
+            rows = list(csv.reader(open(log))) if not new else []
+            if not any(r[:2] == [today, c["snippet"]["title"].replace(chr(10), " ")] for r in rows):
+                with open(log, "a", newline="") as f:
+                    w = csv.writer(f)
+                    if new:
+                        w.writerow(["date", "channel", "subscribers", "views", "videos"])
+                    w.writerow([today, c["snippet"]["title"].replace(chr(10), " "), s["subscriberCount"], s["viewCount"],
+                                s["videoCount"]])
             print(f"| {c['snippet']['title'].replace(chr(10), ' ')} | {int(s['subscriberCount']):,} | "
                   f"{int(s['viewCount']):,} | {s['videoCount']} | {last[0]['snippet']['publishedAt'][:10] if last else '-'} |")
         except Exception as e:

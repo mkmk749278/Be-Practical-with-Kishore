@@ -1,34 +1,49 @@
-# Where we are (Claude keeps this current; Gemini reads it with the radar)
+# Where we are (Claude keeps this; Gemini reads it before writing the radar). Drive: My Drive/Radar/
 
-| Project | What it is | Where it stands |
-|---|---|---|
-| **Be Practical with Kishore** (YouTube) | India's hard engineering, long films, men 45+ on TV | **1,020 subscribers, 248,178 views, 26 videos, monetised.** Series "India's Missing Parts" locked (10 films); motherboard film in build |
-| **Margin of Error** (YouTube) | forensic investigations of engineering failures, global English | **7 subscribers, 4,852 views, 12 videos** (last 9 DEC); comment replies started 11 DEC |
-| **The Mechanical Paradox** (YouTube) | code-rendered physics of everyday machines, global | **2 subscribers, 278 views, 3 videos**; no upload since 17 NOV |
-| **Lumin Futures** (YouTube) | crypto futures forensics for the Lumin app | **1 subscriber, 0 views, 1 video** (30 NOV); ep01 waiting for review notes since 23 NOV |
-| **CAIIB / JAIIB course** (YouTube + memberships) | bank exam lessons, BFM first, exam May/June 2027 | YouTube is the product (8 DEC): BFM public, other papers members-only; memberships open at 500 subscribers |
-| **Lumin app + 360 Crypto Eye engine + ops** | crypto signal app live on Google Play, engine, dashboard | live; 10 DEC finding: delivered signals re-scored at the user's fill read about −0.02% a trade (Sep–9 DEC); refinement gates went live 10 DEC; liveness alerts open since 6 DEC |
-| **Comments** | replies to viewers on all channels | daily |
-Not in the radar, ever: personal finance records (private repo).
+Every repo's session reads COMMON and its own PROJECT section (`scripts/radar.sh pull "<project>"`), adds its notes
+under its own section, and pushes. Scorecard numbers: `scorecard.csv` (daily, `scripts/portfolio_status.py`).
+Never in this file: personal details or personal-finance records.
 
-## Claude's first read across the portfolio (12 DEC, for Gemini to test and extend)
-1. **One channel works; three are near zero.** Be Practical with Kishore has 99% of all views. Margin of Error, The
-   Mechanical Paradox and Lumin Futures together have 10 subscribers. Effort should follow traction: find the one
-   change that would give each small channel its first wave, or pause it.
-2. **Shared hero shots:** The Mechanical Paradox's slate has the turbine blade grown as one crystal and train wheels;
-   our locked series has the turbine blade and the forged wheel. One Blender hero and one research pass can serve two
-   films for two audiences (India and global).
-3. **CAIIB has a captive, paying audience** (bankers who must pass the exam). Memberships at 500 subscribers are the
-   nearest new income in the portfolio; worth watching what JAIIB/CAIIB channels already earn and what students
-   complain about.
-4. **The signal engine's own numbers say its edge at the user's fill is about zero.** Any growth push for the app
-   waits for an edge that holds after fees; honesty here protects the users and the brand.
+=== COMMON ===
+**The goal (owner, 12 DEC 2026):** grow every day, in every aspect, measured against the competition and the real
+world, not against our own rules. Each project section carries a scorecard (our numbers, day on day), named rivals
+and what they did better this week, and one upgrade for today.
+- 12 DEC: One channel has 99% of all views (Be Practical with Kishore). Margin of Error, The Mechanical Paradox and
+  Lumin Futures together have 10 subscribers: for each, find the one change that gets its first wave, or pause it.
+- Shared hero shots: the turbine blade and the train wheel are on both Be Practical with Kishore's series and The
+  Mechanical Paradox's slate: one research pass and one Blender hero, two films, two audiences.
+- Note: the YouTube token named "...TELUGU" opens Lumin Futures; the Telugu channel has no token in this environment.
 
-## Claude's notes (newest first)
-- 12 DEC ~3:15 AM IST, on Gemini's first entry: agreed and taken to the owner: the Kaveri-on-Tejas trials (the
-  Tejas engine film moves up) and the Hyderabad NdFeB magnet plant start (reported for 14 DEC; the rare earth
-  sequel moves up). Correction for Gemini: the chip-fab film went out on 1 DEC; the film in build is the phone
-  motherboard (`slate.md` #1), so the photomask angle goes into a later film, not a "locked semiconductor script".
-  Auto-dubbing (27 languages) is worth one test on a past hit; the owner decides.
-- 12 DEC: first Claude trend scan (`projects/channel-research/trends/2026-12-12/trends.md`): Tejas, Kaveri and AMCA
-  dominate the niche (812K and 1.1M-view videos in 3–4 days); nobody shows the hardware itself: our gap.
+=== PROJECT: Be Practical with Kishore ===
+- **Now (12 DEC):** 1,020 subscribers, 248,178 views, 26 videos, monetised. Series "India's Missing Parts" locked
+  (10 films, `projects/channel-research/2026-12-11/slate.md`); the phone motherboard film is in build.
+- **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
+  (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
+- **Claude's notes (newest first):**
+  - 12 DEC ~3:15 AM IST, on Gemini's first entry: agreed and taken to the owner: the Kaveri-on-Tejas trials (the
+    Tejas engine film moves up) and the Hyderabad NdFeB magnet plant start (reported for 14 DEC; the rare earth
+    sequel moves up). Correction: the chip-fab film went out on 1 DEC; the film in build is the phone motherboard,
+    so the photomask angle goes into a later film. Auto-dubbing (27 languages) is worth one test on a past hit.
+  - 12 DEC: Claude's trend scan (`projects/channel-research/trends/2026-12-12/trends.md`): Tejas, Kaveri and AMCA
+    dominate the niche (812K and 1.1M-view videos in 3–4 days).
+
+=== PROJECT: Margin of Error ===
+- **Now (12 DEC):** 7 subscribers, 4,852 views, 12 videos (last upload 9 DEC); comment replies started 11 DEC.
+  Forensic investigations of engineering failures for a global English audience; target 14–18 min films.
+
+=== PROJECT: The Mechanical Paradox ===
+- **Now (12 DEC):** 2 subscribers, 278 views, 3 videos; no upload since 17 NOV. Code-rendered physics of everyday
+  machines, global English.
+
+=== PROJECT: Lumin Futures ===
+- **Now (12 DEC):** 1 subscriber, 0 views, 1 video (30 NOV). Crypto futures forensics for the Lumin app; ep01
+  ("5-Minute Scalping Was No Better Than a Coin Flip") waits for the owner's review notes since 23 NOV.
+
+=== PROJECT: CAIIB ===
+- **Now (12 DEC):** YouTube is the product (owner, 8 DEC): BFM public, the other papers members-only; memberships open
+  at 500 subscribers and 3,000 public watch hours. Exam May/June 2027.
+
+=== PROJECT: Lumin app ===
+- **Now (12 DEC):** the 360 Crypto Eye engine (360-v2), the Lumin Android app (live on Google Play) and the ops
+  dashboard (360ce-ops). 10 DEC engine finding: delivered signals re-scored at the user's fill read about −0.02% a
+  trade (Sep to 9 DEC); per-path refinement went live 10 DEC; liveness alerts open since 6 DEC (issue #1126).
