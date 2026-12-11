@@ -6,7 +6,7 @@ footage. Freezes (480p, n=0.002, d=1.5): two. Frames read every 3 s against the 
 
 | Issue | Time · shot | Fix |
 |---|---|---|
-| Frozen 1.6 s: the drawer grid holds between its two lightings | 3:08 · drawers | push 1.0 → 1.14 over the shot |
+| Frozen 1.6 s: the drawer grid holds between its two lightings | 3:08 · drawers | push over the whole shot (re-render: the push still stopped at frame 500 of 781; fixed in code for r03) |
 | Frozen 2.5 s: the sign-off card | 9:29–9:33 · sign-off | the name and logo grow 0.97 → 1.05 |
 | Void, 7 s: two tags on a bare mat until "motherboard" | 0:48–0:55 · both true | the phone lies between the two numbers, dims on "value", gives way to its board |
 | The Xiaomi line covers the Noida pin | 0:34 · brands map | moved over the Arabian Sea |

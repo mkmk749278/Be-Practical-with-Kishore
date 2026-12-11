@@ -81,11 +81,11 @@ const Forty: React.FC<{at: number}> = ({at}) => (
 );
 
 /** S61-S63: the organiser: one drawer per kind of electrical good; lit = China sends most of our imports */
-const DrawerShot: React.FC<{at: number}> = ({at}) => {
+const DrawerShot: React.FC<{at: number; dur: number}> = ({at, dur}) => {
 	const f = useCurrentFrame();
 	const lit = f < rel(s0(63), at) ? 44 : 71;
 	return (
-		<Mat zoom={[1.0, 1.14]} dur={500}>
+		<Mat zoom={[1.0, 1.16]} dur={dur}>
 			<Drawers x={300} y={170} cols={16} n={96} lit={lit} litAt={f < rel(s0(63), at) ? rel(w0(62, 'forty'), at) - 30 : rel(w0(63, 'seventy'), at) - 50} dur={50} cw={74} ch={46} />
 		</Mat>
 	);
@@ -167,7 +167,7 @@ export const c3: Part = {
 		ft(w0(50, 'machines'), 'sy_feeder', {}),
 		ft(s0(51), 'sy_line2', {}),
 		mk(s0(53), 'hold on', (dur) => <BoardShot at={s0(53)} dur={dur} z={[2.3, 2.8]} strip={rel(w0(55, 'bare'), s0(53))} lift={rel(s0(56), s0(53))} />, {tag: ''}),
-		mk(s0(61), 'drawers', () => <DrawerShot at={s0(61)} />, {tag: ''}),
+		mk(s0(61), 'drawers', (dur) => <DrawerShot at={s0(61)} dur={dur} />, {tag: ''}),
 		mk(s0(64), 'flow', () => <Flow at={s0(64)} />),
 		mk(s0(65), 'title', () => <TitlePaper at={s0(65)} />, {tag: ''}),
 		mk(s0(68), 'tray half', () => <TrayHalf at={s0(68)} landed={12} mark={rel(w0(68, 'half'), s0(68))} />, {tag: ''}),
