@@ -126,3 +126,11 @@
 - **~8:25 PM IST: r03 720p** (Drive `renders/electronics_r03_720p.mp4`, run 48799884783): 9:54.8, −14.2 LUFS, −2.3 dBTP,
   no freeze, no black, no flash; the fixed spots checked by eye. **Waiting for the owner's cut approval (Gate 4).**
   Then the 4K: re-render the plates at 2× first (session CPU), upload to `render-media-4k`, then the master.
+
+## 11 DEC ~8:50 PM IST: rule audit (PLAYBOOK §0)
+- **The bet, named after the fact:** the whole film as one teardown on a repair bench (the viewer's own phone opened
+  layer by layer, Blender close-ups to a real fractured capacitor), our first film built around one object in the
+  viewer's hand rather than a national machine. Breaks the default shape (§5.1a, the machine-at-work order). Judge at
+  7 days: average view, first-minute relative retention (`scripts/yt_audience.py`), subscribers per 1,000.
+- Known against the proven needs: the opening steps back at 0:21–0:34 (brands and years); the owner kept it as
+  approved (11 DEC). Release at 11:00 AM IST, alone, once BrahMos has peaked.
