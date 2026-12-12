@@ -546,7 +546,7 @@ def run(a):
         def state(f):
             t = ease(f / 480)
             if s == "fan":      # face to face with the fan: a slow push in from slightly off axis
-                camera(sc, lerp((0.9, -4.6, 1.55), (0.25, -1.25, 1.45), t), lerp((0.3, 0, 1.42), (0, 0.1, AXIS_Z), t),
+                camera(sc, lerp((0.9, -4.6, 1.55), (0.35, -1.9, 1.48), t), lerp((0.3, 0, 1.42), (0, 0.1, AXIS_Z), t),
                        lens=50, fstop=2.8)
             elif s == "orbit":  # low, a half turn from the front quarter to the nozzle
                 a = math.radians(-60 + 150 * t)
