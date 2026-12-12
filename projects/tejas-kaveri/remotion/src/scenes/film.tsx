@@ -2,6 +2,7 @@ import React from 'react';
 import type {Part} from '../Film';
 import {Label} from '../parts/kit';
 import {Calendar, EngineGrid, GhatReal, Il76, JetGrid, Ladder, Lifetime, SignOff, SubscribePill, Thrust, WatchNext, Words} from '../parts/made';
+import {Globe} from '../parts/globe';
 import {C} from '../theme';
 import {FILM_END, s0, s1, w0} from '../timing';
 import {CALC, ft, ILL, lab, mk, rel, shot, TODAY} from './common';
@@ -55,7 +56,10 @@ export const step1: Part = {
 	shots: [
 		stepCard(15, 0, -1),
 		ft(s0(17), 'pib_rear', {tag: TODAY, from: [1.02, 0, 0], to: [1.12, 0, 10]}),
-		ft(s0(18), 'hero_bay', {startAt: 0.2}),
+		mk(s0(18), 'globe', (dur) => (
+			<Globe dur={dur} from={[-71.0, 42.5]} to={[77.59, 12.97]} fromLabel="GE · USA" toLabel="HAL · BENGALURU" turnAt={rel(w0(18, 'American'), s0(18)) + 10} turnLen={200} toAt={rel(s0(19), s0(18)) + 60} />
+		), {tag: ''}),
+		ft(s0(21), 'hero_bay', {startAt: 0.2}),
 		ft(s0(22), 'hero_twin', {startAt: 0.5}),
 		ft(s0(25), 'hero_bay', {startAt: 5.0}),
 		ft(s0(29), 'hero_swap', {startAt: 0}),

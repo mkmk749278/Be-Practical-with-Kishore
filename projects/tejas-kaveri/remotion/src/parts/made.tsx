@@ -135,7 +135,7 @@ export const Thrust: React.FC<{dur: number; rows: Bar[]; max: number; unit?: str
 						<div style={{position: 'relative', width: WD, height: 84, background: 'rgba(225,236,245,0.06)'}}>
 							<div style={{position: 'absolute', left: 0, top: 0, height: 84, width: sx(r.v) * k, background: r.color}} />
 							{r.v2 ? <div style={{position: 'absolute', left: sx(r.v), top: 0, height: 84, width: (sx(r.v2) - sx(r.v)) * k, background: r.color, opacity: 0.5}} /> : null}
-							<div style={{position: 'absolute', ...(r.inside ? {left: sx(r.v) * k - 150, color: '#1a0f04'} : {left: sx(r.v2 ?? r.v) * k + 20}), top: 6, fontFamily: F.mono, fontWeight: 700, fontSize: 60, whiteSpace: 'nowrap', ...(r.inside ? {color: '#1a0f04', width: 130, textAlign: 'right'} : {color: r.color})}}>{r.text}</div>
+							<div style={{position: 'absolute', ...(r.inside ? {left: sx(r.v) * k - 150, color: '#1a0f04'} : {left: sx(r.v2 ?? r.v) * k + 20}), top: 6, fontFamily: F.mono, fontWeight: 700, fontSize: 60, whiteSpace: 'nowrap', ...(r.inside ? {color: '#1a0f04', width: 130, textAlign: 'right'} : {color: r.color})}}><Flap text={r.text} at={r.at + 10} size={54} color={r.inside ? C.amber : r.color} /></div>
 						</div>
 					</div>
 				);
@@ -163,6 +163,32 @@ export const Thrust: React.FC<{dur: number; rows: Bar[]; max: number; unit?: str
 					})()
 				: null}
 		</Wall>
+	);
+};
+
+/** a mechanical split-flap readout (engine v2 spec, owner 12 DEC): each digit flips up through the numbers from 0 to
+ * its own value, one flap every 3 frames, digits staggered left to right; a pure function of the frame */
+export const Flap: React.FC<{text: string; at: number; size?: number; color?: string; tile?: string}> = ({text, at, size = 60, color = C.ink, tile = 'rgba(8,12,16,0.92)'}) => {
+	const f = useCurrentFrame();
+	const W1 = size * 0.66;
+	let di = 0;
+	return (
+		<span style={{display: 'inline-flex', gap: size * 0.06, verticalAlign: 'middle'}}>
+			{text.split('').map((ch, i) => {
+				if (!/[0-9]/.test(ch)) return <span key={i} style={{fontFamily: F.mono, fontWeight: 700, fontSize: size, color, lineHeight: 1}}>{ch}</span>;
+				const n = Number(ch);
+				const start = at + di++ * 5;
+				const steps = Math.max(0, Math.min(n + 10, Math.floor((f - start) / 3))); // one full turn, then on to n
+				const shown = f < start ? 0 : steps >= n + 10 ? n : steps % 10;
+				const ph = f < start || steps >= n + 10 ? 1 : ((f - start) % 3) / 3; // flap travel within one step
+				return (
+					<span key={i} style={{position: 'relative', display: 'inline-block', width: W1, height: size * 1.12, background: tile, borderRadius: size * 0.08, overflow: 'hidden', boxShadow: 'inset 0 -2px 0 rgba(255,255,255,0.05)'}}>
+						<span style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F.mono, fontWeight: 700, fontSize: size, color, transform: `scaleY(${0.35 + 0.65 * ph})`}}>{shown}</span>
+						<span style={{position: 'absolute', left: 0, right: 0, top: '50%', height: 2, background: 'rgba(0,0,0,0.75)'}} />
+					</span>
+				);
+			})}
+		</span>
 	);
 };
 
