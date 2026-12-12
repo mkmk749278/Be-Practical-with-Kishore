@@ -1,0 +1,84 @@
+{
+ "title": "Kaveri Is Going Into a Tejas. Can It Fly?",
+ "title_history": [
+  {
+   "date": "2026-12-12",
+   "title": "Kaveri Is Going Into a Tejas. Can It Fly?",
+   "why": "owner approved ~7:35 AM IST"
+  }
+ ],
+ "thumbnails": {
+  "main": "assets/thumbs_final/thumb_A_will_it_fly.jpg (Drive thumbnails/final/)",
+  "challengers": [
+   "assets/thumbs_final/thumb_B_12kn_short.jpg (Drive thumbnails/final/)",
+   "assets/thumbs_final/thumb_C_our_engine.jpg (Drive thumbnails/final/)"
+  ],
+  "sources": "our Blender renders of the film's own 3D (no photo, no AI image), ILLUSTRATION label"
+ },
+ "description": "The Indian Air Force has handed one of its own Tejas jets to the Kaveri's makers in Bengaluru. The Kaveri was reported at about 72 kilonewtons; the Tejas needs 83 to 85.\n\nSo why fit a short engine, and can it leave the ground? Five tests, from the empty engine bay to the sky, and what India learns at each one.\n\nIllustrations are marked; figures from GE, the Press Information Bureau and published defence reporting, contested numbers attributed.\n\n0:00 A jet given away\n0:41 Step one: the empty bay\n2:17 Step two: the ground run\n3:16 Has the Kaveri ever flown?\n4:05 Step three: taxi\n4:51 Step four: high speed taxi\n5:05 Step five: the sky\n5:37 Why not just wait?\n6:43 The honest answer",
+ "chapters": [
+  {
+   "t": "0:00",
+   "name": "A jet given away"
+  },
+  {
+   "t": "0:41",
+   "name": "Step one: the empty bay"
+  },
+  {
+   "t": "2:17",
+   "name": "Step two: the ground run"
+  },
+  {
+   "t": "3:16",
+   "name": "Has the Kaveri ever flown?"
+  },
+  {
+   "t": "4:05",
+   "name": "Step three: taxi"
+  },
+  {
+   "t": "4:51",
+   "name": "Step four: high speed taxi"
+  },
+  {
+   "t": "5:05",
+   "name": "Step five: the sky"
+  },
+  {
+   "t": "5:37",
+   "name": "Why not just wait?"
+  },
+  {
+   "t": "6:43",
+   "name": "The honest answer"
+  }
+ ],
+ "playlist": {
+  "id": "PLYqsLgsTPCfg",
+  "title": "Practical India | Hard Truths, Simply Explained"
+ },
+ "slot_ist": "to set after the owner approves the 4K: 11:00 AM IST, alone in the feed (CLAUDE.md B)",
+ "category_id": "28",
+ "default_language": "en",
+ "default_audio_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": false,
+ "tags": [
+  "Kaveri engine",
+  "Tejas",
+  "Kaveri Tejas",
+  "GTRE",
+  "DRDO",
+  "HAL Tejas",
+  "Tejas Mk1A",
+  "GE F404",
+  "jet engine India",
+  "Indian Air Force",
+  "Ghatak drone",
+  "India's Missing Parts",
+  "Be Practical with Kishore"
+ ],
+ "captions": "youtube/tejas-kaveri.en.srt",
+ "end_screen": "the first Tejas engine film and the playlist; set in Studio (the API cannot)"
+}

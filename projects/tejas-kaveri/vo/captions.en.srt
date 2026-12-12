@@ -1,0 +1,631 @@
+1
+00:00:00,000 --> 00:00:04,091
+This month, the Indian Air Force gave away one of its own fighter jets.
+
+2
+00:00:04,223 --> 00:00:05,223
+You heard that right.
+
+3
+00:00:05,325 --> 00:00:06,717
+Not to another country.
+
+4
+00:00:06,952 --> 00:00:12,102
+To our own engine makers in Bengaluru, to fit India's own engine, the Kaveri.
+
+5
+00:00:12,300 --> 00:00:15,290
+The Air Chief even said this Tejas might fly on it.
+
+6
+00:00:15,496 --> 00:00:16,467
+But hold on.
+
+7
+00:00:16,667 --> 00:00:20,246
+The Kaveri was reported at seventy two kilonewtons of push.
+
+8
+00:00:20,378 --> 00:00:23,103
+The Tejas needs eighty three to eighty five.
+
+9
+00:00:23,417 --> 00:00:26,510
+Roughly one push in every seven, missing.
+
+10
+00:00:26,723 --> 00:00:28,543
+You'd notice that in any engine.
+
+11
+00:00:28,664 --> 00:00:31,977
+So why would you put a short engine into a fighter jet?
+
+12
+00:00:32,143 --> 00:00:34,096
+And can it really leave the ground?
+
+13
+00:00:34,305 --> 00:00:37,454
+Come with me, and let's climb this the way the engineers will.
+
+14
+00:00:37,620 --> 00:00:40,944
+One test at a time, from the hangar floor to the sky.
+
+15
+00:00:41,226 --> 00:00:42,068
+Step one.
+
+16
+00:00:42,177 --> 00:00:43,229
+The empty bay.
+
+17
+00:00:43,519 --> 00:00:48,475
+If you open the back of a Tejas, you'll find a tunnel shaped for one engine.
+
+18
+00:00:48,571 --> 00:00:50,176
+Today that engine is American.
+
+19
+00:00:50,247 --> 00:00:51,947
+The G-E F four oh four.
+
+20
+00:00:52,051 --> 00:00:53,883
+It's a fine engine, I'll give you that.
+
+21
+00:00:53,938 --> 00:00:58,453
+The highest thrust version of its family, rated around eighty four kilonewtons.
+
+22
+00:00:58,599 --> 00:01:02,622
+It's about four metres long, and it weighs a little over a thousand kilos.
+
+23
+00:01:02,748 --> 00:01:05,712
+Every second, it swallows seventy kilos of air.
+
+24
+00:01:05,906 --> 00:01:08,749
+That's about your own weight, gone in one breath.
+
+25
+00:01:09,020 --> 00:01:09,842
+And you know what?
+
+26
+00:01:09,918 --> 00:01:11,259
+It isn't only metal.
+
+27
+00:01:11,344 --> 00:01:14,558
+A computer on board runs it, second by second.
+
+28
+00:01:14,656 --> 00:01:17,621
+G-E calls it full authority digital control.
+
+29
+00:01:17,825 --> 00:01:21,200
+Now imagine you slide the Kaveri into that same tunnel.
+
+30
+00:01:21,428 --> 00:01:23,326
+You can't, not just like that.
+
+31
+00:01:23,393 --> 00:01:25,418
+The Kaveri is a different machine.
+
+32
+00:01:25,483 --> 00:01:28,677
+Different size, different weight, different mounting points.
+
+33
+00:01:28,751 --> 00:01:34,142
+So the back of the jet itself has to change around it, the way you'd rebuild a cupboard for a new fridge.
+
+34
+00:01:34,300 --> 00:01:36,512
+A different heart, with a different brain.
+
+35
+00:01:36,721 --> 00:01:38,294
+Here's the one piece of luck.
+
+36
+00:01:38,459 --> 00:01:41,324
+The Kaveri was drawn for this very jet.
+
+37
+00:01:41,405 --> 00:01:46,740
+When the government sanctioned it in nineteen eighty nine, one of its two goals was to power the Tejas.
+
+38
+00:01:46,845 --> 00:01:50,407
+If you were thirty years old that year, you're nearly seventy now.
+
+39
+00:01:50,527 --> 00:01:51,949
+Your whole working life.
+
+40
+00:01:52,140 --> 00:01:54,959
+That's how long this engine has waited for its jet.
+
+41
+00:01:55,129 --> 00:01:56,933
+So what went wrong, you ask?
+
+42
+00:01:57,012 --> 00:01:59,284
+The engine came up short on push.
+
+43
+00:01:59,383 --> 00:02:02,912
+In two thousand eight, it was officially cut loose from the Tejas.
+
+44
+00:02:02,975 --> 00:02:09,469
+For years after that, India tried to find a foreign partner to lift its power to what a fighter with a pilot needs.
+
+45
+00:02:09,587 --> 00:02:10,892
+That never came through.
+
+46
+00:02:10,955 --> 00:02:13,365
+So the jet went on with the American engine.
+
+47
+00:02:13,476 --> 00:02:16,802
+And the Kaveri went looking for another way to prove itself.
+
+48
+00:02:17,105 --> 00:02:17,944
+Step two.
+
+49
+00:02:18,047 --> 00:02:19,015
+The ground run.
+
+50
+00:02:19,266 --> 00:02:23,939
+The Tejas stays on the ground, and the Kaveri is lit inside it for the first time.
+
+51
+00:02:24,057 --> 00:02:26,892
+If you stood beside it, you'd feel it in your chest.
+
+52
+00:02:26,968 --> 00:02:30,026
+This step won't prove to you that the Kaveri can fly.
+
+53
+00:02:30,057 --> 00:02:33,124
+It proves something smaller, and just as important.
+
+54
+00:02:33,237 --> 00:02:35,897
+Does the air flowing into the jet suit the engine?
+
+55
+00:02:36,044 --> 00:02:37,800
+Does the heat stay where it should?
+
+56
+00:02:37,945 --> 00:02:41,527
+Do the pipes, the wires and the computers understand each other?
+
+57
+00:02:41,684 --> 00:02:43,523
+See, you can think of it like this.
+
+58
+00:02:43,671 --> 00:02:46,857
+An engine on a test stand is a student in a classroom.
+
+59
+00:02:46,945 --> 00:02:50,943
+An engine inside a fighter is a student on his first day at work.
+
+60
+00:02:51,102 --> 00:02:53,038
+You remember your first day at work, right?
+
+61
+00:02:53,193 --> 00:02:55,140
+Nothing goes the way the book said.
+
+62
+00:02:55,256 --> 00:02:57,901
+The Air Chief, Ashutosh Dixit, put it simply.
+
+63
+00:02:58,031 --> 00:03:02,673
+This will give us so much data, he said, that we'll be able to go to the next stage.
+
+64
+00:03:02,777 --> 00:03:05,707
+On a test stand, the engineers control everything.
+
+65
+00:03:05,799 --> 00:03:07,844
+The air, the fuel, the load.
+
+66
+00:03:07,909 --> 00:03:13,232
+Inside a jet, the jet decides, and you find out what you didn't know you didn't know.
+
+67
+00:03:13,346 --> 00:03:14,746
+That's the real prize.
+
+68
+00:03:14,822 --> 00:03:15,855
+Not one flight.
+
+69
+00:03:15,937 --> 00:03:16,568
+Data.
+
+70
+00:03:16,781 --> 00:03:18,390
+Now you're probably wondering.
+
+71
+00:03:18,448 --> 00:03:20,537
+Has the Kaveri ever flown at all?
+
+72
+00:03:20,691 --> 00:03:21,866
+You'd be surprised.
+
+73
+00:03:21,881 --> 00:03:22,632
+It has.
+
+74
+00:03:22,657 --> 00:03:23,986
+I was surprised too.
+
+75
+00:03:24,020 --> 00:03:25,459
+Just not in a fighter.
+
+76
+00:03:25,572 --> 00:03:33,245
+In November twenty ten, in Russia, a Kaveri took the place of one of the four engines on a big Il-seventy-six transport plane.
+
+77
+00:03:33,286 --> 00:03:36,971
+It ran from take-off to landing, six thousand metres up.
+
+78
+00:03:36,995 --> 00:03:45,168
+And this year, reports from Russia said a version without the afterburner had beaten the push it was expected to give, in high altitude trials.
+
+79
+00:03:45,204 --> 00:03:46,513
+Forty six expected.
+
+80
+00:03:46,592 --> 00:03:48,565
+Forty eight and a half, reported.
+
+81
+00:03:48,674 --> 00:03:55,467
+That version, about forty nine kilonewtons, is meant for India's Ghaa-tuk, a stealth drone with no pilot inside.
+
+82
+00:03:55,537 --> 00:03:59,242
+The military's own safety testers now have to study those results.
+
+83
+00:03:59,276 --> 00:04:01,184
+So the engine has flown.
+
+84
+00:04:01,225 --> 00:04:05,272
+What it has never done, as far as we know, is carry an Indian fighter.
+
+85
+00:04:05,435 --> 00:04:06,284
+Step three.
+
+86
+00:04:06,476 --> 00:04:07,072
+Taxi.
+
+87
+00:04:07,247 --> 00:04:08,425
+And you'll like this one.
+
+88
+00:04:08,480 --> 00:04:13,873
+Now the Tejas rolls out on its own wheels, pushed by its own engine, for the first time.
+
+89
+00:04:13,954 --> 00:04:15,482
+Think about what you're watching there.
+
+90
+00:04:15,590 --> 00:04:20,576
+Every turn, every brake, every push of the throttle is now the Kaveri's job.
+
+91
+00:04:20,610 --> 00:04:24,307
+If you've ever driven a new car out of the showroom, you know that feeling.
+
+92
+00:04:24,409 --> 00:04:25,109
+Careful.
+
+93
+00:04:25,140 --> 00:04:25,869
+Slow.
+
+94
+00:04:25,965 --> 00:04:27,615
+Listening to every sound.
+
+95
+00:04:27,710 --> 00:04:31,633
+The Air Chief has set a target of one and a half years for this whole climb.
+
+96
+00:04:31,640 --> 00:04:32,708
+Taxiing first.
+
+97
+00:04:32,708 --> 00:04:34,332
+Then high speed taxiing.
+
+98
+00:04:34,355 --> 00:04:39,242
+By the time this climb ends, the Kaveri programme will be nearly forty years old.
+
+99
+00:04:39,277 --> 00:04:41,037
+Forty years for one engine?
+
+100
+00:04:41,194 --> 00:04:41,795
+Yes.
+
+101
+00:04:41,795 --> 00:04:43,298
+That's how hard this is.
+
+102
+00:04:43,350 --> 00:04:46,409
+If you watched our first film on the Tejas, you've seen why.
+
+103
+00:04:46,434 --> 00:04:50,978
+Deep inside sits a blade that works in heat above its own melting point.
+
+104
+00:04:51,086 --> 00:04:51,937
+Step four.
+
+105
+00:04:52,014 --> 00:04:53,221
+High speed taxi.
+
+106
+00:04:53,267 --> 00:04:58,175
+This is where you'd see the jet race down the runway, fast, and still stay on the ground.
+
+107
+00:04:58,184 --> 00:05:01,601
+It's as close to flying as you can get without flying.
+
+108
+00:05:01,856 --> 00:05:04,800
+One hand on the throttle, ready to pull it all back.
+
+109
+00:05:05,157 --> 00:05:06,244
+And step five.
+
+110
+00:05:06,601 --> 00:05:07,346
+The sky.
+
+111
+00:05:07,669 --> 00:05:09,993
+The Air Chief chose his words carefully.
+
+112
+00:05:10,296 --> 00:05:11,629
+Perhaps, he said.
+
+113
+00:05:11,808 --> 00:05:14,410
+If every flight safety requirement is met.
+
+114
+00:05:14,580 --> 00:05:17,828
+So let me be honest with you about where the bar sits.
+
+115
+00:05:17,982 --> 00:05:20,955
+Does one good test make an engine ready for the Air Force?
+
+116
+00:05:21,085 --> 00:05:21,501
+No.
+
+117
+00:05:21,807 --> 00:05:25,974
+That takes certification, and a long list of flights after the first one.
+
+118
+00:05:26,180 --> 00:05:33,646
+Picture your car, fully loaded with the family, going up a steep ghat road, with one of every seven horses gone from the engine.
+
+119
+00:05:33,840 --> 00:05:34,818
+It will climb.
+
+120
+00:05:35,025 --> 00:05:37,043
+Just not with everything you packed.
+
+121
+00:05:37,251 --> 00:05:37,746
+Wait.
+
+122
+00:05:37,894 --> 00:05:40,660
+Then why not simply wait for the American engines?
+
+123
+00:05:40,792 --> 00:05:43,712
+Because, as you'll see, we've been waiting.
+
+124
+00:05:43,894 --> 00:05:50,289
+G-E is contracted to supply ninety nine engines for the Tejas, under a deal signed in twenty twenty one.
+
+125
+00:05:50,447 --> 00:05:53,184
+And when did the first of those engines reach H-A-L?
+
+126
+00:05:53,310 --> 00:05:56,620
+March twenty twenty five, about two years late.
+
+127
+00:05:56,814 --> 00:06:03,482
+In April this year, H-A-L's chairman at the time said G-E had promised twenty engines between June and December.
+
+128
+00:06:03,678 --> 00:06:08,141
+It has now delivered sixteen, with four more expected by the end of December.
+
+129
+00:06:08,288 --> 00:06:11,609
+One engine that arrived in May developed a technical problem.
+
+130
+00:06:11,755 --> 00:06:14,993
+And H-A-L has put penalties on G-E for the delays.
+
+131
+00:06:15,130 --> 00:06:19,789
+And remember, the Air Force has ordered one hundred and eighty of these new jets.
+
+132
+00:06:19,947 --> 00:06:21,500
+How many have reached it so far?
+
+133
+00:06:21,743 --> 00:06:22,639
+Not one.
+
+134
+00:06:22,850 --> 00:06:27,966
+In February, H-A-L said nine finished jets were standing, waiting for their engines.
+
+135
+00:06:28,043 --> 00:06:29,337
+Picture that, if you can.
+
+136
+00:06:29,511 --> 00:06:32,086
+Nine fighters, and nothing in their tails.
+
+137
+00:06:32,288 --> 00:06:37,422
+In our first film, we stood behind jets like these and looked into that same empty tail.
+
+138
+00:06:37,628 --> 00:06:40,834
+Every one of them waits on a factory in another country.
+
+139
+00:06:41,032 --> 00:06:42,984
+You'd call that renting, wouldn't you?
+
+140
+00:06:43,279 --> 00:06:45,720
+So, can the Kaveri fly the Tejas?
+
+141
+00:06:45,883 --> 00:06:46,841
+Here's what I think.
+
+142
+00:06:47,166 --> 00:06:47,701
+Maybe.
+
+143
+00:06:47,870 --> 00:06:51,201
+The Air Chief said perhaps, and that's the honest answer.
+
+144
+00:06:51,371 --> 00:06:53,563
+Can it replace the American engine tomorrow?
+
+145
+00:06:53,724 --> 00:06:54,140
+No.
+
+146
+00:06:54,304 --> 00:06:55,123
+Not this one.
+
+147
+00:06:55,247 --> 00:06:56,855
+But that was never the test.
+
+148
+00:06:56,966 --> 00:07:03,566
+The test is whether India learns to put its own engine inside its own fighter, and live with what it finds.
+
+149
+00:07:03,723 --> 00:07:04,682
+Every leak.
+
+150
+00:07:04,767 --> 00:07:05,886
+Every hot spot.
+
+151
+00:07:06,050 --> 00:07:08,993
+Every lesson you can only learn by doing it.
+
+152
+00:07:09,130 --> 00:07:14,343
+An engine you own, even a weaker one, teaches you more than a stronger one you rent.
+
+153
+00:07:14,499 --> 00:07:18,911
+If this climb is finished, the next Indian engine won't start at step one.
+
+154
+00:07:19,072 --> 00:07:20,974
+It'll start at step five.
+
+155
+00:07:21,398 --> 00:07:25,989
+Mark your calendar for June twenty twenty eight, when the year and a half runs out.
+
+156
+00:07:26,120 --> 00:07:30,538
+Subscribe, and when this Tejas reaches step five, you'll be right there with me.
+
+157
+00:07:30,801 --> 00:07:32,844
+This is Be Practical with Kishore.
+
+158
+00:07:33,053 --> 00:07:34,025
+Stay practical.
