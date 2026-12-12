@@ -13,3 +13,7 @@
 | Taxi CGI stretch long (4:08–4:25) | PARTLY: already split by the real marshaller at S89 | no clean real taxi left within the two-use cap |
 | Thumbnails A and C v2 | CONFIRMED good: built on our Blender frames, correct shapes, no mark | exported 1280×720 with a small ILLUSTRATION label |
 | (ours) Thumbnail B is a fully generated photoreal image | hard line: no realistic AI images | asked Gemini to rebuild B on our two-engine render |
+
+## Round 2 (12 DEC, 7:06 PM IST)
+- thumb_B_v2: CONFIRMED, built on our two-engine Blender frame, no generated imagery; exported with the ILLUSTRATION label.
+- Il-76 pylon: PARTLY. One press archive (aviadejavu) says the Il-76LL testbed carries test engines on the inner port pylon; DRDO and PIB do not say which side. The drawing stays as OUR ILLUSTRATION and the narration names no side.
