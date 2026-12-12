@@ -740,6 +740,26 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 - **Design from real photos first:** collect reference photos and drawings, contact-sheet them, write
   `design-reference.md` (element → reference → what to copy), then draw.
 
+### 10.1a The picture budget and engine v2 (owner, 12 DEC 2026: "most visuals are repeated… I'm not connected to visuals"; then "proceed as you recommended, but every video should feel different")
+- **Real Indian footage and real people at work for at least half the runtime;** our drawn plates (charts, maps,
+  cutaways) at most a quarter, never two back to back, always between real shots.
+- **No clip more than twice in a film,** and a second use shows a different moment of it. Check before every render:
+  count each clip in `film.tsx` (`grep -o "'name'" | sort | uniq -c`); a third use is a blocker.
+- **Every comparison gets its literal picture:** "a steep ghat road" is a real Indian hill road with vehicles on it, not
+  a drawn line (licensed stock first: Pixabay has Sikkim and Ladakh; vlogs are not licensed).
+- **Camera motion is one-way:** eased, monotonic pushes and turns; no swaying, ping-pong or reversing pan loops (sine
+  and cosine stay allowed for geometry, such as an orbit or an angle, not for a camera that drifts back and forth).
+- **Silent camera:** no whooshes or risers on moves and cuts; a sound only where something on screen moves (a flap
+  clicks, a pen draws).
+- **Motion check before the 4K:** every moving plate checked at 8 frames a second, not only the 1-a-second sheet.
+- **Engine v2 is a toolbox, never a template** (owner's spec, 12 DEC, `docs/archive` once built): moving treatments
+  for stills (push with depth, punch-in, loupe), a split-flap readout, a globe route with India's official boundary
+  (`scripts/world_geo.py`, `lib/remotion/map/worldGeo.ts`, d3-geo 3.1.1), engineering plates. **Each film picks
+  different pieces, and none is used two films running in the same role;** the dark blueprint palette is for the
+  drawn plates only, never the brand. *Why:* one film's tools become the next film's sameness (§5.2a).
+- *Why:* the tejas-kaveri r02 cut used 19 clips for 7 min 54 s (one hero shot eight times, three others five times
+  each) and drew the ghat-road comparison as a plain line; the owner, as a viewer, felt the loop and no connection.
+
 ### 10.2 Remotion
 - Every `remotion` and `@remotion/*` package pinned to one exact version (4.0.534); upgrade between films only.
 - 1920×1080 at 60 fps; 4K with `--scale=2`; review cuts at `--scale=2/3`.
