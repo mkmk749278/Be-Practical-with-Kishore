@@ -24,6 +24,7 @@ same hour they are made. A thread is never silently dropped: it ends as DONE or 
 - Never: AI-made realistic images or video, fakes of real people, mocking any community, blaming our engineers.
 
 **Decisions log (newest first; date, decision, why):**
+- 12 DEC ~7:10 PM IST, BPK: owner: tejas-kaveri goes straight to the 4K master once Claude and Gemini are satisfied, "no more 720 cuts" (r06 passed both); heroes re-render at full HD on Kaggle GPU + GitHub runners, free.
 - 12 DEC (~1:00 PM IST), BPK: tejas-kaveri picture rebuilt after the owner's audience note ("visuals repeated, ghat road is a plain road"); engine v2 spec adopted as recommended: four pieces now (real footage ≥ half, drawn ≤ a quarter, globe route, split-flap, moving stills), full engine after release; owner: "every video should feel different… no sameness in every aspect" (PLAYBOOK §10.1a: a toolbox, never a template).
 - 12 DEC ~8:10 AM IST: owner approved the Tejas-Kaveri narration and asked for a callback to the first Tejas film; v2.1 adds it (three sentences).
 - 12 DEC ~7:35 AM IST: owner approved the Tejas-Kaveri title "Kaveri Is Going Into a Tejas. Can It Fly?" (plan and narration pending).
@@ -57,13 +58,15 @@ and what they did better this week, and one upgrade for today.
   (10 films, `projects/channel-research/2026-12-11/slate.md`); the phone motherboard film is in build.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** ACTING (11 DEC) phone motherboard film, r02 cut next · ACTING (12 DEC) Tejas engine sequel, #2 for 22 DEC: brief and
-  Gemini research next · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
+- **Running threads:** ACTING (11 DEC) phone motherboard film, r02 cut next · ACTING (12 DEC) Tejas engine sequel: cut approved by Gemini,
+  4K master next · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 12 DEC ~7:45 PM IST: tejas-kaveri r06 passed our review and Gemini's cut audit; 12 heroes re-rendering at 1080p
+    (Kaggle T4 + 15 runners), then the 4K master. DD Aero India 2021 rejected (mid-frame "DD EXCLUSIVE" mark).
   - 12 DEC ~4:35 AM IST: tejas-kaveri built overnight before the audio: narration v2 (one recording block), claims
     T01–T33, plan with the bet (a ladder of five tests), Remotion edit on a provisional timing, 13 footage clips,
     ten music tracks, eight Blender heroes. **Modal is at its spend limit** (hero GPU renders and the voice enhance
