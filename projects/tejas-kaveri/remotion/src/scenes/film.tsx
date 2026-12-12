@@ -1,7 +1,7 @@
 import React from 'react';
 import type {Part} from '../Film';
 import {Label} from '../parts/kit';
-import {Calendar, EngineGrid, Ghat, Il76, JetGrid, Ladder, Lifetime, SignOff, SubscribePill, Thrust, WatchNext, Words} from '../parts/made';
+import {Calendar, EngineGrid, GhatReal, Il76, JetGrid, Ladder, Lifetime, SignOff, SubscribePill, Thrust, WatchNext, Words} from '../parts/made';
 import {C} from '../theme';
 import {FILM_END, s0, s1, w0} from '../timing';
 import {CALC, ft, ILL, lab, mk, rel, shot, TODAY} from './common';
@@ -170,7 +170,7 @@ export const sky: Part = {
 		stepCard(109, 4, 3),
 		ft(s0(111), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN'}),
 		mk(s0(114), 'bar', (dur) => <Ladder dur={dur} cur={4} done={3} beyond={rel(w0(117, 'certification'), s0(114))} />, {tag: ''}),
-		mk(s0(118), 'ghat', (dur) => <Ghat dur={dur} goneAt={rel(w0(118, 'seven'), s0(118))} />, {tag: CALC}),
+		mk(s0(118), 'ghat', (dur) => <GhatReal dur={dur} goneAt={rel(w0(118, 'seven'), s0(118))} />, {tag: 'SIKKIM · ILLUSTRATIVE FOOTAGE · ' + CALC}),
 		ft(s0(121), 'hal_hangar', {}),
 		ft(s0(123), 'hal_line', {}),
 		mk(s0(124), 'engines', (dur) => (

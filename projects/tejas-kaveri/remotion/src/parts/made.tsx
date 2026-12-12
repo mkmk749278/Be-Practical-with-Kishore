@@ -339,6 +339,28 @@ export const Ghat: React.FC<{dur: number; goneAt: number}> = ({dur, goneAt}) => 
 	);
 };
 
+// the ghat line on a real Indian hill road (owner, 12 DEC: "a plain road"): vehicles climbing in Sikkim, our power
+// gauge over it; one bar of seven fades on "seven"
+export const GhatReal: React.FC<{dur: number; goneAt: number}> = ({dur, goneAt}) => {
+	const f = useCurrentFrame();
+	const gone = tw(f, goneAt, goneAt + 24, 0, 1, ez.arrive);
+	const inn = tw(f, 40, 70, 0, 1, ez.arrive);
+	return (
+		<AbsoluteFill>
+			<Clip name="px_ghat" dur={dur} from={[1.04, 0, 0]} to={[1.16, -40, 30]} />
+			<div style={{position: 'absolute', left: 1420, top: 200, padding: '26px 34px', background: 'rgba(12,14,18,0.62)', borderRadius: 10, opacity: inn}}>
+				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 44, color: '#e8e2d6', marginBottom: 16}}>POWER</div>
+				<div style={{display: 'flex', gap: 10}}>
+					{Array.from({length: 7}, (_, i) => (
+						<div key={i} style={{width: 34, height: 110, background: i === 6 ? `rgba(255,162,58,${1 - gone * 0.85})` : C.amber, border: i === 6 ? `3px dashed rgba(255,90,74,${gone})` : 'none'}} />
+					))}
+				</div>
+				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 44, color: C.fail, marginTop: 16, opacity: gone}}>1 IN 7 GONE</div>
+			</div>
+		</AbsoluteFill>
+	);
+};
+
 // a point along an SVG path, measured once (pure: same path, same result)
 const lenCache: Record<string, SVGPathElement> = {};
 const Car: React.FC<{path: string; t: number}> = ({path, t}) => {
