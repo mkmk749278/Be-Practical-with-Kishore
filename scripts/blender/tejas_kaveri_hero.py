@@ -622,7 +622,8 @@ def jet_group(M):
     add(root)
     for o in bpy.context.scene.objects:
         if o.parent is None and o is not root and o.type in ("MESH", "EMPTY") and o.name != "jet" and not o.name.startswith(("cl", "edge", "rl", "taxi", "Plane")):
-            if o in meshes or o.name.startswith("Object_") or o.type == "EMPTY":
+            # fin_patch: the serial cover (hide_serial) must travel with the jet
+            if o in meshes or o.name.startswith(("Object_", "fin_patch")) or o.type == "EMPTY":
                 o.parent = root
     return root
 
