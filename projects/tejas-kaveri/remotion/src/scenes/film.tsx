@@ -3,6 +3,7 @@ import type {Part} from '../Film';
 import {Label} from '../parts/kit';
 import {Calendar, EngineGrid, GhatReal, Il76, JetGrid, Ladder, Lifetime, SignOff, SubscribePill, Thrust, WatchNext, Words} from '../parts/made';
 import {Globe} from '../parts/globe';
+import {Photo} from '../parts/kit';
 import {C} from '../theme';
 import {FILM_END, s0, s1, w0} from '../timing';
 import {CALC, ft, ILL, lab, mk, rel, shot, TODAY} from './common';
@@ -22,7 +23,7 @@ export const open: Part = {
 		// S1: the thumbnail's subject: a Tejas, its engine half out on the cradle
 		ft(0, 'hero_bay', {hard: true, from: [1.0, 0, 0], to: [1.06, 0, 0]}),
 		ft(s0(3), 'pm_apron', {tag: TODAY}),
-		ft(s0(4), 'hero_swap', {startAt: 1}),
+		shot(s0(4), 'gtre team', (dur) => <Photo src="pib_gtre_team.jpg" dur={dur} fit="contain" from={[1.0, 0, 0]} to={[1.12, 0, -16]} />, {tag: 'GTRE, BENGALURU · FEB 2026', credit: 'PHOTO: PIB'}),
 		// S5 'might fly on it': our take-off, labelled (the PIB climb carries a DD watermark: dropped 12 DEC)
 		ft(s0(5), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN', startAt: 3}),
 		// S6 'But hold on.': off the PIB climb before the jet leaves frame (its DD watermark fades in after)
@@ -109,7 +110,7 @@ export const step2: Part = {
 		ft(s0(59), 'hal_line', {}),
 		ft(s0(61), 'hal_taxi', {}),
 		shot(s0(62), 'quote', (dur) => <Words dur={dur} clip="hal_salute" at={rel(s0(63), s0(62))} size={84} text="“This will give us so much data that we’ll be able to go to the next stage.”" sub="AIR CHIEF MARSHAL ASHUTOSH DIXIT" />, {credit: 'VIDEO: DD INDIA'}),
-		ft(s0(64), 'hero_twin', {startAt: 3}),
+		shot(s0(64), 'gtre kde', (dur) => <Photo src="pib_gtre_kde.jpg" dur={dur} fit="contain" from={[1.0, 0, 0]} to={[1.26, 90, 20]} />, {tag: 'KAVERI DERIVATIVE ENGINE · GTRE, FEB 2026', credit: 'PHOTO: PIB'}),
 		ft(s0(66), 'hero_run', {startAt: 1.5}),
 		mk(s0(67), 'data', (dur) => <Words dur={dur} clip="hero_run" startAt={5} at={rel(s0(69), s0(67))} size={220} text="Data." />),
 	],
