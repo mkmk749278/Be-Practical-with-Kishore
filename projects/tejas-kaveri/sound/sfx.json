@@ -21,26 +21,26 @@
    "why": "the Kaveri lit inside the jet: you'd feel it in your chest"
   },
   {
-   "at": "w:104:race",
+   "at": "w:106:race",
    "sfx": "whoosh",
    "gain_db": -30,
    "why": "high speed taxi: the jet goes past"
   },
   {
-   "at": "s:107",
+   "at": "s:109",
    "sfx": "riser",
-   "to": "s:108",
+   "to": "s:110",
    "gain_db": -34,
    "why": "into step five, the sky"
   },
   {
-   "at": "s:131",
+   "at": "s:133",
    "sfx": "counter_land",
    "gain_db": -32,
    "why": "0 delivered"
   },
   {
-   "at": "w:151:five",
+   "at": "w:154:five",
    "sfx": "glint",
    "gain_db": -34,
    "why": "the next engine starts at step five"

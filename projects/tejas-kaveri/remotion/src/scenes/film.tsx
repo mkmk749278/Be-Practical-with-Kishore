@@ -6,8 +6,8 @@ import {C} from '../theme';
 import {FILM_END, s0, s1, w0} from '../timing';
 import {CALC, ft, ILL, lab, mk, rel, shot, TODAY} from './common';
 
-// The whole film (vo.txt v2, 155 sentences). The spine is the ladder of five tests (plan.md, the bet): it opens the
-// film (S13-14), returns at every step, and closes it (S150-151). Heroes are our Blender shots (OUR ILLUSTRATION);
+// The whole film (vo.txt v2.1, 158 sentences). The spine is the ladder of five tests (plan.md, the bet): it opens the
+// film (S13-14), returns at every step, and closes it (S153-151). Heroes are our Blender shots (OUR ILLUSTRATION);
 // footage is PIB, DD India, DRDO and the Prime Minister's channel, each use <= 4.8 s of source, credited.
 
 const L = (id: number, word: string, text: string, x: number, y: number, o: {to?: number; size?: number; color?: string; sub?: string} = {}) =>
@@ -147,65 +147,72 @@ export const taxi: Part = {
 		mk(s0(98), 'forty years', (dur) => (
 			<Lifetime dur={dur} end={2028} endAt={10} marks={[{year: 1989, text: 'SANCTIONED', at: 0, color: C.amber}, {year: 2028, text: 'CLIMB ENDS · NEARLY 40 YEARS', at: rel(w0(98, 'forty'), s0(98)), color: C.amber}]} />
 		), {tag: ''}),
-		stepCard(102, 3, 2),
-		ft(s0(104), 'hero_fast', {}),
-		ft(s0(106), 'pib_roll', {tag: TODAY}),
+		// S102-S103: the callback to film 1 (The Blade That Should Melt), owner's ask 12 DEC
+		ft(s0(102), 'hero_twin', {startAt: 1}),
+		ft(s0(103), 'hero_run', {startAt: 2}),
+		stepCard(104, 3, 2),
+		ft(s0(106), 'hero_fast', {}),
+		ft(s0(108), 'pib_roll', {tag: TODAY}),
 	],
-	overlays: [],
+	overlays: [
+		L(102, 'first', 'OUR FIRST FILM: 30 TEJAS JETS ARE READY. WHY CAN\'T THEY FLY?', 150, 820, {size: 46}),
+	],
 };
 
 export const sky: Part = {
 	shots: [
-		stepCard(107, 4, 3),
-		ft(s0(109), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN'}),
-		mk(s0(112), 'bar', (dur) => <Ladder dur={dur} cur={4} done={3} beyond={rel(w0(115, 'certification'), s0(112))} />, {tag: ''}),
-		mk(s0(116), 'ghat', (dur) => <Ghat dur={dur} goneAt={rel(w0(116, 'seven'), s0(116))} />, {tag: CALC}),
-		ft(s0(119), 'hal_hangar', {}),
-		ft(s0(121), 'hal_line', {}),
-		mk(s0(122), 'engines', (dur) => (
+		stepCard(109, 4, 3),
+		ft(s0(111), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN'}),
+		mk(s0(114), 'bar', (dur) => <Ladder dur={dur} cur={4} done={3} beyond={rel(w0(117, 'certification'), s0(114))} />, {tag: ''}),
+		mk(s0(118), 'ghat', (dur) => <Ghat dur={dur} goneAt={rel(w0(118, 'seven'), s0(118))} />, {tag: CALC}),
+		ft(s0(121), 'hal_hangar', {}),
+		ft(s0(123), 'hal_line', {}),
+		mk(s0(124), 'engines', (dur) => (
 			<EngineGrid
 				dur={dur}
-				inAt={rel(w0(122, 'ninety'), s0(122))}
+				inAt={rel(w0(124, 'ninety'), s0(124))}
 				head="99 ENGINES ORDERED FROM GE · 2021"
 				got={16}
-				gotAt={rel(w0(126, 'sixteen'), s0(122))}
+				gotAt={rel(w0(128, 'sixteen'), s0(124))}
 				soon={4}
-				soonAt={rel(w0(126, 'four'), s0(122))}
+				soonAt={rel(w0(128, 'four'), s0(124))}
 				bad={12}
-				badAt={rel(w0(127, 'technical'), s0(122))}
+				badAt={rel(w0(129, 'technical'), s0(124))}
 			/>
 		), {tag: ''}),
-		mk(s0(129), 'jets', (dur) => <JetGrid dur={dur} inAt={rel(w0(129, 'hundred'), s0(129))} zeroAt={rel(s0(131), s0(129))} />, {tag: ''}),
-		ft(s0(132), 'hero_nine', {}),
-		ft(s0(135), 'hero_nine', {startAt: 5}),
+		mk(s0(131), 'jets', (dur) => <JetGrid dur={dur} inAt={rel(w0(131, 'hundred'), s0(131))} zeroAt={rel(s0(133), s0(131))} />, {tag: ''}),
+		ft(s0(134), 'hero_nine', {}),
+		// S137: 'we stood behind jets like these': the empty bay, close
+		ft(s0(137), 'hero_bay', {startAt: 6.5}),
+		ft(s0(138), 'hero_nine', {startAt: 5}),
 	],
 	overlays: [
-		L(110, 'Perhaps', '“PERHAPS”', 190, 760, {size: 72, color: C.amber, to: s1(111) + 40}),
-		L(111, 'flight', 'IF EVERY FLIGHT SAFETY REQUIREMENT IS MET', 190, 880, {size: 44}),
-		L(124, 'March', 'FIRST ENGINE: MARCH 2025 · ABOUT 2 YEARS LATE', 190, 960, {size: 44, to: s1(125)}),
-		L(128, 'penalties', 'PENALTIES ON GE', 1300, 960, {size: 48, color: C.fail}),
-		L(132, 'nine', 'FEBRUARY: 9 FINISHED JETS, WAITING', 190, 820, {size: 52}),
+		L(112, 'Perhaps', '“PERHAPS”', 190, 760, {size: 72, color: C.amber, to: s1(113) + 40}),
+		L(113, 'flight', 'IF EVERY FLIGHT SAFETY REQUIREMENT IS MET', 190, 880, {size: 44}),
+		L(126, 'March', 'FIRST ENGINE: MARCH 2025 · ABOUT 2 YEARS LATE', 190, 960, {size: 44, to: s1(127)}),
+		L(130, 'penalties', 'PENALTIES ON GE', 1300, 960, {size: 48, color: C.fail}),
+		L(134, 'nine', 'FEBRUARY: 9 FINISHED JETS, WAITING', 190, 820, {size: 52}),
 	],
 };
 
 export const end: Part = {
 	shots: [
-		ft(s0(137), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN', startAt: 1}),
-		ft(s0(141), 'hero_twin', {startAt: 1}),
-		ft(s0(144), 'hero_run', {startAt: 2}),
-		ft(s0(146), 'hero_swap', {startAt: 6}),
-		mk(s0(149), 'saying', (dur) => <Words dur={dur} clip="hero_swap" startAt={7.5} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />),
-		mk(s0(150), 'next engine', (dur) => <Ladder dur={dur} cur={4} done={3} mark={{i: 4, text: 'THE NEXT ENGINE STARTS HERE', at: rel(w0(151, 'five'), s0(150))}} />, {tag: ''}),
-		mk(s0(152), 'calendar', (dur) => <Calendar dur={dur} />, {tag: ''}),
-		ft(s0(153), 'pib_climb2', {tag: TODAY}),
-		shot(s0(154), 'sign-off', (dur) => <SignOff dur={dur} />, {credit: 'VIDEO: PIB INDIA'}),
+		ft(s0(140), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN', startAt: 1}),
+		ft(s0(144), 'hero_twin', {startAt: 1}),
+		ft(s0(147), 'hero_run', {startAt: 2}),
+		ft(s0(149), 'hero_swap', {startAt: 6}),
+		mk(s0(152), 'saying', (dur) => <Words dur={dur} clip="hero_swap" startAt={7.5} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />),
+		mk(s0(153), 'next engine', (dur) => <Ladder dur={dur} cur={4} done={3} mark={{i: 4, text: 'THE NEXT ENGINE STARTS HERE', at: rel(w0(154, 'five'), s0(153))}} />, {tag: ''}),
+		mk(s0(155), 'calendar', (dur) => <Calendar dur={dur} />, {tag: ''}),
+		ft(s0(156), 'pib_climb2', {tag: TODAY}),
+		shot(s0(157), 'sign-off', (dur) => <SignOff dur={dur} />, {credit: 'VIDEO: PIB INDIA'}),
 		shot(FILM_END, 'watch next', (dur) => <WatchNext dur={dur} />, {tag: ILL}),
 	],
 	overlays: [
-		L(146, 'leak', 'EVERY LEAK', 190, 700, {size: 60, to: s1(148) + 30}),
-		L(147, 'hot', 'EVERY HOT SPOT', 190, 800, {size: 60, to: s1(148) + 30}),
-		L(148, 'lesson', 'EVERY LESSON', 190, 900, {size: 60, color: C.amber}),
-		lab(s0(153), s1(153) + 30, 'subscribe', <SubscribePill at={s0(153)} press={w0(153, 'Subscribe') + 20} />),
+		L(149, 'leak', 'EVERY LEAK', 190, 700, {size: 60, to: s1(151) + 30}),
+		L(150, 'hot', 'EVERY HOT SPOT', 190, 800, {size: 60, to: s1(151) + 30}),
+		L(151, 'lesson', 'EVERY LESSON', 190, 900, {size: 60, color: C.amber}),
+		lab(s0(156), s1(156) + 30, 'subscribe', <SubscribePill at={s0(156)} press={w0(156, 'Subscribe') + 20} />),
 	],
 };
 

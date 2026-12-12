@@ -53,7 +53,7 @@
   {
    "track": "The Rise",
    "from": "s:85-0.5",
-   "to": "s:107-0.3",
+   "to": "s:109-0.3",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.2,
@@ -61,8 +61,8 @@
   },
   {
    "track": "The Cascade",
-   "from": "s:107-0.5",
-   "to": "s:119-0.3",
+   "from": "s:109-0.5",
+   "to": "s:121-0.3",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.2,
@@ -70,8 +70,8 @@
   },
   {
    "track": "Time to Failure",
-   "from": "s:119-0.5",
-   "to": "s:137-0.3",
+   "from": "s:121-0.5",
+   "to": "s:140-0.3",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.2,
@@ -79,8 +79,8 @@
   },
   {
    "track": "A Way Forward",
-   "from": "s:137-0.5",
-   "to": "s:154-0.3",
+   "from": "s:140-0.5",
+   "to": "s:157-0.3",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.2,
@@ -88,7 +88,7 @@
   },
   {
    "track": "Sign-off",
-   "from": "s:154-0.5",
+   "from": "s:157-0.5",
    "to": "end",
    "offset": 0,
    "fade_in": 1.5,
@@ -106,7 +106,7 @@
   },
   {
    "from": "s:85",
-   "to": "s:107",
+   "to": "s:109",
    "what": "room",
    "gain_db": -46,
    "why": "the airfield: open air under the runway shots"
@@ -120,12 +120,12 @@
    "why": "'But hold on': the paradox lands"
   },
   {
-   "at": "s:131",
+   "at": "s:133",
    "len": 0.5,
    "why": "'Not one.': the 180 jets"
   },
   {
-   "at": "w:151:five",
+   "at": "w:154:five",
    "len": 0.45,
    "why": "'It'll start at step five': the turn of the ending"
   }

@@ -5,7 +5,7 @@ import {PARTS} from './scenes/film';
 import {DURATION, FPS, s0} from './timing';
 
 // The film in pieces for the GitHub render shards (the parallel-render skill); each cut on a sentence start.
-const CUTS = [0, s0(15), s0(29), s0(41), s0(54), s0(70), s0(85), s0(102), s0(116), s0(129), s0(141), DURATION];
+const CUTS = [0, s0(15), s0(29), s0(41), s0(54), s0(70), s0(85), s0(104), s0(118), s0(131), s0(144), DURATION];
 
 const Whole: React.FC = () => <Film parts={PARTS} />;
 const piece = (i: number): React.FC => {

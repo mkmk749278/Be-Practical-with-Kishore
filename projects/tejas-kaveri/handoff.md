@@ -46,3 +46,8 @@ recording blocks i do record and provide you audio in the morning. After audio y
 - **Fix before the 4K:** the cut exposes the model's inner faces, which carry a smeared orange-green texture strip
   inside the bay (swap, nine). Give the faces inside the cut box the bay material, or hide them.
 - **12 DEC ~7:35 AM IST: owner approved the title** "Kaveri Is Going Into a Tejas. Can It Fly?". Plan and narration sent again (plan.md, vo.txt) for approval.
+- **12 DEC ~8:10 AM IST: owner approved the narration** ("Narration is fine") and asked for a link to film 1
+  ("30 Tejas Jets Are Ready. Why Can't They Fly?", 28 OCT): **v2.1** adds S102-S103 (why engines are hard: the blade
+  in heat above its melting point, claim T34, Cambridge) and S137 (we stood behind jets like these). 158 sentences,
+  1,374 words, 7,412 characters, ~8:00 provisional. All four narration gates pass. Sentence ids remapped in
+  film.tsx, Root.tsx, score.json and sfx.json (ids 102-134 +2, 135+ +3); pictures for the new lines added.
