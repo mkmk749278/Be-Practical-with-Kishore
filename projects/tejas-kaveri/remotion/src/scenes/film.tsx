@@ -47,8 +47,8 @@ export const open: Part = {
 		mk(s0(13), 'ladder reveal', (dur) => <Ladder dur={dur} cur={-1} reveal={6} note="FROM THE HANGAR FLOOR TO THE SKY" noteAt={rel(w0(14, 'hangar'), s0(13))} />, {tag: ''}),
 	],
 	overlays: [
-		L(4, 'Kaveri', 'KAVERI', 190, 760, {size: 64, color: C.amber, sub: "INDIA'S OWN ENGINE"}),
-		L(4, 'Bengaluru', 'BENGALURU', 190, 640, {size: 48, to: s1(5)}),
+		L(4, 'Kaveri', 'KAVERI', 190, 760, {size: 64, color: C.amber, sub: "INDIA'S OWN ENGINE", to: s0(5) - 10}),
+		L(4, 'Bengaluru', 'BENGALURU', 190, 640, {size: 48, to: s0(5) - 10}),
 		L(5, 'Air', 'THE AIR CHIEF: IT MIGHT FLY', 190, 820, {size: 48}),
 	],
 };
@@ -91,7 +91,7 @@ export const step1: Part = {
 				]}
 			/>
 		), {tag: ''}),
-		ft(s0(44), 'hal_hangar', {}),
+		ft(s0(44), 'pib_air3', {tag: TODAY}),
 		ft(s0(45), 'hal_line', {}),
 		ft(s0(46), 'pib_roll', {tag: TODAY}),
 		ft(s0(47), 'swift_roll', {tag: "DRDO'S FLYING-WING DEMONSTRATOR"}),
@@ -104,10 +104,10 @@ export const step1: Part = {
 		L(23, 'seventy', '70 kg OF AIR A SECOND', 190, 760, {size: 56}),
 		L(24, 'own', 'ABOUT YOUR OWN WEIGHT', 190, 860, {size: 48, color: C.amber}),
 		L(28, 'full', 'FULL AUTHORITY DIGITAL ENGINE CONTROL', 190, 820, {size: 48}),
-		L(32, 'size', 'DIFFERENT SIZE', 1200, 220, {size: 52, color: C.amber}),
-		L(32, 'weight', 'DIFFERENT WEIGHT', 1200, 320, {size: 52, color: C.amber}),
-		L(32, 'mounting', 'DIFFERENT MOUNTING POINTS', 1200, 420, {size: 52, color: C.amber}),
-		L(36, 'drawn', 'DRAWN FOR THIS VERY JET', 190, 820, {size: 52, color: C.amber}),
+		L(32, 'size', 'DIFFERENT SIZE', 1040, 220, {size: 52, color: C.amber}),
+		L(32, 'weight', 'DIFFERENT WEIGHT', 1040, 320, {size: 52, color: C.amber}),
+		L(32, 'mounting', 'DIFFERENT MOUNTING POINTS', 1040, 420, {size: 52, color: C.amber}),
+		L(36, 'drawn', 'DRAWN FOR THIS VERY JET', 190, 820, {size: 52, color: C.amber, to: s0(37) - 10}),
 		L(34, 'brain', 'A DIFFERENT HEART, A DIFFERENT BRAIN', 190, 820, {size: 48}),
 	],
 };
@@ -138,7 +138,7 @@ export const step2: Part = {
 
 export const flown: Part = {
 	shots: [
-		ft(s0(70), 'pm_side', {tag: TODAY}),
+		ft(s0(70), 'pib_air2', {tag: TODAY}),
 		ft(s0(73), 'pm_cloud', {tag: TODAY, startAt: 1.5}),
 		mk(s0(76), 'il76', (dur) => <Il76 dur={dur} litAt={rel(w0(76, 'Kaveri'), s0(76))} altAt={rel(w0(77, 'six'), s0(76))} />),
 		mk(w0(78, 'without'), 'dry thrust', (dur) => (
@@ -194,7 +194,7 @@ export const sky: Part = {
 		ft(s0(115), 'pib_air2', {tag: TODAY}),
 		mk(s0(117), 'bar 2', (dur) => <Ladder dur={dur} cur={4} done={3} beyond={rel(w0(117, 'certification'), s0(117))} />, {tag: ''}),
 		mk(s0(118), 'ghat', (dur) => <GhatReal dur={dur} goneAt={rel(w0(118, 'seven'), s0(118))} />, {tag: 'ILLUSTRATIVE FOOTAGE · ' + CALC}),
-		ft(s0(121), 'hal_hangar', {}),
+		ft(s0(121), 'pib_air1', {tag: TODAY, startAt: 2}),
 		ft(s0(123), 'hal_line', {}),
 		mk(s0(124), 'engines', (dur) => (
 			<EngineGrid
@@ -229,7 +229,7 @@ export const sky: Part = {
 		ft(s0(138), 'hero_nine', {startAt: 5}),
 	],
 	overlays: [
-		L(112, 'Perhaps', '“PERHAPS”', 190, 760, {size: 72, color: C.amber, to: s1(113) + 40}),
+		L(112, 'Perhaps', '“PERHAPS”', 190, 760, {size: 72, color: C.amber, to: s0(114) - 10}),
 		L(113, 'flight', 'IF EVERY FLIGHT SAFETY REQUIREMENT IS MET', 190, 880, {size: 44}),
 		L(126, 'March', 'FIRST ENGINE: MARCH 2025 · ABOUT 2 YEARS LATE', 190, 960, {size: 44, to: s1(126)}),
 		L(127, 'promised', 'PROMISED: 20 ENGINES, JUNE–DECEMBER', 190, 960, {size: 44, to: s1(127)}),

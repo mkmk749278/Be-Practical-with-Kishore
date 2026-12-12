@@ -89,11 +89,11 @@
   {
    "track": "Sign-off",
    "from": "s:157-0.5",
-   "to": "end",
+   "to": "end+19.6",
    "offset": 0,
    "fade_in": 1.5,
-   "fade_out": 1.2,
-   "why": "the sign-off and the watch-next bridge"
+   "fade_out": 3.0,
+   "why": "the sign-off and the watch-next bridge (r06: runs under the 20 s bridge to the film end, 3 s fade; Gemini cut audit found 20 s of silence there)"
   }
  ],
  "rooms": [
