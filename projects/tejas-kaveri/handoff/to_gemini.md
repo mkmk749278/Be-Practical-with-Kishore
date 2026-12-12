@@ -11,7 +11,7 @@ return_path: English/tejas-kaveri/handoff/from_gemini.md
 This round is the cut audit only: the narration is approved and recorded, the footage is in, the thumbnails arrived.
 
 ## Files in Drive to inspect
-- 720p review cut: Creator/English/tejas-kaveri/renders/tejas_r04_720p.mp4 (7:54; r04 replaces r02/r03 after the owner's 12 DEC note: no clip more than twice, real Tejas and crew footage, a real ghat road, a globe route, split-flap thrust)
+- 720p review cut: Creator/English/tejas-kaveri/renders/tejas_r05_720p.mp4 (7:54; r05 replaces r02/r03 after the owner's 12 DEC note: no clip more than twice, real Tejas and crew footage, a real ghat road, a globe route, split-flap thrust)
 - Narration: Creator/English/tejas-kaveri/repo/vo.txt (v2.1, as recorded); captions: repo/captions.en.srt
 
 ## Specific checks requested

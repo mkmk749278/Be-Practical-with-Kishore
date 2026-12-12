@@ -19,3 +19,18 @@ runs; four freezes (all empty graphic holds, below). Contact sheet every 2 s rea
 Kept on purpose (kind C): the slow hero orbits under arriving labels (2:21–2:43 engine run, 4:09–4:25 taxi) and the
 ladder holds at each rung; the bay and swap heroes return at their rungs (the film's one hangar set, treatment.md).
 Fix before the 4K: the smeared texture strip inside the bay (handoff).
+
+## r04 (12 DEC, ~3:00 PM IST): our own review, not sent
+Measured: no freeze over 1.5 s; −14.2 LUFS, −2.3 dBTP; 7:54. No clip more than twice (bar continuations across a cut).
+| issue | where | fix (r05) |
+|---|---|---|
+| Real footage about 30% of runtime against our 50% floor (§10.1a); drawn plates about 35% against 25% | whole film | real HAL, PIB and crew shots cut into the long plates (below) |
+| GE engine grid: 21 s of an empty grid before "sixteen" | 5:44–6:05 | grid at S124, then a Tejas flying (S125), the Mk1A fuselage on the line (S126), HAL's people (S127), grid back for the count (S128) |
+| Lifetime ruler 21 s | 1:41–2:02 | S39 "Your whole working life" on a hall of HAL Nashik employees; ruler resumes at S41 |
+| Ground run 14 s on one drawn shot | 2:19–2:33 | S52 a real Tejas climbing (PIB), S53 the Mk1A line |
+| Ladder 11 s | 5:14–5:26 | S115–S116 a real Tejas display pass between the two ladder beats |
+| Taxi 18 s of one drawn shot | 4:08–4:26 | S89 the real marshaller waving the jet in |
+| "Ghat road" read as forest with a thin road at the bottom | 5:26–5:36 | Pixabay 200818: a road winding up a steep tea-hill; the saying sits over it too |
+| hal_hangar and hal_line straddled DD's scene cuts (one-frame flashes) | S44, S45, S121, S123 | spans moved inside the cuts |
+| A DD "finished jet" shot is likely a Su-30MKI (Nashik builds both) | considered for S125 | not used |
+| media_manifest.csv lacked the PM channel, DD, PIB and DRDO sources | — | rows added |
