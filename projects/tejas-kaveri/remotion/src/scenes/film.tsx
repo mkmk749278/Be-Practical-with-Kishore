@@ -22,7 +22,10 @@ export const open: Part = {
 		ft(0, 'hero_bay', {hard: true, from: [1.0, 0, 0], to: [1.06, 0, 0]}),
 		ft(s0(3), 'pm_apron', {tag: TODAY}),
 		ft(s0(4), 'hero_swap', {startAt: 1}),
-		ft(s0(5), 'pib_climb', {tag: TODAY}),
+		// S5 'might fly on it': our take-off, labelled (the PIB climb carries a DD watermark: dropped 12 DEC)
+		ft(s0(5), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN', startAt: 3}),
+		// S6 'But hold on.': off the PIB climb before the jet leaves frame (its DD watermark fades in after)
+		ft(s0(6), 'hero_twin', {startAt: 3.5}),
 		// S6-S10: the paradox, as a measured gap
 		mk(s0(7), 'thrust gap', (dur) => (
 			<Thrust
@@ -208,8 +211,8 @@ export const end: Part = {
 		mk(s0(152), 'saying', (dur) => <Words dur={dur} clip="hero_swap" startAt={7.5} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />),
 		mk(s0(153), 'next engine', (dur) => <Ladder dur={dur} cur={4} done={3} mark={{i: 4, text: 'THE NEXT ENGINE STARTS HERE', at: rel(w0(154, 'five'), s0(153))}} />, {tag: ''}),
 		mk(s0(155), 'calendar', (dur) => <Calendar dur={dur} />, {tag: ''}),
-		ft(s0(156), 'pib_climb2', {tag: TODAY}),
-		shot(s0(157), 'sign-off', (dur) => <SignOff dur={dur} />, {credit: 'VIDEO: PIB INDIA'}),
+		ft(s0(156), 'pm_cloud', {tag: TODAY, startAt: 0.2}),
+		shot(s0(157), 'sign-off', (dur) => <SignOff dur={dur} />, {credit: 'VIDEO: NARENDRA MODI · YOUTUBE'}),
 		shot(FILM_END, 'watch next', (dur) => <WatchNext dur={dur} />, {tag: ILL}),
 	],
 	overlays: [

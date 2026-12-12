@@ -412,7 +412,7 @@ export const SignOff: React.FC<{dur: number}> = ({dur}) => {
 	const out = tw(f, dur - 60, dur, 1, 0, ez.leave);
 	return (
 		<AbsoluteFill style={{opacity: out}}>
-			<Clip name="pib_climb2" dur={dur} grade="none" from={[1.04, 0, 0]} to={[1.14, 0, 0]} />
+			<Clip name="pm_cloud" dur={dur} startAt={2.5} grade="none" from={[1.04, 0, 0]} to={[1.14, 0, 0]} />
 			<AbsoluteFill style={{background: 'rgba(8,12,16,0.62)'}} />
 			<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: k, transform: `scale(${tw(f, 0, dur, 0.97, 1.05, ez.lin)})`}}>
 				<Img src={staticFile('brand/logo_square.png')} style={{width: 170, height: 170, borderRadius: 999, marginBottom: 32}} />
