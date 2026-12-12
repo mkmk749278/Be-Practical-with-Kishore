@@ -24,6 +24,7 @@ same hour they are made. A thread is never silently dropped: it ends as DONE or 
 - Never: AI-made realistic images or video, fakes of real people, mocking any community, blaming our engineers.
 
 **Decisions log (newest first; date, decision, why):**
+- 12 DEC (~1:00 PM IST), BPK: tejas-kaveri picture rebuilt after the owner's audience note ("visuals repeated, ghat road is a plain road"); engine v2 spec adopted as recommended: four pieces now (real footage ≥ half, drawn ≤ a quarter, globe route, split-flap, moving stills), full engine after release; owner: "every video should feel different… no sameness in every aspect" (PLAYBOOK §10.1a: a toolbox, never a template).
 - 12 DEC ~8:10 AM IST: owner approved the Tejas-Kaveri narration and asked for a callback to the first Tejas film; v2.1 adds it (three sentences).
 - 12 DEC ~7:35 AM IST: owner approved the Tejas-Kaveri title "Kaveri Is Going Into a Tejas. Can It Fly?" (plan and narration pending).
 - 12 DEC ~11:30 PM IST (11 DEC): owner: "Tejas first": the Tejas engine sequel jumps ahead of the motherboard film (the motherboard waits at r03); owner records the narration in the morning.
