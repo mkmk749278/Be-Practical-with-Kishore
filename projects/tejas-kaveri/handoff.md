@@ -37,3 +37,11 @@ recording blocks i do record and provide you audio in the morning. After audio y
 ## Open
 - Thumbnails (Gemini job B). Title alternatives in plan.md.
 - The 02 DD half-roll video was still uploading from the phone at 4:10 AM IST (not needed by the edit).
+
+## 12 DEC ~7:00 AM IST: hero clips
+- Made and checked: `hero_nine` (9.95 s), `hero_twin` (5.95 s), `hero_swap` (9.95 s). `tools/hero_frames_to_clip.sh`
+  now passes the Drive client id (Drive refused the bare token).
+- The outdoor shots showed the model's real serial (LA-5017): `jet_group()` left the fin patches behind. Fixed; run,
+  taxi, fast and sky re-dispatched on 16 runners (old frames purged). bay still uploading.
+- **Fix before the 4K:** the cut exposes the model's inner faces, which carry a smeared orange-green texture strip
+  inside the bay (swap, nine). Give the faces inside the cut box the bay material, or hide them.

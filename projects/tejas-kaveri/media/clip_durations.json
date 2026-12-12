@@ -13,7 +13,7 @@
  "swift_lift": 4.6,
  "swift_roll": 4.6,
  "hero_bay": 10,
- "hero_swap": 10,
+ "hero_swap": 9.95,
  "hero_twin": 5.95,
  "hero_run": 8,
  "hero_taxi": 10,
