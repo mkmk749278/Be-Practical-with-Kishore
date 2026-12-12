@@ -752,7 +752,7 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 - **Silent camera:** no whooshes or risers on moves and cuts; a sound only where something on screen moves (a flap
   clicks, a pen draws).
 - **Motion check before the 4K:** every moving plate checked at 8 frames a second, not only the 1-a-second sheet.
-- **Engine v2 is a toolbox, never a template** (owner's spec, 12 DEC, `docs/archive` once built): moving treatments
+- **Engine v2 is a toolbox, never a template** (the owner's engine v2 spec, 12 DEC): moving treatments
   for stills (push with depth, punch-in, loupe), a split-flap readout, a globe route with India's official boundary
   (`scripts/world_geo.py`, `lib/remotion/map/worldGeo.ts`, d3-geo 3.1.1), engineering plates. **Each film picks
   different pieces, and none is used two films running in the same role;** the dark blueprint palette is for the
