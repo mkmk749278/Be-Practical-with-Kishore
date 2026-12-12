@@ -57,3 +57,13 @@ recording blocks i do record and provide you audio in the morning. After audio y
   sample, same peak, top end +2.6 dB, noise floor gone. Locked with `vo_lock.py` on the enhanced take (lock
   724c043f444f; flagged boundaries checked against the silences). Full clip prep done; mix -14.2 LUFS, -2.5 dBTP.
   All eight hero clips made and checked (serial covered in the outdoor shots). r01 720p dispatched on 18 runners.
+
+## 12 DEC, ~12:15 PM IST: owner's audience note on r02
+- Owner: "most visuals repeated… ghat road shows a plain road… not connected to visuals". Count: 19 clips for 7:54,
+  hero_twin used 8 times, three heroes 5 times each. r03 stopped. Narration and audio unchanged.
+- Done: ghat line now on real Indian footage (Pixabay 294400, Sikkim hill road, licensed) with the power gauge.
+- Four new 3D angles written (fan, orbit, track, crane), not yet rendered (owner had interrupted the dispatch).
+- Footage queued to the Termux worker (worker STOPPED at the time; needs the owner's restart): 5 news/official
+  (12:12 job) + 6 from Gemini's media scout (12:15 job: DD India x2, The Hindu, NDTV, India Today Global, Mint). News
+  spans ≤ 5 s, credited, no logo in the span; DD India checked for its watermark before any use.
+- Gemini thumbnails arrived; the jet in A and C reads as a Mirage 2000, not a Tejas: not usable as is.
