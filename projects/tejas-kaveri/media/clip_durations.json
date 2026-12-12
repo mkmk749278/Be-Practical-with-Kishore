@@ -17,7 +17,7 @@
  "hero_twin": 5.95,
  "hero_run": 7.95,
  "hero_taxi": 10,
- "hero_fast": 6,
+ "hero_fast": 6.0,
  "hero_sky": 8,
  "hero_nine": 9.95
 }
