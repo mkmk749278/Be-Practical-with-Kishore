@@ -4,7 +4,7 @@
 import glob, os, pathlib, subprocess, sys, time
 
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "omegaconf==2.3.0", "resampy==0.4.2",
-                "tabulate==0.8.10", "rich==13.7.0", "huggingface_hub==0.26.2"], check=True)
+                "tabulate==0.9.0", "rich==13.7.0"], check=True)
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--no-deps", "resemble-enhance==0.0.1"], check=True)
 STUB = {
     "deepspeed/__init__.py": "class DeepSpeedConfig:\n    def __init__(self, *a, **k): pass\n"
