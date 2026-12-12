@@ -27,7 +27,7 @@ export const open: Part = {
 		// S5 'might fly on it': our take-off, labelled (the PIB climb carries a DD watermark: dropped 12 DEC)
 		ft(s0(5), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN', startAt: 3}),
 		// S6 'But hold on.': off the PIB climb before the jet leaves frame (its DD watermark fades in after)
-		ft(s0(6), 'hero_twin', {startAt: 3.5}),
+		ft(s0(6), 'hero_crane', {startAt: 0}),
 		// S6-S10: the paradox, as a measured gap
 		mk(s0(7), 'thrust gap', (dur) => (
 			<Thrust
@@ -64,10 +64,10 @@ export const step1: Part = {
 		ft(s0(22), 'hero_twin', {startAt: 0.5}),
 		ft(s0(25), 'hero_bay', {startAt: 5.0}),
 		ft(s0(29), 'hero_swap', {startAt: 0}),
-		ft(s0(31), 'hero_twin', {startAt: 2.5}),
+		ft(s0(31), 'hero_orbit', {startAt: 0}),
 		ft(s0(33), 'hero_swap', {startAt: 5.0}),
 		// S35-S36 'drawn for this very jet': the engine going into its bay
-		ft(s0(35), 'hero_swap', {startAt: 3}),
+		ft(s0(35), 'hero_track', {startAt: 0}),
 		// S37-S43: the engine's whole life on one ruler
 		mk(s0(37), 'lifetime', (dur) => (
 			<Lifetime
@@ -105,8 +105,8 @@ export const step2: Part = {
 	shots: [
 		stepCard(48, 1, 0),
 		ft(s0(50), 'hero_run', {}),
-		ft(s0(54), 'hero_run', {startAt: 3.5}),
-		ft(s0(57), 'hero_twin', {startAt: 1}),
+		ft(s0(54), 'hero_fan', {startAt: 0}),
+		ft(s0(57), 'hero_orbit', {startAt: 4}),
 		ft(s0(59), 'hal_line', {}),
 		ft(s0(61), 'hal_taxi', {}),
 		shot(s0(62), 'quote', (dur) => <Words dur={dur} clip="hal_salute" at={rel(s0(63), s0(62))} size={84} text="“This will give us so much data that we’ll be able to go to the next stage.”" sub="AIR CHIEF MARSHAL ASHUTOSH DIXIT" />, {credit: 'VIDEO: DD INDIA'}),
@@ -159,8 +159,8 @@ export const taxi: Part = {
 			<Lifetime dur={dur} end={2028} endAt={10} marks={[{year: 1989, text: 'SANCTIONED', at: 0, color: C.amber}, {year: 2028, text: 'CLIMB ENDS · NEARLY 40 YEARS', at: rel(w0(98, 'forty'), s0(98)), color: C.amber}]} />
 		), {tag: ''}),
 		// S102-S103: the callback to film 1 (The Blade That Should Melt), owner's ask 12 DEC
-		ft(s0(102), 'hero_twin', {startAt: 1}),
-		ft(s0(103), 'hero_run', {startAt: 2}),
+		ft(s0(102), 'hero_crane', {startAt: 3.5}),
+		ft(s0(103), 'hero_fan', {startAt: 1}),
 		stepCard(104, 3, 2),
 		ft(s0(106), 'hero_fast', {}),
 		ft(s0(108), 'pib_roll', {tag: TODAY}),
@@ -210,7 +210,7 @@ export const sky: Part = {
 export const end: Part = {
 	shots: [
 		ft(s0(140), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN', startAt: 1}),
-		ft(s0(144), 'hero_twin', {startAt: 1}),
+		ft(s0(144), 'hero_track', {startAt: 4}),
 		ft(s0(147), 'hero_run', {startAt: 2}),
 		ft(s0(149), 'hero_swap', {startAt: 6}),
 		mk(s0(152), 'saying', (dur) => <Words dur={dur} clip="hero_swap" startAt={7.5} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />),
