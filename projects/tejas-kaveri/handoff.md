@@ -77,3 +77,9 @@ recording blocks i do record and provide you audio in the morning. After audio y
   no crop removes it. Real footage stays at about 35% (the owner's choice point; default taken).
 - Then: frames → `tools/hero_frames_to_clip.sh`, clips to Drive, `remotion-render` 4K on ≤ 18 runners, our checks
   (freeze, loudness, silence, frames), fresh-facts gate, package.
+
+### 13 DEC, ~4:20 AM IST: all twelve heroes at 1080p; 4K master rendering
+- All 12 hero shots re-rendered at 1920×1080 on GitHub runners (taxi last, run 49029842087, 600 frames). One frame
+  checked per clip: sharp and clean. Clips in Drive `render-media/clips/hero_*.mp4`; durations unchanged.
+- 4K master dispatched 22:50 UTC (4:20 AM IST): remotion-render run 49036680871, scale 2, 18 runners, name
+  `tejas_master_4k.mp4`. Next: check it (freeze, loudness, frames, length), then the owner's 4K approval.
