@@ -51,3 +51,9 @@ recording blocks i do record and provide you audio in the morning. After audio y
   in heat above its melting point, claim T34, Cambridge) and S137 (we stood behind jets like these). 158 sentences,
   1,374 words, 7,412 characters, ~8:00 provisional. All four narration gates pass. Sentence ids remapped in
   film.tsx, Root.tsx, score.json and sfx.json (ids 102-134 +2, 135+ +3); pictures for the new lines added.
+- **12 DEC ~9:20 AM IST: audio.** Owner's take (one take, 454.03 s) arrived in the chat; owner: "Enhance and use but
+  not on modal… use kaggle". Resemble Enhance (Modal settings) ran as a private Kaggle GPU notebook
+  (`tools/kaggle/enhance_kernel.py`, dataset `bpk-tejas-kaveri-vo`, 248 s on the GPU). A/B: same length to the
+  sample, same peak, top end +2.6 dB, noise floor gone. Locked with `vo_lock.py` on the enhanced take (lock
+  724c043f444f; flagged boundaries checked against the silences). Full clip prep done; mix -14.2 LUFS, -2.5 dBTP.
+  All eight hero clips made and checked (serial covered in the outdoor shots). r01 720p dispatched on 18 runners.
