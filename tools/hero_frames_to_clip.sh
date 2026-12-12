@@ -13,6 +13,7 @@ except ValueError:
   rt=re.search(r"refresh_token\"?\s*:\s*\"?([^\",}\s]+)",t); print(json.dumps({"access_token":"","token_type":"Bearer","refresh_token":rt.group(1),"expiry":"2000-01-01T00:00:00Z"}))')
 export RCLONE_CONFIG=/dev/null RCLONE_CONFIG_GD_TYPE=drive RCLONE_CONFIG_GD_SCOPE=drive RCLONE_CONFIG_GD_TOKEN="$TOKEN" \
   RCLONE_CONFIG_GD_ROOT_FOLDER_ID=1NOCNjqPX5dOzKpp71oyEIIj0xoF-W68M
+[[ -n ${GDRIVE_CLIENT_ID:-} ]] && export RCLONE_DRIVE_CLIENT_ID=$GDRIVE_CLIENT_ID RCLONE_DRIVE_CLIENT_SECRET=${GDRIVE_CLIENT_SECRET:-}
 "$RC" copy "gd:English/$slug/renders/$shot" "$src" --transfers 8
 n=$(ls "$src"/*.png | wc -l); echo "$shot: $n frames"
 fps=$(( 60 / step ))
