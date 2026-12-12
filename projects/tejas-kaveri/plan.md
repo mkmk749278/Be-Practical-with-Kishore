@@ -1,7 +1,7 @@
 # Plan v1 · tejas-kaveri (12 DEC 2026, overnight; the owner approves in the morning)
 
 ## The promise (locked first)
-- **Title (main):** "Kaveri Is Going Into a Tejas. Can It Fly?" (41 characters). Kept open: it can't be answered
+- **Title (main):** "Kaveri Is Going Into a Tejas. Can It Fly?" (41 characters). **APPROVED by the owner 12 DEC ~7:35 AM IST.** Kept open: it can't be answered
   without the film. No number: a deliberate break of the default (§15.2) because the thrust figure is contested
   (72 vs 51 kN in the news); the number goes on the thumbnail and in the film, attributed.
 - **Alternatives:** "India's Own Engine, In a Tejas. Can It Fly?" (43) · "37 Years On, Kaveri Gets Its Tejas. Can It Fly?"

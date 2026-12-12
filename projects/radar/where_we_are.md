@@ -24,6 +24,7 @@ same hour they are made. A thread is never silently dropped: it ends as DONE or 
 - Never: AI-made realistic images or video, fakes of real people, mocking any community, blaming our engineers.
 
 **Decisions log (newest first; date, decision, why):**
+- 12 DEC ~7:35 AM IST: owner approved the Tejas-Kaveri title "Kaveri Is Going Into a Tejas. Can It Fly?" (plan and narration pending).
 - 12 DEC ~11:30 PM IST (11 DEC): owner: "Tejas first": the Tejas engine sequel jumps ahead of the motherboard film (the motherboard waits at r03); owner records the narration in the morning.
 - 12 DEC: Tejas engine sequel moved to #2 (22 DEC) as the 7–8 min test, rare earth sequel #3, ATAGS #4, MRI #9: the
   Kaveri-on-Tejas wave (rivals 2.1M views in 4 days; our old Tejas film 31) and the 14 DEC magnet plant start.

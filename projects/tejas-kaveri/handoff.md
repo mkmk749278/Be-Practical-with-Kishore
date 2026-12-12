@@ -45,3 +45,4 @@ recording blocks i do record and provide you audio in the morning. After audio y
   taxi, fast and sky re-dispatched on 16 runners (old frames purged). bay still uploading.
 - **Fix before the 4K:** the cut exposes the model's inner faces, which carry a smeared orange-green texture strip
   inside the bay (swap, nine). Give the faces inside the cut box the bay material, or hide them.
+- **12 DEC ~7:35 AM IST: owner approved the title** "Kaveri Is Going Into a Tejas. Can It Fly?". Plan and narration sent again (plan.md, vo.txt) for approval.
