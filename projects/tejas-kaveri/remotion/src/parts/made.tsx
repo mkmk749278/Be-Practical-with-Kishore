@@ -56,9 +56,11 @@ export const Ladder: React.FC<{dur: number; cur: number; reveal?: number; done?:
 	mark,
 }) => {
 	const f = useCurrentFrame();
-	const X0 = 170;
-	const SW = 300;
+	// with the dashed certification step the climb moves left so all six sit inside the frame through the push-in
+	const X0 = beyond !== undefined ? 70 : 170;
+	const SW = beyond !== undefined ? 285 : 300;
 	const SH = 118;
+	const LIFT = 0.45; // extra height on every step, so the first step's two-line name stays inside it
 	const BASE = 900;
 	return (
 		<Wall dur={dur} z={[1.0, 1.04]} ox="40% 70%">
@@ -67,10 +69,10 @@ export const Ladder: React.FC<{dur: number; cur: number; reveal?: number; done?:
 				const lit = i === cur;
 				const isDone = i <= done;
 				const x = X0 + i * SW;
-				const top = BASE - (i + 1) * SH;
+				const top = BASE - (i + 1 + LIFT) * SH;
 				const glow = lit ? 0.6 + 0.4 * Math.sin(f / 14) : 0;
 				return (
-					<div key={i} style={{position: 'absolute', left: x, top, width: SW - 14, height: (i + 1) * SH, opacity: a, transform: `translateY(${(1 - a) * 40}px)`}}>
+					<div key={i} style={{position: 'absolute', left: x, top, width: SW - 14, height: (i + 1 + LIFT) * SH, opacity: a, transform: `translateY(${(1 - a) * 40}px)`}}>
 						<div
 							style={{
 								position: 'absolute',
@@ -87,22 +89,23 @@ export const Ladder: React.FC<{dur: number; cur: number; reveal?: number; done?:
 				);
 			})}
 			{beyond !== undefined ? (
-				<div style={{position: 'absolute', left: X0 + 5 * SW, top: BASE - 6 * SH, width: 230, height: 6 * SH, border: '4px dashed rgba(225,236,245,0.5)', borderBottom: 'none', opacity: tw(f, beyond, beyond + 24, 0, 1, ez.arrive)}}>
+				<div style={{position: 'absolute', left: X0 + 5 * SW, top: BASE - (6 + LIFT) * SH, width: 250, height: (6 + LIFT) * SH, border: '4px dashed rgba(225,236,245,0.5)', borderBottom: 'none', opacity: tw(f, beyond, beyond + 24, 0, 1, ez.arrive)}}>
 					<div style={{position: 'absolute', left: 16, top: 16, right: 8, fontFamily: F.label, fontWeight: 800, fontSize: 40, lineHeight: 1.05, color: C.ink}}>CERTIFI&shy;CATION</div>
 					<div style={{position: 'absolute', left: 16, top: 112, right: 8, fontFamily: F.label, fontWeight: 700, fontSize: 32, lineHeight: 1.1, color: C.dim}}>MANY FLIGHTS AFTER THE FIRST</div>
 				</div>
 			) : null}
 			{cur >= 0 ? (
 				// the jet climbs to the lit step
-				<div style={{position: 'absolute', left: X0 + cur * SW + SW / 2 - 50, top: BASE - (cur + 1) * SH - 150 - 6 * Math.sin(f / 20), opacity: tw(f, reveal + 50, reveal + 70, 0, 1)}}>
+				<div style={{position: 'absolute', left: X0 + cur * SW + SW / 2 - 50, top: BASE - (cur + 1 + LIFT) * SH - 150 - 6 * Math.sin(f / 20), opacity: tw(f, reveal + 50, reveal + 70, 0, 1)}}>
 					<div style={{transform: 'rotate(90deg)'}}>
 						<JetGlyph w={88} color={C.ink} />
 					</div>
 				</div>
 			) : null}
 			{mark ? (
-				<div style={{position: 'absolute', left: X0 + mark.i * SW - 10, top: BASE - (mark.i + 1) * SH - 140, opacity: tw(f, mark.at, mark.at + 18, 0, 1, ez.arrive), fontFamily: F.label, fontWeight: 800, fontSize: 48, color: C.amber, whiteSpace: 'nowrap', textShadow: '0 4px 20px rgba(0,0,0,0.8)'}}>
-					{mark.text}
+				// in the open space over the low steps, pointing to its step (a note at the step itself ran off the frame)
+				<div style={{position: 'absolute', left: X0, top: 150, opacity: tw(f, mark.at, mark.at + 18, 0, 1, ez.arrive), fontFamily: F.label, fontWeight: 800, fontSize: 48, color: C.amber, whiteSpace: 'nowrap', textShadow: '0 4px 20px rgba(0,0,0,0.8)'}}>
+					{mark.text} →
 				</div>
 			) : null}
 			{note ? (

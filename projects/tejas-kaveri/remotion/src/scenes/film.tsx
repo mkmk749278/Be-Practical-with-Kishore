@@ -24,22 +24,22 @@ export const open: Part = {
 		ft(s0(4), 'hero_swap', {startAt: 1}),
 		ft(s0(5), 'pib_climb', {tag: TODAY}),
 		// S6-S10: the paradox, as a measured gap
-		mk(s0(6), 'thrust gap', (dur) => (
+		mk(s0(7), 'thrust gap', (dur) => (
 			<Thrust
 				dur={dur}
 				max={100}
 				title="PUSH, IN KILONEWTONS"
 				rows={[
-					{label: 'WHAT THE TEJAS NEEDS', v: 83, v2: 85, color: C.steel, at: rel(w0(8, 'needs'), s0(6)), text: '83–85'},
-					{label: 'THE KAVERI, AS REPORTED', v: 72, color: C.amber, at: rel(w0(7, 'seventy'), s0(6)), text: '72', inside: true},
+					{label: 'WHAT THE TEJAS NEEDS', v: 83, v2: 85, color: C.steel, at: rel(w0(8, 'needs'), s0(7)), text: '83–85'},
+					{label: 'THE KAVERI, AS REPORTED', v: 72, color: C.amber, at: rel(w0(7, 'seventy'), s0(7)), text: '72', inside: true},
 				]}
-				gap={{from: 72, to: 84, at: rel(s0(9), s0(6)), text: '≈ 1 IN 7, MISSING'}}
+				gap={{from: 72, to: 84, at: rel(s0(9), s0(7)), text: '≈ 1 IN 7, MISSING'}}
 			/>
 		), {tag: CALC}),
 		ft(s0(11), 'hero_twin', {}),
 		ft(w0(12, 'leave'), 'pib_roll', {tag: TODAY}),
 		// S13-S14: the climb, all five steps, the bet laid out
-		mk(s0(13), 'ladder reveal', (dur) => <Ladder dur={dur} cur={-1} reveal={rel(w0(13, 'climb'), s0(13))} note="FROM THE HANGAR FLOOR TO THE SKY" noteAt={rel(w0(14, 'hangar'), s0(13))} />, {tag: ''}),
+		mk(s0(13), 'ladder reveal', (dur) => <Ladder dur={dur} cur={-1} reveal={6} note="FROM THE HANGAR FLOOR TO THE SKY" noteAt={rel(w0(14, 'hangar'), s0(13))} />, {tag: ''}),
 	],
 	overlays: [
 		L(4, 'Kaveri', 'KAVERI', 190, 760, {size: 64, color: C.amber, sub: "INDIA'S OWN ENGINE"}),
@@ -58,15 +58,17 @@ export const step1: Part = {
 		ft(s0(29), 'hero_swap', {startAt: 0}),
 		ft(s0(31), 'hero_twin', {startAt: 2.5}),
 		ft(s0(33), 'hero_swap', {startAt: 5.0}),
-		// S35-S43: the engine's whole life on one ruler
-		mk(s0(35), 'lifetime', (dur) => (
+		// S35-S36 'drawn for this very jet': the engine going into its bay
+		ft(s0(35), 'hero_swap', {startAt: 3}),
+		// S37-S43: the engine's whole life on one ruler
+		mk(s0(37), 'lifetime', (dur) => (
 			<Lifetime
 				dur={dur}
-				endAt={rel(w0(38, 'nearly'), s0(35))}
-				age={{at: rel(w0(38, 'thirty'), s0(35)), at2: rel(w0(38, 'seventy'), s0(35))}}
+				endAt={rel(w0(38, 'nearly'), s0(37))}
+				age={{at: rel(w0(38, 'thirty'), s0(37)), at2: rel(w0(38, 'seventy'), s0(37))}}
 				marks={[
-					{year: 1989, text: 'KAVERI SANCTIONED · FOR THE TEJAS', at: rel(w0(37, 'nineteen'), s0(35)), color: C.amber},
-					{year: 2008, text: 'CUT LOOSE FROM THE TEJAS', at: rel(w0(43, 'two'), s0(35)), color: C.fail},
+					{year: 1989, text: 'KAVERI SANCTIONED · FOR THE TEJAS', at: rel(w0(37, 'sanctioned'), s0(37)), color: C.amber},
+					{year: 2008, text: 'CUT LOOSE FROM THE TEJAS', at: rel(w0(43, 'two'), s0(37)), color: C.fail},
 				]}
 			/>
 		), {tag: ''}),
@@ -86,6 +88,7 @@ export const step1: Part = {
 		L(32, 'size', 'DIFFERENT SIZE', 1200, 220, {size: 52, color: C.amber}),
 		L(32, 'weight', 'DIFFERENT WEIGHT', 1200, 320, {size: 52, color: C.amber}),
 		L(32, 'mounting', 'DIFFERENT MOUNTING POINTS', 1200, 420, {size: 52, color: C.amber}),
+		L(36, 'drawn', 'DRAWN FOR THIS VERY JET', 190, 820, {size: 52, color: C.amber}),
 		L(34, 'brain', 'A DIFFERENT HEART, A DIFFERENT BRAIN', 190, 820, {size: 48}),
 	],
 };
@@ -117,14 +120,14 @@ export const flown: Part = {
 		ft(s0(70), 'pm_cloud', {tag: TODAY}),
 		ft(s0(73), 'pm_cloud', {tag: TODAY, startAt: 1.5}),
 		mk(s0(76), 'il76', (dur) => <Il76 dur={dur} litAt={rel(w0(76, 'Kaveri'), s0(76))} altAt={rel(w0(77, 'six'), s0(76))} />),
-		mk(s0(78), 'dry thrust', (dur) => (
+		mk(w0(78, 'without'), 'dry thrust', (dur) => (
 			<Thrust
 				dur={dur}
 				max={60}
 				title="WITHOUT THE AFTERBURNER · HIGH ALTITUDE TRIALS, 2026 REPORTS"
 				rows={[
-					{label: 'EXPECTED', v: 46, color: C.steel, at: rel(s0(79), s0(78)), text: '46 kN'},
-					{label: 'REPORTED', v: 48.5, color: C.amber, at: rel(s0(80), s0(78)), text: '48.5 kN'},
+					{label: 'EXPECTED', v: 46, color: C.steel, at: 10, text: '46 kN'},
+					{label: 'REPORTED', v: 48.5, color: C.amber, at: rel(w0(78, 'beaten'), w0(78, 'without')), text: '48.5 kN'},
 				]}
 			/>
 		), {tag: ''}),
@@ -170,7 +173,7 @@ export const sky: Part = {
 		mk(s0(124), 'engines', (dur) => (
 			<EngineGrid
 				dur={dur}
-				inAt={rel(w0(124, 'ninety'), s0(124))}
+				inAt={6}
 				head="99 ENGINES ORDERED FROM GE · 2021"
 				got={16}
 				gotAt={rel(w0(128, 'sixteen'), s0(124))}
@@ -180,7 +183,7 @@ export const sky: Part = {
 				badAt={rel(w0(129, 'technical'), s0(124))}
 			/>
 		), {tag: ''}),
-		mk(s0(131), 'jets', (dur) => <JetGrid dur={dur} inAt={rel(w0(131, 'hundred'), s0(131))} zeroAt={rel(s0(133), s0(131))} />, {tag: ''}),
+		mk(s0(131), 'jets', (dur) => <JetGrid dur={dur} inAt={6} zeroAt={rel(s0(133), s0(131))} />, {tag: ''}),
 		ft(s0(134), 'hero_nine', {}),
 		// S137: 'we stood behind jets like these': the empty bay, close
 		ft(s0(137), 'hero_bay', {startAt: 6.5}),
@@ -189,8 +192,9 @@ export const sky: Part = {
 	overlays: [
 		L(112, 'Perhaps', '“PERHAPS”', 190, 760, {size: 72, color: C.amber, to: s1(113) + 40}),
 		L(113, 'flight', 'IF EVERY FLIGHT SAFETY REQUIREMENT IS MET', 190, 880, {size: 44}),
-		L(126, 'March', 'FIRST ENGINE: MARCH 2025 · ABOUT 2 YEARS LATE', 190, 960, {size: 44, to: s1(127)}),
-		L(130, 'penalties', 'PENALTIES ON GE', 1300, 960, {size: 48, color: C.fail}),
+		L(126, 'March', 'FIRST ENGINE: MARCH 2025 · ABOUT 2 YEARS LATE', 190, 960, {size: 44, to: s1(126)}),
+		L(127, 'promised', 'PROMISED: 20 ENGINES, JUNE–DECEMBER', 190, 960, {size: 44, to: s1(127)}),
+		L(130, 'penalties', 'PENALTIES ON GE', 190, 960, {size: 48, color: C.fail}),
 		L(134, 'nine', 'FEBRUARY: 9 FINISHED JETS, WAITING', 190, 820, {size: 52}),
 	],
 };
