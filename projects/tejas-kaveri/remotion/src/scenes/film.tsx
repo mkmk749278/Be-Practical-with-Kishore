@@ -91,7 +91,7 @@ export const step1: Part = {
 				]}
 			/>
 		), {tag: ''}),
-		ft(s0(44), 'pib_air3', {tag: TODAY}),
+		ft(s0(44), 'pm_wing', {tag: TODAY}),
 		ft(s0(45), 'hal_line', {}),
 		ft(s0(46), 'pib_roll', {tag: TODAY}),
 		ft(s0(47), 'swift_roll', {tag: "DRDO'S FLYING-WING DEMONSTRATOR"}),
@@ -116,7 +116,7 @@ export const step2: Part = {
 	shots: [
 		stepCard(48, 1, 0),
 		ft(s0(50), 'hero_run', {}),
-		ft(s0(52), 'pib_air1', {tag: TODAY}),
+		ft(s0(52), 'pm_blue', {tag: TODAY}),
 		ft(s0(53), 'hal_fuse', {tag: 'TEJAS MK1A LINE, HAL NASHIK'}),
 		ft(s0(54), 'hero_fan', {startAt: 0}),
 		ft(s0(57), 'hero_orbit', {startAt: 4}),
@@ -138,7 +138,7 @@ export const step2: Part = {
 
 export const flown: Part = {
 	shots: [
-		ft(s0(70), 'pib_air2', {tag: TODAY}),
+		ft(s0(70), 'pm_side', {tag: TODAY, then: ['pm_wing']}),
 		ft(s0(73), 'pm_cloud', {tag: TODAY, startAt: 1.5}),
 		mk(s0(76), 'il76', (dur) => <Il76 dur={dur} litAt={rel(w0(76, 'Kaveri'), s0(76))} altAt={rel(w0(77, 'six'), s0(76))} />),
 		mk(w0(78, 'without'), 'dry thrust', (dur) => (
@@ -191,10 +191,10 @@ export const sky: Part = {
 		stepCard(109, 4, 3),
 		ft(s0(111), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN'}),
 		mk(s0(114), 'bar', (dur) => <Ladder dur={dur} cur={4} done={3} />, {tag: ''}),
-		ft(s0(115), 'pib_air2', {tag: TODAY}),
+		ft(s0(115), 'pm_wing', {tag: TODAY, startAt: 0.8}),
 		mk(s0(117), 'bar 2', (dur) => <Ladder dur={dur} cur={4} done={3} beyond={rel(w0(117, 'certification'), s0(117))} />, {tag: ''}),
 		mk(s0(118), 'ghat', (dur) => <GhatReal dur={dur} goneAt={rel(w0(118, 'seven'), s0(118))} />, {tag: 'ILLUSTRATIVE FOOTAGE · ' + CALC}),
-		ft(s0(121), 'pib_air1', {tag: TODAY, startAt: 2}),
+		ft(s0(121), 'pm_lift', {tag: TODAY}),
 		ft(s0(123), 'hal_line', {}),
 		mk(s0(124), 'engines', (dur) => (
 			<EngineGrid
@@ -206,7 +206,7 @@ export const sky: Part = {
 			/>
 		), {tag: ''}),
 		// S125-S127: a Tejas flying on the American engine, then the line that waits: a fuselage, the people
-		ft(s0(125), 'pib_air3', {tag: TODAY}),
+		ft(s0(125), 'pm_blue', {tag: TODAY}),
 		ft(s0(126), 'hal_fuse', {tag: 'TEJAS MK1A LINE, HAL NASHIK'}),
 		ft(s0(127), 'hal_crowd', {tag: 'HAL NASHIK'}),
 		mk(s0(128), 'engines 2', (dur) => (

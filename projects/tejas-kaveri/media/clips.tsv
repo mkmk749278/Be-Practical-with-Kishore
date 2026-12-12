@@ -16,9 +16,8 @@ pm_side	01_HhbWiaKmuyM.mp4	59.9	62.58		PM channel: a twin-seat Tejas in flight a
 pm_crew	01_HhbWiaKmuyM.mp4	33.86	34.98		PM channel: a ground crewman marshalling the Tejas (real Indian people at work; 12 DEC)
 pm_lift	01_HhbWiaKmuyM.mp4	39.82	41.1		PM channel: a Tejas lifting off, seen from the side (aircraft only; 12 DEC)
 pm_crew2	01_HhbWiaKmuyM.mp4	88.2	90.1		PM channel: IAF and HAL crew applauding on the apron (no PM in frame; 12 DEC)
-pib_air1	ryolgbuDNSg.mp4	23.0	27.6	1000:563:150:70	PIB, Aero India 2019: a Tejas climbing straight up, smoke trails (crop drops the PIB logo bug, as pib_roll)
-pib_air2	ryolgbuDNSg.mp4	35.0	39.6	1000:563:150:70	PIB, Aero India 2019: a Tejas in a banking pass, smoke trails
-pib_air3	ryolgbuDNSg.mp4	40.0	44.6	1000:563:150:70	PIB, Aero India 2019: a Tejas flat pass, smoke trails
 hal_crowd	YfQNVWn8aIc.mp4	111.5	116.1	1520:855:200:0	DD India, HAL Nashik: a hall full of HAL employees (crop drops the ticker)
 hal_fuse	YfQNVWn8aIc.mp4	125.8	127.9	1520:855:200:0	DD India, HAL Nashik: a Tejas Mk1A front fuselage on the new line, people around it
 px_tea	pixabay_200818.mp4	0.0	11.0		Pixabay 200818 (rkaps434): a narrow road winding up a steep tea-plantation hillside, mist (12 DEC; replaces the Sikkim forest aerial, whose road was too small)
+pm_blue	01_HhbWiaKmuyM.mp4	44.4	47.6		PM's Tejas sortie: the cockpit over the clouds (replaces pib_air*, which carry a faint DD EXCLUSIVE mark, 13 DEC)
+pm_wing	01_HhbWiaKmuyM.mp4	48.4	53.0		PM's Tejas sortie: a second Tejas flying alongside, from the cockpit

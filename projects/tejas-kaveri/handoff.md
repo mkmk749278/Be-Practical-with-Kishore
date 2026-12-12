@@ -83,3 +83,11 @@ recording blocks i do record and provide you audio in the morning. After audio y
   checked per clip: sharp and clean. Clips in Drive `render-media/clips/hero_*.mp4`; durations unchanged.
 - 4K master dispatched 22:50 UTC (4:20 AM IST): remotion-render run 49036680871, scale 2, 18 runners, name
   `tejas_master_4k.mp4`. Next: check it (freeze, loudness, frames, length), then the owner's 4K approval.
+
+### 13 DEC, ~5:00 AM IST: first 4K checked, one blocker fixed, 4K re-rendered
+- First 4K (run 49036680871): 7:54, 3840×2160 60 fps, −14.2 LUFS, −2.3 dBTP, no freeze, no black; frames sharp.
+- **Blocker found:** pib_air1/2/3 (PIB ryolgbuDNSg 23–45 s) carry a faint mid-frame "DD EXCLUSIVE" mark (visible on
+  blue sky at 2:28 and 5:40; the whole aerial span 12–47 s has it). Never remove marks, so they are out: replaced by
+  clean spans of the PM's sortie video (pm_blue 44.4–47.6 s, pm_wing 48.4–53.0 s) at S44, S52, S70 (pm_side then
+  pm_wing), S115, S125, and pm_lift at S121. pm_bank (62.8–67.1 s) rejected: the PM's face fills the shot.
+  All other real clips checked by frame averaging: clean.
