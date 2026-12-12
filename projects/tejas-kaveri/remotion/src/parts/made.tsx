@@ -373,7 +373,7 @@ export const GhatReal: React.FC<{dur: number; goneAt: number}> = ({dur, goneAt})
 	const inn = tw(f, 40, 70, 0, 1, ez.arrive);
 	return (
 		<AbsoluteFill>
-			<Clip name="px_ghat" dur={dur} from={[1.04, 0, 0]} to={[1.16, -40, 30]} />
+			<Clip name="px_tea" dur={dur} from={[1.0, 0, 0]} to={[1.1, 30, 20]} />
 			<div style={{position: 'absolute', left: 1420, top: 200, padding: '26px 34px', background: 'rgba(12,14,18,0.62)', borderRadius: 10, opacity: inn}}>
 				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 44, color: '#e8e2d6', marginBottom: 16}}>POWER</div>
 				<div style={{display: 'flex', gap: 10}}>

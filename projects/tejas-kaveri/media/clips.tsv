@@ -3,8 +3,8 @@ pib_rear	ryolgbuDNSg.mp4	0.0	1.9	1000:563:165:150	PIB, Aero India 2019: a Tejas 
 pib_roll	ryolgbuDNSg.mp4	7.6	10.2	1000:563:165:150	PIB: a Tejas take-off roll (a Tejas today, F404) (crop drops the PIB logo bug, 12 DEC)
 hal_taxi	YfQNVWn8aIc.mp4	44.0	47.8	1520:855:400:0	DD India, HAL Nashik: the first Tejas Mk1A rolls (crop drops the ticker)
 hal_salute	YfQNVWn8aIc.mp4	52.0	56.0	1520:855:200:0	DD India: water-cannon salute on the runway (ground crew in orange)
-hal_hangar	YfQNVWn8aIc.mp4	124.0	125.8	1520:855:200:0	DD India: the Tejas Mk1A line hangar, wide
-hal_line	YfQNVWn8aIc.mp4	130.6	133.6	1520:855:200:0	DD India: workers on Tejas Mk1A fuselages, third line (before the 134 s dissolve)
+hal_hangar	YfQNVWn8aIc.mp4	124.0	125.55	1520:855:200:0	DD India: the Tejas Mk1A line hangar, wide
+hal_line	YfQNVWn8aIc.mp4	131.25	134.25	1520:855:200:0	DD India: workers on Tejas Mk1A fuselages, third line (before the 134 s dissolve)
 pm_cloud	01_HhbWiaKmuyM.mp4	67.34	71.66		Tejas trainer above the clouds, Bengaluru 2023 (aircraft only; no faces)
 pm_taxi	01_HhbWiaKmuyM.mp4	72.0	73.9		A Tejas taxiing, Bengaluru (far)
 pm_apron	01_HhbWiaKmuyM.mp4	28.6	31.5		A Tejas trainer on the apron, side on
@@ -16,3 +16,9 @@ pm_side	01_HhbWiaKmuyM.mp4	59.9	62.58		PM channel: a twin-seat Tejas in flight a
 pm_crew	01_HhbWiaKmuyM.mp4	33.86	34.98		PM channel: a ground crewman marshalling the Tejas (real Indian people at work; 12 DEC)
 pm_lift	01_HhbWiaKmuyM.mp4	39.82	41.1		PM channel: a Tejas lifting off, seen from the side (aircraft only; 12 DEC)
 pm_crew2	01_HhbWiaKmuyM.mp4	88.2	90.1		PM channel: IAF and HAL crew applauding on the apron (no PM in frame; 12 DEC)
+pib_air1	ryolgbuDNSg.mp4	23.0	27.6	1000:563:150:70	PIB, Aero India 2019: a Tejas climbing straight up, smoke trails (crop drops the PIB logo bug, as pib_roll)
+pib_air2	ryolgbuDNSg.mp4	35.0	39.6	1000:563:150:70	PIB, Aero India 2019: a Tejas in a banking pass, smoke trails
+pib_air3	ryolgbuDNSg.mp4	40.0	44.6	1000:563:150:70	PIB, Aero India 2019: a Tejas flat pass, smoke trails
+hal_crowd	YfQNVWn8aIc.mp4	111.5	116.1	1520:855:200:0	DD India, HAL Nashik: a hall full of HAL employees (crop drops the ticker)
+hal_fuse	YfQNVWn8aIc.mp4	125.8	127.9	1520:855:200:0	DD India, HAL Nashik: a Tejas Mk1A front fuselage on the new line, people around it
+px_tea	pixabay_200818.mp4	0.0	11.0		Pixabay 200818 (rkaps434): a narrow road winding up a steep tea-plantation hillside, mist (12 DEC; replaces the Sikkim forest aerial, whose road was too small)

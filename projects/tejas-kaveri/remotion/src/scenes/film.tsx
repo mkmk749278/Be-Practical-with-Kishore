@@ -76,7 +76,18 @@ export const step1: Part = {
 				age={{at: rel(w0(38, 'thirty'), s0(37)), at2: rel(w0(38, 'seventy'), s0(37))}}
 				marks={[
 					{year: 1989, text: 'KAVERI SANCTIONED · FOR THE TEJAS', at: rel(w0(37, 'sanctioned'), s0(37)), color: C.amber},
-					{year: 2008, text: 'CUT LOOSE FROM THE TEJAS', at: rel(w0(43, 'two'), s0(37)), color: C.fail},
+				]}
+			/>
+		), {tag: ''}),
+		// S39-S40 'Your whole working life': the people who built the jet, then back to the ruler
+		ft(s0(39), 'hal_crowd', {tag: 'HAL NASHIK'}),
+		mk(s0(41), 'lifetime 2', (dur) => (
+			<Lifetime
+				dur={dur}
+				endAt={10}
+				marks={[
+					{year: 1989, text: 'KAVERI SANCTIONED · FOR THE TEJAS', at: 0, color: C.amber},
+					{year: 2008, text: 'CUT LOOSE FROM THE TEJAS', at: rel(w0(43, 'two'), s0(41)), color: C.fail},
 				]}
 			/>
 		), {tag: ''}),
@@ -105,6 +116,8 @@ export const step2: Part = {
 	shots: [
 		stepCard(48, 1, 0),
 		ft(s0(50), 'hero_run', {}),
+		ft(s0(52), 'pib_air1', {tag: TODAY}),
+		ft(s0(53), 'hal_fuse', {tag: 'TEJAS MK1A LINE, HAL NASHIK'}),
 		ft(s0(54), 'hero_fan', {startAt: 0}),
 		ft(s0(57), 'hero_orbit', {startAt: 4}),
 		ft(s0(59), 'pm_crew', {then: ['pm_crew2', 'pm_name']}),
@@ -153,6 +166,8 @@ export const taxi: Part = {
 	shots: [
 		stepCard(85, 2, 1),
 		ft(s0(88), 'hero_taxi', {}),
+		ft(s0(89), 'pm_crew', {tag: TODAY}),
+		ft(s0(90), 'hero_taxi', {startAt: 2.5}),
 		ft(s0(91), 'hero_taxi', {startAt: 4.5}),
 		ft(s0(94), 'pm_taxi', {tag: TODAY}),
 		stepCard(95, 2, 1, {note: 'THE TARGET: ONE AND A HALF YEARS', noteAt: 30}),
@@ -175,8 +190,10 @@ export const sky: Part = {
 	shots: [
 		stepCard(109, 4, 3),
 		ft(s0(111), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN'}),
-		mk(s0(114), 'bar', (dur) => <Ladder dur={dur} cur={4} done={3} beyond={rel(w0(117, 'certification'), s0(114))} />, {tag: ''}),
-		mk(s0(118), 'ghat', (dur) => <GhatReal dur={dur} goneAt={rel(w0(118, 'seven'), s0(118))} />, {tag: 'SIKKIM · ILLUSTRATIVE FOOTAGE · ' + CALC}),
+		mk(s0(114), 'bar', (dur) => <Ladder dur={dur} cur={4} done={3} />, {tag: ''}),
+		ft(s0(115), 'pib_air2', {tag: TODAY}),
+		mk(s0(117), 'bar 2', (dur) => <Ladder dur={dur} cur={4} done={3} beyond={rel(w0(117, 'certification'), s0(117))} />, {tag: ''}),
+		mk(s0(118), 'ghat', (dur) => <GhatReal dur={dur} goneAt={rel(w0(118, 'seven'), s0(118))} />, {tag: 'ILLUSTRATIVE FOOTAGE · ' + CALC}),
 		ft(s0(121), 'hal_hangar', {}),
 		ft(s0(123), 'hal_line', {}),
 		mk(s0(124), 'engines', (dur) => (
@@ -184,12 +201,25 @@ export const sky: Part = {
 				dur={dur}
 				inAt={6}
 				head="99 ENGINES ORDERED FROM GE · 2021"
+				got={0}
+				gotAt={99999}
+			/>
+		), {tag: ''}),
+		// S125-S127: a Tejas flying on the American engine, then the line that waits: a fuselage, the people
+		ft(s0(125), 'pib_air3', {tag: TODAY}),
+		ft(s0(126), 'hal_fuse', {tag: 'TEJAS MK1A LINE, HAL NASHIK'}),
+		ft(s0(127), 'hal_crowd', {tag: 'HAL NASHIK'}),
+		mk(s0(128), 'engines 2', (dur) => (
+			<EngineGrid
+				dur={dur}
+				inAt={6}
+				head="99 ENGINES ORDERED FROM GE · 2021"
 				got={16}
-				gotAt={rel(w0(128, 'sixteen'), s0(124))}
+				gotAt={rel(w0(128, 'sixteen'), s0(128))}
 				soon={4}
-				soonAt={rel(w0(128, 'four'), s0(124))}
+				soonAt={rel(w0(128, 'four'), s0(128))}
 				bad={12}
-				badAt={rel(w0(129, 'technical'), s0(124))}
+				badAt={rel(w0(129, 'technical'), s0(128))}
 			/>
 		), {tag: ''}),
 		mk(s0(131), 'jets', (dur) => <JetGrid dur={dur} inAt={6} zeroAt={rel(s0(133), s0(131))} />, {tag: ''}),
@@ -216,7 +246,7 @@ export const end: Part = {
 		ft(s0(147), 'hal_salute', {startAt: 0.8}),
 		ft(s0(148), 'pm_crew2', {}),
 		ft(w0(148, 'inside'), 'hero_fast', {startAt: 0.5}),
-		mk(s0(152), 'saying', (dur) => <Words dur={dur} clip="px_ghat" startAt={0} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />, {tag: 'ILLUSTRATIVE FOOTAGE'}),
+		mk(s0(152), 'saying', (dur) => <Words dur={dur} clip="px_tea" startAt={5} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />, {tag: 'ILLUSTRATIVE FOOTAGE'}),
 		mk(s0(153), 'next engine', (dur) => <Ladder dur={dur} cur={4} done={3} mark={{i: 4, text: 'THE NEXT ENGINE STARTS HERE', at: rel(w0(154, 'five'), s0(153))}} />, {tag: ''}),
 		mk(s0(155), 'calendar', (dur) => <Calendar dur={dur} />, {tag: ''}),
 		ft(s0(156), 'pm_cloud', {tag: TODAY, startAt: 0.2}),
