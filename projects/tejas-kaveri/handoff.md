@@ -67,3 +67,13 @@ recording blocks i do record and provide you audio in the morning. After audio y
   (12:12 job) + 6 from Gemini's media scout (12:15 job: DD India x2, The Hindu, NDTV, India Today Global, Mint). News
   spans ≤ 5 s, credited, no logo in the span; DD India checked for its watermark before any use.
 - Gemini thumbnails arrived; the jet in A and C reads as a Mirage 2000, not a Tejas: not usable as is.
+
+## 12 DEC, ~7:10 PM IST onward: straight to the 4K master (owner: "no more 720 cuts")
+- r06 (7:54) passed our review and Gemini's cut audit; the owner chose a direct 4K once Claude and Gemini are satisfied.
+- Hero shots were rendered at 1280×720 for the reviews: too soft for 4K. All twelve are re-rendering at 1920×1080
+  (32 samples, denoised, 8-bit PNG): Kaggle GPU kernels `bpk-hero-fhd-a/-b` (private; one GPU session at a time,
+  so part goes to GitHub `blender-render`, ≤ 15 runners). The 720p frames moved to Drive `renders/_720p/`.
+- DD Aero India 2021 (hYUqCvx1XzU) fetched and REJECTED: a "DD EXCLUSIVE" mark sits mid-frame on every Tejas shot,
+  no crop removes it. Real footage stays at about 35% (the owner's choice point; default taken).
+- Then: frames → `tools/hero_frames_to_clip.sh`, clips to Drive, `remotion-render` 4K on ≤ 18 runners, our checks
+  (freeze, loudness, silence, frames), fresh-facts gate, package.
