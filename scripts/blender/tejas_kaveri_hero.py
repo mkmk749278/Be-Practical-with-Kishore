@@ -399,9 +399,12 @@ def tejas(M, cutaway=True):
         box.scale = (1.2, CUT_Y[1] - CUT_Y[0], 0.95)
         box.hide_render = True
         box.hide_viewport = True
+        box.data.materials.append(M["bay"])
+        backface_to_bay(meshes, M["bay"])
         for o in meshes:
             m = o.modifiers.new("cut", "BOOLEAN")
             m.operation = "DIFFERENCE"
+            m.material_mode = "TRANSFER"  # the cut's new faces take the bay material, not a stretched skin texture
             m.object = box
             m.solver = "EXACT"
             m.use_hole_tolerant = True
@@ -440,6 +443,34 @@ def tejas(M, cutaway=True):
         lo.scale = (1, 10, 1)
         lo.rotation_euler = (0, math.radians(30), 0)
     return meshes
+
+
+def backface_to_bay(meshes, bay):
+    """The cut exposes the skin's inside faces, whose UVs smear the livery into an orange-green strip (12 DEC review).
+    Every model material shows the bay's dark finish on back faces, so the inside of the cut reads as bare structure."""
+    seen = set()
+    for o in meshes:
+        for slot in o.material_slots:
+            m = slot.material
+            if m is None or m.name in seen or not m.use_nodes:
+                continue
+            seen.add(m.name)
+            nt = m.node_tree
+            out = next((n for n in nt.nodes if n.type == "OUTPUT_MATERIAL" and n.is_active_output), None)
+            if out is None or not out.inputs["Surface"].links:
+                continue
+            src = out.inputs["Surface"].links[0].from_socket
+            geo = nt.nodes.new("ShaderNodeNewGeometry")
+            inside = nt.nodes.new("ShaderNodeBsdfPrincipled")
+            bsrc = bay.node_tree.nodes.get("Principled BSDF") if bay.use_nodes else None
+            if bsrc is not None:
+                for k in ("Base Color", "Roughness", "Metallic"):
+                    inside.inputs[k].default_value = bsrc.inputs[k].default_value
+            mix = nt.nodes.new("ShaderNodeMixShader")
+            nt.links.new(geo.outputs["Backfacing"], mix.inputs[0])
+            nt.links.new(src, mix.inputs[1])
+            nt.links.new(inside.outputs[0], mix.inputs[2])
+            nt.links.new(mix.outputs[0], out.inputs["Surface"])
 
 
 def hide_serial():
