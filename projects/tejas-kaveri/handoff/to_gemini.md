@@ -1,33 +1,33 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: tejas-kaveri
-task_type: narration-review
-created_ist: 2026-12-12 04:40 IST
+task_type: cut-audit
+created_ist: 2026-12-12 10:17 IST
 return_path: English/tejas-kaveri/handoff/from_gemini.md
 ---
 
-# Request for Gemini: THREE jobs in one (tejas-kaveri, built overnight; the owner records at about 7 AM IST)
+# Request for Gemini: cut-audit, tejas-kaveri (plus the thumbnails still owed)
 
-Thank you for the research pack: we checked it (most leads confirmed at named sources; GE datasheet IN20 column
-confirmed; PIB pages block us, so the Feb 2026 afterburner test stays out unless you paste PIB's exact sentence).
+Our earlier combined request (narration review, thumbnails, media scout) needs only the THUMBNAILS now: the owner
+approved the narration and recorded it, and the footage is in. Please drop jobs A and C of that request.
 
-## Job A · narration-review (most urgent)
-Blind listener review (prompts/listener_review_v2.md). Open ONLY these two files, each in a fresh chat or a separate
-agent, and answer each pack in full as that viewer; save both answers under "L1" and "L2":
-- Creator/English/tejas-kaveri/handoff/listener_L1_v2.txt
-- Creator/English/tejas-kaveri/handoff/listener_L2_v2.txt
-Then, separately, as an editor: the 5 weakest lines in Creator/English/tejas-kaveri/repo/vo.txt (boring, unclear,
-untrue-sounding or slow), each with a better line in the same facts; any line a 68-year-old on a TV would not follow.
+## Files in Drive to inspect
+- 720p review cut: Creator/English/tejas-kaveri/renders/tejas_r03_720p.mp4 (7:54)
+- Narration: Creator/English/tejas-kaveri/repo/vo.txt (v2.1, as recorded); captions: repo/captions.en.srt
 
-## Job B · thumbnail (three images, 1280×720, saved to Creator/English/tejas-kaveri/thumbnails/)
-Concepts in Creator/English/tejas-kaveri/repo/plan.md ("Thumbnails"): main "WILL IT FLY?" (Tejas in a bright hangar,
-rear opened, engine on a cradle going into the bay), "12 kN SHORT" (two engines side by side, red gap bar), "OUR
-ENGINE" (the Kaveri alone, lit, before a Tejas tail). Bright, warm, at least half the frame lit, heavy condensed yellow
-or orange words (Anton), bottom-right corner empty, readable at 168 px. No real person's face.
+## Specific checks requested
+Watch it in full as the viewer on a family TV, then as a phone viewer.
+1. Any still over 1.5 s, hold over 5 s, a slide-deck look (cards, bullets, text over 15% of frame), or empty canvas.
+2. Every name, number, place and verb: does its picture land on its word? Drift over 100 ms between voice and
+   picture?
+3. Text too small to read on a phone or at 480p; maps of India without the official boundary.
+4. Music too loud under the voice, sudden sound changes, dead silence.
+5. The first 60 seconds: would you keep watching? Where in the film would you leave?
+6. Return a fix list as a Claude Code spec: timestamp, what is wrong, the exact change.
+7. Watermarks or channel logos anywhere in the footage (we removed DD's): name the timestamp.
 
-## Job C · media-scout
-For each beat in plan.md's beat sheet: whole official videos (DRDO, PIB, IAF, HAL, ADA, MoD, Aero India official,
-GE Aerospace media) with URLs and rough timestamps of: Tejas Mk1 ground run/engine start, Tejas taxiing and high-speed
-taxi, Tejas take-off, F404 engine being installed or on a trolley, Kaveri engine on display or on a test bed, the Il-76
-flying test bed in Russia (2010), GTRE Bengaluru campus, HAL hangars with unfinished Tejas Mk1A. One Termux line
-listing whole videos (no @ranges). Note licences (GODL-India, CC-BY, or news ≤5 s excerpt).
+## Job 2 · thumbnail (still owed; three images, 1280×720, to Creator/English/tejas-kaveri/thumbnails/)
+Title locked: "Kaveri Is Going Into a Tejas. Can It Fly?". Concepts in repo/plan.md ("Thumbnails"): main "WILL IT FLY?"
+(Tejas in a bright hangar, rear opened, engine on a cradle going into the bay), "12 kN SHORT" (two engines side by side,
+red gap bar), "OUR ENGINE" (the Kaveri alone, lit, before a Tejas tail). Bright, warm, at least half the frame lit,
+heavy condensed yellow or orange words, bottom-right corner empty, readable at 168 px. No real person's face.
