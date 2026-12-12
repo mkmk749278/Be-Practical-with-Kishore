@@ -534,6 +534,38 @@ def run(a):
             camera(sc, lerp((4.2, -2.6, 2.0), (4.4, 5.6, 1.7), ease(t)), lerp((0, 0.8, 1.3), (0, 2.6, 1.3), ease(t)),
                    lens=35, fstop=5.0)
         frames(a, sc, state)
+    elif s in ("fan", "orbit", "track"):
+        # the Kaveri alone on its cradle (owner, 12 DEC: "visuals repeated"): new angles on our own engine
+        L = KAVERI["L"]
+        kv = engine("Kaveri", L, KAVERI["D"], M, kaveri=True)
+        cr = cradle("cradle_kaveri", L, M)
+        place_engine(kv, 0.0)
+        cr.location = (0, 0, 0)
+        mid = (0, L / 2, AXIS_Z)
+
+        def state(f):
+            t = ease(f / 480)
+            if s == "fan":      # face to face with the fan: a slow push in from slightly off axis
+                camera(sc, lerp((0.9, -4.6, 1.55), (0.25, -1.25, 1.45), t), lerp((0.3, 0, 1.42), (0, 0.1, AXIS_Z), t),
+                       lens=50, fstop=2.8)
+            elif s == "orbit":  # low, a half turn from the front quarter to the nozzle
+                a = math.radians(-60 + 150 * t)
+                camera(sc, (4.6 * math.sin(a), L / 2 - 4.6 * math.cos(a), 0.95), mid, lens=40, fstop=4.0)
+            else:               # along the casing, nozzle to fan, close enough to read the pipes
+                camera(sc, (1.7, lerp([L + 0.6], [-0.4], t)[0], 1.75), (0, lerp([L - 0.4], [0.6], t)[0], 1.35),
+                       lens=35, fstop=3.2)
+        frames(a, sc, state)
+    elif s == "crane":
+        # the jet with the Kaveri home in its bay: a crane down from the roof lights to eye level
+        tejas(M, cutaway=True)
+        kv = engine("Kaveri", KAVERI["L"], KAVERI["D"], M, kaveri=True)
+        place_engine(kv, BAY_Y)
+
+        def state(f):
+            t = ease(f / 480)
+            camera(sc, lerp((-7.5, -8.5, 7.5), (-5.2, -6.8, 1.7), t), lerp((0, 1.0, 0.6), (0, 2.0, 1.5), t),
+                   lens=32, fstop=8.0)
+        frames(a, sc, state)
     elif s == "plate":
         camera(sc, (-9.5, -11.0, 2.4), (0.0, 0.5, 1.6), lens=35, fstop=8.0)
         frames(a, sc, lambda f: None)
