@@ -24,4 +24,6 @@ for shot, a, b, step in JOBS:
        f"--frames {a}-{b} --step {step} --gpu {ARGS} 2>&1 | grep --line-buffered -E '^frame|rror|Traceback|device' || true")
     n = len(os.listdir(out))
     print(f"SHOT {shot}: {n} frames in {time.time() - t:.0f} s", flush=True)
+    # One uncompressed tar per shot: the output API lists thousands of PNGs badly, and a finished shot is kept safe.
+    sh(f"tar -C /kaggle/working/out -cf /kaggle/working/{shot}.tar {shot} && rm -rf {out}")
 print("DONE", flush=True)
