@@ -6,13 +6,12 @@ created_ist: 2026-12-12 10:17 IST
 return_path: English/tejas-kaveri/handoff/from_gemini.md
 ---
 
-# Request for Gemini: cut-audit, tejas-kaveri (plus the thumbnails still owed)
+# Request for Gemini: cut-audit, tejas-kaveri (r04)
 
-Our earlier combined request (narration review, thumbnails, media scout) needs only the THUMBNAILS now: the owner
-approved the narration and recorded it, and the footage is in. Please drop jobs A and C of that request.
+This round is the cut audit only: the narration is approved and recorded, the footage is in, the thumbnails arrived.
 
 ## Files in Drive to inspect
-- 720p review cut: Creator/English/tejas-kaveri/renders/tejas_r03_720p.mp4 (7:54)
+- 720p review cut: Creator/English/tejas-kaveri/renders/tejas_r04_720p.mp4 (7:54; r04 replaces r02/r03 after the owner's 12 DEC note: no clip more than twice, real Tejas and crew footage, a real ghat road, a globe route, split-flap thrust)
 - Narration: Creator/English/tejas-kaveri/repo/vo.txt (v2.1, as recorded); captions: repo/captions.en.srt
 
 ## Specific checks requested
@@ -24,10 +23,14 @@ Watch it in full as the viewer on a family TV, then as a phone viewer.
 4. Music too loud under the voice, sudden sound changes, dead silence.
 5. The first 60 seconds: would you keep watching? Where in the film would you leave?
 6. Return a fix list as a Claude Code spec: timestamp, what is wrong, the exact change.
-7. Watermarks or channel logos anywhere in the footage (we removed DD's): name the timestamp.
+7. Watermarks or channel logos anywhere in the footage (we dropped the shots that carried DD's): name the timestamp.
 
-## Job 2 · thumbnail (still owed; three images, 1280×720, to Creator/English/tejas-kaveri/thumbnails/)
-Title locked: "Kaveri Is Going Into a Tejas. Can It Fly?". Concepts in repo/plan.md ("Thumbnails"): main "WILL IT FLY?"
-(Tejas in a bright hangar, rear opened, engine on a cradle going into the bay), "12 kN SHORT" (two engines side by side,
-red gap bar), "OUR ENGINE" (the Kaveri alone, lit, before a Tejas tail). Bright, warm, at least half the frame lit,
-heavy condensed yellow or orange words, bottom-right corner empty, readable at 168 px. No real person's face.
+## Job 2 · thumbnails A and C, again (from our own renders)
+B ("12 kN SHORT") is in use, thank you. A and C show a jet with a Mirage-2000 outline, not a Tejas: a Tejas has no
+tailplane and a cranked delta wing. Please remake both ON our own Blender frames, which are the correct shapes:
+- A, "WILL IT FLY?": Creator/English/tejas-kaveri/thumbnails/refs/ref_A_tejas_bay.png (a Tejas, rear opened, its engine
+  out on a yellow cradle). Keep the aircraft and engine exactly as drawn; brighten and warm the hangar, crop tighter.
+- C, "OUR ENGINE": Creator/English/tejas-kaveri/thumbnails/refs/ref_C_kaveri.png (the Kaveri alone on its cradle). Keep
+  the engine as drawn; warmer light.
+Heavy condensed yellow or orange words, at most 3, bottom-right corner empty, readable at 168 px, 1280×720, saved to
+Creator/English/tejas-kaveri/thumbnails/ as thumb_A_v2.png and thumb_C_v2.png. No real person's face.
