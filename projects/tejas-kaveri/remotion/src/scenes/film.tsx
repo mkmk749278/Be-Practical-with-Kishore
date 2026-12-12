@@ -42,7 +42,7 @@ export const open: Part = {
 			/>
 		), {tag: CALC}),
 		ft(s0(11), 'hero_twin', {}),
-		ft(w0(12, 'leave'), 'pib_roll', {tag: TODAY}),
+		ft(w0(12, 'leave'), 'pm_lift', {tag: TODAY}),
 		// S13-S14: the climb, all five steps, the bet laid out
 		mk(s0(13), 'ladder reveal', (dur) => <Ladder dur={dur} cur={-1} reveal={6} note="FROM THE HANGAR FLOOR TO THE SKY" noteAt={rel(w0(14, 'hangar'), s0(13))} />, {tag: ''}),
 	],
@@ -60,9 +60,9 @@ export const step1: Part = {
 		mk(s0(18), 'globe', (dur) => (
 			<Globe dur={dur} from={[-71.0, 42.5]} to={[77.59, 12.97]} fromLabel="GE · USA" toLabel="HAL · BENGALURU" turnAt={rel(w0(18, 'American'), s0(18)) + 10} turnLen={200} toAt={rel(s0(19), s0(18)) + 60} />
 		), {tag: ''}),
-		ft(s0(21), 'hero_bay', {startAt: 0.2}),
+		ft(s0(21), 'pm_side', {tag: TODAY}),
 		ft(s0(22), 'hero_twin', {startAt: 0.5}),
-		ft(s0(25), 'hero_bay', {startAt: 5.0}),
+		ft(s0(25), 'pm_name', {tag: TODAY, then: ['pm_apron', 'pm_taxi']}),
 		ft(s0(29), 'hero_swap', {startAt: 0}),
 		ft(s0(31), 'hero_orbit', {startAt: 0}),
 		ft(s0(33), 'hero_swap', {startAt: 5.0}),
@@ -107,7 +107,7 @@ export const step2: Part = {
 		ft(s0(50), 'hero_run', {}),
 		ft(s0(54), 'hero_fan', {startAt: 0}),
 		ft(s0(57), 'hero_orbit', {startAt: 4}),
-		ft(s0(59), 'hal_line', {}),
+		ft(s0(59), 'pm_crew', {then: ['pm_crew2', 'pm_name']}),
 		ft(s0(61), 'hal_taxi', {}),
 		shot(s0(62), 'quote', (dur) => <Words dur={dur} clip="hal_salute" at={rel(s0(63), s0(62))} size={84} text="“This will give us so much data that we’ll be able to go to the next stage.”" sub="AIR CHIEF MARSHAL ASHUTOSH DIXIT" />, {credit: 'VIDEO: DD INDIA'}),
 		shot(s0(64), 'gtre kde', (dur) => <Photo src="pib_gtre_kde.jpg" dur={dur} fit="contain" from={[1.0, 0, 0]} to={[1.26, 90, 20]} />, {tag: 'KAVERI DERIVATIVE ENGINE · GTRE, FEB 2026', credit: 'PHOTO: PIB'}),
@@ -125,7 +125,7 @@ export const step2: Part = {
 
 export const flown: Part = {
 	shots: [
-		ft(s0(70), 'pm_cloud', {tag: TODAY}),
+		ft(s0(70), 'pm_side', {tag: TODAY}),
 		ft(s0(73), 'pm_cloud', {tag: TODAY, startAt: 1.5}),
 		mk(s0(76), 'il76', (dur) => <Il76 dur={dur} litAt={rel(w0(76, 'Kaveri'), s0(76))} altAt={rel(w0(77, 'six'), s0(76))} />),
 		mk(w0(78, 'without'), 'dry thrust', (dur) => (
@@ -141,7 +141,8 @@ export const flown: Part = {
 		), {tag: ''}),
 		ft(s0(81), 'swift_roll', {tag: "DRDO'S FLYING-WING DEMONSTRATOR"}),
 		ft(s0(82), 'swift_lift', {tag: "DRDO'S FLYING-WING DEMONSTRATOR"}),
-		ft(s0(83), 'hero_bay', {startAt: 7}),
+		ft(s0(83), 'pib_rear', {tag: TODAY}),
+		ft(s0(84), 'hal_taxi', {}),
 	],
 	overlays: [
 		L(81, 'Ghaa-tuk', 'GHATAK · ≈ 49 kN · NO PILOT', 190, 820, {size: 52, color: C.amber}),
@@ -209,11 +210,13 @@ export const sky: Part = {
 
 export const end: Part = {
 	shots: [
-		ft(s0(140), 'hero_sky', {tag: 'OUR ILLUSTRATION · NOT YET FLOWN', startAt: 1}),
+		ft(s0(140), 'pm_lift', {tag: TODAY}),
 		ft(s0(144), 'hero_track', {startAt: 4}),
-		ft(s0(147), 'hero_run', {startAt: 2}),
-		ft(s0(149), 'hero_swap', {startAt: 6}),
-		mk(s0(152), 'saying', (dur) => <Words dur={dur} clip="hero_swap" startAt={7.5} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />),
+		// S147 'never the test': the ceremony is not the test; S148 the people who will live with it, then the engine inside its own fighter
+		ft(s0(147), 'hal_salute', {startAt: 0.8}),
+		ft(s0(148), 'pm_crew2', {}),
+		ft(w0(148, 'inside'), 'hero_fast', {startAt: 0.5}),
+		mk(s0(152), 'saying', (dur) => <Words dur={dur} clip="px_ghat" startAt={0} size={88} text="An engine you own, even a weaker one, teaches you more than a stronger one you rent." />, {tag: 'ILLUSTRATIVE FOOTAGE'}),
 		mk(s0(153), 'next engine', (dur) => <Ladder dur={dur} cur={4} done={3} mark={{i: 4, text: 'THE NEXT ENGINE STARTS HERE', at: rel(w0(154, 'five'), s0(153))}} />, {tag: ''}),
 		mk(s0(155), 'calendar', (dur) => <Calendar dur={dur} />, {tag: ''}),
 		ft(s0(156), 'pm_cloud', {tag: TODAY, startAt: 0.2}),
