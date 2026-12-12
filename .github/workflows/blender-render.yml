@@ -83,11 +83,6 @@ jobs:
             --step ${{ inputs.step }} --out "$out" --threads 4 ${{ inputs.extra }} 2>&1 | grep --line-buffered -E "^frame|rror|Traceback"
           ls "$out" | wc -l
           [ "$(ls "$out" | wc -l)" -gt 0 ]
-      - name: Frames to Drive
-        if: always()
-        env:
-          GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
-        run: scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/renders/${{ inputs.shot }}" out/${{ inputs.shot }}/*
       # Frames go up as a workflow artifact (kept 90 days, free on a public repo). Litterbox refused the runners'
       # uploads on 2026-10-27 and a whole run's frames were lost, so nothing leaves GitHub any more.
       - name: Upload shard
@@ -98,3 +93,12 @@ jobs:
           path: out/${{ inputs.shot }}
           compression-level: 0
           if-no-files-found: error
+      - name: Frames to Drive
+        if: always()
+        # 15 shards writing one Drive folder at once crawled (12 DEC 2026: one shard 15+ min for 12 PNGs), so the
+        # artifact above is the record and the session copies a whole shot to Drive in one batch.
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+        run: scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/renders/${{ inputs.shot }}" out/${{ inputs.shot }}/*
