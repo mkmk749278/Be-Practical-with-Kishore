@@ -91,3 +91,6 @@ recording blocks i do record and provide you audio in the morning. After audio y
   clean spans of the PM's sortie video (pm_blue 44.4–47.6 s, pm_wing 48.4–53.0 s) at S44, S52, S70 (pm_side then
   pm_wing), S115, S125, and pm_lift at S121. pm_bank (62.8–67.1 s) rejected: the PM's face fills the shot.
   All other real clips checked by frame averaging: clean.
+- 4K re-render (run 49041798502, 25f8839): 7:54, −14.2 LUFS, −2.3 dBTP, no freeze or black; swapped shots checked,
+  clean, tagged and credited. Drive `renders/tejas_master_4k.mp4` (id 1u_akKhIQUn1ldmYMqk3lRuhWSp_TAHz5).
+  **Waiting: the owner's 4K approval**, then the fresh-facts gate and `yt_upload.py` at the next 11:00 AM IST slot.
