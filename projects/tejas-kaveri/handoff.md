@@ -94,3 +94,11 @@ recording blocks i do record and provide you audio in the morning. After audio y
 - 4K re-render (run 49041798502, 25f8839): 7:54, −14.2 LUFS, −2.3 dBTP, no freeze or black; swapped shots checked,
   clean, tagged and credited. Drive `renders/tejas_master_4k.mp4` (id 1u_akKhIQUn1ldmYMqk3lRuhWSp_TAHz5).
   **Waiting: the owner's 4K approval**, then the fresh-facts gate and `yt_upload.py` at the next 11:00 AM IST slot.
+
+### 13 DEC ~6:40 AM IST: approved and scheduled
+- Owner approved the 4K: "Approved schedule it for today 11am ist". Fresh-facts gate PASS (`review/fresh_facts_13dec.md`).
+- Uploaded **`L5tZO5guya8`**, Private, publishAt 13 DEC 11:00 AM IST; thumbnail A, our SRT and the playlist set
+  (`youtube/upload.json`; metadata.json thumbnail paths fixed).
+- Owner in Studio: Test & Compare with thumb_B_12kn_short + thumb_C_our_engine, end screen (most related film),
+  pin Kishore's comment (`yt_upload.py --comment L5tZO5guya8` once public, sources in its reply).
+- Due: Studio checks at 24 h, 7 d, 28 d; the bet (a ladder of five tests) judged at 7 d.

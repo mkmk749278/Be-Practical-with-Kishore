@@ -8,10 +8,10 @@
   }
  ],
  "thumbnails": {
-  "main": "assets/thumbs_final/thumb_A_will_it_fly.jpg (Drive thumbnails/final/)",
+  "main": "assets/thumbs_final/thumb_A_will_it_fly.jpg",
   "challengers": [
-   "assets/thumbs_final/thumb_B_12kn_short.jpg (Drive thumbnails/final/)",
-   "assets/thumbs_final/thumb_C_our_engine.jpg (Drive thumbnails/final/)"
+   "assets/thumbs_final/thumb_B_12kn_short.jpg",
+   "assets/thumbs_final/thumb_C_our_engine.jpg"
   ],
   "sources": "our Blender renders of the film's own 3D (no photo, no AI image), ILLUSTRATION label"
  },
