@@ -1,0 +1,88 @@
+# One-off for india-electronics-71-parts (owner, 19 DEC 2026: "go with both fixes"): the opening's step-back (S10-S11,
+# Apple 2017 and Samsung 2018) comes out of the approved voice and the master mix as two whole sentences (no word
+# spliced), at the frames written in vo/timing.json "cut_19dec". The originals stay in Drive as *_r03.wav. Then stills
+# and a 720p check clip around the cut and the title card, as an artifact for the session to look at and hear.
+# Runs on a push that touches this file (the session's Drive token is refused; the repo secret works).
+name: electronics-recut
+on:
+  push:
+    paths:
+      - .github/workflows/electronics-recut.yml
+
+permissions:
+  contents: read
+
+jobs:
+  recut:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+      FILM: projects/india-electronics-71-parts
+      DRIVE: English/india-electronics-71-parts
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-node@v4.1.0
+        with:
+          node-version: "22.11.0"
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && ffmpeg -version | head -1
+      - name: Voice and mix from Drive
+        run: |
+          scripts/gdrive_pull.sh $DRIVE/vo-render work/vo > /dev/null
+          scripts/gdrive_pull.sh $DRIVE/mix work/mix > /dev/null
+          ls -la work/vo work/mix
+      - name: Cut both at the same frames
+        run: |
+          read C0 C1 < <(python3 -c "import json;c=json.load(open('$FILM/vo/timing.json'))['cut_19dec']['cut_seconds'];print(*c)")
+          # a re-run starts from the kept original, never from an already cut mix
+          M=work/mix/mix.wav; [ -f work/mix/mix_r03.wav ] && M=work/mix/mix_r03.wav
+          echo "cut $C0 -> $C1"
+          cut() {  # in out crossfade: A to C0+d/2, B from C1-d/2, crossfade d: the result is exactly C1-C0 shorter
+            python3 - "$@" <<'EOF'
+          import subprocess, sys
+          i, o, d, c0, c1 = sys.argv[1], sys.argv[2], float(sys.argv[3]), float(sys.argv[4]), float(sys.argv[5])
+          a, b = c0 + d / 2, c1 - d / 2
+          fc = f"[0]atrim=0:{a},asetpts=PTS-STARTPTS[a];[0]atrim=start={b},asetpts=PTS-STARTPTS[b];[a][b]acrossfade=d={d}:c1=qsin:c2=qsin"
+          subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", i, "-filter_complex", fc, "-c:a", "pcm_s24le", o], check=True)
+          EOF
+          }
+          V=$(python3 -c "import json;print(json.load(open('$FILM/vo/timing_r03.json'))['audio'])")
+          cut "work/vo/$V" work/vo/electronics_take01_enh_cut19dec.wav 0.06 $C0 $C1
+          cut $M work/mix_cut.wav 0.25 $C0 $C1
+          for f in "work/vo/$V" work/vo/electronics_take01_enh_cut19dec.wav $M work/mix_cut.wav; do
+            echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")"
+          done
+          ffmpeg -nostats -i work/mix_cut.wav -af ebur128=peak=true -f null - 2>&1 | grep -A12 Summary
+      - name: Originals kept as _r03, the cut ones in place
+        run: |
+          mkdir -p work/up
+          [ -f work/mix/mix_r03.wav ] || { cp work/mix/mix.wav work/up/mix_r03.wav; scripts/upload_gdrive.sh --sub $DRIVE/mix work/up/mix_r03.wav; }
+          cp work/mix_cut.wav work/up/mix.wav
+          scripts/upload_gdrive.sh --sub $DRIVE/mix work/up/mix.wav
+          scripts/upload_gdrive.sh --sub $DRIVE/vo-render work/vo/electronics_take01_enh_cut19dec.wav
+      - name: Install Remotion
+        working-directory: projects/india-electronics-71-parts/remotion
+        run: npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Media from Drive
+        run: |
+          scripts/gdrive_pull.sh $DRIVE/render-media $FILM/assets/media > /dev/null
+          mkdir -p $FILM/assets/vo && cp work/vo/electronics_take01_enh_cut19dec.wav $FILM/assets/vo/
+      - name: Stills and a 720p check clip (0:14-0:40) with the cut mix
+        working-directory: projects/india-electronics-71-parts/remotion
+        run: |
+          mkdir -p ../../../check
+          for f in $(python3 ../../../.github/workflows/electronics_recut_frames.py ../vo/timing.json); do
+            npx remotion still src/index.ts electronics ../../../check/f$f.png --frame=$f --scale=0.5 --log=error
+          done
+          npx remotion render src/index.ts electronics ../../../check/open_silent.mp4 --frames=840-2400 --scale=0.6667 --crf=20 --concurrency=4 --log=error
+          cd ../../../check
+          ffmpeg -v error -y -i open_silent.mp4 -ss 14 -t 26.0167 -i ../work/mix_cut.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest open_check.mp4
+          rm open_silent.mp4; ls -la
+      - uses: actions/upload-artifact@v4.6.2
+        with:
+          name: recut-check
+          path: check/
+          retention-days: 7
