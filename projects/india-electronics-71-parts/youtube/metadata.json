@@ -1,0 +1,87 @@
+{
+ "title": "India Makes 99% of Its Phones. Not This Part.",
+ "title_history": [
+  {
+   "date": "2026-12-10",
+   "title": "Your Phone Is Made in India. Its Motherboard Isn't.",
+   "why": "owner's choice at the plan"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "India Makes 99% of Its Phones. Not This Part.",
+   "why": "owner, 19 DEC: a number and under 45 characters (fit_check 4/6 -> 6/6); the part stays hidden until S65 names it"
+  }
+ ],
+ "thumbnails": {
+  "main": "thumb_01_main_made.jpg (Drive thumbnails/): MADE IN INDIA?",
+  "challengers": [
+   "thumb_02_challenger_board.jpg: WHOSE BOARD?",
+   "thumb_03_challenger_tiny.jpg: 1,000 TINY PARTS"
+  ],
+  "sources": "made by the owner in the Gemini app from the plan's concepts, mark removed (10 DEC); approved 10 DEC"
+ },
+ "description": "Ninety nine of every hundred phones used in India are now made in India. Yet only about 22 rupees of every 100 of a phone's value is added here. Both are true.\n\nWe open one phone on a repair bench and go down layer by layer: the case, the joined board, the bare board, the grain-sized capacitors and the machines that make them, to find exactly where Made in India stops.\n\nFigures from the Ministry of Electronics and IT, PIB, the Electronics Secretary and company statements; our calculations and 3D illustrations are marked on screen.\n\n0:00 Made here, or only assembled?\n0:57 Layer one: the case\n1:49 Layer two: the joined board\n3:26 Layer three: the bare board\n5:08 Layer four: the capacitors\n5:55 Inside one capacitor\n6:58 Layer five: the machines\n7:55 The score",
+ "chapters": [
+  {
+   "t": "0:00",
+   "name": "Made here, or only assembled?"
+  },
+  {
+   "t": "0:57",
+   "name": "Layer one: the case"
+  },
+  {
+   "t": "1:49",
+   "name": "Layer two: the joined board"
+  },
+  {
+   "t": "3:26",
+   "name": "Layer three: the bare board"
+  },
+  {
+   "t": "5:08",
+   "name": "Layer four: the capacitors"
+  },
+  {
+   "t": "5:55",
+   "name": "Inside one capacitor"
+  },
+  {
+   "t": "6:58",
+   "name": "Layer five: the machines"
+  },
+  {
+   "t": "7:55",
+   "name": "The score"
+  }
+ ],
+ "playlist": {
+  "id": "PLYqsLgsTPCfg",
+  "title": "Practical India | Hard Truths, Simply Explained"
+ },
+ "slot_ist": "2026-12-21 11:00 (proposed: the Kaveri film peaked 13 DEC; owner to confirm)",
+ "category_id": "28",
+ "default_language": "en",
+ "default_audio_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": false,
+ "tags": [
+  "Made in India phones",
+  "India smartphone manufacturing",
+  "motherboard",
+  "PCB India",
+  "phone PCB",
+  "MLCC capacitor",
+  "electronics components India",
+  "ECMS scheme",
+  "PLI smartphones",
+  "Apple India",
+  "Samsung Noida",
+  "value addition India",
+  "India electronics imports",
+  "phone teardown",
+  "Be Practical with Kishore"
+ ],
+ "captions": "youtube/india-electronics-71-parts.en.srt",
+ "end_screen": "the rare earth magnets film over the TV in the last 20 s (c6_end WatchNext), plus the playlist; set in Studio (the API cannot)"
+}

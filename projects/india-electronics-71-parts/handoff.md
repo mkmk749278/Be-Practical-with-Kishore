@@ -134,3 +134,21 @@
   7 days: average view, first-minute relative retention (`scripts/yt_audience.py`), subscribers per 1,000.
 - Known against the proven needs: the opening steps back at 0:21–0:34 (brands and years); the owner kept it as
   approved (11 DEC). Release at 11:00 AM IST, alone, once BrahMos has peaked.
+
+## 19 DEC ~11:30 AM IST: two fixes and the 4K (owner: "Go with both fixes and render in 4k GitHub 18 runners")
+- Channel at 1,040 subscribers; the Kaveri film (13 DEC, `L5tZO5guya8`) peaked (3,039 → 2,208 → 1,881 → 772 a day,
+  40% average view, 2.3 subscribers per 1,000), so the slot is free. The owner chose to release this film and approved
+  the cut with two fixes (this counts as the Gate 4 approval).
+- **Title (owner, 19 DEC): "India Makes 99% of Its Phones. Not This Part."** (45 characters, `fit_check` 6/6; the old
+  title scored 4/6). The title paper (S65–S67, `c3_board.tsx` `TitlePaper`) shows it, "This Part" lighting on
+  "motherboard" in "That's the motherboard in the title", so the recorded line still holds. Thumbnails unchanged.
+- **Opening cut (owner, 19 DEC):** S10–S11 (Apple Bengaluru 2017, Samsung Noida 2018) removed as whole sentences from the
+  approved take and the master mix, frames 1404–1882 (23.400–31.367 s, 7.97 s; `vo/timing.json` `cut_19dec`). Every
+  later word, chapter and hero span moved 478 frames earlier (`timing_r03.json`, `hero_spans_r03.json`,
+  `captions_r03.en.srt` keep the r03 state). The map pins land on "brands" and "build" without the years.
+  `fit_check --opening`: 0 step-backs. The cut is done on a runner (`.github/workflows/electronics-recut.yml`: the
+  session's Drive token is refused today, `unauthorized_client`; the repo secret works). Originals kept in Drive as
+  `mix/mix_r03.wav`; the cut voice is `vo-render/electronics_take01_enh_cut19dec.wav`.
+- **4K plates:** not re-rendered at 2× (no Drive in the session, Modal disabled); the Blender plates and hero clips are
+  enlarged inside the 4K render, labels and type are native 4K (the brahmos-3d precedent, 7 DEC).
+- `youtube/metadata.json` and the SRT written; slot proposed 21 DEC 11:00 AM IST.
