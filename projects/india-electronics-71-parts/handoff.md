@@ -152,3 +152,8 @@
 - **4K plates:** not re-rendered at 2× (no Drive in the session, Modal disabled); the Blender plates and hero clips are
   enlarged inside the 4K render, labels and type are native 4K (the brahmos-3d precedent, 7 DEC).
 - `youtube/metadata.json` and the SRT written; slot proposed 21 DEC 11:00 AM IST.
+- **~11:55 AM IST: recut checked** (run 50451946489): voice and mix each exactly 7.967 s shorter (mix 586.80 s = the
+  film's 35,208 frames), −14.2 LUFS; the seam sits in a 0.45 s pause at about −26 dB, no click; stills at the map,
+  the seam, the title paper and two heroes are right. **4K master started** (run 50452724253, scale 2, CRF 16; 20
+  shards of 30 s on 10 jobs under the 18 cap) → Drive `renders/electronics_master_4k.mp4`. Next: our check of the 4K,
+  the owner approves it, the fresh-facts gate, then `yt_upload.py` Private, scheduled 11:00 AM IST.
