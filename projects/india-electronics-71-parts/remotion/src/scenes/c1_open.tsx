@@ -73,8 +73,10 @@ export const c1: Part = {
 		ft(s0(5), 'open_b', {from: [1.12, 0, 0], to: [1.2, 20, -10]}),
 		mk(s0(8), 'who right', () => <WhoRight />),
 		mk(s0(9), 'brands map', () => <MapScene keys={mapKeys(s0(9))} pins={[
-			{ll: LL.bengaluru, at: w0(10, 'bengaluru') - s0(9) + 12, label: 'Bengaluru', sub: 'APPLE · IPHONES SINCE 2017', side: 'right', color: C.brass},
-			{ll: LL.noida, at: w0(11, 'noida') - s0(9) + 12, label: 'Noida', sub: 'SAMSUNG · OPENED 2018', side: 'right', color: C.brass},
+			// owner, 19 DEC: S10-S11 (Apple 2017, Samsung 2018) cut from the opening (no step-back before 1:00); the two
+			// factories land on "brands" and "build" (E33, E35), without their years
+			{ll: LL.bengaluru, at: w0(9, 'brands') - s0(9) + 6, label: 'Bengaluru', sub: 'APPLE · IPHONES', side: 'right', color: C.brass},
+			{ll: LL.noida, at: w0(9, 'build') - s0(9) + 6, label: 'Noida', sub: 'SAMSUNG', side: 'right', color: C.brass},
 		]} />, {tag: ''}),
 		mk(s0(13), 'hundred rupees', () => <HundredRupees at={s0(13)} />, {tag: ''}),
 		mk(s0(15), 'both true', () => <BothTrue at={s0(15)} />),

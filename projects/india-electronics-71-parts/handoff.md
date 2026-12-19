@@ -134,3 +134,40 @@
   7 days: average view, first-minute relative retention (`scripts/yt_audience.py`), subscribers per 1,000.
 - Known against the proven needs: the opening steps back at 0:21–0:34 (brands and years); the owner kept it as
   approved (11 DEC). Release at 11:00 AM IST, alone, once BrahMos has peaked.
+
+## 19 DEC ~11:30 AM IST: two fixes and the 4K (owner: "Go with both fixes and render in 4k GitHub 18 runners")
+- Channel at 1,040 subscribers; the Kaveri film (13 DEC, `L5tZO5guya8`) peaked (3,039 → 2,208 → 1,881 → 772 a day,
+  40% average view, 2.3 subscribers per 1,000), so the slot is free. The owner chose to release this film and approved
+  the cut with two fixes (this counts as the Gate 4 approval).
+- **Title (owner, 19 DEC): "India Makes 99% of Its Phones. Not This Part."** (45 characters, `fit_check` 6/6; the old
+  title scored 4/6). The title paper (S65–S67, `c3_board.tsx` `TitlePaper`) shows it, "This Part" lighting on
+  "motherboard" in "That's the motherboard in the title", so the recorded line still holds. Thumbnails unchanged.
+- **Opening cut (owner, 19 DEC):** S10–S11 (Apple Bengaluru 2017, Samsung Noida 2018) removed as whole sentences from the
+  approved take and the master mix, frames 1404–1882 (23.400–31.367 s, 7.97 s; `vo/timing.json` `cut_19dec`). Every
+  later word, chapter and hero span moved 478 frames earlier (`timing_r03.json`, `hero_spans_r03.json`,
+  `captions_r03.en.srt` keep the r03 state). The map pins land on "brands" and "build" without the years.
+  `fit_check --opening`: 0 step-backs. The cut is done on a runner (`.github/workflows/electronics-recut.yml`: the
+  session's Drive token is refused today, `unauthorized_client`; the repo secret works). Originals kept in Drive as
+  `mix/mix_r03.wav`; the cut voice is `vo-render/electronics_take01_enh_cut19dec.wav`.
+- **4K plates:** not re-rendered at 2× (no Drive in the session, Modal disabled); the Blender plates and hero clips are
+  enlarged inside the 4K render, labels and type are native 4K (the brahmos-3d precedent, 7 DEC).
+- `youtube/metadata.json` and the SRT written; slot proposed 21 DEC 11:00 AM IST.
+- **~11:55 AM IST: recut checked** (run 50451946489): voice and mix each exactly 7.967 s shorter (mix 586.80 s = the
+  film's 35,208 frames), −14.2 LUFS; the seam sits in a 0.45 s pause at about −26 dB, no click; stills at the map,
+  the seam, the title paper and two heroes are right. **4K master started** (run 50452724253, scale 2, CRF 16; 20
+  shards of 30 s on 10 jobs under the 18 cap) → Drive `renders/electronics_master_4k.mp4`. Next: our check of the 4K,
+  the owner approves it, the fresh-facts gate, then `yt_upload.py` Private, scheduled 11:00 AM IST.
+- **~1:00 PM IST: 4K master done** (runs 50452724253 + 50462375201: the first join missed the 20 s bridge shard because
+  the planner read the voice's length; `remotion-render.yml` now plans `renderFrames` and can render chosen `blocks`
+  and join them with an earlier run's shards). 3840×2160, 60 fps, 586.80 s, 21 Mb/s, −14.2 LUFS; no black, no freeze,
+  seams clean. Drive `renders/electronics_master_4k.mp4`.
+- **~1:53 PM IST: UPLOADED `PI_OkQncOpg`**, Private, scheduled **20 DEC 11:00 AM IST** (owner, 19 DEC: "today evening
+  choose best time or if not tomorrow morning 11am… right after completing 4k"; Claude chose the morning). Thumbnail
+  "MADE IN INDIA?", English SRT, playlist, AI answer No. Fresh-facts gate passed (`review/fresh_facts_19dec.md`).
+- **Owner, in Studio:** Test & Compare with `thumb_02_challenger_board.jpg` and `thumb_03_challenger_tiny.jpg`; end
+  screen with the rare earth film placed over the TV in the last 20 s; pin Kishore's comment after release
+  (`scripts/yt_upload.py projects/india-electronics-71-parts --comment PI_OkQncOpg` can post it).
+- **Checks due:** 24 h (21 DEC 11 AM IST), 7 d (27 DEC: the bet, average view, first-minute retention, subscribers per
+  1,000), 28 d. Freeze title, thumbnail and description during any Browse wave.
+- The one-off runner workflows (recut, fetch) are removed; the session's Drive token still needs renewing (Drive text
+  backup and the radar push could not run today).

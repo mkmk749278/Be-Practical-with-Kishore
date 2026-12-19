@@ -35,749 +35,741 @@ So who's right?
 The brands you know all build here now.
 
 10
-00:00:23,636 --> 00:00:27,016
-Apple has made iPhones in Bengaluru since twenty seventeen.
-
-11
-00:00:27,232 --> 00:00:31,362
-Samsung's Noida factory was opened by our Prime Minister in twenty eighteen.
-
-12
-00:00:31,568 --> 00:00:34,560
+00:00:23,601 --> 00:00:26,593
 Xiaomi says almost all its phones are made in India.
 
-13
-00:00:34,785 --> 00:00:42,652
+11
+00:00:26,818 --> 00:00:34,685
 And yet the government's own electronics secretary says only about twenty two to twenty three percent of a phone's value is added in India.
 
-14
-00:00:42,858 --> 00:00:47,591
+12
+00:00:34,891 --> 00:00:39,624
 Of every hundred rupees your phone is worth, only about twenty two are added here.
 
-15
-00:00:47,831 --> 00:00:49,526
+13
+00:00:39,864 --> 00:00:41,559
 Ninety nine percent made here.
 
-16
-00:00:49,696 --> 00:00:52,054
+14
+00:00:41,729 --> 00:00:44,087
 Less than a quarter of the value added here.
 
-17
-00:00:52,360 --> 00:00:53,318
+15
+00:00:44,393 --> 00:00:45,351
 Both are true.
 
-18
-00:00:53,565 --> 00:00:56,530
+16
+00:00:45,598 --> 00:00:48,563
 And the gap is hiding on your phone's motherboard.
 
-19
-00:00:56,767 --> 00:00:58,513
+17
+00:00:48,800 --> 00:00:50,546
 So take your phone out of your pocket.
 
-20
-00:00:58,695 --> 00:01:04,809
+18
+00:00:50,728 --> 00:00:56,842
 Let's take it apart, layer by layer, and find the exact layer where Made in India stops.
 
-21
-00:01:05,067 --> 00:01:08,375
+19
+00:00:57,100 --> 00:01:00,408
 A little heat, and you slide a thin blade along the edge.
 
-22
-00:01:08,643 --> 00:01:11,515
+20
+00:01:00,676 --> 00:01:03,548
 You hear a soft click, and the back comes off.
 
-23
-00:01:11,763 --> 00:01:13,560
+21
+00:01:03,796 --> 00:01:05,593
 First layer, the outside.
 
-24
-00:01:13,755 --> 00:01:15,582
+22
+00:01:05,788 --> 00:01:07,615
 The case and the frame you hold.
 
-25
-00:01:15,827 --> 00:01:17,812
+23
+00:01:07,860 --> 00:01:09,845
 You'd be surprised how new this is.
 
-26
-00:01:17,984 --> 00:01:21,634
+24
+00:01:10,017 --> 00:01:13,667
 In twenty fourteen, India had two units making mobile phones.
 
-27
-00:01:21,808 --> 00:01:24,759
+25
+00:01:13,841 --> 00:01:16,792
 By twenty twenty five, more than three hundred.
 
-28
-00:01:24,984 --> 00:01:29,466
+26
+00:01:17,017 --> 00:01:21,499
 Phones made here are now worth about thirty times what they were in twenty fourteen.
 
-29
-00:01:29,650 --> 00:01:36,189
+27
+00:01:21,683 --> 00:01:28,222
 Even the aluminium bars that phone frames are cut from were all imported, until January twenty twenty six.
 
-30
-00:01:36,463 --> 00:01:38,940
+28
+00:01:28,496 --> 00:01:30,973
 Hindalco is now approved to make them here.
 
-31
-00:01:39,094 --> 00:01:40,589
+29
+00:01:31,127 --> 00:01:32,622
 That part is on its way.
 
-32
-00:01:40,785 --> 00:01:41,734
+30
+00:01:32,818 --> 00:01:33,767
 And the cases?
 
-33
-00:01:41,869 --> 00:01:46,378
+31
+00:01:33,902 --> 00:01:38,411
 The ministry says Indian factories can now make about as many as India needs.
 
-34
-00:01:46,566 --> 00:01:48,911
+32
+00:01:38,599 --> 00:01:40,944
 The case in your hand is ours.
 
-35
-00:01:49,097 --> 00:01:51,349
+33
+00:01:41,130 --> 00:01:43,382
 On this one, the proud side is right.
 
-36
-00:01:51,473 --> 00:01:52,345
+34
+00:01:43,506 --> 00:01:44,378
 You can tick it.
 
-37
-00:01:52,514 --> 00:01:54,440
+35
+00:01:44,547 --> 00:01:46,473
 But a case is only a shell.
 
-38
-00:01:54,644 --> 00:01:56,919
+36
+00:01:46,677 --> 00:01:48,952
 You didn't buy your phone for its shell, did you?
 
-39
-00:01:57,194 --> 00:02:00,143
+37
+00:01:49,227 --> 00:01:52,176
 Lift the frame away, and you're looking at the motherboard.
 
-40
-00:02:00,345 --> 00:02:02,927
+38
+00:01:52,378 --> 00:01:54,960
 Green, flat, smaller than your palm.
 
-41
-00:02:03,153 --> 00:02:08,092
+39
+00:01:55,186 --> 00:02:00,125
 You'll see chips on it, and hundreds of little blocks, each smaller than a grain of rice.
 
-42
-00:02:08,294 --> 00:02:09,208
+40
+00:02:00,327 --> 00:02:01,241
 Who put them there?
 
-43
-00:02:09,469 --> 00:02:11,562
+41
+00:02:01,502 --> 00:02:03,595
 A machine called a pick and place.
 
-44
-00:02:11,711 --> 00:02:16,727
+42
+00:02:03,744 --> 00:02:08,760
 It plucks each part off a reel and drops it in its spot, faster than your eye can follow.
 
-45
-00:02:16,897 --> 00:02:22,140
+43
+00:02:08,930 --> 00:02:14,173
 Then the board rides through an oven, the solder flows, and every part locks in place.
 
-46
-00:02:22,357 --> 00:02:26,043
+44
+00:02:14,390 --> 00:02:18,076
 You may have seen the news that India now sells phone parts to China.
 
-47
-00:02:26,226 --> 00:02:27,751
+45
+00:02:18,259 --> 00:02:19,784
 This is that work.
 
-48
-00:02:27,779 --> 00:02:35,332
+46
+00:02:19,812 --> 00:02:27,365
 In the year to March twenty twenty six, India sold finished phone boards to China worth one and a half billion dollars.
 
-49
-00:02:35,575 --> 00:02:38,034
+47
+00:02:27,608 --> 00:02:30,067
 That's more than forty times the year before.
 
-50
-00:02:38,256 --> 00:02:42,274
+48
+00:02:30,289 --> 00:02:34,307
 Clean rooms, steady hands, machines that must be exact.
 
-51
-00:02:42,466 --> 00:02:43,997
+49
+00:02:34,499 --> 00:02:36,030
 That's not screwdriver work.
 
-52
-00:02:44,201 --> 00:02:45,494
+50
+00:02:36,234 --> 00:02:37,527
 That's real skill.
 
-53
-00:02:45,716 --> 00:02:46,427
+51
+00:02:37,749 --> 00:02:38,460
 But hold on.
 
-54
-00:02:46,767 --> 00:02:47,857
+52
+00:02:38,800 --> 00:02:39,890
 Ask yourself this.
 
-55
-00:02:48,061 --> 00:02:51,358
+53
+00:02:40,094 --> 00:02:43,391
 Where did the bare board come from, before the parts went on?
 
-56
-00:02:51,670 --> 00:02:52,934
+54
+00:02:43,703 --> 00:02:44,967
 And the parts themselves?
 
-57
-00:02:53,297 --> 00:02:54,698
+55
+00:02:45,330 --> 00:02:46,731
 Mostly from abroad.
 
-58
-00:02:54,916 --> 00:02:55,573
+56
+00:02:46,949 --> 00:02:47,606
 From where?
 
-59
-00:02:55,918 --> 00:02:56,705
+57
+00:02:47,951 --> 00:02:48,738
 You can guess.
 
-60
-00:02:57,021 --> 00:02:59,345
+58
+00:02:49,054 --> 00:02:51,378
 China comes up again and again.
 
-61
-00:02:59,489 --> 00:03:02,091
+59
+00:02:51,522 --> 00:02:54,124
 And we lean on China more every year.
 
-62
-00:03:02,298 --> 00:03:09,741
+60
+00:02:54,331 --> 00:03:01,774
 Seven years ago, China sent us most of our imports in forty four kinds of electrical goods, the family these parts belong to.
 
-63
-00:03:09,927 --> 00:03:12,321
+61
+00:03:01,960 --> 00:03:04,354
 Today, in seventy one kinds.
 
-64
-00:03:12,508 --> 00:03:19,037
+62
+00:03:04,541 --> 00:03:11,070
 So India buys a bare board, buys the parts, joins them beautifully, and sells the finished board onward.
 
-65
-00:03:19,215 --> 00:03:20,938
+63
+00:03:11,248 --> 00:03:12,971
 That's the motherboard in the title.
 
-66
-00:03:21,173 --> 00:03:22,613
+64
+00:03:13,206 --> 00:03:14,646
 Joined here, yes.
 
-67
-00:03:22,748 --> 00:03:26,397
+65
+00:03:14,781 --> 00:03:18,430
 But the bare board, and most of the parts on it, made elsewhere.
 
-68
-00:03:26,587 --> 00:03:28,607
+66
+00:03:18,620 --> 00:03:20,640
 So this layer is half ours.
 
-69
-00:03:28,730 --> 00:03:29,920
+67
+00:03:20,763 --> 00:03:21,953
 The hands are Indian.
 
-70
-00:03:29,954 --> 00:03:31,610
+68
+00:03:21,987 --> 00:03:23,643
 The pieces mostly aren't.
 
-71
-00:03:31,788 --> 00:03:33,962
+69
+00:03:23,821 --> 00:03:25,995
 Here, both sides are half right.
 
-72
-00:03:34,111 --> 00:03:37,400
+70
+00:03:26,144 --> 00:03:29,433
 Strip the parts off, and what you have left is the bare board.
 
-73
-00:03:37,609 --> 00:03:40,977
+71
+00:03:29,642 --> 00:03:33,010
 Some of you will say India has made circuit boards for years.
 
-74
-00:03:41,016 --> 00:03:42,464
+72
+00:03:33,049 --> 00:03:34,497
 What's so hard about this one?
 
-75
-00:03:42,692 --> 00:03:43,238
+73
+00:03:34,725 --> 00:03:35,271
 Fair.
 
-76
-00:03:43,433 --> 00:03:47,406
+74
+00:03:35,466 --> 00:03:39,439
 So hold an old radio board in one hand, and this one in the other.
 
-77
-00:03:47,668 --> 00:03:48,614
+75
+00:03:39,701 --> 00:03:40,647
 What do you notice?
 
-78
-00:03:48,791 --> 00:03:51,864
+76
+00:03:40,824 --> 00:03:43,897
 The radio board is one sheet of copper, maybe two.
 
-79
-00:03:52,093 --> 00:03:54,413
+77
+00:03:44,126 --> 00:03:46,446
 You can trace every line with your finger.
 
-80
-00:03:54,651 --> 00:03:55,276
+78
+00:03:46,684 --> 00:03:47,309
 This one?
 
-81
-00:03:55,470 --> 00:03:56,879
+79
+00:03:47,503 --> 00:03:48,912
 You can't trace anything.
 
-82
-00:03:57,041 --> 00:03:58,033
+80
+00:03:49,074 --> 00:03:50,066
 It's a stack.
 
-83
-00:03:58,155 --> 00:04:03,404
+81
+00:03:50,188 --> 00:03:55,437
 Many sheets of copper, each very thin, pressed together with insulation in between.
 
-84
-00:04:03,517 --> 00:04:07,242
+82
+00:03:55,550 --> 00:03:59,275
 Like a tall stack of rotis, with wiring inside every one.
 
-85
-00:04:07,396 --> 00:04:09,917
+83
+00:03:59,429 --> 00:04:01,950
 And every roti has to talk to the next.
 
-86
-00:04:10,014 --> 00:04:13,159
+84
+00:04:02,047 --> 00:04:05,192
 So a laser drills holes too small for you to see.
 
-87
-00:04:13,320 --> 00:04:17,442
+85
+00:04:05,353 --> 00:04:09,475
 Each hole is filled with copper, so a signal can pass up the stack.
 
-88
-00:04:17,580 --> 00:04:22,129
+86
+00:04:09,613 --> 00:04:14,162
 Line them up perfectly, drill hole after hole, fill every one.
 
-89
-00:04:22,269 --> 00:04:25,698
+87
+00:04:14,302 --> 00:04:17,731
 Miss on one sheet, and every sheet above it is scrap.
 
-90
-00:04:25,872 --> 00:04:28,171
+88
+00:04:17,905 --> 00:04:20,204
 But India isn't starting from zero here.
 
-91
-00:04:28,360 --> 00:04:35,347
+89
+00:04:20,393 --> 00:04:27,380
 Near Mysuru, in Nanjangud, the Austrian company A-T-and-S has run a board plant for more than twenty five years.
 
-92
-00:04:35,423 --> 00:04:39,606
+90
+00:04:27,456 --> 00:04:31,639
 It took over an Indian maker, and it has nearly tripled the workforce since.
 
-93
-00:04:39,723 --> 00:04:43,841
+91
+00:04:31,756 --> 00:04:35,874
 It calls the plant India's first maker of these multi layer boards.
 
-94
-00:04:43,959 --> 00:04:45,328
+92
+00:04:35,992 --> 00:04:37,361
 So the skill is here.
 
-95
-00:04:45,596 --> 00:04:46,390
+93
+00:04:37,629 --> 00:04:38,423
 What's missing?
 
-96
-00:04:46,568 --> 00:04:47,279
+94
+00:04:38,601 --> 00:04:39,312
 Scale.
 
-97
-00:04:47,413 --> 00:04:50,176
+95
+00:04:39,446 --> 00:04:42,209
 One plant can't feed every phone in India.
 
-98
-00:04:50,346 --> 00:04:53,962
+96
+00:04:42,379 --> 00:04:45,995
 The government now has a scheme that pays firms to make parts here.
 
-99
-00:04:54,125 --> 00:05:01,304
+97
+00:04:46,158 --> 00:04:53,337
 Under it, the Indian firm Kaynes is approved for a board plant in Tamil Nadu of nearly seventeen hundred crore rupees.
 
-100
-00:05:01,392 --> 00:05:03,228
+98
+00:04:53,425 --> 00:04:55,261
 But approval isn't production.
 
-101
-00:05:03,280 --> 00:05:09,354
+99
+00:04:55,313 --> 00:05:01,387
 Across the whole scheme, a hundred and six projects are approved, and only thirty eight are producing.
 
-102
-00:05:09,665 --> 00:05:12,056
+100
+00:05:01,698 --> 00:05:04,089
 So don't let anyone tell you it's done.
 
-103
-00:05:12,357 --> 00:05:13,499
+101
+00:05:04,390 --> 00:05:05,532
 The bare board, then.
 
-104
-00:05:13,713 --> 00:05:15,868
+102
+00:05:05,746 --> 00:05:07,901
 Not ours yet, but on its way.
 
-105
-00:05:16,112 --> 00:05:18,202
+103
+00:05:08,145 --> 00:05:10,235
 Those tiny blocks we lifted off the board?
 
-106
-00:05:18,412 --> 00:05:19,530
+104
+00:05:10,445 --> 00:05:11,563
 They're capacitors.
 
-107
-00:05:19,720 --> 00:05:22,932
+105
+00:05:11,753 --> 00:05:14,965
 Think of a capacitor as a little bucket for electricity.
 
-108
-00:05:23,167 --> 00:05:28,928
+106
+00:05:15,200 --> 00:05:20,961
 It fills and drains, again and again, so your phone's chip gets smooth, steady power.
 
-109
-00:05:29,150 --> 00:05:30,806
+107
+00:05:21,183 --> 00:05:22,839
 How many are in the phone you're holding?
 
-110
-00:05:30,987 --> 00:05:36,055
+108
+00:05:23,020 --> 00:05:28,088
 Murata, a Japanese company that makes them, says about eight hundred to a thousand.
 
-111
-00:05:36,213 --> 00:05:41,037
+109
+00:05:28,246 --> 00:05:33,070
 In March twenty twenty six, India approved its first plant for small capacitors.
 
-112
-00:05:41,154 --> 00:05:42,286
+110
+00:05:33,187 --> 00:05:34,319
 A real first.
 
-113
-00:05:42,539 --> 00:05:44,781
+111
+00:05:34,572 --> 00:05:36,814
 But not the ceramic kind your phone is full of.
 
-114
-00:05:45,030 --> 00:05:50,190
+112
+00:05:37,063 --> 00:05:42,223
 For those, across every approval announcement I checked, there isn't a single plant.
 
-115
-00:05:50,333 --> 00:05:55,246
+113
+00:05:42,366 --> 00:05:47,279
 Up to a thousand of them in a phone like yours, and almost all of them shipped in.
 
-116
-00:05:55,408 --> 00:05:59,048
+114
+00:05:47,441 --> 00:05:51,081
 And no, Tata's new chip plant at Dholera won't fix this.
 
-117
-00:05:59,178 --> 00:06:00,961
+115
+00:05:51,211 --> 00:05:52,994
 A chip plant makes chips.
 
-118
-00:06:01,105 --> 00:06:03,599
+116
+00:05:53,138 --> 00:05:55,632
 Not these buckets, and not the bare board.
 
-119
-00:06:03,820 --> 00:06:04,285
+117
+00:05:55,853 --> 00:05:56,318
 Wait.
 
-120
-00:06:04,477 --> 00:06:05,733
+118
+00:05:56,510 --> 00:05:57,766
 Why is it so hard?
 
-121
-00:06:05,977 --> 00:06:07,220
+119
+00:05:58,010 --> 00:05:59,253
 We have the engineers.
 
-122
-00:06:07,220 --> 00:06:08,197
+120
+00:05:59,253 --> 00:06:00,230
 We have the money.
 
-123
-00:06:08,489 --> 00:06:09,968
+121
+00:06:00,522 --> 00:06:02,001
 Why not just build the plant?
 
-124
-00:06:10,180 --> 00:06:13,227
+122
+00:06:02,213 --> 00:06:05,260
 Let's look inside one of these capacitors, you and me.
 
-125
-00:06:13,541 --> 00:06:14,540
+123
+00:06:05,574 --> 00:06:06,573
 It's a sandwich.
 
-126
-00:06:14,702 --> 00:06:18,441
+124
+00:06:06,735 --> 00:06:10,474
 A sheet of ceramic, then a film of metal, then ceramic again.
 
-127
-00:06:18,617 --> 00:06:22,192
+125
+00:06:10,650 --> 00:06:14,225
 Modern ones have several hundred of these sheets, Murata says.
 
-128
-00:06:22,375 --> 00:06:23,800
+126
+00:06:14,408 --> 00:06:15,833
 And each ceramic sheet?
 
-129
-00:06:23,965 --> 00:06:26,909
+127
+00:06:15,998 --> 00:06:18,942
 About one hundredth the thickness of a hair.
 
-130
-00:06:27,138 --> 00:06:29,029
+128
+00:06:19,171 --> 00:06:21,062
 Now imagine you had to do it.
 
-131
-00:06:29,159 --> 00:06:35,003
+129
+00:06:21,192 --> 00:06:27,036
 Spread a paste that thin, evenly, hundreds of times, without a single bump.
 
-132
-00:06:35,155 --> 00:06:40,512
+130
+00:06:27,188 --> 00:06:32,545
 Because if one sheet is uneven, two metal films touch inside, and the part shorts out.
 
-133
-00:06:40,743 --> 00:06:41,322
+131
+00:06:32,776 --> 00:06:33,355
 Dead.
 
-134
-00:06:41,524 --> 00:06:44,382
+132
+00:06:33,557 --> 00:06:36,415
 Then the whole stack is baked hard in an oven.
 
-135
-00:06:44,636 --> 00:06:45,739
+133
+00:06:36,669 --> 00:06:37,772
 And you know what's cruel?
 
-136
-00:06:46,069 --> 00:06:48,171
+134
+00:06:38,102 --> 00:06:40,204
 As it bakes, it shrinks.
 
-137
-00:06:48,331 --> 00:06:50,580
+135
+00:06:40,364 --> 00:06:42,613
 A thin film can crack right through.
 
-138
-00:06:50,779 --> 00:06:54,991
+136
+00:06:42,812 --> 00:06:47,024
 And you need billions of them, every single one perfect.
 
-139
-00:06:55,165 --> 00:06:56,473
+137
+00:06:47,198 --> 00:06:48,506
 That's the real wall.
 
-140
-00:06:56,656 --> 00:06:57,807
+138
+00:06:48,689 --> 00:06:49,840
 Not one machine.
 
-141
-00:06:58,057 --> 00:07:01,212
+139
+00:06:50,090 --> 00:06:53,245
 Years of practice at a scale nobody starts with.
 
-142
-00:07:01,405 --> 00:07:04,052
+140
+00:06:53,438 --> 00:06:56,085
 That's why India cracked the outside first.
 
-143
-00:07:04,138 --> 00:07:06,263
+141
+00:06:56,171 --> 00:06:58,296
 And why the inside takes longer.
 
-144
-00:07:06,459 --> 00:07:08,635
+142
+00:06:58,492 --> 00:07:00,668
 Go one level deeper than the parts.
 
-145
-00:07:08,740 --> 00:07:10,174
+143
+00:07:00,773 --> 00:07:02,207
 Ask what makes them.
 
-146
-00:07:10,357 --> 00:07:12,225
+144
+00:07:02,390 --> 00:07:04,258
 The laser that drills the holes.
 
-147
-00:07:12,270 --> 00:07:14,262
+145
+00:07:04,303 --> 00:07:06,295
 The line that fills them with copper.
 
-148
-00:07:14,502 --> 00:07:16,435
+146
+00:07:06,535 --> 00:07:08,468
 The ovens that bake the ceramic.
 
-149
-00:07:16,605 --> 00:07:18,363
+147
+00:07:08,638 --> 00:07:10,396
 Even the pick and place machine.
 
-150
-00:07:18,526 --> 00:07:21,691
+148
+00:07:10,559 --> 00:07:13,724
 Each of those machines is a factory's real secret.
 
-151
-00:07:21,890 --> 00:07:22,941
+149
+00:07:13,923 --> 00:07:14,974
 So who makes them?
 
-152
-00:07:23,115 --> 00:07:25,551
+150
+00:07:15,148 --> 00:07:17,584
 Here the dining-table side has a point.
 
-153
-00:07:25,709 --> 00:07:30,201
+151
+00:07:17,742 --> 00:07:22,234
 Walk into most Indian plants today, and you'll find those machines came from abroad.
 
-154
-00:07:30,373 --> 00:07:37,592
+152
+00:07:22,406 --> 00:07:29,625
 In March twenty twenty six, the electronics secretary said India's big opening now is, above all, in the machines.
 
-155
-00:07:37,605 --> 00:07:44,792
+153
+00:07:29,638 --> 00:07:36,825
 That same day, six firms in India were approved to start building such machines, Titan's engineering arm among them.
 
-156
-00:07:45,168 --> 00:07:46,056
+154
+00:07:37,201 --> 00:07:38,089
 It's a start.
 
-157
-00:07:46,298 --> 00:07:47,114
+155
+00:07:38,331 --> 00:07:39,147
 A small one.
 
-158
-00:07:47,404 --> 00:07:48,583
+156
+00:07:39,437 --> 00:07:40,616
 And there's a clock on it.
 
-159
-00:07:48,814 --> 00:07:55,450
+157
+00:07:40,847 --> 00:07:47,483
 The scheme's window for machine makers closes on the thirtieth of April, twenty twenty seven, unless it's extended.
 
-160
-00:07:55,654 --> 00:07:57,897
+158
+00:07:47,687 --> 00:07:49,930
 The capacitors are the hardest layer.
 
-161
-00:07:58,129 --> 00:08:01,266
+159
+00:07:50,162 --> 00:07:53,299
 The machines are the deepest, under everything.
 
-162
-00:08:01,521 --> 00:08:03,621
+160
+00:07:53,554 --> 00:07:55,654
 And that one has barely begun.
 
-163
-00:08:03,867 --> 00:08:05,417
+161
+00:07:55,900 --> 00:07:57,450
 Let's put the phone back together.
 
-164
-00:08:05,652 --> 00:08:06,545
+162
+00:07:57,685 --> 00:07:58,578
 You know the score.
 
-165
-00:08:06,687 --> 00:08:08,115
+163
+00:07:58,720 --> 00:08:00,148
 The case, ours.
 
-166
-00:08:08,285 --> 00:08:09,975
+164
+00:08:00,318 --> 00:08:02,008
 The joining, half ours.
 
-167
-00:08:10,188 --> 00:08:11,672
+165
+00:08:02,221 --> 00:08:03,705
 The bare board, coming.
 
-168
-00:08:11,865 --> 00:08:14,207
+166
+00:08:03,898 --> 00:08:06,240
 The tiny capacitors, not yet.
 
-169
-00:08:14,348 --> 00:08:16,301
+167
+00:08:06,381 --> 00:08:08,334
 The machines, just starting.
 
-170
-00:08:16,484 --> 00:08:17,646
+168
+00:08:08,517 --> 00:08:09,679
 That's not failure.
 
-171
-00:08:17,820 --> 00:08:19,361
+169
+00:08:09,853 --> 00:08:11,394
 That's how a ladder works.
 
-172
-00:08:19,539 --> 00:08:22,241
+170
+00:08:11,572 --> 00:08:14,274
 You start with the shell, and you work your way in.
 
-173
-00:08:22,454 --> 00:08:24,419
+171
+00:08:14,487 --> 00:08:16,452
 So who was right at your dining table?
 
-174
-00:08:24,670 --> 00:08:28,025
+172
+00:08:16,703 --> 00:08:20,058
 When you hear ninety nine percent on the news, believe it.
 
-175
-00:08:28,199 --> 00:08:29,112
+173
+00:08:20,232 --> 00:08:21,145
 About the label.
 
-176
-00:08:29,214 --> 00:08:32,638
+174
+00:08:21,247 --> 00:08:24,671
 And when someone says the real phone still comes from China?
 
-177
-00:08:32,780 --> 00:08:35,110
+175
+00:08:24,813 --> 00:08:27,143
 About the parts inside, he's right.
 
-178
-00:08:35,287 --> 00:08:37,024
+176
+00:08:27,320 --> 00:08:29,057
 About the work, he's wrong.
 
-179
-00:08:37,205 --> 00:08:40,814
+177
+00:08:29,238 --> 00:08:32,847
 Indian hands do real, skilled work on every phone.
 
-180
-00:08:40,951 --> 00:08:43,082
+178
+00:08:32,984 --> 00:08:35,115
 The honest number sits in between.
 
-181
-00:08:43,270 --> 00:08:45,627
+179
+00:08:35,303 --> 00:08:37,660
 Less than a quarter of the value, for now.
 
-182
-00:08:45,771 --> 00:08:48,844
+180
+00:08:37,804 --> 00:08:40,877
 The government wants to reach thirty five to forty percent.
 
-183
-00:08:48,976 --> 00:08:50,177
+181
+00:08:41,009 --> 00:08:42,210
 Let me say it straight.
 
-184
-00:08:50,298 --> 00:08:55,489
+182
+00:08:42,331 --> 00:08:47,522
 A phone becomes Indian when what's inside it is Indian, not when its sticker is.
 
-185
-00:08:55,643 --> 00:08:57,340
+183
+00:08:47,676 --> 00:08:49,373
 Assembly brings the jobs.
 
-186
-00:08:57,475 --> 00:08:59,788
+184
+00:08:49,508 --> 00:08:51,821
 The layers inside bring the power.
 
-187
-00:08:59,978 --> 00:09:01,099
+185
+00:08:52,011 --> 00:08:53,132
 Here's what you watch.
 
-188
-00:09:01,226 --> 00:09:04,419
+186
+00:08:53,259 --> 00:08:56,452
 Today, six firms are approved to build these machines.
 
-189
-00:09:04,571 --> 00:09:10,239
+187
+00:08:56,604 --> 00:09:02,272
 On the thirtieth of April, twenty twenty seven, when the window closes, see how many more have joined.
 
-190
-00:09:10,334 --> 00:09:13,892
+188
+00:09:02,367 --> 00:09:05,925
 That will tell you how deep Made in India really goes.
 
-191
-00:09:14,063 --> 00:09:17,982
+189
+00:09:06,096 --> 00:09:10,015
 If you want the hard truth, told the way family tells it, subscribe.
 
-192
-00:09:18,105 --> 00:09:20,902
+190
+00:09:10,138 --> 00:09:12,935
 There's a lot more inside India's machines to open.
 
-193
-00:09:21,092 --> 00:09:23,793
+191
+00:09:13,125 --> 00:09:15,826
 And one real question for you, below this film.
 
-194
-00:09:23,901 --> 00:09:29,194
+192
+00:09:15,934 --> 00:09:21,227
 Should India spend big on the machines first, or keep growing assembly and let the parts follow?
 
-195
-00:09:29,426 --> 00:09:31,561
+193
+00:09:21,459 --> 00:09:23,594
 This is Be Practical with Kishore.
 
-196
-00:09:31,794 --> 00:09:32,761
+194
+00:09:23,827 --> 00:09:24,794
 Stay practical.
