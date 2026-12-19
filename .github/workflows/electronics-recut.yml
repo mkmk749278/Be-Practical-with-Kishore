@@ -79,7 +79,7 @@ jobs:
           for f in $(python3 ../../../.github/workflows/electronics_recut_frames.py ../vo/timing.json); do
             npx remotion still src/index.ts electronics ../../../check/f$f.png --frame=$f --scale=0.5 --log=error
           done
-          npx remotion render src/index.ts electronics ../../../check/open_silent.mp4 --frames=840-2400 --scale=0.6667 --crf=20 --concurrency=4 --log=error
+          npx remotion render src/index.ts electronics ../../../check/open_silent.mp4 --frames=840-2400 --scale=0.5 --crf=20 --concurrency=4 --log=error
           cd ../../../check
           ffmpeg -v error -y -i open_silent.mp4 -ss 14 -t 26.0167 -i ../work/mix_cut.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest open_check.mp4
           rm open_silent.mp4; ls -la
