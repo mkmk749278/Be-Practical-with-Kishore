@@ -58,14 +58,16 @@ jobs:
           ffmpeg -nostats -i work/mix_cut.wav -af ebur128=peak=true -f null - 2>&1 | grep -A12 Summary
       - name: Originals kept as _r03, the cut ones in place
         run: |
+          # a re-run (mix_r03.wav already in Drive) found the cut files in place on the first run: nothing to upload
+          [ -f work/mix/mix_r03.wav ] && { echo "already uploaded"; exit 0; }
           mkdir -p work/up
-          [ -f work/mix/mix_r03.wav ] || { cp work/mix/mix.wav work/up/mix_r03.wav; scripts/upload_gdrive.sh --sub $DRIVE/mix work/up/mix_r03.wav; }
+          cp work/mix/mix.wav work/up/mix_r03.wav; scripts/upload_gdrive.sh --sub $DRIVE/mix work/up/mix_r03.wav
           cp work/mix_cut.wav work/up/mix.wav
           scripts/upload_gdrive.sh --sub $DRIVE/mix work/up/mix.wav
           scripts/upload_gdrive.sh --sub $DRIVE/vo-render work/vo/electronics_take01_enh_cut19dec.wav
       - name: Install Remotion
         working-directory: projects/india-electronics-71-parts/remotion
-        run: npm ci --no-audit --no-fund && npx remotion browser ensure
+        run: npm ci --no-audit --no-fund && npx remotion browser ensure && ln -sfn "$PWD/node_modules" ../../../lib/remotion/node_modules  # the shared components resolve from here (as render_shards.mjs does)
       - name: Media from Drive
         run: |
           scripts/gdrive_pull.sh $DRIVE/render-media $FILM/assets/media > /dev/null
