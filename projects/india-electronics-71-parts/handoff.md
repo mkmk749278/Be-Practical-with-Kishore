@@ -157,3 +157,17 @@
   the seam, the title paper and two heroes are right. **4K master started** (run 50452724253, scale 2, CRF 16; 20
   shards of 30 s on 10 jobs under the 18 cap) → Drive `renders/electronics_master_4k.mp4`. Next: our check of the 4K,
   the owner approves it, the fresh-facts gate, then `yt_upload.py` Private, scheduled 11:00 AM IST.
+- **~1:00 PM IST: 4K master done** (runs 50452724253 + 50462375201: the first join missed the 20 s bridge shard because
+  the planner read the voice's length; `remotion-render.yml` now plans `renderFrames` and can render chosen `blocks`
+  and join them with an earlier run's shards). 3840×2160, 60 fps, 586.80 s, 21 Mb/s, −14.2 LUFS; no black, no freeze,
+  seams clean. Drive `renders/electronics_master_4k.mp4`.
+- **~1:53 PM IST: UPLOADED `PI_OkQncOpg`**, Private, scheduled **20 DEC 11:00 AM IST** (owner, 19 DEC: "today evening
+  choose best time or if not tomorrow morning 11am… right after completing 4k"; Claude chose the morning). Thumbnail
+  "MADE IN INDIA?", English SRT, playlist, AI answer No. Fresh-facts gate passed (`review/fresh_facts_19dec.md`).
+- **Owner, in Studio:** Test & Compare with `thumb_02_challenger_board.jpg` and `thumb_03_challenger_tiny.jpg`; end
+  screen with the rare earth film placed over the TV in the last 20 s; pin Kishore's comment after release
+  (`scripts/yt_upload.py projects/india-electronics-71-parts --comment PI_OkQncOpg` can post it).
+- **Checks due:** 24 h (21 DEC 11 AM IST), 7 d (27 DEC: the bet, average view, first-minute retention, subscribers per
+  1,000), 28 d. Freeze title, thumbnail and description during any Browse wave.
+- The one-off runner workflows (recut, fetch) are removed; the session's Drive token still needs renewing (Drive text
+  backup and the radar push could not run today).
