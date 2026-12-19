@@ -13,10 +13,10 @@
   }
  ],
  "thumbnails": {
-  "main": "thumb_01_main_made.jpg (Drive thumbnails/): MADE IN INDIA?",
+  "main": "assets/thumbs/thumb_01_main_made.jpg",
   "challengers": [
-   "thumb_02_challenger_board.jpg: WHOSE BOARD?",
-   "thumb_03_challenger_tiny.jpg: 1,000 TINY PARTS"
+   "assets/thumbs/thumb_02_challenger_board.jpg (WHOSE BOARD?)",
+   "assets/thumbs/thumb_03_challenger_tiny.jpg (1,000 TINY PARTS)"
   ],
   "sources": "made by the owner in the Gemini app from the plan's concepts, mark removed (10 DEC); approved 10 DEC"
  },
@@ -59,7 +59,7 @@
   "id": "PLYqsLgsTPCfg",
   "title": "Practical India | Hard Truths, Simply Explained"
  },
- "slot_ist": "2026-12-21 11:00 (proposed: the Kaveri film peaked 13 DEC; owner to confirm)",
+ "slot_ist": "2026-12-20 11:00 (owner, 19 DEC: 'today evening choose best time or if not tomorrow morning 11am', upload right after the 4K; Claude chose Sunday 11:00 AM: every hit had a morning slot, the 4:30 PM and 7:30 PM releases stalled)",
  "category_id": "28",
  "default_language": "en",
  "default_audio_language": "en",
