@@ -40,3 +40,10 @@ Risk: must stay true to "specialised infrastructure for minesweepers"; check wit
 - LEAD: Mahé-class: six Soviet-built inshore minesweepers with glass-reinforced plastic hulls, Kolpino; in service 1986-2006 (Wikipedia; its own dates conflict).
 - LEAD: USNI Proceedings, JUL 2004: eight new vessels "of modern composite material" at Goa Shipyard, first in service "around 2008".
 - OPENED: Parliament's 25th and 40th reports, Rajya Sabha Q236, PPAC, The Hindu, PIB DAC: quotes in `review/gemini_research_check.md`. sansad.in opens from the cloud; eparlib doesn't.
+
+## The Navy's 2023 request (OPENED, 115 pages; Drive `research_docs/rfi12.pdf`; listed on indiannavy.gov.in, start 3 AUG 2023 per Gemini)
+- "Length - 87 m ± 5%", "Breadth - 15 m ± 5%", "Displacement 2800 Tons ± 10%" (Appendix A, 7-8)
+- "It is envisaged that the MCMV will be deployed for MCM operation remaining outside the mine field with unmanned MCM suite operating in mine field." (3a)
+- "The ship should have minimal magnetic signature as per ship's design with degaussing ON." (15c)
+- Section B, Hull, 2(c): "DMR 249A Steel NCD 0249". No plastic or composite hull is asked for anywhere we searched; the mast and furniture are composite.
+- 12 ships, "between 2030 to 2037", split 8:4 between two yards.
