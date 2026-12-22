@@ -42,14 +42,13 @@ Do not write a script or a title.
 
 ## task: narration-review
 ## Files in Drive to inspect
-- Viewer packs L1, L2, L3: <fill: Drive links to review/viewer_L1_vN.txt, _L2_, _L3_>
-- Calibration pack, only if named: <fill: Drive link, or delete this line>
+- The skill: <fill: Drive link to SKILL.md of viewer-loop>
+- Viewer packs L1, L2, L3 and the takeaway questions: <fill: Drive links>
+- Numbered lines for your edits: <fill: Drive link to review/lines_vN.txt>
 
 ## Specific checks requested
-Blind viewer review (prompts/viewer_review_v3.md, owner 22 DEC 2026). Open ONLY the pack files above: no narration.md,
-plan, claims, rules, memory of earlier films or web search. Each pack is a prompt addressed to you as one viewer: answer
-all eleven parts as that viewer, in a fresh chat or a separate agent for each pack (never two viewers in one answer).
-Save the answers one after the other under "L1", "L2" and "L3" headings. End with: the exits two or more viewers share.
+Run the skill be-practical-viewer-loop on this narration, start to end, on your own: listen, edit, listen again with new
+agents, at most three rounds. Report in the skill's format, with all edits in one block against the numbered lines given.
 
 ## task: audio-audit
 ## Files in Drive to inspect

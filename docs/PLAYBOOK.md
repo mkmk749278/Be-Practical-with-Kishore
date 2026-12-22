@@ -994,6 +994,11 @@ for the feeling every 30 seconds, the exact exit lines, and **satisfaction**; it
 were 25 to 54), scores with anchors, and a calibration against our real curves (`projects/channel-research/viewer_calibration.csv`).
 Gate: aim for 8 in clarity, flow and satisfaction, never below the benchmark film (Kaveri: 7, 5 to 6, 6), and no exit named by two or more viewers left unanswered. The
 forecast of how many stay is compared with the curve at 7 days, never used as a gate. Where the text below differs, v3 wins.
+**Gemini runs every viewer round; Claude runs no viewer agents** (owner, 22 DEC: "you are wasting claude usage"; 14 Claude agents had just
+found what Gemini found alone). The method is CAIIB's listen-and-adjust: Gemini hears the text, edits it by line number, hears it again, up to
+three rounds, and returns the finished text (`prompts/gemini_skills/viewer-loop/SKILL.md`). `scripts/viewer_loop.py apply` puts the edits in and
+flags every changed number, name and attribution; Claude checks those against `claims.csv` (*why:* in CAIIB a High error was once Gemini's own
+wrong fact). Real curves go into the skill's table after every film. Gemini's mail trigger rests 15 to 20 min after a run and sweeps hourly.
 *Why (owner, 10 DEC):* narration v2 of the electronics film passed our reviews, yet the owner found the big failure
 still there: the film didn't connect with what the viewer already believes. Our sister course (`mkmk749278/caiib`)
 found the same on 7–8 DEC: reviews that read a script **with** its notes scored it 8, a real listener called it
@@ -1006,8 +1011,7 @@ clumsy, and reviews of the spoken text alone scored it 5 and 4. Notes explain wh
   `research/audience_beliefs.md`, one from each camp, and says whether the film took it seriously and where it called
   him right or wrong (the connection test). They answer recall first ("what do I remember, in my own words"), then
   every jump, lost moment and scripted line with the quote, then scores. A third reader answers 4–8 takeaway
-  questions written from the plan beforehand, from the voice alone. Claude runs all three as fresh agents that open
-  only their pack; Gemini runs the two packs as the `narration-review` handoff (packs only). Claude does the content
+  questions written from the plan beforehand, from the voice alone. Gemini runs them all as the `narration-review` handoff (packs only). Claude does the content
   half: `claims_check.py`, every factual line mapped, a diff against the last approved `vo.txt` (nothing sourced or
   answering an objection lost; a rewrite never adds a fact). **Gate:** in all four listener answers clarity, flow and
   keep-watching ≥ 8 and the belief taken seriously; takeaway all but one answered; content clean; at most four

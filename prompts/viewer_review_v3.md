@@ -22,8 +22,11 @@ the exit; the satisfaction test; scores with anchors; and a calibration, because
 
 ## How it runs
 1. `python3 scripts/listener_pack.py <slug> --version vN` writes `review/viewer_L1_vN.txt`, `_L2_`, `_L3_` and `takeaway_vN.txt`.
-2. Claude runs each pack in a fresh agent; Gemini runs the same packs as `narration-review`. At the 720p cut, both run them again
-   while watching, and add what the picture and the music did to the feeling.
+2. **Gemini runs the whole loop, no Claude viewer agents** (owner, 22 DEC: "you are wasting claude usage... use as much as gemini even
+   for this reviews"; the CAIIB course's listen-and-adjust method): it listens, edits by line number, listens again, up to three rounds
+   (`prompts/gemini_skills/viewer-loop/SKILL.md`). `scripts/viewer_loop.py lines` makes the numbered lines, `apply` puts its edits in and
+   flags every number, name and attribution that changed. Claude reads the diff against `claims.csv`, and nothing more. At the 720p
+   cut Gemini runs it again while watching, and adds what the picture and the music did to the feeling.
 3. **Gate:** aim for 8 in clarity, flow and satisfaction. These viewers mark hard, so read a score against our **benchmark**, the
    Kaveri film under the same test (22 DEC: opening 7, 7, 7; clarity 7, 7, 7; flow 6, 5, 5; feeling 6, 6, 6; trust 8, 8, 8; ending 6, 6, 6;
    satisfaction 6, 6, 6). A narration below it on any of the three goes back to work; the owner sees both rows and decides. Also: no line that two or more viewers name as an exit left
