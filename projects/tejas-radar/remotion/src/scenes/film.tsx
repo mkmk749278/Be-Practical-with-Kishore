@@ -200,7 +200,7 @@ const KAV: LP = {name: 'Kaveri engine', sub: 'its turn in a Tejas', col: 1, at: 
 const H0: [number, number, number] = [-90, -90, -90];
 const list: Part = {
 	shots: [
-		mk(s0(96) - 20, 'led1', (d) => <Ledger dur={d} titleAt={rel(w0(96, 'parts') - 20, s0(96) - 20)} heads={[rel(s0(98), s0(96) - 20), rel(s0(99), s0(96) - 20), rel(s0(100), s0(96) - 20)]} parts={[]} />, {tag: ''}),
+		mk(w0(96, 'list') - 20, 'led1', (d) => <Ledger dur={d} titleAt={rel(w0(96, 'parts') - 20, w0(96, 'list') - 20)} heads={[rel(s0(98), w0(96, 'list') - 20), rel(s0(99), w0(96, 'list') - 20), rel(s0(100), w0(96, 'list') - 20)]} parts={[]} />, {tag: ''}),
 		ft(s0(101), 'kv_bay', {startAt: 4}),
 		mk(s0(102) - 14, 'led2', (d) => <Ledger dur={d} heads={H0} parts={[{...ENG, at: rel(s0(102), s0(102) - 14)}]} ox="20% 45%" z={[1, 1.07]} />, {tag: ''}),
 		ft(s0(103), 'kv_swap', {startAt: 2.5}),
