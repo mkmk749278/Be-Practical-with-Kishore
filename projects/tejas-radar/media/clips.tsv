@@ -32,14 +32,14 @@ a4_table	footage/04_IvTc_YSSmjk.mp4	225.8	228.6		Astra Microwave: three people a
 a4_cham	footage/04_IvTc_YSSmjk.mp4	142.16	144.60		Astra Microwave: a test chamber closed
 ds_talk	footage/06_qqCBUsl4wCI.mp4	438.0	442.5		Tarmak: B K Das beside a Tejas model
 ds_model	footage/06_qqCBUsl4wCI.mp4	191.0	195.5		Tarmak: Das and the Tejas display
-dn_roll	footage/02_wpQBMj0PZwk.mp4	10.6	14.6	1536:864:192:200	Doordarshan: Tejas rolls down the runway, Aero India 2023
-dn_climb	footage/02_wpQBMj0PZwk.mp4	318.2	322.9	1440:810:240:120	Doordarshan: a Tejas climbs, vapour off its wings
-dn_high	footage/02_wpQBMj0PZwk.mp4	312.3	317.0	1200:675:420:200	Doordarshan: the same climb, earlier
-dn_up	footage/02_wpQBMj0PZwk.mp4	222.0	225.6	1536:864:192:150	Doordarshan: straight up
-dn_turn	footage/02_wpQBMj0PZwk.mp4	139.0	143.7	1200:675:360:120	Doordarshan: a hard turn
-dn_land	footage/02_wpQBMj0PZwk.mp4	479.5	481.8		Doordarshan: wheels down, coming in
-dn_touch	footage/02_wpQBMj0PZwk.mp4	483.4	487.9		Doordarshan: touchdown
-dn_chute	footage/02_wpQBMj0PZwk.mp4	488.0	492.6	1440:810:240:200	Doordarshan: the brake parachute opens
+dn_roll	footage/02_wpQBMj0PZwk.mp4	10.6	14.6	1536:864:192:200	Doordarshan: Tejas rolls down the runway, Aero India 2023	decimate=6
+dn_climb	footage/02_wpQBMj0PZwk.mp4	318.2	322.9	1440:810:240:120	Doordarshan: a Tejas climbs, vapour off its wings	decimate=6
+dn_high	footage/02_wpQBMj0PZwk.mp4	312.3	317.0	1200:675:420:200	Doordarshan: the same climb, earlier	decimate=6
+dn_up	footage/02_wpQBMj0PZwk.mp4	222.0	225.6	1536:864:192:150	Doordarshan: straight up	decimate=6
+dn_turn	footage/02_wpQBMj0PZwk.mp4	139.0	143.7	1200:675:360:120	Doordarshan: a hard turn	decimate=6
+dn_land	footage/02_wpQBMj0PZwk.mp4	479.5	481.8		Doordarshan: wheels down, coming in	decimate=6
+dn_touch	footage/02_wpQBMj0PZwk.mp4	483.4	487.9		Doordarshan: touchdown	decimate=6
+dn_chute	footage/02_wpQBMj0PZwk.mp4	488.0	492.6	1440:810:240:110	Doordarshan: the brake parachute opens	decimate=6
 mj_front	footage/01_YFxRKBwyBOc.mp4	34.3	36.45	1492:840:200:0	DD India: a Tejas head on in the air
 mj_top	footage/01_YFxRKBwyBOc.mp4	36.7	38.95	1492:840:200:0	DD India: a Tejas over fields
 mj_bank	footage/01_YFxRKBwyBOc.mp4	39.15	41.2	1492:840:380:0	DD India: a Tejas banks, missiles under the wing

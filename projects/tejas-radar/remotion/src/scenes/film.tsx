@@ -77,7 +77,7 @@ const answers: Part = {
 			<Desk dur={d} tilt={-0.8} z={[1.02, 1.09]}>
 				<Ink at={2} x={960} y={170} align="center" text="FROM DRDO HEADQUARTERS" size={96} color={C.ours} />
 				<Ink at={16} x={960} y={300} align="center" text="to HAL, as HAL tells it" size={84} hand />
-				<Ink at={rel(w0(42, 'deadline'), w0(42, 'headquarters') - 16)} x={960} y={450} align="center" text="A DEADLINE" size={180} />
+				<Ink at={rel(w0(42, 'given') - 10, w0(42, 'headquarters') - 16)} x={960} y={450} align="center" text="A DEADLINE" size={180} />
 			</Desk>
 		), {tag: ''}),
 		ft(s0(43), 'a4_radar', {tag: ILLV}),
