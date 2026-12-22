@@ -27,3 +27,5 @@
   (`prompts/viewer_review_v3.md`); Gemini's own viewer loop took v14 to satisfaction 8/8/8;
   **v15 (its edits plus Claude's repairs) sent for approval, 22 DEC**. No audio before the owner approves.
 - **No personal verdict from Kishore (owner, 22 DEC: "I don't have that much knowledge on this content so both of you decide").** Done in v15. The facts give the verdict.
+- Owner, 22 DEC, on v15: "I do record and listen then only we do get real feel. With reading we can't." He records v15 as a listening take in the
+  ElevenLabs app; narration and audio are then approved together by ear. Not approved yet.
