@@ -46,3 +46,4 @@
 - **Enhanced on Modal 22 DEC** (run 51030213045, the owner's new secrets; Drive `vo/enhanced/radar_v17_take1_enh.wav`). A/B: timing the same, all 114 sentences, balance within about 1 dB
   up to 16 kHz; one dip (raw time 4:50.5, "the first new jet", -10 dB) lifted with `tools/vo_level_fix.py ... 290.5-290.84`. Made from the MP3 copy (the connector stops at 10 MB):
   **for the film, redo fix and pauses (`vo/timing_film.json`) from the WAV.** Sent to the owner and to Gemini's audio audit.
+- Owner, 22 DEC: "You no need to stop at every step do the best that's it". Carry on through the build without step questions; stop only for paid work and for his approval of the cut and the 4K.
