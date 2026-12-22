@@ -1,6 +1,6 @@
 # Gemini handoff request templates (Be Practical with Kishore)
 
-`scripts/gemini_handoff.sh new <slug> <task>` copies one section below into `projects/<slug>/handoff/to_gemini.md`
+`scripts/gemini_handoff.sh new <slug> <task>` copies one section below into `projects/<slug>/handoff/to_gemini_<task>.md`
 under its front matter. Fill every `<fill: …>` line (push refuses a file that still has one), cut what does not
 apply, add what this film needs. Gemini's answer is a list of leads: we check each point (PLAYBOOK §13.3).
 
@@ -135,8 +135,7 @@ Claude removes the visible Gemini mark, checks every word and number, and export
 1. <fill: the exact question>
 
 ## How to answer (every task)
-Save the answer as `from_gemini.md` (a file or a Google Doc named from_gemini) at the `return_path` above. If you
-cannot write to Drive, email the whole answer instead, subject `[GEMINI-RESULT] <repo> <slug> <task_type>`.
+Save the answer as `from_gemini_<task_type>` (a file or a Google Doc) at the `return_path` above. Drive only: no email.
 Start with this front matter, then the sections:
 ```
 ---

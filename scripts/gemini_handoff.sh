@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
-# Drive handoff to the Gemini workspace agent (PLAYBOOK §13.3). Claude writes a request, this script puts it in the
-# film's Drive folder as handoff/to_gemini.md, and the session sends the [GEMINI-HANDOFF] wake-up email through the
-# Gmail connector (printed below; no SMTP password anywhere). Gemini answers in handoff/from_gemini (.md or a Google
-# Doc), or by an email whose subject starts [GEMINI-RESULT]. Gemini's answer is a list of leads, never a verdict.
+# Drive handoff to the Gemini pool (PLAYBOOK §13.3). Claude writes a request, this script puts it in the film's Drive
+# folder as handoff/to_gemini_<task>.md. That is all: the shared pool (CAIIB repo, tools/gemini/pool.py; owner, 22 DEC
+# 2026) sees it within minutes, gives it to ONE free Gemini and moves it on if that one is silent. No emails, either way.
+# Gemini answers in handoff/from_gemini_<task> (.md or a Google Doc); the answer is a list of leads, never a verdict.
 #
-#   scripts/gemini_handoff.sh new    <slug> <task>            write projects/<slug>/handoff/to_gemini.md from the template
+#   scripts/gemini_handoff.sh new    <slug> <task> [--force]   write projects/<slug>/handoff/to_gemini_<task>.md from the template
 #   scripts/gemini_handoff.sh push   <slug> <task> [REQ.md] [--pr N] [--attach FILE ...]
-#                                                              --pr N: the session's open PR; Gemini's notify_claude
-#                                                              job comments there and the subscribed session wakes
-#                                                              lint, upload attachments + request, print the email
+#                                                              --pr N: the session's open PR; Gemini's notify_claude job
+#                                                              comments there and the subscribed session wakes.
+#                                                              Lints, sends our rules and skills, attachments, the request
 #   scripts/gemini_handoff.sh reply  <slug> <task> MSG.md [--pr N]   answer Gemini's QUESTION or PROPOSAL (round 1-4)
-#   scripts/gemini_handoff.sh pull   <slug> [DEST.md]          newest reply newer than the request -> projects/<slug>/review/gemini_<task>.md
-#   scripts/gemini_handoff.sh status <slug>                    what is in the film's Drive handoff/ folder
+#   scripts/gemini_handoff.sh pull   <slug> [task]             newest answer (of that task) newer than its request -> projects/<slug>/review/gemini_<task>.md
+#   scripts/gemini_handoff.sh status <slug>                    the film's Drive handoff/ folder, and who holds its jobs
 #
 # Tasks: research | media-scout | thumbnail | fact-check | fresh-facts | narration-review | audio-audit | cut-audit | analytics-audit | second-opinion
 # Drive: Creator/English/<slug>/handoff/. Needs GDRIVE_RCLONE_TOKEN (as the other Drive scripts). Exit 4 = no reply yet.
@@ -27,7 +27,7 @@ ROOT=$(cd "$(dirname "$0")/.." && pwd)
 CACHE="$ROOT/.cache/rclone"
 TEMPLATES="$ROOT/prompts/gemini_handoff.md"
 cmd=${1:-}; shift || true
-usage() { sed -n 2,15p "$0"; exit 2; }
+usage() { sed -n 2,19p "$0"; exit 2; }
 [[ -n $cmd ]] || usage
 slug=${1:-}; [[ -n $slug ]] || usage
 [[ $slug =~ ^[A-Za-z0-9._-]+$ ]] || { echo "bad slug: $slug" >&2; exit 2; }
@@ -38,9 +38,9 @@ check_task() { [[ " $TASKS " == *" $1 "* ]] || { echo "unknown task '$1' (one of
 
 if [[ $cmd == reply ]]; then
   # Answer Gemini inside the same handoff (owner, 4 DEC 2026: Gemini can ask, and the two can decide together).
-  # Appends "## Claude's reply, round N" to the request and pushes it again; Gemini is woken by the printed email.
+  # Appends "## Claude's reply, round N" to the request and pushes it again; the pool gives it back to the same Gemini.
   task=${2:?task}; check_task "$task"; msg=${3:?file with the reply}; shift 3
-  req="$LOCAL/handoff/to_gemini.md"
+  req="$LOCAL/handoff/to_gemini_$task.md"
   [[ -f $req ]] || { echo "no request $req: start with: $0 new $slug $task" >&2; exit 2; }
   [[ -f $msg ]] || { echo "no reply file $msg" >&2; exit 2; }
   n=$(( $(grep -c "^## Claude's reply, round " "$req" || true) + 1 ))
@@ -51,9 +51,9 @@ fi
 
 if [[ $cmd == new ]]; then
   task=${2:?task}; check_task "$task"
-  out="$LOCAL/handoff/to_gemini.md"; mkdir -p "$(dirname "$out")"
+  out="$LOCAL/handoff/to_gemini_$task.md"; mkdir -p "$(dirname "$out")"
   [[ ! -e $out || ${3:-} == --force ]] || { echo "$out exists (add --force to replace)" >&2; exit 2; }
-  python3 - "$TEMPLATES" "$task" "$REPO" "$slug" "$(ist)" "${HAND}/from_gemini.md" "$out" <<'PY'
+  python3 - "$TEMPLATES" "$task" "$REPO" "$slug" "$(ist)" "${HAND}/from_gemini_$task.md" "$out" <<'PY'
 import re, sys
 tpl, task, repo, slug, now, ret, out = sys.argv[1:]
 text = open(tpl, encoding="utf-8").read()
@@ -106,7 +106,7 @@ link() {  # a just-created Drive folder can take a few seconds to list
 case "$cmd" in
   push)
     task=${2:?task}; check_task "$task"; shift 2
-    req="$LOCAL/handoff/to_gemini.md"
+    req="$LOCAL/handoff/to_gemini_$task.md"
     if [[ ${1:-} && ${1:-} != --attach && ${1:-} != --pr ]]; then req=$1; shift; fi
     pr=""; if [[ ${1:-} == --pr ]]; then pr=${2:?PR number}; [[ $pr =~ ^[0-9]+$ ]] || { echo "bad PR number: $pr" >&2; exit 2; }; shift 2; fi
     [[ -f $req ]] || { echo "no request file $req (run: $0 new $slug $task)" >&2; exit 2; }
@@ -148,45 +148,58 @@ PY
 import json, sys
 f, repo, slug, task, pr = sys.argv[1:]
 job = {"action": "notify_claude", "repo": repo, "slug": slug, "task_type": task, "verdict": "<your verdict>",
-       "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
+       "doc_url": "<Drive link of your answer>", "summary": "<one plain line>"}
 if pr:
     job["issue"] = int(pr)
 open(f, "a", encoding="utf-8").write(
+    "\n## Rules of this project (read first)\n"
+    "Drive `Creator/English/GEMINI.md`" + (" and the viewer skill `Creator/English/_Channel/gemini_skills/viewer-loop/SKILL.md`"
+    if task in ("narration-review", "cut-audit") else "") + ". Work in Drive only: no email, no draft, no question to the owner.\n"
+    f"Save the answer in this folder as `from_gemini_{task}` (a file or a Google Doc).\n"
     "\n## When you are done: wake Claude (every time)\n"
-    "After saving from_gemini and sending the [GEMINI-RESULT] email, save one file in Drive Studio-Queue/pending/ "
+    "After saving the answer, save one file in Drive Studio-Queue/pending/ "
     f"named <YYYYMMDD_HHMM>_{slug}_notify_claude.json (IST time) with exactly this, filling only the three <...> "
     "values:\n```json\n" + json.dumps(job) + "\n```\n")
 WAKE
-    "${R[@]}" copyto "$tmp/to_gemini.md" "gd:$HAND/to_gemini.md"
-    url=$(link "$HAND/to_gemini.md"); rm -rf "$tmp"
+    "${R[@]}" copyto "$tmp/to_gemini.md" "gd:$HAND/to_gemini_$task.md"
+    url=$(link "$HAND/to_gemini_$task.md"); rm -rf "$tmp"
+    # every Gemini of the pool reads these first; the Drive copy had stayed at 2 DEC until 22 DEC
+    "${R[@]}" copyto "$ROOT/GEMINI.md" "gd:${DRIVE_PREFIX}GEMINI.md"
+    "${R[@]}" copy "$ROOT/prompts/gemini_skills" "gd:${DRIVE_PREFIX}_Channel/gemini_skills"
     [[ -z $pr ]] || echo "Wake-up goes to PR #$pr: subscribe this session to it (subscribe_pr_activity) now." >&2
-    cat <<MAIL
-Pushed: $url
-
-=== WAKE-UP EMAIL (send with the Gmail connector to the owner's own Gmail address; plain text) ===
-Subject: [GEMINI-HANDOFF] $REPO $slug $task
-Repo: $REPO
-Slug: $slug
-Handoff File: $url
-=== END ===
-MAIL
+    echo "Pushed: $url"
+    echo "The Gemini pool picks it up within about 5 minutes (hourly at the latest). No email. See: $0 status $slug"
     ;;
   pull)
     dest=${2:-}
-    python3 - "${R[@]}" -- "${DRIVE_PREFIX}${slug}" "$HAND" "$LOCAL" "$dest" <<'PY'
+    python3 - "${R[@]}" -- "${DRIVE_PREFIX}${slug}" "$HAND" "$LOCAL" "$dest" "$TASKS" <<'PY'
 import json, os, re, subprocess, sys, tempfile
-i = sys.argv.index("--"); R = sys.argv[1:i]; folder, hand, local, dest = sys.argv[i + 1:]
+i = sys.argv.index("--"); R = sys.argv[1:i]; folder, hand, local, dest, tasks = sys.argv[i + 1:]
+want = dest if dest in tasks.split() else ""
+dest = "" if want else dest
 ls = subprocess.run(R + ["lsjson", "-R", "--max-depth", "3", "--files-only", f"gd:{folder}"],
                     capture_output=True, text=True)
 items = json.loads(ls.stdout or "[]")
-req = [f for f in items if f["Path"] == "handoff/to_gemini.md"]
-since = req[0]["ModTime"] if req else ""
-# Gemini may save a Google Doc ("from_gemini", exported as .md/.txt) or a file, sometimes in the wrong sub-folder
-cands = sorted((f for f in items if re.match(r"from_gemini", f["Name"], re.I) and f["ModTime"] > since
-                and "archive" not in f["Path"]), key=lambda f: f["ModTime"])
+# each answer is judged against its own request: from_gemini_<task> against to_gemini_<task>.md, a plain from_gemini against
+# the newest request (Gemini may save it as a Doc, or in the wrong sub-folder)
+stem = lambda n, side: (re.match(side + r"_?(.*?)(?:_r\d+|_add\d+)?(?:\.\w+)*$", n, re.I) or [None, ""])[1]
+reqs = {}
+for f in items:
+    if re.fullmatch(r"handoff/to_gemini.*\.md", f["Path"]):
+        k = stem(f["Name"], "to_gemini"); reqs[k] = max(reqs.get(k, ""), f["ModTime"])
+newest = max(reqs.values(), default="")
+cands = []
+for f in items:
+    if not re.match(r"from_gemini", f["Name"], re.I) or "archive" in f["Path"]:
+        continue
+    k = stem(f["Name"], "from_gemini")
+    if want and k not in (want, ""):
+        continue
+    if f["ModTime"] > (reqs.get(want if want and not k else k) or newest):
+        cands.append(f)
+cands.sort(key=lambda f: f["ModTime"])
 if not cands:
-    print(f"no reply in Drive {hand}/ newer than the request ({since or 'no request found'}); "
-          "also search Gmail for subject [GEMINI-RESULT]", file=sys.stderr)
+    print(f"no answer in Drive {hand}/ newer than its request ({want or 'any task'}); see: scripts/gemini_handoff.sh status", file=sys.stderr)
     sys.exit(4)
 f = cands[-1]
 with tempfile.TemporaryDirectory() as t:
@@ -225,7 +238,13 @@ if fm.get("slug") and fm["slug"].strip() != os.path.basename(local):
 PY
     ;;
   status) "${R[@]}" lsjson --no-mimetype "gd:$HAND" | python3 -c '
+import datetime as d,json,sys
+for f in sorted(json.load(sys.stdin), key=lambda f: f["ModTime"]):
+    t=d.datetime.fromisoformat(f["ModTime"].replace("Z","+00:00"))+d.timedelta(hours=5,minutes=30)
+    print(t.strftime("%d %b %I:%M %p IST"), "", f["Name"], "(folder)" if f["IsDir"] else "")'
+    RCLONE_CONFIG_GD_ROOT_FOLDER_ID=root "${R[@]}" cat gd:CAIIB/_gemini/pool/state.json 2>/dev/null | python3 -c '
 import json,sys
-for f in json.load(sys.stdin): print(f["ModTime"][:16].replace("T"," "), "UTC ", f["Name"], "(folder)" if f["IsDir"] else "")' ;;
+st=json.load(sys.stdin); mine=[(k,h["g"]) for k,h in st["held"].items() if k.startswith(sys.argv[1]+"|") and "/"+sys.argv[2]+"/" in k]
+print("pool:", ", ".join(f"{k.split(chr(124))[-1]} is with Gemini {g}" for k,g in mine) or "holds no job of this film now")' "$REPO" "$slug" ;;
   *) usage ;;
 esac

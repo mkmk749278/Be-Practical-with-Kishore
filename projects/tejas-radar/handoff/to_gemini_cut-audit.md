@@ -3,7 +3,7 @@ repo: Be-Practical-with-Kishore
 slug: tejas-radar
 task_type: cut-audit
 created_ist: 2026-12-22 17:38 IST
-return_path: English/tejas-radar/handoff/from_gemini.md
+return_path: English/tejas-radar/handoff/from_gemini_cut-audit.md
 ---
 
 # Request for Gemini: cut-audit, tejas-radar

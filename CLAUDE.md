@@ -208,11 +208,12 @@ Starting points, kind C. Break any with a reason in `treatment.md`.
   at nine gates to save Claude usage: `research`, `thumbnail` (the three thumbnails, at the plan), `media-scout` (the
   day the plan is approved: every beat's real footage as whole official videos and one Termux line), `narration-review`, `fact-check`, `audio-audit`, `cut-audit` (every
   720p cut), `fresh-facts`, `analytics-audit`. `GEMINI.md` is Gemini's short brief, kept in step with this file. The no-repo review sessions of §13.2 become the fallback.
-- `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push` → send the printed `[GEMINI-HANDOFF]` email with the
-  Gmail connector to the owner's own Gmail (never write the address in git) → carry on; one check-in 10 min later (`send_later`; owner, 02 DEC 2026), else the owner's "Gemini done" →
-  `pull <slug>` at the next step (exit 4: read the `[STUDIO-BRIDGE] <slug>` issue, where the bridge posts
-  `@claude [GEMINI-RESULT]` once Gemini saves `from_gemini`; then search Gmail `[GEMINI-RESULT]`) → `review/gemini_<task>_check.md`
-  (CONFIRMED / PARTLY / NOT CONFIRMED) → fix.
+- **The Gemini pool (owner, 22 DEC 2026: "all gemini accounts work together"):** three Geminis share the requests of all his
+  projects; a dispatcher in the CAIIB repo gives each request to one of them and moves it on if that one is silent.
+  `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push … --pr <N>` → carry on. **No emails, either way** (an email
+  would put a second Gemini on the same job). Each task has its own pair, `to_gemini_<task>.md` / `from_gemini_<task>`, so several
+  can be open together; `status <slug>` shows who holds a job. The PR comment wakes the session; one check-in after 40 min
+  (`send_later`) in case it is missed → `pull <slug> <task>` → `review/gemini_<task>_check.md` (CONFIRMED / PARTLY / NOT CONFIRMED) → fix.
 - Gemini's answer is a list of leads; every fact still gets its primary source opened by us. No 4K before the cut audit
   is checked and the owner approves the cut. No raw Gemini API calls for audits.
 

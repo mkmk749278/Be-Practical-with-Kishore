@@ -926,16 +926,16 @@ proxy does not restrict. The owner still sees every job and gets a notification 
 - **The two-way loop with Gemini (owner, 4 DEC 2026: "when Gemini is done, notify you; that's it"):** the session
   pushes the request with `scripts/gemini_handoff.sh push <slug> <task> --pr <N>`, N being its own open PR (open a
   draft PR for the branch first if there is none), and calls `subscribe_pr_activity` on that PR. `push` appends the
-  exact `notify_claude` job to the request. Gemini saves `from_gemini`, emails `[GEMINI-RESULT]` and queues that one job
+  exact `notify_claude` job to the request. Gemini saves `from_gemini_<task>` and queues that one job; if it forgets, the pool does it
   (the only job Gemini ever writes). The worker comments `@claude [GEMINI-RESULT] <repo> <slug> <task>` on PR N, and
   the comment wakes the same session, which runs `pull` and checks the reply (§13.3). No second Claude runs anywhere.
   *Why the job, not a watcher:* the worker has no `from_gemini` watcher; without the job nothing posts. Without `--pr`
-  the worker comments on the issue `[STUDIO-BRIDGE] <slug>` instead, which wakes nobody: the 10-minute check-in reads
-  it. The worker skips a second `notify_claude` for the same repo within 300 s, so the check-in also reads Gmail.
+  the worker comments on the issue `[STUDIO-BRIDGE] <slug>` instead, which wakes nobody: the check-in reads
+  it. The worker skips a second `notify_claude` for the same repo within 300 s, so the check-in also runs `pull`.
 - **A conversation, any session (owner, 4 DEC 2026: "Gemini can ask you something too; you both can decide some
   things"; sessions are new after every piece of work).** Gemini's message may be a result, a `QUESTION` or a
   `PROPOSAL` (GEMINI.md). The session answers with `scripts/gemini_handoff.sh reply <slug> <task> MSG.md --pr <N>`
-  (appends `## Claude's reply, round N` to the request, pushes it, prints the email to send), at most four rounds,
+  (appends `## Claude's reply, round N` to the request, pushes it; the pool gives it back to the same Gemini), at most four rounds,
   then the owner. Each `pull` keeps the earlier rounds as `review/gemini_<task>_r<k>.md`. Decided together:
   checks, sources, spans, fixes, the order of work; the creative last word stays Claude's and every owner gate the
   owner's. **Every session starts with `scripts/bridge_inbox.sh`**: a message whose session has ended waits there;
@@ -1048,10 +1048,17 @@ clumsy, and reviews of the spoken text alone scored it 5 and 4. Notes explain wh
   timings and a rendered frame (*why:* of twelve points in one review, five were right, five had another cause, two
   were wrong). A reviewer's rewrite never adds a fact.
 
-### 13.3 The Gemini handoff: Drive bus, Gmail bell (owner, 2026-11-26)
-- **One open request at a time** (2026-12-01): Drive keeps one `handoff/to_gemini.md` per film, so a second push
-  overwrites a request Gemini hasn't answered; when two gates are due together, send one combined request. *Why:* the
-  grid film's media-scout request was nearly replaced by the narration review the same evening.
+### 13.3 The Gemini handoff: Drive bus, one shared pool (owner, 2026-11-26; pool 2026-12-22)
+- **One pool for all his Geminis (owner, 2026-12-22: "all gemini accounts work together… if gemini 1 reaches its limit it goes to
+  another").** Three Geminis share the requests of all his projects. The dispatcher (CAIIB repo, `tools/gemini/pool.py`, a GitHub
+  job there) reads only Drive: it finds a new `to_gemini*.md`, gives it to one free Gemini (ours is Gemini 2 first), and moves it to
+  the next after 35 min without a start or 90 min without an answer. The phone worker starts the dispatcher when a request is new.
+  **So we send no email:** Drive has no lock, and an email would put a second Gemini on the same job. What this changes for us:
+  - Each task has its own files, `to_gemini_<task>.md` and `from_gemini_<task>`: several can be open at once and none overwrites
+    another (*why:* the old single file nearly lost the grid film's media-scout on 1 DEC, and blurred which answer was for which).
+  - **Any Gemini may get our job, one that never saw this channel.** So a request must stand alone: every file by link, no "as
+    before" or "your skill". `push` puts the current `GEMINI.md` and the viewer-loop skill in Drive each time and the request names them
+    (*why:* the Drive copy had stayed at 2 DEC, missing three weeks of rules).
 The owner's Gemini workspace agent (account memory, the three custom skills, Drive, YouTube search, live web, and it
 can listen to audio and watch video) does the **first pass** at nine gates, so the Claude session spends its usage
 on building, not on reading and watching. *Why:* the owner asked to "make films better, simpler, more optimised and
@@ -1072,26 +1079,21 @@ Lyria music are not audits and stay).
 | Studio at 24 h / 7 d / 28 d | `analytics-audit` | the session reading Studio screenshots |
 
 **The loop:**
-1. `scripts/gemini_handoff.sh new <slug> <task>` writes `projects/<slug>/handoff/to_gemini.md` from
+1. `scripts/gemini_handoff.sh new <slug> <task>` writes `projects/<slug>/handoff/to_gemini_<task>.md` from
    `prompts/gemini_handoff.md`; fill every `<fill: …>` line with Drive view links (takes, cut, narration, claims are
    in Drive already, §14.3), and add this film's own checks.
 2. `scripts/gemini_handoff.sh push <slug> <task> [--attach FILE …]` lints it (no placeholders, secrets or email
-   addresses), uploads it to `Creator/English/<slug>/handoff/to_gemini.md` and prints the wake-up email.
-3. The session sends that email with the **Gmail connector** (`send_message`, plain text, to the owner's own Gmail:
-   the account the connector is signed in to; the address is never written in the repo). Subject
-   `[GEMINI-HANDOFF] <repo> <slug> <task>`. Gemini Spark's Gmail monitor wakes on it; a twice-daily scheduled check
-   is the backup. **Then carry on with other work; never poll or wait.**
-4. At the start of the next step: `scripts/gemini_handoff.sh pull <slug>` saves the newest reply newer than the
-   request to `projects/<slug>/review/gemini_<task>.md` (a Google Doc reply is exported and un-escaped). Exit 4 = no
-   reply yet: read the issue `[STUDIO-BRIDGE] <slug>` and its comments (the bridge posts `@claude [GEMINI-RESULT]`
-   there once `from_gemini` is saved, §11.1), then search Gmail for `subject:"[GEMINI-RESULT]" <slug>` (Gemini's
-   fallback when it cannot write to Drive); if none, tell the owner in one line and use the fallback review.
+   addresses) and uploads it to `Creator/English/<slug>/handoff/to_gemini_<task>.md` with the current `GEMINI.md` and skills.
+3. Nothing to send. The pool gives it out within about 5 minutes; if the phone is off, at its hourly round (17 past).
+   `status <slug>` shows which Gemini holds it. **Carry on with other work; never poll or wait.** One check-in after 40 min.
+4. When the PR comment arrives (or at the check-in): `scripts/gemini_handoff.sh pull <slug> <task>` saves the answer newer than
+   that task's request to `projects/<slug>/review/gemini_<task>.md` (a Google Doc is exported and un-escaped). Exit 4 = none
+   yet: `status`; after four silent tries the pool itself reports it, then tell the owner in one line and use the fallback review.
 5. Check every point (§13.2 "outside notes are leads"): `review/gemini_<task>_check.md`, CONFIRMED / PARTLY / NOT
    CONFIRMED with the evidence, then fix. A Gemini fact is a lead until its primary source is opened by us.
 - **Hard stops:** no 4K master before the Gemini cut audit is checked and the owner approves the cut; no audio sent
   for approval with an unchecked audio audit; Gemini never writes to the repo or decides a gate.
-- The owner's one-time Gemini setup (the Spark Gmail monitor and its standing instructions) is in the owner's
-  Gemini, not in git.
+- Each Gemini's own triggers (its email from the dispatcher, an hourly look at its list) live in the owner's Geminis, not in git.
 - *Tested 2026-11-26:* the Gmail monitor fired the minute the email arrived and the answer was right (it quoted the
   check word from the attached file). Two lessons: an unattended run stops at Gemini's "create files in Drive?"
   prompt unless Drive is set to always allowed in Gemini's app permissions (the owner set it); and a 5-hour usage
