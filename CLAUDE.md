@@ -22,10 +22,11 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
   (1.5K impressions, 2.0% CTR), so the main thumbnail was swapped to "SAME POWER?" at about 8:50 PM IST 5 DEC (owner; 2.4% CTR at 25 h), then frozen until the 7 d check.
-- **Released:** tejas-kaveri ("Kaveri Is Going Into a Tejas. Can It Fly?", 13 DEC, `L5tZO5guya8`; 8.9K views, 40% average
-  view, peaked by 16 DEC). **Scheduled:** india-electronics-71-parts ("India Makes 99% of Its Phones. Not This Part.",
-  `PI_OkQncOpg`, 20 DEC 11:00 AM IST; owner's two fixes 19 DEC: new title, opening step-back cut); Studio tasks and
-  checks in `projects/india-electronics-71-parts/handoff.md`. Next in the series: the rare earth sequel.
+- **Released:** tejas-kaveri ("Kaveri Is Going Into a Tejas. Can It Fly?", 13 DEC, `L5tZO5guya8`; 11.2K views by 22 DEC,
+  a second wave 17–19 DEC) and india-electronics-71-parts ("India Makes 99% of Its Phones. Not This Part.", `PI_OkQncOpg`,
+  public 19 DEC 4:30 PM IST; 307 views by day 3, watched well but hardly shown or clicked; look again 24 DEC).
+- **Next film (owner, 22 DEC: "proceed to next video"): rare-earth-magnet-2**, the rare earth sequel, at the research
+  stage (`projects/rare-earth-magnet-2/handoff.md`).
 - **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
   motherboard → Tejas engine sequel (7–8 min test; moved up 12 DEC for the Kaveri-on-Tejas wave) → rare earth sequel →
   ATAGS barrel → CRGO transformer steel → forged wheel → turbine blade (Republic Day week) → bullet train (once confirmed)

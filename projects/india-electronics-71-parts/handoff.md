@@ -171,3 +171,13 @@
   1,000), 28 d. Freeze title, thumbnail and description during any Browse wave.
 - The one-off runner workflows (recut, fetch) are removed; the session's Drive token still needs renewing (Drive text
   backup and the radar push could not run today).
+
+## 22 DEC ~11:45 AM IST: early numbers (the 24 h check, done late)
+- **Went public 19 DEC 4:30 PM IST, not 20 DEC 11:00 AM IST as uploaded** (`publishedAt` 2026-12-19T11:00:27Z; who
+  changed it is not recorded). 307 views in 2 d 19 h, 4 likes, 0 comments. Tejas-Kaveri had 3,039 on its first day.
+- **It was barely shown or barely clicked, not badly watched:** average view 3:39 (37%), 65% still there at 0:41, 59% at
+  0:59; Tejas-Kaveri had 68% at 0:33 and 58% at 0:48. Analytics day 1 only (207 views). The API refuses impressions
+  and CTR, so the owner's Studio must say which.
+- **The slot rule was broken:** Tejas-Kaveri was on a second wave (475 → 746 → 1,230 a day, 17–19 DEC) when this film
+  went out. A likely factor, not proven: the catapult also went out at 4:30 PM and reached 34K.
+- Not closed yet: the rare earth film's wave began on day 4. Look again 24 DEC; no package change before that.

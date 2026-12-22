@@ -24,6 +24,7 @@ same hour they are made. A thread is never silently dropped: it ends as DONE or 
 - Never: AI-made realistic images or video, fakes of real people, mocking any community, blaming our engineers.
 
 **Decisions log (newest first; date, decision, why):**
+- 22 DEC ~11:45 AM IST, BPK: owner: the phone motherboard film failed, "proceed to next video": rare earth magnet sequel started (`rare-earth-magnet-2`, slate #3; the Hyderabad plant opened 14 DEC).
 - 13 DEC ~6:30 AM IST, BPK: owner approved the tejas-kaveri 4K and scheduled it for today, 13 DEC 11:00 AM IST (morning slot).
 - 12 DEC ~7:10 PM IST, BPK: owner: tejas-kaveri goes straight to the 4K master once Claude and Gemini are satisfied, "no more 720 cuts" (r06 passed both); heroes re-render at full HD on Kaggle GPU + GitHub runners, free.
 - 12 DEC (~1:00 PM IST), BPK: tejas-kaveri picture rebuilt after the owner's audience note ("visuals repeated, ghat road is a plain road"); engine v2 spec adopted as recommended: four pieces now (real footage ≥ half, drawn ≤ a quarter, globe route, split-flap, moving stills), full engine after release; owner: "every video should feel different… no sameness in every aspect" (PLAYBOOK §10.1a: a toolbox, never a template).
@@ -59,7 +60,7 @@ and what they did better this week, and one upgrade for today.
   (10 films, `projects/channel-research/2026-12-11/slate.md`); the phone motherboard film is in build.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** ACTING (11 DEC) phone motherboard film, r02 cut next · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
+- **Running threads:** WATCHING (22 DEC) phone motherboard film: public 19 DEC 4:30 PM IST, 307 views by day 3, look again 24 DEC · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
   13 DEC 11:00 AM IST; Studio checks at 24 h, 7 d, 28 d due · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
@@ -68,6 +69,8 @@ and what they did better this week, and one upgrade for today.
 - **Claude's notes (newest first):**
   - 13 DEC ~6:45 AM IST: tejas-kaveri 4K approved by the owner, uploading Private, scheduled 11:00 AM IST today. Before it:
     PIB Aero India 2019 aerials dropped (faint "DD EXCLUSIVE" mark), replaced by clean PM-sortie spans; fresh-facts PASS.
+  - 22 DEC ~11:45 AM IST: motherboard film 307 views in 3 days though watched as well as Tejas-Kaveri (37% average view on day 1); it went out while Tejas-Kaveri was on a second wave (1,230 on 19 DEC; 11,176 total).
+    Lead for Gemini: IREL oxide reportedly covers about a quarter of the 6,000-tonne magnet plan.
   - 12 DEC ~7:45 PM IST: tejas-kaveri r06 passed our review and Gemini's cut audit; 12 heroes re-rendering at 1080p
     (Kaggle T4 + 15 runners), then the 4K master. DD Aero India 2021 rejected (mid-frame "DD EXCLUSIVE" mark).
   - 12 DEC ~4:35 AM IST: tejas-kaveri built overnight before the audio: narration v2 (one recording block), claims

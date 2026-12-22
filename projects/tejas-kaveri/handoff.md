@@ -102,3 +102,8 @@ recording blocks i do record and provide you audio in the morning. After audio y
 - Owner in Studio: Test & Compare with thumb_B_12kn_short + thumb_C_our_engine, end screen (most related film),
   pin Kishore's comment (`yt_upload.py --comment L5tZO5guya8` once public, sources in its reply).
 - Due: Studio checks at 24 h, 7 d, 28 d; the bet (a ladder of five tests) judged at 7 d.
+
+### 22 DEC ~11:45 AM IST: Studio check (day 9)
+- 11,176 views, 67 likes, 28 comments. Daily 13–19 DEC: 3,039, 2,208, 1,876, 773, 475, 746, 1,230 (a second wave).
+  Average view 38–45% a day against 29% for the rare earth film. 25 subscribers to 19 DEC, about 2.4 per 1,000.
+- **The bet (7–8 minutes, a ladder of tests) looks good on watching so far;** the 28 d check closes it (the first Tejas film's daily figures were not compared today).
