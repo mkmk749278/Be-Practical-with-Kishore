@@ -43,3 +43,6 @@
 - **NARRATION v17 AND AUDIO APPROVED by the owner, 22 DEC** ("Approved enhance and check enhanced version top[o]"), on the listening version with the opened pauses.
   `vo.txt` is locked. Enhance runs on the raw take; the same pauses are then opened in the enhanced one.
 - Modal's monthly spend limit is reached (enhance run 51028620288 failed, 22 DEC): the enhance runs on the session's CPU (`tools/enhance_cpu.py`). **The 3D hero renders also need Modal: ask the owner or use the runners.**
+- **Enhanced on Modal 22 DEC** (run 51030213045, the owner's new secrets; Drive `vo/enhanced/radar_v17_take1_enh.wav`). A/B: timing the same, all 114 sentences, balance within about 1 dB
+  up to 16 kHz; one dip (raw time 4:50.5, "the first new jet", -10 dB) lifted with `tools/vo_level_fix.py ... 290.5-290.84`. Made from the MP3 copy (the connector stops at 10 MB):
+  **for the film, redo fix and pauses (`vo/timing_film.json`) from the WAV.** Sent to the owner and to Gemini's audio audit.
