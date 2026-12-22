@@ -1,0 +1,78 @@
+{
+ "title": "India Built a Tejas Radar. Why Fly Israel's?",
+ "title_history": [
+  {
+   "date": "2026-12-22",
+   "title": "India Built a Tejas Radar. Why Fly Israel's?",
+   "why": "owner approved with plan v2"
+  }
+ ],
+ "thumbnails": {
+  "main": "assets/thumbs_final/thumb_01_main_notours.jpg",
+  "challengers": [
+   "assets/thumbs_final/thumb_02_challenger_which.jpg",
+   "assets/thumbs_final/thumb_03_challenger_watching.jpg"
+  ],
+  "sources": "made by Gemini at the plan, mark removed; the film itself has no AI image"
+ },
+ "description": "India built its own radar for the Tejas, the Uttam, and tested it in the air. Yet the first 83 jets are getting an Israeli one.\n\nSit in the chair of the man who had to choose, hear both sides, and see what the choice cost. Then the two signs to watch for Uttam's turn.\n\nIllustrations are marked; what is reported or claimed is said to be.\n\n0:00 Whose radar is in the nose?\n0:27 You run the factory\n1:15 DRDO or HAL: two answers\n2:39 Israel's radar, and a longer wait\n3:54 Was it a bad decision?\n4:42 Uttam's next chance: 97 jets\n5:13 India's missing parts",
+ "chapters": [
+  {
+   "t": "0:00",
+   "name": "Whose radar is in the nose?"
+  },
+  {
+   "t": "0:27",
+   "name": "You run the factory"
+  },
+  {
+   "t": "1:15",
+   "name": "DRDO or HAL: two answers"
+  },
+  {
+   "t": "2:39",
+   "name": "Israel's radar, and a longer wait"
+  },
+  {
+   "t": "3:54",
+   "name": "Was it a bad decision?"
+  },
+  {
+   "t": "4:42",
+   "name": "Uttam's next chance: 97 jets"
+  },
+  {
+   "t": "5:13",
+   "name": "India's missing parts"
+  }
+ ],
+ "playlist": {
+  "id": "PLYqsLgsTPCfg",
+  "title": "Practical India | Hard Truths, Simply Explained"
+ },
+ "slot_ist": "11:00 AM IST, alone in the feed; proposed 23 DEC 2026 (the first jets are reported due by the end of December, and the film says none is handed over)",
+ "category_id": "28",
+ "default_language": "en",
+ "default_audio_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": false,
+ "tags": [
+  "Tejas",
+  "Uttam radar",
+  "Tejas radar",
+  "Tejas Mk1A",
+  "AESA radar",
+  "DRDO",
+  "HAL",
+  "Israeli radar",
+  "ELTA EL/M-2052",
+  "Astra Microwave",
+  "Indian Air Force",
+  "India's Missing Parts",
+  "Be Practical with Kishore"
+ ],
+ "captions": "youtube/tejas-radar.en.srt",
+ "end_screen": "the Kaveri film (L5tZO5guya8), then the playlist; set in Studio (the API cannot)",
+ "pinned_comment": "Thank you for staying with me till the end.\n\nYou might ask me, Kishore, if ours could fly, what was missing? HAL's answer in 2025 was that the radar and the shield around it were not fully certified for this jet. DRDO's people said Uttam was cleared for production. The trial results are not public, so I kept both answers and did not pick a winner for you.\n\nOne fact to keep: this year a Hyderabad company, Astra Microwave, won about ₹2,205 crore of work on Uttam's critical parts, the biggest order in its history.\n\nSo tell me honestly. If the paper was on your desk in 2025, which radar would you have signed for?\n\nAnd the day Uttam goes into a new Tejas, I want you here with me. Subscribe, and we will move it to the last column together.",
+ "pinned_reply": "The sources for this film:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=1688287\nhttps://timesofindia.indiatimes.com/india/tejas-mk-1a-roll-out-from-nashik-this-month-astra-firing-likely-in-aug-hal-cmd/articleshow/122234157.cms\nhttps://m.economictimes.com/news/new-updates/uttam-radar-not-so-uttam-for-tejas-hal-picks-imported-israeli-radar-over-drdos-desi-aesa-radar/articleshow/122155990.cms\nhttps://theprint.in/defence/iaf-green-lights-tejas-mk1a-induction-paving-way-for-hal-to-start-handing-over-jets/3130382/\nhttps://www.livefistdefence.com/bad-decision-ex-iaf-chief-slams-hal-for-bypassing-local-uttam-radar-on-tejas-mk1a.md\nhttps://www.youtube.com/watch?v=XXm0An3QVG4\nhttps://www.outlookindia.com/national/lca-mk1a-almost-ready-hal-cmd-on-radar-progress-pending-tests-and-delivery-timeline\nhttps://www.tribuneindia.com/news/defence/after-years-of-delay-iaf-clears-tejas-mk-1a-for-induction-first-5-jets-likely-by-december-end\nhttps://theprint.in/defence/first-tejas-mk1a-squadron-to-be-formed-by-end-of-march-2027-says-iaf-chief-dixit/3099856/\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2210154\nhttps://nsearchives.nseindia.com/corporate/ASTRAMICRO_17082026122010_Concalltranscript.pdf\nhttps://www.mdpi.com/2079-9292/10/9/1044\nhttps://theprint.in/defence/iaf-lends-a-tejas-jet-for-kaveri-tests-iaf-chief-hopes-trials-will-help-indigenous-engine-take-off/3120023/"
+}
