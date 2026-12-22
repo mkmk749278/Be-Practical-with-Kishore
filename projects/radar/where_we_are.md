@@ -46,6 +46,7 @@ Owner, 22 DEC: "Every repo has to know what's actually we have." No keys, addres
 Android app → GitHub Actions + the existing Play Console. Timer or watcher → GitHub Actions. Research and first drafts → Gemini. Decisions, checks, code → Claude. Money and live trading → the server, alone.
 
 **Decisions log (newest first; date, decision, why):**
+- 22 DEC ~6:40 PM IST, BPK: Be Practical now uses the shared Gemini pool (owner, 22 DEC: "all gemini accounts work together"): a request/answer pair per task (`to_gemini_<task>.md` / `from_gemini_<task>`), no handoff emails either way, our rules sent to Drive with each request. The other film repos that still print a `[GEMINI-HANDOFF]` email should drop it too, or two Geminis can do the same job.
 - 22 DEC ~12:00 PM IST, BPK: owner: "Yes, proceed with the Tejas radar film next": `tejas-radar` before the rare earth sequel, which waits (WATCHING) with plan v1 and thumbnails.
 - 22 DEC ~11:45 AM IST, BPK: owner: the phone motherboard film failed, "proceed to next video": rare earth magnet sequel started (`rare-earth-magnet-2`, slate #3; the Hyderabad plant opened 14 DEC).
 - 22 DEC, all: one list of what we have, above; the phone worker v3 runs since 1:20 PM IST: messages and downloads side by side, a phone alert when Drive is lost (CAIIB `docs/PLAYBOOK.md` §8); old job files work unchanged. The phone lost its Drive sign-in at about 12:38 PM IST and every project's jobs stopped; one-line repair in CAIIB `tools/drive/termux_fix_drive.sh`.
