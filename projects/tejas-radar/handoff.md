@@ -14,3 +14,9 @@
 2. Close the open claims listed at the end of `plan.md`.
 3. After approval: media-scout, then the narration, opening first.
 4. Release at 11:00 AM IST, alone, only once the last film has peaked.
+
+## 22 DEC 2026, later
+- **Owner APPROVED the plan v2, the title "India Built a Tejas Radar. Why Fly Israel's?" and the three thumbnails** ("NOT OURS?" main).
+- media-scout sent to Gemini. Narration v5 written; our listener panel passed at v4 (8/8/8, trust 9; `review/review_ack.md`).
+- The narration-review handoff (packs only, v5) is with Gemini. Then the owner's narration gate. No audio before it.
+- Before the 4K: recheck T31 and every "December" or "end of March" line on release day.
