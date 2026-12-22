@@ -13,7 +13,7 @@ An older radar is a man with a torch. To look left, he has to turn.
 The plate in front of you doesn't turn. It never moves at all, and still its beam can jump from one side of the sky to the other.
 How? If you grew up near a village tank, picture it early in the morning, the water dead flat. Now you put twenty people along its edge, each holding a pebble.
 If they all let go together, one long ripple travels straight out.
-But let the first man drop his, then the next, then the next, quickly down the line. The ripple goes out at a slant.
+But let them drop one after another, quickly down the line, and the ripple goes out at a slant.
 Nobody moved his feet. Only the timing changed. And that's the whole trick. Hundreds of little radios, each speaking a tiny moment after its neighbour, and the beam swings wherever the pilot needs it.
 So with one plate you can follow several aircraft at once, and an enemy finds it much harder to blind you.
 
@@ -23,21 +23,22 @@ So it's never a simple swap. Change the eye, and you're touching the whole head.
 
 Now you know what you're buying. So, back to your desk. The year is twenty twenty-five, and your factory is H-A-L, in Bengaluru.
 You're already late. The first of these jets was due in February twenty twenty-four, and not one has gone.
-The plan on your desk was a sensible one. Eighty-three jets in the first order. The Israeli radar was always coming for the first forty. The other forty-three would get ours. Your own company had told its investors so.
+The plan on your desk was a sensible one. Eighty-three jets in the first order. The Israeli radar was always coming for the first forty. The other forty-three would get ours.
 But two Indian systems were meant to go in together. The radar, and an electronic warfare system, the part that protects the jet from enemy radars and missiles.
 And neither one, says your factory, is fully certified.
 Wait. Hadn't our radar already been tested in the air?
 It had. And this is where our own two houses stop agreeing.
-D-R-D-O, whose people built Uttam, says the radar was cleared for production in twenty twenty-three. H-A-L says no, not fully.
-You see, a radar can pass its own trials and still have one more exam to sit. The whole package, working together, inside this jet.
-What exactly was missing? I looked, and neither of them has laid that out in public.
+D-R-D-O, whose people built Uttam, says the radar was cleared for production. H-A-L says no, not fully.
+How can both be true? A radar can pass its own trials and still have one more exam to sit. The whole package, working together, inside this jet.
+That very year, D-R-D-O's B K Das stood proudly beside the radar. He said it still had to be integrated, and the tests were going on.
+What else was left? I looked, and neither side has laid that out in public.
 
 So picture the two of them in front of you. Both of them are ours.
 Give us a little more time, says the one from D-R-D-O. If it's our warfare system that's late, buy only that from outside for now. But keep our radar.
 The one from your factory shakes his head. Three years of meetings, he says, and every time the date has slipped. Fitting the Indian systems could cost us another twelve to eighteen months.
-So why not do that, our radar with an imported warfare system? I couldn't find H-A-L's direct answer.
+So why not do that? I couldn't find H-A-L's direct answer.
 But its chairman then, D K Sunil, did explain his worry. If we wait, he said, and the systems still aren't certified, we're left with no aircraft to hand over.
-And he said the headquarters of D-R-D-O had told him early in twenty twenty-four. If it isn't certified by the end of this year, you may go ahead without it.
+And he said the headquarters of D-R-D-O had told him early in twenty twenty-four. If it isn't certified by December, you may go ahead without it.
 One more thing you should know at that desk. Your factory is reported to be helping make the Israeli radar already.
 Still, both of them have a point, don't they?
 And behind them stands an Air Force that's running short. Twenty-nine fighter squadrons today. It's meant to have forty-two.
@@ -46,7 +47,7 @@ So take the pen, and sign.
 In twenty twenty-five, H-A-L signed for the Israeli radar, designed by a company called Elta. Not for forty jets. For all eighty-three.
 It was the certain choice. And still the jets didn't go.
 American engines came late, yes. But part of the trouble was sitting right there in the nose. The Israeli radar itself.
-It was a finished product. It just wasn't finished with this jet. Remember the whole head? The radar had to learn to work with this aircraft and its missiles.
+It was a finished product. It just wasn't finished with this jet. The radar had to learn to work with this aircraft and its missiles.
 So the work became a circle. H-A-L's present chairman has described it to a magazine. Fly the jet. Test the radar. Find a fault. Send it back for new software. Load it, and fly again.
 In September twenty twenty-six, he said the radar work was ninety to ninety-five percent done. If you've ever built a house, you know how long that last five percent can take.
 
@@ -58,14 +59,13 @@ Watch the end of March. By then, the Air Chief expects his first squadron of the
 So now you know something you couldn't have known at that desk. The certain road had a long queue on it too.
 Was it the wrong road, then?
 R K S Bhadauria says yes, and he once led the Indian Air Force. A bad decision, to my mind, he called it in November. The aircraft got delayed in any case.
-He says our radar already gives more range than the one going in. And he's blunt about the reason. Remember, H-A-L was already co-producing the other radar. He feels its larger interest lay there.
-That's a serious charge, and H-A-L's stated reason was a different one, the missing certificate.
+He says our radar already gives more range than the one going in. And he's blunt about the reason. Remember, H-A-L was already co-producing the other radar. He feels its larger interest lay there. But he's fair about it too. It is a complex process, he said.
+And H-A-L's stated reason was the missing certificate.
 But there's one thing neither side can show you. If our radar had gone in, would it have gone round and round in the same way? The trial results aren't public, so nobody outside can tell you.
 
 But Uttam's story didn't end at your desk.
 After those eighty-three, ninety-seven more of these jets are on order. The Defence Ministry's own review names our radar as one of the systems going into them.
 And it isn't only on paper. In July, a Hyderabad company, Astra Microwave, won the work on its critical parts. About two thousand two hundred crore rupees, the biggest order it has ever had.
-So the eye that missed the first jets is being made for the next ones.
 So is everything inside the Tejas ours? No, not yet. The engine is American, and this first eye is Israeli. But we did build a radar for it, and you can say that with your head high.
 
 And here's your sheet of paper again. Same desk, same pen.
