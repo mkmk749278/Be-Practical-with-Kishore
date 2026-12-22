@@ -1,0 +1,107 @@
+{
+ "_why": "Synthesized cues only (score_mix.py): the desk's sounds. Sparse: a stamp where a stamp lands, a low hit at the turns. Ids 1-based.",
+ "cues": [
+  {
+   "at": "s:5",
+   "sfx": "impact_low",
+   "gain_db": -30,
+   "why": "India had already built one"
+  },
+  {
+   "at": "w:20:fully",
+   "sfx": "stamp",
+   "gain_db": -29,
+   "why": "not fully certified"
+  },
+  {
+   "at": "w:27:werent",
+   "sfx": "stamp",
+   "gain_db": -30,
+   "why": "the shield, not ready"
+  },
+  {
+   "at": "w:35:meetings",
+   "sfx": "stamp",
+   "gain_db": -35,
+   "why": "year 1 crossed"
+  },
+  {
+   "at": "w:35:every",
+   "sfx": "stamp",
+   "gain_db": -35,
+   "why": "year 2 crossed"
+  },
+  {
+   "at": "w:35:slipped",
+   "sfx": "stamp",
+   "gain_db": -33,
+   "why": "year 3 crossed"
+  },
+  {
+   "at": "w:45:passed",
+   "sfx": "stamp",
+   "gain_db": -29,
+   "why": "the deadline passed"
+  },
+  {
+   "at": "w:58:running",
+   "sfx": "counter_land",
+   "gain_db": -32,
+   "why": "the board flips to LATE"
+  },
+  {
+   "at": "s:63",
+   "sfx": "impact_low",
+   "gain_db": -31,
+   "why": "the Israeli radar itself"
+  },
+  {
+   "at": "w:68:swings",
+   "sfx": "whoosh",
+   "gain_db": -34,
+   "why": "the beam swings"
+  },
+  {
+   "at": "w:76:officially",
+   "sfx": "stamp",
+   "gain_db": -31,
+   "why": "not public"
+  },
+  {
+   "at": "w:86:public",
+   "sfx": "stamp",
+   "gain_db": -31,
+   "why": "not public"
+  },
+  {
+   "at": "w:91:more",
+   "sfx": "counter_land",
+   "gain_db": -32,
+   "why": "97 more"
+  },
+  {
+   "at": "w:92:ever",
+   "sfx": "counter_land",
+   "gain_db": -33,
+   "why": "about 2,205 crore"
+  },
+  {
+   "at": "w:108:Cross",
+   "sfx": "whoosh",
+   "gain_db": -33,
+   "why": "crossed out"
+  },
+  {
+   "at": "s:109",
+   "sfx": "impact_low",
+   "gain_db": -31,
+   "why": "the slip lands in its new column"
+  },
+  {
+   "at": "w:112:day",
+   "sfx": "glint",
+   "gain_db": -34,
+   "why": "the last column calls"
+  }
+ ]
+}

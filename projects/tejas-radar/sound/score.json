@@ -1,0 +1,111 @@
+{
+ "_why": "tejas-radar (treatment.md): seven tracks, none from the last three films (Kaveri, electronics, BrahMos). A question in the hangar, a boardroom for the desk, a verdict for the signature, clockwork for the beam, quiet for the doubt, pride for Hyderabad, wonder for the list. Sentence ids here are 1-based. About 24 dB under the voice in speech, about 7 dB up in pauses (owner-approved r03 balance, PLAYBOOK 12).",
+ "bed_rms_db": -34.3,
+ "duck_db": -15.5,
+ "voice_filter": "highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,acompressor=threshold=0.09:ratio=2.4:attack=8:release=160:knee=4",
+ "bus_filter": "highpass=f=30,bass=g=4:f=110:w=0.7,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -34.3,
+ "slots": [
+  {
+   "track": "Curious Pulse",
+   "from": 0,
+   "to": "s:13-0.4",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "the open nose: whose eye is this?"
+  },
+  {
+   "track": "The Boardroom",
+   "from": "s:13-0.6",
+   "to": "s:38-0.3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "the chair: the desk, the late jets, two people walk in"
+  },
+  {
+   "track": "The Verdict",
+   "from": "s:38-0.6",
+   "to": "s:53+1.2",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "an Air Force outside the door, a deadline, the pen"
+  },
+  {
+   "track": "The Mechanism",
+   "from": "s:56-0.4",
+   "to": "s:77-0.6",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "everybody waited; the still plate and its moving beam; fly, test, fix"
+  },
+  {
+   "track": "Aftermath",
+   "from": "s:77-0.8",
+   "to": "s:90-0.4",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "was it wrong? both sides, quietly"
+  },
+  {
+   "track": "Built on Bharat",
+   "from": "s:90-0.6",
+   "to": "s:97-0.4",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "97 more jets, Hyderabad, two signs to watch"
+  },
+  {
+   "track": "Dawn of an Empire",
+   "from": "s:97-0.7",
+   "to": "s:114+7.5",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "the list, the part that moves, the sign-off"
+  }
+ ],
+ "rooms": [
+  {
+   "from": 0,
+   "to": "s:11",
+   "what": "room",
+   "gain_db": -44,
+   "why": "the hangar: a quiet big room"
+  },
+  {
+   "from": "s:62",
+   "to": "s:69",
+   "what": "room",
+   "gain_db": -46,
+   "why": "the hangar again, for the beam"
+  }
+ ],
+ "suckouts": [
+  {
+   "at": "s:5",
+   "len": 0.45,
+   "why": "But India had already built one"
+  },
+  {
+   "at": "s:21",
+   "len": 0.4,
+   "why": "Wait."
+  },
+  {
+   "at": "s:56",
+   "len": 0.5,
+   "why": "And then, everybody waited"
+  },
+  {
+   "at": "s:109",
+   "len": 0.45,
+   "why": "Made, but waiting: the radar changes column"
+  }
+ ]
+}

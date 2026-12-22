@@ -65,7 +65,7 @@ const answers: Part = {
 		ft(s0(27), 'hero_desk'),
 		ft(s0(28), 'ds_plate', {startAt: 0.4}),
 		mk(s0(29), 'drdo1', (d) => <Note dur={d} who={DS} color={C.ours} lines={[{at: 4, text: 'Good enough to build.'}, {at: rel(w0(30, 'little'), s0(29)), text: 'Give us a little more time.'}, {at: rel(w0(30, 'proving'), s0(29)), text: 'We’ll prove it in your jet.'}]} photo="ds_plate" />, {tag: ''}),
-		mk(s0(31), 'drdo2', (d) => <Note dur={d} who={DS} color={C.ours} lines={[{at: rel(w0(31, 'buy'), s0(31)), text: 'Shield: buy it outside.'}, {at: rel(w0(32, 'keep'), s0(31)), text: 'Radar: keep ours.'}]} photo="ds_two" />, {tag: ''}),
+		mk(s0(31), 'drdo2', (d) => <Note dur={d} who={DS} color={C.ours} lines={[{at: rel(w0(31, 'buy'), s0(31)), text: 'Shield: buy it outside.'}, {at: rel(w0(32, 'keep'), s0(31)), text: 'Radar: keep ours.'}]} photo="ds_plate" photoAt={2.4} />, {tag: ''}),
 		ft(s0(33), 'nk_open2'),
 		mk(s0(34), 'slips', (d) => <Slips dur={d} xs={[rel(w0(34, 'meetings'), s0(34)), rel(w0(34, 'every time'), s0(34)), rel(w0(34, 'slipped'), s0(34))]} />, {tag: ''}),
 		ft(s0(35), 'aw_head2'),

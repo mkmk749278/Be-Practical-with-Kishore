@@ -54,6 +54,8 @@ DEST=$1; shift
 mkdir -p "$DEST"
 palette_of() {   # the folder a track id lives in, from the catalog (pr_ practical, bh_ bharat, bp_ blueprint, fx_ forensic)
   awk -F, -v id="$1" '$1 == id { print $2; exit }' "$ROOT/config/music_library.csv"
+  # the catalog lost most rows in the November rebuild; the id's prefix still names its folder
+  grep -q "^$1," "$ROOT/config/music_library.csv" || case $1 in pr*) echo practical;; bh*) echo bharat;; bp*) echo blueprint;; fx*) echo forensic;; esac
 }
 if [[ ${1:-} == --palette ]]; then
   "$RCLONE" copy --transfers 4 --retries 4 "gd:${2:?palette name}" "$DEST" >&2
