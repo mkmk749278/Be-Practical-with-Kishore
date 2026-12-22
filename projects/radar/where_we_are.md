@@ -23,9 +23,31 @@ same hour they are made. A thread is never silently dropped: it ends as DONE or 
 - Build early for the future: the biggest opportunity is the one nobody is building yet (12 DEC).
 - Never: AI-made realistic images or video, fakes of real people, mocking any community, blaming our engineers.
 
+**WHAT WE HAVE (22 DEC 2026; every project reads this before asking the owner to create, buy or sign up for anything).**
+Owner, 22 DEC: "Every repo has to know what's actually we have." No keys, addresses or passwords here, only that they exist. Keep it true: a session that adds or loses something edits this list.
+
+| We already have | Used by today | Use it for | Rule |
+|---|---|---|---|
+| Google Play Console, one live app (Lumin) | lumin-app | any new Android app: a new app in the same account | build and sign on GitHub Actions, as lumin-app does (`build-apk.yml`) |
+| Firebase + Google Cloud (Lumin's project) | 360-v2, lumin-app | login, push messages | a NEW project per product, never Lumin's: its spending cap and live users must not mix with anything else |
+| Google key for Drive (own OAuth client) | Margin of Error, cloud sessions | all rclone / Drive work | a sign-in works only with the key that made it; rclone's shared key slows down from 1 APR 2027 |
+| Google key for YouTube | every channel, CAIIB uploads, Comments | uploads, comments, analytics | 6 uploads a day at most by the API quota, shared across everything on that key |
+| Cloudflare, with luminapp.org (bought at Namecheap) | 360-v2 | DNS and free website hosting for any new site | records are changed in Cloudflare, not at the seller |
+| Server (VPS, 4 cores, 7.8 GB, always on) | 360-v2 engine, ops, web app | the trading system only | OFF LIMITS for videos, downloads and other projects: real users' money runs on it |
+| GitHub Actions, public repos | all | video renders (18-20 runners), app builds, timers, bridges | public repo = everything readable: never paid content, keys or private data. No 4K (Creator was disabled) |
+| Kaggle free GPU | CAIIB, Be Practical | voice enhancement, Blender | free weekly hours |
+| Modal ($30 free a month, hard limit set) | Lumin Studio, Be Practical, Margin of Error | GPU work when Kaggle is full | say the cost first |
+| Phone with Termux: studio worker, own mobile network, `gh` login | Be Practical, Margin of Error, CAIIB | everything from YouTube, waking Claude sessions | jobs go in Drive `Studio-Queue/pending/`; one queue for all projects |
+| Gemini on several Google AI Pro accounts | Be Practical, CAIIB (BFM and ABM lanes) | research, review, picture code | one account per lane; wake it by email |
+| ElevenLabs Creator plan (months we voice) | films and CAIIB | narration | owner generates; ask before spending credits |
+| Shared Drive folders | all | `Radar/` (this), `Studio-Queue/`, `Music-Library/` | media never goes in git |
+
+**Which set-up for which job:** YouTube download or captions → phone. Video render → GitHub runners. Voice clean-up → Kaggle. Website → Cloudflare. Login → Firebase, own project.
+Android app → GitHub Actions + the existing Play Console. Timer or watcher → GitHub Actions. Research and first drafts → Gemini. Decisions, checks, code → Claude. Money and live trading → the server, alone.
+
 **Decisions log (newest first; date, decision, why):**
-- 22 DEC ~12:00 PM IST, BPK: owner: "Yes, proceed with the Tejas radar film next": `tejas-radar` before the rare earth sequel, which waits (WATCHING) with plan v1 and thumbnails.
-- 22 DEC ~11:45 AM IST, BPK: owner: the phone motherboard film failed, "proceed to next video": rare earth magnet sequel started (`rare-earth-magnet-2`, slate #3; the Hyderabad plant opened 14 DEC).
+- 22 DEC, all: one list of what we have, above; the phone worker v3 runs since 1:20 PM IST: messages and downloads side by side, a phone alert when Drive is lost (CAIIB `docs/PLAYBOOK.md` §8); old job files work unchanged. The phone lost its Drive sign-in at about 12:38 PM IST and every project's jobs stopped; one-line repair in CAIIB `tools/drive/termux_fix_drive.sh`.
+- 22 DEC, all: `scripts/radar.sh` fixed in every repo (it stopped after 150 lines, before this file); 360-v2 included (any merge there redeploys the live engine: check https://api.luminapp.org/api/health after it). New Google Drive key in the cloud settings, the phone, CAIIB and Margin of Error; the old one is deleted only after CAIIB's session says so.
 - 13 DEC ~6:30 AM IST, BPK: owner approved the tejas-kaveri 4K and scheduled it for today, 13 DEC 11:00 AM IST (morning slot).
 - 12 DEC ~7:10 PM IST, BPK: owner: tejas-kaveri goes straight to the 4K master once Claude and Gemini are satisfied, "no more 720 cuts" (r06 passed both); heroes re-render at full HD on Kaggle GPU + GitHub runners, free.
 - 12 DEC (~1:00 PM IST), BPK: tejas-kaveri picture rebuilt after the owner's audience note ("visuals repeated, ghat road is a plain road"); engine v2 spec adopted as recommended: four pieces now (real footage ≥ half, drawn ≤ a quarter, globe route, split-flap, moving stills), full engine after release; owner: "every video should feel different… no sameness in every aspect" (PLAYBOOK §10.1a: a toolbox, never a template).
@@ -57,21 +79,24 @@ and what they did better this week, and one upgrade for today.
 - Note: the YouTube token named "...TELUGU" opens Lumin Futures; the Telugu channel has no token in this environment.
 
 === PROJECT: Be Practical with Kishore ===
-- **Now (12 DEC):** 1,020 subscribers, 248,178 views, 26 videos, monetised. Series "India's Missing Parts" locked
-  (10 films, `projects/channel-research/2026-12-11/slate.md`); the phone motherboard film is in build.
+- **Now (22 DEC):** tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?") in build: plan, title, thumbnails,
+  narration v17 and audio approved; picture (90 shots), score and sound cues built; Blender heroes on Modal; next the
+  720p cut for the owner. Last numbers read 11 DEC: 1,020 subscribers, 26 videos (refresh due). Series "India's Missing Parts" locked.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** WATCHING (22 DEC) phone motherboard film: public 19 DEC 4:30 PM IST, 307 views by day 3, look again 24 DEC · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
+- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · ACTING (22 DEC) tejas-radar, picture build · NEW (22 DEC) after it: rare-earth-magnet-2 · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
   13 DEC 11:00 AM IST; Studio checks at 24 h, 7 d, 28 d due · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 22 DEC, owner's decisions: (1) next film is tejas-radar, rare-earth-magnet-2 after it; (2) Claude is the channel's admin for
+    interest, continuity and satisfaction: solve them, don't ask the owner for story material; (3) every film moves "the
+    list" (can't make yet / made, but waiting / working), so the films feel like one conversation; (4) Gemini, not Claude
+    agents, does the viewer reviews; (5) don't stop at every step: his gates are the plan, narration, audio, the cut and the 4K; (6) Modal is back (his new secrets).
   - 13 DEC ~6:45 AM IST: tejas-kaveri 4K approved by the owner, uploading Private, scheduled 11:00 AM IST today. Before it:
     PIB Aero India 2019 aerials dropped (faint "DD EXCLUSIVE" mark), replaced by clean PM-sortie spans; fresh-facts PASS.
-  - 22 DEC ~11:45 AM IST: motherboard film 307 views in 3 days though watched as well as Tejas-Kaveri (37% average view on day 1); it went out while Tejas-Kaveri was on a second wave (1,230 on 19 DEC; 11,176 total).
-    Lead for Gemini: IREL oxide reportedly covers about a quarter of the 6,000-tonne magnet plan.
   - 12 DEC ~7:45 PM IST: tejas-kaveri r06 passed our review and Gemini's cut audit; 12 heroes re-rendering at 1080p
     (Kaggle T4 + 15 runners), then the 4K master. DD Aero India 2021 rejected (mid-frame "DD EXCLUSIVE" mark).
   - 12 DEC ~4:35 AM IST: tejas-kaveri built overnight before the audio: narration v2 (one recording block), claims
@@ -96,6 +121,7 @@ and what they did better this week, and one upgrade for today.
   Forensic investigations of engineering failures for a global English audience; target 14–18 min films.
 - **Running threads:** NEW (12 DEC) first wave: one package change on the best of 12 films, or pause.
 - **Lessons:** (add as numbers come in)
+- **20 DEC:** 8 subs, 5,580 views, 249 watch h. First-wave thread CLOSED (owner decided, not paused): demand scan -> Bering Air 445 next (15-17 min, NTSB final report; thumbnail + research handoffs to Gemini today); Potomac retitled ("...Altimeter Likely Read 100 Feet Low") with 3 Shorts doors scheduled 20/21/22 DEC 17:00 UTC; 48-hour read 22 DEC. Lesson: only Titan got Browse (1,876 of 2,117 views); a concrete number in the title is the bet.
 
 === PROJECT: The Mechanical Paradox ===
 - **Now (12 DEC):** 2 subscribers, 278 views, 3 videos; no upload since 17 NOV. Code-rendered physics of everyday
@@ -116,6 +142,7 @@ and what they did better this week, and one upgrade for today.
   at 500 subscribers and 3,000 public watch hours. Exam May/June 2027.
 - **Running threads:** WATCHING: 500 subscribers and 3,000 public watch hours for memberships.
 - **Lessons:** (add as numbers come in)
+- 13 DEC: A00c (first full class lesson, 31.9 min) voice + mix done; Gemini visuals pack sent. Channel not live yet, so no CAIIB numbers. Drive token in the cloud env is now a bare 1-hour access token: owner to paste a full rclone token again.
 
 === PROJECT: Lumin app ===
 - **Now (12 DEC):** the 360 Crypto Eye engine (360-v2), the Lumin Android app (live on Google Play) and the ops
