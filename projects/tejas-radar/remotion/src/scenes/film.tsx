@@ -118,7 +118,7 @@ const waited: Part = {
 		ft(s0(65), 'pm_side', {startAt: 0.6, from: [1.1, 0, 0], to: [1.18, 0, 0]}),
 		ft(s0(66), 'hero_beam', {startAt: 0}),
 		mk(s0(67), 'phase', (d) => <Phase dur={d} tiltAt={rel(w0(67, 'after'), s0(67))} />),
-		ft(w0(67, 'swings') - 26, 'hero_beam', {startAt: 4.4}),
+		ft(w0(67, 'swings') - 26, 'hero_beam', {startAt: 2.2}),
 		mk(s0(68), 'miss', (d) => <Phase dur={d} tiltAt={-70} missAt={rel(w0(68, 'missile'), s0(68))} />),
 		ft(s0(69), 'as_room', {tag: ILLV}),
 		ft(s0(70), 'pm_lift', {from: [1.5, 0, 0], to: [1.6, 0, 0]}),
