@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Finish a Gemini thumbnail (PLAYBOOK §15.2): remove the visible sparkle mark, crop to 16:9, export 1280x720 JPG.
 
-  python3 scripts/thumb_finish.py IN.png OUT.jpg [--keep | --fill | --detect] [--debug MASK.png]
+  python3 scripts/thumb_finish.py IN.png OUT.jpg [--keep | --fill | --detect | --at X,Y,SIZE] [--debug MASK.png]
 
 The visible mark is a white four-point star at about 30% opacity, about 48 px on a 1376x768 image, near the
 bottom-right corner (the corner we keep empty for the time badge). It is found as the brightest compact blob that
@@ -75,20 +75,20 @@ TEMPLATE = Path(__file__).resolve().parent.parent / "config" / "gemini_mark_alph
 MARK_CENTRE = (1256, 648)                              # on a 1376x768 image; scaled for other sizes
 
 
-def template_mark(img: Image.Image):
+def template_mark(img: Image.Image, at=None):
     """The mark sits at one fixed place; its measured alpha (config/gemini_mark_alpha.png, value/255*0.5) is
     placed there and returned with its top-left corner."""
     if not TEMPLATE.exists():
         return None, (0, 0)
     w, h = img.size
-    s = w / 1376
+    s = at[2] / 48 if at else w / 1376
     tpl = Image.open(TEMPLATE).convert("L")
     if abs(s - 1) > 0.01:
         tpl = tpl.resize((round(tpl.width * s), round(tpl.height * s)), Image.BILINEAR)
     alpha = np.asarray(tpl, np.float32) / 255 * 0.5
     th, tw = alpha.shape
-    cx, cy = MARK_CENTRE[0] * s, MARK_CENTRE[1] * h / 768
-    pos = (round(cx - tw / 2), round(cy - th / 2))   # measured on 27 images: the place never moves
+    cx, cy = at[:2] if at else (MARK_CENTRE[0] * s, MARK_CENTRE[1] * h / 768)
+    pos = (round(cx - tw / 2), round(cy - th / 2))   # measured on 27 images of 1376x768; see --at for others
     return alpha, pos
 
 
@@ -119,9 +119,12 @@ def main() -> int:
     ap.add_argument("--keep", action="store_true", help="no mark on this image: crop and export only")
     ap.add_argument("--detect", action="store_true", help="find the mark by brightness instead of the template")
     ap.add_argument("--fill", action="store_true", help="inpaint instead of unblend (flat areas)")
+    ap.add_argument("--at", help="X,Y,SIZE of the mark in source pixels, when it is not at the usual place "
+                    "(2560x1440 images of 22 DEC 2026: 2447,1327,46)")
     a = ap.parse_args()
+    at = tuple(float(v) for v in a.at.split(",")) if a.at else None
     img = Image.open(a.src).convert("RGB")
-    mask, (x0, y0) = template_mark(img) if not (a.detect or a.keep) else (None, (0, 0))
+    mask, (x0, y0) = template_mark(img, at) if not (a.detect or a.keep) else (None, (0, 0))
     if mask is None and not a.keep:
         mask, (x0, y0) = find_mark(img)
     if a.keep:

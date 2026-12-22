@@ -7,8 +7,10 @@
   may mislead), "83 Tejas Jets, Not One With India's Radar" 6/6, "India Built a Tejas Radar. Why Fly Israel's?" 5/6.
 - **22 DEC ~12:25 PM IST:** Gemini's research checked (`review/gemini_research_check.md`); 31 claims, every quote matched to its
   source; `plan.md` v1 written; Gemini `thumbnail` request (with an attack on the plan) prepared.
+- **22 DEC ~12:30 PM IST:** thumbnails back, mark removed (`thumb_finish.py --at 2447,1327,46`), brightened; `plan.md` v2 after
+  the two-sided review.
 ## Next, in order
-1. Thumbnails and the plan attack back: check, fix, `thumb_finish.py`; **the owner approves plan, title and thumbnails.**
+1. **WAITING: the owner approves plan, title and thumbnails.**
 2. Close the open claims listed at the end of `plan.md`.
 3. After approval: media-scout, then the narration, opening first.
 4. Release at 11:00 AM IST, alone, only once the last film has peaked.
