@@ -9,7 +9,7 @@ return_path: English/navy-minesweeper/handoff/from_gemini_research.md
 # Request for Gemini: research, navy-minesweeper
 
 ## Files in Drive to inspect
-- Brief: https://drive.google.com/file/d//view
+- Brief: https://drive.google.com/file/d/1ya0kmCHpcg9BWmQpAtx8Vr7ceVFKcBVV/view
 
 ## Specific checks requested
 1. Run Deep Research (really run it; open every page you cite) on: why the Indian Navy has had no dedicated minesweeper or minehunter since 2019, and which decisions caused it.
