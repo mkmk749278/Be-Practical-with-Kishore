@@ -1,0 +1,1180 @@
+{
+ "duration": 35.866,
+ "fps": 60,
+ "matched": 99,
+ "total": 105,
+ "words": [
+  {
+   "i": 0,
+   "w": "Watch",
+   "sent": 0,
+   "start": 0.05,
+   "end": 0.3,
+   "heard": true,
+   "f0": 3,
+   "f1": 18
+  },
+  {
+   "i": 1,
+   "w": "the",
+   "sent": 0,
+   "start": 0.44,
+   "end": 0.54,
+   "heard": true,
+   "f0": 26,
+   "f1": 32
+  },
+  {
+   "i": 2,
+   "w": "nose.",
+   "sent": 0,
+   "start": 0.54,
+   "end": 0.9,
+   "heard": true,
+   "f0": 32,
+   "f1": 54
+  },
+  {
+   "i": 3,
+   "w": "See,",
+   "sent": 1,
+   "start": 1.52,
+   "end": 1.54,
+   "heard": true,
+   "f0": 91,
+   "f1": 92
+  },
+  {
+   "i": 4,
+   "w": "BrahMos",
+   "sent": 1,
+   "start": 2.04,
+   "end": 2.3,
+   "heard": true,
+   "f0": 122,
+   "f1": 138
+  },
+  {
+   "i": 5,
+   "w": "leaves",
+   "sent": 1,
+   "start": 2.3,
+   "end": 2.6,
+   "heard": true,
+   "f0": 138,
+   "f1": 156
+  },
+  {
+   "i": 6,
+   "w": "its",
+   "sent": 1,
+   "start": 2.6,
+   "end": 2.84,
+   "heard": true,
+   "f0": 156,
+   "f1": 170
+  },
+  {
+   "i": 7,
+   "w": "ship",
+   "sent": 1,
+   "start": 2.84,
+   "end": 3.08,
+   "heard": true,
+   "f0": 170,
+   "f1": 185
+  },
+  {
+   "i": 8,
+   "w": "straight",
+   "sent": 1,
+   "start": 3.36,
+   "end": 3.52,
+   "heard": true,
+   "f0": 202,
+   "f1": 211
+  },
+  {
+   "i": 9,
+   "w": "up.",
+   "sent": 1,
+   "start": 3.81,
+   "end": 3.87,
+   "heard": true,
+   "f0": 229,
+   "f1": 232
+  },
+  {
+   "i": 10,
+   "w": "Seconds",
+   "sent": 2,
+   "start": 4.3,
+   "end": 4.44,
+   "heard": true,
+   "f0": 258,
+   "f1": 266
+  },
+  {
+   "i": 11,
+   "w": "later,",
+   "sent": 2,
+   "start": 4.44,
+   "end": 4.9,
+   "heard": true,
+   "f0": 266,
+   "f1": 294
+  },
+  {
+   "i": 12,
+   "w": "it's",
+   "sent": 2,
+   "start": 5.16,
+   "end": 5.28,
+   "heard": true,
+   "f0": 310,
+   "f1": 317
+  },
+  {
+   "i": 13,
+   "w": "flying",
+   "sent": 2,
+   "start": 5.28,
+   "end": 5.52,
+   "heard": true,
+   "f0": 317,
+   "f1": 331
+  },
+  {
+   "i": 14,
+   "w": "level.",
+   "sent": 2,
+   "start": 5.52,
+   "end": 5.92,
+   "heard": true,
+   "f0": 331,
+   "f1": 355
+  },
+  {
+   "i": 15,
+   "w": "That",
+   "sent": 3,
+   "start": 6.47,
+   "end": 6.59,
+   "heard": true,
+   "f0": 388,
+   "f1": 395
+  },
+  {
+   "i": 16,
+   "w": "small",
+   "sent": 3,
+   "start": 6.6,
+   "end": 7.0,
+   "heard": true,
+   "f0": 396,
+   "f1": 420
+  },
+  {
+   "i": 17,
+   "w": "cap",
+   "sent": 3,
+   "start": 7.15,
+   "end": 7.32,
+   "heard": true,
+   "f0": 429,
+   "f1": 439
+  },
+  {
+   "i": 18,
+   "w": "turned",
+   "sent": 3,
+   "start": 7.47,
+   "end": 7.62,
+   "heard": true,
+   "f0": 448,
+   "f1": 457
+  },
+  {
+   "i": 19,
+   "w": "it.",
+   "sent": 3,
+   "start": 7.89,
+   "end": 8.02,
+   "heard": true,
+   "f0": 473,
+   "f1": 481
+  },
+  {
+   "i": 20,
+   "w": "Now",
+   "sent": 4,
+   "start": 8.34,
+   "end": 8.4,
+   "heard": true,
+   "f0": 500,
+   "f1": 504
+  },
+  {
+   "i": 21,
+   "w": "look,",
+   "sent": 4,
+   "start": 8.4,
+   "end": 8.6,
+   "heard": true,
+   "f0": 504,
+   "f1": 516
+  },
+  {
+   "i": 22,
+   "w": "it's",
+   "sent": 4,
+   "start": 8.92,
+   "end": 9.12,
+   "heard": true,
+   "f0": 535,
+   "f1": 547
+  },
+  {
+   "i": 23,
+   "w": "thrown",
+   "sent": 4,
+   "start": 9.16,
+   "end": 9.36,
+   "heard": true,
+   "f0": 550,
+   "f1": 562
+  },
+  {
+   "i": 24,
+   "w": "away.",
+   "sent": 4,
+   "start": 9.36,
+   "end": 9.66,
+   "heard": true,
+   "f0": 562,
+   "f1": 580
+  },
+  {
+   "i": 25,
+   "w": "Why",
+   "sent": 5,
+   "start": 10.28,
+   "end": 10.42,
+   "heard": true,
+   "f0": 617,
+   "f1": 625
+  },
+  {
+   "i": 26,
+   "w": "would",
+   "sent": 5,
+   "start": 10.42,
+   "end": 10.6,
+   "heard": true,
+   "f0": 625,
+   "f1": 636
+  },
+  {
+   "i": 27,
+   "w": "you",
+   "sent": 5,
+   "start": 10.6,
+   "end": 10.72,
+   "heard": true,
+   "f0": 636,
+   "f1": 643
+  },
+  {
+   "i": 28,
+   "w": "throw",
+   "sent": 5,
+   "start": 10.75,
+   "end": 10.94,
+   "heard": true,
+   "f0": 645,
+   "f1": 656
+  },
+  {
+   "i": 29,
+   "w": "away",
+   "sent": 5,
+   "start": 10.94,
+   "end": 11.16,
+   "heard": true,
+   "f0": 656,
+   "f1": 670
+  },
+  {
+   "i": 30,
+   "w": "the",
+   "sent": 5,
+   "start": 11.16,
+   "end": 11.32,
+   "heard": true,
+   "f0": 670,
+   "f1": 679
+  },
+  {
+   "i": 31,
+   "w": "front",
+   "sent": 5,
+   "start": 11.32,
+   "end": 11.58,
+   "heard": true,
+   "f0": 679,
+   "f1": 695
+  },
+  {
+   "i": 32,
+   "w": "of",
+   "sent": 5,
+   "start": 11.58,
+   "end": 11.74,
+   "heard": true,
+   "f0": 695,
+   "f1": 704
+  },
+  {
+   "i": 33,
+   "w": "your",
+   "sent": 5,
+   "start": 11.74,
+   "end": 11.88,
+   "heard": true,
+   "f0": 704,
+   "f1": 713
+  },
+  {
+   "i": 34,
+   "w": "own",
+   "sent": 5,
+   "start": 11.88,
+   "end": 12.06,
+   "heard": true,
+   "f0": 713,
+   "f1": 724
+  },
+  {
+   "i": 35,
+   "w": "missile?",
+   "sent": 5,
+   "start": 12.06,
+   "end": 12.4,
+   "heard": true,
+   "f0": 724,
+   "f1": 744
+  },
+  {
+   "i": 36,
+   "w": "It's",
+   "sent": 6,
+   "start": 13.1,
+   "end": 13.16,
+   "heard": true,
+   "f0": 786,
+   "f1": 790
+  },
+  {
+   "i": 37,
+   "w": "a",
+   "sent": 6,
+   "start": 13.16,
+   "end": 13.28,
+   "heard": true,
+   "f0": 790,
+   "f1": 797
+  },
+  {
+   "i": 38,
+   "w": "cover,",
+   "sent": 6,
+   "start": 13.36,
+   "end": 13.64,
+   "heard": true,
+   "f0": 802,
+   "f1": 818
+  },
+  {
+   "i": 39,
+   "w": "over",
+   "sent": 6,
+   "start": 14.09,
+   "end": 14.26,
+   "heard": true,
+   "f0": 845,
+   "f1": 856
+  },
+  {
+   "i": 40,
+   "w": "an",
+   "sent": 6,
+   "start": 14.26,
+   "end": 14.48,
+   "heard": true,
+   "f0": 856,
+   "f1": 869
+  },
+  {
+   "i": 41,
+   "w": "engine",
+   "sent": 6,
+   "start": 14.48,
+   "end": 14.84,
+   "heard": true,
+   "f0": 869,
+   "f1": 890
+  },
+  {
+   "i": 42,
+   "w": "that",
+   "sent": 6,
+   "start": 14.84,
+   "end": 15.08,
+   "heard": true,
+   "f0": 890,
+   "f1": 905
+  },
+  {
+   "i": 43,
+   "w": "runs",
+   "sent": 6,
+   "start": 15.08,
+   "end": 15.32,
+   "heard": true,
+   "f0": 905,
+   "f1": 919
+  },
+  {
+   "i": 44,
+   "w": "on",
+   "sent": 6,
+   "start": 15.32,
+   "end": 15.64,
+   "heard": true,
+   "f0": 919,
+   "f1": 938
+  },
+  {
+   "i": 45,
+   "w": "rushing",
+   "sent": 6,
+   "start": 15.64,
+   "end": 16.02,
+   "heard": true,
+   "f0": 938,
+   "f1": 961
+  },
+  {
+   "i": 46,
+   "w": "air,",
+   "sent": 6,
+   "start": 16.02,
+   "end": 16.42,
+   "heard": true,
+   "f0": 961,
+   "f1": 985
+  },
+  {
+   "i": 47,
+   "w": "a",
+   "sent": 6,
+   "start": 16.8,
+   "end": 16.9,
+   "heard": true,
+   "f0": 1008,
+   "f1": 1014
+  },
+  {
+   "i": 48,
+   "w": "ramjet.",
+   "sent": 6,
+   "start": 16.9,
+   "end": 17.38,
+   "heard": true,
+   "f0": 1014,
+   "f1": 1043
+  },
+  {
+   "i": 49,
+   "w": "And",
+   "sent": 7,
+   "start": 17.87,
+   "end": 17.96,
+   "heard": true,
+   "f0": 1072,
+   "f1": 1078
+  },
+  {
+   "i": 50,
+   "w": "it",
+   "sent": 7,
+   "start": 17.96,
+   "end": 18.06,
+   "heard": true,
+   "f0": 1078,
+   "f1": 1084
+  },
+  {
+   "i": 51,
+   "w": "does",
+   "sent": 7,
+   "start": 18.06,
+   "end": 18.24,
+   "heard": true,
+   "f0": 1084,
+   "f1": 1094
+  },
+  {
+   "i": 52,
+   "w": "nothing",
+   "sent": 7,
+   "start": 18.24,
+   "end": 18.6,
+   "heard": true,
+   "f0": 1094,
+   "f1": 1116
+  },
+  {
+   "i": 53,
+   "w": "standing",
+   "sent": 7,
+   "start": 18.78,
+   "end": 18.98,
+   "heard": true,
+   "f0": 1127,
+   "f1": 1139
+  },
+  {
+   "i": 54,
+   "w": "still,",
+   "sent": 7,
+   "start": 19.21,
+   "end": 19.36,
+   "heard": true,
+   "f0": 1153,
+   "f1": 1162
+  },
+  {
+   "i": 55,
+   "w": "right?",
+   "sent": 7,
+   "start": 19.38,
+   "end": 19.64,
+   "heard": true,
+   "f0": 1163,
+   "f1": 1178
+  },
+  {
+   "i": 56,
+   "w": "Like",
+   "sent": 8,
+   "start": 20.13,
+   "end": 20.26,
+   "heard": true,
+   "f0": 1208,
+   "f1": 1216
+  },
+  {
+   "i": 57,
+   "w": "your",
+   "sent": 8,
+   "start": 20.26,
+   "end": 20.4,
+   "heard": true,
+   "f0": 1216,
+   "f1": 1224
+  },
+  {
+   "i": 58,
+   "w": "old",
+   "sent": 8,
+   "start": 20.4,
+   "end": 20.62,
+   "heard": true,
+   "f0": 1224,
+   "f1": 1237
+  },
+  {
+   "i": 59,
+   "w": "scooter",
+   "sent": 8,
+   "start": 20.77,
+   "end": 20.96,
+   "heard": true,
+   "f0": 1246,
+   "f1": 1258
+  },
+  {
+   "i": 60,
+   "w": "on",
+   "sent": 8,
+   "start": 20.96,
+   "end": 21.22,
+   "heard": true,
+   "f0": 1258,
+   "f1": 1273
+  },
+  {
+   "i": 61,
+   "w": "a",
+   "sent": 8,
+   "start": 21.22,
+   "end": 21.31,
+   "heard": true,
+   "f0": 1273,
+   "f1": 1279
+  },
+  {
+   "i": 62,
+   "w": "cold",
+   "sent": 8,
+   "start": 21.36,
+   "end": 21.58,
+   "heard": true,
+   "f0": 1282,
+   "f1": 1295
+  },
+  {
+   "i": 63,
+   "w": "morning,",
+   "sent": 8,
+   "start": 21.58,
+   "end": 21.9,
+   "heard": true,
+   "f0": 1295,
+   "f1": 1314
+  },
+  {
+   "i": 64,
+   "w": "it",
+   "sent": 8,
+   "start": 22.2,
+   "end": 22.31,
+   "heard": true,
+   "f0": 1332,
+   "f1": 1339
+  },
+  {
+   "i": 65,
+   "w": "needs",
+   "sent": 8,
+   "start": 22.34,
+   "end": 22.56,
+   "heard": true,
+   "f0": 1340,
+   "f1": 1354
+  },
+  {
+   "i": 66,
+   "w": "a",
+   "sent": 8,
+   "start": 22.56,
+   "end": 22.7,
+   "heard": true,
+   "f0": 1354,
+   "f1": 1362
+  },
+  {
+   "i": 67,
+   "w": "push",
+   "sent": 8,
+   "start": 22.81,
+   "end": 22.96,
+   "heard": true,
+   "f0": 1369,
+   "f1": 1378
+  },
+  {
+   "i": 68,
+   "w": "first.",
+   "sent": 8,
+   "start": 22.96,
+   "end": 23.37,
+   "heard": true,
+   "f0": 1378,
+   "f1": 1402
+  },
+  {
+   "i": 69,
+   "w": "So",
+   "sent": 9,
+   "start": 23.8,
+   "end": 23.96,
+   "heard": true,
+   "f0": 1428,
+   "f1": 1438
+  },
+  {
+   "i": 70,
+   "w": "a",
+   "sent": 9,
+   "start": 24.16,
+   "end": 24.28,
+   "heard": true,
+   "f0": 1450,
+   "f1": 1457
+  },
+  {
+   "i": 71,
+   "w": "rocket",
+   "sent": 9,
+   "start": 24.28,
+   "end": 24.56,
+   "heard": true,
+   "f0": 1457,
+   "f1": 1474
+  },
+  {
+   "i": 72,
+   "w": "gives",
+   "sent": 9,
+   "start": 24.56,
+   "end": 24.86,
+   "heard": true,
+   "f0": 1474,
+   "f1": 1492
+  },
+  {
+   "i": 73,
+   "w": "the",
+   "sent": 9,
+   "start": 24.86,
+   "end": 25.06,
+   "heard": true,
+   "f0": 1492,
+   "f1": 1504
+  },
+  {
+   "i": 74,
+   "w": "push,",
+   "sent": 9,
+   "start": 25.09,
+   "end": 25.4,
+   "heard": true,
+   "f0": 1505,
+   "f1": 1524
+  },
+  {
+   "i": 75,
+   "w": "and",
+   "sent": 9,
+   "start": 25.59,
+   "end": 25.74,
+   "heard": true,
+   "f0": 1535,
+   "f1": 1544
+  },
+  {
+   "i": 76,
+   "w": "then",
+   "sent": 9,
+   "start": 25.74,
+   "end": 26.0,
+   "heard": true,
+   "f0": 1544,
+   "f1": 1560
+  },
+  {
+   "i": 77,
+   "w": "the",
+   "sent": 9,
+   "start": 26.0,
+   "end": 26.2,
+   "heard": true,
+   "f0": 1560,
+   "f1": 1572
+  },
+  {
+   "i": 78,
+   "w": "ramjet",
+   "sent": 9,
+   "start": 26.2,
+   "end": 26.54,
+   "heard": true,
+   "f0": 1572,
+   "f1": 1592
+  },
+  {
+   "i": 79,
+   "w": "flies",
+   "sent": 9,
+   "start": 26.58,
+   "end": 26.84,
+   "heard": true,
+   "f0": 1595,
+   "f1": 1610
+  },
+  {
+   "i": 80,
+   "w": "it",
+   "sent": 9,
+   "start": 26.84,
+   "end": 27.07,
+   "heard": true,
+   "f0": 1610,
+   "f1": 1624
+  },
+  {
+   "i": 81,
+   "w": "close",
+   "sent": 9,
+   "start": 27.17,
+   "end": 27.34,
+   "heard": true,
+   "f0": 1630,
+   "f1": 1640
+  },
+  {
+   "i": 82,
+   "w": "to",
+   "sent": 9,
+   "start": 27.49,
+   "end": 27.59,
+   "heard": true,
+   "f0": 1649,
+   "f1": 1655
+  },
+  {
+   "i": 83,
+   "w": "three",
+   "sent": 9,
+   "start": 27.7,
+   "end": 27.96,
+   "heard": true,
+   "f0": 1662,
+   "f1": 1678
+  },
+  {
+   "i": 84,
+   "w": "times",
+   "sent": 9,
+   "start": 28.06,
+   "end": 28.3,
+   "heard": true,
+   "f0": 1684,
+   "f1": 1698
+  },
+  {
+   "i": 85,
+   "w": "faster",
+   "sent": 9,
+   "start": 28.44,
+   "end": 28.62,
+   "heard": true,
+   "f0": 1706,
+   "f1": 1717
+  },
+  {
+   "i": 86,
+   "w": "than",
+   "sent": 9,
+   "start": 28.67,
+   "end": 28.92,
+   "heard": true,
+   "f0": 1720,
+   "f1": 1735
+  },
+  {
+   "i": 87,
+   "w": "sound.",
+   "sent": 9,
+   "start": 28.92,
+   "end": 29.24,
+   "heard": true,
+   "f0": 1735,
+   "f1": 1754
+  },
+  {
+   "i": 88,
+   "w": "The",
+   "sent": 10,
+   "start": 29.81,
+   "end": 29.88,
+   "heard": true,
+   "f0": 1789,
+   "f1": 1793
+  },
+  {
+   "i": 89,
+   "w": "whole",
+   "sent": 10,
+   "start": 29.88,
+   "end": 30.2,
+   "heard": true,
+   "f0": 1793,
+   "f1": 1812
+  },
+  {
+   "i": 90,
+   "w": "missile,",
+   "sent": 10,
+   "start": 30.2,
+   "end": 30.56,
+   "heard": true,
+   "f0": 1812,
+   "f1": 1834
+  },
+  {
+   "i": 91,
+   "w": "opened",
+   "sent": 10,
+   "start": 30.86,
+   "end": 31.1,
+   "heard": true,
+   "f0": 1852,
+   "f1": 1866
+  },
+  {
+   "i": 92,
+   "w": "up",
+   "sent": 10,
+   "start": 31.1,
+   "end": 31.26,
+   "heard": true,
+   "f0": 1866,
+   "f1": 1876
+  },
+  {
+   "i": 93,
+   "w": "for",
+   "sent": 10,
+   "start": 31.26,
+   "end": 31.42,
+   "heard": true,
+   "f0": 1876,
+   "f1": 1885
+  },
+  {
+   "i": 94,
+   "w": "you,",
+   "sent": 10,
+   "start": 31.74,
+   "end": 31.86,
+   "heard": true,
+   "f0": 1904,
+   "f1": 1912
+  },
+  {
+   "i": 95,
+   "w": "is",
+   "sent": 10,
+   "start": 31.96,
+   "end": 32.08,
+   "heard": true,
+   "f0": 1918,
+   "f1": 1925
+  },
+  {
+   "i": 96,
+   "w": "one",
+   "sent": 10,
+   "start": 32.08,
+   "end": 32.42,
+   "heard": true,
+   "f0": 1925,
+   "f1": 1945
+  },
+  {
+   "i": 97,
+   "w": "tap",
+   "sent": 10,
+   "start": 32.51,
+   "end": 32.68,
+   "heard": true,
+   "f0": 1951,
+   "f1": 1961
+  },
+  {
+   "i": 98,
+   "w": "below.",
+   "sent": 10,
+   "start": 32.68,
+   "end": 33.0,
+   "heard": true,
+   "f0": 1961,
+   "f1": 1980
+  },
+  {
+   "i": 99,
+   "w": "Subscribe",
+   "sent": 11,
+   "heard": true,
+   "start": 33.48,
+   "end": 33.92,
+   "f0": 2009,
+   "f1": 2035
+  },
+  {
+   "i": 100,
+   "w": "to",
+   "sent": 11,
+   "heard": true,
+   "start": 33.92,
+   "end": 34.18,
+   "f0": 2035,
+   "f1": 2051
+  },
+  {
+   "i": 101,
+   "w": "Be",
+   "sent": 11,
+   "heard": true,
+   "start": 34.18,
+   "end": 34.4,
+   "f0": 2051,
+   "f1": 2064
+  },
+  {
+   "i": 102,
+   "w": "Practical",
+   "sent": 11,
+   "heard": true,
+   "start": 34.4,
+   "end": 34.92,
+   "f0": 2064,
+   "f1": 2095
+  },
+  {
+   "i": 103,
+   "w": "with",
+   "sent": 11,
+   "heard": true,
+   "start": 34.92,
+   "end": 35.24,
+   "f0": 2095,
+   "f1": 2114
+  },
+  {
+   "i": 104,
+   "w": "Kishore.",
+   "sent": 11,
+   "heard": true,
+   "start": 35.24,
+   "end": 35.7,
+   "f0": 2114,
+   "f1": 2142
+  }
+ ],
+ "sentences": [
+  {
+   "i": 0,
+   "text": "Watch the nose.",
+   "w0": 0,
+   "w1": 2,
+   "start": 0.05,
+   "end": 0.9,
+   "f0": 3,
+   "f1": 54
+  },
+  {
+   "i": 1,
+   "text": "See, BrahMos leaves its ship straight up.",
+   "w0": 3,
+   "w1": 9,
+   "start": 1.52,
+   "end": 3.87,
+   "f0": 91,
+   "f1": 232
+  },
+  {
+   "i": 2,
+   "text": "Seconds later, it's flying level.",
+   "w0": 10,
+   "w1": 14,
+   "start": 4.3,
+   "end": 5.92,
+   "f0": 258,
+   "f1": 355
+  },
+  {
+   "i": 3,
+   "text": "That small cap turned it.",
+   "w0": 15,
+   "w1": 19,
+   "start": 6.47,
+   "end": 8.02,
+   "f0": 388,
+   "f1": 481
+  },
+  {
+   "i": 4,
+   "text": "Now look, it's thrown away.",
+   "w0": 20,
+   "w1": 24,
+   "start": 8.34,
+   "end": 9.66,
+   "f0": 500,
+   "f1": 580
+  },
+  {
+   "i": 5,
+   "text": "Why would you throw away the front of your own missile?",
+   "w0": 25,
+   "w1": 35,
+   "start": 10.28,
+   "end": 12.4,
+   "f0": 617,
+   "f1": 744
+  },
+  {
+   "i": 6,
+   "text": "It's a cover, over an engine that runs on rushing air, a ramjet.",
+   "w0": 36,
+   "w1": 48,
+   "start": 13.1,
+   "end": 17.38,
+   "f0": 786,
+   "f1": 1043
+  },
+  {
+   "i": 7,
+   "text": "And it does nothing standing still, right?",
+   "w0": 49,
+   "w1": 55,
+   "start": 17.87,
+   "end": 19.64,
+   "f0": 1072,
+   "f1": 1178
+  },
+  {
+   "i": 8,
+   "text": "Like your old scooter on a cold morning, it needs a push first.",
+   "w0": 56,
+   "w1": 68,
+   "start": 20.13,
+   "end": 23.37,
+   "f0": 1208,
+   "f1": 1402
+  },
+  {
+   "i": 9,
+   "text": "So a rocket gives the push, and then the ramjet flies it close to three times faster than sound.",
+   "w0": 69,
+   "w1": 87,
+   "start": 23.8,
+   "end": 29.24,
+   "f0": 1428,
+   "f1": 1754
+  },
+  {
+   "i": 10,
+   "text": "The whole missile, opened up for you, is one tap below.",
+   "w0": 88,
+   "w1": 98,
+   "start": 29.81,
+   "end": 33.0,
+   "f0": 1789,
+   "f1": 1980
+  },
+  {
+   "i": 11,
+   "text": "Subscribe to Be Practical with Kishore.",
+   "w0": 99,
+   "w1": 104,
+   "start": 33.48,
+   "end": 35.7,
+   "f0": 1984,
+   "f1": 2145
+  }
+ ]
+}
