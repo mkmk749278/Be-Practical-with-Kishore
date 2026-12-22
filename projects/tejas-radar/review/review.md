@@ -17,3 +17,8 @@
 | 5:15 | the list page empty for 4 s | the three parts lie on it as photos, then go into the columns |
 
 Checked: every aircraft on screen is a Tejas; names, titles and credits are right; no channel logo or ticker.
+
+## r02 (720p, run 51057193071): measured and looked through
+366.30 s, no flash, -14.0 LUFS, peak -2.3 dBFS. Sent to the Gemini pool for the cut audit 22 DEC.
+Found by us, fixed for r03: 5:14 empty page (the title is there at once, photos from "list"); 5:16 white strip in the middle photo and no engine in it
+(a later moment of the shot); 5:20 to 5:25 page empty under the headings (the photos stay as an unsorted pile); the end card opened on bare floor (now the engine rolls in).

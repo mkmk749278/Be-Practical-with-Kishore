@@ -348,9 +348,12 @@ export const Ledger: React.FC<{dur: number; heads: [number, number, number]; par
 			{photos?.items.map((p, i) => {
 				const t = photos.at + i * 26;
 				const k = tw(f, t, t + 22, 0, 1, ez.arrive);
-				const gone = tw(f, photos.out + i * 5, photos.out + i * 5 + 26, 0, 1, ez.sweep);
-				return f < t || gone >= 1 ? null : (
-					<div key={p.clip} style={{position: 'absolute', left: X[i] + 5, top: 330 + (1 - k) * 60 + gone * 760, width: 480, height: 400, opacity: k, background: '#fffaf0', padding: 14, boxSizing: 'border-box', transform: `rotate(${[-2.2, 1.2, -1.4][i]}deg)`, boxShadow: '0 20px 40px rgba(40,20,5,0.45)'}}>
+				// after "three columns" they slide into one loose pile across the lines: parts not yet sorted
+				const m = tw(f, photos.out + i * 5, photos.out + i * 5 + 34, 0, 1, ez.sweep);
+				const x = X[i] + 5 + ([590, 725, 860][i] - X[i] - 5) * m;
+				const y = 330 + (1 - k) * 60 + (430 - 330 + [18, -8, 12][i]) * m;
+				return f < t ? null : (
+					<div key={p.clip} style={{position: 'absolute', left: x, top: y, width: 480, height: 400, opacity: k, background: '#fffaf0', padding: 14, boxSizing: 'border-box', transform: `rotate(${[-2.2, 1.2, -1.4][i] + [-5, 1, 6][i] * m}deg)`, boxShadow: '0 20px 40px rgba(40,20,5,0.45)'}}>
 						<div style={{position: 'relative', width: '100%', height: '100%', overflow: 'hidden'}}><Clip name={p.clip} dur={dur} grade="none" startAt={p.startAt} from={p.from ?? [1, 0, 0]} to={p.from ?? [1.06, 0, 0]} /></div>
 					</div>
 				);
@@ -419,7 +422,7 @@ export const EndCard: React.FC<{dur: number; cardAt: number}> = ({dur, cardAt}) 
 				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 54, color: C.oursLit, letterSpacing: 10, marginTop: 12, opacity: tw(f, 134, 150, 0, 1)}}>STAY PRACTICAL</div>
 			</div>
 			<div style={{position: 'absolute', left: 150, top: 200, width: 1010, height: 600, background: '#fffaf0', padding: 16, boxSizing: 'border-box', transform: `rotate(-1deg) translateY(${(1 - c) * 60}px)`, opacity: c, boxShadow: '0 30px 60px rgba(0,0,0,0.6)'}}>
-				<div style={{position: 'relative', width: '100%', height: '100%', overflow: 'hidden'}}><Clip name="kv_swap" dur={dur} grade="none" from={[1, 0, 0]} to={[1.05, 0, 0]} /></div>
+				<div style={{position: 'relative', width: '100%', height: '100%', overflow: 'hidden'}}><Clip name="kv_swap" dur={dur} grade="none" startAt={4} from={[1, 0, 0]} to={[1.05, 0, 0]} /></div>
 			</div>
 			<div style={{position: 'absolute', left: 1235, top: 250, width: 580, opacity: c}}>
 				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 40, letterSpacing: 5, color: C.oursLit}}>ALSO ON THE LIST</div>

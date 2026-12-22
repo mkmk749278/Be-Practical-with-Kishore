@@ -9,8 +9,15 @@ return_path: English/tejas-radar/handoff/from_gemini_cut-audit.md
 # Request for Gemini: cut-audit, tejas-radar
 
 ## Files in Drive to inspect
-- 720p review cut: <fill: Drive link>
-- Narration: <fill: Drive link to narration.md>
+- 720p review cut: https://drive.google.com/file/d/1lmh0LiSSIoaACkRIJ0OPb6Ytgi-ejZdA/view (tejas-radar_r02_720p.mp4, 6:06, 186 MB)
+- Narration as spoken, with times: https://drive.google.com/file/d/19lPVL_NM6xNhq_ebBMu882Sy3I5PP4yQ/view (captions.en.srt)
+- Every fact, with its source (second viewing only): https://drive.google.com/file/d/1RDTkD23yuhbDfgk5uXXOhjySxSryIUz6/view (claims.csv)
+- Our Kaveri film, to compare with: https://youtu.be/L5tZO5guya8
+
+The film's promise: title "India Built a Tejas Radar. Why Fly Israel's?", thumbnail words "NOT OURS?". It is part of a list
+we keep across films, "India's missing parts": the Kaveri engine film came before it.
+**Already found by us and fixed for the next cut, so skip them:** 5:14 the empty page before the list; 5:16 a white strip in
+the middle photo; 5:20 to 5:25 the list page empty under its three headings.
 
 ## Specific checks requested
 Play the whole cut with sound, twice: first as a viewer, then with the narration beside you. Words and voice are approved

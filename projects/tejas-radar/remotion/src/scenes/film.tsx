@@ -202,7 +202,7 @@ const KAV: LP = {name: 'Kaveri engine', sub: 'its turn in a Tejas', col: 1, at: 
 const H0: [number, number, number] = [-90, -90, -90];
 const list: Part = {
 	shots: [
-		mk(w0(96, 'list') - 20, 'led1', (d) => <Ledger dur={d} titleAt={rel(w0(96, 'parts') - 20, w0(96, 'list') - 20)} heads={[rel(s0(98), w0(96, 'list') - 20), rel(s0(99), w0(96, 'list') - 20), rel(s0(100), w0(96, 'list') - 20)]} parts={[]} photos={{at: rel(w0(96, 'parts') - 10, w0(96, 'list') - 20), out: rel(s0(98) - 44, w0(96, 'list') - 20), items: [{clip: 'kv_bay', startAt: 4}, {clip: 'kv_swap', from: [1.35, -160, -60]}, {clip: 'ds_plate'}]}} />, {tag: ''}),
+		mk(w0(96, 'list') - 20, 'led1', (d) => <Ledger dur={d} titleAt={4} heads={[rel(s0(98), w0(96, 'list') - 20), rel(s0(99), w0(96, 'list') - 20), rel(s0(100), w0(96, 'list') - 20)]} parts={[]} photos={{at: 26, out: rel(s0(98) - 44, w0(96, 'list') - 20), items: [{clip: 'kv_bay', startAt: 4}, {clip: 'kv_swap', startAt: 4.6}, {clip: 'ds_plate'}]}} />, {tag: ''}),
 		ft(s0(101), 'kv_bay', {startAt: 4}),
 		mk(s0(102) - 14, 'led2', (d) => <Ledger dur={d} heads={H0} parts={[{...ENG, at: rel(s0(102), s0(102) - 14)}]} ox="20% 45%" z={[1, 1.07]} />, {tag: ''}),
 		ft(s0(103), 'kv_swap', {startAt: 2.5}),
