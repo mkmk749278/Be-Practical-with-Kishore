@@ -493,6 +493,12 @@ holds is a stronger open loop than a fact they don't know yet.
   Tejas and Arjun themselves (`projects/channel-research/2026-12-22/`). Nothing is promised as "next" unless it is locked (the carrier film promised a
   submarine that never came next).
 
+- **The list is our continuity** (Claude as admin, 22 DEC 2026; `projects/channel-research/series_list.md`): each film ends by placing its part in one of three columns (can't make
+  yet; made, but waiting; working) or moving one. *Why:* it gives the viewer a clear answer at the end, a reason to return, and one story across the films.
+- **Continuity, interest and satisfaction are Claude's to solve** (owner, 22 DEC: "you need to use your creativity in this areas… treat yourself as admin"):
+  never send the owner questions for story material. Kishore's warmth comes from humour, the viewer's own life and honest research reactions; still no invented
+  memory, job or family (that would mislead viewers). The owner's gates stay.
+
 ### 6.2 Words and rhythm
 - **Simple, warm Indian English, English only** (owner, 2026-11-09): pay, money, heat, steel, crack; "about", "but",
   "so". A technical word only when it is the subject, said once with its plain meaning. Lakh, crore, rupees. One idea

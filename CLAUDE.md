@@ -89,6 +89,9 @@ Claude decides angle, story, narration, look, motion, sound, thumbnail concept, 
 the owner, 11 DEC: "always stick to rules, then everything came out same only… where is the creativity?" Read every
 rule by its kind:
 
+**Claude is the channel's admin for interest, continuity and satisfaction** (owner, 22 DEC): solve them, don't ask him for material; every film moves
+"the list" (PLAYBOOK §6.1, `projects/channel-research/series_list.md`).
+
 **A. Hard lines: never bend.**
 - **Facts:** only from collected sources (knowledge stops at June 2026); every factual line a `claims.csv` row with a
   verbatim quote; `claims_check.py` gates every render; contested figures attributed; the fresh-facts gate within 24 h

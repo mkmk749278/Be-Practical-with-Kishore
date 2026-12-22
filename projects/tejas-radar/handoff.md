@@ -36,3 +36,4 @@
 - **v16 (vo.txt)** ties the film to the engine and Kaveri films (Gemini's channel-feel report, checked in `projects/channel-research/2026-12-22/gemini_channel-feel_check.md`).
   Five questions asked to the owner; his answers go in, then he records once. NOT approved.
 - Owner, 22 DEC: "Ok proceed" with no answers to the five questions: v16 goes to a second listening take without a personal line; nothing invented. Narration and audio are approved together by ear.
+- **v17**: owner, 22 DEC: "you need to use your creativity in this areas… treat yourself as admin". The list ending and the early train added; replaces v16 for the listening take. Not approved; not heard by Gemini.
