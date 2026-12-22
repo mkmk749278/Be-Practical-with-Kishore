@@ -5,7 +5,10 @@
   `1kgPVa1tmfOgvReF2Ae8NTpmM5v-Sdrta`, repo `1V8kaMYZdOhj5Ah0hs6lWjvE4joW-_1Q2`, thumbnails `1EuinHtAewt3Nrsbp7PZ9os6aX6hWzGkO`).
 - Titles tried in `fit_check.py`: "India's 83 Tejas Jets Fly With Israel's Radar" 6/6 (but none is delivered yet, so "Fly"
   may mislead), "83 Tejas Jets, Not One With India's Radar" 6/6, "India Built a Tejas Radar. Why Fly Israel's?" 5/6.
+- **22 DEC ~12:25 PM IST:** Gemini's research checked (`review/gemini_research_check.md`); 31 claims, every quote matched to its
+  source; `plan.md` v1 written; Gemini `thumbnail` request (with an attack on the plan) prepared.
 ## Next, in order
-1. Check Gemini's answer against originals; `claims.csv`; decide whether the radar story is sourced well enough.
-2. `plan.md` (bet, spine, title, thumbnails), Gemini `thumbnail` handoff, then the owner's gate.
-3. Release at 11:00 AM IST, alone, only once the last film has peaked.
+1. Thumbnails and the plan attack back: check, fix, `thumb_finish.py`; **the owner approves plan, title and thumbnails.**
+2. Close the open claims listed at the end of `plan.md`.
+3. After approval: media-scout, then the narration, opening first.
+4. Release at 11:00 AM IST, alone, only once the last film has peaked.
