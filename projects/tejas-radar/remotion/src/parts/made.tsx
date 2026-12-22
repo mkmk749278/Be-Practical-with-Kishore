@@ -56,7 +56,7 @@ export const Stamp: React.FC<{at: number; text: string; x: number; y: number; si
 /** a small Tejas from above (our drawing), nose up */
 export const Jet: React.FC<{w: number; color: string; stroke?: string; op?: number; nose?: string}> = ({w, color, stroke, op = 1, nose}) => (
 	<svg width={w} height={w * 1.25} viewBox="0 0 80 100" style={{opacity: op, display: 'block', overflow: 'visible'}}>
-		<path d="M40 2 L44 26 L45 44 L76 74 L76 82 L46 76 L45 86 L54 94 L54 98 L40 95 L26 98 L26 94 L35 86 L34 76 L4 82 L4 74 L35 44 L36 26 Z" fill={color} stroke={stroke ?? 'none'} strokeWidth={stroke ? 3 : 0} strokeLinejoin="round" />
+		<path d="M40 2 L44 26 L46 40 L76 82 L76 89 L50 90 L47 97 L33 97 L30 90 L4 89 L4 82 L34 40 L36 26 Z" fill={color} stroke={stroke ?? 'none'} strokeWidth={stroke ? 3 : 0} strokeLinejoin="round" />
 		{nose ? <path d="M40 0 L45 28 L35 28 Z" fill={nose} /> : null}
 	</svg>
 );
@@ -383,7 +383,7 @@ export const Ledger: React.FC<{dur: number; heads: [number, number, number]; par
 };
 
 /** spoken words on a clip, big, for a question put to the viewer or a quote */
-export const Words: React.FC<{at: number; text: string; sub?: string; size?: number; y?: number; quote?: boolean}> = ({at, text, sub, size = 96, y = 760, quote}) => {
+export const Words: React.FC<{at: number; text: string; sub?: string; size?: number; y?: number; quote?: boolean}> = ({at, text, sub, size = 96, y = 700, quote}) => {
 	const f = useCurrentFrame();
 	const k = tw(f, at, at + 20, 0, 1, ez.arrive);
 	return (
@@ -401,7 +401,7 @@ export const SubscribePill: React.FC<{at: number; press: number}> = ({at, press}
 	const p = useSpring(at);
 	const pr = useSpring(press, 260, 16);
 	return (
-		<div style={{position: 'absolute', left: 190, bottom: 130, transform: `translateY(${(1 - p) * 32}px)`, opacity: p, display: 'flex', alignItems: 'center', gap: 16, padding: '10px 14px 10px 12px', borderRadius: 999, background: 'rgba(20,12,7,0.92)', border: '2px solid rgba(238,243,248,0.16)'}}>
+		<div style={{position: 'absolute', left: 190, bottom: 232, transform: `translateY(${(1 - p) * 32}px)`, opacity: p, display: 'flex', alignItems: 'center', gap: 16, padding: '10px 14px 10px 12px', borderRadius: 999, background: 'rgba(20,12,7,0.92)', border: '2px solid rgba(238,243,248,0.16)'}}>
 			<Img src={staticFile('brand/logo_square.png')} style={{width: 52, height: 52, borderRadius: 999}} />
 			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 30, color: C.ink, letterSpacing: 0.8, whiteSpace: 'nowrap'}}>BE PRACTICAL WITH KISHORE</div>
 			<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 30, letterSpacing: 1.5, padding: '10px 22px', borderRadius: 999, color: pr > 0.5 ? C.ink : '#0d1117', background: pr > 0.5 ? '#ff3b3b' : C.ink}}>SUBSCRIBE</div>

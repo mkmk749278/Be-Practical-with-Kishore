@@ -4,13 +4,6 @@ nk_line	footage/01_YfQNVWn8aIc.mp4	131.25	134.0	1520:855:200:0	DD India: workers
 nk_taxi	footage/01_YfQNVWn8aIc.mp4	44.00	47.55	1520:855:400:0	DD India: the first Nashik Mk1A rolls
 nk_salute	footage/01_YfQNVWn8aIc.mp4	52.0	56.0	1520:855:200:0	DD India: water salute
 nk_pilot	footage/01_YfQNVWn8aIc.mp4	139.05	143.4	1520:855:200:0	DD India: the pilot climbs in
-aw_head	footage/02_4ss01xKvDYQ.mp4	5.0	9.5		a Tejas head on
-aw_head2	footage/02_4ss01xKvDYQ.mp4	18.0	22.5		the same jet, later
-aw_cock	footage/02_4ss01xKvDYQ.mp4	37.0	41.5		cockpit and nose
-aw_nose	footage/02_4ss01xKvDYQ.mp4	58.0	62.5		nose, side on
-aw_walk	footage/02_4ss01xKvDYQ.mp4	78.5	83.0		two pilots walk past the jet
-aw_go	footage/02_4ss01xKvDYQ.mp4	91.0	95.0		take-off
-aw_climb	footage/02_4ss01xKvDYQ.mp4	96.0	97.7		climb
 as_gold	footage/05_yOY7l-wDv7w.mp4	47.0	50.5		Astra Microwave: gold radio modules, then the blue test chamber
 as_room	footage/05_yOY7l-wDv7w.mp4	87.00	90.36		Astra Microwave: the assembly room, young engineers at the bench
 as_meet	footage/05_yOY7l-wDv7w.mp4	95.0	97.65		Astra Microwave: a meeting at the company
@@ -39,6 +32,33 @@ a4_table	footage/04_IvTc_YSSmjk.mp4	225.8	228.6		Astra Microwave: three people a
 a4_cham	footage/04_IvTc_YSSmjk.mp4	142.16	144.60		Astra Microwave: a test chamber closed
 ds_talk	footage/06_qqCBUsl4wCI.mp4	438.0	442.5		Tarmak: B K Das beside a Tejas model
 ds_model	footage/06_qqCBUsl4wCI.mp4	191.0	195.5		Tarmak: Das and the Tejas display
-aw_side	footage/02_4ss01xKvDYQ.mp4	66.5	71.0		Aviation Wall: a Tejas rolls, side on
-aw_rear	footage/02_4ss01xKvDYQ.mp4	49.6	52.0		Aviation Wall: a Tejas from behind
-aw_crew	footage/02_4ss01xKvDYQ.mp4	26.0	30.0		Aviation Wall: ground crew around a Tejas
+dn_roll	footage/02_wpQBMj0PZwk.mp4	10.6	14.6	1536:864:192:200	Doordarshan: Tejas rolls down the runway, Aero India 2023
+dn_climb	footage/02_wpQBMj0PZwk.mp4	318.2	322.9	1440:810:240:120	Doordarshan: a Tejas climbs, vapour off its wings
+dn_high	footage/02_wpQBMj0PZwk.mp4	312.3	317.0	1200:675:420:200	Doordarshan: the same climb, earlier
+dn_up	footage/02_wpQBMj0PZwk.mp4	222.0	225.6	1536:864:192:150	Doordarshan: straight up
+dn_turn	footage/02_wpQBMj0PZwk.mp4	139.0	143.7	1200:675:360:120	Doordarshan: a hard turn
+dn_land	footage/02_wpQBMj0PZwk.mp4	479.5	481.8		Doordarshan: wheels down, coming in
+dn_touch	footage/02_wpQBMj0PZwk.mp4	483.4	487.9		Doordarshan: touchdown
+dn_chute	footage/02_wpQBMj0PZwk.mp4	488.0	492.6	1440:810:240:200	Doordarshan: the brake parachute opens
+mj_front	footage/01_YFxRKBwyBOc.mp4	34.3	36.45	1492:840:200:0	DD India: a Tejas head on in the air
+mj_top	footage/01_YFxRKBwyBOc.mp4	36.7	38.95	1492:840:200:0	DD India: a Tejas over fields
+mj_bank	footage/01_YFxRKBwyBOc.mp4	39.15	41.2	1492:840:380:0	DD India: a Tejas banks, missiles under the wing
+mj_miss	footage/01_YFxRKBwyBOc.mp4	45.2	48.2	1492:840:100:0	DD India: a Tejas fires a missile
+mj_hal	footage/01_YFxRKBwyBOc.mp4	51.6	53.6	1492:840:320:0	DD India: the HAL sign
+mj_three	footage/01_YFxRKBwyBOc.mp4	55.8	58.55	1492:840:200:0	DD India: three Tejas in cloud
+mj_trio	footage/01_YFxRKBwyBOc.mp4	58.75	60.9	1492:840:100:0	DD India: three Tejas over land
+mj_head3	footage/01_YFxRKBwyBOc.mp4	61.1	63.25	1492:840:200:0	DD India: three Tejas head on
+mj_form	footage/01_YFxRKBwyBOc.mp4	65.3	69.55	1492:840:200:0	DD India: three Tejas stacked
+mj_hang	footage/01_YFxRKBwyBOc.mp4	70.3	72.5	1492:840:428:0	DD India: a Tejas in the HAL hangar
+mj_over	footage/01_YFxRKBwyBOc.mp4	81.1	82.45	1492:840:320:0	DD India: a Tejas from above, HAL hangar
+mj_rise	footage/01_YFxRKBwyBOc.mp4	87.4	92.1	1492:840:300:0	DD India: a Tejas climbs
+mj_blue	footage/01_YFxRKBwyBOc.mp4	92.75	94.5	1492:840:428:0	DD India: a Tejas side on
+mj_belly	footage/01_YFxRKBwyBOc.mp4	94.8	98.7	1492:840:428:0	DD India: a Tejas rolls over
+mj_work1	footage/01_YFxRKBwyBOc.mp4	101.65	104.2	1492:840:300:0	DD India: technicians inside an open Tejas nose
+mj_work2	footage/01_YFxRKBwyBOc.mp4	104.35	106.05	1492:840:428:0	DD India: a technician, Tejas on his shirt
+mj_work3	footage/01_YFxRKBwyBOc.mp4	106.2	108.35	1492:840:100:0	DD India: a technician wires a fuselage
+mj_line	footage/01_YFxRKBwyBOc.mp4	108.55	111.2	1492:840:300:0	DD India: a Tejas on the line
+mj_hall	footage/01_YFxRKBwyBOc.mp4	148.65	151.95	1492:840:200:0	DD India: a Tejas nose in the hall
+mj_side	footage/01_YFxRKBwyBOc.mp4	156.45	157.5	1492:840:100:0	DD India: a Tejas above cloud
+mj_nose	footage/01_YFxRKBwyBOc.mp4	140.45	141.7	1492:840:0:0	DD India: a Tejas nose with its probe
+ds_face	footage/06_qqCBUsl4wCI.mp4	374.0	378.0	800:450:1080:470	Tarmak: Uttam's plate, no speaker in the picture

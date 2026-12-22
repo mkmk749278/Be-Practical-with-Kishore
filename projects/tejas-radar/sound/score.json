@@ -9,7 +9,7 @@
   {
    "track": "Curious Pulse",
    "from": 0,
-   "to": "s:13-0.4",
+   "to": "s:13+0.9",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.4,
@@ -18,7 +18,7 @@
   {
    "track": "The Boardroom",
    "from": "s:13-0.6",
-   "to": "s:38-0.3",
+   "to": "s:38+0.9",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.4,
@@ -27,7 +27,7 @@
   {
    "track": "The Verdict",
    "from": "s:38-0.6",
-   "to": "s:53+1.2",
+   "to": "s:56+0.2",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.4,
@@ -36,7 +36,7 @@
   {
    "track": "The Mechanism",
    "from": "s:56-0.4",
-   "to": "s:77-0.6",
+   "to": "s:77+0.9",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.4,
@@ -45,7 +45,7 @@
   {
    "track": "Aftermath",
    "from": "s:77-0.8",
-   "to": "s:90-0.4",
+   "to": "s:90+0.9",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.4,
@@ -54,7 +54,7 @@
   {
    "track": "Built on Bharat",
    "from": "s:90-0.6",
-   "to": "s:97-0.4",
+   "to": "s:97+0.9",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.4,
@@ -63,7 +63,7 @@
   {
    "track": "Dawn of an Empire",
    "from": "s:97-0.7",
-   "to": "s:114+7.5",
+   "to": "s:114+9.0",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 1.4,
@@ -84,6 +84,20 @@
    "what": "room",
    "gain_db": -46,
    "why": "the hangar again, for the beam"
+  },
+  {
+   "from": "s:11",
+   "to": "s:62",
+   "what": "room",
+   "gain_db": -50,
+   "why": "never digital silence between lines (cut audit r02)"
+  },
+  {
+   "from": "s:69",
+   "to": "s:114+9.0",
+   "what": "room",
+   "gain_db": -50,
+   "why": "the same"
   }
  ],
  "suckouts": [

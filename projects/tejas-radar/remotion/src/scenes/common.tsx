@@ -4,7 +4,7 @@ import {Clip, Credit, Honesty, type Grade} from '../parts/kit';
 
 // Shot-list helpers. Every shot starts on its word (timing.ts); tags and credits ride outside the camera move.
 const CR: Record<string, string> = {
-	nk: 'VIDEO: DD INDIA', aw: 'VIDEO: AVIATION WALL · YOUTUBE', as: 'VIDEO: ASTRA MICROWAVE', sn: 'VIDEO: PTI', bh: 'VIDEO: NDTV', rk: 'VIDEO: NEWS9', ds: 'VIDEO: TARMAK MEDIA HOUSE', dx: 'VIDEO: BUSINESS TODAY', a4: 'VIDEO: ASTRA MICROWAVE', pm: 'VIDEO: NARENDRA MODI · YOUTUBE', pi: 'VIDEO: PIB INDIA', ha: 'VIDEO: DD INDIA',
+	nk: 'VIDEO: DD INDIA', dn: 'VIDEO: DOORDARSHAN', mj: 'VIDEO: DD INDIA', as: 'VIDEO: ASTRA MICROWAVE', sn: 'VIDEO: PTI', bh: 'VIDEO: NDTV', rk: 'VIDEO: NEWS9', ds: 'VIDEO: TARMAK MEDIA HOUSE', dx: 'VIDEO: BUSINESS TODAY', a4: 'VIDEO: ASTRA MICROWAVE', pm: 'VIDEO: NARENDRA MODI · YOUTUBE', pi: 'VIDEO: PIB INDIA', ha: 'VIDEO: DD INDIA',
 };
 export const ILL = 'OUR ILLUSTRATION';
 export const ILLV = 'ILLUSTRATIVE FOOTAGE';
