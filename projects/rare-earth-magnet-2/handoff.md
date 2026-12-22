@@ -6,10 +6,12 @@
 - **Drive token refused** (`unauthorized_client`; the radar's 13 DEC note says a one-hour token was pasted). Folder,
   brief and request went up through the Drive connector. Not done: the radar push (its files are read-only to the
   connector; our notes wait in `projects/radar/where_we_are.md`) and the Drive text backup of the last two films.
+- **22 DEC ~11:50 AM IST:** Gemini's research in and checked (`review/gemini_research_check.md`); M01–M22 confirmed against
+  the original PDFs, M23–M24 open. `research/landscape.md` and `plan.md` v1 written. Gemini `thumbnail` handoff sent
+  (with a review of the plan). **Waiting: thumbnails, then the owner approves plan, title and thumbnails.**
 
 ## Next, in order
-1. Gemini `research` reply → `review/gemini_research_check.md`; meanwhile our own primary sources: the PIB release on the
-   plant, the Rajya Sabha reply of 2 APR 2026, the MHI tender (clause 3.1) and pre-bid answers (June 2026).
-2. `research/landscape.md` and `claims.csv`.
-3. Plan with the bet, title and three thumbnails → **owner approves**.
+1. Thumbnails back → check, `thumb_finish.py` → the owner's gate.
+2. Close M23 and M24, the powder's colour and the process numbers from papers or handbooks.
+3. After approval: media-scout, then the narration, opening first.
 4. Release at 11:00 AM IST, alone, only once the last film has peaked.
