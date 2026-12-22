@@ -22,3 +22,8 @@ Checked: every aircraft on screen is a Tejas; names, titles and credits are righ
 366.30 s, no flash, -14.0 LUFS, peak -2.3 dBFS. Sent to the Gemini pool for the cut audit 22 DEC.
 Found by us, fixed for r03: 5:14 empty page (the title is there at once, photos from "list"); 5:16 white strip in the middle photo and no engine in it
 (a later moment of the shot); 5:20 to 5:25 page empty under the headings (the photos stay as an unsorted pile); the end card opened on bare floor (now the engine rolls in).
+
+## r05 (22 DEC, sent to the owner)
+366.30 s, -14.0 LUFS, -2.4 dBFS, no flash; the "short" flags are the fast fly-test-fix run and dissolves. Whole film looked at in stills
+every 2 s (r04) and the changed part again (r05). Fixed on the way: Doordarshan clips padded from 25 to 30 fps (stutter), a half-empty
+deadline page, a 0.2 s glimpse of a second scene at 3:31. Real 57%, drawn 28%, 3D 14%; no clip more than twice.
