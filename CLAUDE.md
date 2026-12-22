@@ -28,7 +28,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Scheduled:** tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?", `xsnK2nqPmI0`, public 23 DEC 11:00 AM IST; owner approved
   the cut, the 4K and the slot 22 DEC). Handover news check before the slot, comment at the slot, Studio checks at 24 h, 7 d and 28 d
   (`projects/tejas-radar/handoff.md`). **1,050 subscribers on 22 DEC: past the 1,000 goal.**
-- **Next film:** **rare-earth-magnet-2**
+- **Next film:** **navy-minesweeper** (owner, 22 DEC: a defence bottleneck and where the mistake was made; brief done, Gemini research
+  requested on PR #84; `projects/navy-minesweeper/brief.md`; runner-up: Bofors drawings to Dhanush). Then **rare-earth-magnet-2**
   (plan v1 and thumbnails made, not yet checked or approved; `projects/rare-earth-magnet-2/handoff.md`).
 - **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
   motherboard → Tejas engine sequel (7–8 min test; moved up 12 DEC for the Kaveri-on-Tejas wave) → rare earth sequel →

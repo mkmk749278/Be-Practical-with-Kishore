@@ -47,6 +47,7 @@ Android app → GitHub Actions + the existing Play Console. Timer or watcher →
 
 **Decisions log (newest first; date, decision, why):**
 - 22 DEC ~6:40 PM IST, BPK: Be Practical now uses the shared Gemini pool (owner, 22 DEC: "all gemini accounts work together"): a request/answer pair per task (`to_gemini_<task>.md` / `from_gemini_<task>`), no handoff emails either way, our rules sent to Drive with each request. The other film repos that still print a `[GEMINI-HANDOFF]` email should drop it too, or two Geminis can do the same job.
+- 22 DEC ~11 PM IST, BPK: owner: next film "mostly defence side bottle necks… where actually did mistake": Claude picked `navy-minesweeper` (no minesweeper since 2019; Hormuz mines live); rare earth sequel waits.
 - 22 DEC ~10:30 PM IST, BPK: owner approved the tejas-radar cut and 4K and said "Schedule": `xsnK2nqPmI0`, public 23 DEC 11:00 AM IST, ahead of the first Mk1A handover expected by the end of December.
 - 22 DEC ~12:00 PM IST, BPK: owner: "Yes, proceed with the Tejas radar film next": `tejas-radar` before the rare earth sequel, which waits (WATCHING) with plan v1 and thumbnails.
 - 22 DEC ~11:45 AM IST, BPK: owner: the phone motherboard film failed, "proceed to next video": rare earth magnet sequel started (`rare-earth-magnet-2`, slate #3; the Hyderabad plant opened 14 DEC).
@@ -88,7 +89,7 @@ and what they did better this week, and one upgrade for today.
   720p cut for the owner. 22 DEC: 1,050 subscribers, 260,328 views, 28 videos. Series "India's Missing Parts" locked.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · ACTING (22 DEC) tejas-radar scheduled, public 23 DEC 11:00 AM IST, `xsnK2nqPmI0` · NEW (22 DEC) after it: rare-earth-magnet-2 · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
+- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · ACTING (22 DEC) tejas-radar scheduled, public 23 DEC 11:00 AM IST, `xsnK2nqPmI0` · ACTING (22 DEC) navy-minesweeper, research with Gemini · WATCHING (22 DEC) rare-earth-magnet-2, after it · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
   13 DEC 11:00 AM IST; Studio checks at 24 h, 7 d, 28 d due · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
