@@ -1,0 +1,87 @@
+{
+ "title": "India's ₹91,000 Cr Chip Fab. Why Only 28 nm?",
+ "title_alternatives": [
+  "India's Chip Fab Stops at 28 nm. Here's Why",
+  "The Light That Stops India's Chip Fab"
+ ],
+ "title_history": [
+  {
+   "date": "2026-11-29",
+   "title": "India's ₹91,000 Cr Chip Fab. Why Only 28 nm?",
+   "why": "plan lock, owner"
+  }
+ ],
+ "thumbnails": {
+  "main": "youtube/thumb_main.jpg",
+  "challengers": [
+   "youtube/thumb_alt1.jpg",
+   "youtube/thumb_alt2.jpg"
+  ],
+  "sources": "our 4K Cycles render of the wafer and the violet wall (ILLUSTRATION); words: 28 NM WALL / WHY NOT THIS? / ONLY 28 NM?"
+ },
+ "description": "India has approved more than ₹1,64,000 crore of chip plants. The one that prints silicon, Tata's fab at Dholera in Gujarat, starts at 90 nanometres and stops at 28, while the processor in your phone is printed at 3.\n\nNot money, not talent: the colour of light, and the one machine in the world that makes the finer colour. And why the old light is not the end of India's story.\n\nThe date to watch: mid-2028, the first commercial wafer out of Dholera.\n\n0:00 The wall\n0:49 The floor plan\n1:42 One step behind, once\n3:12 The colour of light\n5:57 Then buy one\n7:25 Where thick light rules\n8:47 What it means\n9:27 The next wall",
+ "chapters": [
+  {
+   "t": "0:00",
+   "name": "The wall"
+  },
+  {
+   "t": "0:49",
+   "name": "The floor plan"
+  },
+  {
+   "t": "1:42",
+   "name": "One step behind, once"
+  },
+  {
+   "t": "3:12",
+   "name": "The colour of light"
+  },
+  {
+   "t": "5:57",
+   "name": "Then buy one"
+  },
+  {
+   "t": "7:25",
+   "name": "Where thick light rules"
+  },
+  {
+   "t": "8:47",
+   "name": "What it means"
+  },
+  {
+   "t": "9:27",
+   "name": "The next wall"
+  }
+ ],
+ "playlist": {
+  "id": "PLYqsLgsTPCfg",
+  "title": "Practical India | Hard Truths, Simply Explained"
+ },
+ "slot_ist": "owner schedules in Studio (1 DEC: upload Private, owner picks the time)",
+ "category_id": "28",
+ "default_language": "en",
+ "default_audio_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": false,
+ "tags": [
+  "India semiconductor",
+  "Dholera fab",
+  "Tata Electronics",
+  "PSMC",
+  "28 nm",
+  "chip fab India",
+  "ASML",
+  "EUV lithography",
+  "DUV lithography",
+  "SCL Mohali",
+  "Micron Sanand",
+  "India Semiconductor Mission",
+  "Semicon India",
+  "Be Practical with Kishore"
+ ],
+ "captions": "youtube/india-chip-fab-wall.en.srt",
+ "pinned_comment": "Thank you for staying with me till the end.\n\nYou might ask me, Kishore, why not simply build our own scanner? Even ASML, the one company in the world that makes the finest one, does not build it alone. Its mirrors come from Zeiss in Germany, polished so smooth that if one were as big as Rajasthan, its tallest bump would be about a tenth of a millimetre. That is decades of work, not one budget line. Dholera's job is different: to print the chips our cars, hospitals and radars actually use.\n\nOne fact to keep: SCL Mohali, the plant that burned in 1989, makes the Vikram processor that flies in ISRO's launch vehicles, and Chandrayaan-3's lander carried an Indian-made camera chip.\n\nSo tell me honestly. Should India learn on the old light first, or race straight for 2 nanometres?\n\nAnd in mid-2028, when the first commercial wafer leaves Dholera, I want you here with me. Subscribe, so you are.",
+ "pinned_reply": "The sources for this film:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2311220\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2333716\nhttps://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2311726\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2233998\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2108602\nhttps://www.livemint.com/industry/manufacturing/tata-electronics-resorts-to-older-tech-to-launch-its-chip-foray-11784268461622.html\nhttps://m.economictimes.com/tech/newsletters/morning-dispatch/tata-electronics-hits-a-wall-at-dholera-blinkits-fresh-funding/articleshow/125602499.cms\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2261878\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2239608\nhttps://theprint.in/past-forward/india-semiconductor-dream-scl-mohali-fire/3038850/\nhttps://www.asml.com/en/products/euv-lithography-systems\nhttps://www.asml.com/en/products/duv-lithography-systems/twinscan-nxt2050i\nhttps://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/euv-lithography.html\nhttps://www.destatis.de/EN/Themes/Economic-Sectors-Enterprises/Agriculture-Forestry-Fisheries/Land-Use/Tables/areas-laender.html\nhttps://download.intel.com/newsroom/archive/2025/en-us-2021-12-21-euv-the-most-precise-complex-machine-at-intel.pdf\nhttps://counterpointresearch.com/en/insights/smartphone-soc-node-transition-accelerates-2nm-race-begins-as-54nm-goes-mainstream\nhttps://www.tomshardware.com/tech-industry/firm-predicts-it-will-cost-dollar28-billion-to-build-a-2nm-fab-and-dollar30000-per-wafer-a-50-percent-increase-in-chipmaking-costs-as-complexity-rises\nhttps://www.bis.gov/media/documents/section-9904-report-final-20231221.pdf\nhttps://www.techinsights.com/blog/chinas-smic-plays-7-nm-card\nhttps://www.advancedenergy.com/getmedia/346f4ecd-3a42-4219-9a93-0a1ae94b64e5/en-lv-semi-F47-0706-compliance-voltage-sag-immunity.pdf\nhttps://www.businesstoday.in/india/story/this-is-a-ruinous-race-to-get-into-now-raghuram-rajan-says-india-has-more-pressing-needs-than-chips-423556-2024-03-31\nhttps://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5316_eCXRno.pdf?source=lsapps\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2014078\nhttps://www.osha.gov/nanotechnology\nhttps://www.mediatek.com/press-room/mediateks-dimensity-9400-flagship-soc-offers-extreme-performance-and-efficiency-for-the-latest-ai-experiences\nhttps://www.outlookbusiness.com/corporate/tata-electronics-sends-200-personnel-to-taiwan-for-psmc-training-as-91000cr-dholera-fab-advances\nhttps://www.intel.com/content/www/us/en/support/articles/000097598/processors.html\nhttps://tomshardware.com/tech-industry/asml-partners-with-tata-electronics-to-equip-indias-first-commercial-semiconductor-fab\nhttps://www.tataelectronics.com/semiconductor-fab\nhttps://www.autocarpro.in/news/tata-electronics-signs-seven-mous-including-nexperia-fujifilm-134785\nhttps://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm\nhttps://www.business-standard.com/industry/news/ai-data-centres-add-26-3-gw-india-power-demand-fy32-govt-126072900236_1.html\nhttps://www.downtoearth.org.in/energy/heatwaves-rooftop-solar-and-data-centres-force-rethink-of-indias-power-sector-planning",
+ "end_screen": "the phwr-700 film (0BgAi3dGfl0) and the playlist; set in Studio (the API cannot)"
+}
