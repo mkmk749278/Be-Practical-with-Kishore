@@ -35,3 +35,4 @@
 - Our comments (`scripts/yt_comments.py`: 875 from 246 viewers, 25 on two or more films) went to Gemini too, in Drive `handoff/our_comments.md`; kept out of git.
 - **v16 (vo.txt)** ties the film to the engine and Kaveri films (Gemini's channel-feel report, checked in `projects/channel-research/2026-12-22/gemini_channel-feel_check.md`).
   Five questions asked to the owner; his answers go in, then he records once. NOT approved.
+- Owner, 22 DEC: "Ok proceed" with no answers to the five questions: v16 goes to a second listening take without a personal line; nothing invented. Narration and audio are approved together by ear.
