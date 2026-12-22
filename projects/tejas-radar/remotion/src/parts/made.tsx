@@ -192,13 +192,13 @@ export const Squadrons: React.FC<{dur: number; gapAt: number}> = ({dur, gapAt}) 
 export const Shield: React.FC<{dur: number; at: number; stampAt: number}> = ({dur, at, stampAt}) => {
 	const f = useCurrentFrame();
 	const k = tw(f, at, at + 30, 0, 1, ez.arrive);
-	const m = ((f - at) % 110) / 110;
+	const m = ((f + 80) % 110) / 110;
 	return (
 		<Desk dur={dur}>
 			<div style={{position: 'absolute', left: 860, top: 380}}><Jet w={220} color={C.pencil} nose={C.ours} /></div>
 			<svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0}}>
 				<circle cx={970} cy={520} r={300} fill="none" stroke={C.ours} strokeWidth={12} strokeDasharray="34 26" opacity={k} transform={`rotate(${f * 0.25} 970 520)`} />
-				{f > at ? [[260, 250], [1680, 280], [300, 860]].map(([x, y], i) => {
+				{f > 0 ? [[260, 250], [1680, 280], [300, 860]].map(([x, y], i) => {
 					const d = 1 - 0.52 * ez.lin(m);
 					const X = 970 + (x - 970) * d;
 					const Y = 520 + (y - 520) * d;
@@ -224,7 +224,7 @@ export const TrainBoard: React.FC<{dur: number; lateAt: number}> = ({dur, lateAt
 			<AbsoluteFill style={{transform: `scale(${tw(f, 0, dur, 1, 1.09, ez.lin)})`, transformOrigin: '50% 40%'}}>
 				{[430, 1490].map((x) => <div key={x} style={{position: 'absolute', left: x, top: 0, width: 16, height: 190, background: '#33302a'}} />)}
 				<div style={{position: 'absolute', left: 170, top: 190, width: 1580, height: 660, background: '#0a0a0a', border: '14px solid #3a3730', borderRadius: 14, boxShadow: '0 40px 120px rgba(255,150,40,0.12)', fontFamily: F.mono, fontWeight: 700}}>
-					<div style={{display: 'flex', padding: '26px 50px', background: '#17324d', color: C.ink, fontSize: 44, letterSpacing: 4}}><div style={{width: 260}}>TIME</div><div style={{width: 760}}>TRAIN</div><div>STATUS</div></div>
+					<div style={{display: 'flex', padding: '26px 50px', background: '#17324d', color: C.ink, fontSize: 44, letterSpacing: 4}}><div style={{width: 260}}>TIME</div><div style={{width: 760}}>TRAIN</div><div style={{width: 330}}>STATUS</div><div style={{color: '#ffb347'}}>{`05:${String(Math.min(13, 7 + Math.floor(f / Math.max(1, lateAt / 5)))).padStart(2, '0')}`}</div></div>
 					{rows.map((r, i) => (
 						<div key={i} style={{display: 'flex', padding: '34px 50px', fontSize: 68, background: i === 0 ? 'rgba(255,169,61,0.13)' : undefined}}>
 							{cell(r[0], 260, '#ffb347')}{cell(r[1], 760, '#ffb347')}{i === 0 && late ? cell('LATE', 360, '#ff5a43', flip) : cell(r[2], 360, '#7fd08f')}
@@ -325,7 +325,7 @@ export const Loop: React.FC<{dur: number; ats: [number, number, number, number];
 export type Part = {name: string; sub: string; col: 0 | 1 | 2; at: number; from?: 0 | 1 | 2; moveAt?: number; crossAt?: number; color?: string};
 /** THE BET: the list. A ledger page with three columns; each part's slip lands in its column. A slip with `from`
  *  starts there, is crossed out at `crossAt` and moves at `moveAt`. `call`: the last column calls for the slip. */
-export const Ledger: React.FC<{dur: number; heads: [number, number, number]; parts: Part[]; call?: number; titleAt?: number; z?: [number, number]; ox?: string}> = ({dur, heads, parts, call = 1e9, titleAt = 0, z, ox}) => {
+export const Ledger: React.FC<{dur: number; heads: [number, number, number]; parts: Part[]; call?: number; titleAt?: number; z?: [number, number]; ox?: string; photos?: {at: number; out: number; items: {clip: string; startAt?: number; from?: [number, number, number]}[]}}> = ({dur, heads, parts, call = 1e9, titleAt = 0, z, ox, photos}) => {
 	const f = useCurrentFrame();
 	const X = [205, 725, 1245];
 	const names = ['CAN’T MAKE YET', 'MADE, BUT WAITING', 'WORKING'];
@@ -343,6 +343,16 @@ export const Ledger: React.FC<{dur: number; heads: [number, number, number]; par
 						{i ? <div style={{position: 'absolute', left: X[i] - 17, top: 260, width: 4, height: 690 * k, background: C.rule}} /> : null}
 						{i === 2 && f > call ? <div style={{position: 'absolute', left: X[2] + 10, top: 360, width: 470, height: 170, border: `6px dashed ${C.green}`, borderRadius: 10, opacity: 0.35 + pulse * 0.6}} /> : null}
 					</React.Fragment>
+				);
+			})}
+			{photos?.items.map((p, i) => {
+				const t = photos.at + i * 26;
+				const k = tw(f, t, t + 22, 0, 1, ez.arrive);
+				const gone = tw(f, photos.out + i * 5, photos.out + i * 5 + 26, 0, 1, ez.sweep);
+				return f < t || gone >= 1 ? null : (
+					<div key={p.clip} style={{position: 'absolute', left: X[i] + 5, top: 330 + (1 - k) * 60 + gone * 760, width: 480, height: 400, opacity: k, background: '#fffaf0', padding: 14, boxSizing: 'border-box', transform: `rotate(${[-2.2, 1.2, -1.4][i]}deg)`, boxShadow: '0 20px 40px rgba(40,20,5,0.45)'}}>
+						<div style={{position: 'relative', width: '100%', height: '100%', overflow: 'hidden'}}><Clip name={p.clip} dur={dur} grade="none" startAt={p.startAt} from={p.from ?? [1, 0, 0]} to={p.from ?? [1.06, 0, 0]} /></div>
+					</div>
 				);
 			})}
 			{parts.map((p, i) => {

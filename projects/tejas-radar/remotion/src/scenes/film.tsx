@@ -66,24 +66,26 @@ const answers: Part = {
 		ft(s0(33), 'hal_crowd'),
 		mk(s0(34), 'slips', (d) => <Slips dur={d} xs={[rel(w0(34, 'meetings'), s0(34)), rel(w0(34, 'every time'), s0(34)), rel(w0(34, 'slipped'), s0(34))]} />, {tag: ''}),
 		ft(s0(35), 'aw_side'),
-		ft(s0(36), 'nk_open2', {startAt: 0.3, from: [1.12, 0, 20], to: [1.22, 0, 30]}),
+		ft(s0(36), 'nk_open2', {startAt: 0.2, from: [1.12, 0, 20], to: [1.22, 0, 30]}),
 		ft(s0(37), 'nk_pilot'),
 		mk(s0(38), 'squad', (d) => <Squadrons dur={d} gapAt={rel(w0(38, 'one in'), s0(38))} />, {tag: ''}),
 		ft(s0(39), 'sn_a'),
 		ft(s0(40), 'sn_b'),
+		ft(w0(40, 'left') - 30, 'pm_taxi', {from: [1.25, 0, 0], to: [1.4, 60, 0]}),
 		ft(s0(41), 'sn_c'),
 		ft(s0(42), 'a4_table', {tag: ILLV}),
 		mk(s0(43), 'dead2', (d) => (
 			<Desk dur={d} tilt={0.9} z={[1.02, 1.1]}>
-				<Ink at={4} x={960} y={190} align="center" text="Certified by" size={90} hand />
-				<Ink at={rel(w0(43, 'end'), s0(43))} x={960} y={330} align="center" text="END OF 2024" size={190} />
-				<Ink at={rel(w0(43, 'you may'), s0(43))} x={960} y={620} align="center" text="or go ahead without it" size={90} hand />
+				<Ink at={2} x={960} y={120} align="center" text="OUR RADAR" size={110} color={C.ours} />
+				<Ink at={rel(w0(43, 'certified') - 6, s0(43))} x={960} y={262} align="center" text="certified by" size={84} hand />
+				<Ink at={rel(w0(43, 'end'), s0(43))} x={960} y={365} align="center" text="END OF 2024" size={190} />
+				<Ink at={rel(w0(43, 'you may'), s0(43))} x={960} y={625} align="center" text="or go ahead without it" size={90} hand />
 				<Stamp at={rel(w0(44, 'passed'), s0(43))} text="PASSED" x={1360} y={800} size={120} />
 			</Desk>
 		), {tag: ''}),
 		ft(s0(45), 'hero_desk', {startAt: 4.5}),
 		ft(s0(46), 'as_meet', {tag: ILLV}),
-		ft(s0(47), 'aw_head2'),
+		ft(s0(47), 'pib_rear'),
 		ft(s0(48), 'nk_taxi'),
 		mk(s0(49), 'pick', (d) => <TwoLines dur={d} foot="Which one do you pick?" footAt={rel(w0(50, 'which'), s0(49))} a={-60} b={-60} />),
 	],
@@ -127,7 +129,8 @@ const waited: Part = {
 		ft(s0(71), 'a4_wom', {tag: ILLV, startAt: 1.2}),
 		ft(w0(71, 'fly') - 24, 'pib_roll', {startAt: 0.8}),
 		ft(s0(72), 'rk_a'),
-		ft(s0(73), 'aw_crew'),
+		ft(s0(73), 'pm_apron', {from: [1.5, 60, -30], to: [1.62, 60, -30]}),
+		ft(w0(73, 'ready') - 10, 'aw_crew', {from: [1.75, -330, -90], to: [1.85, -340, -90]}),
 		ft(w0(73, 'with some') - 6, 'aw_cock', {startAt: 0.6}),
 		ft(s0(74), 'aw_rear'),
 	],
@@ -160,14 +163,15 @@ const wrong: Part = {
 		ft(w0(80, 'larger') - 50, 'nk_line', {from: [1.4, -200, 40], to: [1.5, -240, 40]}),
 		ft(s0(81), 'bh_c'),
 		ft(s0(83), 'aw_walk', {startAt: 0.6}),
-		ft(s0(85), 'as_rack', {tag: ILLV, startAt: 1.2}),
+		ft(s0(85), 'a4_cham', {tag: ILLV, from: [1.15, 0, 0], to: [1.25, 0, 0]}),
+		ft(w0(85, 'because') - 6, 'as_rack', {tag: ILLV, startAt: 1.45}),
 		ft(s0(86), 'nk_pilot'),
 		ft(s0(87), 'aw_nose'),
 		mk(s0(88), 'again', (d) => <TwoLines dur={d} a={-60} b={-60} foot="Would you still have signed?" footAt={rel(w0(88, 'would'), s0(88))} />),
 		ft(s0(89) - 14, 'aw_head', {startAt: 1}),
 		ft(w0(90, 'Defence') - 10, 'hero_wait', {startAt: 0}),
 		ft(s0(91), 'as_room'),
-		ft(w0(91, 'critical') - 40, 'as_gold'),
+		ft(w0(91, 'critical') - 40, 'as_gold', {startAt: 0.84, rate: 0.45}),
 		ft(w0(91, 'biggest') - 8, 'as_oven'),
 		ft(s0(92) - 14, 'as_mod'),
 		ft(s0(94), 'nk_salute', {startAt: 0.5}),
@@ -198,7 +202,7 @@ const KAV: LP = {name: 'Kaveri engine', sub: 'its turn in a Tejas', col: 1, at: 
 const H0: [number, number, number] = [-90, -90, -90];
 const list: Part = {
 	shots: [
-		mk(w0(96, 'list') - 20, 'led1', (d) => <Ledger dur={d} titleAt={rel(w0(96, 'parts') - 20, w0(96, 'list') - 20)} heads={[rel(s0(98), w0(96, 'list') - 20), rel(s0(99), w0(96, 'list') - 20), rel(s0(100), w0(96, 'list') - 20)]} parts={[]} />, {tag: ''}),
+		mk(w0(96, 'list') - 20, 'led1', (d) => <Ledger dur={d} titleAt={rel(w0(96, 'parts') - 20, w0(96, 'list') - 20)} heads={[rel(s0(98), w0(96, 'list') - 20), rel(s0(99), w0(96, 'list') - 20), rel(s0(100), w0(96, 'list') - 20)]} parts={[]} photos={{at: rel(w0(96, 'parts') - 10, w0(96, 'list') - 20), out: rel(s0(98) - 44, w0(96, 'list') - 20), items: [{clip: 'kv_bay', startAt: 4}, {clip: 'kv_swap', from: [1.35, -160, -60]}, {clip: 'ds_plate'}]}} />, {tag: ''}),
 		ft(s0(101), 'kv_bay', {startAt: 4}),
 		mk(s0(102) - 14, 'led2', (d) => <Ledger dur={d} heads={H0} parts={[{...ENG, at: rel(s0(102), s0(102) - 14)}]} ox="20% 45%" z={[1, 1.07]} />, {tag: ''}),
 		ft(s0(103), 'kv_swap', {startAt: 2.5}),

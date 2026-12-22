@@ -42,11 +42,12 @@ for w in (1, 2, 3):
         a, c, b = m[i - 1], m[i:i + w], m[i + w]
         if c.max() < 0.45 * min(a, b) or c.min() > 2.2 * max(a, b) + 6:
             print(f"FLASH {w} frame(s) at {mm(i)}")
-cuts = [i for i in range(1, len(d)) if d[i] > 12 and d[i] > 4 * np.median(d[max(0, i - 15):i + 16])]
-print("hard cuts:", len(cuts))
+raw = [i for i in range(1, len(d)) if d[i] > 12 and d[i] > 4 * np.median(d[max(0, i - 15):i + 16])]
+cuts = [c for k, c in enumerate(raw) if k == 0 or c - raw[k - 1] > 14]   # one dissolve counts once
+print("cuts and dissolves:", len(cuts))
 for a, b in zip(cuts, cuts[1:]):
-    if b - a < 25:
-        print(f"SHORT {b - a} frames at {mm(a)}")
+    if b - a < 45:
+        print(f"SHORT {b - a} frames at {mm(a)} (or a fast pan)")
 rep = d < 1e-9
 run_ = 0
 for i, r in enumerate(list(rep) + [False]):
@@ -56,11 +57,14 @@ for i, r in enumerate(list(rep) + [False]):
         if run_ >= 12:
             print(f"STILL {run_} identical frames at {mm(i - run_)}")
         run_ = 0
-# judder: every other frame repeated while the picture moves
+# 25 fps footage on a 60 fps timeline repeats about 58% of its frames evenly: only an uneven rhythm is judder
+bad = []
 for i in range(0, len(d) - 60, 60):
     s = d[i:i + 60]
-    if 0.2 < (s < 0.15 * max(s.mean(), 1e-6)).mean() < 0.8 and s.mean() > 0.4:
-        print(f"JUDDER? {mm(i)} ({(s < 0.15 * s.mean()).mean():.0%} of frames near-repeated)")
+    new = np.flatnonzero(s > 0.15 * max(s.mean(), 1e-6))
+    if s.mean() > 0.8 and len(new) > 5 and np.diff(new).max() >= 5:
+        bad.append(f"{mm(i)} ({np.diff(new).max()} frames held)")
+print("uneven motion:", ", ".join(bad) or "none")
 for l in re.findall(r"freeze_(?:start|duration): [\d.]+", freeze):
     print("FREEZE", l)
 I, P = re.findall(r"I:\s+(-?[\d.]+) LUFS", loud), re.findall(r"Peak:\s+(-?[\d.]+)", loud)
