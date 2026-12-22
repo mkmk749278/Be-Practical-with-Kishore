@@ -1,3 +1,5 @@
+> **Superseded 10 DEC 2026 by `listener_review_v2.md`** (blind, one viewer per session, each holding a belief). Kept as history.
+
 # Audience review prompt, v1 (owner, 2026-10-20; panel updated to the real audience 2026-11-06; PLAYBOOK §13.3)
 
 Paste into a **new cloud session with no repository attached** (`create_session` without `source_url`), replacing

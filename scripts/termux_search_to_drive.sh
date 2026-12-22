@@ -22,7 +22,7 @@ command -v rclone >/dev/null && command -v ffmpeg >/dev/null && command -v node 
 python3 -m pip show yt-dlp 2>/dev/null | grep -q "^Version: 2026.8.19" || python3 -m pip install -q "yt-dlp==2026.8.19"
 if ! rclone listremotes | grep -q "^creator:$"; then
   echo "One-time Google Drive sign-in: a browser opens; choose the account that owns the Creator folder and tap Allow."
-  rclone config create creator drive scope=drive root_folder_id="$CREATOR_FOLDER_ID" || { echo "rclone sign-in failed" >&2; exit 3; }
+  rclone config create creator drive scope=drive root_folder_id="$CREATOR_FOLDER_ID" >/dev/null || { echo "rclone sign-in failed" >&2; exit 3; }
 fi
 
 echo "query,n,id,title,channel,duration_s,upload_date,url" > results.csv

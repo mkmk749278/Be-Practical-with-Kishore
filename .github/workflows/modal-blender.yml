@@ -23,6 +23,12 @@ on:
       shards:
         description: L4 containers in parallel (1-10)
         default: "1"
+      models:
+        description: library model ids the scene imports (space-separated; fetched on the runner)
+        default: ""
+      keep_frames:
+        description: "also upload every 16-bit PNG frame to Drive (slow: about 15 MB a frame at 1440p)"
+        default: "yes"
       extra:
         description: extra args for the scene script
         default: "--w 2560 --h 1440 --samples 128 --noise 0.02 --bounces 8"
@@ -54,9 +60,15 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install modal==1.6.4
+      - name: Models the scene imports
+        if: inputs.models != ''
+        env:
+          SKETCHFAB_API_TOKEN: ${{ secrets.SKETCHFAB_API_TOKEN }}
+          MODELS: ${{ inputs.models }}
+        run: python3 scripts/fetch_3d_assets.py fetch $MODELS
       - name: Render on Modal
         run: >
-          modal run tools/modal/blender.py --script "${{ inputs.script }}" --shot "${{ inputs.shot }}"
+          modal run tools/modal/blender.py::main --script "${{ inputs.script }}" --shot "${{ inputs.shot }}"
           --frames "${{ inputs.frames }}" --step ${{ inputs.step }} --shards ${{ inputs.shards }}
           --extra "${{ inputs.extra }}" --outdir out
       # 1 DEC: 135 16-bit PNGs took over an hour to reach Drive from the runner, so the prepared 60 fps clip goes first
@@ -70,7 +82,11 @@ jobs:
           [ "$fps" -lt 60 ] && vf="scale=1920:1080:flags=lanczos,minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,format=yuv420p"
           ffmpeg -v error -framerate $fps -pattern_type glob -i 'out/*.png' -vf "$vf" -c:v libx264 -crf 16 \
             -maxrate 16M -bufsize 32M -movflags +faststart "out/${{ inputs.shot }}_modal.mp4"
-          scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/renders/clips" "out/${{ inputs.shot }}_modal.mp4"
+          # the render's own size, near-lossless, for the 4K master (11 DEC: the PNGs stay off Drive for long heroes)
+          vf2="${vf/scale=1920:1080:flags=lanczos,/}"
+          ffmpeg -v error -framerate $fps -pattern_type glob -i 'out/*.png' -vf "$vf2" -c:v libx264 -crf 12 -preset slow \
+            -maxrate 60M -bufsize 120M -movflags +faststart "out/${{ inputs.shot }}_modal_master.mp4"
+          scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/renders/clips" "out/${{ inputs.shot }}_modal.mp4" "out/${{ inputs.shot }}_modal_master.mp4"
       - name: Frames to Drive
-        if: always()
+        if: always() && inputs.keep_frames == 'yes'
         run: scripts/upload_gdrive.sh --sub "English/${{ inputs.slug }}/renders/${{ inputs.shot }}" out/*.png

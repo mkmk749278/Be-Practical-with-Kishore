@@ -17,6 +17,9 @@ import sys
 
 from wordfreq import zipf_frequency
 
+sys.path.insert(0, str(Path(__file__).parent))
+from expressive_cues import check as cue_check, display  # noqa: E402  (PLAYBOOK §6.3a)
+
 # Words everyday Indian viewers know even though they are rare in global English text.
 INDIAN_OK = {"rupee", "rupees", "lakh", "lakhs", "crore", "crores", "kirana", "chai", "salary", "emi", "upi", "qr",
              "debited", "credited", "shopkeeper", "recharge", "aadhaar", "pan", "kyc", "atm", "otp", "metro", "auto",
@@ -132,7 +135,7 @@ def main():
     if allow.exists():
         INDIAN_OK.update(w.strip().lower() for w in allow.read_text(encoding="utf-8").split() if w.strip())
     sents = sentences(text)
-    ws = [w.lower().strip("-") for w in words(text)]
+    ws = [w.lower().strip("-") for w in words(display(text))]  # stretches count as their plain word
     n = len(ws)
     lens = [len(words(s)) for s in sents]
     fails, notes = [], []
@@ -189,6 +192,9 @@ def main():
         fails.append(f"pronunciation: {fault}")
     if "..." in text or "\u2026" in text:
         fails.append("'...' gives Akash no pause (measured): use a full stop, a comma or a blank line")
+    cue_fails, cue_notes, _ = cue_check(text)  # expressive cues: laughter, stretch list, density, clean zone
+    fails += [f for f in cue_fails if "'...'" not in f]
+    notes += cue_notes
     bare = sorted(set(re.findall(r"\b[A-Z]{2,}\b", text)))
     if bare:
         fails.append(f"bare capital acronyms (write D-R-D-O for Akash): {', '.join(bare)}")

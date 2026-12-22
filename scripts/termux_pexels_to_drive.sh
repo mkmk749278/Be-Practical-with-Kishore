@@ -23,7 +23,7 @@ mkdir -p "$OUT" && cd "$OUT" || exit 1
 command -v rclone >/dev/null && command -v python3 >/dev/null && command -v curl >/dev/null || pkg install -y curl python rclone
 if ! rclone listremotes | grep -q "^creator:$"; then
   echo "One-time Google Drive sign-in: a browser opens; choose the account that owns the Creator folder and tap Allow."
-  rclone config create creator drive scope=drive root_folder_id="$CREATOR_FOLDER_ID" || { echo "rclone sign-in failed" >&2; exit 3; }
+  rclone config create creator drive scope=drive root_folder_id="$CREATOR_FOLDER_ID" >/dev/null || { echo "rclone sign-in failed" >&2; exit 3; }
 fi
 UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36"
 # Append, never overwrite: a second run for the same film keeps the first run's titles (india-chip-fab-wall, 30 NOV 2026:

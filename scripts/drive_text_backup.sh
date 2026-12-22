@@ -16,6 +16,9 @@ cd "$ROOT"
 RCLONE_VER=v1.71.1
 CACHE="$ROOT/.cache/rclone"
 RCLONE="$CACHE/rclone-$RCLONE_VER-linux-amd64/rclone"
+# The token belongs to the OAuth client that made it: use the environment's own client when it is set
+# (6 DEC 2026: rclone's built-in client gave "unauthorized_client" with this token).
+[[ -n ${GDRIVE_CLIENT_ID:-} ]] && export RCLONE_DRIVE_CLIENT_ID=$GDRIVE_CLIENT_ID RCLONE_DRIVE_CLIENT_SECRET=${GDRIVE_CLIENT_SECRET:-}
 if [[ ! -x $RCLONE ]]; then
   mkdir -p "$CACHE"
   curl -sSL -m 300 -o "$CACHE/rclone.zip" "https://downloads.rclone.org/$RCLONE_VER/rclone-$RCLONE_VER-linux-amd64.zip"

@@ -1,17 +1,14 @@
-# Check of Gemini's second opinion, rounds 1 and 2 (5 DEC 2026, ~9:15 PM IST)
+# Check of Gemini's open second opinion (11 DEC 2026, ~2:10 AM IST 12 DEC)
 
-Round 2 (open question, 7-point filter): Gemini ranks **LCH Prachand** 1st (7/7), **ATAGS** 2nd (6.5/7), **Project 17A
-frigates** 3rd (6/7). Leads only until each source is opened.
-
-| Claim | Status | Note |
+| Point | Verdict | Note |
 |---|---|---|
-| Prachand demand | CONFIRMED (our read) | `yt_demand.py`: 47 typed phrases, 3 long videos over 100K, top 664K (3 years old). ATAGS: 31 / 1 / 727K (1 month). P17A: 28 / 1 / 123K (a top-10 list). |
-| Prachand climbs to 20,000 ft in 6.5 min in Leh; full weapons to 14,000 ft; lands and takes off at 15,000 ft | CONFIRMED (CAPSS, 9 Oct 2024, quoting Wg Cdr (retd) Unni Pillai, HAL's former chief test pilot) | the named Indian exists in the record |
-| "Apache fails at 16,400 ft"; Siachen 16,400 ft landing | **NOT CONFIRMED** | CAPSS has no Apache altitude comparison and no 16,400 ft or Siachen figure. Gemini's #1 title rests on this: it can't be used without a primary source, and knocking a partner's helicopter isn't our tone |
-| Prachand: 156 ordered, ₹62,700 cr; anti-tank missiles coming (TOI, 5 DEC 2026) | NOT CONFIRMED yet | TOI refuses our fetcher; PIB contract page (Mar 2025) blocked for Gemini; to open through the Termux queue or PIB |
-| ATAGS bulk production clearance, ₹6,900 cr, 307 guns, 18 t (ET, 10 Nov 2026) | NOT CONFIRMED yet | ET refuses our fetcher; same route |
-| P17A: 63 → 31 months build time (PIB, 11 Jul 2026) | NOT CONFIRMED yet | PIB to open |
-
-**Our read:** Prachand fits the owner's winners pattern best (a whole machine anyone knows in one second, a named Indian
-pilot, Ladakh and Kargil stakes) and has the most search demand of the three. Its title needs a fresh contradiction
-from the record, not the Apache line. ATAGS stays the safer second (fresher news hook, less supply). The owner picks.
+| Post-Arjun drop: packaging left the gap shape; 1% returning floor; 4 films in 8 days; paid ads | CONFIRMED | matches our audit §4 |
+| Shorts did not hurt long-form Browse (separate systems) | PARTLY | YouTube says the systems are separate; we never claimed proof either way. Shorts stay stopped (owner, 5 DEC) |
+| Release time is a confounder, not the cause | PARTLY | we said "strong lead, not proof" (10 DEC); 11 AM stays |
+| Hold length 8:30–10:30, not under 7:30 | OPEN | against the owner's 11 DEC 7–8 min test: owner decides |
+| No paid ads; Community polls 48 h before each film | CONFIRMED as advice | ads gave 20.7K views in the week of 30 NOV |
+| Same empty-outline template on every thumbnail risks blindness | CONFIRMED | dropped from our slate: the board stays in the film only |
+| Cataract lens weak fit, penicillin thin demand | CONFIRMED | 14 typed phrases for penicillin; the lens is a part, not under extreme stress |
+| **CRGO transformer steel** (new) | PARTLY | FY26 imports 323,000 t, Rs 6,038 Cr, 85–90% of need; FY25 Japan 31%, Russia 29%, China 26%: from a 30 NOV 2026 IPO prospectus via Multibagg (secondary; open the DRHP). DGTR anti-dumping initiation 22 JUN 2026, case AD(OI) 15/2026, per a CRGO seller's blog (conflict of interest; open the notice). Title as drafted ("90% of India's Power Transformers…") misstates it: the 90% is of the steel, not of transformers |
+| **Red E5 Shinkansen** (new) | PARTLY | set U13 repainted red, test run 7 DEC 2026 (Japanese rail news via Railzi 10 DEC, Metro Rail News 8 DEC); a free gift for inspection, never passengers (Japan Times, Apr 2025); passenger service late 2027 on India's own trains. **Neither JR East nor NHSRCL has confirmed U13 is India's.** Title "Why Can't It Carry Passengers?" is misleading: it was never meant to |
+| Studio Browse CTR and returning viewers for 5 films | REQUEST | Studio only (not in the API): the owner's screenshots |

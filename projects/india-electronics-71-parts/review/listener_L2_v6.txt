@@ -1,0 +1,116 @@
+I am Venkatesh, 58, a former bank officer from Coimbatore; I now live with my son's family in Dubai. I watch YouTube in the evening on the family TV in the living room; my wife or son is often in the room. My English is good but it is not my first language, and I keep the English subtitles on. YouTube recommended this video, titled "Your Phone Is Made in India. Its Motherboard Isn't.", and I clicked it.
+
+What I already believe about this, before I press play: "It's only assembly, screwdriver work. The real phone still comes from China. I say so at the dining table."
+
+Below is the full narration of the video, exactly as the voice says it, read by an Indian English voice. Read it AS ME: hearing it once, at normal speed, unable to rewind, with no picture to help. Do not act as a critic, editor or expert. React as me.
+
+--- NARRATION START ---
+Ninety nine of every hundred phones used in India are now made in India. That's the government's own figure, from August this year.
+You've heard it on the news. And you've probably heard the other side too, maybe at your own dining table. It's only assembly. Screwdriver work. The real phone still comes from China.
+So who's right?
+The brands you know all build here now. Apple has made iPhones in Bengaluru since twenty seventeen. Samsung's Noida factory was opened by our Prime Minister in twenty eighteen. Xiaomi says almost all its phones are made in India.
+And yet the government's own electronics secretary says only about twenty two to twenty three percent of a phone's value is added in India.
+Ninety nine percent made here. Less than a quarter of the value added here. Both are true. And the gap is hiding on your phone's motherboard.
+So take your phone out of your pocket. Let's take it apart, layer by layer, and find the exact layer where Made in India stops.
+
+A little heat, and you slide a thin blade along the edge. You hear a soft click, and the back comes off.
+First layer, the outside. The case and the frame you hold.
+You'd be surprised how new this is. In twenty fourteen, India had two units making mobile phones. By twenty twenty five, more than three hundred.
+Phones made here are now worth about thirty times what they were in twenty fourteen.
+Even the aluminium bars that phone frames are cut from were all imported, until January twenty twenty six. Hindalco is now approved to make them here.
+And the cases? The ministry says Indian factories can now make about as many as India needs.
+The case in your hand is ours. On this one, the proud side is right. You can tick it.
+But a case is only a shell. You didn't buy your phone for its shell, did you?
+
+Lift the frame away, and you're looking at the motherboard.
+Green, flat, smaller than your palm. You'll see chips on it, and hundreds of little blocks, each smaller than a grain of rice.
+Who put them there? A machine called a pick and place. It plucks each part off a reel and drops it in its spot, faster than your eye can follow.
+Then the board rides through an oven, the solder flows, and every part locks in place.
+You may have seen the news that India now sells phone parts to China. This is that work. In the year to March twenty twenty six, India sold finished phone boards to China worth one and a half billion dollars. That's more than forty times the year before.
+Clean rooms, steady hands, machines that must be exact. That's not screwdriver work. That's real skill.
+Buttt, hold on. Ask yourself this. Where did the bare board come from, before the parts went on? And the parts themselves?
+Mostly from abroad. From where? You can guess. China comes up again and again.
+And more every year. In electrical goods, the family these parts belong to, China sent us four of every five imports in forty four kinds, seven years ago. Today, in seventy one.
+So India buys a bare board, buys the parts, joins them beautifully, and sells the finished board onward.
+That's the motherboard in the title. Joined here, yes. But the bare board, and most of the parts on it, made elsewhere.
+So this layer is half ours. The hands are Indian. The pieces mostly aren't. Here, both sides are half right.
+
+Strip the parts off, and what you have left is the bare board.
+Some of you will say India has made circuit boards for years. What's so hard about this one?
+Fair. So hold an old radio board in one hand, and this one in the other. What do you notice?
+The radio board is one sheet of copper, maybe two. You can trace every line with your finger.
+This one? You can't trace anything. It's a stack. Many sheets of copper, each very thin, pressed together with insulation in between. Like a tall stack of rotis, with wiring inside every one.
+And every roti has to talk to the next. So a laser drills holes too small for you to see. Each hole is filled with copper, so a signal can pass up the stack.
+Line them up perfectly, drill hole after hole, fill every one. Miss on one sheet, and every sheet above it is scrap.
+But India isn't starting from zero here.
+Near Mysuru, in Nanjangud, the Austrian company A-T-and-S has run a board plant for more than twenty five years. It took over an Indian maker, and it has nearly tripled the workforce since. It calls the plant India's first maker of these multi layer boards.
+So the skill is here. What's missing? Scale.
+The government now has a scheme that pays firms to make parts here. Under it, the Indian firm Kaynes is approved for a board plant in Tamil Nadu of nearly seventeen hundred crore rupees.
+But approval isn't production. Across the whole scheme, a hundred and six projects are approved, and only thirty eight are producing. So don't let anyone tell you it's done.
+The bare board, then. Not ours yet, but on its way.
+
+Those tiny blocks we lifted off the board? They're capacitors.
+Think of a capacitor as a little bucket for electricity. It fills and drains, again and again, so your phone's chip gets smooth, steady power.
+How many are in the phone you're holding? Murata, a Japanese company that makes them, says about eight hundred to a thousand.
+In March twenty twenty six, India approved its first plant for tiny capacitors. A real first. But it's for a different kind, not the ceramic ones in your phone.
+For those ceramic ones, across every approval announcement I checked, there isn't a single plant.
+Up to a thousand of them in a phone like yours, and almost all of them shipped in.
+And no, Tata's new chip plant at Dholera won't fix this. A chip plant makes chips. Not these buckets, and not the bare board.
+That's the hardest layer to crack.
+
+Wait. Why is it so hard? We have the engineers. We have the money. Why not just build the plant?
+Let's look inside one of these capacitors, you and me.
+It's a sandwich. A sheet of ceramic, then a film of metal, then ceramic again. Modern ones have several hundred of these sheets, Murata says.
+And each ceramic sheet? About one hundredth the thickness of a hair.
+Now imagine you had to do it. Spread a paste that thin, evenly, hundreds of times, without a single bump.
+Because if one sheet is uneven, two metal films touch inside, and the part shorts out. Dead.
+Then the whole stack is baked hard in an oven. And you know what's cruel? As it bakes, it shrinks. A thin film can crack right through.
+And you need billions of them, every single one perfect.
+That's the real wall. Not one machine. Years of practice at a scale nobody starts with.
+That's why India cracked the outside first. And why the inside takes longer.
+
+Go one level deeper than the parts. Ask what makes them.
+The laser that drills the holes. The line that fills them with copper. The ovens that bake the ceramic. Even the pick and place machine.
+Each of those machines is a factory's real secret. So who makes them? Here the dining-table side has a point. Walk into most Indian plants today, and you'll find those machines came from abroad.
+In March twenty twenty six, the electronics secretary said the chances still open are, above all, in the machines.
+That same day, six firms in India were approved to start building such machines, Titan's engineering arm among them.
+It's a start. A small one.
+And there's a clock on it. The scheme's window for machine makers closes on the thirtieth of April, twenty twenty seven, unless it's extended.
+The capacitors are the hardest layer. The machines are the deepest, under everything. And that one has barely begun.
+
+Let's put the phone back together.
+You know the score. The case, ours. The joining, half ours. The bare board, coming. The tiny capacitors, not yet. The machines, just starting.
+That's not failure. That's how a ladder works. You start with the shell, and you work your way in.
+So who was right at your dining table?
+When you hear ninety nine percent on the news, believe it. About the label.
+And when someone says the real phone still comes from China? About the parts inside, he's right. About the work, he's wrong. Indian hands do real, skilled work on every phone.
+The honest number sits in between. Less than a quarter of the value, for now. The government wants to reach thirty five to forty percent.
+Let me say it straight. A phone becomes Indian when what's inside it is Indian, not when its sticker is.
+Assembly brings the jobs. The layers inside bring the power.
+Here's what you watch. Today, six firms are approved to build these machines. On the thirtieth of April, twenty twenty seven, when the window closes, see how many more have joined. That will tell you how deep Made in India really goes.
+If you want the hard truth, told the way family tells it, subscribe. There's a lot more inside India's machines to open.
+And one real question for you, below this film. Should India spend big on the machines first, or keep growing assembly and let the parts follow?
+This is Be Practical with Kishore. Stay practical.
+--- NARRATION END ---
+
+Tell me honestly, quoting the exact lines:
+
+1. The first 30 seconds: did it give me what the title promised, and would I stay? If not, the line where I'd reach for the remote.
+
+2. After watching once, what do I actually remember? Write it in my own words, as I would tell my son or a friend tonight, without looking back. Then say what is fuzzy.
+
+3. My belief: did the video take what I believed seriously? Where did it say I was right, and where wrong? Did I feel respected, talked down to, mocked or flattered? Would I accept the correction from this man? Quote the lines.
+
+4. Does it feel like one story, or points stuck together? Every place where I'd think "wait, why are we talking about this now?": quote the line where the jump happens.
+
+5. Where would I get lost? A word not explained, a name not introduced, too many numbers together, a number I can't picture, a count that doesn't match, a reason not given. Quote the line.
+
+6. Where does it sound scripted, robotic, choppy, repetitive, like a news reader or a YouTuber, or like a lecture? Any stretched word or pause that sounds put on? Quote the lines.
+
+7. The places where the narrator talks to me directly or asks me a question: do they draw me in or break the flow? Which to keep, which to drop?
+
+8. For each place in 3 to 6, say how he could put it better: the idea, in one or two sentences of simple spoken Indian English. Use only facts already in the narration.
+
+9. Scores out of 10: clarity, flow, how likely I am to keep watching to the end, how much I trust him. Would I subscribe after this? Why or why not?
+
+Be blunt. Praise only what truly works. Do not rewrite the whole script.
