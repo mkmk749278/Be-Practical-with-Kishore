@@ -595,6 +595,8 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
   (its first grid-7pm answer judged the raw take only). The enhanced take is used unless it is audibly worse.
   The enhanced WAV is 44.1 kHz 24-bit; the raw MP3 starts about 15 ms later (encoder priming), so re-time on the file
   the film uses.
+- **Modal out of credit** (22 DEC 2026, "exceeded its spend limit"): never raise the limit without the owner; `tools/enhance_cpu.py` runs the same enhance in the
+  session for free, about 5 minutes per minute of audio, in the background.
 - **Generate:** `scripts/vo_blocks.py projects/<slug>/vo.txt --prefix <xx> --title "<film>" --limit 9990`, then
   `scripts/eleven_tts.py --blocks … --outdir projects/<slug>/assets/vo` (MP3 44.1 kHz 192 kbps, the Creator plan's
   best). Credits: about 129,000 characters a month, reset on the 3rd; a 15-minute film is about 13,000. Check the balance

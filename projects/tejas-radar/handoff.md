@@ -42,3 +42,4 @@
   (`tools/vo_pauses.py`, list in `vo/timing_film.json`) sent to the owner. He has not said how it felt: narration and audio NOT approved yet.
 - **NARRATION v17 AND AUDIO APPROVED by the owner, 22 DEC** ("Approved enhance and check enhanced version top[o]"), on the listening version with the opened pauses.
   `vo.txt` is locked. Enhance runs on the raw take; the same pauses are then opened in the enhanced one.
+- Modal's monthly spend limit is reached (enhance run 51028620288 failed, 22 DEC): the enhance runs on the session's CPU (`tools/enhance_cpu.py`). **The 3D hero renders also need Modal: ask the owner or use the runners.**
