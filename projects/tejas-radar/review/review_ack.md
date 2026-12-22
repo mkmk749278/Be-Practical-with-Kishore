@@ -9,4 +9,11 @@
 Takeaway reader on v4: 6 of 8 answered, 2 partly (the maker's name, now added; when Uttam will fly in a jet, not public).
 That is one short of the "all but one" gate on v4; v5 adds the missing name.
 OPEN on purpose: nobody can say who was right (the film's bet); six counts of jets in the middle, to be carried by the picture.
-Still to come: the same two packs from Gemini.
+
+## Gemini on v5 (Doc 1hzHcbLc55w3xy_6Zh4H2lDSKk3hhhL8dIyJASG3KPmw), answered in v7
+Scores L1/L2: clarity 8/8, flow 7.5/7.5 (under the gate of 8), keep watching 9/8.5, trust 9/8.5; belief taken seriously by both.
+- FIXED: years on March, November and July; Ravi K named; co-production given its weight; engine introduced; squadrons as
+  "nearly one in three"; the opener's "I understand" pair; the list of short commands; the end cut to one question; "that December".
+- KEPT: the saying at the end and "open that nose together" (three of our four own listener rounds liked them).
+- NOT TAKEN: their P1 and P10 rewrites, flatter than ours.
+v6 (B K Das's own words, from the recording) and v7 have not been heard by any listener. Four rounds are used: the owner decides.

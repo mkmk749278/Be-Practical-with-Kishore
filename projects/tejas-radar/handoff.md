@@ -22,3 +22,4 @@
 - Before the 4K: recheck T31 and every "December" or "end of March" line on release day.
 - 12:50 PM IST: narration v6 (vo.txt): Das's FEB 2025 words added from the recording, Bhadauria's fairness line, trimmed; gates pass, about
   9 min. Gemini is still reading v5; merge its fair points into v6, then show the owner.
+- Narration v7 (after Gemini's review of v5) sent to the owner for approval, 22 DEC. WAITING for that; no audio before it.
