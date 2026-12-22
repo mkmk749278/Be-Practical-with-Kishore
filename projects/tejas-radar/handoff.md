@@ -37,3 +37,6 @@
   Five questions asked to the owner; his answers go in, then he records once. NOT approved.
 - Owner, 22 DEC: "Ok proceed" with no answers to the five questions: v16 goes to a second listening take without a personal line; nothing invented. Narration and audio are approved together by ear.
 - **v17**: owner, 22 DEC: "you need to use your creativity in this areas… treat yourself as admin". The list ending and the early train added; replaces v16 for the listening take. Not approved; not heard by Gemini.
+- **v17 take 1 received 22 DEC** (5:30, 182 words a minute; Drive `handoff/radar_v17_take1.mp3`). Aligned: 114 of 114 sentences, no repeat or squeeze. **Correction:** the pace is
+  normal for this voice (Kaveri's take 182, the three before it 172); the calm in the Kaveri film was its pauses. Listening version with 36 opened pauses
+  (`tools/vo_pauses.py`, list in `vo/timing_film.json`) sent to the owner. He has not said how it felt: narration and audio NOT approved yet.

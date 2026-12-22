@@ -7,5 +7,5 @@
   request, so "all watched in full" is Gemini's own word.
 - TAKEN into radar v16: the thread line at the engines, the Kaveri line near the end, the smoother eighty-three jets, the December line, no fake question and answer,
   no speech at the end. ADDED by Claude: one dry joke about meetings. NOT TAKEN: "biggest order yet to build the radar's critical parts" (kept our wording).
-- The take ran at about 181 words a minute; aim for 150 to 160, pauses of 1.5 to 2 s at the breaks (added in our edit).
+- CORRECTED 22 DEC: 181 words a minute is normal for this voice (Kaveri 182); the fix is pauses, not a slower take. Our own brief gave Gemini the wrong 145 to 160.
 - Waiting: the owner's own answers to the five questions; one of them goes into the radar film if it fits. No recording before that.

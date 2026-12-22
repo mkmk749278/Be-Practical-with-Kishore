@@ -520,7 +520,7 @@ holds is a stronger open loop than a fact they don't know yet.
 
 ### 6.3 Writing for Akash (Eleven v4)
 **Voice:** "Akash - Confident and Natural", Eleven v4, **Stability "Creative" (0.0), similarity 50%** (owner,
-2026-11-05; `config/voice.yaml`). Pace about 145–160 words a minute. The fact-checked `vo.txt` is the recording text.
+2026-11-05; `config/voice.yaml`). Pace: takes run at 172–182 words a minute (measured 22 DEC; the calm comes from the opened pauses, `tools/vo_pauses.py`). The fact-checked `vo.txt` is the recording text.
 - **No tags or brackets of any kind** (*why:* the owner's tests: voice tags changed the voice, emotion tags sounded
   synthetic, pause tags "not coming good"). The feeling comes from the writing.
 - **Pauses from punctuation:** comma = breath, full stop = landing, em-dash = pivot, a blank line between blocks ≈ 1.2 s

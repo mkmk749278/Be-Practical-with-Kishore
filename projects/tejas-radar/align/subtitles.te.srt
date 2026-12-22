@@ -1,0 +1,456 @@
+1
+00:00:00,000 --> 00:00:04,331
+Open the nose of India's newest fighter, and you're looking at its eye.
+
+2
+00:00:04,331 --> 00:00:08,560
+A flat round plate, packed with hundreds of tiny radios.
+
+3
+00:00:08,560 --> 00:00:11,020
+And this one was designed in Israel.
+
+4
+00:00:11,020 --> 00:00:13,591
+You'd think that's because we couldn't make one.
+
+5
+00:00:13,591 --> 00:00:15,647
+But India had already built one.
+
+6
+00:00:15,647 --> 00:00:17,205
+For this very jet.
+
+7
+00:00:17,205 --> 00:00:20,727
+It's called Uttam, and it had already been tested in the air.
+
+8
+00:00:20,727 --> 00:00:22,772
+So why isn't it in there?
+
+9
+00:00:22,772 --> 00:00:25,500
+If that makes you a little angry, hold on to it.
+
+10
+00:00:25,500 --> 00:00:26,845
+It's a fair question.
+
+11
+00:00:26,845 --> 00:00:29,653
+Put yourself in the chair of the man running the factory.
+
+12
+00:00:29,653 --> 00:00:33,039
+Whichever radar goes in, it goes in under your name.
+
+13
+00:00:33,039 --> 00:00:34,547
+And you're already late.
+
+14
+00:00:34,547 --> 00:00:37,046
+Your first jet was due more than a year ago.
+
+15
+00:00:37,046 --> 00:00:38,524
+Not one has gone.
+
+16
+00:00:38,524 --> 00:00:43,670
+You have eighty-three to build, and about half were always going to get the Israeli radar.
+
+17
+00:00:43,670 --> 00:00:46,203
+It's the other half sitting on your desk today.
+
+18
+00:00:46,203 --> 00:00:48,251
+And those were meant for ours, right?
+
+19
+00:00:48,251 --> 00:00:51,458
+And now your own people walk in with bad news.
+
+20
+00:00:51,458 --> 00:00:54,107
+Ours isn't fully certified for this jet.
+
+21
+00:00:54,107 --> 00:00:54,826
+Wait.
+
+22
+00:00:54,826 --> 00:00:56,375
+Hadn't it already flown?
+
+23
+00:00:56,375 --> 00:00:57,136
+It had.
+
+24
+00:00:57,136 --> 00:01:00,177
+But flying a radar in air tests is one thing.
+
+25
+00:01:00,177 --> 00:01:04,957
+Certifying it for this jet, with its missiles and its computers, is another.
+
+26
+00:01:04,957 --> 00:01:06,577
+And there was one more problem.
+
+27
+00:01:06,577 --> 00:01:12,125
+The Indian electronics that protect the jet from enemy missiles, its shield, weren't ready either.
+
+28
+00:01:12,125 --> 00:01:13,973
+So two people come to your desk.
+
+29
+00:01:13,973 --> 00:01:17,338
+The first is from D-R-D-O, whose people built Uttam.
+
+30
+00:01:17,338 --> 00:01:19,768
+Our radar is good enough to build, he says.
+
+31
+00:01:19,768 --> 00:01:22,852
+Give us a little more time to finish proving it in your jet.
+
+32
+00:01:22,852 --> 00:01:26,033
+If the shield is late, buy only the shield from outside.
+
+33
+00:01:26,033 --> 00:01:27,432
+But keep our radar.
+
+34
+00:01:27,432 --> 00:01:29,679
+The second is from your own factory.
+
+35
+00:01:29,679 --> 00:01:34,687
+For three years we've sat in meetings over this, he says, and every time the date has slipped.
+
+36
+00:01:34,687 --> 00:01:38,023
+If meetings could fly, we'd have a full squadron by now.
+
+37
+00:01:38,023 --> 00:01:41,262
+This could cost us another twelve to eighteen months.
+
+38
+00:01:41,262 --> 00:01:43,969
+And outside your door, an Air Force is waiting.
+
+39
+00:01:43,969 --> 00:01:48,127
+Nearly one in every three of its fighter squadrons is missing.
+
+40
+00:01:48,127 --> 00:01:53,914
+In twenty twenty-five, the man who really sat in your chair was D K Sunil, the head of H-A-L.
+
+41
+00:01:53,914 --> 00:01:59,903
+If we wait, he said, and the systems still aren't certified, we're left with no aircraft to hand over.
+
+42
+00:01:59,903 --> 00:02:01,986
+And this is the part I didn't expect.
+
+43
+00:02:01,986 --> 00:02:05,729
+He said the headquarters of D-R-D-O had given its own deadline.
+
+44
+00:02:05,729 --> 00:02:10,466
+If ours isn't certified by the end of twenty twenty-four, you may go ahead without it.
+
+45
+00:02:10,466 --> 00:02:12,207
+And that date had passed.
+
+46
+00:02:12,207 --> 00:02:16,774
+So why not at least try that middle road, our radar with a bought shield?
+
+47
+00:02:16,774 --> 00:02:19,975
+I looked for H-A-L's answer, and I couldn't find one.
+
+48
+00:02:19,975 --> 00:02:22,444
+And there's one awkward fact on your desk.
+
+49
+00:02:22,444 --> 00:02:26,908
+Your factory is reported to be helping make the Israeli radar already.
+
+50
+00:02:26,908 --> 00:02:28,481
+Now you have to sign.
+
+51
+00:02:28,481 --> 00:02:29,953
+Which one do you pick?
+
+52
+00:02:29,953 --> 00:02:32,774
+H-A-L signed for the Israeli radar.
+
+53
+00:02:32,774 --> 00:02:34,620
+In all eighty-three.
+
+54
+00:02:34,620 --> 00:02:36,139
+It was the certain choice.
+
+55
+00:02:36,139 --> 00:02:38,875
+The one that wouldn't keep anybody waiting.
+
+56
+00:02:38,875 --> 00:02:41,058
+And then, everybody waited.
+
+57
+00:02:41,058 --> 00:02:42,250
+You know how it goes.
+
+58
+00:02:42,250 --> 00:02:46,096
+You take the early train to be safe, and that's the one running late.
+
+59
+00:02:46,096 --> 00:02:48,920
+The engines, which come from America, were late.
+
+60
+00:02:48,920 --> 00:02:51,481
+We've talked about those jets before, you and I.
+
+61
+00:02:51,481 --> 00:02:54,042
+Brand new, with nothing in their tails.
+
+62
+00:02:54,042 --> 00:02:57,243
+But this time, part of the trouble was sitting in the nose.
+
+63
+00:02:57,243 --> 00:02:59,409
+The Israeli radar itself.
+
+64
+00:02:59,409 --> 00:03:00,595
+A proven radar?
+
+65
+00:03:00,595 --> 00:03:01,288
+Yes.
+
+66
+00:03:01,288 --> 00:03:05,209
+But now it had to learn this jet, and this jet's missiles.
+
+67
+00:03:05,209 --> 00:03:07,795
+You see, this flat plate never moves.
+
+68
+00:03:07,795 --> 00:03:13,837
+Each tiny radio speaks a moment after its neighbour, and that's how the beam swings left and right.
+
+69
+00:03:13,837 --> 00:03:16,976
+If that timing is off, your missile goes wrong.
+
+70
+00:03:16,976 --> 00:03:18,830
+You can't prove that on a table.
+
+71
+00:03:18,830 --> 00:03:21,565
+You fly, you test, you find a fault.
+
+72
+00:03:21,565 --> 00:03:24,446
+Back it goes for new software, and you fly again.
+
+73
+00:03:24,446 --> 00:03:27,970
+That's how Ravi K, who runs H-A-L now, described it.
+
+74
+00:03:27,970 --> 00:03:35,403
+In December twenty twenty-six, the Air Force was reported ready to take its first few jets, with some radar fixes still to come.
+
+75
+00:03:35,403 --> 00:03:36,216
+Which ones?
+
+76
+00:03:36,216 --> 00:03:39,726
+Nobody has said officially, and I won't guess in front of you.
+
+77
+00:03:39,726 --> 00:03:41,767
+So was it the wrong decision?
+
+78
+00:03:41,767 --> 00:03:46,022
+R K S Bhadauria once led the Indian Air Force, and he says yes.
+
+79
+00:03:46,022 --> 00:03:47,338
+A bad decision.
+
+80
+00:03:47,338 --> 00:03:51,418
+Our radar, he says, already gives more range than the one going in.
+
+81
+00:03:51,418 --> 00:03:56,760
+And he feels H-A-L's larger interest was in the other one, the one it was helping make.
+
+82
+00:03:56,760 --> 00:03:58,251
+But he's fair, too.
+
+83
+00:03:58,251 --> 00:04:00,503
+It is a complex process, he said.
+
+84
+00:04:00,503 --> 00:04:02,014
+You can see why they signed.
+
+85
+00:04:02,014 --> 00:04:04,883
+A squadron that's missing can't guard anybody.
+
+86
+00:04:04,883 --> 00:04:10,332
+And nobody can prove that ours would have come any faster, because the trial results aren't public.
+
+87
+00:04:10,332 --> 00:04:13,977
+But the one they picked for being certain kept you waiting too.
+
+88
+00:04:13,977 --> 00:04:19,400
+And at the end of all that waiting, the radar that got all that practice wasn't ours.
+
+89
+00:04:19,400 --> 00:04:23,237
+So, knowing all this, would you still have signed for the same one?
+
+90
+00:04:23,237 --> 00:04:25,458
+Either way, the next one matters.
+
+91
+00:04:25,458 --> 00:04:31,426
+Ninety-seven more of these jets are on order, and the Defence Ministry's own review names Uttam for them.
+
+92
+00:04:31,426 --> 00:04:38,963
+A Hyderabad company, Astra Microwave, has already won the work on its critical parts, the biggest order it has ever had.
+
+93
+00:04:38,963 --> 00:04:39,619
+When?
+
+94
+00:04:39,619 --> 00:04:42,751
+There's no honest date yet, so watch for two signs.
+
+95
+00:04:42,751 --> 00:04:49,451
+First, a full squadron with the Israeli eye, which the Air Chief expects by the end of March twenty twenty-seven.
+
+96
+00:04:49,451 --> 00:04:52,766
+Then, the first new jet with Uttam in its nose.
+
+97
+00:04:52,766 --> 00:04:57,633
+So from today, let's keep a list, the parts missing from India's own machines.
+
+98
+00:04:57,633 --> 00:04:58,662
+Three columns.
+
+99
+00:04:58,662 --> 00:04:59,854
+Can't make yet.
+
+100
+00:04:59,854 --> 00:05:01,458
+Made, but waiting.
+
+101
+00:05:01,458 --> 00:05:02,673
+And working.
+
+102
+00:05:02,673 --> 00:05:04,832
+The full-power engine for this jet?
+
+103
+00:05:04,832 --> 00:05:05,963
+Can't make yet.
+
+104
+00:05:05,963 --> 00:05:07,872
+Kaveri, our own engine?
+
+105
+00:05:07,872 --> 00:05:10,923
+Made, and now getting its turn in a Tejas.
+
+106
+00:05:10,923 --> 00:05:12,166
+And this radar?
+
+107
+00:05:12,166 --> 00:05:15,556
+Six minutes ago, you might have put it under can't make.
+
+108
+00:05:15,556 --> 00:05:16,471
+Cross that out.
+
+109
+00:05:16,471 --> 00:05:18,136
+Made, but waiting.
+
+110
+00:05:18,136 --> 00:05:21,144
+What it needs now is what the Israeli one got.
+
+111
+00:05:21,144 --> 00:05:22,897
+Time inside this jet.
+
+112
+00:05:22,897 --> 00:05:26,584
+Subscribe, and be here the day we move it to the last column.
+
+113
+00:05:26,584 --> 00:05:28,762
+This is Be Practical with Kishore.
+
+114
+00:05:28,762 --> 00:05:29,796
+Stay practical.
+
