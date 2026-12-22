@@ -77,7 +77,7 @@ export const Order: React.FC<{dur: number; half1: number; half2: number; q?: num
 				const glow = mine && f > q ? 0.82 + 0.18 * Math.sin((f - q) / 9) : 1;
 				return (
 					<div key={i} style={{position: 'absolute', left: 215 + col * 71, top: 268 + row * 104}}>
-						<div style={{opacity: 0.2}}><Jet w={62} color="#8d8570" /></div>
+						<div style={{opacity: (1 - k * 0.8) * tw(f, 6 + i * 1.1, 16 + i * 1.1, 0, 0.8, ez.arrive), transform: `translateY(${tw(f, 6 + i * 1.1, 20 + i * 1.1, 26, 0, ez.arrive)}px)`}}><Jet w={62} color="#4a4638" /></div>
 						<div style={{position: 'absolute', inset: 0, opacity: k * glow}}><Jet w={62} color={mine ? C.ours : C.theirs} /></div>
 						{mine && turn > 0 ? <div style={{position: 'absolute', inset: 0, opacity: turn}}><Jet w={62} color={C.theirs} /></div> : null}
 					</div>
