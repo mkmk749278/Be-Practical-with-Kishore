@@ -1084,6 +1084,8 @@ Lyria music are not audits and stay).
    in Drive already, §14.3), and add this film's own checks.
 2. `scripts/gemini_handoff.sh push <slug> <task> [--attach FILE …]` lints it (no placeholders, secrets or email
    addresses) and uploads it to `Creator/English/<slug>/handoff/to_gemini_<task>.md` with the current `GEMINI.md` and skills.
+   **A cut goes as small files** (22 DEC 2026: Gemini downloads at most 10 MB a file from Drive, so our 186 MB cut came back as a
+   QUESTION): `scripts/cut_for_gemini.sh CUT OUTDIR` (about 4 min), then `push … --attach OUTDIR/*`. Never an unlisted YouTube upload for a review.
 3. Nothing to send. The pool gives it out within about 5 minutes; if the phone is off, at its hourly round (17 past).
    `status <slug>` shows which Gemini holds it. **Carry on with other work; never poll or wait.** One check-in after 40 min.
 4. When the PR comment arrives (or at the check-in): `scripts/gemini_handoff.sh pull <slug> <task>` saves the answer newer than

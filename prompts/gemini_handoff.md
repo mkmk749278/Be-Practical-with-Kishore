@@ -65,7 +65,9 @@ Listen to every file in full against vo.txt (voice: Akash, warm Indian English, 
 
 ## task: cut-audit
 ## Files in Drive to inspect
-- 720p review cut: <fill: Drive link>
+- The review cut in files under 9.5 MB (made with `scripts/cut_for_gemini.sh`, listed at the end of this request):
+  `whole_360p.mp4` to watch as the viewer, start to end; the 720p `part_N_from_MMSS.mp4` files to check details (give film
+  time; a part cut mid-sentence is the split, not a fault); `sound_full.mp3` for levels. Full cut: <fill: Drive link>
 - Narration: <fill: Drive link to narration.md>
 
 ## Specific checks requested
