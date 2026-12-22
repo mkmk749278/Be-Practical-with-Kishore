@@ -17,3 +17,10 @@ Scores L1/L2: clarity 8/8, flow 7.5/7.5 (under the gate of 8), keep watching 9/8
 - KEPT: the saying at the end and "open that nose together" (three of our four own listener rounds liked them).
 - NOT TAKEN: their P1 and P10 rewrites, flatter than ours.
 v6 (B K Das's own words, from the recording) and v7 have not been heard by any listener. Four rounds are used: the owner decides.
+
+## After the owner's "Refine more" (22 DEC): v8 to v10
+- v8, full rewrite: opener in the hot seat, two people walk in, the retell line at the turn. Panel: clarity 7.5/7.5, flow 8/8, watch 8/8,
+  trust 9/9. Both went flat at the same place, the certificate section ("like a file noting").
+- v9: the singer and the orchestra for the certificate; March before the 97 jets, so ours comes last. Panel: 8/8, 8/8, 8/8, 9/9. PASS.
+- v10: their shared small points (tabla player and second singer line out, December's year, the saying). Not re-heard.
+- OPEN: how many jets make a squadron, why the first forty were Israeli (no source quoted yet).

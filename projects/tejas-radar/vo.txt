@@ -4,8 +4,7 @@ You'd think that's because we couldn't make one.
 But India had already built one. For this very jet. It's called Uttam, and it had already been tested in the air.
 Two eyes. One nose.
 If your first thought is, why do we always do this to our own people, hold on to it. It's a fair question.
-But I won't answer it for you. You will.
-Say you run the factory that builds this jet. There's one sheet of paper on your desk, and one pen. Whichever radar goes in, it goes in under your name.
+To answer it fairly, you need to be in the hot seat yourself. So come, sit. You run the factory that builds this jet. There's one sheet of paper on your desk, and one pen. Whichever radar goes in, it goes in under your name.
 Which one do you sign for?
 
 Before you sign, see what you're buying.
@@ -18,28 +17,28 @@ Nobody moved his feet. Only the timing changed.
 That's your radar. Hundreds of little radios, each speaking a tiny moment after its neighbour, and the beam swings wherever the pilot needs it.
 He can follow several aircraft at once, and an enemy finds it much harder to blind him.
 
-But nobody can sell you just the plate.
-Those radios run so hot that liquid has to flow behind them the whole time, in a fighter that has hardly any room for it. And what moves the beam? Software. Then there are missiles that must trust whatever this eye tells them.
+But the plate alone is no use to you.
+Those radios run so hot that liquid has to flow behind them the whole time, in a fighter with hardly any room to spare. And your missiles? They go where this eye tells them.
 Change the eye, and you're touching the whole head.
 
 Now, your desk. H-A-L, Bengaluru, twenty twenty-five.
 You're late. The first of these jets was due in February twenty twenty-four, and not one has gone.
-You have eighty-three to build. The plan was always the Israeli radar for the first forty, and ours for the rest.
+You have eighty-three to build. Mind you, the first forty were always going to get the Israeli radar. The fight is over the other forty-three. Those were meant to be ours.
 And now your own people tell you ours isn't fully certified.
 Wait. Hadn't it already been tested in the air?
-It had. And D-R-D-O, whose people built Uttam, says it was cleared for production too.
-But a radar can pass its own trials and still have one more exam to sit. The whole package, working together, inside this jet.
-That very year, D-R-D-O's B K Das stood proudly beside Uttam and said India was ready. He also said it still had to be integrated, and the tests were going on.
-What else was left? I looked, and neither side has laid that out in public.
-And Uttam wasn't coming alone. An Indian electronic warfare system, which protects the jet from enemy radars and missiles, was meant to go in with it. That wasn't fully certified either.
+It had. D-R-D-O, whose people built Uttam, says it was cleared for production too.
+But think of a young singer who has passed her audition. Beautiful voice. Now she has to sing on stage, live, with the whole orchestra. Those are two different evenings.
+Uttam had passed the audition. And the stage? This jet, with its computers, its missiles, its pilot.
+One more thing wasn't ready. The Indian system that protects the jet from enemy radars and missiles was meant to go in with Uttam, and that wasn't fully certified either.
+Even D-R-D-O's own B K Das, standing proudly beside Uttam that year, said the tests were still going on.
 
 So two people walk into your office.
-The first is from D-R-D-O. Give us a little more time, he says. If it's the warfare system that's late, buy only that from outside for now. But keep our radar.
-The second is from your own factory. Three years of meetings, he says, and every time the date has slipped. This could cost us another twelve to eighteen months.
+The first is from D-R-D-O. Give us a little more time, he says. If it's the protection system that's late, buy only that one from outside for now. But keep our radar.
+The second is from your own factory. For three years we've sat in meetings over this, he says, and every time the date has slipped. This could cost us another twelve to eighteen months.
 And outside your door, an Air Force is waiting. It's meant to have forty-two fighter squadrons. It has twenty-nine. Nearly one in every three, missing.
 The man who really sat in your place was D K Sunil. If we wait, he said, and the systems still aren't certified, we're left with no aircraft to hand over.
-And early in twenty twenty-four, he said, the headquarters of D-R-D-O had told him this. If it isn't certified by December, go ahead without it.
-Then why not take D-R-D-O's offer? I couldn't find a direct answer from H-A-L.
+And D-R-D-O's headquarters itself, he said, had told him early in twenty twenty-four. If ours isn't certified by the end of the year, you may go ahead without it.
+Then why not take that offer, our radar with an imported protection system? I couldn't find a direct answer from H-A-L.
 And there's one awkward fact on your desk. Your factory is reported to be helping make the Israeli radar already.
 So, what do you do?
 
@@ -47,31 +46,30 @@ H-A-L signed for the Israeli radar, designed by a company called Elta. Not for f
 It was the certain choice. The one that wouldn't keep anybody waiting.
 And then, everybody waited.
 The engines, which come from America, were late. But part of the trouble was sitting right there in the nose. The Israeli radar itself.
-Wasn't it a finished product? It was. It just wasn't finished with this jet. It had to learn to work with this aircraft and its missiles.
+Even a proven radar has to learn a new aircraft, and that aircraft's missiles.
 Ravi K, who runs H-A-L now, has described what that means. You fly the jet, test the radar and find a fault. You send it back for new software. Then you fly again.
 In September twenty twenty-six, he said the radar work was ninety to ninety-five percent done. If you've ever built a house, you know how long that last five percent can take.
 
-Then came December, and the news you'd been waiting for. The Air Force was reported ready to accept the jet.
+Then came December twenty twenty-six, and the news you'd been waiting for. The Air Force was reported ready to accept the jet.
 But two people who know the matter told a news site, ThePrint, that there's a catch. The first few jets will come with some points on the Israeli radar still pending, to be put right afterwards.
 Which points? Nobody has said officially. I don't know, and I won't guess in front of you.
 
 So look at what happened. We had our own radar. The jet couldn't wait for it. And then the jet had to wait anyway.
 Does that make it the wrong decision?
 R K S Bhadauria, who once led the Indian Air Force, says yes. In November twenty twenty-six, he called it a bad decision. The aircraft got delayed anyway, he said.
-He says our radar already gives more range than the one going in. And remember that awkward fact? H-A-L was already co-producing the other radar, and he feels its larger interest lay there.
+He says our radar already gives more range than the one going in. And remember that awkward fact? H-A-L was already helping make the other radar, and he feels its larger interest lay there.
 But he's fair about it too. It is a complex process, he said. And H-A-L's stated reason was the missing certificate.
 Now here's what neither side can show you. If our radar had gone in, would it have gone round and round in the same way?
-The trial results aren't public. So nobody outside can tell you, and that includes me.
+The trial results aren't public, so nobody outside can tell you.
 
-But Uttam's story didn't end at your desk.
-Ninety-seven more of these jets are on order, and the Defence Ministry's own review names our radar as one of the systems going into them.
+So what comes next? By the end of March twenty twenty-seven, the Air Chief expects his first squadron of the new Tejas, with the Israeli eye in the nose.
+After them, ours is meant to come. Ninety-seven more of these jets are on order, and the Defence Ministry's own review names our radar as one of the systems going into them.
 Is that only on paper? No. In July twenty twenty-six, a Hyderabad company, Astra Microwave, won the work on its critical parts. About two thousand two hundred crore rupees, the biggest order it has ever had.
-First, though, watch the end of March twenty twenty-seven. By then, the Air Chief expects his first squadron of the new Tejas, with the Israeli eye in the nose.
 So is everything inside the Tejas ours? No, not yet. But we did build a radar for it, and you can say that with your head high.
 
-Now, your sheet of paper. It's still blank.
+Now, your sheet of paper. Here it is, blank again.
 Wait for ours, and you may keep the Air Force waiting longer. Take theirs, and our radar waits for the next jets.
-A borrowed eye always looks quicker. Your own gets better only by flying.
+A borrowed eye looks quicker. But your own gets better only when it flies.
 Knowing all this, which one would you sign for? Tell me below.
 Subscribe, and the day an Indian eye goes into a new Tejas, we'll open that nose together.
 This is Be Practical with Kishore. Stay practical.
