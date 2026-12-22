@@ -24,3 +24,22 @@ v6 (B K Das's own words, from the recording) and v7 have not been heard by any l
 - v9: the singer and the orchestra for the certificate; March before the 97 jets, so ours comes last. Panel: 8/8, 8/8, 8/8, 9/9. PASS.
 - v10: their shared small points (tabla player and second singer line out, December's year, the saying). Not re-heard.
 - OPEN: how many jets make a squadron, why the first forty were Israeli (no source quoted yet).
+
+## Viewer review v3 (owner, 22 DEC: "as viewer, mainly satisfaction"): v11 to v14
+Three viewers a round (Rajan 67, Venkatesh 58, Arun 34), all AI readers, each round fresh. Scores are L1/L2/L3.
+| Version | Opening | Clarity | Flow | Feeling | Trust | Ending | Satisfaction |
+|---|---|---|---|---|---|---|---|
+| Kaveri film (benchmark, 11K views) | 7/7/7 | 7/7/7 | 6/5/5 | 6/6/6 | 8/8/8 | 6/6/6 | 6/6/6 |
+| v10 (no L2) | 8/-/7 | 6/-/6 | 6/-/6 | 7/-/6 | 8/-/8 | 5/-/5 | 7/-/6.5 |
+| v11 | 8/8/8 | 6/7/6 | 6/6/6 | 7/7/7 | 8/8/8 | 6/6/6 | 7/7/7 |
+| v12 | 8/8/7 | 7/6/7 | 6/6/6 | 7/7/6 | 8/8/8 | 6/6/6 | 7/7/6.5 |
+| v13 | 8/8/7 | 6/7/7 | 6/6/6 | 7/7/7 | 8/8/8 | 6/6/6 | 7/7/7 |
+
+- Shared exits and what we did: radar lesson before the reason (v12: moved after "everybody waited"; v13: reason first; v14: torch cut, pebbles
+  kept); "Tell me below", then a restart (v13: one ending; v14: pen question cut, it goes in the pinned comment); no year on the deadline (v13);
+  the December news (shortened); "cleared" against "certified" (v13); the date refused like a shut door (v14).
+- Fairness: "chosen to save time, and the time wasn't saved" CUT: the first forty jets were always getting the Israeli radar.
+- NEW, the owner must agree: Kishore's own view, "I understand why they signed... So I'd want ours in the very next one."
+- Still open: flow 6 in every round (the pebbles stop the story a little; the picture must carry them); why Uttam's certificate was late and
+  what is pending on the Israeli radar are not public. v14 has not been heard by any viewer. Takeaway reader: v11 6 of 8, v12 7 of 8.
+- Aim of 8 not reached in clarity, flow or satisfaction; above the benchmark in flow, feeling and satisfaction, level in clarity.

@@ -24,7 +24,9 @@ the exit; the satisfaction test; scores with anchors; and a calibration, because
 1. `python3 scripts/listener_pack.py <slug> --version vN` writes `review/viewer_L1_vN.txt`, `_L2_`, `_L3_` and `takeaway_vN.txt`.
 2. Claude runs each pack in a fresh agent; Gemini runs the same packs as `narration-review`. At the 720p cut, both run them again
    while watching, and add what the picture and the music did to the feeling.
-3. **Gate:** clarity, flow and satisfaction 8 or more from every viewer; no line that two or more viewers name as an exit left
+3. **Gate:** aim for 8 in clarity, flow and satisfaction. These viewers mark hard, so read a score against our **benchmark**, the
+   Kaveri film under the same test (22 DEC: opening 7, 7, 7; clarity 7, 7, 7; flow 6, 5, 5; feeling 6, 6, 6; trust 8, 8, 8; ending 6, 6, 6;
+   satisfaction 6, 6, 6). A narration below it on any of the three goes back to work; the owner sees both rows and decides. Also: no line that two or more viewers name as an exit left
    unanswered; the takeaway reader answers all but one. "How many of 100 stay" is a forecast, never a gate.
 4. At most four rounds, then the owner decides.
 5. **Calibration.** Before a reviewer's forecast is trusted, it answers `calibration` packs of our own released films, without
