@@ -8,12 +8,6 @@
    "why": "India had already built one"
   },
   {
-   "at": "w:20:fully",
-   "sfx": "stamp",
-   "gain_db": -29,
-   "why": "not fully certified"
-  },
-  {
    "at": "w:27:werent",
    "sfx": "stamp",
    "gain_db": -30,
@@ -60,18 +54,6 @@
    "sfx": "whoosh",
    "gain_db": -34,
    "why": "the beam swings"
-  },
-  {
-   "at": "w:76:officially",
-   "sfx": "stamp",
-   "gain_db": -31,
-   "why": "not public"
-  },
-  {
-   "at": "w:86:public",
-   "sfx": "stamp",
-   "gain_db": -31,
-   "why": "not public"
   },
   {
    "at": "w:91:more",
