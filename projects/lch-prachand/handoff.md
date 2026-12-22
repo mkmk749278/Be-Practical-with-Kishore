@@ -96,3 +96,16 @@ PR #66).**
   end screen, pinned comment.
 - **Drive sharing note:** files in this film's folder show "anyone with the link: editor", inherited from a parent
   folder (not added by us). Owner's call whether to narrow it to viewer or private.
+
+## 6 DEC ~8:05 AM IST: 4K APPROVED, uploaded and scheduled for 7:00 PM IST today
+- Owner: "4k approved. Schedule for today 07:00pm." This overrides the proposed 9 DEC 11:00 AM slot and, for this film,
+  the 10:30–11:30 AM rule of 5 DEC (owner's call).
+- `scripts/yt_upload.py`: **`ooIs9BAxDFM`** (https://youtu.be/ooIs9BAxDFM), Private, publishAt 2026-12-06 13:30 UTC
+  = **7:00 PM IST 6 DEC**; title "Kargil's Gunships Couldn't Climb. This Can."; main thumbnail "THIS HIGH?"; our SRT
+  (English); playlist Practical India; made for kids No; AI answer No. Verified through the API; 4K processing was
+  still running at upload.
+- **Owner in Studio before 7:00 PM IST:** check the AI answer reads No; Test & Compare with "40% LESS AIR" and
+  "BORN AT KARGIL" (Drive `thumbnails/`); end screen (Arjun or AIP film + playlist). After it goes public: pin
+  Kishore's comment (sources in his first reply).
+- Then: Studio checks at 24 h (7 DEC ~7 PM), 7 d (13 DEC) and 28 d (3 JAN). Freeze title, thumbnail and description
+  during the seed wave. It lands two days after grid-7pm (4 DEC); watch whether it splits that film's audience.
