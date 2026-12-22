@@ -35,3 +35,8 @@ ETV clip of three minesweepers retiring, 2018 (`rRbUq82s1Ys`, marked Creative Co
 API limit were both reached tonight; Gemini has the footage question.
 ## Title directions (not final): the factory without ships, e.g. "India Built a Minesweeper Factory. 0 Ships."
 Risk: must stay true to "specialised infrastructure for minesweepers"; check with the plan.
+
+## Added 22 DEC, ~11:30 PM IST
+- LEAD: Mahé-class: six Soviet-built inshore minesweepers with glass-reinforced plastic hulls, Kolpino; in service 1986-2006 (Wikipedia; its own dates conflict).
+- LEAD: USNI Proceedings, JUL 2004: eight new vessels "of modern composite material" at Goa Shipyard, first in service "around 2008".
+- OPENED: Parliament's 25th and 40th reports, Rajya Sabha Q236, PPAC, The Hindu, PIB DAC: quotes in `review/gemini_research_check.md`. sansad.in opens from the cloud; eparlib doesn't.
