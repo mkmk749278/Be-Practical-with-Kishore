@@ -40,3 +40,5 @@
 - **v17 take 1 received 22 DEC** (5:30, 182 words a minute; Drive `handoff/radar_v17_take1.mp3`). Aligned: 114 of 114 sentences, no repeat or squeeze. **Correction:** the pace is
   normal for this voice (Kaveri's take 182, the three before it 172); the calm in the Kaveri film was its pauses. Listening version with 36 opened pauses
   (`tools/vo_pauses.py`, list in `vo/timing_film.json`) sent to the owner. He has not said how it felt: narration and audio NOT approved yet.
+- **NARRATION v17 AND AUDIO APPROVED by the owner, 22 DEC** ("Approved enhance and check enhanced version top[o]"), on the listening version with the opened pauses.
+  `vo.txt` is locked. Enhance runs on the raw take; the same pauses are then opened in the enhanced one.
