@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, Loop, staticFile, useCurrentFrame} from 'remotion';
 import type {Overlay, Shot} from '../Film';
-import {Clip, Count, Credit, Hero, Honesty, Insert, Label, Photo, Plate, ez, tw, useSpring} from '../parts/kit';
+import {Clip, Count, Credit, Hero, Honesty, Insert, Label, Photo, Plate, Print, ez, tw, useSpring} from '../parts/kit';
 import {C, F} from '../theme';
 import {s0, w0} from '../timing';
 
@@ -10,6 +10,8 @@ export const pre = (f: number): number => f - 9;
 
 export const CR = {
 	px: 'VIDEO: PEXELS',
+	pxb: 'VIDEO: PIXABAY',
+	pxp: 'PHOTO: PIXABAY',
 	ucl: 'PHOTO: UCL MAPS · CC BY 2.0',
 	tnw: 'PHOTO: THE NEXT WEB · CC BY-SA 2.0',
 	streetcar: 'PHOTO: 4300STREETCAR · CC BY 4.0',
@@ -64,6 +66,14 @@ export const draw = (at: number, name: string, el: (dur: number, lead: number) =
 			{el(d, l)}
 		</Plate>
 	), {tag});
+
+/** a real photograph laid on the bench as a print, with its honesty tag and credit (r05) */
+export const print = (at: number, name: string, src: string, opts: {tilt?: number; width?: number; x?: number; credit?: string; tag?: string} = {}) =>
+	shot(at, name, (d, l) => (
+		<Plate dur={d} seed={name} from={[1.0, 0, 0]} to={[1.07, 0, -10]} bg="none">
+			<Print src={src} at={l} tilt={opts.tilt} width={opts.width} x={opts.x} />
+		</Plate>
+	), {tag: opts.tag ?? 'ILLUSTRATIVE PHOTO', credit: opts.credit ?? 'PHOTO: PIXABAY'});
 
 /** a stamp (NOT APPROVED…): lands with a spring on its word */
 export const Stamp: React.FC<{at: number; text: string; color: string; x?: number; y?: number}> = ({at, text, color, x = 1340, y = 760}) => {

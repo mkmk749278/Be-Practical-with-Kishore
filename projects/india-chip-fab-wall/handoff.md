@@ -27,6 +27,21 @@
 - **r03 720p** renders from branch `ccr-28904204-moiie0` (Drive `renders/chip_720p_r03.mp4`), then our review, the
   Gemini cut-audit, the owner.
 
+## r05 → 4K master (1 DEC, owner: "that phone looks generic… refine as much as you can… render directly in 4K")
+- Owner skipped Gemini for this round and asked for a dense review: r04 checked at 1 frame a second (618 frames) and
+  `smooth_audit.py` (no dead silence, no freeze; 170 "hard cuts" = our 0.2 s cross-fades and cuts inside source clips).
+- **Replaced with real material:** the drawn phone (S17, S27–S30, S167, S170) → Pixabay phone and board photos as
+  prints on the bench (`Print`, `print()`); the house-icon plants (S18–S24) → Dholera, a cleanroom, packaged-chip pins,
+  a CPU on a board, with the counts as tags; the cartoon wafers and die grids (S21, S85, S124, S130) → the H1 wafer
+  hero; the road fork (S127–S132) → a night highway interchange; the icon people (S160) → Micron's engineers; the
+  blank chip boxes (S163) → the CPU board with the three names. Licences in `media_manifest.csv` (Pixabay Content
+  License); every file checked by eye, none AI. Still drawn on purpose: the physics (beams, brush, light path, the
+  mirror the size of Rajasthan), the staircase (the "one step behind" data), documents, maps, calendars.
+- **4K master** on 19 runners (owner raised the cap from 15): Drive `renders/chip_master_4k.mp4`. The mix is r03's
+  (owner-approved); the drawn phone's unclip click at S17 now lands with the print.
+- Next: the package (metadata, SRT, chapters from this master), the fresh-facts gate, the owner's slot, upload Private
+  and scheduled with `yt_upload.py`.
+
 ## r04 (1 DEC, after the owner's full-motion audit of r03: audio, pacing, footage, brush, plasma, pill APPROVED)
 - **Do not touch** the VO, `timing.json` or the mix (owner). r04 is picture only; the Drive `mix/mix.wav` is r03's.
 - Owner's fixes: the CGI chip cut off the end of `TATA_staff` (trimmed to 4.2 s; SCL bay at S5 "print", the

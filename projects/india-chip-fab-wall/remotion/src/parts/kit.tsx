@@ -328,6 +328,20 @@ export const Photo: React.FC<{
 	);
 };
 
+/** A real photograph laid on the steel bench as a print (r05, owner 1 DEC: "that phone looks generic"): sized so a
+ *  1280 px stock photo stays sharp in the 4K master, a slight one-way settle, a soft contact shadow on the plate. */
+export const Print: React.FC<{src: string; at?: number; width?: number; tilt?: number; x?: number; y?: number}> = ({src, at = 0, width = 1180, tilt = -2.5, x = 960, y = 540}) => {
+	const f = useCurrentFrame();
+	const p = tw(f, at, at + 30, 0, 1, ez.arrive);
+	return (
+		<AbsoluteFill>
+			<div style={{position: 'absolute', left: x, top: y, width, transform: `translate(-50%, -50%) translateY(${(1 - p) * 40}px) rotate(${tilt + (1 - p) * 2}deg)`, opacity: Math.min(1, p * 1.6), boxShadow: '0 40px 90px rgba(0,0,0,0.75), 0 6px 18px rgba(0,0,0,0.6)', border: '10px solid #e9e3d6', background: '#e9e3d6'}}>
+				<Img src={staticFile(`assets/media/photos/${src}`)} style={{display: 'block', width: '100%', filter: 'contrast(1.06) saturate(1.02)'}} />
+			</div>
+		</AbsoluteFill>
+	);
+};
+
 /** A low-resolution or square clip as a framed insert over its own blurred copy (F03 480p, F06 square). */
 export const Insert: React.FC<{name: string; dur: number; startAt?: number; aspect?: number; height?: number}> = ({name, dur, startAt = 0, aspect = 16 / 9, height = 760}) => {
 	const src = staticFile(`assets/media/clips/${name}.mp4`);
