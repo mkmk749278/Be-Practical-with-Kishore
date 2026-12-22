@@ -81,7 +81,7 @@ and what they did better this week, and one upgrade for today.
 === PROJECT: Be Practical with Kishore ===
 - **Now (22 DEC):** tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?") in build: plan, title, thumbnails,
   narration v17 and audio approved; picture (90 shots), score and sound cues built; Blender heroes on Modal; next the
-  720p cut for the owner. Last numbers read 11 DEC: 1,020 subscribers, 26 videos (refresh due). Series "India's Missing Parts" locked.
+  720p cut for the owner. 22 DEC: 1,050 subscribers, 260,328 views, 28 videos. Series "India's Missing Parts" locked.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
 - **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · ACTING (22 DEC) tejas-radar, picture build · NEW (22 DEC) after it: rare-earth-magnet-2 · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
