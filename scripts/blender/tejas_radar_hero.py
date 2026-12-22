@@ -138,6 +138,7 @@ def radio_mat(name, base, glow):
     e = mth("MULTIPLY", mth("ADD", w, v=0.03), val["S"].outputs[0])
     b.inputs["Emission Color"].default_value = (*glow, 1)
     nt.links.new(e, b.inputs["Emission Strength"])
+    m.cycles.emission_sampling = "NONE"   # 695 glowing faces sampled as lamps made a frame 115 s on an L4 (bench, 22 DEC)
     return m, {k: v.outputs[0] for k, v in val.items()}
 
 
@@ -218,6 +219,7 @@ def beam_cone(length=9.0, r0=R * 0.9, r1=0.75):
     nt.links.new(tr.outputs[0], mix.inputs[1])
     nt.links.new(em.outputs[0], mix.inputs[2])
     nt.links.new(mix.outputs[0], out.inputs[0])
+    m.cycles.emission_sampling = "NONE"
     bm = bmesh.new()
     lay = bm.verts.layers.float.new("a")
     rows = []

@@ -300,6 +300,26 @@ def materials():
     )
 
 
+def use_gpu(sc):
+    """OptiX, else CUDA, else stop. 22 DEC: OptiX failed to start on Modal (error 7804) and Cycles fell back to the CPU
+    without a word: 115 s a frame on a paid L4."""
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    for kind in ("OPTIX", "CUDA"):
+        try:
+            prefs.compute_device_type = kind
+        except TypeError:
+            continue
+        prefs.get_devices()
+        gpus = [d for d in prefs.devices if d.type == kind]
+        if gpus:
+            for d in prefs.devices:
+                d.use = d.type == kind
+            sc.cycles.device = "GPU"
+            print(f"device {kind}: {[d.name for d in gpus]}", flush=True)
+            return
+    raise SystemExit("--gpu asked, but no OptiX or CUDA device: not rendering on the CPU")
+
+
 def base_scene(a):
     sc = bpy.context.scene
     sc.render.engine = "CYCLES"
@@ -308,12 +328,7 @@ def base_scene(a):
     sc.cycles.use_denoising = True
     sc.cycles.max_bounces = a.bounces
     if a.gpu:
-        prefs = bpy.context.preferences.addons["cycles"].preferences
-        prefs.compute_device_type = "OPTIX"
-        prefs.get_devices()
-        for d in prefs.devices:
-            d.use = True
-        sc.cycles.device = "GPU"
+        use_gpu(sc)
     sc.render.resolution_x, sc.render.resolution_y = a.w, a.h
     sc.render.image_settings.file_format = "PNG"
     sc.render.image_settings.color_depth = a.depth
@@ -334,12 +349,7 @@ def stage(a):
     sc.cycles.use_denoising = True
     sc.cycles.max_bounces = a.bounces
     if a.gpu:
-        prefs = bpy.context.preferences.addons["cycles"].preferences
-        prefs.compute_device_type = "OPTIX"
-        prefs.get_devices()
-        for d in prefs.devices:
-            d.use = True
-        sc.cycles.device = "GPU"
+        use_gpu(sc)
     sc.render.resolution_x, sc.render.resolution_y = a.w, a.h
     sc.render.image_settings.file_format = "PNG"
     sc.render.image_settings.color_depth = a.depth

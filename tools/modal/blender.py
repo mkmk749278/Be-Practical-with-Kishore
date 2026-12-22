@@ -22,6 +22,7 @@ image = (
     .apt_install("libx11-6", "libxrender1", "libxxf86vm1", "libxfixes3", "libxi6", "libxkbcommon0", "libsm6",
                  "libgl1", "libegl1", "libgomp1")
     .pip_install("bpy==5.2.2", "pillow==11.3.0")
+    .env({"NVIDIA_DRIVER_CAPABILITIES": "all"})  # graphics too, or OptiX finds no library (22 DEC)
     .add_local_dir(str(ROOT / "scripts" / "blender"), "/work/scripts/blender")
 )
 # the film's downloaded models and textures (scripts/fetch_3d_assets.py fetch puts them here on the runner; never in git)

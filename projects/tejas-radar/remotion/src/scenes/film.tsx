@@ -1,7 +1,7 @@
 import React from 'react';
 import type {Overlay, Part, Shot} from '../Film';
 import {Count, Label, Place} from '../parts/kit';
-import {Desk, EndCard, Ink, Ledger, Loop, Note, Order, type Part as LP, Phase, Shield, Slips, Squadrons, Stamp, Stroke, SubscribePill, TrainBoard, TwoLines, Words} from '../parts/made';
+import {Desk, EndCard, Ink, Ledger, Order, type Part as LP, Phase, Shield, Slips, Squadrons, Stamp, SubscribePill, TrainBoard, TwoLines, Words} from '../parts/made';
 import {C} from '../theme';
 import {DURATION, s0, s1, w0} from '../timing';
 import {ft, ILL, ILLV, lab, mk, rel} from './common';
@@ -35,23 +35,19 @@ const nose: Part = {
 const chair: Part = {
 	shots: [
 		ft(s0(12) - 30, 'nk_line', {from: [1.3, 120, 0], to: [1.4, 150, 0]}),
-		ft(s0(14), 'aw_head2'),
+		ft(s0(14), 'pm_taxi'),
 		mk(s0(15), 'order1', (d) => <Order dur={d} head="83 jets to build" half1={rel(w0(15, 'half'), s0(15))} half2={rel(s0(16), s0(15))} q={rel(w0(16, 'desk'), s0(15))} />, {tag: ''}),
 		ft(s0(17), 'ds_two', {startAt: 2}),
-		ft(s0(18), 'as_meet', {tag: ILLV}),
-		mk(s0(19), 'cert', (d) => (
-			<Desk dur={d}>
-				<Ink at={0} x={230} y={170} text="UTTAM" size={150} color={C.ours} />
-				<Ink at={8} x={230} y={350} text="for the Tejas Mk1A" size={80} hand />
-				<Stamp at={rel(w0(19, 'fully'), s0(19))} text="NOT FULLY CERTIFIED" x={980} y={680} size={104} />
-			</Desk>
-		), {tag: ''}),
+		ft(s0(18), 'a4_talk', {tag: ILLV}),
+		ft(s0(19), 'a4_wom', {tag: ILLV}),
 		ft(s0(21) - 24, 'aw_climb'),
 		ft(s0(23), 'aw_cock'),
-		ft(s0(24), 'hero_wait'),
+		ft(s0(24), 'pm_apron'),
+		ft(w0(24, 'with') - 8, 'pm_side'),
 		mk(s0(26), 'shield', (d) => <Shield dur={d} at={rel(w0(26, 'protect'), s0(26))} stampAt={rel(w0(26, 'weren'), s0(26))} />, {tag: ''}),
 	],
 	overlays: [
+		o(w0(19, 'fully') - 6, s0(20) - 4, low(w0(19, 'fully') - 6, 'NOT FULLY CERTIFIED', 'the Indian radar, for this jet')),
 		o(w0(13, 'more') - 20, s0(14) - 6, low(w0(13, 'more') - 20, 'DUE: FEBRUARY 2024')),
 		o(w0(14, 'one'), s0(15) - 6, low(w0(14, 'one') - 4, '0 HANDED OVER')),
 		o(w0(24, 'missiles') - 40, s0(25), <><Label at={w0(24, 'missiles')} text="+ ITS MISSILES" x={190} y={740} size={60} /><Label at={w0(24, 'computers')} text="+ ITS COMPUTERS" x={190} y={840} size={60} /></>),
@@ -59,23 +55,24 @@ const chair: Part = {
 };
 
 const DS = 'DRDO’S SIDE, IN OUR WORDS';
-const HS = 'HAL’S SIDE, IN OUR WORDS';
 const answers: Part = {
 	shots: [
 		ft(s0(27), 'hero_desk'),
-		ft(s0(28), 'ds_plate', {startAt: 0.4}),
-		mk(s0(29), 'drdo1', (d) => <Note dur={d} who={DS} color={C.ours} lines={[{at: 4, text: 'Good enough to build.'}, {at: rel(w0(30, 'little'), s0(29)), text: 'Give us a little more time.'}, {at: rel(w0(30, 'proving'), s0(29)), text: 'We’ll prove it in your jet.'}]} photo="ds_plate" />, {tag: ''}),
-		mk(s0(31), 'drdo2', (d) => <Note dur={d} who={DS} color={C.ours} lines={[{at: rel(w0(31, 'buy'), s0(31)), text: 'Shield: buy it outside.'}, {at: rel(w0(32, 'keep'), s0(31)), text: 'Radar: keep ours.'}]} photo="ds_plate" photoAt={2.4} />, {tag: ''}),
-		ft(s0(33), 'nk_open2'),
+		ft(s0(28), 'ds_talk'),
+		ft(s0(29), 'as_mic', {tag: ILLV}),
+		ft(s0(30), 'as_rack', {tag: ILLV}),
+		ft(s0(31), 'a4_cham', {tag: ILLV}),
+		ft(s0(32), 'as_units', {tag: ILLV}),
+		ft(s0(33), 'hal_crowd'),
 		mk(s0(34), 'slips', (d) => <Slips dur={d} xs={[rel(w0(34, 'meetings'), s0(34)), rel(w0(34, 'every time'), s0(34)), rel(w0(34, 'slipped'), s0(34))]} />, {tag: ''}),
-		ft(s0(35), 'aw_head2'),
-		mk(s0(36), 'months', (d) => <Note dur={d} who={HS} color={C.theirs} lines={[{at: rel(w0(36, 'cost'), s0(36)), text: 'If we wait for ours:'}, {at: rel(w0(36, 'twelve'), s0(36)), text: '12 to 18 months more'}]} foot="HAL’s estimate for the Indian radar and shield together" photo="nk_line" />, {tag: ''}),
+		ft(s0(35), 'aw_side'),
+		ft(s0(36), 'nk_open2', {startAt: 0.3, from: [1.12, 0, 20], to: [1.22, 0, 30]}),
 		ft(s0(37), 'nk_pilot'),
 		mk(s0(38), 'squad', (d) => <Squadrons dur={d} gapAt={rel(w0(38, 'one in'), s0(38))} />, {tag: ''}),
 		ft(s0(39), 'sn_a'),
 		ft(s0(40), 'sn_b'),
 		ft(s0(41), 'sn_c'),
-		mk(s0(42), 'dead1', (d) => <Note dur={d} who="AS HAL TELLS IT" color={C.theirs} lines={[{at: rel(w0(42, 'headquarters'), s0(42)), text: 'A deadline from'}, {at: rel(w0(42, 'headquarters'), s0(42)) + 10, text: 'DRDO headquarters'}]} photo="sn_a" photoAt={1} />, {tag: ''}),
+		ft(s0(42), 'a4_table', {tag: ILLV}),
 		mk(s0(43), 'dead2', (d) => (
 			<Desk dur={d} tilt={0.9} z={[1.02, 1.1]}>
 				<Ink at={4} x={960} y={190} align="center" text="Certified by" size={90} hand />
@@ -85,19 +82,20 @@ const answers: Part = {
 			</Desk>
 		), {tag: ''}),
 		ft(s0(45), 'hero_desk', {startAt: 4.5}),
-		mk(s0(46), 'answer', (d) => (
-			<Desk dur={d} tilt={-1.2} z={[1.02, 1.1]}>
-				<Ink at={0} x={230} y={180} text="Our radar + a bought shield" size={92} hand />
-				<Ink at={rel(w0(46, 'answer'), s0(46)) - 20} x={230} y={430} text="HAL’s answer:" size={84} color={C.theirs} />
-				<Stroke d="M 830 520 L 1660 520" a={rel(w0(46, 'answer'), s0(46))} b={rel(w0(46, 'answer'), s0(46)) + 26} color={C.pencil} w={5} />
-				<Ink at={rel(w0(46, 'find'), s0(46))} x={960} y={690} align="center" text="not found in public" size={92} hand color={C.red} />
-			</Desk>
-		), {tag: ''}),
-		ft(s0(47), 'nk_line', {from: [1.15, -90, 20], to: [1.22, -120, 20]}),
+		ft(s0(46), 'as_meet', {tag: ILLV}),
+		ft(s0(47), 'aw_head2'),
 		ft(s0(48), 'nk_taxi'),
 		mk(s0(49), 'pick', (d) => <TwoLines dur={d} foot="Which one do you pick?" footAt={rel(w0(50, 'which'), s0(49))} a={-60} b={-60} />),
 	],
 	overlays: [
+		o(s0(29) + 6, s0(30) - 6, <Words at={s0(29) + 6} text="Good enough to build." sub={DS} quote />),
+		o(w0(30, 'little') - 20, s0(31) - 6, <Words at={w0(30, 'little') - 20} text="A little more time." sub={DS} quote />),
+		o(w0(31, 'buy') - 6, s0(32) - 6, <Words at={w0(31, 'buy') - 6} text="Buy only the shield." sub={DS} quote />),
+		o(w0(32, 'keep') - 6, s0(33) - 10, <Words at={w0(32, 'keep') - 6} text="Keep our radar." sub={DS} quote />),
+		o(s0(33) + 10, s0(34) - 6, low(s0(33) + 10, 'YOUR OWN FACTORY', 'HAL’s people, Nashik')),
+		o(w0(36, 'twelve') - 14, s0(37) - 6, <Words at={w0(36, 'twelve') - 14} text="12 to 18 months more" sub="HAL’S ESTIMATE, INDIAN RADAR AND SHIELD TOGETHER" y={790} size={110} />),
+		o(w0(42, 'headquarters') - 6, s0(43) - 6, low(w0(42, 'headquarters') - 6, 'A DEADLINE FROM DRDO’S HQ', 'as HAL tells it')),
+		o(w0(46, 'answer'), s0(47) - 6, low(w0(46, 'answer'), 'HAL’S ANSWER: NOT FOUND IN PUBLIC')),
 		o(w0(28, 'D'), s0(29) - 6, low(w0(28, 'D'), 'DRDO’S UTTAM', undefined, C.oursLit)),
 		o(w0(39, 'D K'), s0(40) - 6, <Place at={w0(39, 'D K')} text="D K Sunil" sub="HAL CHAIRMAN, 2025" y={790} scrim />),
 		o(w0(40, 'no aircraft') - 90, s0(41) - 6, <Words at={w0(40, 'no aircraft') - 90} text="No aircraft to hand over." sub="D K SUNIL’S POINT, IN OUR WORDS" y={790} />),
@@ -109,34 +107,38 @@ const answers: Part = {
 const waited: Part = {
 	shots: [
 		mk(s0(51) - 40, 'sign', (d) => <TwoLines dur={d} a={-60} b={-60} which={0} signAt={rel(w0(51, 'signed'), s0(51) - 40)} />),
-		mk(s0(52), 'order2', (d) => <Order dur={d} head="83 jets, one radar" half1={-120} half2={-120} allAt={rel(w0(52, 'all'), s0(52))} />, {tag: ''}),
+		ft(s0(52), 'pib_roll'),
 		ft(s0(54) - 6, 'aw_walk'),
 		ft(s0(55), 'nk_salute'),
 		mk(s0(56), 'train', (d) => <TrainBoard dur={d} lateAt={rel(w0(57, 'running'), s0(56))} />, {tag: ''}),
 		ft(s0(58), 'kv_bay', {startAt: 0.5}),
 		ft(s0(59), 'kv_nine', {startAt: 1}),
 		ft(s0(61), 'hero_nose', {startAt: 5.2}),
-		ft(s0(63), 'hero_desk', {startAt: 2}),
-		ft(s0(65), 'aw_nose'),
+		ft(s0(63), 'pm_cloud'),
+		ft(s0(65), 'pm_side', {startAt: 0.6, from: [1.1, 0, 0], to: [1.18, 0, 0]}),
 		ft(s0(66), 'hero_beam', {startAt: 4.6}),
 		mk(s0(67), 'phase', (d) => <Phase dur={d} tiltAt={rel(w0(67, 'after'), s0(67))} />),
 		ft(w0(67, 'swings') - 26, 'hero_beam', {startAt: 9}),
 		mk(s0(68), 'miss', (d) => <Phase dur={d} tiltAt={-70} missAt={rel(w0(68, 'missile'), s0(68))} />),
-		ft(s0(69), 'as_rack', {tag: ILLV}),
-		mk(s0(70), 'loop', (d) => <Loop dur={d} bg="aw_climb" ats={[rel(w0(70, 'fly'), s0(70)), rel(w0(70, 'test'), s0(70)), rel(w0(70, 'fault'), s0(70)), rel(w0(71, 'software'), s0(70))]} />, {tag: '', credit: 'VIDEO: AVIATION WALL · YOUTUBE'}),
+		ft(s0(69), 'as_room', {tag: ILLV}),
+		ft(s0(70), 'pm_lift', {from: [1.5, 0, 0], to: [1.6, 0, 0]}),
+		ft(w0(70, 'test') - 10, 'a4_radar', {tag: ILLV}),
+		ft(w0(70, 'fault') - 24, 'a4_sig', {tag: ILLV}),
+		ft(s0(71), 'a4_wom', {tag: ILLV, startAt: 1.2}),
+		ft(w0(71, 'fly') - 24, 'pib_roll', {startAt: 0.8}),
 		ft(s0(72), 'rk_a'),
-		ft(s0(73), 'nk_taxi', {startAt: 0.4}),
+		ft(s0(73), 'aw_crew'),
 		ft(w0(73, 'with some') - 6, 'aw_cock', {startAt: 0.6}),
-		mk(s0(74), 'fixes', (d) => (
-			<Desk dur={d} tilt={0.8} z={[1.02, 1.09]}>
-				<Ink at={-30} x={230} y={180} text="Radar fixes still to come:" size={92} />
-				{[0, 1, 2].map((i) => <Stroke key={i} d={`M 330 ${470 + i * 140} L 1560 ${470 + i * 140}`} a={i * 6} b={i * 6 + 24} color={C.pencil} w={5} />)}
-				{[0, 1, 2].map((i) => <Ink key={`n${i}`} at={i * 6} x={235} y={400 + i * 140} text={`${i + 1}.`} size={72} />)}
-				<Stamp at={rel(w0(75, 'officially'), s0(74))} text="NOT PUBLIC" x={1230} y={600} size={110} />
-			</Desk>
-		), {tag: ''}),
+		ft(s0(74), 'aw_rear'),
 	],
 	overlays: [
+		o(w0(52, 'eighty') - 10, s0(54) - 12, <Count a={w0(52, 'eighty') - 10} b={w0(52, 'eighty') + 20} from={40} to={83} x={190} y={740} size={150} sub="OF 83 JETS: THE ISRAELI RADAR" />),
+		o(s0(70), w0(70, 'test') - 12, low(s0(70), 'FLY')),
+		o(w0(70, 'test') - 8, w0(70, 'fault') - 26, low(w0(70, 'test') - 8, 'TEST')),
+		o(w0(70, 'fault') - 22, s0(71) - 4, low(w0(70, 'fault') - 22, 'FIND A FAULT', undefined, '#ff8a75')),
+		o(s0(71) + 4, w0(71, 'fly') - 26, low(s0(71) + 4, 'NEW SOFTWARE', undefined, C.oursLit)),
+		o(w0(71, 'fly') - 22, s0(72) - 6, low(w0(71, 'fly') - 22, 'FLY AGAIN')),
+		o(w0(75, 'officially') - 12, s0(76) - 26, low(w0(75, 'officially') - 12, 'WHICH FIXES: NOT PUBLIC')),
 		o(s0(51), s0(52) - 14, <Label at={w0(51, 'Israeli')} text="HAL’S CHOICE, 2025" x={1130} y={900} size={48} color={C.theirsLit} />),
 		o(w0(58, 'America'), s0(59) - 6, low(w0(58, 'America'), 'ENGINES: AMERICAN, AND LATE')),
 		o(w0(60, 'nothing'), s0(61) - 6, low(w0(60, 'nothing'), 'NOTHING IN THEIR TAILS')),
@@ -151,22 +153,16 @@ const waited: Part = {
 
 const wrong: Part = {
 	shots: [
-		ft(s0(76) - 60, 'hero_two', {startAt: 8}),
+		ft(s0(76) - 20, 'pm_crew'),
 		ft(s0(77), 'bh_a'),
 		ft(s0(78) - 10, 'bh_b'),
-		ft(s0(79), 'hero_desk', {startAt: 5}),
-		ft(w0(80, 'larger') - 50, 'nk_line'),
+		ft(s0(79), 'ds_model'),
+		ft(w0(80, 'larger') - 50, 'nk_line', {from: [1.4, -200, 40], to: [1.5, -240, 40]}),
 		ft(s0(81), 'bh_c'),
 		ft(s0(83), 'aw_walk', {startAt: 0.6}),
-		mk(s0(85), 'trials', (d) => (
-			<Desk dur={d} tilt={-1.1} z={[1.02, 1.1]}>
-				<Ink at={-20} x={230} y={170} text="UTTAM: TRIAL RESULTS" size={92} color={C.ours} />
-				{[0, 1, 2, 3].map((i) => <div key={i} style={{position: 'absolute', left: 230, top: 360 + i * 105, width: [1380, 1190, 1420, 900][i], height: 62, background: '#15120f'}} />)}
-				<Stamp at={rel(w0(85, 'public') - 30, s0(85))} text="NOT PUBLIC" x={1230} y={850} size={130} />
-			</Desk>
-		), {tag: ''}),
+		ft(s0(85), 'as_rack', {tag: ILLV, startAt: 1.2}),
 		ft(s0(86), 'nk_pilot'),
-		ft(s0(87), 'hero_nose', {startAt: 7.4}),
+		ft(s0(87), 'aw_nose'),
 		mk(s0(88), 'again', (d) => <TwoLines dur={d} a={-60} b={-60} foot="Would you still have signed?" footAt={rel(w0(88, 'would'), s0(88))} />),
 		ft(s0(89) - 14, 'aw_head', {startAt: 1}),
 		ft(w0(90, 'Defence') - 10, 'hero_wait', {startAt: 2}),
@@ -179,6 +175,8 @@ const wrong: Part = {
 		ft(s0(95), 'hero_wait', {startAt: 5}),
 	],
 	overlays: [
+		o(w0(85, 'trial') - 8, s0(86) - 6, low(w0(85, 'trial') - 8, 'UTTAM’S TRIAL RESULTS: NOT PUBLIC')),
+		o(w0(87, 'wasn') - 40, s0(88) - 6, low(w0(87, 'wasn') - 40, 'ALL THAT PRACTICE: NOT OURS')),
 		o(w0(77, 'Bhadauria'), s0(78) - 14, <Place at={w0(77, 'Bhadauria')} text="R K S Bhadauria" sub="FORMER CHIEF, INDIAN AIR FORCE" y={790} scrim />),
 		o(s0(78), s0(79) - 6, <Words at={s0(78)} text="“A bad decision.”" quote y={810} size={120} />),
 		o(w0(79, 'more range'), s0(80) - 6, low(w0(79, 'more range'), 'HIS CLAIM: OURS SEES FARTHER', undefined, C.oursLit)),
@@ -205,7 +203,7 @@ const list: Part = {
 		mk(s0(102) - 14, 'led2', (d) => <Ledger dur={d} heads={H0} parts={[{...ENG, at: rel(s0(102), s0(102) - 14)}]} ox="20% 45%" z={[1, 1.07]} />, {tag: ''}),
 		ft(s0(103), 'kv_swap', {startAt: 2.5}),
 		mk(s0(104) - 14, 'led3', (d) => <Ledger dur={d} heads={H0} parts={[ENG, {...KAV, at: rel(w0(104, 'made'), s0(104) - 14)}]} />, {tag: ''}),
-		ft(s0(105) - 8, 'hero_nose', {startAt: 9}),
+		ft(s0(105) - 8, 'ds_plate', {startAt: 0.6}),
 		mk(s0(106), 'led4', (d) => <Ledger dur={d} heads={H0} parts={[ENG, KAV, {name: 'Uttam radar', sub: 'built, flown, not fitted', from: 0, col: 1, at: rel(w0(106, 'under'), s0(106)), crossAt: rel(w0(107, 'cross'), s0(106)), moveAt: rel(s0(108), s0(106)) - 6, color: C.oursLit}]} />, {tag: ''}),
 		ft(s0(109), 'aw_go', {startAt: 0.3}),
 		ft(s0(110), 'aw_climb'),
