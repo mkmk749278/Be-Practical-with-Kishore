@@ -988,7 +988,12 @@ stand-ins, no tickers · no welcome, sting or title card before the outro · all
 pass · captions rebuilt after any timing change.
 
 ### 13.2 Independent reviews (owner, 2026-11-05; the listener panel v2, 10 DEC 2026)
-**The narration and every cut are judged by viewers who only hear the voice** (`prompts/listener_review_v2.md`).
+**The narration and every cut are judged by viewers who only hear the voice** (`prompts/viewer_review_v3.md`; v3, owner, 22 DEC 2026).
+**v3, why:** v2 listeners gave "keep watching 8" while half our real viewers leave by 1:00 and 12 in 100 reach the end. v3 asks
+for the feeling every 30 seconds, the exact exit lines, and **satisfaction**; it adds Arun, 34 (86% of the Kaveri film's viewers
+were 25 to 54), scores with anchors, and a calibration against our real curves (`projects/channel-research/viewer_calibration.csv`).
+Gate: clarity, flow and satisfaction 8+ from every viewer, and no exit named by two or more viewers left unanswered. The
+forecast of how many stay is compared with the curve at 7 days, never used as a gate. Where the text below differs, v3 wins.
 *Why (owner, 10 DEC):* narration v2 of the electronics film passed our reviews, yet the owner found the big failure
 still there: the film didn't connect with what the viewer already believes. Our sister course (`mkmk749278/caiib`)
 found the same on 7–8 DEC: reviews that read a script **with** its notes scored it 8, a real listener called it

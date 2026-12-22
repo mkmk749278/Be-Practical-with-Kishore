@@ -1,6 +1,7 @@
 TITLE: India Built a Tejas Radar. Why Fly Israel's?
 L1_BELIEF: Tejas is our own fighter. I'm proud of it, and I tell people everything important inside it is Indian now.
 L2_BELIEF: HAL took the Israeli radar because buying from abroad is easier for them. Good Indian work is always pushed aside like this.
+L3_BELIEF: HAL is late again, everyone knows it. I've seen ten videos on Tejas delays. Tell me something I don't know, quickly.
 Q: Who made the radar in the first jets, and what is India's own radar called?
 Q: How can the radar look left and right without moving?
 Q: Why did HAL's chairman say the company could not wait for the Indian radar?

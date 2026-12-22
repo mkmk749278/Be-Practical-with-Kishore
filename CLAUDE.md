@@ -155,7 +155,7 @@ against them, everything else pays that promise. **Decide early, build once.** E
    §15.2), cold opens and endings that differ in kind, the creative spine, the beat sheet, the hero shots; independent
    plan review; **the owner approves the plan, the title and the thumbnails** → 4. **Facts** (§8, `claims_check.py`) →
 5. **Narration** (§6): the opening first through the promise check, then the rest, the creative pass, the lean-in
-   test, the blind listener panel (§13.2: two viewers each holding a belief, hearing `vo.txt` only; gate 8+);
+   test, the blind viewer panel (§13.2, v3: three viewers, `vo.txt` only: feelings, exits, satisfaction; gate 8+);
    **the owner approves the narration** → 6. **Audio** (§7), never before the narration is approved: one take where
    possible, the owner's from the ElevenLabs app; take check, Resemble Enhance on Modal, the A/B check and the Gemini
    `audio-audit` (MP3 copies: its Drive reader stops at 10 MB); **the owner approves the audio** → 7. **Footage** (§11)
