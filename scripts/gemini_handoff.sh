@@ -5,12 +5,15 @@
 # Doc), or by an email whose subject starts [GEMINI-RESULT]. Gemini's answer is a list of leads, never a verdict.
 #
 #   scripts/gemini_handoff.sh new    <slug> <task>            write projects/<slug>/handoff/to_gemini.md from the template
-#   scripts/gemini_handoff.sh push   <slug> <task> [REQ.md] [--attach FILE ...]
+#   scripts/gemini_handoff.sh push   <slug> <task> [REQ.md] [--pr N] [--attach FILE ...]
+#                                                              --pr N: the session's open PR; Gemini's notify_claude
+#                                                              job comments there and the subscribed session wakes
 #                                                              lint, upload attachments + request, print the email
+#   scripts/gemini_handoff.sh reply  <slug> <task> MSG.md [--pr N]   answer Gemini's QUESTION or PROPOSAL (round 1-4)
 #   scripts/gemini_handoff.sh pull   <slug> [DEST.md]          newest reply newer than the request -> projects/<slug>/review/gemini_<task>.md
 #   scripts/gemini_handoff.sh status <slug>                    what is in the film's Drive handoff/ folder
 #
-# Tasks: research | media-scout | fact-check | fresh-facts | narration-review | audio-audit | cut-audit | analytics-audit | second-opinion
+# Tasks: research | media-scout | thumbnail | fact-check | fresh-facts | narration-review | audio-audit | cut-audit | analytics-audit | second-opinion
 # Drive: Creator/English/<slug>/handoff/. Needs GDRIVE_RCLONE_TOKEN (as the other Drive scripts). Exit 4 = no reply yet.
 set -euo pipefail
 REPO=Be-Practical-with-Kishore
@@ -18,7 +21,7 @@ FOLDER_ID=${GDRIVE_CREATOR_FOLDER_ID:-1NOCNjqPX5dOzKpp71oyEIIj0xoF-W68M}
 DRIVE_PREFIX="English/"     # path of a film's folder inside the channel root, before <slug>
 LOCAL_PREFIX="projects/"            # the film's folder in this repo, before <slug>
 BAN_SHA=''   # sha256[:16] of 1–3-word phrases a request must never carry (channel isolation)
-TASKS="research media-scout fact-check fresh-facts narration-review audio-audit cut-audit analytics-audit second-opinion"
+TASKS="research media-scout thumbnail fact-check fresh-facts narration-review audio-audit cut-audit analytics-audit second-opinion"
 RCLONE_VER=v1.71.1
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 CACHE="$ROOT/.cache/rclone"
@@ -32,6 +35,19 @@ HAND="${DRIVE_PREFIX}${slug}/handoff"
 LOCAL="$ROOT/${LOCAL_PREFIX}${slug}"
 ist() { python3 -c 'import datetime as d; print((d.datetime.now(d.timezone.utc)+d.timedelta(hours=5,minutes=30)).strftime("%Y-%m-%d %H:%M IST"))'; }
 check_task() { [[ " $TASKS " == *" $1 "* ]] || { echo "unknown task '$1' (one of: $TASKS)" >&2; exit 2; }; }
+
+if [[ $cmd == reply ]]; then
+  # Answer Gemini inside the same handoff (owner, 4 DEC 2026: Gemini can ask, and the two can decide together).
+  # Appends "## Claude's reply, round N" to the request and pushes it again; Gemini is woken by the printed email.
+  task=${2:?task}; check_task "$task"; msg=${3:?file with the reply}; shift 3
+  req="$LOCAL/handoff/to_gemini.md"
+  [[ -f $req ]] || { echo "no request $req: start with: $0 new $slug $task" >&2; exit 2; }
+  [[ -f $msg ]] || { echo "no reply file $msg" >&2; exit 2; }
+  n=$(( $(grep -c "^## Claude's reply, round " "$req" || true) + 1 ))
+  (( n <= 4 )) || { echo "round $n: four rounds are the limit; take the open question to the owner" >&2; exit 2; }
+  { printf "\n## Claude's reply, round %s (%s)\n" "$n" "$(ist)"; cat "$msg"; } >> "$req"
+  exec "$0" push "$slug" "$task" "$@"
+fi
 
 if [[ $cmd == new ]]; then
   task=${2:?task}; check_task "$task"
@@ -56,6 +72,7 @@ fi
 
 [[ -n ${GDRIVE_RCLONE_TOKEN:-} ]] || { echo "GDRIVE_RCLONE_TOKEN is not set" >&2; exit 3; }
 RCLONE="$CACHE/rclone-$RCLONE_VER-linux-amd64/rclone"
+[[ -n ${GDRIVE_CLIENT_ID:-} ]] && export RCLONE_DRIVE_CLIENT_ID=$GDRIVE_CLIENT_ID RCLONE_DRIVE_CLIENT_SECRET=${GDRIVE_CLIENT_SECRET:-}
 if [[ ! -x $RCLONE ]]; then
   mkdir -p "$CACHE"
   # the same pinned release from two hosts; downloads.rclone.org is blocked in cloud sessions
@@ -90,7 +107,8 @@ case "$cmd" in
   push)
     task=${2:?task}; check_task "$task"; shift 2
     req="$LOCAL/handoff/to_gemini.md"
-    if [[ ${1:-} && ${1:-} != --attach ]]; then req=$1; shift; fi
+    if [[ ${1:-} && ${1:-} != --attach && ${1:-} != --pr ]]; then req=$1; shift; fi
+    pr=""; if [[ ${1:-} == --pr ]]; then pr=${2:?PR number}; [[ $pr =~ ^[0-9]+$ ]] || { echo "bad PR number: $pr" >&2; exit 2; }; shift 2; fi
     [[ -f $req ]] || { echo "no request file $req (run: $0 new $slug $task)" >&2; exit 2; }
     att=(); if [[ ${1:-} == --attach ]]; then shift; att=("$@"); fi
     python3 - "$req" "$REPO" "$slug" "$task" "${BAN_SHA:-}" <<'PY'
@@ -126,8 +144,22 @@ PY
         echo "- $n: $(link "$HAND/$n")" >> "$tmp/to_gemini.md"
       done
     fi
+    python3 - "$tmp/to_gemini.md" "$REPO" "$slug" "$task" "$pr" <<'WAKE'
+import json, sys
+f, repo, slug, task, pr = sys.argv[1:]
+job = {"action": "notify_claude", "repo": repo, "slug": slug, "task_type": task, "verdict": "<your verdict>",
+       "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>"}
+if pr:
+    job["issue"] = int(pr)
+open(f, "a", encoding="utf-8").write(
+    "\n## When you are done: wake Claude (every time)\n"
+    "After saving from_gemini and sending the [GEMINI-RESULT] email, save one file in Drive Studio-Queue/pending/ "
+    f"named <YYYYMMDD_HHMM>_{slug}_notify_claude.json (IST time) with exactly this, filling only the three <...> "
+    "values:\n```json\n" + json.dumps(job) + "\n```\n")
+WAKE
     "${R[@]}" copyto "$tmp/to_gemini.md" "gd:$HAND/to_gemini.md"
     url=$(link "$HAND/to_gemini.md"); rm -rf "$tmp"
+    [[ -z $pr ]] || echo "Wake-up goes to PR #$pr: subscribe this session to it (subscribe_pr_activity) now." >&2
     cat <<MAIL
 Pushed: $url
 
@@ -180,6 +212,11 @@ for line in text.splitlines()[:20]:
 task = fm.get("task_type", "reply").split("#")[0].strip()
 out = dest or os.path.join(local, "review", f"gemini_{task}.md")
 os.makedirs(os.path.dirname(out), exist_ok=True)
+if os.path.exists(out) and open(out, encoding="utf-8").read() != text:  # keep every round of the conversation
+    k = 1
+    while os.path.exists(out[:-3] + f"_r{k}.md"):
+        k += 1
+    os.rename(out, out[:-3] + f"_r{k}.md")
 open(out, "w", encoding="utf-8").write(text)
 print(f"{f['Path']} ({f['ModTime']}) -> {out}")
 print(f"verdict: {fm.get('verdict', '(none given)')}   completed: {fm.get('completed_ist', '?')}")

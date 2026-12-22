@@ -1,0 +1,1962 @@
+[
+ {
+  "line": 1,
+  "start": 0.0,
+  "end": 4.551,
+  "te": "Ninety nine of every hundred phones used in India are now made in India.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.925,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "start": 5.016,
+  "end": 8.216,
+  "te": "That's the government's own figure, from August twenty twenty six.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.925,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "start": 8.639,
+  "end": 9.682,
+  "te": "You've heard it on the news.",
+  "en": "",
+  "speech_vs_text": 0.78,
+  "boundary_margin": 0.959,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "start": 10.122,
+  "end": 14.049,
+  "te": "And you've probably heard the other side too, maybe at your own dining table.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 1.094,
+  "confidence": "high"
+ },
+ {
+  "line": 5,
+  "start": 14.529,
+  "end": 15.637,
+  "te": "It's only assembly.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 1.094,
+  "confidence": "high"
+ },
+ {
+  "line": 6,
+  "start": 15.829,
+  "end": 16.782,
+  "te": "Screwdriver work.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "start": 17.092,
+  "end": 18.999,
+  "te": "The real phone still comes from China.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.213,
+  "confidence": "high"
+ },
+ {
+  "line": 8,
+  "start": 19.602,
+  "end": 20.648,
+  "te": "So who's right?",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.213,
+  "confidence": "high"
+ },
+ {
+  "line": 9,
+  "start": 21.127,
+  "end": 23.153,
+  "te": "The brands you know all build here now.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.46,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "start": 23.639,
+  "end": 26.772,
+  "te": "Apple has made iPhones in Bengaluru since twenty seventeen.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.684,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "start": 27.241,
+  "end": 31.128,
+  "te": "Samsung's Noida factory was opened by our Prime Minister in twenty eighteen.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.526,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "start": 31.58,
+  "end": 34.357,
+  "te": "Xiaomi says almost all its phones are made in India.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.061,
+  "confidence": "high"
+ },
+ {
+  "line": 13,
+  "start": 34.786,
+  "end": 42.419,
+  "te": "And yet the government's own electronics secretary says only about twenty two to twenty three percent of a phone's value is added in India.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.061,
+  "confidence": "high"
+ },
+ {
+  "line": 14,
+  "start": 42.86,
+  "end": 47.343,
+  "te": "Of every hundred rupees your phone is worth, only about twenty two are added here.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.765,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "start": 47.834,
+  "end": 49.315,
+  "te": "Ninety nine percent made here.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.99,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "start": 49.7,
+  "end": 51.809,
+  "te": "Less than a quarter of the value added here.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 17,
+  "start": 52.37,
+  "end": 53.103,
+  "te": "Both are true.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "start": 53.57,
+  "end": 56.25,
+  "te": "And the gap is hiding on your phone's motherboard.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 19,
+  "start": 56.777,
+  "end": 58.308,
+  "te": "So take your phone out of your pocket.",
+  "en": "",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 0.044,
+  "confidence": "check"
+ },
+ {
+  "line": 20,
+  "start": 58.696,
+  "end": 64.573,
+  "te": "Let's take it apart, layer by layer, and find the exact layer where Made in India stops.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.044,
+  "confidence": "check"
+ },
+ {
+  "line": 21,
+  "start": 65.085,
+  "end": 68.127,
+  "te": "A little heat, and you slide a thin blade along the edge.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.373,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "start": 68.648,
+  "end": 71.176,
+  "te": "You hear a soft click, and the back comes off.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.319,
+  "confidence": "high"
+ },
+ {
+  "line": 23,
+  "start": 71.784,
+  "end": 73.29,
+  "te": "First layer, the outside.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.319,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "start": 73.756,
+  "end": 75.382,
+  "te": "The case and the frame you hold.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.65,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "start": 75.827,
+  "end": 77.581,
+  "te": "You'd be surprised how new this is.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.478,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "start": 77.986,
+  "end": 81.4,
+  "te": "In twenty fourteen, India had two units making mobile phones.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.478,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "start": 81.817,
+  "end": 84.482,
+  "te": "By twenty twenty five, more than three hundred.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.581,
+  "confidence": "high"
+ },
+ {
+  "line": 28,
+  "start": 85.005,
+  "end": 89.211,
+  "te": "Phones made here are now worth about thirty times what they were in twenty fourteen.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.642,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "start": 89.654,
+  "end": 95.984,
+  "te": "Even the aluminium bars that phone frames are cut from were all imported, until January twenty twenty six.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.568,
+  "confidence": "high"
+ },
+ {
+  "line": 30,
+  "start": 96.476,
+  "end": 98.719,
+  "te": "Hindalco is now approved to make them here.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.568,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "start": 99.1,
+  "end": 100.326,
+  "te": "That part is on its way.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 32,
+  "start": 100.789,
+  "end": 101.512,
+  "te": "And the cases?",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "start": 101.873,
+  "end": 106.165,
+  "te": "The ministry says Indian factories can now make about as many as India needs.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.423,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "start": 106.602,
+  "end": 108.679,
+  "te": "The case in your hand is ours.",
+  "en": "",
+  "speech_vs_text": 1.19,
+  "boundary_margin": 0.201,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "start": 109.1,
+  "end": 111.128,
+  "te": "On this one, the proud side is right.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.201,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "start": 111.478,
+  "end": 112.011,
+  "te": "You can tick it.",
+  "en": "",
+  "speech_vs_text": 0.7,
+  "boundary_margin": 1.255,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "start": 112.522,
+  "end": 114.211,
+  "te": "But a case is only a shell.",
+  "en": "",
+  "speech_vs_text": 1.33,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "start": 114.647,
+  "end": 116.69,
+  "te": "You didn't buy your phone for its shell, did you?",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.568,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "start": 117.197,
+  "end": 119.869,
+  "te": "Lift the frame away, and you're looking at the motherboard.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.268,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "start": 120.35,
+  "end": 122.69,
+  "te": "Green, flat, smaller than your palm.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.268,
+  "confidence": "high"
+ },
+ {
+  "line": 41,
+  "start": 123.155,
+  "end": 127.859,
+  "te": "You'll see chips on it, and hundreds of little blocks, each smaller than a grain of rice.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.416,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "start": 128.294,
+  "end": 128.993,
+  "te": "Who put them there?",
+  "en": "",
+  "speech_vs_text": 0.73,
+  "boundary_margin": 0.882,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "start": 129.473,
+  "end": 131.344,
+  "te": "A machine called a pick and place.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "start": 131.714,
+  "end": 136.489,
+  "te": "It plucks each part off a reel and drops it in its spot, faster than your eye can follow.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "start": 136.902,
+  "end": 141.915,
+  "te": "Then the board rides through an oven, the solder flows, and every part locks in place.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.208,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "start": 142.36,
+  "end": 145.8,
+  "te": "You may have seen the news that India now sells phone parts to China.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.162,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "start": 146.237,
+  "end": 147.534,
+  "te": "This is that work.",
+  "en": "",
+  "speech_vs_text": 1.27,
+  "boundary_margin": 0.162,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "start": 147.779,
+  "end": 155.125,
+  "te": "In the year to March twenty twenty six, India sold finished phone boards to China worth one and a half billion dollars.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.352,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "start": 155.584,
+  "end": 157.827,
+  "te": "That's more than forty times the year before.",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.204,
+  "confidence": "high"
+ },
+ {
+  "line": 50,
+  "start": 158.258,
+  "end": 162.071,
+  "te": "Clean rooms, steady hands, machines that must be exact.",
+  "en": "",
+  "speech_vs_text": 1.19,
+  "boundary_margin": 0.204,
+  "confidence": "high"
+ },
+ {
+  "line": 51,
+  "start": 162.46,
+  "end": 163.797,
+  "te": "That's not screwdriver work.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.864,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "start": 164.202,
+  "end": 165.252,
+  "te": "That's real skill.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "start": 165.72,
+  "end": 166.228,
+  "te": "But hold on.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "start": 166.769,
+  "end": 167.633,
+  "te": "Ask yourself this.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 1.607,
+  "confidence": "high"
+ },
+ {
+  "line": 55,
+  "start": 168.069,
+  "end": 171.085,
+  "te": "Where did the bare board come from, before the parts went on?",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.612,
+  "confidence": "high"
+ },
+ {
+  "line": 56,
+  "start": 171.672,
+  "end": 172.711,
+  "te": "And the parts themselves?",
+  "en": "",
+  "speech_vs_text": 0.78,
+  "boundary_margin": 0.612,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "start": 173.299,
+  "end": 174.413,
+  "te": "Mostly from abroad.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "start": 174.978,
+  "end": 175.356,
+  "te": "From where?",
+  "en": "",
+  "speech_vs_text": 0.66,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 59,
+  "start": 175.923,
+  "end": 176.472,
+  "te": "You can guess.",
+  "en": "",
+  "speech_vs_text": 0.78,
+  "boundary_margin": 0.544,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "start": 177.024,
+  "end": 179.053,
+  "te": "China comes up again and again.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.544,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "start": 179.489,
+  "end": 181.886,
+  "te": "And we lean on China more every year.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.127,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "start": 182.307,
+  "end": 189.507,
+  "te": "Seven years ago, China sent us most of our imports in forty four kinds of electrical goods, the family these parts belong to.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.127,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "start": 190.013,
+  "end": 192.074,
+  "te": "Today, in seventy one kinds.",
+  "en": "",
+  "speech_vs_text": 1.23,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "start": 192.512,
+  "end": 198.752,
+  "te": "So India buys a bare board, buys the parts, joins them beautifully, and sells the finished board onward.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.574,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "start": 199.244,
+  "end": 200.691,
+  "te": "That's the motherboard in the title.",
+  "en": "",
+  "speech_vs_text": 0.78,
+  "boundary_margin": 0.526,
+  "confidence": "high"
+ },
+ {
+  "line": 66,
+  "start": 201.176,
+  "end": 202.394,
+  "te": "Joined here, yes.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.221,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "start": 202.772,
+  "end": 206.159,
+  "te": "But the bare board, and most of the parts on it, made elsewhere.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.221,
+  "confidence": "high"
+ },
+ {
+  "line": 68,
+  "start": 206.592,
+  "end": 208.356,
+  "te": "So this layer is half ours.",
+  "en": "",
+  "speech_vs_text": 1.32,
+  "boundary_margin": 0.553,
+  "confidence": "high"
+ },
+ {
+  "line": 69,
+  "start": 208.751,
+  "end": 209.706,
+  "te": "The hands are Indian.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 3.186,
+  "confidence": "high"
+ },
+ {
+  "line": 70,
+  "start": 209.96,
+  "end": 211.407,
+  "te": "The pieces mostly aren't.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.175,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "start": 211.824,
+  "end": 213.649,
+  "te": "Here, both sides are half right.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.175,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "start": 214.118,
+  "end": 217.116,
+  "te": "Strip the parts off, and what you have left is the bare board.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.203,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "start": 217.616,
+  "end": 220.752,
+  "te": "Some of you will say India has made circuit boards for years.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.328,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "start": 221.019,
+  "end": 222.206,
+  "te": "What's so hard about this one?",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 1.539,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "start": 222.748,
+  "end": 223.003,
+  "te": "Fair.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 3.66,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "start": 223.435,
+  "end": 227.202,
+  "te": "So hold an old radio board in one hand, and this one in the other.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.612,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "start": 227.672,
+  "end": 228.373,
+  "te": "What do you notice?",
+  "en": "",
+  "speech_vs_text": 0.73,
+  "boundary_margin": 0.612,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "start": 228.793,
+  "end": 231.653,
+  "te": "The radio board is one sheet of copper, maybe two.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.213,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "start": 232.099,
+  "end": 234.192,
+  "te": "You can trace every line with your finger.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.213,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "start": 234.66,
+  "end": 235.063,
+  "te": "This one?",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 2.234,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "start": 235.475,
+  "end": 236.652,
+  "te": "You can't trace anything.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "start": 237.044,
+  "end": 237.833,
+  "te": "It's a stack.",
+  "en": "",
+  "speech_vs_text": 1.38,
+  "boundary_margin": 0.676,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "start": 238.158,
+  "end": 243.117,
+  "te": "Many sheets of copper, each very thin, pressed together with insulation in between.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.478,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "start": 243.521,
+  "end": 246.973,
+  "te": "Like a tall stack of rotis, with wiring inside every one.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.478,
+  "confidence": "high"
+ },
+ {
+  "line": 85,
+  "start": 247.41,
+  "end": 249.647,
+  "te": "And every roti has to talk to the next.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.907,
+  "confidence": "high"
+ },
+ {
+  "line": 86,
+  "start": 250.027,
+  "end": 252.921,
+  "te": "So a laser drills holes too small for you to see.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.382,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "start": 253.324,
+  "end": 257.241,
+  "te": "Each hole is filled with copper, so a signal can pass up the stack.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.137,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "start": 257.587,
+  "end": 261.881,
+  "te": "Line them up perfectly, drill hole after hole, fill every one.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.137,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "start": 262.271,
+  "end": 265.496,
+  "te": "Miss on one sheet, and every sheet above it is scrap.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.195,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "start": 265.877,
+  "end": 267.94,
+  "te": "But India isn't starting from zero here.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.46,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "start": 268.361,
+  "end": 275.116,
+  "te": "Near Mysuru, in Nanjangud, the Austrian company A-T-and-S has run a board plant for more than twenty five years.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.383,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "start": 275.425,
+  "end": 279.376,
+  "te": "It took over an Indian maker, and it has nearly tripled the workforce since.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.235,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "start": 279.726,
+  "end": 283.618,
+  "te": "It calls the plant India's first maker of these multi layer boards.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.235,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "start": 283.971,
+  "end": 285.123,
+  "te": "So the skill is here.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 1.767,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "start": 285.601,
+  "end": 286.154,
+  "te": "What's missing?",
+  "en": "",
+  "speech_vs_text": 0.72,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "start": 286.577,
+  "end": 287.049,
+  "te": "Scale.",
+  "en": "",
+  "speech_vs_text": 1.48,
+  "boundary_margin": 0.831,
+  "confidence": "check"
+ },
+ {
+  "line": 97,
+  "start": 287.418,
+  "end": 289.954,
+  "te": "One plant can't feed every phone in India.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.831,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "start": 290.353,
+  "end": 293.733,
+  "te": "The government now has a scheme that pays firms to make parts here.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.13,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "start": 294.126,
+  "end": 301.083,
+  "te": "Under it, the Indian firm Kaynes is approved for a board plant in Tamil Nadu of nearly seventeen hundred crore rupees.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.13,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "start": 301.397,
+  "end": 303.01,
+  "te": "But approval isn't production.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.501,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "start": 303.28,
+  "end": 309.124,
+  "te": "Across the whole scheme, a hundred and six projects are approved, and only thirty eight are producing.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.501,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "start": 309.675,
+  "end": 311.829,
+  "te": "So don't let anyone tell you it's done.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.982,
+  "confidence": "high"
+ },
+ {
+  "line": 103,
+  "start": 312.359,
+  "end": 313.261,
+  "te": "The bare board, then.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.854,
+  "confidence": "high"
+ },
+ {
+  "line": 104,
+  "start": 313.714,
+  "end": 315.625,
+  "te": "Not ours yet, but on its way.",
+  "en": "",
+  "speech_vs_text": 1.19,
+  "boundary_margin": 0.202,
+  "confidence": "high"
+ },
+ {
+  "line": 105,
+  "start": 316.12,
+  "end": 317.94,
+  "te": "Those tiny blocks we lifted off the board?",
+  "en": "",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.202,
+  "confidence": "high"
+ },
+ {
+  "line": 106,
+  "start": 318.417,
+  "end": 319.296,
+  "te": "They're capacitors.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "start": 319.72,
+  "end": 322.674,
+  "te": "Think of a capacitor as a little bucket for electricity.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "start": 323.17,
+  "end": 328.7,
+  "te": "It fills and drains, again and again, so your phone's chip gets smooth, steady power.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.18,
+  "confidence": "high"
+ },
+ {
+  "line": 109,
+  "start": 329.167,
+  "end": 330.562,
+  "te": "How many are in the phone you're holding?",
+  "en": "",
+  "speech_vs_text": 0.69,
+  "boundary_margin": 0.166,
+  "confidence": "check"
+ },
+ {
+  "line": 110,
+  "start": 330.99,
+  "end": 335.784,
+  "te": "Murata, a Japanese company that makes them, says about eight hundred to a thousand.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.166,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "start": 336.214,
+  "end": 340.679,
+  "te": "In March twenty twenty six, India approved its first plant for small capacitors.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.494,
+  "confidence": "high"
+ },
+ {
+  "line": 112,
+  "start": 341.163,
+  "end": 342.014,
+  "te": "A real first.",
+  "en": "",
+  "speech_vs_text": 1.34,
+  "boundary_margin": 3.264,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "start": 342.54,
+  "end": 344.572,
+  "te": "But not the ceramic kind your phone is full of.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.177,
+  "confidence": "high"
+ },
+ {
+  "line": 114,
+  "start": 345.069,
+  "end": 349.841,
+  "te": "For those, across every approval announcement I checked, there isn't a single plant.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.177,
+  "confidence": "high"
+ },
+ {
+  "line": 115,
+  "start": 350.336,
+  "end": 355.003,
+  "te": "Up to a thousand of them in a phone like yours, and almost all of them shipped in.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.137,
+  "confidence": "high"
+ },
+ {
+  "line": 116,
+  "start": 355.41,
+  "end": 358.793,
+  "te": "And no, Tata's new chip plant at Dholera won't fix this.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.137,
+  "confidence": "high"
+ },
+ {
+  "line": 117,
+  "start": 359.183,
+  "end": 360.716,
+  "te": "A chip plant makes chips.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.762,
+  "confidence": "high"
+ },
+ {
+  "line": 118,
+  "start": 361.107,
+  "end": 363.396,
+  "te": "Not these buckets, and not the bare board.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.762,
+  "confidence": "high"
+ },
+ {
+  "line": 119,
+  "start": 363.822,
+  "end": 364.083,
+  "te": "Wait.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.853,
+  "confidence": "high"
+ },
+ {
+  "line": 120,
+  "start": 364.517,
+  "end": 365.463,
+  "te": "Why is it so hard?",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 121,
+  "start": 365.984,
+  "end": 366.989,
+  "te": "We have the engineers.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 122,
+  "start": 367.234,
+  "end": 367.987,
+  "te": "We have the money.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 123,
+  "start": 368.491,
+  "end": 369.763,
+  "te": "Why not just build the plant?",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 2.675,
+  "confidence": "high"
+ },
+ {
+  "line": 124,
+  "start": 370.181,
+  "end": 372.995,
+  "te": "Let's look inside one of these capacitors, you and me.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 125,
+  "start": 373.544,
+  "end": 374.306,
+  "te": "It's a sandwich.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 126,
+  "start": 374.706,
+  "end": 378.197,
+  "te": "A sheet of ceramic, then a film of metal, then ceramic again.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.381,
+  "confidence": "high"
+ },
+ {
+  "line": 127,
+  "start": 378.621,
+  "end": 381.947,
+  "te": "Modern ones have several hundred of these sheets, Murata says.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.381,
+  "confidence": "high"
+ },
+ {
+  "line": 128,
+  "start": 382.379,
+  "end": 383.596,
+  "te": "And each ceramic sheet?",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.481,
+  "confidence": "high"
+ },
+ {
+  "line": 129,
+  "start": 383.968,
+  "end": 386.693,
+  "te": "About one hundredth the thickness of a hair.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.671,
+  "confidence": "high"
+ },
+ {
+  "line": 130,
+  "start": 387.14,
+  "end": 388.827,
+  "te": "Now imagine you had to do it.",
+  "en": "",
+  "speech_vs_text": 1.21,
+  "boundary_margin": 0.296,
+  "confidence": "high"
+ },
+ {
+  "line": 131,
+  "start": 389.171,
+  "end": 394.799,
+  "te": "Spread a paste that thin, evenly, hundreds of times, without a single bump.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.138,
+  "confidence": "high"
+ },
+ {
+  "line": 132,
+  "start": 395.159,
+  "end": 400.311,
+  "te": "Because if one sheet is uneven, two metal films touch inside, and the part shorts out.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.138,
+  "confidence": "high"
+ },
+ {
+  "line": 133,
+  "start": 400.872,
+  "end": 401.015,
+  "te": "Dead.",
+  "en": "",
+  "speech_vs_text": 0.56,
+  "boundary_margin": 0.564,
+  "confidence": "check"
+ },
+ {
+  "line": 134,
+  "start": 401.527,
+  "end": 404.078,
+  "te": "Then the whole stack is baked hard in an oven.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 135,
+  "start": 404.643,
+  "end": 405.523,
+  "te": "And you know what's cruel?",
+  "en": "",
+  "speech_vs_text": 0.69,
+  "boundary_margin": 0.261,
+  "confidence": "check"
+ },
+ {
+  "line": 136,
+  "start": 406.076,
+  "end": 407.928,
+  "te": "As it bakes, it shrinks.",
+  "en": "",
+  "speech_vs_text": 1.34,
+  "boundary_margin": 0.261,
+  "confidence": "high"
+ },
+ {
+  "line": 137,
+  "start": 408.334,
+  "end": 410.311,
+  "te": "A thin film can crack right through.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.273,
+  "confidence": "high"
+ },
+ {
+  "line": 138,
+  "start": 410.783,
+  "end": 414.789,
+  "te": "And you need billions of them, every single one perfect.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.18,
+  "confidence": "high"
+ },
+ {
+  "line": 139,
+  "start": 415.262,
+  "end": 416.216,
+  "te": "That's the real wall.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.18,
+  "confidence": "high"
+ },
+ {
+  "line": 140,
+  "start": 416.656,
+  "end": 417.567,
+  "te": "Not one machine.",
+  "en": "",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 141,
+  "start": 418.065,
+  "end": 420.869,
+  "te": "Years of practice at a scale nobody starts with.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.996,
+  "confidence": "high"
+ },
+ {
+  "line": 142,
+  "start": 421.411,
+  "end": 423.768,
+  "te": "That's why India cracked the outside first.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.186,
+  "confidence": "high"
+ },
+ {
+  "line": 143,
+  "start": 424.143,
+  "end": 426.022,
+  "te": "And why the inside takes longer.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.186,
+  "confidence": "high"
+ },
+ {
+  "line": 144,
+  "start": 426.462,
+  "end": 428.381,
+  "te": "Go one level deeper than the parts.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.346,
+  "confidence": "high"
+ },
+ {
+  "line": 145,
+  "start": 428.767,
+  "end": 429.869,
+  "te": "Ask what makes them.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 146,
+  "start": 430.362,
+  "end": 431.975,
+  "te": "The laser that drills the holes.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 147,
+  "start": 432.281,
+  "end": 434.051,
+  "te": "The line that fills them with copper.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 148,
+  "start": 434.513,
+  "end": 436.123,
+  "te": "The ovens that bake the ceramic.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.369,
+  "confidence": "high"
+ },
+ {
+  "line": 149,
+  "start": 436.608,
+  "end": 438.099,
+  "te": "Even the pick and place machine.",
+  "en": "",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 0.369,
+  "confidence": "high"
+ },
+ {
+  "line": 150,
+  "start": 438.529,
+  "end": 441.368,
+  "te": "Each of those machines is a factory's real secret.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 1.491,
+  "confidence": "high"
+ },
+ {
+  "line": 151,
+  "start": 441.902,
+  "end": 442.693,
+  "te": "So who makes them?",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 5.215,
+  "confidence": "high"
+ },
+ {
+  "line": 152,
+  "start": 443.139,
+  "end": 445.347,
+  "te": "Here the dining-table side has a point.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.148,
+  "confidence": "high"
+ },
+ {
+  "line": 153,
+  "start": 445.71,
+  "end": 449.904,
+  "te": "Walk into most Indian plants today, and you'll find those machines came from abroad.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.148,
+  "confidence": "high"
+ },
+ {
+  "line": 154,
+  "start": 450.375,
+  "end": 457.363,
+  "te": "In March twenty twenty six, the electronics secretary said India's big opening now is, above all, in the machines.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.129,
+  "confidence": "high"
+ },
+ {
+  "line": 155,
+  "start": 457.606,
+  "end": 464.568,
+  "te": "That same day, six firms in India were approved to start building such machines, Titan's engineering arm among them.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.129,
+  "confidence": "high"
+ },
+ {
+  "line": 156,
+  "start": 465.174,
+  "end": 465.845,
+  "te": "It's a start.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 1.657,
+  "confidence": "high"
+ },
+ {
+  "line": 157,
+  "start": 466.31,
+  "end": 466.889,
+  "te": "A small one.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 158,
+  "start": 467.407,
+  "end": 468.378,
+  "te": "And there's a clock on it.",
+  "en": "",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 4.091,
+  "confidence": "high"
+ },
+ {
+  "line": 159,
+  "start": 468.815,
+  "end": 475.163,
+  "te": "The scheme's window for machine makers closes on the thirtieth of April, twenty twenty seven, unless it's extended.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.386,
+  "confidence": "high"
+ },
+ {
+  "line": 160,
+  "start": 475.659,
+  "end": 477.666,
+  "te": "The capacitors are the hardest layer.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.382,
+  "confidence": "high"
+ },
+ {
+  "line": 161,
+  "start": 478.135,
+  "end": 481.035,
+  "te": "The machines are the deepest, under everything.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.29,
+  "confidence": "high"
+ },
+ {
+  "line": 162,
+  "start": 481.524,
+  "end": 483.389,
+  "te": "And that one has barely begun.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.29,
+  "confidence": "high"
+ },
+ {
+  "line": 163,
+  "start": 483.869,
+  "end": 485.21,
+  "te": "Let's put the phone back together.",
+  "en": "",
+  "speech_vs_text": 0.78,
+  "boundary_margin": 0.569,
+  "confidence": "high"
+ },
+ {
+  "line": 164,
+  "start": 485.653,
+  "end": 486.32,
+  "te": "You know the score.",
+  "en": "",
+  "speech_vs_text": 0.7,
+  "boundary_margin": 0.242,
+  "confidence": "high"
+ },
+ {
+  "line": 165,
+  "start": 486.69,
+  "end": 487.893,
+  "te": "The case, ours.",
+  "en": "",
+  "speech_vs_text": 1.31,
+  "boundary_margin": 0.222,
+  "confidence": "high"
+ },
+ {
+  "line": 166,
+  "start": 488.29,
+  "end": 489.756,
+  "te": "The joining, half ours.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.222,
+  "confidence": "high"
+ },
+ {
+  "line": 167,
+  "start": 490.194,
+  "end": 491.414,
+  "te": "The bare board, coming.",
+  "en": "",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 0.161,
+  "confidence": "high"
+ },
+ {
+  "line": 168,
+  "start": 491.872,
+  "end": 494.002,
+  "te": "The tiny capacitors, not yet.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.071,
+  "confidence": "high"
+ },
+ {
+  "line": 169,
+  "start": 494.358,
+  "end": 496.018,
+  "te": "The machines, just starting.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.071,
+  "confidence": "high"
+ },
+ {
+  "line": 170,
+  "start": 496.487,
+  "end": 497.415,
+  "te": "That's not failure.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.815,
+  "confidence": "high"
+ },
+ {
+  "line": 171,
+  "start": 497.824,
+  "end": 499.113,
+  "te": "That's how a ladder works.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.882,
+  "confidence": "high"
+ },
+ {
+  "line": 172,
+  "start": 499.541,
+  "end": 501.979,
+  "te": "You start with the shell, and you work your way in.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.882,
+  "confidence": "high"
+ },
+ {
+  "line": 173,
+  "start": 502.46,
+  "end": 504.185,
+  "te": "So who was right at your dining table?",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.927,
+  "confidence": "high"
+ },
+ {
+  "line": 174,
+  "start": 504.672,
+  "end": 507.818,
+  "te": "When you hear ninety nine percent on the news, believe it.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.291,
+  "confidence": "high"
+ },
+ {
+  "line": 175,
+  "start": 508.203,
+  "end": 508.87,
+  "te": "About the label.",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.291,
+  "confidence": "high"
+ },
+ {
+  "line": 176,
+  "start": 509.217,
+  "end": 512.418,
+  "te": "And when someone says the real phone still comes from China?",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 1.126,
+  "confidence": "high"
+ },
+ {
+  "line": 177,
+  "start": 512.8,
+  "end": 514.907,
+  "te": "About the parts inside, he's right.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.189,
+  "confidence": "high"
+ },
+ {
+  "line": 178,
+  "start": 515.288,
+  "end": 516.783,
+  "te": "About the work, he's wrong.",
+  "en": "",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 0.189,
+  "confidence": "high"
+ },
+ {
+  "line": 179,
+  "start": 517.208,
+  "end": 520.503,
+  "te": "Indian hands do real, skilled work on every phone.",
+  "en": "",
+  "speech_vs_text": 1.29,
+  "boundary_margin": 0.343,
+  "confidence": "high"
+ },
+ {
+  "line": 180,
+  "start": 520.955,
+  "end": 522.85,
+  "te": "The honest number sits in between.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 2.269,
+  "confidence": "high"
+ },
+ {
+  "line": 181,
+  "start": 523.273,
+  "end": 525.401,
+  "te": "Less than a quarter of the value, for now.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.159,
+  "confidence": "high"
+ },
+ {
+  "line": 182,
+  "start": 525.775,
+  "end": 528.641,
+  "te": "The government wants to reach thirty five to forty percent.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.159,
+  "confidence": "high"
+ },
+ {
+  "line": 183,
+  "start": 528.98,
+  "end": 529.971,
+  "te": "Let me say it straight.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.576,
+  "confidence": "high"
+ },
+ {
+  "line": 184,
+  "start": 530.302,
+  "end": 535.266,
+  "te": "A phone becomes Indian when what's inside it is Indian, not when its sticker is.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.362,
+  "confidence": "high"
+ },
+ {
+  "line": 185,
+  "start": 535.645,
+  "end": 537.116,
+  "te": "Assembly brings the jobs.",
+  "en": "",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.362,
+  "confidence": "high"
+ },
+ {
+  "line": 186,
+  "start": 537.475,
+  "end": 539.58,
+  "te": "The layers inside bring the power.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.342,
+  "confidence": "high"
+ },
+ {
+  "line": 187,
+  "start": 539.991,
+  "end": 540.87,
+  "te": "Here's what you watch.",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.165,
+  "confidence": "high"
+ },
+ {
+  "line": 188,
+  "start": 541.234,
+  "end": 544.196,
+  "te": "Today, six firms are approved to build these machines.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.165,
+  "confidence": "high"
+ },
+ {
+  "line": 189,
+  "start": 544.573,
+  "end": 549.981,
+  "te": "On the thirtieth of April, twenty twenty seven, when the window closes, see how many more have joined.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.034,
+  "confidence": "check"
+ },
+ {
+  "line": 190,
+  "start": 550.344,
+  "end": 553.672,
+  "te": "That will tell you how deep Made in India really goes.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.034,
+  "confidence": "check"
+ },
+ {
+  "line": 191,
+  "start": 554.066,
+  "end": 557.782,
+  "te": "If you want the hard truth, told the way family tells it, subscribe.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.229,
+  "confidence": "high"
+ },
+ {
+  "line": 192,
+  "start": 558.107,
+  "end": 560.643,
+  "te": "There's a lot more inside India's machines to open.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.229,
+  "confidence": "high"
+ },
+ {
+  "line": 193,
+  "start": 561.096,
+  "end": 563.534,
+  "te": "And one real question for you, below this film.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.38,
+  "confidence": "high"
+ },
+ {
+  "line": 194,
+  "start": 563.919,
+  "end": 568.975,
+  "te": "Should India spend big on the machines first, or keep growing assembly and let the parts follow?",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.38,
+  "confidence": "high"
+ },
+ {
+  "line": 195,
+  "start": 569.431,
+  "end": 571.355,
+  "te": "This is Be Practical with Kishore.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 1.423,
+  "confidence": "high"
+ },
+ {
+  "line": 196,
+  "start": 571.8,
+  "end": 572.483,
+  "te": "Stay practical.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ }
+]

@@ -23,6 +23,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from align_script import align, silences  # noqa: E402
 from vo_timing import dur, time_sentence  # noqa: E402
+from expressive_cues import display  # noqa: E402  (stretches spoken, clean words shown; §6.3a)
 
 
 def split_sentences(vo: str) -> list[str]:
@@ -76,10 +77,11 @@ def main() -> None:
             timing["chapters"].append({"title": chap_rows[ci][1].strip(), "start": round(ss, 3)})
             ci += 1
         chapter = timing["chapters"][-1]["title"] if timing["chapters"] else ""
-        timing["sentences"].append({"id": sid, "chapter": chapter, "text": sent, "start": round(ss, 3),
+        timing["sentences"].append({"id": sid, "chapter": chapter, "text": display(sent), "spoken": sent,
+                                    "start": round(ss, 3),
                                     "end": round(se, 3), "ratio": ratio, "margin": margin})
         for w in time_sentence(sent, ss, se, gaps):
-            timing["words"].append({"s": sid, "w": w["w"], "start": w["start"], "end": w["end"]})
+            timing["words"].append({"s": sid, "w": display(w["w"]), "start": w["start"], "end": w["end"]})
     if ci != len(chap_rows):
         sys.exit(f"chapter prefix not found in order: {chap_rows[ci][0]}")
     timing["duration"] = round(total, 3)

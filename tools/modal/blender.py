@@ -24,6 +24,10 @@ image = (
     .pip_install("bpy==5.2.2", "pillow==11.3.0")
     .add_local_dir(str(ROOT / "scripts" / "blender"), "/work/scripts/blender")
 )
+# the film's downloaded models and textures (scripts/fetch_3d_assets.py fetch puts them here on the runner; never in git)
+for _sub in ("model", "tex"):
+    if (ROOT / "library" / "_cache" / _sub).is_dir():
+        image = image.add_local_dir(str(ROOT / "library" / "_cache" / _sub), f"/work/library/_cache/{_sub}")
 app = modal.App("bpk-blender", image=image)
 
 
@@ -67,3 +71,57 @@ def main(script: str, shot: str, frames: str, outdir: str, step: int = 1, shards
             (out / name).write_bytes(data)
             total += 1
     print(f"done: {total} frames in {time.time() - t:.0f} s wall, {len(jobs)} L4 containers")
+
+
+# ---------------------------------------------------------------- a film's edit list in one run (brahmos-3d, 6 DEC)
+# modal run tools/modal/blender.py::film --script brahmos_film --edl scripts/blender/brahmos_edl.json \
+#     --clips all --step 2 --chunk 90 --extra "--w 1280 --h 720 --samples 32 --bounces 6" --outdir out
+# Every Blender clip of the edit list, cut into chunks of `chunk` output frames, one L4 container a chunk; JPEG frames
+# (a review cut needs no 16-bit PNG) and each chunk's label anchors come back to out/<clip>/.
+def _render_clip(script, clip, lo, hi, step, extra):
+    import subprocess
+    import tempfile
+
+    out = {}
+    with tempfile.TemporaryDirectory() as d:
+        cmd = ["python", f"/work/scripts/blender/{script}.py", "--clip", clip, "--out", d, "--frames", f"{lo}-{hi}",
+               "--step", str(step), "--jpeg", "--gpu", *extra.split()]
+        t = time.time()
+        subprocess.run(cmd, check=True, cwd="/work")
+        files = sorted(p for p in pathlib.Path(d).iterdir() if p.suffix in (".jpg", ".json"))
+        n = sum(1 for p in files if p.suffix == ".jpg")
+        print(f"{clip} {lo}-{hi}: {n} frames in {time.time() - t:.0f} s ({(time.time() - t) / max(n, 1):.1f} s a frame)")
+        for f in files:
+            out[f.name] = f.read_bytes()
+    return clip, out
+
+
+@app.function(gpu="L4", timeout=3 * 3600)
+def render_clip_l4(script: str, clip: str, lo: int, hi: int, step: int, extra: str):
+    return _render_clip(script, clip, lo, hi, step, extra)
+
+
+@app.local_entrypoint()
+def film(script: str, edl: str, outdir: str, clips: str = "all", step: int = 2, chunk: int = 90, extra: str = ""):
+    import json
+
+    want = None if clips == "all" else set(clips.split(","))
+    jobs = []
+    for c in json.loads(pathlib.Path(edl).read_text())["clips"]:
+        if c["kind"] != "blender" or (want is not None and c["name"] not in want):
+            continue
+        fr = list(range(0, c["end"] - c["start"], step))
+        for i in range(0, len(fr), chunk):
+            part = fr[i:i + chunk]
+            jobs.append((script, c["name"], part[0], part[-1], step, extra))
+    print(f"{len(jobs)} chunks")
+    out = pathlib.Path(outdir)
+    t = time.time()
+    total = 0
+    for clip, res in render_clip_l4.starmap(jobs, order_outputs=False):
+        (out / clip).mkdir(parents=True, exist_ok=True)
+        for name, data in res.items():
+            (out / clip / name).write_bytes(data)
+            total += name.endswith(".jpg")
+        print(f"  {clip}: {total} frames so far, {time.time() - t:.0f} s", flush=True)
+    print(f"done: {total} frames in {time.time() - t:.0f} s wall, {len(jobs)} L4 chunks")

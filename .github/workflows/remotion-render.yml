@@ -22,8 +22,8 @@ on:
         description: "2/3 = 720p review cut (always first), 1 = 1080p, 2 = 4K master (only after the owner approves)"
         default: "2/3"
       runners:
-        description: "parallel runners (max 19: owner, 1 DEC 2026)"
-        default: "15"
+        description: "parallel runners (max 18: owner, 4 DEC 2026)"
+        default: "18"
       crf:
         description: "x264 CRF"
         default: "16"
@@ -32,6 +32,9 @@ on:
         required: true
       join_from:
         description: "run id: skip rendering, join that run's shards (kept 7 days)"
+        default: ""
+      media:
+        description: "a second media folder in <drive>, pulled over render-media (e.g. render-media-4k: the 4K clips)"
         default: ""
 
 permissions:
@@ -45,7 +48,7 @@ jobs:
     outputs:
       blocks: ${{ steps.p.outputs.blocks }}
     steps:
-      - uses: actions/checkout@v5.0.1
+      - uses: actions/checkout@v4.2.2
       - name: Secret present
         env:
           T: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
@@ -54,10 +57,14 @@ jobs:
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import json
-          t = json.load(open("projects/${{ inputs.film }}/vo/timing.json"))
-          total, per = t["durationInFrames"], 30 * t["fps"]
+          import os, math
+          # a film whose picture runs on its designed-pause timing (tools/vo_pauses.py) plans from that file
+          f = "projects/${{ inputs.film }}/vo/timing_film.json"
+          t = json.load(open(f if os.path.exists(f) else "projects/${{ inputs.film }}/vo/timing.json"))
+          total = t.get("durationInFrames") or math.ceil(t["duration"] * t["fps"]) + 2 * t["fps"]
+          per = 30 * t["fps"]
           starts = list(range(0, total, per))
-          n = max(1, min(19, int("${{ inputs.runners }}")))  # owner, 1 DEC 2026: never more than 19 runners
+          n = max(1, min(18, int("${{ inputs.runners }}")))  # owner, 4 DEC 2026: never more than 18 runners
           size = -(-len(starts) // n)
           blocks = [f"{s[0]}-{s[-1]}" for s in (starts[i:i + size] for i in range(0, len(starts), size))]
           print("blocks=" + json.dumps(blocks))
@@ -73,9 +80,11 @@ jobs:
         block: ${{ fromJson(needs.plan.outputs.blocks) }}
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
     steps:
-      - uses: actions/checkout@v5.0.1
-      - uses: actions/setup-node@v5.0.0
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-node@v4.1.0
         with:
           node-version: "22.11.0"
       - name: Install
@@ -86,6 +95,9 @@ jobs:
       - name: Media and voice from Drive
         run: |
           scripts/gdrive_pull.sh ${{ inputs.drive }}/render-media projects/${{ inputs.film }}/assets/media > /dev/null
+          if [ -n "${{ inputs.media }}" ]; then
+            scripts/gdrive_pull.sh ${{ inputs.drive }}/${{ inputs.media }} projects/${{ inputs.film }}/assets/media > /dev/null
+          fi
           scripts/gdrive_pull.sh ${{ inputs.drive }}/vo-render projects/${{ inputs.film }}/assets/vo
           du -sh projects/${{ inputs.film }}/assets/media
       - name: Render
@@ -94,7 +106,7 @@ jobs:
           node scripts/render_shards.mjs projects/${{ inputs.film }}/remotion ${{ inputs.comp }} out --seconds 30 \
             --scale ${{ inputs.scale }} --crf ${{ inputs.crf }} --concurrency 4 --frames ${{ matrix.block }} --render-only \
             2>&1 | grep --line-buffered -vE "differing memory|CGroup|MemAvailable|--memory flag|lower amount of memory"
-      - uses: actions/upload-artifact@v6.0.0
+      - uses: actions/upload-artifact@v4.6.2
         with:
           name: shards_${{ matrix.block }}
           path: out/shard_*.mp4
@@ -109,19 +121,21 @@ jobs:
     timeout-minutes: 120
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
+      GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+      GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
     steps:
       - name: Free disk (a 4K film and its shards need ~12 GB); ffmpeg for the join
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL && df -h /
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && ffmpeg -version | head -1
-      - uses: actions/checkout@v5.0.1
-      - uses: actions/setup-node@v5.0.0
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-node@v4.1.0
         with:
           node-version: "22.11.0"
       - name: Install
         working-directory: projects/${{ inputs.film }}/remotion
         run: npm ci --no-audit --no-fund && npx remotion browser ensure
-      - uses: actions/download-artifact@v7.0.0
+      - uses: actions/download-artifact@v4.1.8
         with:
           pattern: shards_*
           path: out
@@ -140,12 +154,5 @@ jobs:
             --audio mix/mix.wav --out "${{ inputs.name }}" 2>&1 | grep -vE "differing memory|CGroup|MemAvailable|--memory flag|lower amount of memory"
           rm -rf out
           ffprobe -v error -show_entries format=duration,bit_rate:stream=codec_name,width,height,r_frame_rate -of compact "${{ inputs.name }}"
-      # 1 DEC: a 4K upload hung 20+ min (a 257 MB one takes 5 s): each try is capped, then retried, never left hanging
       - name: Film to Drive
-        timeout-minutes: 30
-        run: |
-          for i in 1 2 3; do
-            timeout 600 scripts/upload_gdrive.sh --sub ${{ inputs.drive }}/renders "${{ inputs.name }}" && exit 0
-            echo "upload try $i failed or hung; retrying"; sleep 10
-          done
-          exit 1
+        run: scripts/upload_gdrive.sh --sub ${{ inputs.drive }}/renders "${{ inputs.name }}"

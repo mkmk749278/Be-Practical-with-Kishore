@@ -1,0 +1,1050 @@
+{
+ "duration": 33.228,
+ "fps": 60,
+ "matched": 92,
+ "total": 94,
+ "words": [
+  {
+   "i": 0,
+   "w": "In",
+   "sent": 0,
+   "start": 0.11,
+   "end": 0.22,
+   "heard": true,
+   "f0": 7,
+   "f1": 13
+  },
+  {
+   "i": 1,
+   "w": "nineteen",
+   "sent": 0,
+   "start": 0.22,
+   "end": 0.42,
+   "heard": true,
+   "f0": 13,
+   "f1": 25
+  },
+  {
+   "i": 2,
+   "w": "sixty-one,",
+   "sent": 0,
+   "heard": false,
+   "start": 0.86,
+   "end": 1.39,
+   "f0": 52,
+   "f1": 83
+  },
+  {
+   "i": 3,
+   "w": "the",
+   "sent": 0,
+   "start": 1.6,
+   "end": 1.68,
+   "heard": true,
+   "f0": 96,
+   "f1": 101
+  },
+  {
+   "i": 4,
+   "w": "first",
+   "sent": 0,
+   "start": 1.68,
+   "end": 2.06,
+   "heard": true,
+   "f0": 101,
+   "f1": 124
+  },
+  {
+   "i": 5,
+   "w": "Vikrant",
+   "sent": 0,
+   "start": 2.06,
+   "end": 2.46,
+   "heard": true,
+   "f0": 124,
+   "f1": 148
+  },
+  {
+   "i": 6,
+   "w": "launched",
+   "sent": 0,
+   "start": 2.46,
+   "end": 2.96,
+   "heard": true,
+   "f0": 148,
+   "f1": 178
+  },
+  {
+   "i": 7,
+   "w": "jets",
+   "sent": 0,
+   "start": 2.98,
+   "end": 3.26,
+   "heard": true,
+   "f0": 179,
+   "f1": 196
+  },
+  {
+   "i": 8,
+   "w": "with",
+   "sent": 0,
+   "start": 3.26,
+   "end": 3.56,
+   "heard": true,
+   "f0": 196,
+   "f1": 214
+  },
+  {
+   "i": 9,
+   "w": "a",
+   "sent": 0,
+   "start": 3.56,
+   "end": 3.72,
+   "heard": true,
+   "f0": 214,
+   "f1": 223
+  },
+  {
+   "i": 10,
+   "w": "steam",
+   "sent": 0,
+   "start": 3.83,
+   "end": 4.04,
+   "heard": true,
+   "f0": 230,
+   "f1": 242
+  },
+  {
+   "i": 11,
+   "w": "catapult.",
+   "sent": 0,
+   "start": 4.39,
+   "end": 4.48,
+   "heard": true,
+   "f0": 263,
+   "f1": 269
+  },
+  {
+   "i": 12,
+   "w": "Our",
+   "sent": 1,
+   "start": 5.08,
+   "end": 5.22,
+   "heard": true,
+   "f0": 305,
+   "f1": 313
+  },
+  {
+   "i": 13,
+   "w": "new",
+   "sent": 1,
+   "start": 5.22,
+   "end": 5.5,
+   "heard": true,
+   "f0": 313,
+   "f1": 330
+  },
+  {
+   "i": 14,
+   "w": "Vikrant",
+   "sent": 1,
+   "start": 5.5,
+   "end": 5.88,
+   "heard": true,
+   "f0": 330,
+   "f1": 353
+  },
+  {
+   "i": 15,
+   "w": "has",
+   "sent": 1,
+   "start": 5.88,
+   "end": 6.2,
+   "heard": true,
+   "f0": 353,
+   "f1": 372
+  },
+  {
+   "i": 16,
+   "w": "a",
+   "sent": 1,
+   "start": 6.2,
+   "end": 6.42,
+   "heard": true,
+   "f0": 372,
+   "f1": 385
+  },
+  {
+   "i": 17,
+   "w": "ski-jump",
+   "sent": 1,
+   "heard": false,
+   "start": 6.48,
+   "end": 6.88,
+   "f0": 389,
+   "f1": 413
+  },
+  {
+   "i": 18,
+   "w": "ramp",
+   "sent": 1,
+   "start": 6.88,
+   "end": 7.08,
+   "heard": true,
+   "f0": 413,
+   "f1": 425
+  },
+  {
+   "i": 19,
+   "w": "instead.",
+   "sent": 1,
+   "start": 7.37,
+   "end": 7.48,
+   "heard": true,
+   "f0": 442,
+   "f1": 449
+  },
+  {
+   "i": 20,
+   "w": "Did",
+   "sent": 2,
+   "start": 8.08,
+   "end": 8.2,
+   "heard": true,
+   "f0": 485,
+   "f1": 492
+  },
+  {
+   "i": 21,
+   "w": "we",
+   "sent": 2,
+   "start": 8.2,
+   "end": 8.34,
+   "heard": true,
+   "f0": 492,
+   "f1": 500
+  },
+  {
+   "i": 22,
+   "w": "go",
+   "sent": 2,
+   "start": 8.34,
+   "end": 8.48,
+   "heard": true,
+   "f0": 500,
+   "f1": 509
+  },
+  {
+   "i": 23,
+   "w": "backwards?",
+   "sent": 2,
+   "start": 8.8,
+   "end": 8.92,
+   "heard": true,
+   "f0": 528,
+   "f1": 535
+  },
+  {
+   "i": 24,
+   "w": "See,",
+   "sent": 3,
+   "start": 9.68,
+   "end": 9.84,
+   "heard": true,
+   "f0": 581,
+   "f1": 590
+  },
+  {
+   "i": 25,
+   "w": "on",
+   "sent": 3,
+   "start": 10.23,
+   "end": 10.36,
+   "heard": true,
+   "f0": 614,
+   "f1": 622
+  },
+  {
+   "i": 26,
+   "w": "a",
+   "sent": 3,
+   "start": 10.36,
+   "end": 10.52,
+   "heard": true,
+   "f0": 622,
+   "f1": 631
+  },
+  {
+   "i": 27,
+   "w": "ramp",
+   "sent": 3,
+   "start": 10.52,
+   "end": 10.84,
+   "heard": true,
+   "f0": 631,
+   "f1": 650
+  },
+  {
+   "i": 28,
+   "w": "your",
+   "sent": 3,
+   "start": 10.92,
+   "end": 11.1,
+   "heard": true,
+   "f0": 655,
+   "f1": 666
+  },
+  {
+   "i": 29,
+   "w": "jet",
+   "sent": 3,
+   "start": 11.1,
+   "end": 11.38,
+   "heard": true,
+   "f0": 666,
+   "f1": 683
+  },
+  {
+   "i": 30,
+   "w": "must",
+   "sent": 3,
+   "start": 11.45,
+   "end": 11.66,
+   "heard": true,
+   "f0": 687,
+   "f1": 700
+  },
+  {
+   "i": 31,
+   "w": "lift",
+   "sent": 3,
+   "start": 11.66,
+   "end": 12.06,
+   "heard": true,
+   "f0": 700,
+   "f1": 724
+  },
+  {
+   "i": 32,
+   "w": "itself,",
+   "sent": 3,
+   "start": 12.12,
+   "end": 12.52,
+   "heard": true,
+   "f0": 727,
+   "f1": 751
+  },
+  {
+   "i": 33,
+   "w": "so",
+   "sent": 3,
+   "start": 12.82,
+   "end": 13.04,
+   "heard": true,
+   "f0": 769,
+   "f1": 782
+  },
+  {
+   "i": 34,
+   "w": "it",
+   "sent": 3,
+   "start": 13.04,
+   "end": 13.28,
+   "heard": true,
+   "f0": 782,
+   "f1": 797
+  },
+  {
+   "i": 35,
+   "w": "carries",
+   "sent": 3,
+   "start": 13.32,
+   "end": 13.54,
+   "heard": true,
+   "f0": 799,
+   "f1": 812
+  },
+  {
+   "i": 36,
+   "w": "less",
+   "sent": 3,
+   "start": 13.54,
+   "end": 13.88,
+   "heard": true,
+   "f0": 812,
+   "f1": 833
+  },
+  {
+   "i": 37,
+   "w": "fuel",
+   "sent": 3,
+   "start": 13.88,
+   "end": 14.28,
+   "heard": true,
+   "f0": 833,
+   "f1": 857
+  },
+  {
+   "i": 38,
+   "w": "or",
+   "sent": 3,
+   "start": 14.28,
+   "end": 14.58,
+   "heard": true,
+   "f0": 857,
+   "f1": 875
+  },
+  {
+   "i": 39,
+   "w": "fewer",
+   "sent": 3,
+   "start": 14.58,
+   "end": 14.86,
+   "heard": true,
+   "f0": 875,
+   "f1": 892
+  },
+  {
+   "i": 40,
+   "w": "weapons.",
+   "sent": 3,
+   "start": 14.86,
+   "end": 15.26,
+   "heard": true,
+   "f0": 892,
+   "f1": 916
+  },
+  {
+   "i": 41,
+   "w": "And",
+   "sent": 4,
+   "start": 15.79,
+   "end": 15.96,
+   "heard": true,
+   "f0": 947,
+   "f1": 958
+  },
+  {
+   "i": 42,
+   "w": "the",
+   "sent": 4,
+   "start": 15.96,
+   "end": 16.08,
+   "heard": true,
+   "f0": 958,
+   "f1": 965
+  },
+  {
+   "i": 43,
+   "w": "big",
+   "sent": 4,
+   "start": 16.08,
+   "end": 16.34,
+   "heard": true,
+   "f0": 965,
+   "f1": 980
+  },
+  {
+   "i": 44,
+   "w": "radar",
+   "sent": 4,
+   "start": 16.34,
+   "end": 16.72,
+   "heard": true,
+   "f0": 980,
+   "f1": 1003
+  },
+  {
+   "i": 45,
+   "w": "planes",
+   "sent": 4,
+   "start": 16.72,
+   "end": 17.0,
+   "heard": true,
+   "f0": 1003,
+   "f1": 1020
+  },
+  {
+   "i": 46,
+   "w": "that",
+   "sent": 4,
+   "start": 17.0,
+   "end": 17.24,
+   "heard": true,
+   "f0": 1020,
+   "f1": 1034
+  },
+  {
+   "i": 47,
+   "w": "see",
+   "sent": 4,
+   "start": 17.24,
+   "end": 17.48,
+   "heard": true,
+   "f0": 1034,
+   "f1": 1049
+  },
+  {
+   "i": 48,
+   "w": "far?",
+   "sent": 4,
+   "start": 17.48,
+   "end": 17.74,
+   "heard": true,
+   "f0": 1049,
+   "f1": 1064
+  },
+  {
+   "i": 49,
+   "w": "A",
+   "sent": 5,
+   "start": 18.28,
+   "end": 18.4,
+   "heard": true,
+   "f0": 1097,
+   "f1": 1104
+  },
+  {
+   "i": 50,
+   "w": "ramp",
+   "sent": 5,
+   "start": 18.4,
+   "end": 18.66,
+   "heard": true,
+   "f0": 1104,
+   "f1": 1120
+  },
+  {
+   "i": 51,
+   "w": "can't",
+   "sent": 5,
+   "start": 18.73,
+   "end": 18.98,
+   "heard": true,
+   "f0": 1124,
+   "f1": 1139
+  },
+  {
+   "i": 52,
+   "w": "launch",
+   "sent": 5,
+   "start": 18.98,
+   "end": 19.22,
+   "heard": true,
+   "f0": 1139,
+   "f1": 1153
+  },
+  {
+   "i": 53,
+   "w": "them,",
+   "sent": 5,
+   "start": 19.29,
+   "end": 19.46,
+   "heard": true,
+   "f0": 1157,
+   "f1": 1168
+  },
+  {
+   "i": 54,
+   "w": "right?",
+   "sent": 5,
+   "start": 19.5,
+   "end": 19.68,
+   "heard": true,
+   "f0": 1170,
+   "f1": 1181
+  },
+  {
+   "i": 55,
+   "w": "China's",
+   "sent": 6,
+   "start": 20.16,
+   "end": 20.58,
+   "heard": true,
+   "f0": 1210,
+   "f1": 1235
+  },
+  {
+   "i": 56,
+   "w": "new",
+   "sent": 6,
+   "start": 20.58,
+   "end": 20.84,
+   "heard": true,
+   "f0": 1235,
+   "f1": 1250
+  },
+  {
+   "i": 57,
+   "w": "catapult",
+   "sent": 6,
+   "start": 20.84,
+   "end": 21.26,
+   "heard": true,
+   "f0": 1250,
+   "f1": 1276
+  },
+  {
+   "i": 58,
+   "w": "launched",
+   "sent": 6,
+   "start": 21.26,
+   "end": 21.66,
+   "heard": true,
+   "f0": 1276,
+   "f1": 1300
+  },
+  {
+   "i": 59,
+   "w": "one",
+   "sent": 6,
+   "start": 21.66,
+   "end": 21.94,
+   "heard": true,
+   "f0": 1300,
+   "f1": 1316
+  },
+  {
+   "i": 60,
+   "w": "last",
+   "sent": 6,
+   "start": 21.94,
+   "end": 22.18,
+   "heard": true,
+   "f0": 1316,
+   "f1": 1331
+  },
+  {
+   "i": 61,
+   "w": "year.",
+   "sent": 6,
+   "start": 22.27,
+   "end": 22.48,
+   "heard": true,
+   "f0": 1336,
+   "f1": 1349
+  },
+  {
+   "i": 62,
+   "w": "You",
+   "sent": 7,
+   "start": 22.84,
+   "end": 22.96,
+   "heard": true,
+   "f0": 1370,
+   "f1": 1378
+  },
+  {
+   "i": 63,
+   "w": "might",
+   "sent": 7,
+   "start": 22.96,
+   "end": 23.1,
+   "heard": true,
+   "f0": 1378,
+   "f1": 1386
+  },
+  {
+   "i": 64,
+   "w": "ask",
+   "sent": 7,
+   "start": 23.1,
+   "end": 23.34,
+   "heard": true,
+   "f0": 1386,
+   "f1": 1400
+  },
+  {
+   "i": 65,
+   "w": "me,",
+   "sent": 7,
+   "start": 23.36,
+   "end": 23.58,
+   "heard": true,
+   "f0": 1402,
+   "f1": 1415
+  },
+  {
+   "i": 66,
+   "w": "Kishore,",
+   "sent": 7,
+   "start": 23.97,
+   "end": 24.36,
+   "heard": true,
+   "f0": 1438,
+   "f1": 1462
+  },
+  {
+   "i": 67,
+   "w": "why",
+   "sent": 7,
+   "start": 24.7,
+   "end": 24.8,
+   "heard": true,
+   "f0": 1482,
+   "f1": 1488
+  },
+  {
+   "i": 68,
+   "w": "not",
+   "sent": 7,
+   "start": 24.8,
+   "end": 25.0,
+   "heard": true,
+   "f0": 1488,
+   "f1": 1500
+  },
+  {
+   "i": 69,
+   "w": "add",
+   "sent": 7,
+   "start": 25.0,
+   "end": 25.18,
+   "heard": true,
+   "f0": 1500,
+   "f1": 1511
+  },
+  {
+   "i": 70,
+   "w": "one?",
+   "sent": 7,
+   "start": 25.18,
+   "end": 25.38,
+   "heard": true,
+   "f0": 1511,
+   "f1": 1523
+  },
+  {
+   "i": 71,
+   "w": "Analysts",
+   "sent": 8,
+   "start": 25.96,
+   "end": 26.34,
+   "heard": true,
+   "f0": 1558,
+   "f1": 1580
+  },
+  {
+   "i": 72,
+   "w": "say",
+   "sent": 8,
+   "start": 26.34,
+   "end": 26.62,
+   "heard": true,
+   "f0": 1580,
+   "f1": 1597
+  },
+  {
+   "i": 73,
+   "w": "there's",
+   "sent": 8,
+   "start": 26.62,
+   "end": 27.02,
+   "heard": true,
+   "f0": 1597,
+   "f1": 1621
+  },
+  {
+   "i": 74,
+   "w": "no",
+   "sent": 8,
+   "start": 27.02,
+   "end": 27.16,
+   "heard": true,
+   "f0": 1621,
+   "f1": 1630
+  },
+  {
+   "i": 75,
+   "w": "room",
+   "sent": 8,
+   "start": 27.16,
+   "end": 27.46,
+   "heard": true,
+   "f0": 1630,
+   "f1": 1648
+  },
+  {
+   "i": 76,
+   "w": "under",
+   "sent": 8,
+   "start": 27.46,
+   "end": 27.72,
+   "heard": true,
+   "f0": 1648,
+   "f1": 1663
+  },
+  {
+   "i": 77,
+   "w": "the",
+   "sent": 8,
+   "start": 27.72,
+   "end": 27.86,
+   "heard": true,
+   "f0": 1663,
+   "f1": 1672
+  },
+  {
+   "i": 78,
+   "w": "ramp.",
+   "sent": 8,
+   "start": 27.86,
+   "end": 28.1,
+   "heard": true,
+   "f0": 1672,
+   "f1": 1686
+  },
+  {
+   "i": 79,
+   "w": "If",
+   "sent": 9,
+   "start": 28.61,
+   "end": 28.68,
+   "heard": true,
+   "f0": 1717,
+   "f1": 1721
+  },
+  {
+   "i": 80,
+   "w": "you",
+   "sent": 9,
+   "start": 28.68,
+   "end": 28.8,
+   "heard": true,
+   "f0": 1721,
+   "f1": 1728
+  },
+  {
+   "i": 81,
+   "w": "want",
+   "sent": 9,
+   "start": 28.8,
+   "end": 28.98,
+   "heard": true,
+   "f0": 1728,
+   "f1": 1739
+  },
+  {
+   "i": 82,
+   "w": "the",
+   "sent": 9,
+   "start": 28.98,
+   "end": 29.12,
+   "heard": true,
+   "f0": 1739,
+   "f1": 1747
+  },
+  {
+   "i": 83,
+   "w": "real",
+   "sent": 9,
+   "start": 29.12,
+   "end": 29.42,
+   "heard": true,
+   "f0": 1747,
+   "f1": 1765
+  },
+  {
+   "i": 84,
+   "w": "reasons",
+   "sent": 9,
+   "start": 29.42,
+   "end": 29.84,
+   "heard": true,
+   "f0": 1765,
+   "f1": 1790
+  },
+  {
+   "i": 85,
+   "w": "without",
+   "sent": 9,
+   "start": 29.84,
+   "end": 30.26,
+   "heard": true,
+   "f0": 1790,
+   "f1": 1816
+  },
+  {
+   "i": 86,
+   "w": "the",
+   "sent": 9,
+   "start": 30.26,
+   "end": 30.48,
+   "heard": true,
+   "f0": 1816,
+   "f1": 1829
+  },
+  {
+   "i": 87,
+   "w": "noise,",
+   "sent": 9,
+   "start": 30.48,
+   "end": 30.78,
+   "heard": true,
+   "f0": 1829,
+   "f1": 1847
+  },
+  {
+   "i": 88,
+   "w": "subscribe",
+   "sent": 9,
+   "start": 31.16,
+   "end": 31.48,
+   "heard": true,
+   "f0": 1870,
+   "f1": 1889
+  },
+  {
+   "i": 89,
+   "w": "to",
+   "sent": 9,
+   "start": 31.48,
+   "end": 31.72,
+   "heard": true,
+   "f0": 1889,
+   "f1": 1903
+  },
+  {
+   "i": 90,
+   "w": "Be",
+   "sent": 9,
+   "start": 31.72,
+   "end": 31.9,
+   "heard": true,
+   "f0": 1903,
+   "f1": 1914
+  },
+  {
+   "i": 91,
+   "w": "Practical",
+   "sent": 9,
+   "start": 32.3,
+   "end": 32.38,
+   "heard": true,
+   "f0": 1938,
+   "f1": 1943
+  },
+  {
+   "i": 92,
+   "w": "with",
+   "sent": 9,
+   "start": 32.38,
+   "end": 32.62,
+   "heard": true,
+   "f0": 1943,
+   "f1": 1957
+  },
+  {
+   "i": 93,
+   "w": "Kishore.",
+   "sent": 9,
+   "start": 32.67,
+   "end": 33.02,
+   "heard": true,
+   "f0": 1960,
+   "f1": 1981
+  }
+ ],
+ "sentences": [
+  {
+   "i": 0,
+   "text": "In nineteen sixty-one, the first Vikrant launched jets with a steam catapult.",
+   "w0": 0,
+   "w1": 11,
+   "start": 0.11,
+   "end": 4.48,
+   "f0": 7,
+   "f1": 269
+  },
+  {
+   "i": 1,
+   "text": "Our new Vikrant has a ski-jump ramp instead.",
+   "w0": 12,
+   "w1": 19,
+   "start": 5.08,
+   "end": 7.48,
+   "f0": 305,
+   "f1": 449
+  },
+  {
+   "i": 2,
+   "text": "Did we go backwards?",
+   "w0": 20,
+   "w1": 23,
+   "start": 8.08,
+   "end": 8.92,
+   "f0": 485,
+   "f1": 535
+  },
+  {
+   "i": 3,
+   "text": "See, on a ramp your jet must lift itself, so it carries less fuel or fewer weapons.",
+   "w0": 24,
+   "w1": 40,
+   "start": 9.68,
+   "end": 15.26,
+   "f0": 581,
+   "f1": 916
+  },
+  {
+   "i": 4,
+   "text": "And the big radar planes that see far?",
+   "w0": 41,
+   "w1": 48,
+   "start": 15.79,
+   "end": 17.74,
+   "f0": 947,
+   "f1": 1064
+  },
+  {
+   "i": 5,
+   "text": "A ramp can't launch them, right?",
+   "w0": 49,
+   "w1": 54,
+   "start": 18.28,
+   "end": 19.68,
+   "f0": 1097,
+   "f1": 1181
+  },
+  {
+   "i": 6,
+   "text": "China's new catapult launched one last year.",
+   "w0": 55,
+   "w1": 61,
+   "start": 20.16,
+   "end": 22.48,
+   "f0": 1210,
+   "f1": 1349
+  },
+  {
+   "i": 7,
+   "text": "You might ask me, Kishore, why not add one?",
+   "w0": 62,
+   "w1": 70,
+   "start": 22.84,
+   "end": 25.38,
+   "f0": 1370,
+   "f1": 1523
+  },
+  {
+   "i": 8,
+   "text": "Analysts say there's no room under the ramp.",
+   "w0": 71,
+   "w1": 78,
+   "start": 25.96,
+   "end": 28.1,
+   "f0": 1558,
+   "f1": 1686
+  },
+  {
+   "i": 9,
+   "text": "If you want the real reasons without the noise, subscribe to Be Practical with Kishore.",
+   "w0": 79,
+   "w1": 93,
+   "start": 28.61,
+   "end": 33.02,
+   "f0": 1717,
+   "f1": 1981
+  }
+ ]
+}

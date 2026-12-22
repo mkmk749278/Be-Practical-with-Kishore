@@ -12,6 +12,7 @@ CACHE="$ROOT/.cache/rclone"
 FOLDER_ID=${GDRIVE_CREATOR_FOLDER_ID:-1NOCNjqPX5dOzKpp71oyEIIj0xoF-W68M}
 [[ -n ${GDRIVE_RCLONE_TOKEN:-} ]] || { echo "GDRIVE_RCLONE_TOKEN is not set (see docs/archive/PLAYBOOK_2026-11-05.md §1, Google Drive setup)" >&2; exit 3; }
 RCLONE="$CACHE/rclone-$RCLONE_VER-linux-amd64/rclone"
+[[ -n ${GDRIVE_CLIENT_ID:-} ]] && export RCLONE_DRIVE_CLIENT_ID=$GDRIVE_CLIENT_ID RCLONE_DRIVE_CLIENT_SECRET=${GDRIVE_CLIENT_SECRET:-}
 if [[ ! -x $RCLONE ]]; then
   mkdir -p "$CACHE"
   curl -sSL -m 300 -o "$CACHE/rclone.zip" "https://downloads.rclone.org/$RCLONE_VER/rclone-$RCLONE_VER-linux-amd64.zip"
@@ -35,5 +36,5 @@ EOF
 export RCLONE_CONFIG_GD_TYPE=drive RCLONE_CONFIG_GD_SCOPE=drive RCLONE_CONFIG_GD_TOKEN="$TOKEN"
 export RCLONE_CONFIG_GD_ROOT_FOLDER_ID="$FOLDER_ID" RCLONE_CONFIG=/dev/null
 mkdir -p "$DST"
-"$RCLONE" copy --retries 4 --stats-one-line --stats 10s --stats-log-level NOTICE --timeout 2m --contimeout 30s "gd:$SRC" "$DST"
+"$RCLONE" copy --retries 4 --transfers 16 --checkers 16 --stats-one-line --stats 30s "gd:$SRC" "$DST"
 ls -la "$DST"

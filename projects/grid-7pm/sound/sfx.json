@@ -1,0 +1,176 @@
+{
+ "_why": "Every visual event has a sound (PLAYBOOK §12): CC0 Freesound recordings reused from the chip film (licences in media_manifest.csv); diagram cues low-passed so 1-4 kHz stays the voice's.",
+ "cues": [
+  {
+   "at": "w:13:half",
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -26,
+   "why": "the ₹10 evening bulb lights"
+  },
+  {
+   "at": "w:14:ceiling",
+   "file": "assets/sfx/fs_objslide.mp3",
+   "gain_db": -32,
+   "lowpass": 1200,
+   "dur": 0.8,
+   "why": "the price-cap tag lands"
+  },
+  {
+   "at": "s:22+0.5",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -32,
+   "lowpass": 1500,
+   "dur": 2.0,
+   "why": "the day graph draws"
+  },
+  {
+   "at": "w:57:job",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -32,
+   "lowpass": 1500,
+   "dur": 2.0,
+   "why": "the load line draws on the sheet"
+  },
+  {
+   "at": "w:68:fire",
+   "file": "assets/sfx/fs_fire.mp3",
+   "gain_db": -28,
+   "lowpass": 2500,
+   "dur": 2.5,
+   "fade_out": 0.8,
+   "why": "the fire roars up"
+  },
+  {
+   "at": "s:69+0.3",
+   "file": "assets/sfx/fs_pumphum.mp3",
+   "gain_db": -30,
+   "lowpass": 900,
+   "dur": 5.0,
+   "fade_out": 1.5,
+   "why": "H1: the header heats, a low furnace hum after the 1 s silence"
+  },
+  {
+   "at": "s:71",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -30,
+   "lowpass": 1600,
+   "dur": 1.2,
+   "why": "the IGEF test-run page"
+  },
+  {
+   "at": "s:81+0.5",
+   "file": "assets/sfx/fs_spark.mp3",
+   "gain_db": -32,
+   "lowpass": 2000,
+   "dur": 0.6,
+   "why": "H1 weld: the first crack glows"
+  },
+  {
+   "at": "w:94:shree",
+   "file": "assets/sfx/fs_pencil.mp3",
+   "gain_db": -32,
+   "lowpass": 1500,
+   "dur": 2.0,
+   "why": "Shree Cement's daily loop draws"
+  },
+  {
+   "at": "w:101:told",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -30,
+   "lowpass": 1600,
+   "dur": 1.2,
+   "why": "witness 1: NTPC's page"
+  },
+  {
+   "at": "w:104:asked",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -30,
+   "lowpass": 1600,
+   "dur": 1.2,
+   "why": "the exemption line"
+  },
+  {
+   "at": "w:106:central",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -30,
+   "lowpass": 1600,
+   "dur": 1.2,
+   "why": "the CEA report's cover"
+  },
+  {
+   "at": "s:111",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -30,
+   "lowpass": 1600,
+   "dur": 1.2,
+   "why": "what the committee found"
+  },
+  {
+   "at": "s:114",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -30,
+   "lowpass": 1600,
+   "dur": 1.2,
+   "why": "'could not be established'"
+  },
+  {
+   "at": "s:116",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -30,
+   "lowpass": 1600,
+   "dur": 1.2,
+   "why": "two witnesses side by side"
+  },
+  {
+   "at": "w:122:switch",
+   "file": "assets/sfx/fs_vacuum.mp3",
+   "gain_db": -30,
+   "lowpass": 1200,
+   "trim": [
+    1.0,
+    3.5
+   ],
+   "why": "solar switched off: a power-down as the panels grey out"
+  },
+  {
+   "at": "w:123:worst",
+   "file": "assets/sfx/fs_paperslide.mp3",
+   "gain_db": -30,
+   "lowpass": 1600,
+   "dur": 1.2,
+   "why": "more than 23 GW, on the page"
+  },
+  {
+   "at": "w:126:quarter",
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -28,
+   "why": "a quarter of the lights go dark"
+  },
+  {
+   "at": "s:146+0.3",
+   "file": "assets/sfx/fs_pumphum.mp3",
+   "gain_db": -28,
+   "lowpass": 1000,
+   "dur": 8.0,
+   "fade_out": 2.0,
+   "why": "H2: the runner pumps, slows and turns, after the 1 s silence"
+  },
+  {
+   "at": "w:181:switch",
+   "file": "assets/sfx/fs_switch.mp3",
+   "gain_db": -26,
+   "why": "switch on your fan"
+  },
+  {
+   "at": "w:181:fan",
+   "file": "assets/sfx/fs_fan.mp3",
+   "gain_db": -30,
+   "trim": [
+    11.0,
+    16.0
+   ],
+   "fade_out": 1.0,
+   "why": "the ceiling fan turns"
+  }
+ ]
+}

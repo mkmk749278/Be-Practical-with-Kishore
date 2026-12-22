@@ -22,6 +22,9 @@ if [[ ${1:-} == --sub ]]; then SUB=$2; shift 2; fi
 [[ -n ${GDRIVE_RCLONE_TOKEN:-} ]] || { echo "GDRIVE_RCLONE_TOKEN is not set (see docs/archive/PLAYBOOK_2026-11-05.md §1, Google Drive setup)" >&2; exit 3; }
 
 RCLONE="$CACHE/rclone-$RCLONE_VER-linux-amd64/rclone"
+# The token belongs to the OAuth client that made it: use the environment's own client when it is set
+# (6 DEC 2026: rclone's built-in client gave "unauthorized_client" with this token).
+[[ -n ${GDRIVE_CLIENT_ID:-} ]] && export RCLONE_DRIVE_CLIENT_ID=$GDRIVE_CLIENT_ID RCLONE_DRIVE_CLIENT_SECRET=${GDRIVE_CLIENT_SECRET:-}
 if [[ ! -x $RCLONE ]]; then
   mkdir -p "$CACHE"
   curl -sSL -m 300 -o "$CACHE/rclone.zip" "https://downloads.rclone.org/$RCLONE_VER/rclone-$RCLONE_VER-linux-amd64.zip"
@@ -50,14 +53,13 @@ export RCLONE_CONFIG_GD_ROOT_FOLDER_ID="$FOLDER_ID" RCLONE_CONFIG=/dev/null
 DEST="gd:${SUB}"
 for f in "$@"; do
   name=$(basename "$f")
-  # progress every 10 s in the log (1 DEC: the stats were at INFO level, hidden, so a hung 4K upload looked like a slow
-  # one); a dead connection times out in 2 min instead of hanging
-  echo "uploading $name ($(du -h "$f" | cut -f1)) to $SUB at $(date -u +%H:%M:%S) UTC" >&2
-  t0=$(date +%s)
-  "$RCLONE" copyto --drive-chunk-size 64M --retries 4 --low-level-retries 10 --stats-one-line --stats 10s \
-    --stats-log-level NOTICE --timeout 2m --contimeout 30s "$f" "$DEST/$name" >&2
-  echo "uploaded $name in $(( $(date +%s) - t0 )) s" >&2
+  "$RCLONE" copyto --drive-chunk-size 64M --retries 4 --low-level-retries 10 --stats-one-line --stats 30s \
+    "$f" "$DEST/$name" >&2
   # a private link: opens for the owner (signed in to Drive on the phone); no public sharing is added
-  id=$("$RCLONE" lsjson --stat --no-mimetype "$DEST/$name" | python3 -c 'import json,sys; print(json.load(sys.stdin)["ID"])')
+  # Drive can take a few seconds to list a just-uploaded file (a 78 MB WAV failed here on 02 DEC 2026 with the file safe)
+  id=""; for try in 1 2 3 4 5 6; do
+    id=$("$RCLONE" lsjson --stat --no-mimetype "$DEST/$name" 2>/dev/null | python3 -c 'import json,sys; print(json.load(sys.stdin)["ID"])' 2>/dev/null) && [[ -n $id ]] && break
+    sleep 10; done
+  [[ -n $id ]] || { echo "$name  uploaded; Drive has not listed it yet (open the folder)"; continue; }
   echo "$name  https://drive.google.com/file/d/$id/view"
 done

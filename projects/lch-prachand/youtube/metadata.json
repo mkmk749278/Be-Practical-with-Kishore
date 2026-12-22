@@ -1,0 +1,82 @@
+{
+ "title": "Kargil's Gunships Couldn't Climb. This Can.",
+ "title_alternatives": [
+  "India Waited 16 Years for This Helicopter",
+  "The Gunship Built for 5,000 Metres"
+ ],
+ "title_history": [
+  {
+   "date": "2026-12-05",
+   "title": "Kargil's Gunships Couldn't Climb. This Can.",
+   "why": "plan v2 lock, owner"
+  }
+ ],
+ "thumbnails": {
+  "main": "assets/thumbs/thumb_a_this_high_clean.jpg (Drive)",
+  "challengers": [
+   "assets/thumbs/thumb_b_less_air_clean.jpg (Drive)",
+   "assets/thumbs/thumb_c_born_at_kargil_clean.jpg (Drive)"
+  ],
+  "sources": "owner's Gemini thumbnails from the plan concept, mark removed (PLAYBOOK §15.2); not used inside the film"
+ },
+ "description": "In May 1999, at Kargil, India's heavy gunships couldn't climb to where the war was. Four Mi-17s went instead, and one crew never came home.\n\nThis is the helicopter India built for that air: HAL's Prachand, the light combat helicopter that landed on Siachen in 2015. Why thin air starves a helicopter twice, why it took two decades, the ₹62,700 crore order for 156, and the one test it still has to pass.\n\nThe yardstick: the first deliveries are due around 2027–28. Watch for its own anti-tank missile firing.\n\n0:00 Breathe in at nearly five kilometres\n0:49 Point 5140, 28 May 1999\n2:15 Zero metres: what thin air takes\n3:35 The same spring, half a world away\n4:41 Built for the air India fights in\n6:34 The order: 156 Prachands\n7:46 What it still can't do",
+ "chapters": [
+  {
+   "t": "0:00",
+   "name": "Breathe in at nearly five kilometres"
+  },
+  {
+   "t": "0:49",
+   "name": "Point 5140, 28 May 1999"
+  },
+  {
+   "t": "2:15",
+   "name": "Zero metres: what thin air takes"
+  },
+  {
+   "t": "3:35",
+   "name": "The same spring, half a world away"
+  },
+  {
+   "t": "4:41",
+   "name": "Built for the air India fights in"
+  },
+  {
+   "t": "6:34",
+   "name": "The order: 156 Prachands"
+  },
+  {
+   "t": "7:46",
+   "name": "What it still can't do"
+  }
+ ],
+ "playlist": {
+  "id": "PLYqsLgsTPCfg",
+  "title": "Practical India | Hard Truths, Simply Explained"
+ },
+ "slot_ist": "PROPOSED 2026-12-09 11:00 (owner to confirm; no upload without the owner)",
+ "category_id": "28",
+ "default_language": "en",
+ "default_audio_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": false,
+ "tags": [
+  "LCH Prachand",
+  "HAL Prachand",
+  "light combat helicopter",
+  "Kargil war 1999",
+  "Point 5140",
+  "Mi-17",
+  "Mi-35",
+  "attack helicopter",
+  "high altitude helicopter",
+  "Siachen",
+  "Indian Air Force",
+  "Indian Army",
+  "HAL",
+  "Shakti engine",
+  "Be Practical with Kishore"
+ ],
+ "captions": "youtube/lch-prachand.en.srt",
+ "end_screen": "the AIP submarine or Arjun film (most related defence film) and the playlist; set in Studio (the API cannot)"
+}

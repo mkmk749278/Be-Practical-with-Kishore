@@ -1,0 +1,7074 @@
+{
+"fps": 60,
+"audio": "bm_b01.mp3",
+"sentences": [
+{
+"id": 0,
+"chapter": "The turn",
+"text": "Straight up.",
+"start": 0.0,
+"end": 0.615,
+"ratio": 0.94,
+"margin": 9.9,
+"startFrame": 0,
+"endFrame": 37
+},
+{
+"id": 1,
+"chapter": "The turn",
+"text": "Then sideways.",
+"start": 1.01,
+"end": 2.122,
+"ratio": 1.41,
+"margin": 1.362,
+"startFrame": 61,
+"endFrame": 127
+},
+{
+"id": 2,
+"chapter": "The turn",
+"text": "A BrahMos missile leaves its ship pointing at the sky, and within seconds it's lying flat, heading for the horizon.",
+"start": 2.594,
+"end": 9.304,
+"ratio": 0.96,
+"margin": 0.556,
+"startFrame": 156,
+"endFrame": 558
+},
+{
+"id": 3,
+"chapter": "The turn",
+"text": "Watch the nose.",
+"start": 9.777,
+"end": 10.496,
+"ratio": 0.91,
+"margin": 0.556,
+"startFrame": 587,
+"endFrame": 630
+},
+{
+"id": 4,
+"chapter": "The turn",
+"text": "See that cap at the front?",
+"start": 10.882,
+"end": 12.078,
+"ratio": 0.91,
+"margin": 9.9,
+"startFrame": 653,
+"endFrame": 725
+},
+{
+"id": 5,
+"chapter": "The turn",
+"text": "That's what turns it.",
+"start": 12.508,
+"end": 13.496,
+"ratio": 0.94,
+"margin": 9.9,
+"startFrame": 750,
+"endFrame": 810
+},
+{
+"id": 6,
+"chapter": "The turn",
+"text": "Then the missile throws the cap away.",
+"start": 13.95,
+"end": 15.66,
+"ratio": 0.87,
+"margin": 9.9,
+"startFrame": 837,
+"endFrame": 940
+},
+{
+"id": 7,
+"chapter": "The turn",
+"text": "Why would anything fire off its own nose?",
+"start": 16.187,
+"end": 18.353,
+"ratio": 1.0,
+"margin": 9.9,
+"startFrame": 971,
+"endFrame": 1101
+},
+{
+"id": 8,
+"chapter": "The turn",
+"text": "Because that nose is a lid.",
+"start": 18.776,
+"end": 20.47,
+"ratio": 1.23,
+"margin": 9.9,
+"startFrame": 1127,
+"endFrame": 1228
+},
+{
+"id": 9,
+"chapter": "The turn",
+"text": "Under it is the mouth of an engine that can't start itself.",
+"start": 20.898,
+"end": 24.123,
+"ratio": 1.07,
+"margin": 9.9,
+"startFrame": 1254,
+"endFrame": 1447
+},
+{
+"id": 10,
+"chapter": "The turn",
+"text": "It needs help to reach Mach two point eight.",
+"start": 24.567,
+"end": 26.742,
+"ratio": 0.95,
+"margin": 0.305,
+"startFrame": 1474,
+"endFrame": 1605
+},
+{
+"id": 11,
+"chapter": "The turn",
+"text": "And the help is hidden inside it.",
+"start": 27.201,
+"end": 29.09,
+"ratio": 1.02,
+"margin": 0.305,
+"startFrame": 1632,
+"endFrame": 1745
+},
+{
+"id": 12,
+"chapter": "Four rooms inside",
+"text": "So let's open it up, you and me.",
+"start": 29.51,
+"end": 31.184,
+"ratio": 0.85,
+"margin": 0.38,
+"startFrame": 1771,
+"endFrame": 1871
+},
+{
+"id": 13,
+"chapter": "Four rooms inside",
+"text": "More than eight metres of missile.",
+"start": 31.59,
+"end": 33.52,
+"ratio": 1.05,
+"margin": 0.38,
+"startFrame": 1895,
+"endFrame": 2011
+},
+{
+"id": 14,
+"chapter": "Four rooms inside",
+"text": "Park two family cars nose to tail, and you're close.",
+"start": 33.968,
+"end": 36.896,
+"ratio": 1.05,
+"margin": 0.484,
+"startFrame": 2038,
+"endFrame": 2214
+},
+{
+"id": 15,
+"chapter": "Four rooms inside",
+"text": "Four rooms, front to back.",
+"start": 37.322,
+"end": 38.98,
+"ratio": 1.09,
+"margin": 0.465,
+"startFrame": 2239,
+"endFrame": 2339
+},
+{
+"id": 16,
+"chapter": "Four rooms inside",
+"text": "Up front, the seeker and the guidance.",
+"start": 39.444,
+"end": 41.582,
+"ratio": 1.0,
+"margin": 0.465,
+"startFrame": 2367,
+"endFrame": 2495
+},
+{
+"id": 17,
+"chapter": "Four rooms inside",
+"text": "Think of them as its eyes and its brain.",
+"start": 41.977,
+"end": 44.176,
+"ratio": 1.08,
+"margin": 0.659,
+"startFrame": 2519,
+"endFrame": 2651
+},
+{
+"id": 18,
+"chapter": "Four rooms inside",
+"text": "Behind them, the warhead.",
+"start": 44.618,
+"end": 46.045,
+"ratio": 0.94,
+"margin": 0.556,
+"startFrame": 2677,
+"endFrame": 2763
+},
+{
+"id": 19,
+"chapter": "Four rooms inside",
+"text": "Up to two hundred kilos, its makers say.",
+"start": 46.456,
+"end": 48.761,
+"ratio": 1.13,
+"margin": 0.556,
+"startFrame": 2787,
+"endFrame": 2926
+},
+{
+"id": 20,
+"chapter": "Four rooms inside",
+"text": "Then the longest room.",
+"start": 49.177,
+"end": 50.511,
+"ratio": 1.13,
+"margin": 9.9,
+"startFrame": 2951,
+"endFrame": 3031
+},
+{
+"id": 21,
+"chapter": "Four rooms inside",
+"text": "What's in there?",
+"start": 50.968,
+"end": 51.521,
+"ratio": 0.7,
+"margin": 0.449,
+"startFrame": 3058,
+"endFrame": 3091
+},
+{
+"id": 22,
+"chapter": "Four rooms inside",
+"text": "Liquid fuel, for the engine that does the real flying.",
+"start": 51.994,
+"end": 54.921,
+"ratio": 0.96,
+"margin": 0.404,
+"startFrame": 3120,
+"endFrame": 3295
+},
+{
+"id": 23,
+"chapter": "Four rooms inside",
+"text": "And at the back, you'll find the strange part.",
+"start": 55.292,
+"end": 57.578,
+"ratio": 0.89,
+"margin": 0.404,
+"startFrame": 3318,
+"endFrame": 3455
+},
+{
+"id": 24,
+"chapter": "Four rooms inside",
+"text": "People who've studied the launches say the solid rocket booster sits inside that engine's own chamber.",
+"start": 57.99,
+"end": 63.683,
+"ratio": 1.03,
+"margin": 1.227,
+"startFrame": 3479,
+"endFrame": 3821
+},
+{
+"id": 25,
+"chapter": "Four rooms inside",
+"text": "One stage packed inside the other, to save space.",
+"start": 64.126,
+"end": 66.993,
+"ratio": 1.01,
+"margin": 0.346,
+"startFrame": 3848,
+"endFrame": 4020
+},
+{
+"id": 26,
+"chapter": "Four rooms inside",
+"text": "So the missile carries two engines in one tube.",
+"start": 67.365,
+"end": 70.114,
+"ratio": 1.1,
+"margin": 0.346,
+"startFrame": 4042,
+"endFrame": 4207
+},
+{
+"id": 27,
+"chapter": "Four rooms inside",
+"text": "One to get going, one to keep going.",
+"start": 70.472,
+"end": 72.808,
+"ratio": 1.04,
+"margin": 0.419,
+"startFrame": 4228,
+"endFrame": 4368
+},
+{
+"id": 28,
+"chapter": "Four rooms inside",
+"text": "Why not just one?",
+"start": 73.225,
+"end": 74.128,
+"ratio": 1.06,
+"margin": 0.437,
+"startFrame": 4394,
+"endFrame": 4448
+},
+{
+"id": 29,
+"chapter": "No fan, no blades",
+"text": "Now look at the mouth of the missile, where you'd expect a fan.",
+"start": 74.574,
+"end": 77.459,
+"ratio": 0.82,
+"margin": 0.177,
+"startFrame": 4474,
+"endFrame": 4648
+},
+{
+"id": 30,
+"chapter": "No fan, no blades",
+"text": "A cone sits in the middle of the opening.",
+"start": 77.906,
+"end": 79.933,
+"ratio": 0.89,
+"margin": 0.177,
+"startFrame": 4674,
+"endFrame": 4796
+},
+{
+"id": 31,
+"chapter": "No fan, no blades",
+"text": "At these speeds, air hits that cone and piles up.",
+"start": 80.329,
+"end": 83.296,
+"ratio": 1.11,
+"margin": 0.309,
+"startFrame": 4820,
+"endFrame": 4998
+},
+{
+"id": 32,
+"chapter": "No fan, no blades",
+"text": "Can you picture it?",
+"start": 83.627,
+"end": 84.321,
+"ratio": 0.71,
+"margin": 0.095,
+"startFrame": 5018,
+"endFrame": 5059
+},
+{
+"id": 33,
+"chapter": "No fan, no blades",
+"text": "It presses itself tight.",
+"start": 84.687,
+"end": 86.111,
+"ratio": 0.94,
+"margin": 0.095,
+"startFrame": 5081,
+"endFrame": 5167
+},
+{
+"id": 34,
+"chapter": "No fan, no blades",
+"text": "By the time it reaches the chamber, it's packed tight and slowed down.",
+"start": 86.602,
+"end": 90.212,
+"ratio": 0.88,
+"margin": 0.538,
+"startFrame": 5196,
+"endFrame": 5413
+},
+{
+"id": 35,
+"chapter": "No fan, no blades",
+"text": "Then fuel goes in and it burns.",
+"start": 90.699,
+"end": 92.833,
+"ratio": 1.25,
+"margin": 0.333,
+"startFrame": 5442,
+"endFrame": 5570
+},
+{
+"id": 36,
+"chapter": "No fan, no blades",
+"text": "There's no fan in here.",
+"start": 93.232,
+"end": 94.338,
+"ratio": 0.99,
+"margin": 0.333,
+"startFrame": 5594,
+"endFrame": 5660
+},
+{
+"id": 37,
+"chapter": "No fan, no blades",
+"text": "No spinning blades.",
+"start": 94.612,
+"end": 95.636,
+"ratio": 0.98,
+"margin": 9.9,
+"startFrame": 5677,
+"endFrame": 5738
+},
+{
+"id": 38,
+"chapter": "No fan, no blades",
+"text": "Nasa says it simply.",
+"start": 96.072,
+"end": 97.274,
+"ratio": 1.15,
+"margin": 9.9,
+"startFrame": 5764,
+"endFrame": 5836
+},
+{
+"id": 39,
+"chapter": "No fan, no blades",
+"text": "There's no compressor in a ramjet.",
+"start": 97.676,
+"end": 99.445,
+"ratio": 1.0,
+"margin": 9.9,
+"startFrame": 5861,
+"endFrame": 5967
+},
+{
+"id": 40,
+"chapter": "No fan, no blades",
+"text": "The speed of the missile is the compressor.",
+"start": 99.717,
+"end": 101.912,
+"ratio": 0.96,
+"margin": 9.9,
+"startFrame": 5983,
+"endFrame": 6115
+},
+{
+"id": 41,
+"chapter": "No fan, no blades",
+"text": "And that's the catch.",
+"start": 102.319,
+"end": 103.289,
+"ratio": 0.93,
+"margin": 9.9,
+"startFrame": 6139,
+"endFrame": 6197
+},
+{
+"id": 42,
+"chapter": "No fan, no blades",
+"text": "Standing still, a ramjet gives you nothing.",
+"start": 103.595,
+"end": 106.003,
+"ratio": 1.05,
+"margin": 9.9,
+"startFrame": 6216,
+"endFrame": 6360
+},
+{
+"id": 43,
+"chapter": "No fan, no blades",
+"text": "Remember push-starting your old scooter?",
+"start": 106.447,
+"end": 108.248,
+"ratio": 0.81,
+"margin": 9.9,
+"startFrame": 6387,
+"endFrame": 6495
+},
+{
+"id": 44,
+"chapter": "No fan, no blades",
+"text": "It only fires once you're already rolling, right?",
+"start": 108.602,
+"end": 110.965,
+"ratio": 0.92,
+"margin": 0.492,
+"startFrame": 6516,
+"endFrame": 6658
+},
+{
+"id": 45,
+"chapter": "No fan, no blades",
+"text": "A ramjet is that scooter, at nearly three times the speed of sound.",
+"start": 111.399,
+"end": 115.314,
+"ratio": 1.06,
+"margin": 0.492,
+"startFrame": 6684,
+"endFrame": 6919
+},
+{
+"id": 46,
+"chapter": "No fan, no blades",
+"text": "So something has to get it rolling.",
+"start": 115.663,
+"end": 117.515,
+"ratio": 1.01,
+"margin": 1.102,
+"startFrame": 6940,
+"endFrame": 7051
+},
+{
+"id": 47,
+"chapter": "The handover",
+"text": "The booster lights first.",
+"start": 117.897,
+"end": 119.203,
+"ratio": 0.95,
+"margin": 0.445,
+"startFrame": 7074,
+"endFrame": 7152
+},
+{
+"id": 48,
+"chapter": "The handover",
+"text": "Solid fuel, burning hard.",
+"start": 119.472,
+"end": 121.219,
+"ratio": 1.19,
+"margin": 0.428,
+"startFrame": 7168,
+"endFrame": 7273
+},
+{
+"id": 49,
+"chapter": "The handover",
+"text": "It drives the missile past the speed of sound.",
+"start": 121.623,
+"end": 124.005,
+"ratio": 0.91,
+"margin": 0.428,
+"startFrame": 7297,
+"endFrame": 7440
+},
+{
+"id": 50,
+"chapter": "The handover",
+"text": "Now it's faster than you could hear it coming.",
+"start": 124.415,
+"end": 126.631,
+"ratio": 0.94,
+"margin": 0.758,
+"startFrame": 7465,
+"endFrame": 7598
+},
+{
+"id": 51,
+"chapter": "The handover",
+"text": "Then it burns out and separates.",
+"start": 127.052,
+"end": 129.128,
+"ratio": 1.22,
+"margin": 9.9,
+"startFrame": 7623,
+"endFrame": 7748
+},
+{
+"id": 52,
+"chapter": "The handover",
+"text": "Now the chamber is free.",
+"start": 129.514,
+"end": 130.694,
+"ratio": 0.95,
+"margin": 0.665,
+"startFrame": 7771,
+"endFrame": 7842
+},
+{
+"id": 53,
+"chapter": "The handover",
+"text": "Fuel goes in, and it lights.",
+"start": 131.096,
+"end": 132.786,
+"ratio": 1.09,
+"margin": 0.449,
+"startFrame": 7866,
+"endFrame": 7967
+},
+{
+"id": 54,
+"chapter": "The handover",
+"text": "If those analysts are right, the same tube that held the rocket becomes the ramjet's fire room.",
+"start": 133.188,
+"end": 138.42,
+"ratio": 1.01,
+"margin": 0.449,
+"startFrame": 7991,
+"endFrame": 8305
+},
+{
+"id": 55,
+"chapter": "The handover",
+"text": "From here, BrahMos Aerospace says, it flies at closer to Mach two point eight.",
+"start": 138.838,
+"end": 143.262,
+"ratio": 1.03,
+"margin": 0.581,
+"startFrame": 8330,
+"endFrame": 8596
+},
+{
+"id": 56,
+"chapter": "The handover",
+"text": "Count one second in your head.",
+"start": 143.673,
+"end": 145.114,
+"ratio": 0.92,
+"margin": 1.287,
+"startFrame": 8620,
+"endFrame": 8707
+},
+{
+"id": 57,
+"chapter": "The handover",
+"text": "Done?",
+"start": 145.581,
+"end": 145.836,
+"ratio": 0.97,
+"margin": 9.9,
+"startFrame": 8735,
+"endFrame": 8750
+},
+{
+"id": 58,
+"chapter": "The handover",
+"text": "It went nearly a kilometre while you counted.",
+"start": 146.294,
+"end": 148.633,
+"ratio": 0.96,
+"margin": 1.47,
+"startFrame": 8778,
+"endFrame": 8918
+},
+{
+"id": 59,
+"chapter": "INS Ranvir, 2008",
+"text": "The first time this whole dance began from a moving ship was the eighteenth of December, two thousand eight.",
+"start": 149.092,
+"end": 154.593,
+"ratio": 0.92,
+"margin": 0.104,
+"startFrame": 8946,
+"endFrame": 9276
+},
+{
+"id": 60,
+"chapter": "INS Ranvir, 2008",
+"text": "I-N-S Ranvir, in the Bay of Bengal, around noon.",
+"start": 154.817,
+"end": 158.337,
+"ratio": 1.34,
+"margin": 0.104,
+"startFrame": 9289,
+"endFrame": 9500
+},
+{
+"id": 61,
+"chapter": "INS Ranvir, 2008",
+"text": "Senior naval officers and D-R-D-O scientists watched it go up, turn, and go.",
+"start": 158.706,
+"end": 164.148,
+"ratio": 1.22,
+"margin": 0.183,
+"startFrame": 9522,
+"endFrame": 9849
+},
+{
+"id": 62,
+"chapter": "Low and hidden",
+"text": "Speed isn't its only trick.",
+"start": 164.531,
+"end": 166.289,
+"ratio": 1.28,
+"margin": 0.183,
+"startFrame": 9872,
+"endFrame": 9977
+},
+{
+"id": 63,
+"chapter": "Low and hidden",
+"text": "Height is the other.",
+"start": 166.629,
+"end": 167.688,
+"ratio": 1.01,
+"margin": 9.9,
+"startFrame": 9998,
+"endFrame": 10061
+},
+{
+"id": 64,
+"chapter": "Low and hidden",
+"text": "Its makers say it can come in as low as five metres above the water.",
+"start": 168.021,
+"end": 172.001,
+"ratio": 1.15,
+"margin": 9.9,
+"startFrame": 10081,
+"endFrame": 10320
+},
+{
+"id": 65,
+"chapter": "Low and hidden",
+"text": "Why so low?",
+"start": 172.43,
+"end": 173.073,
+"ratio": 1.23,
+"margin": 1.348,
+"startFrame": 10346,
+"endFrame": 10384
+},
+{
+"id": 66,
+"chapter": "Low and hidden",
+"text": "Because a ship's radar can't see through the curve of the Earth.",
+"start": 173.461,
+"end": 176.58,
+"ratio": 0.86,
+"margin": 0.344,
+"startFrame": 10408,
+"endFrame": 10595
+},
+{
+"id": 67,
+"chapter": "Low and hidden",
+"text": "Imagine you're on that ship.",
+"start": 176.937,
+"end": 178.082,
+"ratio": 0.79,
+"margin": 0.344,
+"startFrame": 10616,
+"endFrame": 10685
+},
+{
+"id": 68,
+"chapter": "Low and hidden",
+"text": "Your radar sits on a mast twenty five metres up.",
+"start": 178.579,
+"end": 181.507,
+"ratio": 1.18,
+"margin": 1.255,
+"startFrame": 10715,
+"endFrame": 10890
+},
+{
+"id": 69,
+"chapter": "Low and hidden",
+"text": "Our calculation says a missile flying at five metres stays hidden until it's about thirty kilometres away.",
+"start": 181.799,
+"end": 187.853,
+"ratio": 1.02,
+"margin": 0.311,
+"startFrame": 10908,
+"endFrame": 11271
+},
+{
+"id": 70,
+"chapter": "Low and hidden",
+"text": "At this speed, that gives you about half a minute of warning.",
+"start": 188.213,
+"end": 191.301,
+"ratio": 0.9,
+"margin": 0.311,
+"startFrame": 11293,
+"endFrame": 11478
+},
+{
+"id": 71,
+"chapter": "Low and hidden",
+"text": "What would you do with thirty seconds?",
+"start": 191.664,
+"end": 193.313,
+"ratio": 0.81,
+"margin": 2.013,
+"startFrame": 11500,
+"endFrame": 11599
+},
+{
+"id": 72,
+"chapter": "The price of low",
+"text": "But here's what the sales sheets don't tell you.",
+"start": 193.705,
+"end": 195.846,
+"ratio": 0.88,
+"margin": 0.174,
+"startFrame": 11622,
+"endFrame": 11751
+},
+{
+"id": 73,
+"chapter": "The price of low",
+"text": "Low air is thick air, the kind you breathe.",
+"start": 196.231,
+"end": 199.027,
+"ratio": 1.06,
+"margin": 0.174,
+"startFrame": 11774,
+"endFrame": 11942
+},
+{
+"id": 74,
+"chapter": "The price of low",
+"text": "At sea level, the air is more than six times thicker than fifteen kilometres up.",
+"start": 199.402,
+"end": 204.013,
+"ratio": 1.04,
+"margin": 0.215,
+"startFrame": 11964,
+"endFrame": 12241
+},
+{
+"id": 75,
+"chapter": "The price of low",
+"text": "Thick air pulls you back.",
+"start": 204.338,
+"end": 205.765,
+"ratio": 0.91,
+"margin": 0.263,
+"startFrame": 12260,
+"endFrame": 12346
+},
+{
+"id": 76,
+"chapter": "The price of low",
+"text": "And fighting it burns fuel.",
+"start": 206.135,
+"end": 207.86,
+"ratio": 1.06,
+"margin": 0.305,
+"startFrame": 12368,
+"endFrame": 12472
+},
+{
+"id": 77,
+"chapter": "The price of low",
+"text": "Published figures for its Russian parent missile tell you the story.",
+"start": 208.186,
+"end": 211.355,
+"ratio": 0.85,
+"margin": 0.305,
+"startFrame": 12491,
+"endFrame": 12681
+},
+{
+"id": 78,
+"chapter": "The price of low",
+"text": "About three hundred kilometres if it flies high and drops low at the end.",
+"start": 211.663,
+"end": 215.692,
+"ratio": 1.0,
+"margin": 0.393,
+"startFrame": 12700,
+"endFrame": 12942
+},
+{
+"id": 79,
+"chapter": "The price of low",
+"text": "Only about a hundred and twenty if it stays low all the way.",
+"start": 215.995,
+"end": 219.223,
+"ratio": 1.05,
+"margin": 0.393,
+"startFrame": 12960,
+"endFrame": 13153
+},
+{
+"id": 80,
+"chapter": "The price of low",
+"text": "So every mission is a trade for you.",
+"start": 219.571,
+"end": 221.582,
+"ratio": 1.1,
+"margin": 0.5,
+"startFrame": 13174,
+"endFrame": 13295
+},
+{
+"id": 81,
+"chapter": "The price of low",
+"text": "Hide longer, or fly farther.",
+"start": 221.949,
+"end": 223.756,
+"ratio": 1.07,
+"margin": 0.471,
+"startFrame": 13317,
+"endFrame": 13425
+},
+{
+"id": 82,
+"chapter": "One tube",
+"text": "That's what India builds into one tube, with Russia, and now sells abroad.",
+"start": 224.079,
+"end": 228.477,
+"ratio": 1.02,
+"margin": 0.23,
+"startFrame": 13445,
+"endFrame": 13709
+},
+{
+"id": 83,
+"chapter": "One tube",
+"text": "The Philippines bought it to guard their coast.",
+"start": 228.755,
+"end": 230.809,
+"ratio": 0.8,
+"margin": 0.092,
+"startFrame": 13725,
+"endFrame": 13849
+},
+{
+"id": 84,
+"chapter": "One tube",
+"text": "A rocket to start it, a ramjet to carry it, and a cap that turns it.",
+"start": 231.059,
+"end": 235.497,
+"ratio": 1.04,
+"margin": 0.092,
+"startFrame": 13864,
+"endFrame": 14130
+},
+{
+"id": 85,
+"chapter": "One tube",
+"text": "Speed you can't stop, if you're willing to pay for it in fuel.",
+"start": 235.773,
+"end": 239.506,
+"ratio": 1.07,
+"margin": 0.13,
+"startFrame": 14146,
+"endFrame": 14370
+},
+{
+"id": 86,
+"chapter": "One tube",
+"text": "If you'd like more of India's hard machines opened up like this, subscribe.",
+"start": 239.851,
+"end": 243.844,
+"ratio": 0.97,
+"margin": 0.106,
+"startFrame": 14391,
+"endFrame": 14631
+},
+{
+"id": 87,
+"chapter": "One tube",
+"text": "One question for you, below the video.",
+"start": 244.163,
+"end": 245.92,
+"ratio": 0.89,
+"margin": 0.106,
+"startFrame": 14650,
+"endFrame": 14755
+},
+{
+"id": 88,
+"chapter": "One tube",
+"text": "You're the captain.",
+"start": 246.25,
+"end": 246.943,
+"ratio": 0.71,
+"margin": 0.955,
+"startFrame": 14775,
+"endFrame": 14817
+},
+{
+"id": 89,
+"chapter": "One tube",
+"text": "Do you send it high and far, or low and hidden?",
+"start": 247.231,
+"end": 250.039,
+"ratio": 1.11,
+"margin": 0.42,
+"startFrame": 14834,
+"endFrame": 15002
+},
+{
+"id": 90,
+"chapter": "One tube",
+"text": "This is Be Practical with Kishore.",
+"start": 250.4,
+"end": 252.114,
+"ratio": 0.93,
+"margin": 0.42,
+"startFrame": 15024,
+"endFrame": 15127
+},
+{
+"id": 91,
+"chapter": "One tube",
+"text": "Stay practical.",
+"start": 252.467,
+"end": 253.197,
+"ratio": 0.86,
+"margin": 9.9,
+"startFrame": 15148,
+"endFrame": 15192
+}
+],
+"words": [
+{
+"s": 0,
+"w": "Straight",
+"start": 0.0,
+"end": 0.39,
+"startFrame": 0,
+"endFrame": 23
+},
+{
+"s": 0,
+"w": "up.",
+"start": 0.39,
+"end": 0.615,
+"startFrame": 23,
+"endFrame": 37
+},
+{
+"s": 1,
+"w": "Then",
+"start": 1.01,
+"end": 1.37,
+"startFrame": 61,
+"endFrame": 82
+},
+{
+"s": 1,
+"w": "sideways.",
+"start": 1.37,
+"end": 2.122,
+"startFrame": 82,
+"endFrame": 127
+},
+{
+"s": 2,
+"w": "A",
+"start": 2.594,
+"end": 2.716,
+"startFrame": 156,
+"endFrame": 163
+},
+{
+"s": 2,
+"w": "BrahMos",
+"start": 2.716,
+"end": 3.131,
+"startFrame": 163,
+"endFrame": 188
+},
+{
+"s": 2,
+"w": "missile",
+"start": 3.131,
+"end": 3.547,
+"startFrame": 188,
+"endFrame": 213
+},
+{
+"s": 2,
+"w": "leaves",
+"start": 3.547,
+"end": 3.913,
+"startFrame": 213,
+"endFrame": 235
+},
+{
+"s": 2,
+"w": "its",
+"start": 3.913,
+"end": 4.133,
+"startFrame": 235,
+"endFrame": 248
+},
+{
+"s": 2,
+"w": "ship",
+"start": 4.133,
+"end": 4.401,
+"startFrame": 248,
+"endFrame": 264
+},
+{
+"s": 2,
+"w": "pointing",
+"start": 4.401,
+"end": 4.866,
+"startFrame": 264,
+"endFrame": 292
+},
+{
+"s": 2,
+"w": "at",
+"start": 4.866,
+"end": 5.037,
+"startFrame": 292,
+"endFrame": 302
+},
+{
+"s": 2,
+"w": "the",
+"start": 5.037,
+"end": 5.256,
+"startFrame": 302,
+"endFrame": 315
+},
+{
+"s": 2,
+"w": "sky,",
+"start": 5.256,
+"end": 5.476,
+"startFrame": 315,
+"endFrame": 329
+},
+{
+"s": 2,
+"w": "and",
+"start": 5.848,
+"end": 6.075,
+"startFrame": 351,
+"endFrame": 364
+},
+{
+"s": 2,
+"w": "within",
+"start": 6.075,
+"end": 6.454,
+"startFrame": 364,
+"endFrame": 387
+},
+{
+"s": 2,
+"w": "seconds",
+"start": 6.454,
+"end": 6.884,
+"startFrame": 387,
+"endFrame": 413
+},
+{
+"s": 2,
+"w": "it's",
+"start": 6.884,
+"end": 7.162,
+"startFrame": 413,
+"endFrame": 430
+},
+{
+"s": 2,
+"w": "lying",
+"start": 7.162,
+"end": 7.49,
+"startFrame": 430,
+"endFrame": 449
+},
+{
+"s": 2,
+"w": "flat,",
+"start": 7.49,
+"end": 7.768,
+"startFrame": 449,
+"endFrame": 466
+},
+{
+"s": 2,
+"w": "heading",
+"start": 7.897,
+"end": 8.324,
+"startFrame": 474,
+"endFrame": 499
+},
+{
+"s": 2,
+"w": "for",
+"start": 8.324,
+"end": 8.55,
+"startFrame": 499,
+"endFrame": 513
+},
+{
+"s": 2,
+"w": "the",
+"start": 8.55,
+"end": 8.776,
+"startFrame": 513,
+"endFrame": 527
+},
+{
+"s": 2,
+"w": "horizon.",
+"start": 8.776,
+"end": 9.304,
+"startFrame": 527,
+"endFrame": 558
+},
+{
+"s": 3,
+"w": "Watch",
+"start": 9.777,
+"end": 10.03,
+"startFrame": 587,
+"endFrame": 602
+},
+{
+"s": 3,
+"w": "the",
+"start": 10.03,
+"end": 10.205,
+"startFrame": 602,
+"endFrame": 612
+},
+{
+"s": 3,
+"w": "nose.",
+"start": 10.205,
+"end": 10.496,
+"startFrame": 612,
+"endFrame": 630
+},
+{
+"s": 4,
+"w": "See",
+"start": 10.882,
+"end": 11.068,
+"startFrame": 653,
+"endFrame": 664
+},
+{
+"s": 4,
+"w": "that",
+"start": 11.068,
+"end": 11.294,
+"startFrame": 664,
+"endFrame": 678
+},
+{
+"s": 4,
+"w": "cap",
+"start": 11.294,
+"end": 11.48,
+"startFrame": 678,
+"endFrame": 689
+},
+{
+"s": 4,
+"w": "at",
+"start": 11.48,
+"end": 11.624,
+"startFrame": 689,
+"endFrame": 697
+},
+{
+"s": 4,
+"w": "the",
+"start": 11.624,
+"end": 11.81,
+"startFrame": 697,
+"endFrame": 709
+},
+{
+"s": 4,
+"w": "front?",
+"start": 11.81,
+"end": 12.078,
+"startFrame": 709,
+"endFrame": 725
+},
+{
+"s": 5,
+"w": "That's",
+"start": 12.508,
+"end": 12.804,
+"startFrame": 750,
+"endFrame": 768
+},
+{
+"s": 5,
+"w": "what",
+"start": 12.804,
+"end": 13.022,
+"startFrame": 768,
+"endFrame": 781
+},
+{
+"s": 5,
+"w": "turns",
+"start": 13.022,
+"end": 13.279,
+"startFrame": 781,
+"endFrame": 797
+},
+{
+"s": 5,
+"w": "it.",
+"start": 13.279,
+"end": 13.496,
+"startFrame": 797,
+"endFrame": 810
+},
+{
+"s": 6,
+"w": "Then",
+"start": 13.95,
+"end": 14.171,
+"startFrame": 837,
+"endFrame": 850
+},
+{
+"s": 6,
+"w": "the",
+"start": 14.171,
+"end": 14.352,
+"startFrame": 850,
+"endFrame": 861
+},
+{
+"s": 6,
+"w": "missile",
+"start": 14.352,
+"end": 14.694,
+"startFrame": 861,
+"endFrame": 882
+},
+{
+"s": 6,
+"w": "throws",
+"start": 14.694,
+"end": 14.996,
+"startFrame": 882,
+"endFrame": 900
+},
+{
+"s": 6,
+"w": "the",
+"start": 14.996,
+"end": 15.177,
+"startFrame": 900,
+"endFrame": 911
+},
+{
+"s": 6,
+"w": "cap",
+"start": 15.177,
+"end": 15.358,
+"startFrame": 911,
+"endFrame": 921
+},
+{
+"s": 6,
+"w": "away.",
+"start": 15.358,
+"end": 15.66,
+"startFrame": 921,
+"endFrame": 940
+},
+{
+"s": 7,
+"w": "Why",
+"start": 16.187,
+"end": 16.404,
+"startFrame": 971,
+"endFrame": 984
+},
+{
+"s": 7,
+"w": "would",
+"start": 16.404,
+"end": 16.716,
+"startFrame": 984,
+"endFrame": 1003
+},
+{
+"s": 7,
+"w": "anything",
+"start": 16.716,
+"end": 17.174,
+"startFrame": 1003,
+"endFrame": 1030
+},
+{
+"s": 7,
+"w": "fire",
+"start": 17.174,
+"end": 17.438,
+"startFrame": 1030,
+"endFrame": 1046
+},
+{
+"s": 7,
+"w": "off",
+"start": 17.438,
+"end": 17.655,
+"startFrame": 1046,
+"endFrame": 1059
+},
+{
+"s": 7,
+"w": "its",
+"start": 17.655,
+"end": 17.872,
+"startFrame": 1059,
+"endFrame": 1072
+},
+{
+"s": 7,
+"w": "own",
+"start": 17.872,
+"end": 18.088,
+"startFrame": 1072,
+"endFrame": 1085
+},
+{
+"s": 7,
+"w": "nose?",
+"start": 18.088,
+"end": 18.353,
+"startFrame": 1085,
+"endFrame": 1101
+},
+{
+"s": 8,
+"w": "Because",
+"start": 18.776,
+"end": 19.226,
+"startFrame": 1127,
+"endFrame": 1154
+},
+{
+"s": 8,
+"w": "that",
+"start": 19.226,
+"end": 19.517,
+"startFrame": 1154,
+"endFrame": 1171
+},
+{
+"s": 8,
+"w": "nose",
+"start": 19.517,
+"end": 19.808,
+"startFrame": 1171,
+"endFrame": 1188
+},
+{
+"s": 8,
+"w": "is",
+"start": 19.808,
+"end": 19.994,
+"startFrame": 1188,
+"endFrame": 1200
+},
+{
+"s": 8,
+"w": "a",
+"start": 19.994,
+"end": 20.126,
+"startFrame": 1200,
+"endFrame": 1208
+},
+{
+"s": 8,
+"w": "lid.",
+"start": 20.126,
+"end": 20.47,
+"startFrame": 1208,
+"endFrame": 1228
+},
+{
+"s": 9,
+"w": "Under",
+"start": 20.898,
+"end": 21.211,
+"startFrame": 1254,
+"endFrame": 1273
+},
+{
+"s": 9,
+"w": "it",
+"start": 21.211,
+"end": 21.379,
+"startFrame": 1273,
+"endFrame": 1283
+},
+{
+"s": 9,
+"w": "is",
+"start": 21.379,
+"end": 21.548,
+"startFrame": 1283,
+"endFrame": 1293
+},
+{
+"s": 9,
+"w": "the",
+"start": 21.548,
+"end": 21.764,
+"startFrame": 1293,
+"endFrame": 1306
+},
+{
+"s": 9,
+"w": "mouth",
+"start": 21.764,
+"end": 22.077,
+"startFrame": 1306,
+"endFrame": 1325
+},
+{
+"s": 9,
+"w": "of",
+"start": 22.077,
+"end": 22.246,
+"startFrame": 1325,
+"endFrame": 1335
+},
+{
+"s": 9,
+"w": "an",
+"start": 22.246,
+"end": 22.414,
+"startFrame": 1335,
+"endFrame": 1345
+},
+{
+"s": 9,
+"w": "engine",
+"start": 22.414,
+"end": 22.775,
+"startFrame": 1345,
+"endFrame": 1366
+},
+{
+"s": 9,
+"w": "that",
+"start": 22.775,
+"end": 23.04,
+"startFrame": 1366,
+"endFrame": 1382
+},
+{
+"s": 9,
+"w": "can't",
+"start": 23.04,
+"end": 23.353,
+"startFrame": 1382,
+"endFrame": 1401
+},
+{
+"s": 9,
+"w": "start",
+"start": 23.353,
+"end": 23.666,
+"startFrame": 1401,
+"endFrame": 1420
+},
+{
+"s": 9,
+"w": "itself.",
+"start": 23.666,
+"end": 24.123,
+"startFrame": 1420,
+"endFrame": 1447
+},
+{
+"s": 10,
+"w": "It",
+"start": 24.567,
+"end": 24.718,
+"startFrame": 1474,
+"endFrame": 1483
+},
+{
+"s": 10,
+"w": "needs",
+"start": 24.718,
+"end": 24.998,
+"startFrame": 1483,
+"endFrame": 1500
+},
+{
+"s": 10,
+"w": "help",
+"start": 24.998,
+"end": 25.235,
+"startFrame": 1500,
+"endFrame": 1514
+},
+{
+"s": 10,
+"w": "to",
+"start": 25.235,
+"end": 25.385,
+"startFrame": 1514,
+"endFrame": 1523
+},
+{
+"s": 10,
+"w": "reach",
+"start": 25.385,
+"end": 25.665,
+"startFrame": 1523,
+"endFrame": 1540
+},
+{
+"s": 10,
+"w": "Mach",
+"start": 25.665,
+"end": 25.902,
+"startFrame": 1540,
+"endFrame": 1554
+},
+{
+"s": 10,
+"w": "two",
+"start": 25.902,
+"end": 26.096,
+"startFrame": 1554,
+"endFrame": 1566
+},
+{
+"s": 10,
+"w": "point",
+"start": 26.096,
+"end": 26.376,
+"startFrame": 1566,
+"endFrame": 1583
+},
+{
+"s": 10,
+"w": "eight.",
+"start": 26.376,
+"end": 26.742,
+"startFrame": 1583,
+"endFrame": 1605
+},
+{
+"s": 11,
+"w": "And",
+"start": 27.201,
+"end": 27.422,
+"startFrame": 1632,
+"endFrame": 1645
+},
+{
+"s": 11,
+"w": "the",
+"start": 27.422,
+"end": 27.643,
+"startFrame": 1645,
+"endFrame": 1659
+},
+{
+"s": 11,
+"w": "help",
+"start": 27.643,
+"end": 27.912,
+"startFrame": 1659,
+"endFrame": 1675
+},
+{
+"s": 11,
+"w": "is",
+"start": 27.912,
+"end": 28.084,
+"startFrame": 1675,
+"endFrame": 1685
+},
+{
+"s": 11,
+"w": "hidden",
+"start": 28.084,
+"end": 28.452,
+"startFrame": 1685,
+"endFrame": 1707
+},
+{
+"s": 11,
+"w": "inside",
+"start": 28.452,
+"end": 28.82,
+"startFrame": 1707,
+"endFrame": 1729
+},
+{
+"s": 11,
+"w": "it.",
+"start": 28.82,
+"end": 29.09,
+"startFrame": 1729,
+"endFrame": 1745
+},
+{
+"s": 12,
+"w": "So",
+"start": 29.51,
+"end": 29.628,
+"startFrame": 1771,
+"endFrame": 1778
+},
+{
+"s": 12,
+"w": "let's",
+"start": 29.628,
+"end": 29.847,
+"startFrame": 1778,
+"endFrame": 1791
+},
+{
+"s": 12,
+"w": "open",
+"start": 29.847,
+"end": 30.032,
+"startFrame": 1791,
+"endFrame": 1802
+},
+{
+"s": 12,
+"w": "it",
+"start": 30.032,
+"end": 30.149,
+"startFrame": 1802,
+"endFrame": 1809
+},
+{
+"s": 12,
+"w": "up,",
+"start": 30.149,
+"end": 30.267,
+"startFrame": 1809,
+"endFrame": 1816
+},
+{
+"s": 12,
+"w": "you",
+"start": 30.719,
+"end": 30.863,
+"startFrame": 1843,
+"endFrame": 1852
+},
+{
+"s": 12,
+"w": "and",
+"start": 30.863,
+"end": 31.007,
+"startFrame": 1852,
+"endFrame": 1860
+},
+{
+"s": 12,
+"w": "me.",
+"start": 31.007,
+"end": 31.184,
+"startFrame": 1860,
+"endFrame": 1871
+},
+{
+"s": 13,
+"w": "More",
+"start": 31.59,
+"end": 31.862,
+"startFrame": 1895,
+"endFrame": 1912
+},
+{
+"s": 13,
+"w": "than",
+"start": 31.862,
+"end": 32.134,
+"startFrame": 1912,
+"endFrame": 1928
+},
+{
+"s": 13,
+"w": "eight",
+"start": 32.134,
+"end": 32.456,
+"startFrame": 1928,
+"endFrame": 1947
+},
+{
+"s": 13,
+"w": "metres",
+"start": 32.456,
+"end": 32.827,
+"startFrame": 1947,
+"endFrame": 1970
+},
+{
+"s": 13,
+"w": "of",
+"start": 32.827,
+"end": 33.0,
+"startFrame": 1970,
+"endFrame": 1980
+},
+{
+"s": 13,
+"w": "missile.",
+"start": 33.0,
+"end": 33.52,
+"startFrame": 1980,
+"endFrame": 2011
+},
+{
+"s": 14,
+"w": "Park",
+"start": 33.968,
+"end": 34.272,
+"startFrame": 2038,
+"endFrame": 2056
+},
+{
+"s": 14,
+"w": "two",
+"start": 34.272,
+"end": 34.521,
+"startFrame": 2056,
+"endFrame": 2071
+},
+{
+"s": 14,
+"w": "family",
+"start": 34.521,
+"end": 34.936,
+"startFrame": 2071,
+"endFrame": 2096
+},
+{
+"s": 14,
+"w": "cars",
+"start": 34.936,
+"end": 35.241,
+"startFrame": 2096,
+"endFrame": 2114
+},
+{
+"s": 14,
+"w": "nose",
+"start": 35.241,
+"end": 35.545,
+"startFrame": 2114,
+"endFrame": 2133
+},
+{
+"s": 14,
+"w": "to",
+"start": 35.545,
+"end": 35.739,
+"startFrame": 2133,
+"endFrame": 2144
+},
+{
+"s": 14,
+"w": "tail,",
+"start": 35.739,
+"end": 36.043,
+"startFrame": 2144,
+"endFrame": 2163
+},
+{
+"s": 14,
+"w": "and",
+"start": 36.215,
+"end": 36.364,
+"startFrame": 2173,
+"endFrame": 2182
+},
+{
+"s": 14,
+"w": "you're",
+"start": 36.364,
+"end": 36.614,
+"startFrame": 2182,
+"endFrame": 2197
+},
+{
+"s": 14,
+"w": "close.",
+"start": 36.614,
+"end": 36.896,
+"startFrame": 2197,
+"endFrame": 2214
+},
+{
+"s": 15,
+"w": "Four",
+"start": 37.322,
+"end": 37.658,
+"startFrame": 2239,
+"endFrame": 2259
+},
+{
+"s": 15,
+"w": "rooms,",
+"start": 37.658,
+"end": 38.056,
+"startFrame": 2259,
+"endFrame": 2283
+},
+{
+"s": 15,
+"w": "front",
+"start": 38.282,
+"end": 38.542,
+"startFrame": 2297,
+"endFrame": 2313
+},
+{
+"s": 15,
+"w": "to",
+"start": 38.542,
+"end": 38.681,
+"startFrame": 2313,
+"endFrame": 2321
+},
+{
+"s": 15,
+"w": "back.",
+"start": 38.681,
+"end": 38.98,
+"startFrame": 2321,
+"endFrame": 2339
+},
+{
+"s": 16,
+"w": "Up",
+"start": 39.444,
+"end": 39.621,
+"startFrame": 2367,
+"endFrame": 2377
+},
+{
+"s": 16,
+"w": "front,",
+"start": 39.621,
+"end": 39.95,
+"startFrame": 2377,
+"endFrame": 2397
+},
+{
+"s": 16,
+"w": "the",
+"start": 40.132,
+"end": 40.332,
+"startFrame": 2408,
+"endFrame": 2420
+},
+{
+"s": 16,
+"w": "seeker",
+"start": 40.332,
+"end": 40.667,
+"startFrame": 2420,
+"endFrame": 2440
+},
+{
+"s": 16,
+"w": "and",
+"start": 40.667,
+"end": 40.868,
+"startFrame": 2440,
+"endFrame": 2452
+},
+{
+"s": 16,
+"w": "the",
+"start": 40.868,
+"end": 41.069,
+"startFrame": 2452,
+"endFrame": 2464
+},
+{
+"s": 16,
+"w": "guidance.",
+"start": 41.069,
+"end": 41.582,
+"startFrame": 2464,
+"endFrame": 2495
+},
+{
+"s": 17,
+"w": "Think",
+"start": 41.977,
+"end": 42.284,
+"startFrame": 2519,
+"endFrame": 2537
+},
+{
+"s": 17,
+"w": "of",
+"start": 42.284,
+"end": 42.45,
+"startFrame": 2537,
+"endFrame": 2547
+},
+{
+"s": 17,
+"w": "them",
+"start": 42.45,
+"end": 42.71,
+"startFrame": 2547,
+"endFrame": 2563
+},
+{
+"s": 17,
+"w": "as",
+"start": 42.71,
+"end": 42.876,
+"startFrame": 2563,
+"endFrame": 2573
+},
+{
+"s": 17,
+"w": "its",
+"start": 42.876,
+"end": 43.088,
+"startFrame": 2573,
+"endFrame": 2585
+},
+{
+"s": 17,
+"w": "eyes",
+"start": 43.088,
+"end": 43.348,
+"startFrame": 2585,
+"endFrame": 2601
+},
+{
+"s": 17,
+"w": "and",
+"start": 43.348,
+"end": 43.561,
+"startFrame": 2601,
+"endFrame": 2614
+},
+{
+"s": 17,
+"w": "its",
+"start": 43.561,
+"end": 43.774,
+"startFrame": 2614,
+"endFrame": 2626
+},
+{
+"s": 17,
+"w": "brain.",
+"start": 43.774,
+"end": 44.176,
+"startFrame": 2626,
+"endFrame": 2651
+},
+{
+"s": 18,
+"w": "Behind",
+"start": 44.618,
+"end": 44.969,
+"startFrame": 2677,
+"endFrame": 2698
+},
+{
+"s": 18,
+"w": "them,",
+"start": 44.969,
+"end": 45.226,
+"startFrame": 2698,
+"endFrame": 2714
+},
+{
+"s": 18,
+"w": "the",
+"start": 45.422,
+"end": 45.609,
+"startFrame": 2725,
+"endFrame": 2737
+},
+{
+"s": 18,
+"w": "warhead.",
+"start": 45.609,
+"end": 46.045,
+"startFrame": 2737,
+"endFrame": 2763
+},
+{
+"s": 19,
+"w": "Up",
+"start": 46.456,
+"end": 46.635,
+"startFrame": 2787,
+"endFrame": 2798
+},
+{
+"s": 19,
+"w": "to",
+"start": 46.635,
+"end": 46.815,
+"startFrame": 2798,
+"endFrame": 2809
+},
+{
+"s": 19,
+"w": "two",
+"start": 46.815,
+"end": 47.045,
+"startFrame": 2809,
+"endFrame": 2823
+},
+{
+"s": 19,
+"w": "hundred",
+"start": 47.045,
+"end": 47.48,
+"startFrame": 2823,
+"endFrame": 2849
+},
+{
+"s": 19,
+"w": "kilos,",
+"start": 47.48,
+"end": 47.813,
+"startFrame": 2849,
+"endFrame": 2869
+},
+{
+"s": 19,
+"w": "its",
+"start": 47.813,
+"end": 48.044,
+"startFrame": 2869,
+"endFrame": 2883
+},
+{
+"s": 19,
+"w": "makers",
+"start": 48.044,
+"end": 48.428,
+"startFrame": 2883,
+"endFrame": 2906
+},
+{
+"s": 19,
+"w": "say.",
+"start": 48.428,
+"end": 48.761,
+"startFrame": 2906,
+"endFrame": 2926
+},
+{
+"s": 20,
+"w": "Then",
+"start": 49.177,
+"end": 49.459,
+"startFrame": 2951,
+"endFrame": 2968
+},
+{
+"s": 20,
+"w": "the",
+"start": 49.459,
+"end": 49.69,
+"startFrame": 2968,
+"endFrame": 2981
+},
+{
+"s": 20,
+"w": "longest",
+"start": 49.69,
+"end": 50.126,
+"startFrame": 2981,
+"endFrame": 3008
+},
+{
+"s": 20,
+"w": "room.",
+"start": 50.126,
+"end": 50.511,
+"startFrame": 3008,
+"endFrame": 3031
+},
+{
+"s": 21,
+"w": "What's",
+"start": 50.968,
+"end": 51.205,
+"startFrame": 3058,
+"endFrame": 3072
+},
+{
+"s": 21,
+"w": "in",
+"start": 51.205,
+"end": 51.316,
+"startFrame": 3072,
+"endFrame": 3079
+},
+{
+"s": 21,
+"w": "there?",
+"start": 51.316,
+"end": 51.521,
+"startFrame": 3079,
+"endFrame": 3091
+},
+{
+"s": 22,
+"w": "Liquid",
+"start": 51.994,
+"end": 52.419,
+"startFrame": 3120,
+"endFrame": 3145
+},
+{
+"s": 22,
+"w": "fuel,",
+"start": 52.419,
+"end": 52.731,
+"startFrame": 3145,
+"endFrame": 3164
+},
+{
+"s": 22,
+"w": "for",
+"start": 52.966,
+"end": 53.153,
+"startFrame": 3178,
+"endFrame": 3189
+},
+{
+"s": 22,
+"w": "the",
+"start": 53.153,
+"end": 53.34,
+"startFrame": 3189,
+"endFrame": 3200
+},
+{
+"s": 22,
+"w": "engine",
+"start": 53.34,
+"end": 53.652,
+"startFrame": 3200,
+"endFrame": 3219
+},
+{
+"s": 22,
+"w": "that",
+"start": 53.652,
+"end": 53.881,
+"startFrame": 3219,
+"endFrame": 3233
+},
+{
+"s": 22,
+"w": "does",
+"start": 53.881,
+"end": 54.11,
+"startFrame": 3233,
+"endFrame": 3247
+},
+{
+"s": 22,
+"w": "the",
+"start": 54.11,
+"end": 54.297,
+"startFrame": 3247,
+"endFrame": 3258
+},
+{
+"s": 22,
+"w": "real",
+"start": 54.297,
+"end": 54.526,
+"startFrame": 3258,
+"endFrame": 3272
+},
+{
+"s": 22,
+"w": "flying.",
+"start": 54.526,
+"end": 54.921,
+"startFrame": 3272,
+"endFrame": 3295
+},
+{
+"s": 23,
+"w": "And",
+"start": 55.292,
+"end": 55.459,
+"startFrame": 3318,
+"endFrame": 3328
+},
+{
+"s": 23,
+"w": "at",
+"start": 55.459,
+"end": 55.59,
+"startFrame": 3328,
+"endFrame": 3335
+},
+{
+"s": 23,
+"w": "the",
+"start": 55.59,
+"end": 55.757,
+"startFrame": 3335,
+"endFrame": 3345
+},
+{
+"s": 23,
+"w": "back,",
+"start": 55.757,
+"end": 55.962,
+"startFrame": 3345,
+"endFrame": 3358
+},
+{
+"s": 23,
+"w": "you'll",
+"start": 56.215,
+"end": 56.521,
+"startFrame": 3373,
+"endFrame": 3391
+},
+{
+"s": 23,
+"w": "find",
+"start": 56.521,
+"end": 56.744,
+"startFrame": 3391,
+"endFrame": 3405
+},
+{
+"s": 23,
+"w": "the",
+"start": 56.744,
+"end": 56.927,
+"startFrame": 3405,
+"endFrame": 3416
+},
+{
+"s": 23,
+"w": "strange",
+"start": 56.927,
+"end": 57.273,
+"startFrame": 3416,
+"endFrame": 3436
+},
+{
+"s": 23,
+"w": "part.",
+"start": 57.273,
+"end": 57.578,
+"startFrame": 3436,
+"endFrame": 3455
+},
+{
+"s": 24,
+"w": "People",
+"start": 57.99,
+"end": 58.371,
+"startFrame": 3479,
+"endFrame": 3502
+},
+{
+"s": 24,
+"w": "who've",
+"start": 58.371,
+"end": 58.752,
+"startFrame": 3502,
+"endFrame": 3525
+},
+{
+"s": 24,
+"w": "studied",
+"start": 58.752,
+"end": 59.185,
+"startFrame": 3525,
+"endFrame": 3551
+},
+{
+"s": 24,
+"w": "the",
+"start": 59.185,
+"end": 59.413,
+"startFrame": 3551,
+"endFrame": 3565
+},
+{
+"s": 24,
+"w": "launches",
+"start": 59.413,
+"end": 59.896,
+"startFrame": 3565,
+"endFrame": 3594
+},
+{
+"s": 24,
+"w": "say",
+"start": 59.896,
+"end": 60.125,
+"startFrame": 3594,
+"endFrame": 3608
+},
+{
+"s": 24,
+"w": "the",
+"start": 60.125,
+"end": 60.354,
+"startFrame": 3608,
+"endFrame": 3621
+},
+{
+"s": 24,
+"w": "solid",
+"start": 60.354,
+"end": 60.684,
+"startFrame": 3621,
+"endFrame": 3641
+},
+{
+"s": 24,
+"w": "rocket",
+"start": 60.684,
+"end": 61.065,
+"startFrame": 3641,
+"endFrame": 3664
+},
+{
+"s": 24,
+"w": "booster",
+"start": 61.065,
+"end": 61.497,
+"startFrame": 3664,
+"endFrame": 3690
+},
+{
+"s": 24,
+"w": "sits",
+"start": 61.497,
+"end": 61.777,
+"startFrame": 3690,
+"endFrame": 3707
+},
+{
+"s": 24,
+"w": "inside",
+"start": 61.777,
+"end": 62.158,
+"startFrame": 3707,
+"endFrame": 3729
+},
+{
+"s": 24,
+"w": "that",
+"start": 62.158,
+"end": 62.438,
+"startFrame": 3729,
+"endFrame": 3746
+},
+{
+"s": 24,
+"w": "engine's",
+"start": 62.438,
+"end": 62.921,
+"startFrame": 3746,
+"endFrame": 3775
+},
+{
+"s": 24,
+"w": "own",
+"start": 62.921,
+"end": 63.149,
+"startFrame": 3775,
+"endFrame": 3789
+},
+{
+"s": 24,
+"w": "chamber.",
+"start": 63.149,
+"end": 63.683,
+"startFrame": 3789,
+"endFrame": 3821
+},
+{
+"s": 25,
+"w": "One",
+"start": 64.126,
+"end": 64.349,
+"startFrame": 3848,
+"endFrame": 3861
+},
+{
+"s": 25,
+"w": "stage",
+"start": 64.349,
+"end": 64.672,
+"startFrame": 3861,
+"endFrame": 3880
+},
+{
+"s": 25,
+"w": "packed",
+"start": 64.672,
+"end": 65.044,
+"startFrame": 3880,
+"endFrame": 3903
+},
+{
+"s": 25,
+"w": "inside",
+"start": 65.044,
+"end": 65.416,
+"startFrame": 3903,
+"endFrame": 3925
+},
+{
+"s": 25,
+"w": "the",
+"start": 65.416,
+"end": 65.639,
+"startFrame": 3925,
+"endFrame": 3938
+},
+{
+"s": 25,
+"w": "other,",
+"start": 65.639,
+"end": 65.961,
+"startFrame": 3938,
+"endFrame": 3958
+},
+{
+"s": 25,
+"w": "to",
+"start": 66.243,
+"end": 66.393,
+"startFrame": 3975,
+"endFrame": 3984
+},
+{
+"s": 25,
+"w": "save",
+"start": 66.393,
+"end": 66.629,
+"startFrame": 3984,
+"endFrame": 3998
+},
+{
+"s": 25,
+"w": "space.",
+"start": 66.629,
+"end": 66.993,
+"startFrame": 3998,
+"endFrame": 4020
+},
+{
+"s": 26,
+"w": "So",
+"start": 67.365,
+"end": 67.545,
+"startFrame": 4042,
+"endFrame": 4053
+},
+{
+"s": 26,
+"w": "the",
+"start": 67.545,
+"end": 67.776,
+"startFrame": 4053,
+"endFrame": 4067
+},
+{
+"s": 26,
+"w": "missile",
+"start": 67.776,
+"end": 68.213,
+"startFrame": 4067,
+"endFrame": 4093
+},
+{
+"s": 26,
+"w": "carries",
+"start": 68.213,
+"end": 68.65,
+"startFrame": 4093,
+"endFrame": 4119
+},
+{
+"s": 26,
+"w": "two",
+"start": 68.65,
+"end": 68.881,
+"startFrame": 4119,
+"endFrame": 4133
+},
+{
+"s": 26,
+"w": "engines",
+"start": 68.881,
+"end": 69.318,
+"startFrame": 4133,
+"endFrame": 4159
+},
+{
+"s": 26,
+"w": "in",
+"start": 69.318,
+"end": 69.497,
+"startFrame": 4159,
+"endFrame": 4170
+},
+{
+"s": 26,
+"w": "one",
+"start": 69.497,
+"end": 69.729,
+"startFrame": 4170,
+"endFrame": 4184
+},
+{
+"s": 26,
+"w": "tube.",
+"start": 69.729,
+"end": 70.114,
+"startFrame": 4184,
+"endFrame": 4207
+},
+{
+"s": 27,
+"w": "One",
+"start": 70.472,
+"end": 70.692,
+"startFrame": 4228,
+"endFrame": 4242
+},
+{
+"s": 27,
+"w": "to",
+"start": 70.692,
+"end": 70.863,
+"startFrame": 4242,
+"endFrame": 4252
+},
+{
+"s": 27,
+"w": "get",
+"start": 70.863,
+"end": 71.083,
+"startFrame": 4252,
+"endFrame": 4265
+},
+{
+"s": 27,
+"w": "going,",
+"start": 71.083,
+"end": 71.401,
+"startFrame": 4265,
+"endFrame": 4284
+},
+{
+"s": 27,
+"w": "one",
+"start": 71.732,
+"end": 71.952,
+"startFrame": 4304,
+"endFrame": 4317
+},
+{
+"s": 27,
+"w": "to",
+"start": 71.952,
+"end": 72.123,
+"startFrame": 4317,
+"endFrame": 4327
+},
+{
+"s": 27,
+"w": "keep",
+"start": 72.123,
+"end": 72.392,
+"startFrame": 4327,
+"endFrame": 4344
+},
+{
+"s": 27,
+"w": "going.",
+"start": 72.392,
+"end": 72.808,
+"startFrame": 4344,
+"endFrame": 4368
+},
+{
+"s": 28,
+"w": "Why",
+"start": 73.225,
+"end": 73.439,
+"startFrame": 4394,
+"endFrame": 4406
+},
+{
+"s": 28,
+"w": "not",
+"start": 73.439,
+"end": 73.653,
+"startFrame": 4406,
+"endFrame": 4419
+},
+{
+"s": 28,
+"w": "just",
+"start": 73.653,
+"end": 73.914,
+"startFrame": 4419,
+"endFrame": 4435
+},
+{
+"s": 28,
+"w": "one?",
+"start": 73.914,
+"end": 74.128,
+"startFrame": 4435,
+"endFrame": 4448
+},
+{
+"s": 29,
+"w": "Now",
+"start": 74.574,
+"end": 74.73,
+"startFrame": 4474,
+"endFrame": 4484
+},
+{
+"s": 29,
+"w": "look",
+"start": 74.73,
+"end": 74.922,
+"startFrame": 4484,
+"endFrame": 4495
+},
+{
+"s": 29,
+"w": "at",
+"start": 74.922,
+"end": 75.043,
+"startFrame": 4495,
+"endFrame": 4503
+},
+{
+"s": 29,
+"w": "the",
+"start": 75.043,
+"end": 75.2,
+"startFrame": 4503,
+"endFrame": 4512
+},
+{
+"s": 29,
+"w": "mouth",
+"start": 75.2,
+"end": 75.426,
+"startFrame": 4512,
+"endFrame": 4526
+},
+{
+"s": 29,
+"w": "of",
+"start": 75.426,
+"end": 75.547,
+"startFrame": 4526,
+"endFrame": 4533
+},
+{
+"s": 29,
+"w": "the",
+"start": 75.547,
+"end": 75.704,
+"startFrame": 4533,
+"endFrame": 4542
+},
+{
+"s": 29,
+"w": "missile,",
+"start": 75.704,
+"end": 75.999,
+"startFrame": 4542,
+"endFrame": 4560
+},
+{
+"s": 29,
+"w": "where",
+"start": 76.305,
+"end": 76.559,
+"startFrame": 4578,
+"endFrame": 4594
+},
+{
+"s": 29,
+"w": "you'd",
+"start": 76.559,
+"end": 76.813,
+"startFrame": 4594,
+"endFrame": 4609
+},
+{
+"s": 29,
+"w": "expect",
+"start": 76.813,
+"end": 77.107,
+"startFrame": 4609,
+"endFrame": 4626
+},
+{
+"s": 29,
+"w": "a",
+"start": 77.107,
+"end": 77.205,
+"startFrame": 4626,
+"endFrame": 4632
+},
+{
+"s": 29,
+"w": "fan.",
+"start": 77.205,
+"end": 77.459,
+"startFrame": 4632,
+"endFrame": 4648
+},
+{
+"s": 30,
+"w": "A",
+"start": 77.906,
+"end": 78.013,
+"startFrame": 4674,
+"endFrame": 4681
+},
+{
+"s": 30,
+"w": "cone",
+"start": 78.013,
+"end": 78.247,
+"startFrame": 4681,
+"endFrame": 4695
+},
+{
+"s": 30,
+"w": "sits",
+"start": 78.247,
+"end": 78.482,
+"startFrame": 4695,
+"endFrame": 4709
+},
+{
+"s": 30,
+"w": "in",
+"start": 78.482,
+"end": 78.631,
+"startFrame": 4709,
+"endFrame": 4718
+},
+{
+"s": 30,
+"w": "the",
+"start": 78.631,
+"end": 78.823,
+"startFrame": 4718,
+"endFrame": 4729
+},
+{
+"s": 30,
+"w": "middle",
+"start": 78.823,
+"end": 79.144,
+"startFrame": 4729,
+"endFrame": 4749
+},
+{
+"s": 30,
+"w": "of",
+"start": 79.144,
+"end": 79.293,
+"startFrame": 4749,
+"endFrame": 4758
+},
+{
+"s": 30,
+"w": "the",
+"start": 79.293,
+"end": 79.485,
+"startFrame": 4758,
+"endFrame": 4769
+},
+{
+"s": 30,
+"w": "opening.",
+"start": 79.485,
+"end": 79.933,
+"startFrame": 4769,
+"endFrame": 4796
+},
+{
+"s": 31,
+"w": "At",
+"start": 80.329,
+"end": 80.49,
+"startFrame": 4820,
+"endFrame": 4829
+},
+{
+"s": 31,
+"w": "these",
+"start": 80.49,
+"end": 80.79,
+"startFrame": 4829,
+"endFrame": 4847
+},
+{
+"s": 31,
+"w": "speeds,",
+"start": 80.79,
+"end": 81.135,
+"startFrame": 4847,
+"endFrame": 4868
+},
+{
+"s": 31,
+"w": "air",
+"start": 81.349,
+"end": 81.583,
+"startFrame": 4881,
+"endFrame": 4895
+},
+{
+"s": 31,
+"w": "hits",
+"start": 81.583,
+"end": 81.868,
+"startFrame": 4895,
+"endFrame": 4912
+},
+{
+"s": 31,
+"w": "that",
+"start": 81.868,
+"end": 82.154,
+"startFrame": 4912,
+"endFrame": 4929
+},
+{
+"s": 31,
+"w": "cone",
+"start": 82.154,
+"end": 82.439,
+"startFrame": 4929,
+"endFrame": 4946
+},
+{
+"s": 31,
+"w": "and",
+"start": 82.439,
+"end": 82.673,
+"startFrame": 4946,
+"endFrame": 4960
+},
+{
+"s": 31,
+"w": "piles",
+"start": 82.673,
+"end": 83.01,
+"startFrame": 4960,
+"endFrame": 4981
+},
+{
+"s": 31,
+"w": "up.",
+"start": 83.01,
+"end": 83.296,
+"startFrame": 4981,
+"endFrame": 4998
+},
+{
+"s": 32,
+"w": "Can",
+"start": 83.627,
+"end": 83.776,
+"startFrame": 5018,
+"endFrame": 5027
+},
+{
+"s": 32,
+"w": "you",
+"start": 83.776,
+"end": 83.924,
+"startFrame": 5027,
+"endFrame": 5035
+},
+{
+"s": 32,
+"w": "picture",
+"start": 83.924,
+"end": 84.205,
+"startFrame": 5035,
+"endFrame": 5052
+},
+{
+"s": 32,
+"w": "it?",
+"start": 84.205,
+"end": 84.321,
+"startFrame": 5052,
+"endFrame": 5059
+},
+{
+"s": 33,
+"w": "It",
+"start": 84.687,
+"end": 84.865,
+"startFrame": 5081,
+"endFrame": 5092
+},
+{
+"s": 33,
+"w": "presses",
+"start": 84.865,
+"end": 85.297,
+"startFrame": 5092,
+"endFrame": 5118
+},
+{
+"s": 33,
+"w": "itself",
+"start": 85.297,
+"end": 85.679,
+"startFrame": 5118,
+"endFrame": 5141
+},
+{
+"s": 33,
+"w": "tight.",
+"start": 85.679,
+"end": 86.111,
+"startFrame": 5141,
+"endFrame": 5167
+},
+{
+"s": 34,
+"w": "By",
+"start": 86.602,
+"end": 86.738,
+"startFrame": 5196,
+"endFrame": 5204
+},
+{
+"s": 34,
+"w": "the",
+"start": 86.738,
+"end": 86.913,
+"startFrame": 5204,
+"endFrame": 5215
+},
+{
+"s": 34,
+"w": "time",
+"start": 86.913,
+"end": 87.127,
+"startFrame": 5215,
+"endFrame": 5228
+},
+{
+"s": 34,
+"w": "it",
+"start": 87.127,
+"end": 87.263,
+"startFrame": 5228,
+"endFrame": 5236
+},
+{
+"s": 34,
+"w": "reaches",
+"start": 87.263,
+"end": 87.594,
+"startFrame": 5236,
+"endFrame": 5256
+},
+{
+"s": 34,
+"w": "the",
+"start": 87.594,
+"end": 87.769,
+"startFrame": 5256,
+"endFrame": 5266
+},
+{
+"s": 34,
+"w": "chamber,",
+"start": 87.769,
+"end": 88.099,
+"startFrame": 5266,
+"endFrame": 5286
+},
+{
+"s": 34,
+"w": "it's",
+"start": 88.343,
+"end": 88.607,
+"startFrame": 5301,
+"endFrame": 5316
+},
+{
+"s": 34,
+"w": "packed",
+"start": 88.607,
+"end": 88.966,
+"startFrame": 5316,
+"endFrame": 5338
+},
+{
+"s": 34,
+"w": "tight",
+"start": 88.966,
+"end": 89.278,
+"startFrame": 5338,
+"endFrame": 5357
+},
+{
+"s": 34,
+"w": "and",
+"start": 89.278,
+"end": 89.493,
+"startFrame": 5357,
+"endFrame": 5370
+},
+{
+"s": 34,
+"w": "slowed",
+"start": 89.493,
+"end": 89.853,
+"startFrame": 5370,
+"endFrame": 5391
+},
+{
+"s": 34,
+"w": "down.",
+"start": 89.853,
+"end": 90.212,
+"startFrame": 5391,
+"endFrame": 5413
+},
+{
+"s": 35,
+"w": "Then",
+"start": 90.699,
+"end": 91.021,
+"startFrame": 5442,
+"endFrame": 5461
+},
+{
+"s": 35,
+"w": "fuel",
+"start": 91.021,
+"end": 91.342,
+"startFrame": 5461,
+"endFrame": 5481
+},
+{
+"s": 35,
+"w": "goes",
+"start": 91.342,
+"end": 91.664,
+"startFrame": 5481,
+"endFrame": 5500
+},
+{
+"s": 35,
+"w": "in",
+"start": 91.664,
+"end": 91.868,
+"startFrame": 5500,
+"endFrame": 5512
+},
+{
+"s": 35,
+"w": "and",
+"start": 91.868,
+"end": 92.131,
+"startFrame": 5512,
+"endFrame": 5528
+},
+{
+"s": 35,
+"w": "it",
+"start": 92.131,
+"end": 92.336,
+"startFrame": 5528,
+"endFrame": 5540
+},
+{
+"s": 35,
+"w": "burns.",
+"start": 92.336,
+"end": 92.833,
+"startFrame": 5540,
+"endFrame": 5570
+},
+{
+"s": 36,
+"w": "There's",
+"start": 93.232,
+"end": 93.574,
+"startFrame": 5594,
+"endFrame": 5614
+},
+{
+"s": 36,
+"w": "no",
+"start": 93.574,
+"end": 93.715,
+"startFrame": 5614,
+"endFrame": 5623
+},
+{
+"s": 36,
+"w": "fan",
+"start": 93.715,
+"end": 93.896,
+"startFrame": 5623,
+"endFrame": 5634
+},
+{
+"s": 36,
+"w": "in",
+"start": 93.896,
+"end": 94.036,
+"startFrame": 5634,
+"endFrame": 5642
+},
+{
+"s": 36,
+"w": "here.",
+"start": 94.036,
+"end": 94.338,
+"startFrame": 5642,
+"endFrame": 5660
+},
+{
+"s": 37,
+"w": "No",
+"start": 94.612,
+"end": 94.771,
+"startFrame": 5677,
+"endFrame": 5686
+},
+{
+"s": 37,
+"w": "spinning",
+"start": 94.771,
+"end": 95.204,
+"startFrame": 5686,
+"endFrame": 5712
+},
+{
+"s": 37,
+"w": "blades.",
+"start": 95.204,
+"end": 95.636,
+"startFrame": 5712,
+"endFrame": 5738
+},
+{
+"s": 38,
+"w": "Nasa",
+"start": 96.072,
+"end": 96.347,
+"startFrame": 5764,
+"endFrame": 5781
+},
+{
+"s": 38,
+"w": "says",
+"start": 96.347,
+"end": 96.623,
+"startFrame": 5781,
+"endFrame": 5797
+},
+{
+"s": 38,
+"w": "it",
+"start": 96.623,
+"end": 96.798,
+"startFrame": 5797,
+"endFrame": 5808
+},
+{
+"s": 38,
+"w": "simply.",
+"start": 96.798,
+"end": 97.274,
+"startFrame": 5808,
+"endFrame": 5836
+},
+{
+"s": 39,
+"w": "There's",
+"start": 97.676,
+"end": 98.062,
+"startFrame": 5861,
+"endFrame": 5884
+},
+{
+"s": 39,
+"w": "no",
+"start": 98.062,
+"end": 98.22,
+"startFrame": 5884,
+"endFrame": 5893
+},
+{
+"s": 39,
+"w": "compressor",
+"start": 98.22,
+"end": 98.742,
+"startFrame": 5893,
+"endFrame": 5925
+},
+{
+"s": 39,
+"w": "in",
+"start": 98.742,
+"end": 98.901,
+"startFrame": 5925,
+"endFrame": 5934
+},
+{
+"s": 39,
+"w": "a",
+"start": 98.901,
+"end": 99.014,
+"startFrame": 5934,
+"endFrame": 5941
+},
+{
+"s": 39,
+"w": "ramjet.",
+"start": 99.014,
+"end": 99.445,
+"startFrame": 5941,
+"endFrame": 5967
+},
+{
+"s": 40,
+"w": "The",
+"start": 99.717,
+"end": 99.919,
+"startFrame": 5983,
+"endFrame": 5995
+},
+{
+"s": 40,
+"w": "speed",
+"start": 99.919,
+"end": 100.21,
+"startFrame": 5995,
+"endFrame": 6013
+},
+{
+"s": 40,
+"w": "of",
+"start": 100.21,
+"end": 100.367,
+"startFrame": 6013,
+"endFrame": 6022
+},
+{
+"s": 40,
+"w": "the",
+"start": 100.367,
+"end": 100.568,
+"startFrame": 6022,
+"endFrame": 6034
+},
+{
+"s": 40,
+"w": "missile",
+"start": 100.568,
+"end": 100.949,
+"startFrame": 6034,
+"endFrame": 6057
+},
+{
+"s": 40,
+"w": "is",
+"start": 100.949,
+"end": 101.106,
+"startFrame": 6057,
+"endFrame": 6066
+},
+{
+"s": 40,
+"w": "the",
+"start": 101.106,
+"end": 101.307,
+"startFrame": 6066,
+"endFrame": 6078
+},
+{
+"s": 40,
+"w": "compressor.",
+"start": 101.307,
+"end": 101.912,
+"startFrame": 6078,
+"endFrame": 6115
+},
+{
+"s": 41,
+"w": "And",
+"start": 102.319,
+"end": 102.494,
+"startFrame": 6139,
+"endFrame": 6150
+},
+{
+"s": 41,
+"w": "that's",
+"start": 102.494,
+"end": 102.785,
+"startFrame": 6150,
+"endFrame": 6167
+},
+{
+"s": 41,
+"w": "the",
+"start": 102.785,
+"end": 102.959,
+"startFrame": 6167,
+"endFrame": 6178
+},
+{
+"s": 41,
+"w": "catch.",
+"start": 102.959,
+"end": 103.289,
+"startFrame": 6178,
+"endFrame": 6197
+},
+{
+"s": 42,
+"w": "Standing",
+"start": 103.595,
+"end": 104.107,
+"startFrame": 6216,
+"endFrame": 6246
+},
+{
+"s": 42,
+"w": "still,",
+"start": 104.107,
+"end": 104.457,
+"startFrame": 6246,
+"endFrame": 6267
+},
+{
+"s": 42,
+"w": "a",
+"start": 104.595,
+"end": 104.707,
+"startFrame": 6276,
+"endFrame": 6282
+},
+{
+"s": 42,
+"w": "ramjet",
+"start": 104.707,
+"end": 105.042,
+"startFrame": 6282,
+"endFrame": 6303
+},
+{
+"s": 42,
+"w": "gives",
+"start": 105.042,
+"end": 105.333,
+"startFrame": 6303,
+"endFrame": 6320
+},
+{
+"s": 42,
+"w": "you",
+"start": 105.333,
+"end": 105.534,
+"startFrame": 6320,
+"endFrame": 6332
+},
+{
+"s": 42,
+"w": "nothing.",
+"start": 105.534,
+"end": 106.003,
+"startFrame": 6332,
+"endFrame": 6360
+},
+{
+"s": 43,
+"w": "Remember",
+"start": 106.447,
+"end": 106.845,
+"startFrame": 6387,
+"endFrame": 6411
+},
+{
+"s": 43,
+"w": "push-starting",
+"start": 106.845,
+"end": 107.473,
+"startFrame": 6411,
+"endFrame": 6448
+},
+{
+"s": 43,
+"w": "your",
+"start": 107.473,
+"end": 107.704,
+"startFrame": 6448,
+"endFrame": 6462
+},
+{
+"s": 43,
+"w": "old",
+"start": 107.704,
+"end": 107.892,
+"startFrame": 6462,
+"endFrame": 6474
+},
+{
+"s": 43,
+"w": "scooter?",
+"start": 107.892,
+"end": 108.248,
+"startFrame": 6474,
+"endFrame": 6495
+},
+{
+"s": 44,
+"w": "It",
+"start": 108.602,
+"end": 108.761,
+"startFrame": 6516,
+"endFrame": 6526
+},
+{
+"s": 44,
+"w": "only",
+"start": 108.761,
+"end": 109.011,
+"startFrame": 6526,
+"endFrame": 6541
+},
+{
+"s": 44,
+"w": "fires",
+"start": 109.011,
+"end": 109.306,
+"startFrame": 6541,
+"endFrame": 6558
+},
+{
+"s": 44,
+"w": "once",
+"start": 109.306,
+"end": 109.556,
+"startFrame": 6558,
+"endFrame": 6573
+},
+{
+"s": 44,
+"w": "you're",
+"start": 109.556,
+"end": 109.897,
+"startFrame": 6573,
+"endFrame": 6594
+},
+{
+"s": 44,
+"w": "already",
+"start": 109.897,
+"end": 110.283,
+"startFrame": 6594,
+"endFrame": 6617
+},
+{
+"s": 44,
+"w": "rolling,",
+"start": 110.283,
+"end": 110.67,
+"startFrame": 6617,
+"endFrame": 6640
+},
+{
+"s": 44,
+"w": "right?",
+"start": 110.67,
+"end": 110.965,
+"startFrame": 6640,
+"endFrame": 6658
+},
+{
+"s": 45,
+"w": "A",
+"start": 111.399,
+"end": 111.546,
+"startFrame": 6684,
+"endFrame": 6693
+},
+{
+"s": 45,
+"w": "ramjet",
+"start": 111.546,
+"end": 111.987,
+"startFrame": 6693,
+"endFrame": 6719
+},
+{
+"s": 45,
+"w": "is",
+"start": 111.987,
+"end": 112.193,
+"startFrame": 6719,
+"endFrame": 6732
+},
+{
+"s": 45,
+"w": "that",
+"start": 112.193,
+"end": 112.516,
+"startFrame": 6732,
+"endFrame": 6751
+},
+{
+"s": 45,
+"w": "scooter,",
+"start": 112.516,
+"end": 113.016,
+"startFrame": 6751,
+"endFrame": 6781
+},
+{
+"s": 45,
+"w": "at",
+"start": 113.261,
+"end": 113.414,
+"startFrame": 6796,
+"endFrame": 6805
+},
+{
+"s": 45,
+"w": "nearly",
+"start": 113.414,
+"end": 113.741,
+"startFrame": 6805,
+"endFrame": 6824
+},
+{
+"s": 45,
+"w": "three",
+"start": 113.741,
+"end": 114.025,
+"startFrame": 6824,
+"endFrame": 6842
+},
+{
+"s": 45,
+"w": "times",
+"start": 114.025,
+"end": 114.309,
+"startFrame": 6842,
+"endFrame": 6859
+},
+{
+"s": 45,
+"w": "the",
+"start": 114.309,
+"end": 114.506,
+"startFrame": 6859,
+"endFrame": 6870
+},
+{
+"s": 45,
+"w": "speed",
+"start": 114.506,
+"end": 114.79,
+"startFrame": 6870,
+"endFrame": 6887
+},
+{
+"s": 45,
+"w": "of",
+"start": 114.79,
+"end": 114.943,
+"startFrame": 6887,
+"endFrame": 6897
+},
+{
+"s": 45,
+"w": "sound.",
+"start": 114.943,
+"end": 115.314,
+"startFrame": 6897,
+"endFrame": 6919
+},
+{
+"s": 46,
+"w": "So",
+"start": 115.663,
+"end": 115.823,
+"startFrame": 6940,
+"endFrame": 6949
+},
+{
+"s": 46,
+"w": "something",
+"start": 115.823,
+"end": 116.303,
+"startFrame": 6949,
+"endFrame": 6978
+},
+{
+"s": 46,
+"w": "has",
+"start": 116.303,
+"end": 116.509,
+"startFrame": 6978,
+"endFrame": 6991
+},
+{
+"s": 46,
+"w": "to",
+"start": 116.509,
+"end": 116.669,
+"startFrame": 6991,
+"endFrame": 7000
+},
+{
+"s": 46,
+"w": "get",
+"start": 116.669,
+"end": 116.875,
+"startFrame": 7000,
+"endFrame": 7012
+},
+{
+"s": 46,
+"w": "it",
+"start": 116.875,
+"end": 117.035,
+"startFrame": 7012,
+"endFrame": 7022
+},
+{
+"s": 46,
+"w": "rolling.",
+"start": 117.035,
+"end": 117.515,
+"startFrame": 7022,
+"endFrame": 7051
+},
+{
+"s": 47,
+"w": "The",
+"start": 117.897,
+"end": 118.1,
+"startFrame": 7074,
+"endFrame": 7086
+},
+{
+"s": 47,
+"w": "booster",
+"start": 118.1,
+"end": 118.482,
+"startFrame": 7086,
+"endFrame": 7109
+},
+{
+"s": 47,
+"w": "lights",
+"start": 118.482,
+"end": 118.82,
+"startFrame": 7109,
+"endFrame": 7129
+},
+{
+"s": 47,
+"w": "first.",
+"start": 118.82,
+"end": 119.203,
+"startFrame": 7129,
+"endFrame": 7152
+},
+{
+"s": 48,
+"w": "Solid",
+"start": 119.472,
+"end": 119.896,
+"startFrame": 7168,
+"endFrame": 7194
+},
+{
+"s": 48,
+"w": "fuel,",
+"start": 119.896,
+"end": 120.255,
+"startFrame": 7194,
+"endFrame": 7215
+},
+{
+"s": 48,
+"w": "burning",
+"start": 120.437,
+"end": 120.852,
+"startFrame": 7226,
+"endFrame": 7251
+},
+{
+"s": 48,
+"w": "hard.",
+"start": 120.852,
+"end": 121.219,
+"startFrame": 7251,
+"endFrame": 7273
+},
+{
+"s": 49,
+"w": "It",
+"start": 121.623,
+"end": 121.782,
+"startFrame": 7297,
+"endFrame": 7307
+},
+{
+"s": 49,
+"w": "drives",
+"start": 121.782,
+"end": 122.122,
+"startFrame": 7307,
+"endFrame": 7327
+},
+{
+"s": 49,
+"w": "the",
+"start": 122.122,
+"end": 122.326,
+"startFrame": 7327,
+"endFrame": 7340
+},
+{
+"s": 49,
+"w": "missile",
+"start": 122.326,
+"end": 122.712,
+"startFrame": 7340,
+"endFrame": 7363
+},
+{
+"s": 49,
+"w": "past",
+"start": 122.712,
+"end": 122.961,
+"startFrame": 7363,
+"endFrame": 7378
+},
+{
+"s": 49,
+"w": "the",
+"start": 122.961,
+"end": 123.166,
+"startFrame": 7378,
+"endFrame": 7390
+},
+{
+"s": 49,
+"w": "speed",
+"start": 123.166,
+"end": 123.461,
+"startFrame": 7390,
+"endFrame": 7408
+},
+{
+"s": 49,
+"w": "of",
+"start": 123.461,
+"end": 123.619,
+"startFrame": 7408,
+"endFrame": 7417
+},
+{
+"s": 49,
+"w": "sound.",
+"start": 123.619,
+"end": 124.005,
+"startFrame": 7417,
+"endFrame": 7440
+},
+{
+"s": 50,
+"w": "Now",
+"start": 124.415,
+"end": 124.605,
+"startFrame": 7465,
+"endFrame": 7476
+},
+{
+"s": 50,
+"w": "it's",
+"start": 124.605,
+"end": 124.837,
+"startFrame": 7476,
+"endFrame": 7490
+},
+{
+"s": 50,
+"w": "faster",
+"start": 124.837,
+"end": 125.154,
+"startFrame": 7490,
+"endFrame": 7509
+},
+{
+"s": 50,
+"w": "than",
+"start": 125.154,
+"end": 125.386,
+"startFrame": 7509,
+"endFrame": 7523
+},
+{
+"s": 50,
+"w": "you",
+"start": 125.386,
+"end": 125.576,
+"startFrame": 7523,
+"endFrame": 7535
+},
+{
+"s": 50,
+"w": "could",
+"start": 125.576,
+"end": 125.85,
+"startFrame": 7535,
+"endFrame": 7551
+},
+{
+"s": 50,
+"w": "hear",
+"start": 125.85,
+"end": 126.082,
+"startFrame": 7551,
+"endFrame": 7565
+},
+{
+"s": 50,
+"w": "it",
+"start": 126.082,
+"end": 126.23,
+"startFrame": 7565,
+"endFrame": 7574
+},
+{
+"s": 50,
+"w": "coming.",
+"start": 126.23,
+"end": 126.631,
+"startFrame": 7574,
+"endFrame": 7598
+},
+{
+"s": 51,
+"w": "Then",
+"start": 127.052,
+"end": 127.361,
+"startFrame": 7623,
+"endFrame": 7642
+},
+{
+"s": 51,
+"w": "it",
+"start": 127.361,
+"end": 127.557,
+"startFrame": 7642,
+"endFrame": 7653
+},
+{
+"s": 51,
+"w": "burns",
+"start": 127.557,
+"end": 127.922,
+"startFrame": 7653,
+"endFrame": 7675
+},
+{
+"s": 51,
+"w": "out",
+"start": 127.922,
+"end": 128.174,
+"startFrame": 7675,
+"endFrame": 7690
+},
+{
+"s": 51,
+"w": "and",
+"start": 128.174,
+"end": 128.427,
+"startFrame": 7690,
+"endFrame": 7706
+},
+{
+"s": 51,
+"w": "separates.",
+"start": 128.427,
+"end": 129.128,
+"startFrame": 7706,
+"endFrame": 7748
+},
+{
+"s": 52,
+"w": "Now",
+"start": 129.514,
+"end": 129.7,
+"startFrame": 7771,
+"endFrame": 7782
+},
+{
+"s": 52,
+"w": "the",
+"start": 129.7,
+"end": 129.887,
+"startFrame": 7782,
+"endFrame": 7793
+},
+{
+"s": 52,
+"w": "chamber",
+"start": 129.887,
+"end": 130.239,
+"startFrame": 7793,
+"endFrame": 7814
+},
+{
+"s": 52,
+"w": "is",
+"start": 130.239,
+"end": 130.383,
+"startFrame": 7814,
+"endFrame": 7823
+},
+{
+"s": 52,
+"w": "free.",
+"start": 130.383,
+"end": 130.694,
+"startFrame": 7823,
+"endFrame": 7842
+},
+{
+"s": 53,
+"w": "Fuel",
+"start": 131.096,
+"end": 131.398,
+"startFrame": 7866,
+"endFrame": 7884
+},
+{
+"s": 53,
+"w": "goes",
+"start": 131.398,
+"end": 131.701,
+"startFrame": 7884,
+"endFrame": 7902
+},
+{
+"s": 53,
+"w": "in,",
+"start": 131.701,
+"end": 131.893,
+"startFrame": 7902,
+"endFrame": 7914
+},
+{
+"s": 53,
+"w": "and",
+"start": 132.083,
+"end": 132.264,
+"startFrame": 7925,
+"endFrame": 7936
+},
+{
+"s": 53,
+"w": "it",
+"start": 132.264,
+"end": 132.404,
+"startFrame": 7936,
+"endFrame": 7944
+},
+{
+"s": 53,
+"w": "lights.",
+"start": 132.404,
+"end": 132.786,
+"startFrame": 7944,
+"endFrame": 7967
+},
+{
+"s": 54,
+"w": "If",
+"start": 133.188,
+"end": 133.343,
+"startFrame": 7991,
+"endFrame": 8001
+},
+{
+"s": 54,
+"w": "those",
+"start": 133.343,
+"end": 133.63,
+"startFrame": 8001,
+"endFrame": 8018
+},
+{
+"s": 54,
+"w": "analysts",
+"start": 133.63,
+"end": 134.05,
+"startFrame": 8018,
+"endFrame": 8043
+},
+{
+"s": 54,
+"w": "are",
+"start": 134.05,
+"end": 134.249,
+"startFrame": 8043,
+"endFrame": 8055
+},
+{
+"s": 54,
+"w": "right,",
+"start": 134.249,
+"end": 134.536,
+"startFrame": 8055,
+"endFrame": 8072
+},
+{
+"s": 54,
+"w": "the",
+"start": 134.746,
+"end": 134.969,
+"startFrame": 8085,
+"endFrame": 8098
+},
+{
+"s": 54,
+"w": "same",
+"start": 134.969,
+"end": 135.242,
+"startFrame": 8098,
+"endFrame": 8115
+},
+{
+"s": 54,
+"w": "tube",
+"start": 135.242,
+"end": 135.516,
+"startFrame": 8115,
+"endFrame": 8131
+},
+{
+"s": 54,
+"w": "that",
+"start": 135.516,
+"end": 135.789,
+"startFrame": 8131,
+"endFrame": 8147
+},
+{
+"s": 54,
+"w": "held",
+"start": 135.789,
+"end": 136.062,
+"startFrame": 8147,
+"endFrame": 8164
+},
+{
+"s": 54,
+"w": "the",
+"start": 136.062,
+"end": 136.285,
+"startFrame": 8164,
+"endFrame": 8177
+},
+{
+"s": 54,
+"w": "rocket",
+"start": 136.285,
+"end": 136.657,
+"startFrame": 8177,
+"endFrame": 8199
+},
+{
+"s": 54,
+"w": "becomes",
+"start": 136.657,
+"end": 137.079,
+"startFrame": 8199,
+"endFrame": 8225
+},
+{
+"s": 54,
+"w": "the",
+"start": 137.079,
+"end": 137.303,
+"startFrame": 8225,
+"endFrame": 8238
+},
+{
+"s": 54,
+"w": "ramjet's",
+"start": 137.303,
+"end": 137.775,
+"startFrame": 8238,
+"endFrame": 8266
+},
+{
+"s": 54,
+"w": "fire",
+"start": 137.775,
+"end": 138.048,
+"startFrame": 8266,
+"endFrame": 8283
+},
+{
+"s": 54,
+"w": "room.",
+"start": 138.048,
+"end": 138.42,
+"startFrame": 8283,
+"endFrame": 8305
+},
+{
+"s": 55,
+"w": "From",
+"start": 138.838,
+"end": 139.108,
+"startFrame": 8330,
+"endFrame": 8346
+},
+{
+"s": 55,
+"w": "here,",
+"start": 139.108,
+"end": 139.378,
+"startFrame": 8346,
+"endFrame": 8363
+},
+{
+"s": 55,
+"w": "BrahMos",
+"start": 139.484,
+"end": 139.909,
+"startFrame": 8369,
+"endFrame": 8395
+},
+{
+"s": 55,
+"w": "Aerospace",
+"start": 139.909,
+"end": 140.433,
+"startFrame": 8395,
+"endFrame": 8426
+},
+{
+"s": 55,
+"w": "says,",
+"start": 140.433,
+"end": 140.708,
+"startFrame": 8426,
+"endFrame": 8442
+},
+{
+"s": 55,
+"w": "it",
+"start": 140.963,
+"end": 141.126,
+"startFrame": 8458,
+"endFrame": 8468
+},
+{
+"s": 55,
+"w": "flies",
+"start": 141.126,
+"end": 141.427,
+"startFrame": 8468,
+"endFrame": 8486
+},
+{
+"s": 55,
+"w": "at",
+"start": 141.427,
+"end": 141.59,
+"startFrame": 8486,
+"endFrame": 8495
+},
+{
+"s": 55,
+"w": "closer",
+"start": 141.59,
+"end": 141.938,
+"startFrame": 8495,
+"endFrame": 8516
+},
+{
+"s": 55,
+"w": "to",
+"start": 141.938,
+"end": 142.101,
+"startFrame": 8516,
+"endFrame": 8526
+},
+{
+"s": 55,
+"w": "Mach",
+"start": 142.101,
+"end": 142.356,
+"startFrame": 8526,
+"endFrame": 8541
+},
+{
+"s": 55,
+"w": "two",
+"start": 142.356,
+"end": 142.565,
+"startFrame": 8541,
+"endFrame": 8554
+},
+{
+"s": 55,
+"w": "point",
+"start": 142.565,
+"end": 142.867,
+"startFrame": 8554,
+"endFrame": 8572
+},
+{
+"s": 55,
+"w": "eight.",
+"start": 142.867,
+"end": 143.262,
+"startFrame": 8572,
+"endFrame": 8596
+},
+{
+"s": 56,
+"w": "Count",
+"start": 143.673,
+"end": 143.941,
+"startFrame": 8620,
+"endFrame": 8636
+},
+{
+"s": 56,
+"w": "one",
+"start": 143.941,
+"end": 144.126,
+"startFrame": 8636,
+"endFrame": 8648
+},
+{
+"s": 56,
+"w": "second",
+"start": 144.126,
+"end": 144.435,
+"startFrame": 8648,
+"endFrame": 8666
+},
+{
+"s": 56,
+"w": "in",
+"start": 144.435,
+"end": 144.579,
+"startFrame": 8666,
+"endFrame": 8675
+},
+{
+"s": 56,
+"w": "your",
+"start": 144.579,
+"end": 144.805,
+"startFrame": 8675,
+"endFrame": 8688
+},
+{
+"s": 56,
+"w": "head.",
+"start": 144.805,
+"end": 145.114,
+"startFrame": 8688,
+"endFrame": 8707
+},
+{
+"s": 57,
+"w": "Done?",
+"start": 145.581,
+"end": 145.836,
+"startFrame": 8735,
+"endFrame": 8750
+},
+{
+"s": 58,
+"w": "It",
+"start": 146.294,
+"end": 146.455,
+"startFrame": 8778,
+"endFrame": 8787
+},
+{
+"s": 58,
+"w": "went",
+"start": 146.455,
+"end": 146.707,
+"startFrame": 8787,
+"endFrame": 8802
+},
+{
+"s": 58,
+"w": "nearly",
+"start": 146.707,
+"end": 147.051,
+"startFrame": 8802,
+"endFrame": 8823
+},
+{
+"s": 58,
+"w": "a",
+"start": 147.051,
+"end": 147.165,
+"startFrame": 8823,
+"endFrame": 8830
+},
+{
+"s": 58,
+"w": "kilometre",
+"start": 147.165,
+"end": 147.647,
+"startFrame": 8830,
+"endFrame": 8859
+},
+{
+"s": 58,
+"w": "while",
+"start": 147.647,
+"end": 147.945,
+"startFrame": 8859,
+"endFrame": 8877
+},
+{
+"s": 58,
+"w": "you",
+"start": 147.945,
+"end": 148.151,
+"startFrame": 8877,
+"endFrame": 8889
+},
+{
+"s": 58,
+"w": "counted.",
+"start": 148.151,
+"end": 148.633,
+"startFrame": 8889,
+"endFrame": 8918
+},
+{
+"s": 59,
+"w": "The",
+"start": 149.092,
+"end": 149.307,
+"startFrame": 8946,
+"endFrame": 8958
+},
+{
+"s": 59,
+"w": "first",
+"start": 149.307,
+"end": 149.617,
+"startFrame": 8958,
+"endFrame": 8977
+},
+{
+"s": 59,
+"w": "time",
+"start": 149.617,
+"end": 149.88,
+"startFrame": 8977,
+"endFrame": 8993
+},
+{
+"s": 59,
+"w": "this",
+"start": 149.88,
+"end": 150.142,
+"startFrame": 8993,
+"endFrame": 9009
+},
+{
+"s": 59,
+"w": "whole",
+"start": 150.142,
+"end": 150.453,
+"startFrame": 9009,
+"endFrame": 9027
+},
+{
+"s": 59,
+"w": "dance",
+"start": 150.453,
+"end": 150.763,
+"startFrame": 9027,
+"endFrame": 9046
+},
+{
+"s": 59,
+"w": "began",
+"start": 150.763,
+"end": 151.073,
+"startFrame": 9046,
+"endFrame": 9064
+},
+{
+"s": 59,
+"w": "from",
+"start": 151.073,
+"end": 151.336,
+"startFrame": 9064,
+"endFrame": 9080
+},
+{
+"s": 59,
+"w": "a",
+"start": 151.336,
+"end": 151.455,
+"startFrame": 9080,
+"endFrame": 9087
+},
+{
+"s": 59,
+"w": "moving",
+"start": 151.455,
+"end": 151.813,
+"startFrame": 9087,
+"endFrame": 9109
+},
+{
+"s": 59,
+"w": "ship",
+"start": 151.813,
+"end": 152.076,
+"startFrame": 9109,
+"endFrame": 9125
+},
+{
+"s": 59,
+"w": "was",
+"start": 152.076,
+"end": 152.291,
+"startFrame": 9125,
+"endFrame": 9137
+},
+{
+"s": 59,
+"w": "the",
+"start": 152.291,
+"end": 152.505,
+"startFrame": 9137,
+"endFrame": 9150
+},
+{
+"s": 59,
+"w": "eighteenth",
+"start": 152.505,
+"end": 153.054,
+"startFrame": 9150,
+"endFrame": 9183
+},
+{
+"s": 59,
+"w": "of",
+"start": 153.054,
+"end": 153.221,
+"startFrame": 9183,
+"endFrame": 9193
+},
+{
+"s": 59,
+"w": "December,",
+"start": 153.221,
+"end": 153.675,
+"startFrame": 9193,
+"endFrame": 9220
+},
+{
+"s": 59,
+"w": "two",
+"start": 153.817,
+"end": 153.972,
+"startFrame": 9229,
+"endFrame": 9238
+},
+{
+"s": 59,
+"w": "thousand",
+"start": 153.972,
+"end": 154.3,
+"startFrame": 9238,
+"endFrame": 9258
+},
+{
+"s": 59,
+"w": "eight.",
+"start": 154.3,
+"end": 154.593,
+"startFrame": 9258,
+"endFrame": 9276
+},
+{
+"s": 60,
+"w": "I-N-S",
+"start": 154.817,
+"end": 155.442,
+"startFrame": 9289,
+"endFrame": 9327
+},
+{
+"s": 60,
+"w": "Ranvir,",
+"start": 155.442,
+"end": 156.068,
+"startFrame": 9327,
+"endFrame": 9364
+},
+{
+"s": 60,
+"w": "in",
+"start": 156.168,
+"end": 156.359,
+"startFrame": 9370,
+"endFrame": 9382
+},
+{
+"s": 60,
+"w": "the",
+"start": 156.359,
+"end": 156.604,
+"startFrame": 9382,
+"endFrame": 9396
+},
+{
+"s": 60,
+"w": "Bay",
+"start": 156.604,
+"end": 156.849,
+"startFrame": 9396,
+"endFrame": 9411
+},
+{
+"s": 60,
+"w": "of",
+"start": 156.849,
+"end": 157.04,
+"startFrame": 9411,
+"endFrame": 9422
+},
+{
+"s": 60,
+"w": "Bengal,",
+"start": 157.04,
+"end": 157.449,
+"startFrame": 9422,
+"endFrame": 9447
+},
+{
+"s": 60,
+"w": "around",
+"start": 157.643,
+"end": 157.99,
+"startFrame": 9459,
+"endFrame": 9479
+},
+{
+"s": 60,
+"w": "noon.",
+"start": 157.99,
+"end": 158.337,
+"startFrame": 9479,
+"endFrame": 9500
+},
+{
+"s": 61,
+"w": "Senior",
+"start": 158.706,
+"end": 159.16,
+"startFrame": 9522,
+"endFrame": 9550
+},
+{
+"s": 61,
+"w": "naval",
+"start": 159.16,
+"end": 159.554,
+"startFrame": 9550,
+"endFrame": 9573
+},
+{
+"s": 61,
+"w": "officers",
+"start": 159.554,
+"end": 160.129,
+"startFrame": 9573,
+"endFrame": 9608
+},
+{
+"s": 61,
+"w": "and",
+"start": 160.129,
+"end": 160.402,
+"startFrame": 9608,
+"endFrame": 9624
+},
+{
+"s": 61,
+"w": "D-R-D-O",
+"start": 160.402,
+"end": 161.008,
+"startFrame": 9624,
+"endFrame": 9660
+},
+{
+"s": 61,
+"w": "scientists",
+"start": 161.008,
+"end": 161.704,
+"startFrame": 9660,
+"endFrame": 9702
+},
+{
+"s": 61,
+"w": "watched",
+"start": 161.704,
+"end": 162.219,
+"startFrame": 9702,
+"endFrame": 9733
+},
+{
+"s": 61,
+"w": "it",
+"start": 162.219,
+"end": 162.431,
+"startFrame": 9733,
+"endFrame": 9746
+},
+{
+"s": 61,
+"w": "go",
+"start": 162.431,
+"end": 162.643,
+"startFrame": 9746,
+"endFrame": 9759
+},
+{
+"s": 61,
+"w": "up,",
+"start": 162.643,
+"end": 162.855,
+"startFrame": 9759,
+"endFrame": 9771
+},
+{
+"s": 61,
+"w": "turn,",
+"start": 163.187,
+"end": 163.504,
+"startFrame": 9791,
+"endFrame": 9810
+},
+{
+"s": 61,
+"w": "and",
+"start": 163.732,
+"end": 163.919,
+"startFrame": 9824,
+"endFrame": 9835
+},
+{
+"s": 61,
+"w": "go.",
+"start": 163.919,
+"end": 164.148,
+"startFrame": 9835,
+"endFrame": 9849
+},
+{
+"s": 62,
+"w": "Speed",
+"start": 164.531,
+"end": 164.894,
+"startFrame": 9872,
+"endFrame": 9894
+},
+{
+"s": 62,
+"w": "isn't",
+"start": 164.894,
+"end": 165.257,
+"startFrame": 9894,
+"endFrame": 9915
+},
+{
+"s": 62,
+"w": "its",
+"start": 165.257,
+"end": 165.508,
+"startFrame": 9915,
+"endFrame": 9930
+},
+{
+"s": 62,
+"w": "only",
+"start": 165.508,
+"end": 165.815,
+"startFrame": 9930,
+"endFrame": 9949
+},
+{
+"s": 62,
+"w": "trick.",
+"start": 165.815,
+"end": 166.289,
+"startFrame": 9949,
+"endFrame": 9977
+},
+{
+"s": 63,
+"w": "Height",
+"start": 166.629,
+"end": 166.96,
+"startFrame": 9998,
+"endFrame": 10018
+},
+{
+"s": 63,
+"w": "is",
+"start": 166.96,
+"end": 167.114,
+"startFrame": 10018,
+"endFrame": 10027
+},
+{
+"s": 63,
+"w": "the",
+"start": 167.114,
+"end": 167.313,
+"startFrame": 10027,
+"endFrame": 10039
+},
+{
+"s": 63,
+"w": "other.",
+"start": 167.313,
+"end": 167.688,
+"startFrame": 10039,
+"endFrame": 10061
+},
+{
+"s": 64,
+"w": "Its",
+"start": 168.021,
+"end": 168.252,
+"startFrame": 10081,
+"endFrame": 10095
+},
+{
+"s": 64,
+"w": "makers",
+"start": 168.252,
+"end": 168.637,
+"startFrame": 10095,
+"endFrame": 10118
+},
+{
+"s": 64,
+"w": "say",
+"start": 168.637,
+"end": 168.868,
+"startFrame": 10118,
+"endFrame": 10132
+},
+{
+"s": 64,
+"w": "it",
+"start": 168.868,
+"end": 169.048,
+"startFrame": 10132,
+"endFrame": 10143
+},
+{
+"s": 64,
+"w": "can",
+"start": 169.048,
+"end": 169.279,
+"startFrame": 10143,
+"endFrame": 10157
+},
+{
+"s": 64,
+"w": "come",
+"start": 169.279,
+"end": 169.562,
+"startFrame": 10157,
+"endFrame": 10174
+},
+{
+"s": 64,
+"w": "in",
+"start": 169.562,
+"end": 169.741,
+"startFrame": 10174,
+"endFrame": 10184
+},
+{
+"s": 64,
+"w": "as",
+"start": 169.741,
+"end": 169.921,
+"startFrame": 10184,
+"endFrame": 10195
+},
+{
+"s": 64,
+"w": "low",
+"start": 169.921,
+"end": 170.152,
+"startFrame": 10195,
+"endFrame": 10209
+},
+{
+"s": 64,
+"w": "as",
+"start": 170.152,
+"end": 170.332,
+"startFrame": 10209,
+"endFrame": 10220
+},
+{
+"s": 64,
+"w": "five",
+"start": 170.332,
+"end": 170.614,
+"startFrame": 10220,
+"endFrame": 10237
+},
+{
+"s": 64,
+"w": "metres",
+"start": 170.614,
+"end": 171.0,
+"startFrame": 10237,
+"endFrame": 10260
+},
+{
+"s": 64,
+"w": "above",
+"start": 171.0,
+"end": 171.333,
+"startFrame": 10260,
+"endFrame": 10280
+},
+{
+"s": 64,
+"w": "the",
+"start": 171.333,
+"end": 171.564,
+"startFrame": 10280,
+"endFrame": 10294
+},
+{
+"s": 64,
+"w": "water.",
+"start": 171.564,
+"end": 172.001,
+"startFrame": 10294,
+"endFrame": 10320
+},
+{
+"s": 65,
+"w": "Why",
+"start": 172.43,
+"end": 172.661,
+"startFrame": 10346,
+"endFrame": 10360
+},
+{
+"s": 65,
+"w": "so",
+"start": 172.661,
+"end": 172.842,
+"startFrame": 10360,
+"endFrame": 10371
+},
+{
+"s": 65,
+"w": "low?",
+"start": 172.842,
+"end": 173.073,
+"startFrame": 10371,
+"endFrame": 10384
+},
+{
+"s": 66,
+"w": "Because",
+"start": 173.461,
+"end": 173.829,
+"startFrame": 10408,
+"endFrame": 10430
+},
+{
+"s": 66,
+"w": "a",
+"start": 173.829,
+"end": 173.938,
+"startFrame": 10430,
+"endFrame": 10436
+},
+{
+"s": 66,
+"w": "ship's",
+"start": 173.938,
+"end": 174.262,
+"startFrame": 10436,
+"endFrame": 10456
+},
+{
+"s": 66,
+"w": "radar",
+"start": 174.262,
+"end": 174.544,
+"startFrame": 10456,
+"endFrame": 10473
+},
+{
+"s": 66,
+"w": "can't",
+"start": 174.544,
+"end": 174.826,
+"startFrame": 10473,
+"endFrame": 10490
+},
+{
+"s": 66,
+"w": "see",
+"start": 174.826,
+"end": 175.02,
+"startFrame": 10490,
+"endFrame": 10501
+},
+{
+"s": 66,
+"w": "through",
+"start": 175.02,
+"end": 175.389,
+"startFrame": 10501,
+"endFrame": 10523
+},
+{
+"s": 66,
+"w": "the",
+"start": 175.389,
+"end": 175.584,
+"startFrame": 10523,
+"endFrame": 10535
+},
+{
+"s": 66,
+"w": "curve",
+"start": 175.584,
+"end": 175.865,
+"startFrame": 10535,
+"endFrame": 10552
+},
+{
+"s": 66,
+"w": "of",
+"start": 175.865,
+"end": 176.017,
+"startFrame": 10552,
+"endFrame": 10561
+},
+{
+"s": 66,
+"w": "the",
+"start": 176.017,
+"end": 176.212,
+"startFrame": 10561,
+"endFrame": 10573
+},
+{
+"s": 66,
+"w": "Earth.",
+"start": 176.212,
+"end": 176.58,
+"startFrame": 10573,
+"endFrame": 10595
+},
+{
+"s": 67,
+"w": "Imagine",
+"start": 176.937,
+"end": 177.236,
+"startFrame": 10616,
+"endFrame": 10634
+},
+{
+"s": 67,
+"w": "you're",
+"start": 177.236,
+"end": 177.501,
+"startFrame": 10634,
+"endFrame": 10650
+},
+{
+"s": 67,
+"w": "on",
+"start": 177.501,
+"end": 177.624,
+"startFrame": 10650,
+"endFrame": 10657
+},
+{
+"s": 67,
+"w": "that",
+"start": 177.624,
+"end": 177.818,
+"startFrame": 10657,
+"endFrame": 10669
+},
+{
+"s": 67,
+"w": "ship.",
+"start": 177.818,
+"end": 178.082,
+"startFrame": 10669,
+"endFrame": 10685
+},
+{
+"s": 68,
+"w": "Your",
+"start": 178.579,
+"end": 178.872,
+"startFrame": 10715,
+"endFrame": 10732
+},
+{
+"s": 68,
+"w": "radar",
+"start": 178.872,
+"end": 179.218,
+"startFrame": 10732,
+"endFrame": 10753
+},
+{
+"s": 68,
+"w": "sits",
+"start": 179.218,
+"end": 179.511,
+"startFrame": 10753,
+"endFrame": 10771
+},
+{
+"s": 68,
+"w": "on",
+"start": 179.511,
+"end": 179.697,
+"startFrame": 10771,
+"endFrame": 10782
+},
+{
+"s": 68,
+"w": "a",
+"start": 179.697,
+"end": 179.83,
+"startFrame": 10782,
+"endFrame": 10790
+},
+{
+"s": 68,
+"w": "mast",
+"start": 179.83,
+"end": 180.123,
+"startFrame": 10790,
+"endFrame": 10807
+},
+{
+"s": 68,
+"w": "twenty",
+"start": 180.123,
+"end": 180.522,
+"startFrame": 10807,
+"endFrame": 10831
+},
+{
+"s": 68,
+"w": "five",
+"start": 180.522,
+"end": 180.815,
+"startFrame": 10831,
+"endFrame": 10849
+},
+{
+"s": 68,
+"w": "metres",
+"start": 180.815,
+"end": 181.214,
+"startFrame": 10849,
+"endFrame": 10873
+},
+{
+"s": 68,
+"w": "up.",
+"start": 181.214,
+"end": 181.507,
+"startFrame": 10873,
+"endFrame": 10890
+},
+{
+"s": 69,
+"w": "Our",
+"start": 181.799,
+"end": 182.033,
+"startFrame": 10908,
+"endFrame": 10922
+},
+{
+"s": 69,
+"w": "calculation",
+"start": 182.033,
+"end": 182.682,
+"startFrame": 10922,
+"endFrame": 10961
+},
+{
+"s": 69,
+"w": "says",
+"start": 182.682,
+"end": 182.968,
+"startFrame": 10961,
+"endFrame": 10978
+},
+{
+"s": 69,
+"w": "a",
+"start": 182.968,
+"end": 183.098,
+"startFrame": 10978,
+"endFrame": 10986
+},
+{
+"s": 69,
+"w": "missile",
+"start": 183.098,
+"end": 183.54,
+"startFrame": 10986,
+"endFrame": 11012
+},
+{
+"s": 69,
+"w": "flying",
+"start": 183.54,
+"end": 183.93,
+"startFrame": 11012,
+"endFrame": 11036
+},
+{
+"s": 69,
+"w": "at",
+"start": 183.93,
+"end": 184.111,
+"startFrame": 11036,
+"endFrame": 11047
+},
+{
+"s": 69,
+"w": "five",
+"start": 184.111,
+"end": 184.397,
+"startFrame": 11047,
+"endFrame": 11064
+},
+{
+"s": 69,
+"w": "metres",
+"start": 184.397,
+"end": 184.787,
+"startFrame": 11064,
+"endFrame": 11087
+},
+{
+"s": 69,
+"w": "stays",
+"start": 184.787,
+"end": 185.125,
+"startFrame": 11087,
+"endFrame": 11108
+},
+{
+"s": 69,
+"w": "hidden",
+"start": 185.125,
+"end": 185.515,
+"startFrame": 11108,
+"endFrame": 11131
+},
+{
+"s": 69,
+"w": "until",
+"start": 185.515,
+"end": 185.852,
+"startFrame": 11131,
+"endFrame": 11151
+},
+{
+"s": 69,
+"w": "it's",
+"start": 185.852,
+"end": 186.138,
+"startFrame": 11151,
+"endFrame": 11168
+},
+{
+"s": 69,
+"w": "about",
+"start": 186.138,
+"end": 186.476,
+"startFrame": 11168,
+"endFrame": 11189
+},
+{
+"s": 69,
+"w": "thirty",
+"start": 186.476,
+"end": 186.866,
+"startFrame": 11189,
+"endFrame": 11212
+},
+{
+"s": 69,
+"w": "kilometres",
+"start": 186.866,
+"end": 187.463,
+"startFrame": 11212,
+"endFrame": 11248
+},
+{
+"s": 69,
+"w": "away.",
+"start": 187.463,
+"end": 187.853,
+"startFrame": 11248,
+"endFrame": 11271
+},
+{
+"s": 70,
+"w": "At",
+"start": 188.213,
+"end": 188.369,
+"startFrame": 11293,
+"endFrame": 11302
+},
+{
+"s": 70,
+"w": "this",
+"start": 188.369,
+"end": 188.615,
+"startFrame": 11302,
+"endFrame": 11317
+},
+{
+"s": 70,
+"w": "speed,",
+"start": 188.615,
+"end": 188.905,
+"startFrame": 11317,
+"endFrame": 11334
+},
+{
+"s": 70,
+"w": "that",
+"start": 189.16,
+"end": 189.384,
+"startFrame": 11350,
+"endFrame": 11363
+},
+{
+"s": 70,
+"w": "gives",
+"start": 189.384,
+"end": 189.649,
+"startFrame": 11363,
+"endFrame": 11379
+},
+{
+"s": 70,
+"w": "you",
+"start": 189.649,
+"end": 189.833,
+"startFrame": 11379,
+"endFrame": 11390
+},
+{
+"s": 70,
+"w": "about",
+"start": 189.833,
+"end": 190.098,
+"startFrame": 11390,
+"endFrame": 11406
+},
+{
+"s": 70,
+"w": "half",
+"start": 190.098,
+"end": 190.322,
+"startFrame": 11406,
+"endFrame": 11419
+},
+{
+"s": 70,
+"w": "a",
+"start": 190.322,
+"end": 190.424,
+"startFrame": 11419,
+"endFrame": 11425
+},
+{
+"s": 70,
+"w": "minute",
+"start": 190.424,
+"end": 190.73,
+"startFrame": 11425,
+"endFrame": 11444
+},
+{
+"s": 70,
+"w": "of",
+"start": 190.73,
+"end": 190.873,
+"startFrame": 11444,
+"endFrame": 11452
+},
+{
+"s": 70,
+"w": "warning.",
+"start": 190.873,
+"end": 191.301,
+"startFrame": 11452,
+"endFrame": 11478
+},
+{
+"s": 71,
+"w": "What",
+"start": 191.664,
+"end": 191.883,
+"startFrame": 11500,
+"endFrame": 11513
+},
+{
+"s": 71,
+"w": "would",
+"start": 191.883,
+"end": 192.141,
+"startFrame": 11513,
+"endFrame": 11528
+},
+{
+"s": 71,
+"w": "you",
+"start": 192.141,
+"end": 192.32,
+"startFrame": 11528,
+"endFrame": 11539
+},
+{
+"s": 71,
+"w": "do",
+"start": 192.32,
+"end": 192.459,
+"startFrame": 11539,
+"endFrame": 11548
+},
+{
+"s": 71,
+"w": "with",
+"start": 192.459,
+"end": 192.677,
+"startFrame": 11548,
+"endFrame": 11561
+},
+{
+"s": 71,
+"w": "thirty",
+"start": 192.677,
+"end": 192.975,
+"startFrame": 11561,
+"endFrame": 11578
+},
+{
+"s": 71,
+"w": "seconds?",
+"start": 192.975,
+"end": 193.313,
+"startFrame": 11578,
+"endFrame": 11599
+},
+{
+"s": 72,
+"w": "But",
+"start": 193.705,
+"end": 193.882,
+"startFrame": 11622,
+"endFrame": 11633
+},
+{
+"s": 72,
+"w": "here's",
+"start": 193.882,
+"end": 194.176,
+"startFrame": 11633,
+"endFrame": 11651
+},
+{
+"s": 72,
+"w": "what",
+"start": 194.176,
+"end": 194.392,
+"startFrame": 11651,
+"endFrame": 11664
+},
+{
+"s": 72,
+"w": "the",
+"start": 194.392,
+"end": 194.569,
+"startFrame": 11664,
+"endFrame": 11674
+},
+{
+"s": 72,
+"w": "sales",
+"start": 194.569,
+"end": 194.825,
+"startFrame": 11674,
+"endFrame": 11690
+},
+{
+"s": 72,
+"w": "sheets",
+"start": 194.825,
+"end": 195.119,
+"startFrame": 11690,
+"endFrame": 11707
+},
+{
+"s": 72,
+"w": "don't",
+"start": 195.119,
+"end": 195.375,
+"startFrame": 11707,
+"endFrame": 11722
+},
+{
+"s": 72,
+"w": "tell",
+"start": 195.375,
+"end": 195.591,
+"startFrame": 11722,
+"endFrame": 11735
+},
+{
+"s": 72,
+"w": "you.",
+"start": 195.591,
+"end": 195.846,
+"startFrame": 11735,
+"endFrame": 11751
+},
+{
+"s": 73,
+"w": "Low",
+"start": 196.231,
+"end": 196.47,
+"startFrame": 11774,
+"endFrame": 11788
+},
+{
+"s": 73,
+"w": "air",
+"start": 196.47,
+"end": 196.709,
+"startFrame": 11788,
+"endFrame": 11803
+},
+{
+"s": 73,
+"w": "is",
+"start": 196.709,
+"end": 196.895,
+"startFrame": 11803,
+"endFrame": 11814
+},
+{
+"s": 73,
+"w": "thick",
+"start": 196.895,
+"end": 197.241,
+"startFrame": 11814,
+"endFrame": 11834
+},
+{
+"s": 73,
+"w": "air,",
+"start": 197.241,
+"end": 197.48,
+"startFrame": 11834,
+"endFrame": 11849
+},
+{
+"s": 73,
+"w": "the",
+"start": 197.562,
+"end": 197.826,
+"startFrame": 11854,
+"endFrame": 11870
+},
+{
+"s": 73,
+"w": "kind",
+"start": 197.826,
+"end": 198.148,
+"startFrame": 11870,
+"endFrame": 11889
+},
+{
+"s": 73,
+"w": "you",
+"start": 198.148,
+"end": 198.412,
+"startFrame": 11889,
+"endFrame": 11905
+},
+{
+"s": 73,
+"w": "breathe.",
+"start": 198.412,
+"end": 199.027,
+"startFrame": 11905,
+"endFrame": 11942
+},
+{
+"s": 74,
+"w": "At",
+"start": 199.402,
+"end": 199.578,
+"startFrame": 11964,
+"endFrame": 11975
+},
+{
+"s": 74,
+"w": "sea",
+"start": 199.578,
+"end": 199.804,
+"startFrame": 11975,
+"endFrame": 11988
+},
+{
+"s": 74,
+"w": "level,",
+"start": 199.804,
+"end": 200.13,
+"startFrame": 11988,
+"endFrame": 12008
+},
+{
+"s": 74,
+"w": "the",
+"start": 200.383,
+"end": 200.604,
+"startFrame": 12023,
+"endFrame": 12036
+},
+{
+"s": 74,
+"w": "air",
+"start": 200.604,
+"end": 200.824,
+"startFrame": 12036,
+"endFrame": 12049
+},
+{
+"s": 74,
+"w": "is",
+"start": 200.824,
+"end": 200.996,
+"startFrame": 12049,
+"endFrame": 12060
+},
+{
+"s": 74,
+"w": "more",
+"start": 200.996,
+"end": 201.266,
+"startFrame": 12060,
+"endFrame": 12076
+},
+{
+"s": 74,
+"w": "than",
+"start": 201.266,
+"end": 201.536,
+"startFrame": 12076,
+"endFrame": 12092
+},
+{
+"s": 74,
+"w": "six",
+"start": 201.536,
+"end": 201.757,
+"startFrame": 12092,
+"endFrame": 12105
+},
+{
+"s": 74,
+"w": "times",
+"start": 201.757,
+"end": 202.075,
+"startFrame": 12105,
+"endFrame": 12124
+},
+{
+"s": 74,
+"w": "thicker",
+"start": 202.075,
+"end": 202.492,
+"startFrame": 12124,
+"endFrame": 12150
+},
+{
+"s": 74,
+"w": "than",
+"start": 202.492,
+"end": 202.762,
+"startFrame": 12150,
+"endFrame": 12166
+},
+{
+"s": 74,
+"w": "fifteen",
+"start": 202.762,
+"end": 203.179,
+"startFrame": 12166,
+"endFrame": 12191
+},
+{
+"s": 74,
+"w": "kilometres",
+"start": 203.179,
+"end": 203.743,
+"startFrame": 12191,
+"endFrame": 12225
+},
+{
+"s": 74,
+"w": "up.",
+"start": 203.743,
+"end": 204.013,
+"startFrame": 12225,
+"endFrame": 12241
+},
+{
+"s": 75,
+"w": "Thick",
+"start": 204.338,
+"end": 204.652,
+"startFrame": 12260,
+"endFrame": 12279
+},
+{
+"s": 75,
+"w": "air",
+"start": 204.652,
+"end": 204.87,
+"startFrame": 12279,
+"endFrame": 12292
+},
+{
+"s": 75,
+"w": "pulls",
+"start": 204.87,
+"end": 205.185,
+"startFrame": 12292,
+"endFrame": 12311
+},
+{
+"s": 75,
+"w": "you",
+"start": 205.185,
+"end": 205.402,
+"startFrame": 12311,
+"endFrame": 12324
+},
+{
+"s": 75,
+"w": "back.",
+"start": 205.402,
+"end": 205.765,
+"startFrame": 12324,
+"endFrame": 12346
+},
+{
+"s": 76,
+"w": "And",
+"start": 206.135,
+"end": 206.381,
+"startFrame": 12368,
+"endFrame": 12383
+},
+{
+"s": 76,
+"w": "fighting",
+"start": 206.381,
+"end": 206.902,
+"startFrame": 12383,
+"endFrame": 12414
+},
+{
+"s": 76,
+"w": "it",
+"start": 206.902,
+"end": 207.093,
+"startFrame": 12414,
+"endFrame": 12426
+},
+{
+"s": 76,
+"w": "burns",
+"start": 207.093,
+"end": 207.449,
+"startFrame": 12426,
+"endFrame": 12447
+},
+{
+"s": 76,
+"w": "fuel.",
+"start": 207.449,
+"end": 207.86,
+"startFrame": 12447,
+"endFrame": 12472
+},
+{
+"s": 77,
+"w": "Published",
+"start": 208.186,
+"end": 208.627,
+"startFrame": 12491,
+"endFrame": 12518
+},
+{
+"s": 77,
+"w": "figures",
+"start": 208.627,
+"end": 208.983,
+"startFrame": 12518,
+"endFrame": 12539
+},
+{
+"s": 77,
+"w": "for",
+"start": 208.983,
+"end": 209.172,
+"startFrame": 12539,
+"endFrame": 12550
+},
+{
+"s": 77,
+"w": "its",
+"start": 209.172,
+"end": 209.361,
+"startFrame": 12550,
+"endFrame": 12562
+},
+{
+"s": 77,
+"w": "Russian",
+"start": 209.361,
+"end": 209.718,
+"startFrame": 12562,
+"endFrame": 12583
+},
+{
+"s": 77,
+"w": "parent",
+"start": 209.718,
+"end": 210.033,
+"startFrame": 12583,
+"endFrame": 12602
+},
+{
+"s": 77,
+"w": "missile",
+"start": 210.033,
+"end": 210.39,
+"startFrame": 12602,
+"endFrame": 12623
+},
+{
+"s": 77,
+"w": "tell",
+"start": 210.39,
+"end": 210.62,
+"startFrame": 12623,
+"endFrame": 12637
+},
+{
+"s": 77,
+"w": "you",
+"start": 210.62,
+"end": 210.809,
+"startFrame": 12637,
+"endFrame": 12649
+},
+{
+"s": 77,
+"w": "the",
+"start": 210.809,
+"end": 210.998,
+"startFrame": 12649,
+"endFrame": 12660
+},
+{
+"s": 77,
+"w": "story.",
+"start": 210.998,
+"end": 211.355,
+"startFrame": 12660,
+"endFrame": 12681
+},
+{
+"s": 78,
+"w": "About",
+"start": 211.663,
+"end": 211.982,
+"startFrame": 12700,
+"endFrame": 12719
+},
+{
+"s": 78,
+"w": "three",
+"start": 211.982,
+"end": 212.302,
+"startFrame": 12719,
+"endFrame": 12738
+},
+{
+"s": 78,
+"w": "hundred",
+"start": 212.302,
+"end": 212.719,
+"startFrame": 12738,
+"endFrame": 12763
+},
+{
+"s": 78,
+"w": "kilometres",
+"start": 212.719,
+"end": 213.284,
+"startFrame": 12763,
+"endFrame": 12797
+},
+{
+"s": 78,
+"w": "if",
+"start": 213.284,
+"end": 213.456,
+"startFrame": 12797,
+"endFrame": 12807
+},
+{
+"s": 78,
+"w": "it",
+"start": 213.456,
+"end": 213.628,
+"startFrame": 12807,
+"endFrame": 12818
+},
+{
+"s": 78,
+"w": "flies",
+"start": 213.628,
+"end": 213.948,
+"startFrame": 12818,
+"endFrame": 12837
+},
+{
+"s": 78,
+"w": "high",
+"start": 213.948,
+"end": 214.218,
+"startFrame": 12837,
+"endFrame": 12853
+},
+{
+"s": 78,
+"w": "and",
+"start": 214.218,
+"end": 214.439,
+"startFrame": 12853,
+"endFrame": 12866
+},
+{
+"s": 78,
+"w": "drops",
+"start": 214.439,
+"end": 214.758,
+"startFrame": 12866,
+"endFrame": 12885
+},
+{
+"s": 78,
+"w": "low",
+"start": 214.758,
+"end": 214.98,
+"startFrame": 12885,
+"endFrame": 12899
+},
+{
+"s": 78,
+"w": "at",
+"start": 214.98,
+"end": 215.152,
+"startFrame": 12899,
+"endFrame": 12909
+},
+{
+"s": 78,
+"w": "the",
+"start": 215.152,
+"end": 215.373,
+"startFrame": 12909,
+"endFrame": 12922
+},
+{
+"s": 78,
+"w": "end.",
+"start": 215.373,
+"end": 215.692,
+"startFrame": 12922,
+"endFrame": 12942
+},
+{
+"s": 79,
+"w": "Only",
+"start": 215.995,
+"end": 216.254,
+"startFrame": 12960,
+"endFrame": 12975
+},
+{
+"s": 79,
+"w": "about",
+"start": 216.254,
+"end": 216.56,
+"startFrame": 12975,
+"endFrame": 12994
+},
+{
+"s": 79,
+"w": "a",
+"start": 216.56,
+"end": 216.678,
+"startFrame": 12994,
+"endFrame": 13001
+},
+{
+"s": 79,
+"w": "hundred",
+"start": 216.678,
+"end": 217.079,
+"startFrame": 13001,
+"endFrame": 13025
+},
+{
+"s": 79,
+"w": "and",
+"start": 217.079,
+"end": 217.291,
+"startFrame": 13025,
+"endFrame": 13037
+},
+{
+"s": 79,
+"w": "twenty",
+"start": 217.291,
+"end": 217.644,
+"startFrame": 13037,
+"endFrame": 13059
+},
+{
+"s": 79,
+"w": "if",
+"start": 217.644,
+"end": 217.809,
+"startFrame": 13059,
+"endFrame": 13069
+},
+{
+"s": 79,
+"w": "it",
+"start": 217.809,
+"end": 217.974,
+"startFrame": 13069,
+"endFrame": 13078
+},
+{
+"s": 79,
+"w": "stays",
+"start": 217.974,
+"end": 218.281,
+"startFrame": 13078,
+"endFrame": 13097
+},
+{
+"s": 79,
+"w": "low",
+"start": 218.281,
+"end": 218.493,
+"startFrame": 13097,
+"endFrame": 13110
+},
+{
+"s": 79,
+"w": "all",
+"start": 218.493,
+"end": 218.705,
+"startFrame": 13110,
+"endFrame": 13122
+},
+{
+"s": 79,
+"w": "the",
+"start": 218.705,
+"end": 218.917,
+"startFrame": 13122,
+"endFrame": 13135
+},
+{
+"s": 79,
+"w": "way.",
+"start": 218.917,
+"end": 219.223,
+"startFrame": 13135,
+"endFrame": 13153
+},
+{
+"s": 80,
+"w": "So",
+"start": 219.571,
+"end": 219.739,
+"startFrame": 13174,
+"endFrame": 13184
+},
+{
+"s": 80,
+"w": "every",
+"start": 219.739,
+"end": 220.05,
+"startFrame": 13184,
+"endFrame": 13203
+},
+{
+"s": 80,
+"w": "mission",
+"start": 220.05,
+"end": 220.457,
+"startFrame": 13203,
+"endFrame": 13227
+},
+{
+"s": 80,
+"w": "is",
+"start": 220.457,
+"end": 220.624,
+"startFrame": 13227,
+"endFrame": 13237
+},
+{
+"s": 80,
+"w": "a",
+"start": 220.624,
+"end": 220.744,
+"startFrame": 13237,
+"endFrame": 13245
+},
+{
+"s": 80,
+"w": "trade",
+"start": 220.744,
+"end": 221.055,
+"startFrame": 13245,
+"endFrame": 13263
+},
+{
+"s": 80,
+"w": "for",
+"start": 221.055,
+"end": 221.271,
+"startFrame": 13263,
+"endFrame": 13276
+},
+{
+"s": 80,
+"w": "you.",
+"start": 221.271,
+"end": 221.582,
+"startFrame": 13276,
+"endFrame": 13295
+},
+{
+"s": 81,
+"w": "Hide",
+"start": 221.949,
+"end": 222.258,
+"startFrame": 13317,
+"endFrame": 13335
+},
+{
+"s": 81,
+"w": "longer,",
+"start": 222.258,
+"end": 222.68,
+"startFrame": 13335,
+"endFrame": 13361
+},
+{
+"s": 81,
+"w": "or",
+"start": 222.938,
+"end": 223.093,
+"startFrame": 13376,
+"endFrame": 13386
+},
+{
+"s": 81,
+"w": "fly",
+"start": 223.093,
+"end": 223.292,
+"startFrame": 13386,
+"endFrame": 13398
+},
+{
+"s": 81,
+"w": "farther.",
+"start": 223.292,
+"end": 223.756,
+"startFrame": 13398,
+"endFrame": 13425
+},
+{
+"s": 82,
+"w": "That's",
+"start": 224.079,
+"end": 224.45,
+"startFrame": 13445,
+"endFrame": 13467
+},
+{
+"s": 82,
+"w": "what",
+"start": 224.45,
+"end": 224.721,
+"startFrame": 13467,
+"endFrame": 13483
+},
+{
+"s": 82,
+"w": "India",
+"start": 224.721,
+"end": 225.043,
+"startFrame": 13483,
+"endFrame": 13503
+},
+{
+"s": 82,
+"w": "builds",
+"start": 225.043,
+"end": 225.413,
+"startFrame": 13503,
+"endFrame": 13525
+},
+{
+"s": 82,
+"w": "into",
+"start": 225.413,
+"end": 225.685,
+"startFrame": 13525,
+"endFrame": 13541
+},
+{
+"s": 82,
+"w": "one",
+"start": 225.685,
+"end": 225.907,
+"startFrame": 13541,
+"endFrame": 13554
+},
+{
+"s": 82,
+"w": "tube,",
+"start": 225.907,
+"end": 226.179,
+"startFrame": 13554,
+"endFrame": 13571
+},
+{
+"s": 82,
+"w": "with",
+"start": 226.459,
+"end": 226.719,
+"startFrame": 13588,
+"endFrame": 13603
+},
+{
+"s": 82,
+"w": "Russia,",
+"start": 226.719,
+"end": 227.074,
+"startFrame": 13603,
+"endFrame": 13624
+},
+{
+"s": 82,
+"w": "and",
+"start": 227.334,
+"end": 227.54,
+"startFrame": 13640,
+"endFrame": 13652
+},
+{
+"s": 82,
+"w": "now",
+"start": 227.54,
+"end": 227.745,
+"startFrame": 13652,
+"endFrame": 13665
+},
+{
+"s": 82,
+"w": "sells",
+"start": 227.745,
+"end": 228.043,
+"startFrame": 13665,
+"endFrame": 13683
+},
+{
+"s": 82,
+"w": "abroad.",
+"start": 228.043,
+"end": 228.477,
+"startFrame": 13683,
+"endFrame": 13709
+},
+{
+"s": 83,
+"w": "The",
+"start": 228.755,
+"end": 228.929,
+"startFrame": 13725,
+"endFrame": 13736
+},
+{
+"s": 83,
+"w": "Philippines",
+"start": 228.929,
+"end": 229.414,
+"startFrame": 13736,
+"endFrame": 13765
+},
+{
+"s": 83,
+"w": "bought",
+"start": 229.414,
+"end": 229.704,
+"startFrame": 13765,
+"endFrame": 13782
+},
+{
+"s": 83,
+"w": "it",
+"start": 229.704,
+"end": 229.84,
+"startFrame": 13782,
+"endFrame": 13790
+},
+{
+"s": 83,
+"w": "to",
+"start": 229.84,
+"end": 229.976,
+"startFrame": 13790,
+"endFrame": 13799
+},
+{
+"s": 83,
+"w": "guard",
+"start": 229.976,
+"end": 230.228,
+"startFrame": 13799,
+"endFrame": 13814
+},
+{
+"s": 83,
+"w": "their",
+"start": 230.228,
+"end": 230.48,
+"startFrame": 13814,
+"endFrame": 13829
+},
+{
+"s": 83,
+"w": "coast.",
+"start": 230.48,
+"end": 230.809,
+"startFrame": 13829,
+"endFrame": 13849
+},
+{
+"s": 84,
+"w": "A",
+"start": 231.059,
+"end": 231.175,
+"startFrame": 13864,
+"endFrame": 13870
+},
+{
+"s": 84,
+"w": "rocket",
+"start": 231.175,
+"end": 231.522,
+"startFrame": 13870,
+"endFrame": 13891
+},
+{
+"s": 84,
+"w": "to",
+"start": 231.522,
+"end": 231.685,
+"startFrame": 13891,
+"endFrame": 13901
+},
+{
+"s": 84,
+"w": "start",
+"start": 231.685,
+"end": 231.986,
+"startFrame": 13901,
+"endFrame": 13919
+},
+{
+"s": 84,
+"w": "it,",
+"start": 231.986,
+"end": 232.148,
+"startFrame": 13919,
+"endFrame": 13929
+},
+{
+"s": 84,
+"w": "a",
+"start": 232.4,
+"end": 232.537,
+"startFrame": 13944,
+"endFrame": 13952
+},
+{
+"s": 84,
+"w": "ramjet",
+"start": 232.537,
+"end": 232.949,
+"startFrame": 13952,
+"endFrame": 13977
+},
+{
+"s": 84,
+"w": "to",
+"start": 232.949,
+"end": 233.14,
+"startFrame": 13977,
+"endFrame": 13988
+},
+{
+"s": 84,
+"w": "carry",
+"start": 233.14,
+"end": 233.497,
+"startFrame": 13988,
+"endFrame": 14010
+},
+{
+"s": 84,
+"w": "it,",
+"start": 233.497,
+"end": 233.689,
+"startFrame": 14010,
+"endFrame": 14021
+},
+{
+"s": 84,
+"w": "and",
+"start": 233.986,
+"end": 234.22,
+"startFrame": 14039,
+"endFrame": 14053
+},
+{
+"s": 84,
+"w": "a",
+"start": 234.22,
+"end": 234.351,
+"startFrame": 14053,
+"endFrame": 14061
+},
+{
+"s": 84,
+"w": "cap",
+"start": 234.351,
+"end": 234.585,
+"startFrame": 14061,
+"endFrame": 14075
+},
+{
+"s": 84,
+"w": "that",
+"start": 234.585,
+"end": 234.872,
+"startFrame": 14075,
+"endFrame": 14092
+},
+{
+"s": 84,
+"w": "turns",
+"start": 234.872,
+"end": 235.21,
+"startFrame": 14092,
+"endFrame": 14113
+},
+{
+"s": 84,
+"w": "it.",
+"start": 235.21,
+"end": 235.497,
+"startFrame": 14113,
+"endFrame": 14130
+},
+{
+"s": 85,
+"w": "Speed",
+"start": 235.773,
+"end": 236.145,
+"startFrame": 14146,
+"endFrame": 14169
+},
+{
+"s": 85,
+"w": "you",
+"start": 236.145,
+"end": 236.403,
+"startFrame": 14169,
+"endFrame": 14184
+},
+{
+"s": 85,
+"w": "can't",
+"start": 236.403,
+"end": 236.775,
+"startFrame": 14184,
+"endFrame": 14206
+},
+{
+"s": 85,
+"w": "stop,",
+"start": 236.775,
+"end": 237.09,
+"startFrame": 14206,
+"endFrame": 14225
+},
+{
+"s": 85,
+"w": "if",
+"start": 237.205,
+"end": 237.378,
+"startFrame": 14232,
+"endFrame": 14243
+},
+{
+"s": 85,
+"w": "you're",
+"start": 237.378,
+"end": 237.749,
+"startFrame": 14243,
+"endFrame": 14265
+},
+{
+"s": 85,
+"w": "willing",
+"start": 237.749,
+"end": 238.17,
+"startFrame": 14265,
+"endFrame": 14290
+},
+{
+"s": 85,
+"w": "to",
+"start": 238.17,
+"end": 238.343,
+"startFrame": 14290,
+"endFrame": 14301
+},
+{
+"s": 85,
+"w": "pay",
+"start": 238.343,
+"end": 238.566,
+"startFrame": 14301,
+"endFrame": 14314
+},
+{
+"s": 85,
+"w": "for",
+"start": 238.566,
+"end": 238.788,
+"startFrame": 14314,
+"endFrame": 14327
+},
+{
+"s": 85,
+"w": "it",
+"start": 238.788,
+"end": 238.962,
+"startFrame": 14327,
+"endFrame": 14338
+},
+{
+"s": 85,
+"w": "in",
+"start": 238.962,
+"end": 239.135,
+"startFrame": 14338,
+"endFrame": 14348
+},
+{
+"s": 85,
+"w": "fuel.",
+"start": 239.135,
+"end": 239.506,
+"startFrame": 14348,
+"endFrame": 14370
+},
+{
+"s": 86,
+"w": "If",
+"start": 239.851,
+"end": 240.01,
+"startFrame": 14391,
+"endFrame": 14401
+},
+{
+"s": 86,
+"w": "you'd",
+"start": 240.01,
+"end": 240.305,
+"startFrame": 14401,
+"endFrame": 14418
+},
+{
+"s": 86,
+"w": "like",
+"start": 240.305,
+"end": 240.554,
+"startFrame": 14418,
+"endFrame": 14433
+},
+{
+"s": 86,
+"w": "more",
+"start": 240.554,
+"end": 240.804,
+"startFrame": 14433,
+"endFrame": 14448
+},
+{
+"s": 86,
+"w": "of",
+"start": 240.804,
+"end": 240.963,
+"startFrame": 14448,
+"endFrame": 14458
+},
+{
+"s": 86,
+"w": "India's",
+"start": 240.963,
+"end": 241.349,
+"startFrame": 14458,
+"endFrame": 14481
+},
+{
+"s": 86,
+"w": "hard",
+"start": 241.349,
+"end": 241.598,
+"startFrame": 14481,
+"endFrame": 14496
+},
+{
+"s": 86,
+"w": "machines",
+"start": 241.598,
+"end": 242.03,
+"startFrame": 14496,
+"endFrame": 14522
+},
+{
+"s": 86,
+"w": "opened",
+"start": 242.03,
+"end": 242.37,
+"startFrame": 14522,
+"endFrame": 14542
+},
+{
+"s": 86,
+"w": "up",
+"start": 242.37,
+"end": 242.529,
+"startFrame": 14542,
+"endFrame": 14552
+},
+{
+"s": 86,
+"w": "like",
+"start": 242.529,
+"end": 242.778,
+"startFrame": 14552,
+"endFrame": 14567
+},
+{
+"s": 86,
+"w": "this,",
+"start": 242.778,
+"end": 243.028,
+"startFrame": 14567,
+"endFrame": 14582
+},
+{
+"s": 86,
+"w": "subscribe.",
+"start": 243.258,
+"end": 243.844,
+"startFrame": 14595,
+"endFrame": 14631
+},
+{
+"s": 87,
+"w": "One",
+"start": 244.163,
+"end": 244.349,
+"startFrame": 14650,
+"endFrame": 14661
+},
+{
+"s": 87,
+"w": "question",
+"start": 244.349,
+"end": 244.742,
+"startFrame": 14661,
+"endFrame": 14685
+},
+{
+"s": 87,
+"w": "for",
+"start": 244.742,
+"end": 244.928,
+"startFrame": 14685,
+"endFrame": 14696
+},
+{
+"s": 87,
+"w": "you,",
+"start": 244.928,
+"end": 245.114,
+"startFrame": 14696,
+"endFrame": 14707
+},
+{
+"s": 87,
+"w": "below",
+"start": 245.114,
+"end": 245.383,
+"startFrame": 14707,
+"endFrame": 14723
+},
+{
+"s": 87,
+"w": "the",
+"start": 245.383,
+"end": 245.569,
+"startFrame": 14723,
+"endFrame": 14734
+},
+{
+"s": 87,
+"w": "video.",
+"start": 245.569,
+"end": 245.92,
+"startFrame": 14734,
+"endFrame": 14755
+},
+{
+"s": 88,
+"w": "You're",
+"start": 246.25,
+"end": 246.481,
+"startFrame": 14775,
+"endFrame": 14789
+},
+{
+"s": 88,
+"w": "the",
+"start": 246.481,
+"end": 246.62,
+"startFrame": 14789,
+"endFrame": 14797
+},
+{
+"s": 88,
+"w": "captain.",
+"start": 246.62,
+"end": 246.943,
+"startFrame": 14797,
+"endFrame": 14817
+},
+{
+"s": 89,
+"w": "Do",
+"start": 247.231,
+"end": 247.399,
+"startFrame": 14834,
+"endFrame": 14844
+},
+{
+"s": 89,
+"w": "you",
+"start": 247.399,
+"end": 247.615,
+"startFrame": 14844,
+"endFrame": 14857
+},
+{
+"s": 89,
+"w": "send",
+"start": 247.615,
+"end": 247.879,
+"startFrame": 14857,
+"endFrame": 14873
+},
+{
+"s": 89,
+"w": "it",
+"start": 247.879,
+"end": 248.047,
+"startFrame": 14873,
+"endFrame": 14883
+},
+{
+"s": 89,
+"w": "high",
+"start": 248.047,
+"end": 248.311,
+"startFrame": 14883,
+"endFrame": 14899
+},
+{
+"s": 89,
+"w": "and",
+"start": 248.311,
+"end": 248.527,
+"startFrame": 14899,
+"endFrame": 14912
+},
+{
+"s": 89,
+"w": "far,",
+"start": 248.527,
+"end": 248.743,
+"startFrame": 14912,
+"endFrame": 14925
+},
+{
+"s": 89,
+"w": "or",
+"start": 249.011,
+"end": 249.191,
+"startFrame": 14941,
+"endFrame": 14951
+},
+{
+"s": 89,
+"w": "low",
+"start": 249.191,
+"end": 249.422,
+"startFrame": 14951,
+"endFrame": 14965
+},
+{
+"s": 89,
+"w": "and",
+"start": 249.422,
+"end": 249.654,
+"startFrame": 14965,
+"endFrame": 14979
+},
+{
+"s": 89,
+"w": "hidden?",
+"start": 249.654,
+"end": 250.039,
+"startFrame": 14979,
+"endFrame": 15002
+},
+{
+"s": 90,
+"w": "This",
+"start": 250.4,
+"end": 250.642,
+"startFrame": 15024,
+"endFrame": 15039
+},
+{
+"s": 90,
+"w": "is",
+"start": 250.642,
+"end": 250.796,
+"startFrame": 15039,
+"endFrame": 15048
+},
+{
+"s": 90,
+"w": "Be",
+"start": 250.796,
+"end": 250.949,
+"startFrame": 15048,
+"endFrame": 15057
+},
+{
+"s": 90,
+"w": "Practical",
+"start": 250.949,
+"end": 251.411,
+"startFrame": 15057,
+"endFrame": 15085
+},
+{
+"s": 90,
+"w": "with",
+"start": 251.411,
+"end": 251.653,
+"startFrame": 15085,
+"endFrame": 15099
+},
+{
+"s": 90,
+"w": "Kishore.",
+"start": 251.653,
+"end": 252.114,
+"startFrame": 15099,
+"endFrame": 15127
+},
+{
+"s": 91,
+"w": "Stay",
+"start": 252.467,
+"end": 252.69,
+"startFrame": 15148,
+"endFrame": 15161
+},
+{
+"s": 91,
+"w": "practical.",
+"start": 252.69,
+"end": 253.197,
+"startFrame": 15161,
+"endFrame": 15192
+}
+],
+"chapters": [
+{
+"title": "The turn",
+"start": 0.0,
+"startFrame": 0
+},
+{
+"title": "Four rooms inside",
+"start": 29.51,
+"startFrame": 1771
+},
+{
+"title": "No fan, no blades",
+"start": 74.574,
+"startFrame": 4474
+},
+{
+"title": "The handover",
+"start": 117.897,
+"startFrame": 7074
+},
+{
+"title": "INS Ranvir, 2008",
+"start": 149.092,
+"startFrame": 8946
+},
+{
+"title": "Low and hidden",
+"start": 164.531,
+"startFrame": 9872
+},
+{
+"title": "The price of low",
+"start": 193.705,
+"startFrame": 11622
+},
+{
+"title": "One tube",
+"start": 224.079,
+"startFrame": 13445
+}
+],
+"duration": 253.466,
+"voDurationInFrames": 15208,
+"outro": 3.0,
+"durationInFrames": 15388
+}

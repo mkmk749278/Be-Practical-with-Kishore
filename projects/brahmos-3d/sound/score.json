@@ -1,0 +1,17 @@
+{
+ "_why": "brahmos-3d r01, the Telly-style mix (owner, 6 DEC): a pulsing, bright bed that changes with each chapter, levels from lch-prachand's owner-approved balance (about 24 dB under the voice in speech, up about 7 dB in pauses, PLAYBOOK §12). Sentence ids are 0-based, as in vo/timing.json.",
+ "bed_rms_db": -34.3,
+ "duck_db": -15.5,
+ "bus_filter": "highpass=f=90,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -34.3,
+ "slots": [
+  {"track": "Made in India", "from": 0, "to": "s:12-0.2", "offset": 0, "fade_in": 0.6, "fade_out": 1.2, "why": "the turn: a launch and a flip, lift from the first frame"},
+  {"track": "Silicon", "from": "s:12-0.6", "to": "s:46-0.3", "offset": 0, "fade_in": 1.2, "fade_out": 1.2, "why": "four rooms and the ramjet: the pulsing explainer bed"},
+  {"track": "Counter-offensive", "from": "s:46-0.5", "to": "s:62-0.3", "offset": 0, "fade_in": 1.0, "fade_out": 1.2, "why": "the handover and INS Ranvir: rising effort"},
+  {"track": "Investigation", "from": "s:62-0.5", "to": "s:82-0.3", "offset": 0, "fade_in": 1.2, "fade_out": 1.2, "why": "low and hidden, and its price: the sober trade"},
+  {"track": "Stay Practical", "from": "s:82-0.5", "to": "end+3.0", "offset": 0, "fade_in": 1.5, "fade_out": 2.5, "why": "one tube, the captain's question and the sign-off"}
+ ],
+ "rooms": [
+  {"what": "wind", "from": "s:64", "to": "s:72", "gain_db": -40, "why": "five metres over the sea: air rushing past"}
+ ]
+}

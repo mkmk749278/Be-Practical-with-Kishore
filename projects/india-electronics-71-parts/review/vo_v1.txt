@@ -1,0 +1,77 @@
+Turn your phone over in your hand. It says Made in India, doesn't it?
+And that's true. Indian hands put it together.
+But the motherboard inside, the green board that does all the thinking? It most likely began its life abroad.
+See, here's the strange part.
+In the year to March, India sold finished phone boards to China. One point five billion dollars of them, up from about thirty six million dollars a year earlier.
+Yet in September, the government's own note listed circuit boards among the parts India still imports.
+So which is it, right? Are we selling boards, or buying them?
+Both. And the answer is sitting right in your hand.
+Let's take your phone apart on this bench, layer by layer, and find the exact layer where Made in India stops.
+
+Four screws. A thin blade along the edge. The back comes off.
+First layer, the outside. Your case, your frame, your glass, the box you carried home.
+When did this start? Ten years ago, almost none of this happened here. In twenty fourteen, India had two units making mobile phones. Today there are more than three hundred.
+Phone production went from eighteen thousand crore rupees a year to five lakh forty five thousand crore. That's twenty eight times over, in ten years.
+Picture your own town with two phone makers. Now picture three hundred.
+And the case itself? Even the aluminium bars that phone frames are cut from were all imported until recently. Hindalco is now approved to make them here.
+The ministry says Indian capacity for phone cases now meets about all of India's demand.
+So the first layer is ours. You can tick that one.
+But a case is a box. Did you buy your phone for its box?
+
+Lift the frame away, and there you have it. The motherboard.
+Green, flat, smaller than your palm, and covered in tiny parts. Chips, and hundreds of little blocks, each smaller than a grain of rice.
+Who put them there?
+A machine called a pick and place. It picks each part off a reel and drops it in its spot, faster than your eye can follow.
+Then the board rides through an oven, the solder flows, and every part is locked in place.
+This is the work you heard about, the work that went to China last year. One point five billion dollars of finished boards.
+That's real skill, and you should know it. Clean rooms, steady hands, machines that must be right to the width of a hair.
+But hold on. Ask one question. Where did the bare board come from, before the parts went on?
+And where did the parts come from?
+In most cases, you get the same answer. Abroad.
+So India buys a bare board, buys the parts, joins them beautifully, and sells the finished board onward.
+That's the second layer. Half ours. The hands are Indian. The pieces mostly aren't.
+
+Now strip the parts off. What's left is the bare board.
+Some of you are already typing it. India has made circuit boards for years, so what's so hard about this one?
+Fair. Hold an old radio board in one hand and your phone's board in the other.
+What do you see? The radio board is one layer of copper, maybe two. You can trace every line.
+This one is a stack. Many layers of copper, each thinner than a hair, pressed together with insulation in between, like a thali stacked high with rotis.
+And every layer has to talk to the next. So a laser drills holes too small for you to see. Each hole is filled with copper, so one floor can pass a signal to the floor above.
+The government's own rulebook names it exactly, and you'd recognise every step now. Tiny holes, drilled by laser, layers pressed one after another. Pressed, drilled, plated, and pressed again.
+Miss by a hair on one floor, and every floor above it is scrap. Can you imagine the patience?
+Now, here's the good news. In January this year, nine Indian firms were approved to make these boards, including dense ones.
+In Tamil Nadu, Kaynes has approval for a dense board plant worth one thousand six hundred eighty four crore rupees.
+In Tamil Nadu and Andhra Pradesh, more board plants have been approved.
+But approval isn't production. Across the whole scheme, most approved plants aren't producing yet.
+And one more catch. The base sheet under every board, the laminate, is about thirty percent of a board's material cost. India has only just begun to approve plants for that too.
+So the third layer? Not yet ours. But for the first time, it's on its way.
+
+Look closer still, and you'll see those tiny blocks again. They're capacitors.
+A capacitor is a little bucket for electricity. It fills and drains again and again, so your chip gets smooth, steady power.
+How many sit in your one phone? Murata, a company that makes them, says about eight hundred to a thousand.
+Each one is a stack of ceramic and metal, in many layers thinner than paper. It's fired in an oven, then cut smaller than a grain of salt.
+So where does India stand?
+In March, India approved its first plant for tiny surface mounted capacitors. That's a real first. But it's for a different kind, called tantalum.
+For the tiny ceramic ones in your phone, I couldn't find a single approved plant in any announcement I read.
+So imagine it. A thousand of them in every phone made in India, and nearly every one shipped in.
+Hmm. That's the fourth layer. And it's the hardest one.
+
+Go one level deeper than the parts. Ask what makes them.
+The laser that drills those holes. The plating line that fills them with copper. The ovens that fire the ceramic. The pick and place machine itself.
+Every one of those machines is a factory's real secret. And who sells them to us? Mostly others.
+In March, the electronics secretary said it plainly. Opportunities remain open, particularly in capital equipment.
+That same day, six Indian firms were approved to start building such machines, among them Titan Engineering and Automation, A-S-M Technologies and I-F-B Industries.
+It's a start. A small one, if you're honest.
+And there's a clock on it. The scheme's window for machine makers closes on the thirtieth of April, twenty twenty seven, unless it's extended.
+That's the fifth layer. The deepest. And barely begun.
+
+So, let's put your phone back together, you and me.
+The case, ours. The joining, ours. The bare board, coming. The tiny capacitors, not yet. The machines, just starting.
+Is that failure, do you think? No. That's how a ladder works. You start with the box, and you work your way in.
+The government has raised the scheme to forty thousand crore rupees. Thirty eight of its plants are already producing.
+Let me say it straight. Your phone becomes Indian when what's inside it is Indian, not when its sticker is.
+Assembly brings the jobs. The layers inside bring the power.
+So you watch one date. The thirtieth of April, twenty twenty seven. See how many machine makers have signed up by then. That will tell you how deep Made in India really goes.
+If you want the hard truth, told the way family tells it, subscribe. There's a lot more inside India's machines to open.
+Now your turn. Which layer will India crack first, the board or the capacitors? Write it below.
+This is Be Practical with Kishore. Stay practical.

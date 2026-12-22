@@ -166,9 +166,10 @@ def srt_time(t):
 
 
 def write_srt(path, cues):
+    from expressive_cues import display  # captions never show a stretch ("Okkkkk" -> "Okay"; PLAYBOOK §6.3a)
     with open(path, "w") as f:
         for n, (s, e, text) in enumerate(cues, 1):
-            f.write(f"{n}\n{srt_time(s)} --> {srt_time(e)}\n{text}\n\n")
+            f.write(f"{n}\n{srt_time(s)} --> {srt_time(e)}\n{display(text)}\n\n")
 
 
 def main():

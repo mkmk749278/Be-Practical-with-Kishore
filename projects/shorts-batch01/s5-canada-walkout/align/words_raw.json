@@ -1,0 +1,1110 @@
+{
+ "duration": 34.429,
+ "fps": 60,
+ "matched": 97,
+ "total": 99,
+ "words": [
+  {
+   "i": 0,
+   "w": "Nineteen",
+   "sent": 0,
+   "start": 0.08,
+   "end": 0.46,
+   "heard": true,
+   "f0": 5,
+   "f1": 28
+  },
+  {
+   "i": 1,
+   "w": "seventy-four.",
+   "sent": 0,
+   "heard": false,
+   "start": 0.46,
+   "end": 1.37,
+   "f0": 28,
+   "f1": 82
+  },
+  {
+   "i": 2,
+   "w": "India",
+   "sent": 1,
+   "start": 1.76,
+   "end": 2.0,
+   "heard": true,
+   "f0": 106,
+   "f1": 120
+  },
+  {
+   "i": 3,
+   "w": "tests",
+   "sent": 1,
+   "start": 2.13,
+   "end": 2.34,
+   "heard": true,
+   "f0": 128,
+   "f1": 140
+  },
+  {
+   "i": 4,
+   "w": "a",
+   "sent": 1,
+   "start": 2.39,
+   "end": 2.64,
+   "heard": true,
+   "f0": 143,
+   "f1": 158
+  },
+  {
+   "i": 5,
+   "w": "nuclear",
+   "sent": 1,
+   "start": 2.64,
+   "end": 2.98,
+   "heard": true,
+   "f0": 158,
+   "f1": 179
+  },
+  {
+   "i": 6,
+   "w": "device,",
+   "sent": 1,
+   "start": 2.98,
+   "end": 3.42,
+   "heard": true,
+   "f0": 179,
+   "f1": 205
+  },
+  {
+   "i": 7,
+   "w": "and",
+   "sent": 1,
+   "start": 3.82,
+   "end": 3.92,
+   "heard": true,
+   "f0": 229,
+   "f1": 235
+  },
+  {
+   "i": 8,
+   "w": "Canada",
+   "sent": 1,
+   "start": 3.95,
+   "end": 4.32,
+   "heard": true,
+   "f0": 237,
+   "f1": 259
+  },
+  {
+   "i": 9,
+   "w": "walks",
+   "sent": 1,
+   "start": 4.32,
+   "end": 4.7,
+   "heard": true,
+   "f0": 259,
+   "f1": 282
+  },
+  {
+   "i": 10,
+   "w": "out",
+   "sent": 1,
+   "start": 4.7,
+   "end": 4.96,
+   "heard": true,
+   "f0": 282,
+   "f1": 298
+  },
+  {
+   "i": 11,
+   "w": "of",
+   "sent": 1,
+   "start": 4.96,
+   "end": 5.08,
+   "heard": true,
+   "f0": 298,
+   "f1": 305
+  },
+  {
+   "i": 12,
+   "w": "our",
+   "sent": 1,
+   "start": 5.08,
+   "end": 5.24,
+   "heard": true,
+   "f0": 305,
+   "f1": 314
+  },
+  {
+   "i": 13,
+   "w": "reactor",
+   "sent": 1,
+   "start": 5.24,
+   "end": 5.55,
+   "heard": true,
+   "f0": 314,
+   "f1": 333
+  },
+  {
+   "i": 14,
+   "w": "in",
+   "sent": 1,
+   "start": 5.6,
+   "end": 5.9,
+   "heard": true,
+   "f0": 336,
+   "f1": 354
+  },
+  {
+   "i": 15,
+   "w": "Rajasthan.",
+   "sent": 1,
+   "start": 6.29,
+   "end": 6.46,
+   "heard": true,
+   "f0": 377,
+   "f1": 388
+  },
+  {
+   "i": 16,
+   "w": "So",
+   "sent": 2,
+   "start": 6.94,
+   "end": 7.14,
+   "heard": true,
+   "f0": 416,
+   "f1": 428
+  },
+  {
+   "i": 17,
+   "w": "what",
+   "sent": 2,
+   "start": 7.14,
+   "end": 7.5,
+   "heard": true,
+   "f0": 428,
+   "f1": 450
+  },
+  {
+   "i": 18,
+   "w": "do",
+   "sent": 2,
+   "start": 7.5,
+   "end": 7.6,
+   "heard": true,
+   "f0": 450,
+   "f1": 456
+  },
+  {
+   "i": 19,
+   "w": "you",
+   "sent": 2,
+   "start": 7.6,
+   "end": 7.68,
+   "heard": true,
+   "f0": 456,
+   "f1": 461
+  },
+  {
+   "i": 20,
+   "w": "think",
+   "sent": 2,
+   "start": 7.68,
+   "end": 7.84,
+   "heard": true,
+   "f0": 461,
+   "f1": 470
+  },
+  {
+   "i": 21,
+   "w": "we",
+   "sent": 2,
+   "start": 7.84,
+   "end": 8.0,
+   "heard": true,
+   "f0": 470,
+   "f1": 480
+  },
+  {
+   "i": 22,
+   "w": "did?",
+   "sent": 2,
+   "start": 8.0,
+   "end": 8.24,
+   "heard": true,
+   "f0": 480,
+   "f1": 494
+  },
+  {
+   "i": 23,
+   "w": "Indian",
+   "sent": 3,
+   "start": 8.72,
+   "end": 8.98,
+   "heard": true,
+   "f0": 523,
+   "f1": 539
+  },
+  {
+   "i": 24,
+   "w": "engineers",
+   "sent": 3,
+   "start": 8.98,
+   "end": 9.42,
+   "heard": true,
+   "f0": 539,
+   "f1": 565
+  },
+  {
+   "i": 25,
+   "w": "finished",
+   "sent": 3,
+   "start": 9.42,
+   "end": 9.88,
+   "heard": true,
+   "f0": 565,
+   "f1": 593
+  },
+  {
+   "i": 26,
+   "w": "it",
+   "sent": 3,
+   "start": 9.98,
+   "end": 10.16,
+   "heard": true,
+   "f0": 599,
+   "f1": 610
+  },
+  {
+   "i": 27,
+   "w": "by",
+   "sent": 3,
+   "start": 10.16,
+   "end": 10.36,
+   "heard": true,
+   "f0": 610,
+   "f1": 622
+  },
+  {
+   "i": 28,
+   "w": "nineteen",
+   "sent": 3,
+   "start": 10.36,
+   "end": 10.74,
+   "heard": true,
+   "f0": 622,
+   "f1": 644
+  },
+  {
+   "i": 29,
+   "w": "eighty-one.",
+   "sent": 3,
+   "heard": false,
+   "start": 11.1,
+   "end": 11.56,
+   "f0": 666,
+   "f1": 694
+  },
+  {
+   "i": 30,
+   "w": "Then",
+   "sent": 4,
+   "start": 11.92,
+   "end": 12.18,
+   "heard": true,
+   "f0": 715,
+   "f1": 731
+  },
+  {
+   "i": 31,
+   "w": "the",
+   "sent": 4,
+   "start": 12.18,
+   "end": 12.34,
+   "heard": true,
+   "f0": 731,
+   "f1": 740
+  },
+  {
+   "i": 32,
+   "w": "hard",
+   "sent": 4,
+   "start": 12.34,
+   "end": 12.54,
+   "heard": true,
+   "f0": 740,
+   "f1": 752
+  },
+  {
+   "i": 33,
+   "w": "part,",
+   "sent": 4,
+   "start": 12.57,
+   "end": 12.76,
+   "heard": true,
+   "f0": 754,
+   "f1": 766
+  },
+  {
+   "i": 34,
+   "w": "right?",
+   "sent": 4,
+   "start": 12.88,
+   "end": 13.04,
+   "heard": true,
+   "f0": 773,
+   "f1": 782
+  },
+  {
+   "i": 35,
+   "w": "Its",
+   "sent": 5,
+   "start": 13.52,
+   "end": 13.66,
+   "heard": true,
+   "f0": 811,
+   "f1": 820
+  },
+  {
+   "i": 36,
+   "w": "core",
+   "sent": 5,
+   "start": 13.8,
+   "end": 14.04,
+   "heard": true,
+   "f0": 828,
+   "f1": 842
+  },
+  {
+   "i": 37,
+   "w": "holds",
+   "sent": 5,
+   "start": 14.04,
+   "end": 14.48,
+   "heard": true,
+   "f0": 842,
+   "f1": 869
+  },
+  {
+   "i": 38,
+   "w": "three",
+   "sent": 5,
+   "start": 14.63,
+   "end": 14.82,
+   "heard": true,
+   "f0": 878,
+   "f1": 889
+  },
+  {
+   "i": 39,
+   "w": "hundred",
+   "sent": 5,
+   "start": 14.82,
+   "end": 15.1,
+   "heard": true,
+   "f0": 889,
+   "f1": 906
+  },
+  {
+   "i": 40,
+   "w": "and",
+   "sent": 5,
+   "start": 15.1,
+   "end": 15.3,
+   "heard": true,
+   "f0": 906,
+   "f1": 918
+  },
+  {
+   "i": 41,
+   "w": "six",
+   "sent": 5,
+   "start": 15.3,
+   "end": 15.58,
+   "heard": true,
+   "f0": 918,
+   "f1": 935
+  },
+  {
+   "i": 42,
+   "w": "metal",
+   "sent": 5,
+   "start": 15.58,
+   "end": 16.0,
+   "heard": true,
+   "f0": 935,
+   "f1": 960
+  },
+  {
+   "i": 43,
+   "w": "tubes,",
+   "sent": 5,
+   "start": 16.12,
+   "end": 16.36,
+   "heard": true,
+   "f0": 967,
+   "f1": 982
+  },
+  {
+   "i": 44,
+   "w": "and",
+   "sent": 5,
+   "start": 16.73,
+   "end": 16.84,
+   "heard": true,
+   "f0": 1004,
+   "f1": 1010
+  },
+  {
+   "i": 45,
+   "w": "the",
+   "sent": 5,
+   "start": 16.84,
+   "end": 16.94,
+   "heard": true,
+   "f0": 1010,
+   "f1": 1016
+  },
+  {
+   "i": 46,
+   "w": "early",
+   "sent": 5,
+   "start": 16.94,
+   "end": 17.24,
+   "heard": true,
+   "f0": 1016,
+   "f1": 1034
+  },
+  {
+   "i": 47,
+   "w": "ones",
+   "sent": 5,
+   "start": 17.24,
+   "end": 17.58,
+   "heard": true,
+   "f0": 1034,
+   "f1": 1055
+  },
+  {
+   "i": 48,
+   "w": "wore",
+   "sent": 5,
+   "start": 17.64,
+   "end": 17.84,
+   "heard": true,
+   "f0": 1058,
+   "f1": 1070
+  },
+  {
+   "i": 49,
+   "w": "out",
+   "sent": 5,
+   "start": 17.84,
+   "end": 18.02,
+   "heard": true,
+   "f0": 1070,
+   "f1": 1081
+  },
+  {
+   "i": 50,
+   "w": "fast.",
+   "sent": 5,
+   "start": 18.02,
+   "end": 18.4,
+   "heard": true,
+   "f0": 1081,
+   "f1": 1104
+  },
+  {
+   "i": 51,
+   "w": "We",
+   "sent": 6,
+   "start": 18.96,
+   "end": 19.08,
+   "heard": true,
+   "f0": 1138,
+   "f1": 1145
+  },
+  {
+   "i": 52,
+   "w": "pulled",
+   "sent": 6,
+   "start": 19.08,
+   "end": 19.3,
+   "heard": true,
+   "f0": 1145,
+   "f1": 1158
+  },
+  {
+   "i": 53,
+   "w": "out",
+   "sent": 6,
+   "start": 19.3,
+   "end": 19.5,
+   "heard": true,
+   "f0": 1158,
+   "f1": 1170
+  },
+  {
+   "i": 54,
+   "w": "every",
+   "sent": 6,
+   "start": 19.67,
+   "end": 19.98,
+   "heard": true,
+   "f0": 1180,
+   "f1": 1199
+  },
+  {
+   "i": 55,
+   "w": "one",
+   "sent": 6,
+   "start": 19.98,
+   "end": 20.26,
+   "heard": true,
+   "f0": 1199,
+   "f1": 1216
+  },
+  {
+   "i": 56,
+   "w": "and",
+   "sent": 6,
+   "start": 20.37,
+   "end": 20.52,
+   "heard": true,
+   "f0": 1222,
+   "f1": 1231
+  },
+  {
+   "i": 57,
+   "w": "fitted",
+   "sent": 6,
+   "start": 20.52,
+   "end": 20.8,
+   "heard": true,
+   "f0": 1231,
+   "f1": 1248
+  },
+  {
+   "i": 58,
+   "w": "new",
+   "sent": 6,
+   "start": 20.8,
+   "end": 21.12,
+   "heard": true,
+   "f0": 1248,
+   "f1": 1267
+  },
+  {
+   "i": 59,
+   "w": "ones,",
+   "sent": 6,
+   "start": 21.12,
+   "end": 21.46,
+   "heard": true,
+   "f0": 1267,
+   "f1": 1288
+  },
+  {
+   "i": 60,
+   "w": "with",
+   "sent": 6,
+   "start": 21.73,
+   "end": 21.84,
+   "heard": true,
+   "f0": 1304,
+   "f1": 1310
+  },
+  {
+   "i": 61,
+   "w": "our",
+   "sent": 6,
+   "start": 21.84,
+   "end": 22.04,
+   "heard": true,
+   "f0": 1310,
+   "f1": 1322
+  },
+  {
+   "i": 62,
+   "w": "own",
+   "sent": 6,
+   "start": 22.13,
+   "end": 22.34,
+   "heard": true,
+   "f0": 1328,
+   "f1": 1340
+  },
+  {
+   "i": 63,
+   "w": "remote",
+   "sent": 6,
+   "start": 22.34,
+   "end": 22.64,
+   "heard": true,
+   "f0": 1340,
+   "f1": 1358
+  },
+  {
+   "i": 64,
+   "w": "tools.",
+   "sent": 6,
+   "start": 22.78,
+   "end": 23.04,
+   "heard": true,
+   "f0": 1367,
+   "f1": 1382
+  },
+  {
+   "i": 65,
+   "w": "Only",
+   "sent": 7,
+   "start": 23.52,
+   "end": 23.72,
+   "heard": true,
+   "f0": 1411,
+   "f1": 1423
+  },
+  {
+   "i": 66,
+   "w": "one",
+   "sent": 7,
+   "start": 23.72,
+   "end": 24.14,
+   "heard": true,
+   "f0": 1423,
+   "f1": 1448
+  },
+  {
+   "i": 67,
+   "w": "country",
+   "sent": 7,
+   "start": 24.14,
+   "end": 24.48,
+   "heard": true,
+   "f0": 1448,
+   "f1": 1469
+  },
+  {
+   "i": 68,
+   "w": "had",
+   "sent": 7,
+   "start": 24.48,
+   "end": 24.72,
+   "heard": true,
+   "f0": 1469,
+   "f1": 1483
+  },
+  {
+   "i": 69,
+   "w": "done",
+   "sent": 7,
+   "start": 24.72,
+   "end": 24.9,
+   "heard": true,
+   "f0": 1483,
+   "f1": 1494
+  },
+  {
+   "i": 70,
+   "w": "that",
+   "sent": 7,
+   "start": 24.9,
+   "end": 25.06,
+   "heard": true,
+   "f0": 1494,
+   "f1": 1504
+  },
+  {
+   "i": 71,
+   "w": "before.",
+   "sent": 7,
+   "start": 25.3,
+   "end": 25.4,
+   "heard": true,
+   "f0": 1518,
+   "f1": 1524
+  },
+  {
+   "i": 72,
+   "w": "You",
+   "sent": 8,
+   "start": 25.89,
+   "end": 25.98,
+   "heard": true,
+   "f0": 1553,
+   "f1": 1559
+  },
+  {
+   "i": 73,
+   "w": "know",
+   "sent": 8,
+   "start": 25.98,
+   "end": 26.08,
+   "heard": true,
+   "f0": 1559,
+   "f1": 1565
+  },
+  {
+   "i": 74,
+   "w": "what",
+   "sent": 8,
+   "start": 26.08,
+   "end": 26.2,
+   "heard": true,
+   "f0": 1565,
+   "f1": 1572
+  },
+  {
+   "i": 75,
+   "w": "a",
+   "sent": 8,
+   "start": 26.2,
+   "end": 26.32,
+   "heard": true,
+   "f0": 1572,
+   "f1": 1579
+  },
+  {
+   "i": 76,
+   "w": "former",
+   "sent": 8,
+   "start": 26.32,
+   "end": 26.64,
+   "heard": true,
+   "f0": 1579,
+   "f1": 1598
+  },
+  {
+   "i": 77,
+   "w": "nuclear",
+   "sent": 8,
+   "start": 26.64,
+   "end": 27.02,
+   "heard": true,
+   "f0": 1598,
+   "f1": 1621
+  },
+  {
+   "i": 78,
+   "w": "chief",
+   "sent": 8,
+   "start": 27.02,
+   "end": 27.28,
+   "heard": true,
+   "f0": 1621,
+   "f1": 1637
+  },
+  {
+   "i": 79,
+   "w": "called",
+   "sent": 8,
+   "start": 27.41,
+   "end": 27.56,
+   "heard": true,
+   "f0": 1645,
+   "f1": 1654
+  },
+  {
+   "i": 80,
+   "w": "it?",
+   "sent": 8,
+   "start": 27.79,
+   "end": 27.86,
+   "heard": true,
+   "f0": 1667,
+   "f1": 1672
+  },
+  {
+   "i": 81,
+   "w": "A",
+   "sent": 9,
+   "start": 28.19,
+   "end": 28.3,
+   "heard": true,
+   "f0": 1691,
+   "f1": 1698
+  },
+  {
+   "i": 82,
+   "w": "heart",
+   "sent": 9,
+   "start": 28.3,
+   "end": 28.64,
+   "heard": true,
+   "f0": 1698,
+   "f1": 1718
+  },
+  {
+   "i": 83,
+   "w": "transplant.",
+   "sent": 9,
+   "start": 29.06,
+   "end": 29.16,
+   "heard": true,
+   "f0": 1744,
+   "f1": 1750
+  },
+  {
+   "i": 84,
+   "w": "If",
+   "sent": 10,
+   "start": 29.33,
+   "end": 29.8,
+   "heard": true,
+   "f0": 1760,
+   "f1": 1788
+  },
+  {
+   "i": 85,
+   "w": "you",
+   "sent": 10,
+   "start": 29.8,
+   "end": 29.94,
+   "heard": true,
+   "f0": 1788,
+   "f1": 1796
+  },
+  {
+   "i": 86,
+   "w": "want",
+   "sent": 10,
+   "start": 29.94,
+   "end": 30.1,
+   "heard": true,
+   "f0": 1796,
+   "f1": 1806
+  },
+  {
+   "i": 87,
+   "w": "the",
+   "sent": 10,
+   "start": 30.1,
+   "end": 30.24,
+   "heard": true,
+   "f0": 1806,
+   "f1": 1814
+  },
+  {
+   "i": 88,
+   "w": "real",
+   "sent": 10,
+   "start": 30.24,
+   "end": 30.48,
+   "heard": true,
+   "f0": 1814,
+   "f1": 1829
+  },
+  {
+   "i": 89,
+   "w": "reasons",
+   "sent": 10,
+   "start": 30.48,
+   "end": 30.92,
+   "heard": true,
+   "f0": 1829,
+   "f1": 1855
+  },
+  {
+   "i": 90,
+   "w": "without",
+   "sent": 10,
+   "start": 30.92,
+   "end": 31.3,
+   "heard": true,
+   "f0": 1855,
+   "f1": 1878
+  },
+  {
+   "i": 91,
+   "w": "the",
+   "sent": 10,
+   "start": 31.3,
+   "end": 31.52,
+   "heard": true,
+   "f0": 1878,
+   "f1": 1891
+  },
+  {
+   "i": 92,
+   "w": "noise,",
+   "sent": 10,
+   "start": 31.52,
+   "end": 31.8,
+   "heard": true,
+   "f0": 1891,
+   "f1": 1908
+  },
+  {
+   "i": 93,
+   "w": "subscribe",
+   "sent": 10,
+   "start": 32.35,
+   "end": 32.48,
+   "heard": true,
+   "f0": 1941,
+   "f1": 1949
+  },
+  {
+   "i": 94,
+   "w": "to",
+   "sent": 10,
+   "start": 32.6,
+   "end": 32.74,
+   "heard": true,
+   "f0": 1956,
+   "f1": 1964
+  },
+  {
+   "i": 95,
+   "w": "Be",
+   "sent": 10,
+   "start": 32.74,
+   "end": 33.02,
+   "heard": true,
+   "f0": 1964,
+   "f1": 1981
+  },
+  {
+   "i": 96,
+   "w": "Practical",
+   "sent": 10,
+   "start": 33.32,
+   "end": 33.52,
+   "heard": true,
+   "f0": 1999,
+   "f1": 2011
+  },
+  {
+   "i": 97,
+   "w": "with",
+   "sent": 10,
+   "start": 33.52,
+   "end": 33.76,
+   "heard": true,
+   "f0": 2011,
+   "f1": 2026
+  },
+  {
+   "i": 98,
+   "w": "Kishore.",
+   "sent": 10,
+   "start": 33.84,
+   "end": 34.22,
+   "heard": true,
+   "f0": 2030,
+   "f1": 2053
+  }
+ ],
+ "sentences": [
+  {
+   "i": 0,
+   "text": "Nineteen seventy-four.",
+   "w0": 0,
+   "w1": 1,
+   "start": 0.08,
+   "end": 1.37,
+   "f0": 5,
+   "f1": 82
+  },
+  {
+   "i": 1,
+   "text": "India tests a nuclear device, and Canada walks out of our reactor in Rajasthan.",
+   "w0": 2,
+   "w1": 15,
+   "start": 1.76,
+   "end": 6.46,
+   "f0": 106,
+   "f1": 388
+  },
+  {
+   "i": 2,
+   "text": "So what do you think we did?",
+   "w0": 16,
+   "w1": 22,
+   "start": 6.94,
+   "end": 8.24,
+   "f0": 416,
+   "f1": 494
+  },
+  {
+   "i": 3,
+   "text": "Indian engineers finished it by nineteen eighty-one.",
+   "w0": 23,
+   "w1": 29,
+   "start": 8.72,
+   "end": 11.56,
+   "f0": 523,
+   "f1": 694
+  },
+  {
+   "i": 4,
+   "text": "Then the hard part, right?",
+   "w0": 30,
+   "w1": 34,
+   "start": 11.92,
+   "end": 13.04,
+   "f0": 715,
+   "f1": 782
+  },
+  {
+   "i": 5,
+   "text": "Its core holds three hundred and six metal tubes, and the early ones wore out fast.",
+   "w0": 35,
+   "w1": 50,
+   "start": 13.52,
+   "end": 18.4,
+   "f0": 811,
+   "f1": 1104
+  },
+  {
+   "i": 6,
+   "text": "We pulled out every one and fitted new ones, with our own remote tools.",
+   "w0": 51,
+   "w1": 64,
+   "start": 18.96,
+   "end": 23.04,
+   "f0": 1138,
+   "f1": 1382
+  },
+  {
+   "i": 7,
+   "text": "Only one country had done that before.",
+   "w0": 65,
+   "w1": 71,
+   "start": 23.52,
+   "end": 25.4,
+   "f0": 1411,
+   "f1": 1524
+  },
+  {
+   "i": 8,
+   "text": "You know what a former nuclear chief called it?",
+   "w0": 72,
+   "w1": 80,
+   "start": 25.89,
+   "end": 27.86,
+   "f0": 1553,
+   "f1": 1672
+  },
+  {
+   "i": 9,
+   "text": "A heart transplant.",
+   "w0": 81,
+   "w1": 83,
+   "start": 28.19,
+   "end": 29.16,
+   "f0": 1691,
+   "f1": 1750
+  },
+  {
+   "i": 10,
+   "text": "If you want the real reasons without the noise, subscribe to Be Practical with Kishore.",
+   "w0": 84,
+   "w1": 98,
+   "start": 29.33,
+   "end": 34.22,
+   "f0": 1760,
+   "f1": 2053
+  }
+ ]
+}

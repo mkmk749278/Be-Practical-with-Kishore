@@ -1,0 +1,1090 @@
+{
+ "duration": 34.116,
+ "fps": 60,
+ "matched": 90,
+ "total": 97,
+ "words": [
+  {
+   "i": 0,
+   "w": "Nineteen",
+   "sent": 0,
+   "start": 0.08,
+   "end": 0.48,
+   "heard": true,
+   "f0": 5,
+   "f1": 29
+  },
+  {
+   "i": 1,
+   "w": "seventy-one.",
+   "sent": 0,
+   "heard": false,
+   "start": 0.48,
+   "end": 1.32,
+   "f0": 29,
+   "f1": 79
+  },
+  {
+   "i": 2,
+   "w": "Vikrant",
+   "sent": 1,
+   "start": 1.88,
+   "end": 2.2,
+   "heard": true,
+   "f0": 113,
+   "f1": 132
+  },
+  {
+   "i": 3,
+   "w": "is",
+   "sent": 1,
+   "start": 2.27,
+   "end": 2.44,
+   "heard": true,
+   "f0": 136,
+   "f1": 146
+  },
+  {
+   "i": 4,
+   "w": "at",
+   "sent": 1,
+   "start": 2.44,
+   "end": 2.62,
+   "heard": true,
+   "f0": 146,
+   "f1": 157
+  },
+  {
+   "i": 5,
+   "w": "war",
+   "sent": 1,
+   "start": 2.62,
+   "end": 2.96,
+   "heard": true,
+   "f0": 157,
+   "f1": 178
+  },
+  {
+   "i": 6,
+   "w": "with",
+   "sent": 1,
+   "start": 2.96,
+   "end": 3.18,
+   "heard": true,
+   "f0": 178,
+   "f1": 191
+  },
+  {
+   "i": 7,
+   "w": "a",
+   "sent": 1,
+   "start": 3.37,
+   "end": 3.46,
+   "heard": true,
+   "f0": 202,
+   "f1": 208
+  },
+  {
+   "i": 8,
+   "w": "cracked",
+   "sent": 1,
+   "start": 3.46,
+   "end": 3.64,
+   "heard": true,
+   "f0": 208,
+   "f1": 218
+  },
+  {
+   "i": 9,
+   "w": "boiler.",
+   "sent": 1,
+   "start": 3.68,
+   "end": 4.12,
+   "heard": true,
+   "f0": 221,
+   "f1": 247
+  },
+  {
+   "i": 10,
+   "w": "Imagine",
+   "sent": 2,
+   "start": 4.7,
+   "end": 4.94,
+   "heard": true,
+   "f0": 282,
+   "f1": 296
+  },
+  {
+   "i": 11,
+   "w": "you're",
+   "sent": 2,
+   "start": 4.94,
+   "end": 5.4,
+   "heard": true,
+   "f0": 296,
+   "f1": 324
+  },
+  {
+   "i": 12,
+   "w": "told",
+   "sent": 2,
+   "start": 5.4,
+   "end": 5.54,
+   "heard": true,
+   "f0": 324,
+   "f1": 332
+  },
+  {
+   "i": 13,
+   "w": "to",
+   "sent": 2,
+   "start": 5.64,
+   "end": 5.76,
+   "heard": true,
+   "f0": 338,
+   "f1": 346
+  },
+  {
+   "i": 14,
+   "w": "keep",
+   "sent": 2,
+   "start": 5.81,
+   "end": 5.96,
+   "heard": true,
+   "f0": 349,
+   "f1": 358
+  },
+  {
+   "i": 15,
+   "w": "cooking",
+   "sent": 2,
+   "start": 6.07,
+   "end": 6.32,
+   "heard": true,
+   "f0": 364,
+   "f1": 379
+  },
+  {
+   "i": 16,
+   "w": "on",
+   "sent": 2,
+   "start": 6.32,
+   "end": 6.56,
+   "heard": true,
+   "f0": 379,
+   "f1": 394
+  },
+  {
+   "i": 17,
+   "w": "a",
+   "sent": 2,
+   "start": 6.56,
+   "end": 6.68,
+   "heard": true,
+   "f0": 394,
+   "f1": 401
+  },
+  {
+   "i": 18,
+   "w": "cracked",
+   "sent": 2,
+   "start": 6.78,
+   "end": 7.01,
+   "heard": true,
+   "f0": 407,
+   "f1": 421
+  },
+  {
+   "i": 19,
+   "w": "pressure",
+   "sent": 2,
+   "start": 7.18,
+   "end": 7.46,
+   "heard": true,
+   "f0": 431,
+   "f1": 448
+  },
+  {
+   "i": 20,
+   "w": "cooker,",
+   "sent": 2,
+   "start": 7.46,
+   "end": 7.72,
+   "heard": true,
+   "f0": 448,
+   "f1": 463
+  },
+  {
+   "i": 21,
+   "w": "right?",
+   "sent": 2,
+   "start": 8.02,
+   "end": 8.26,
+   "heard": true,
+   "f0": 481,
+   "f1": 496
+  },
+  {
+   "i": 22,
+   "w": "That",
+   "sent": 3,
+   "start": 8.81,
+   "end": 8.98,
+   "heard": true,
+   "f0": 529,
+   "f1": 539
+  },
+  {
+   "i": 23,
+   "w": "boiler's",
+   "sent": 3,
+   "start": 8.98,
+   "end": 9.47,
+   "heard": true,
+   "f0": 539,
+   "f1": 568
+  },
+  {
+   "i": 24,
+   "w": "steam",
+   "sent": 3,
+   "start": 9.52,
+   "end": 9.68,
+   "heard": true,
+   "f0": 571,
+   "f1": 581
+  },
+  {
+   "i": 25,
+   "w": "drives",
+   "sent": 3,
+   "start": 9.68,
+   "end": 10.14,
+   "heard": true,
+   "f0": 581,
+   "f1": 608
+  },
+  {
+   "i": 26,
+   "w": "her",
+   "sent": 3,
+   "start": 10.14,
+   "end": 10.36,
+   "heard": true,
+   "f0": 608,
+   "f1": 622
+  },
+  {
+   "i": 27,
+   "w": "engines",
+   "sent": 3,
+   "start": 10.43,
+   "end": 10.76,
+   "heard": true,
+   "f0": 626,
+   "f1": 646
+  },
+  {
+   "i": 28,
+   "w": "and",
+   "sent": 3,
+   "start": 11.07,
+   "end": 11.28,
+   "heard": true,
+   "f0": 664,
+   "f1": 677
+  },
+  {
+   "i": 29,
+   "w": "her",
+   "sent": 3,
+   "start": 11.28,
+   "end": 11.46,
+   "heard": true,
+   "f0": 677,
+   "f1": 688
+  },
+  {
+   "i": 30,
+   "w": "catapult.",
+   "sent": 3,
+   "start": 11.77,
+   "end": 11.86,
+   "heard": true,
+   "f0": 706,
+   "f1": 712
+  },
+  {
+   "i": 31,
+   "w": "Push",
+   "sent": 4,
+   "start": 12.35,
+   "end": 12.46,
+   "heard": true,
+   "f0": 741,
+   "f1": 748
+  },
+  {
+   "i": 32,
+   "w": "it",
+   "sent": 4,
+   "start": 12.46,
+   "end": 12.62,
+   "heard": true,
+   "f0": 748,
+   "f1": 757
+  },
+  {
+   "i": 33,
+   "w": "too",
+   "sent": 4,
+   "start": 12.7,
+   "end": 12.82,
+   "heard": true,
+   "f0": 762,
+   "f1": 769
+  },
+  {
+   "i": 34,
+   "w": "hard,",
+   "sent": 4,
+   "start": 12.82,
+   "end": 13.14,
+   "heard": true,
+   "f0": 769,
+   "f1": 788
+  },
+  {
+   "i": 35,
+   "w": "and",
+   "sent": 4,
+   "start": 13.4,
+   "end": 13.5,
+   "heard": true,
+   "f0": 804,
+   "f1": 810
+  },
+  {
+   "i": 36,
+   "w": "it",
+   "sent": 4,
+   "start": 13.5,
+   "end": 13.64,
+   "heard": true,
+   "f0": 810,
+   "f1": 818
+  },
+  {
+   "i": 37,
+   "w": "could",
+   "sent": 4,
+   "start": 13.66,
+   "end": 13.76,
+   "heard": true,
+   "f0": 820,
+   "f1": 826
+  },
+  {
+   "i": 38,
+   "w": "blow",
+   "sent": 4,
+   "start": 13.76,
+   "end": 14.0,
+   "heard": true,
+   "f0": 826,
+   "f1": 840
+  },
+  {
+   "i": 39,
+   "w": "up.",
+   "sent": 4,
+   "start": 14.0,
+   "end": 14.19,
+   "heard": true,
+   "f0": 840,
+   "f1": 851
+  },
+  {
+   "i": 40,
+   "w": "So",
+   "sent": 5,
+   "start": 14.66,
+   "end": 14.86,
+   "heard": true,
+   "f0": 880,
+   "f1": 892
+  },
+  {
+   "i": 41,
+   "w": "what",
+   "sent": 5,
+   "start": 14.86,
+   "end": 15.26,
+   "heard": true,
+   "f0": 892,
+   "f1": 916
+  },
+  {
+   "i": 42,
+   "w": "would",
+   "sent": 5,
+   "start": 15.26,
+   "end": 15.44,
+   "heard": true,
+   "f0": 916,
+   "f1": 926
+  },
+  {
+   "i": 43,
+   "w": "you",
+   "sent": 5,
+   "start": 15.44,
+   "end": 15.56,
+   "heard": true,
+   "f0": 926,
+   "f1": 934
+  },
+  {
+   "i": 44,
+   "w": "do?",
+   "sent": 5,
+   "start": 15.56,
+   "end": 15.76,
+   "heard": true,
+   "f0": 934,
+   "f1": 946
+  },
+  {
+   "i": 45,
+   "w": "Her",
+   "sent": 6,
+   "start": 16.2,
+   "end": 16.34,
+   "heard": true,
+   "f0": 972,
+   "f1": 980
+  },
+  {
+   "i": 46,
+   "w": "engineer",
+   "sent": 6,
+   "start": 16.34,
+   "end": 16.7,
+   "heard": true,
+   "f0": 980,
+   "f1": 1002
+  },
+  {
+   "i": 47,
+   "w": "officer,",
+   "sent": 6,
+   "start": 16.7,
+   "end": 17.24,
+   "heard": true,
+   "f0": 1002,
+   "f1": 1034
+  },
+  {
+   "i": 48,
+   "w": "Benoy",
+   "sent": 6,
+   "start": 17.56,
+   "end": 17.78,
+   "heard": true,
+   "f0": 1054,
+   "f1": 1067
+  },
+  {
+   "i": 49,
+   "w": "Roy",
+   "sent": 6,
+   "start": 17.78,
+   "end": 17.96,
+   "heard": true,
+   "f0": 1067,
+   "f1": 1078
+  },
+  {
+   "i": 50,
+   "w": "Chowdhury,",
+   "sent": 6,
+   "start": 17.96,
+   "end": 18.44,
+   "heard": true,
+   "f0": 1078,
+   "f1": 1106
+  },
+  {
+   "i": 51,
+   "w": "and",
+   "sent": 6,
+   "start": 18.66,
+   "end": 18.72,
+   "heard": true,
+   "f0": 1120,
+   "f1": 1123
+  },
+  {
+   "i": 52,
+   "w": "his",
+   "sent": 6,
+   "start": 18.72,
+   "end": 18.88,
+   "heard": true,
+   "f0": 1123,
+   "f1": 1133
+  },
+  {
+   "i": 53,
+   "w": "team",
+   "sent": 6,
+   "start": 18.96,
+   "end": 19.18,
+   "heard": true,
+   "f0": 1138,
+   "f1": 1151
+  },
+  {
+   "i": 54,
+   "w": "wrap",
+   "sent": 6,
+   "start": 19.47,
+   "end": 19.66,
+   "heard": true,
+   "f0": 1168,
+   "f1": 1180
+  },
+  {
+   "i": 55,
+   "w": "steel",
+   "sent": 6,
+   "start": 19.95,
+   "end": 20.1,
+   "heard": true,
+   "f0": 1197,
+   "f1": 1206
+  },
+  {
+   "i": 56,
+   "w": "bands",
+   "sent": 6,
+   "start": 20.1,
+   "end": 20.46,
+   "heard": true,
+   "f0": 1206,
+   "f1": 1228
+  },
+  {
+   "i": 57,
+   "w": "round",
+   "sent": 6,
+   "start": 20.46,
+   "end": 20.68,
+   "heard": true,
+   "f0": 1228,
+   "f1": 1241
+  },
+  {
+   "i": 58,
+   "w": "it.",
+   "sent": 6,
+   "start": 20.96,
+   "end": 21.02,
+   "heard": true,
+   "f0": 1258,
+   "f1": 1261
+  },
+  {
+   "i": 59,
+   "w": "They",
+   "sent": 7,
+   "start": 21.27,
+   "end": 21.4,
+   "heard": true,
+   "f0": 1276,
+   "f1": 1284
+  },
+  {
+   "i": 60,
+   "w": "leave",
+   "sent": 7,
+   "start": 21.4,
+   "end": 21.58,
+   "heard": true,
+   "f0": 1284,
+   "f1": 1295
+  },
+  {
+   "i": 61,
+   "w": "the",
+   "sent": 7,
+   "start": 21.58,
+   "end": 21.74,
+   "heard": true,
+   "f0": 1295,
+   "f1": 1304
+  },
+  {
+   "i": 62,
+   "w": "boiler",
+   "sent": 7,
+   "start": 21.74,
+   "end": 22.0,
+   "heard": true,
+   "f0": 1304,
+   "f1": 1320
+  },
+  {
+   "i": 63,
+   "w": "room",
+   "sent": 7,
+   "start": 22.0,
+   "end": 22.32,
+   "heard": true,
+   "f0": 1320,
+   "f1": 1339
+  },
+  {
+   "i": 64,
+   "w": "almost",
+   "sent": 7,
+   "start": 22.48,
+   "end": 22.84,
+   "heard": true,
+   "f0": 1349,
+   "f1": 1370
+  },
+  {
+   "i": 65,
+   "w": "empty.",
+   "sent": 7,
+   "start": 23.2,
+   "end": 23.28,
+   "heard": true,
+   "f0": 1392,
+   "f1": 1397
+  },
+  {
+   "i": 66,
+   "w": "On",
+   "sent": 8,
+   "start": 23.7,
+   "end": 23.8,
+   "heard": true,
+   "f0": 1422,
+   "f1": 1428
+  },
+  {
+   "i": 67,
+   "w": "the",
+   "sent": 8,
+   "start": 23.8,
+   "end": 23.9,
+   "heard": true,
+   "f0": 1428,
+   "f1": 1434
+  },
+  {
+   "i": 68,
+   "w": "fourth",
+   "sent": 8,
+   "start": 23.9,
+   "end": 24.08,
+   "heard": true,
+   "f0": 1434,
+   "f1": 1445
+  },
+  {
+   "i": 69,
+   "w": "of",
+   "sent": 8,
+   "start": 24.08,
+   "end": 24.72,
+   "heard": true,
+   "f0": 1445,
+   "f1": 1483
+  },
+  {
+   "i": 70,
+   "w": "December,",
+   "sent": 8,
+   "start": 24.72,
+   "end": 24.72,
+   "heard": true,
+   "f0": 1483,
+   "f1": 1483
+  },
+  {
+   "i": 71,
+   "w": "her",
+   "sent": 8,
+   "start": 25.1,
+   "end": 25.16,
+   "heard": true,
+   "f0": 1506,
+   "f1": 1510
+  },
+  {
+   "i": 72,
+   "w": "Sea",
+   "sent": 8,
+   "start": 25.16,
+   "end": 25.48,
+   "heard": true,
+   "f0": 1510,
+   "f1": 1529
+  },
+  {
+   "i": 73,
+   "w": "Hawks",
+   "sent": 8,
+   "start": 25.48,
+   "end": 25.7,
+   "heard": true,
+   "f0": 1529,
+   "f1": 1542
+  },
+  {
+   "i": 74,
+   "w": "strike",
+   "sent": 8,
+   "start": 26.06,
+   "end": 26.28,
+   "heard": true,
+   "f0": 1564,
+   "f1": 1577
+  },
+  {
+   "i": 75,
+   "w": "Cox's",
+   "sent": 8,
+   "start": 26.41,
+   "end": 26.82,
+   "heard": true,
+   "f0": 1585,
+   "f1": 1609
+  },
+  {
+   "i": 76,
+   "w": "Bazar.",
+   "sent": 8,
+   "start": 26.82,
+   "end": 27.1,
+   "heard": true,
+   "f0": 1609,
+   "f1": 1626
+  },
+  {
+   "i": 77,
+   "w": "He's",
+   "sent": 9,
+   "start": 29.32,
+   "end": 29.54,
+   "heard": true,
+   "f0": 1759,
+   "f1": 1772
+  },
+  {
+   "i": 78,
+   "w": "given",
+   "sent": 9,
+   "start": 29.54,
+   "end": 29.64,
+   "heard": true,
+   "f0": 1772,
+   "f1": 1778
+  },
+  {
+   "i": 79,
+   "w": "the",
+   "sent": 9,
+   "start": 29.64,
+   "end": 29.82,
+   "heard": true,
+   "f0": 1778,
+   "f1": 1789
+  },
+  {
+   "i": 80,
+   "w": "Vir",
+   "sent": 9,
+   "heard": false,
+   "start": 29.82,
+   "end": 29.82,
+   "f0": 1789,
+   "f1": 1789
+  },
+  {
+   "i": 81,
+   "w": "Chakra.",
+   "sent": 9,
+   "heard": false,
+   "start": 29.82,
+   "end": 29.82,
+   "f0": 1789,
+   "f1": 1789
+  },
+  {
+   "i": 82,
+   "w": "If",
+   "sent": 10,
+   "heard": false,
+   "start": 29.82,
+   "end": 29.82,
+   "f0": 1789,
+   "f1": 1789
+  },
+  {
+   "i": 83,
+   "w": "you",
+   "sent": 10,
+   "heard": false,
+   "start": 29.82,
+   "end": 29.82,
+   "f0": 1789,
+   "f1": 1789
+  },
+  {
+   "i": 84,
+   "w": "want",
+   "sent": 10,
+   "heard": false,
+   "start": 29.82,
+   "end": 29.82,
+   "f0": 1789,
+   "f1": 1789
+  },
+  {
+   "i": 85,
+   "w": "the",
+   "sent": 10,
+   "heard": false,
+   "start": 29.82,
+   "end": 29.82,
+   "f0": 1789,
+   "f1": 1789
+  },
+  {
+   "i": 86,
+   "w": "real",
+   "sent": 10,
+   "start": 29.82,
+   "end": 30.06,
+   "heard": true,
+   "f0": 1789,
+   "f1": 1804
+  },
+  {
+   "i": 87,
+   "w": "reasons",
+   "sent": 10,
+   "start": 30.06,
+   "end": 30.56,
+   "heard": true,
+   "f0": 1804,
+   "f1": 1834
+  },
+  {
+   "i": 88,
+   "w": "without",
+   "sent": 10,
+   "start": 30.72,
+   "end": 30.98,
+   "heard": true,
+   "f0": 1843,
+   "f1": 1859
+  },
+  {
+   "i": 89,
+   "w": "the",
+   "sent": 10,
+   "start": 30.98,
+   "end": 31.18,
+   "heard": true,
+   "f0": 1859,
+   "f1": 1871
+  },
+  {
+   "i": 90,
+   "w": "noise,",
+   "sent": 10,
+   "start": 31.18,
+   "end": 31.46,
+   "heard": true,
+   "f0": 1871,
+   "f1": 1888
+  },
+  {
+   "i": 91,
+   "w": "subscribe",
+   "sent": 10,
+   "start": 31.92,
+   "end": 32.2,
+   "heard": true,
+   "f0": 1915,
+   "f1": 1932
+  },
+  {
+   "i": 92,
+   "w": "to",
+   "sent": 10,
+   "start": 32.2,
+   "end": 32.44,
+   "heard": true,
+   "f0": 1932,
+   "f1": 1946
+  },
+  {
+   "i": 93,
+   "w": "Be",
+   "sent": 10,
+   "start": 32.44,
+   "end": 32.68,
+   "heard": true,
+   "f0": 1946,
+   "f1": 1961
+  },
+  {
+   "i": 94,
+   "w": "Practical",
+   "sent": 10,
+   "start": 32.68,
+   "end": 33.2,
+   "heard": true,
+   "f0": 1961,
+   "f1": 1992
+  },
+  {
+   "i": 95,
+   "w": "with",
+   "sent": 10,
+   "start": 33.2,
+   "end": 33.48,
+   "heard": true,
+   "f0": 1992,
+   "f1": 2009
+  },
+  {
+   "i": 96,
+   "w": "Kishore.",
+   "sent": 10,
+   "start": 33.53,
+   "end": 33.87,
+   "heard": true,
+   "f0": 2012,
+   "f1": 2032
+  }
+ ],
+ "sentences": [
+  {
+   "i": 0,
+   "text": "Nineteen seventy-one.",
+   "w0": 0,
+   "w1": 1,
+   "start": 0.08,
+   "end": 1.32,
+   "f0": 5,
+   "f1": 79
+  },
+  {
+   "i": 1,
+   "text": "Vikrant is at war with a cracked boiler.",
+   "w0": 2,
+   "w1": 9,
+   "start": 1.88,
+   "end": 4.12,
+   "f0": 113,
+   "f1": 247
+  },
+  {
+   "i": 2,
+   "text": "Imagine you're told to keep cooking on a cracked pressure cooker, right?",
+   "w0": 10,
+   "w1": 21,
+   "start": 4.7,
+   "end": 8.26,
+   "f0": 282,
+   "f1": 496
+  },
+  {
+   "i": 3,
+   "text": "That boiler's steam drives her engines and her catapult.",
+   "w0": 22,
+   "w1": 30,
+   "start": 8.81,
+   "end": 11.86,
+   "f0": 529,
+   "f1": 712
+  },
+  {
+   "i": 4,
+   "text": "Push it too hard, and it could blow up.",
+   "w0": 31,
+   "w1": 39,
+   "start": 12.35,
+   "end": 14.19,
+   "f0": 741,
+   "f1": 851
+  },
+  {
+   "i": 5,
+   "text": "So what would you do?",
+   "w0": 40,
+   "w1": 44,
+   "start": 14.66,
+   "end": 15.76,
+   "f0": 880,
+   "f1": 946
+  },
+  {
+   "i": 6,
+   "text": "Her engineer officer, Benoy Roy Chowdhury, and his team wrap steel bands round it.",
+   "w0": 45,
+   "w1": 58,
+   "start": 16.2,
+   "end": 21.02,
+   "f0": 972,
+   "f1": 1261
+  },
+  {
+   "i": 7,
+   "text": "They leave the boiler room almost empty.",
+   "w0": 59,
+   "w1": 65,
+   "start": 21.27,
+   "end": 23.28,
+   "f0": 1276,
+   "f1": 1397
+  },
+  {
+   "i": 8,
+   "text": "On the fourth of December, her Sea Hawks strike Cox's Bazar.",
+   "w0": 66,
+   "w1": 76,
+   "start": 23.7,
+   "end": 27.1,
+   "f0": 1422,
+   "f1": 1626
+  },
+  {
+   "i": 9,
+   "text": "He's given the Vir Chakra.",
+   "w0": 77,
+   "w1": 81,
+   "start": 29.32,
+   "end": 29.82,
+   "f0": 1759,
+   "f1": 1789
+  },
+  {
+   "i": 10,
+   "text": "If you want the real reasons without the noise, subscribe to Be Practical with Kishore.",
+   "w0": 82,
+   "w1": 96,
+   "start": 29.82,
+   "end": 33.87,
+   "f0": 1789,
+   "f1": 2032
+  }
+ ]
+}

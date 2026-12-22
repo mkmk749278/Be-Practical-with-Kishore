@@ -1,0 +1,81 @@
+{
+ "title": "How BrahMos Flips Mid-Air at Nearly Mach 3",
+ "title_history": [
+  {
+   "date": "2026-12-06",
+   "title": "How BrahMos Flips Mid-Air at Nearly Mach 3",
+   "why": "owner: Nearly Mach 3"
+  }
+ ],
+ "thumbnails": {
+  "main": "assets/thumbs/thumb_main_nearly_mach3.jpg (Drive thumbnails/)",
+  "challengers": [
+   "assets/thumbs/thumb_main_90_flip.jpg (Drive thumbnails/)",
+   "assets/thumbs/thumb_c_2_engines.jpg (Drive thumbnails/)"
+  ],
+  "sources": "our Blender renders of the film's own 3D (no photo, no AI image); Drive thumbnails/"
+ },
+ "description": "A BrahMos leaves its ship pointing at the sky, and within seconds it's lying flat. The cap on its nose turns it, then it throws the cap away.\n\nInside: a solid rocket packed inside a ramjet's own chamber, an engine that only works once it's already fast, and the trade every captain makes between hiding low and flying far.\n\n3D illustration throughout; figures from BrahMos Aerospace, DRDO, NASA and published analyses, with our calculations marked.\n\n0:00 Straight up, then sideways\n0:29 Four rooms in one tube\n1:13 An engine with no fan\n1:55 The handover\n2:29 INS Ranvir, 18 December 2008\n2:44 Five metres above the sea\n3:13 What low flight costs\n3:44 What India builds into one tube",
+ "chapters": [
+  {
+   "t": "0:00",
+   "name": "Straight up, then sideways"
+  },
+  {
+   "t": "0:29",
+   "name": "Four rooms in one tube"
+  },
+  {
+   "t": "1:13",
+   "name": "An engine with no fan"
+  },
+  {
+   "t": "1:55",
+   "name": "The handover"
+  },
+  {
+   "t": "2:29",
+   "name": "INS Ranvir, 18 December 2008"
+  },
+  {
+   "t": "2:44",
+   "name": "Five metres above the sea"
+  },
+  {
+   "t": "3:13",
+   "name": "What low flight costs"
+  },
+  {
+   "t": "3:44",
+   "name": "What India builds into one tube"
+  }
+ ],
+ "playlist": {
+  "id": "PLYqsLgsTPCfg",
+  "title": "Practical India | Hard Truths, Simply Explained"
+ },
+ "slot_ist": "2026-12-08 16:30 (owner, 8 DEC: schedule now at 4:30 PM; owner moves it if processing is not done)",
+ "category_id": "28",
+ "default_language": "en",
+ "default_audio_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": false,
+ "tags": [
+  "BrahMos",
+  "BrahMos missile",
+  "supersonic cruise missile",
+  "ramjet",
+  "how a ramjet works",
+  "Mach 2.8",
+  "INS Ranvir",
+  "DRDO",
+  "BrahMos Aerospace",
+  "sea skimming missile",
+  "Indian Navy",
+  "Philippines BrahMos",
+  "missile 3D animation",
+  "Be Practical with Kishore"
+ ],
+ "captions": "youtube/brahmos-3d.en.srt",
+ "end_screen": "the LCH Prachand film (most related defence film) and the playlist; set in Studio (the API cannot)"
+}
