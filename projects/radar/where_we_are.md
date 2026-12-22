@@ -24,7 +24,7 @@ same hour they are made. A thread is never silently dropped: it ends as DONE or 
 - Never: AI-made realistic images or video, fakes of real people, mocking any community, blaming our engineers.
 
 **Decisions log (newest first; date, decision, why):**
-- 22 DEC ~12:15 PM IST, BPK: owner: "Yes, proceed with the Tejas radar film next": `tejas-radar` before the rare earth sequel, which waits (WATCHING) with plan v1 and thumbnails.
+- 22 DEC ~12:00 PM IST, BPK: owner: "Yes, proceed with the Tejas radar film next": `tejas-radar` before the rare earth sequel, which waits (WATCHING) with plan v1 and thumbnails.
 - 22 DEC ~11:45 AM IST, BPK: owner: the phone motherboard film failed, "proceed to next video": rare earth magnet sequel started (`rare-earth-magnet-2`, slate #3; the Hyderabad plant opened 14 DEC).
 - 13 DEC ~6:30 AM IST, BPK: owner approved the tejas-kaveri 4K and scheduled it for today, 13 DEC 11:00 AM IST (morning slot).
 - 12 DEC ~7:10 PM IST, BPK: owner: tejas-kaveri goes straight to the 4K master once Claude and Gemini are satisfied, "no more 720 cuts" (r06 passed both); heroes re-render at full HD on Kaggle GPU + GitHub runners, free.

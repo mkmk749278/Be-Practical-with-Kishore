@@ -1,6 +1,10 @@
 # Handoff · tejas-radar (started 22 DEC 2026)
-- **22 DEC ~12:15 PM IST:** owner: "Yes, proceed with the Tejas radar film next". Brief and first-pass research written;
+- **22 DEC ~12:00 PM IST:** owner: "Yes, proceed with the Tejas radar film next". Brief and first-pass research written;
   Gemini `research` request prepared (PR #84).
+- **22 DEC ~12:05 PM IST:** request emailed; Drive film folder `1qMeIayoQfN0P9kqhMfw3V9VgTEP_siHC` (handoff
+  `1kgPVa1tmfOgvReF2Ae8NTpmM5v-Sdrta`, repo `1V8kaMYZdOhj5Ah0hs6lWjvE4joW-_1Q2`, thumbnails `1EuinHtAewt3Nrsbp7PZ9os6aX6hWzGkO`).
+- Titles tried in `fit_check.py`: "India's 83 Tejas Jets Fly With Israel's Radar" 6/6 (but none is delivered yet, so "Fly"
+  may mislead), "83 Tejas Jets, Not One With India's Radar" 6/6, "India Built a Tejas Radar. Why Fly Israel's?" 5/6.
 ## Next, in order
 1. Check Gemini's answer against originals; `claims.csv`; decide whether the radar story is sourced well enough.
 2. `plan.md` (bet, spine, title, thumbnails), Gemini `thumbnail` handoff, then the owner's gate.
