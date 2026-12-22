@@ -31,3 +31,12 @@ Do not write a script or a title.
 10. Does the plant make its own metal and alloy, or start from bought alloy? Does it need dysprosium or terbium, and from
     where?
 11. Official video of the plant, NFTDC and IREL showing real machinery and Indian engineers: whole-video links.
+12. Your radar lead of 18 DEC: "Midwest won't produce dysprosium and terbium until 2028". Give the exact sentence and its
+    primary source, and say which gap the record supports better: the oxide or the heavy rare earths.
+
+## When you are done: wake Claude (every time)
+After saving from_gemini and sending the [GEMINI-RESULT] email, save one file in Drive Studio-Queue/pending/ named
+<YYYYMMDD_HHMM>_rare-earth-magnet-2_notify_claude.json (IST time) with exactly this, filling only the three <...> values:
+```json
+{"action": "notify_claude", "repo": "Be-Practical-with-Kishore", "slug": "rare-earth-magnet-2", "task_type": "research", "verdict": "<your verdict>", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>", "issue": 84}
+```

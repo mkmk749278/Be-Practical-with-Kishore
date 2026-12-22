@@ -180,4 +180,6 @@
   and CTR, so the owner's Studio must say which.
 - **The slot rule was broken:** Tejas-Kaveri was on a second wave (475 → 746 → 1,230 a day, 17–19 DEC) when this film
   went out. A likely factor, not proven: the catapult also went out at 4:30 PM and reached 34K.
+- Tejas-Kaveri kept rising after this release (radar: +959 on 20 DEC, +1,118 on 21 DEC, +233 on 22 DEC), so this
+  film did not stop that wave; it only shared the feed with it.
 - Not closed yet: the rare earth film's wave began on day 4. Look again 24 DEC; no package change before that.

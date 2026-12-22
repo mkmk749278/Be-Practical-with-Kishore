@@ -15,11 +15,16 @@ and the powder it is pressed from. The first film was sand, acid and law; this o
 
 ## The gap (leads: every figure to be opened at its primary source before the plan)
 - 500 tonnes a year at IDA Bollaram, Hyderabad (Midwest Energy, NFTDC technology, IREL oxide), against a need of about
-  4,000 tonnes a year and 8,220 by 2030. Reports differ on its state: "started production", or trial runs with sales
-  from January 2027. Never say "producing" until the primary record does.
+  4,000 tonnes a year and 8,220 by 2030. PIB (15 DEC): trial runs, commercial
+  sales from January 2027. Never say "producing".
 - The national scheme is 6,000 tonnes a year; its tender is reported to need about 2,000 tonnes of NdPr oxide, with
   IREL offering up to 500. **So the next missing part may be the oxide, not the magnet.** Open the tender itself.
 - Its magnets are reported 25–30% dearer than Chinese ones, with parity expected by 2029 (Al Jazeera, 15 DEC).
+
+- Heavy rare earths (radar, 18 DEC, citing ORF; a lead): jets and missiles need dysprosium and terbium, which this
+  company is reported not to produce until 2028. Two candidate gaps, oxide or heavy rare earths: research decides.
+- **The wave is cooling** (radar, 22 DEC): Firstpost's plant video fell from +6,410 to +1,698 views a day. Target 29 DEC
+  or sooner; the film must stand on its own gap, not on the opening's news.
 
 ## Our edge (to confirm in research)
 Rivals tell the China politics. Nobody seems to show how a magnet is made and why each step is hard, nor that a
