@@ -25,8 +25,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** tejas-kaveri ("Kaveri Is Going Into a Tejas. Can It Fly?", 13 DEC, `L5tZO5guya8`; 11.2K views by 22 DEC,
   a second wave 17–19 DEC) and india-electronics-71-parts ("India Makes 99% of Its Phones. Not This Part.", `PI_OkQncOpg`,
   public 19 DEC 4:30 PM IST; 307 views by day 3, watched well but hardly shown or clicked; look again 24 DEC).
-- **Next film (owner, 22 DEC: "proceed to next video"): rare-earth-magnet-2**, the rare earth sequel, at the research
-  stage (`projects/rare-earth-magnet-2/handoff.md`).
+- **Next film (owner, 22 DEC: "Yes, proceed with the Tejas radar film next"): tejas-radar**, at the research stage
+  (`projects/tejas-radar/handoff.md`; why: `projects/channel-research/2026-12-22/report.md`). **rare-earth-magnet-2**
+  takes the slot after it (plan v1 and thumbnails made, not yet checked or approved; `projects/rare-earth-magnet-2/handoff.md`).
 - **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
   motherboard → Tejas engine sequel (7–8 min test; moved up 12 DEC for the Kaveri-on-Tejas wave) → rare earth sequel →
   ATAGS barrel → CRGO transformer steel → forged wheel → turbine blade (Republic Day week) → bullet train (once confirmed)

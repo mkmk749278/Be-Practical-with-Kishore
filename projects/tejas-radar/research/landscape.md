@@ -1,0 +1,19 @@
+# Research · first pass, 22 DEC 2026 (leads; nothing here is a confirmed claim yet)
+| Point | Source opened | Strength |
+|---|---|---|
+| 83 jets (FEB 2021) + 97 (SEP 2025) = 180 | The Wire, 22 DEC | press; get the MoD release |
+| Radar and missiles integrated; "a minor addition to the radar" pending, HAL to finish by March 2027 | Tribune, DEC 2026 | one unnamed source |
+| ELTA integration had software issues and repeated testing with DRDO and the maker | Tribune | unnamed source |
+| Concerns specific range-related measurements | LawStreet, Business Standard | secondary; contested, do not state as fact |
+| 16 engines received, 4 more expected | Tribune, The Wire, Business Standard | industry sources |
+| Uttam planned from the 41st jet, moved to the 97 | Defence Security Asia 9 NOV, TFIPost DEC | secondary; need HAL's own words |
+| "bad decision", Bhadauria | Defence Security Asia | need the original interview |
+| "not fully certified for production", 12-18 months | Defence Security Asia, quoting HAL | need the original |
+| Defence Minister: the AESA integration a key challenge | TFIPost | need the original |
+| ₹2,205.23 crore, 122 AAAU + 121 interface frames, 5 years | several reports of the filing | open the BSE filing |
+
+## Conflicts
+- Uttam modules: 912, 918 and 980 all printed. GaAs for this batch or GaN: disputed.
+- Order value: 2,205 crore against 1,844 crore on a later earnings call (tax? unknown).
+- First handover: end DEC, early JAN. Fighter squadrons: 28, 29 or 32.
+- "Uttam is 25% better": aggregator claims, trial conditions unknown.

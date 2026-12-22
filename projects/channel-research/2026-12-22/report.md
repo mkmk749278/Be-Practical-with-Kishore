@@ -24,4 +24,4 @@ Source: YouTube Analytics API, 1 SEP to 19 DEC (last counted day). Scripts: `aud
   included); "rare earth magnet india" about 0.46-0.57M a day, lift 0.67-1.03.
 - Risk: news moves; the radar detail may stay thin or be classified.
 ## Status
-Recommended to the owner: Tejas radar next, magnets after it. Awaiting the owner's decision; the slate is unchanged.
+Owner, 22 DEC: "Yes, proceed with the Tejas radar film next". Magnets take the slot after it.

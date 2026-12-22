@@ -10,6 +10,10 @@
   the original PDFs, M23–M24 open. `research/landscape.md` and `plan.md` v1 written. Gemini `thumbnail` handoff sent
   (with a review of the plan). **Waiting: thumbnails, then the owner approves plan, title and thumbnails.**
 
+- **22 DEC ~12:15 PM IST: waits for the slot after `tejas-radar`** (owner). Gemini's three thumbnails and plan review are in
+  Drive (reply Doc `1UxTRx3llBa4-o-_rSLTWQshVvAQQuwmmjyaZ0ETVDWY`), not yet checked by us; it prefers "5 Magnet Factories,
+  Powder for Just One. Why?" and a tighter 1:00-4:20.
+
 ## Next, in order
 1. Thumbnails back → check, `thumb_finish.py` → the owner's gate.
 2. Close M23 and M24, the powder's colour and the process numbers from papers or handbooks.
