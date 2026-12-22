@@ -46,6 +46,8 @@ Owner, 22 DEC: "Every repo has to know what's actually we have." No keys, addres
 Android app → GitHub Actions + the existing Play Console. Timer or watcher → GitHub Actions. Research and first drafts → Gemini. Decisions, checks, code → Claude. Money and live trading → the server, alone.
 
 **Decisions log (newest first; date, decision, why):**
+- 22 DEC ~12:00 PM IST, BPK: owner: "Yes, proceed with the Tejas radar film next": `tejas-radar` before the rare earth sequel, which waits (WATCHING) with plan v1 and thumbnails.
+- 22 DEC ~11:45 AM IST, BPK: owner: the phone motherboard film failed, "proceed to next video": rare earth magnet sequel started (`rare-earth-magnet-2`, slate #3; the Hyderabad plant opened 14 DEC).
 - 22 DEC, all: one list of what we have, above; the phone worker v3 runs since 1:20 PM IST: messages and downloads side by side, a phone alert when Drive is lost (CAIIB `docs/PLAYBOOK.md` §8); old job files work unchanged. The phone lost its Drive sign-in at about 12:38 PM IST and every project's jobs stopped; one-line repair in CAIIB `tools/drive/termux_fix_drive.sh`.
 - 22 DEC, all: `scripts/radar.sh` fixed in every repo (it stopped after 150 lines, before this file); 360-v2 included (any merge there redeploys the live engine: check https://api.luminapp.org/api/health after it). New Google Drive key in the cloud settings, the phone, CAIIB and Margin of Error; the old one is deleted only after CAIIB's session says so.
 - 13 DEC ~6:30 AM IST, BPK: owner approved the tejas-kaveri 4K and scheduled it for today, 13 DEC 11:00 AM IST (morning slot).
@@ -95,6 +97,8 @@ and what they did better this week, and one upgrade for today.
     interest, continuity and satisfaction: solve them, don't ask the owner for story material; (3) every film moves "the
     list" (can't make yet / made, but waiting / working), so the films feel like one conversation; (4) Gemini, not Claude
     agents, does the viewer reviews; (5) don't stop at every step: his gates are the plan, narration, audio, the cut and the 4K; (6) Modal is back (his new secrets).
+  - 22 DEC ~11:45 AM IST: motherboard film 307 views in 3 days though watched as well as Tejas-Kaveri (37% average view on day 1); it went out while Tejas-Kaveri was on a second wave (1,230 on 19 DEC; 11,176 total).
+    Lead for Gemini: IREL oxide reportedly covers about a quarter of the 6,000-tonne magnet plan.
   - 13 DEC ~6:45 AM IST: tejas-kaveri 4K approved by the owner, uploading Private, scheduled 11:00 AM IST today. Before it:
     PIB Aero India 2019 aerials dropped (faint "DD EXCLUSIVE" mark), replaced by clean PM-sortie spans; fresh-facts PASS.
   - 12 DEC ~7:45 PM IST: tejas-kaveri r06 passed our review and Gemini's cut audit; 12 heroes re-rendering at 1080p
