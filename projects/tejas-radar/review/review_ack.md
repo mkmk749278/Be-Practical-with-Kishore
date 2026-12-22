@@ -43,3 +43,11 @@ Three viewers a round (Rajan 67, Venkatesh 58, Arun 34), all AI readers, each ro
 - Still open: flow 6 in every round (the pebbles stop the story a little; the picture must carry them); why Uttam's certificate was late and
   what is pending on the Israeli radar are not public. v14 has not been heard by any viewer. Takeaway reader: v11 6 of 8, v12 7 of 8.
 - Aim of 8 not reached in clarity, flow or satisfaction; above the benchmark in flow, feeling and satisfaction, level in clarity.
+
+## v15: Gemini's own viewer loop on v14 (Doc 1esUUiFLPot38POccFI4t3V32j37NvKxEphc9Z9HMU2k), then Claude's repairs
+Gemini, three rounds with new agents, L1/L2/L3, first to last: clarity 6/7/7 to 8/8/9, flow 5/5/5 to 7/8/8, feeling 7/7/7 to 8/7/7, trust 8/8/8 to 9/9/9,
+ending 7/6/7 to 7/8/8, satisfaction 7/7/7 to 8/8/8. Last round: nobody leaves. Verdict FIX, for Rajan's flow of 7 (the beam line; the 3D picture carries it).
+- TAKEN: all 16 edits (pebbles and singer out, the chair shorter, the end shorter). No fact changed: the numbers the script flagged went out with the pebbles.
+- CHANGED by Claude, not heard by any viewer: the belief line back, shorter (six Claude listeners and Gemini's three had praised it); the beam line in spoken
+  English; Ravi K (T16) and Astra Microwave (T25) named; "Which points?" back as a question; no personal verdict from Kishore; the second decision back
+  as one question inside the verdict (the plan's bet: the viewer decides twice).

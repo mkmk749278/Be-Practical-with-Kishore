@@ -24,8 +24,6 @@
   9 min. Gemini is still reading v5; merge its fair points into v6, then show the owner.
 - Narration v7 (after Gemini's review of v5) sent to the owner for approval, 22 DEC. WAITING for that; no audio before it.
 - Owner said "Refine more" on v7, then asked for a better viewer review instead of approving v10 (22 DEC). Review v3 built
-  (`prompts/viewer_review_v3.md`); v14 went to Gemini's own viewer loop, 22 DEC 2:12 PM IST
-  (`from_gemini_narration-review_v14`; then `scripts/viewer_loop.py apply tejas-radar v14 <reply>`). No audio before the owner approves.
-- **No personal verdict from Kishore (owner, 22 DEC: "I don't have that much knowledge on this content so both of you decide").** The request
-  to Gemini still says to keep it, so change it when its edits are applied: "If you ask me, I understand why they signed." becomes "You can
-  see why they signed."; "So I'd want ours in the very next one." becomes "That's why the next one matters." The facts give the verdict.
+  (`prompts/viewer_review_v3.md`); Gemini's own viewer loop took v14 to satisfaction 8/8/8;
+  **v15 (its edits plus Claude's repairs) sent for approval, 22 DEC**. No audio before the owner approves.
+- **No personal verdict from Kishore (owner, 22 DEC: "I don't have that much knowledge on this content so both of you decide").** Done in v15. The facts give the verdict.

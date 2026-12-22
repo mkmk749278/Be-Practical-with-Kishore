@@ -1,0 +1,16 @@
+N006 | DELETE
+N007 | Put yourself in the chair of the man running the factory. Whichever radar goes in, it goes in under your name.
+N013 | It had. But flying a radar in air tests is one thing. Certifying it for this jet, with its missiles and its computers, is another.
+N014 | DELETE
+N015 | And there was one more problem. The Indian electronics that protect the jet from enemy missiles, its shield, weren't ready either.
+N025 | Now you have to sign. Which one do you pick?
+N032 | DELETE
+N033 | DELETE
+N034 | DELETE
+N035 | DELETE
+N036 | DELETE
+N037 | DELETE
+N038 | Its flat plate never moves. Those tiny radios fire in sequence to steer the beam left and right. If that timing is off, the missile goes wrong.
+N040 | In December twenty twenty-six, the Air Force was reported ready to take its first few jets. Some points on that radar will still be put right afterwards. Nobody has said which points officially, and I won't guess.
+N049 | There's no honest date yet, so watch for two signs. First, a full squadron with the Israeli eye, which the Air Chief expects by the end of March twenty twenty-seven. Then, the first new jet with Uttam in its nose.
+N052 | Subscribe if you want to be here the day Uttam goes into a new Tejas.
