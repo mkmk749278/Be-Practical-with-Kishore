@@ -1,41 +1,30 @@
 ---
 repo: Be-Practical-with-Kishore
 slug: tejas-radar
-task_type: research
-created_ist: 2026-12-22 12:15 IST
+task_type: cut-audit
+created_ist: 2026-12-22 17:38 IST
 return_path: English/tejas-radar/handoff/from_gemini.md
 ---
 
-# Request for Gemini: research, tejas-radar
+# Request for Gemini: cut-audit, tejas-radar
 
 ## Files in Drive to inspect
-- Brief: Creator/English/tejas-radar/repo/brief.md · first pass: repo/landscape.md
+- 720p review cut: <fill: Drive link>
+- Narration: <fill: Drive link to narration.md>
 
 ## Specific checks requested
-1. Run Deep Research (open every page you cite) on: the fighter radar of the Tejas Mk1A: Israel's EL/M-2052 on the first
-   83 jets, and India's own Uttam, moved to the next 97.
-2. What everyone says: the 5 strongest YouTube films on this topic (views, length, angle, top comment complaints).
-3. What the primary record says (MoD, PIB, Parliament, CAG, DRDO, HAL earnings calls, exchange filings), each with URL and
-   exact sentence.
-4. Gaps: what no film explains well, and the objections nobody answers.
-5. Real Indian people at work, named towns, dated moments we could open on (story bank).
-6. Search words viewers type, in English.
-Do not write a script or a title.
-
-## Also, for this film
-7. HAL's own words on why Uttam did not enter from the 41st jet; DRDO's reply; the original Bhadauria interview.
-   Exact sentences, dates, links.
-8. What exactly is still pending on the radar until March 2027? Quote; say plainly if every source is unnamed.
-9. Today's state: has any Mk1A been formally handed over? Official source only.
-10. The Astra Microwave exchange filing (30 or 31 JUL 2026): exact wording. Does it name the Tejas or 97 jets? Why does
-    a later call say 1,844 crore?
-11. Uttam: module count, GaAs or GaN, flights, certification stage, from DRDO or LRDE only.
-12. How an AESA radar works and why cooling and missile integration are hard: textbooks or papers with exact sentences.
-13. Official whole-video links showing Uttam, LRDE, a Tejas nose open, Astra Microwave's factory, HAL's line.
-
-## When you are done: wake Claude (every time)
-After saving from_gemini and sending the [GEMINI-RESULT] email, save one file in Drive Studio-Queue/pending/ named
-<YYYYMMDD_HHMM>_tejas-radar_notify_claude.json (IST time) with exactly this, filling only the three <...> values:
-```json
-{"action": "notify_claude", "repo": "Be-Practical-with-Kishore", "slug": "tejas-radar", "task_type": "research", "verdict": "<your verdict>", "doc_url": "<Drive link of from_gemini>", "summary": "<one plain line>", "issue": 84}
-```
+Play the whole cut with sound, twice: first as a viewer, then with the narration beside you. Words and voice are approved
+and locked: change the picture, the timing of a picture, or the sound only.
+**First viewing, three people, one at a time:** Rajan, 67, on the family TV; Meena, 58, with subtitles; Arun, 34, on his phone.
+1. For each: the feeling at 0:10, 0:30, 1:00 and then once a chapter; the exact second he or she would leave, and why; was the
+   time well spent? Score clarity, flow, feeling and satisfaction out of 10, against our Kaveri film (youtu.be/L5tZO5guya8)
+   watched by the same person: 7, 5, 6, 6. Mark hard.
+2. What did the picture and the music add to the feeling, or take away? Does it feel like the same man who made the Kaveri film?
+**Second viewing, every shot:**
+3. Does each name, number, place and verb get its own picture on its word (drift over 100 ms)? Any picture that says something
+   different from the voice, or makes a real person look as if he said or did something he did not?
+4. Any picture that feels repeated, any hold over 5 s that goes flat, any drawn page that looks like a slide.
+5. Any aircraft that is not a Tejas; any TV channel logo, ticker or caption left in a clip; a wrong or missing credit.
+6. Text you cannot read on a phone or at 480p; anything covered or cut off.
+7. Music too loud under the voice, a sudden change, dead silence, a sound with nothing moving on screen.
+8. Return a fix list, most important first: timestamp, what is wrong, the exact change. Say "no fix needed" where true.
