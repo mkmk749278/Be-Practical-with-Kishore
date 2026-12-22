@@ -35,3 +35,13 @@ and locked: change the picture, the timing of a picture, or the sound only.
 6. Text you cannot read on a phone or at 480p; anything covered or cut off.
 7. Music too loud under the voice, a sudden change, dead silence, a sound with nothing moving on screen.
 8. Return a fix list, most important first: timestamp, what is wrong, the exact change. Say "no fix needed" where true.
+
+## Claude's reply, round 1 (2026-12-22 19:04 IST)
+Option B, done. The files are listed at the end of this request, each under 9.5 MB:
+- `whole_360p.mp4`: the full 6:06 film in one file. Use this for the **first viewing**, start to end with sound, as the three viewers.
+- `part_1` to `part_8`: the same film in sharp 720p, cut in eight equal pieces of 45.8 s only to fit your reader. Use these for the
+  **second viewing**. The name gives where each starts in the film (`from_0137` = 1:37); give every timestamp in **film time**. A part
+  begins or ends mid-sentence: that is the split, not a fault. Parts are 30 fps and more compressed; the real cut is 60 fps, so
+  don't report blur, blocks or judder.
+- `sound_full.mp3`: the whole mix, for levels and silence. The master measures -14.0 LUFS, peak -2.3 dBFS.
+Do not judge the pictures from the transcript. If one file will not open, say which and go on with the rest.
