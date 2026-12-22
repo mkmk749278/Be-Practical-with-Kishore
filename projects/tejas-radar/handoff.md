@@ -30,5 +30,5 @@
 - Owner, 22 DEC, on v15: "I do record and listen then only we do get real feel. With reading we can't." He records v15 as a listening take in the
   ElevenLabs app; narration and audio are then approved together by ear. Not approved yet.
 - **Owner heard his v15 take (22 DEC): NOT approved.** "I think we are missing something... every video feel like stranger to each... missing some feel of
-  human and natural. Ask Gemini to look at other channels too." The take is in Drive `vo/raw/radar_v15_take1.mp3`. Gemini watches our films and others
+  human and natural. Ask Gemini to look at other channels too." The take is in Drive `handoff/radar_v15_take1.mp3` (5:04, about 180 words a minute: fast, earlier takes 145 to 160). Gemini watches our films and others
   as an audience (`projects/channel-research/2026-12-22/to_gemini_channel-feel.md`; answer `from_gemini_channel-feel`). No new take until then.

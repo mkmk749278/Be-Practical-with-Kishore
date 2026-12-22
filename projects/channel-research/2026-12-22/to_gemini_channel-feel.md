@@ -33,6 +33,8 @@ do I want to meet him again, and why. Then, across all of them:
 - Does he remember what he told me last time? Does one film know the others exist? Find every place (mm:ss) where a real person would have said "remember".
 - Is he the same man each time? What does he care about, get wrong, change his mind on, find funny, worry about? What do I know about him?
 - Where does he sound natural, and where written? Quote the lines. Is it the words, the rhythm, the voice or the sameness of the sentences?
+- The radar take runs 5:04 for 917 words, about 180 words a minute; earlier takes in this voice ran at about 145 to 160. Is it rushing? Where did it need
+  a breath, and how much of the missing feeling is pace, and how much is the words?
 - In the radar take: every place my mind wandered, every line that sounds read, any word said wrongly, and whether I am satisfied at the end.
 
 ## 2. Watch other channels for the same thing
