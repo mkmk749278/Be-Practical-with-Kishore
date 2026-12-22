@@ -15,7 +15,7 @@ const nose: Part = {
 		ft(0, 'hero_nose', {hard: true}),
 		ft(s0(3), 'aw_head'),
 		ft(s0(4), 'ds_plate'),
-		ft(s0(6), 'hero_two', {startAt: 0}),
+		ft(s0(6), 'hero_two', {startAt: 1.7}),
 		ft(w0(6, 'had already') - 8, 'aw_go'),
 		ft(s0(7), 'hero_two', {startAt: 5.8}),
 		ft(s0(8), 'ds_two'),
