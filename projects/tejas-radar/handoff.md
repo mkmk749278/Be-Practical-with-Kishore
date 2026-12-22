@@ -47,3 +47,12 @@
   up to 16 kHz; one dip (raw time 4:50.5, "the first new jet", -10 dB) lifted with `tools/vo_level_fix.py ... 290.5-290.84`. Made from the MP3 copy (the connector stops at 10 MB):
   **for the film, redo fix and pauses (`vo/timing_film.json`) from the WAV.** Sent to the owner and to Gemini's audio audit.
 - Owner, 22 DEC: "You no need to stop at every step do the best that's it". Carry on through the build without step questions; stop only for paid work and for his approval of the cut and the 4K.
+
+## Build, 22 DEC 2026 (about 4:30 PM IST)
+- Owner approved narration v17 and the enhanced audio. Owner: "You no need to stop at every step do the best that's it": Claude carries the build to the 720p cut; his gates left are the cut and the 4K.
+- **Picture re-cut to PLAYBOOK §10.1a** (`scripts/shot_mix.py`): real 58%, drawn 28% (3% of it the end card), 3D 14%; no picture more than twice.
+- **Heroes on Modal** (`scripts/blender/tejas_radar_hero.py`, 1920x1080, 64 samples, step 1, 2,686 frames, 8.3 s a frame on an L4, about US$5 of free credit).
+  The clips start at the first used frame: nose 0, two 72, beam 276, desk 0, wait 48 (`startAt` in `film.tsx` counts from there). Runs 51039266492, 51039266623, 51039267207, 51039267458, 51039267574.
+  They land in Drive `renders/clips/<shot>_modal.mp4`; copy to `assets/media/clips/hero_<shot>.mp4` and Drive `render-media/clips/`.
+- **Then:** `remotion-render` (film tejas-radar, drive English/tejas-radar, comp tejas, 2/3) -> review-cut checks -> Gemini cut-audit -> the owner.
+- T31 stays open on purpose (release-day check). The mix is in Drive `mix/mix.wav` (-14.0 LUFS).

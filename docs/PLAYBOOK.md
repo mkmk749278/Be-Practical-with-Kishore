@@ -763,7 +763,7 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 - **Real Indian footage and real people at work for at least half the runtime;** our drawn plates (charts, maps,
   cutaways) at most a quarter, never two back to back, always between real shots.
 - **No clip more than twice in a film,** and a second use shows a different moment of it. Check before every render:
-  count each clip in `film.tsx` (`grep -o "'name'" | sort | uniq -c`); a third use is a blocker.
+  run `python3 scripts/shot_mix.py projects/<slug>/remotion` (the shares and every repeat); a third use is a blocker.
 - **Every comparison gets its literal picture:** "a steep ghat road" is a real Indian hill road with vehicles on it, not
   a drawn line (licensed stock first: Pixabay has Sikkim and Ladakh; vlogs are not licensed).
 - **Camera motion is one-way:** eased, monotonic pushes and turns; no swaying, ping-pong or reversing pan loops (sine
@@ -801,6 +801,9 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
   Haven, `scripts/blender/ph_assets.py`) with grime, an HDRI plus a hard key and a cool fill, thin haze so the key draws
   shafts, bevelled edges, depth of field, **keyframed** motion so motion blur works. Test four stills at 640 px first;
   render only the frames the cut uses.
+- **On Modal read the log's `device` line before paying for a full run.** *Why:* OptiX failed to start (22 DEC) and Cycles fell
+  back to the CPU without a word, 115 s a frame on a paid L4; on CUDA the same scene took 8 s. `use_gpu()` now stops
+  instead. Hundreds of small glowing faces: `emission_sampling = "NONE"`, or each one is sampled as a lamp.
 - AgX tone mapping for saturated glows; ambient occlusion only on hero close-ups; grain and vignette in the final pass.
   Labels pinned to 3D points: update the camera matrix before projecting.
 - Real models before procedural ones (Smithsonian, NASA, NIH 3D), licence logged; the viewer's own seat (the run up the
