@@ -57,5 +57,5 @@
 - **Then:** `remotion-render` (film tejas-radar, drive English/tejas-radar, comp tejas, 2/3) -> review-cut checks -> Gemini cut-audit -> the owner.
 - T31 stays open on purpose (release-day check). The mix is in Drive `mix/mix.wav` (-14.0 LUFS).
 - **r01 (22 DEC):** 366.3 s, no flash or freeze, -14.0 LUFS; our review found repeats, empty pages and inner cuts in clips (`review/review.md`). All fixed in **r02** (run 51057193071; one part hung on an apt mirror for 40 min and was redone, the step now has a time limit).
-- **r02 cut audit (Gemini, 22 DEC): FIX**; ten of eleven points confirmed (`review/gemini_cut-audit_check.md`) and fixed in **r03** (run 51075982215), measured and looked at: Doordarshan stutter (25 fps padded to 30) and a half-empty page fixed in **r04**.
-- **Next:** `cut_check.py` and our look at r04 -> the owner's approval of the 720p cut -> 4K once.
+- **r02 cut audit (Gemini, 22 DEC): FIX**; ten of eleven points confirmed (`review/gemini_cut-audit_check.md`) and fixed in **r03** (run 51075982215), measured and looked at: Doordarshan stutter (25 fps padded to 30) and a half-empty page fixed in r04; a glimpse of a second scene at 3:31 fixed in **r05**.
+- **Next:** `cut_check.py` and our look at r05 -> the owner's approval of the 720p cut -> 4K once.
