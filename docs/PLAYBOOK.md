@@ -484,6 +484,15 @@ famous name ("Vande Bharat: built in Bharat, all of it, right?"), let it stand a
 never "you're stupid", and the rest of the belief is honoured with proof. *Why:* the owner's ear: a belief the viewer
 holds is a stronger open loop than a fact they don't know yet.
 
+- **One man, one long conversation** (owner, 22 DEC 2026, after hearing the radar take: "every video feel like stranger to each… missing some feel of
+  human and natural"). When a story touches an earlier film, one passing line after 1:00 remembers it, at the place where a friend would say it, clear to someone who
+  has seen nothing: "We've talked about those jets before. Brand new, with nothing in their tails." Never a recap, never "watch our previous video"; a
+  short shot of the older film goes with it, and the end screen leads there. The line's facts are claims rows. Each film also has one real reaction
+  of Kishore's (a surprise, a dead end, a dry joke), never an invented memory, job, family or feeling: those come only from his own answers. *Why:* Gemini
+  watched eight of our items and read 875 comments: our replies are warmer and funnier than our films, only 18% of top comments speak to Kishore, and viewers join
+  Tejas and Arjun themselves (`projects/channel-research/2026-12-22/`). Nothing is promised as "next" unless it is locked (the carrier film promised a
+  submarine that never came next).
+
 ### 6.2 Words and rhythm
 - **Simple, warm Indian English, English only** (owner, 2026-11-09): pay, money, heat, steel, crack; "about", "but",
   "so". A technical word only when it is the subject, said once with its plain meaning. Lakh, crore, rupees. One idea

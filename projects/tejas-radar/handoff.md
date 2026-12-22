@@ -33,3 +33,5 @@
   human and natural. Ask Gemini to look at other channels too." The take is in Drive `handoff/radar_v15_take1.mp3` (5:04, about 180 words a minute: fast, earlier takes 145 to 160). Gemini watches our films and others
   as an audience (`projects/channel-research/2026-12-22/to_gemini_channel-feel.md`; answer `from_gemini_channel-feel`). No new take until then.
 - Our comments (`scripts/yt_comments.py`: 875 from 246 viewers, 25 on two or more films) went to Gemini too, in Drive `handoff/our_comments.md`; kept out of git.
+- **v16 (vo.txt)** ties the film to the engine and Kaveri films (Gemini's channel-feel report, checked in `projects/channel-research/2026-12-22/gemini_channel-feel_check.md`).
+  Five questions asked to the owner; his answers go in, then he records once. NOT approved.
