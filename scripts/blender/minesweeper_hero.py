@@ -559,8 +559,8 @@ def run_kadhai(a, sc):
         kd.location = (lerp(0.78, 0.162, k), 0.01, 0.0055)
         kd.rotation_euler.z = 0.35 * (1 - k)
         # the pull grows with nearness; the needle swings, overshoots a little and settles
-        near = 0.10 * seg(s, 3.2, 4.6)
-        ts = max(0.0, s - 4.7)
+        near = 0.10 * seg(s, 3.2, 5.0)
+        ts = max(0.0, s - 5.05)
         settle = 1 - math.exp(-1.5 * ts) * math.cos(3.4 * ts) if ts > 0 else 0.0
         nd.rotation_euler.z = -math.radians(68) * (near + (1 - near) * settle) + 0.012 * math.sin(s * 2.1)
         t = f / 684
