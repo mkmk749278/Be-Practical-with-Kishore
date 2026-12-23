@@ -12,7 +12,7 @@ motion" and "short shot" flags were checked frame by frame at full size: dissolv
 | 2:40 | "Visakhapatnam, just at sunset" over a grey sky | sunset grade (tagged illustrative) |
 | 6:38 | "There's something good in this" looked dull and grey | same warm grade |
 | 6:47 | "the boat in the footage is American" showed over a document | label now starts with the boat |
-| 1:48, 5:30 | hull layers are a blank stand-in | the real render, then those blocks again: **blocker until in** |
+| 1:48, 5:30 | hull layers are a blank stand-in | the real render is in (23 DEC ~3:50 PM IST), in r01 |
 
 Kept on purpose: the year wheel comes back at every step of the walk (it is the film's spine); the hall and the dashed
 ship return three times (the idea of the film); "ocean" opens and closes.
