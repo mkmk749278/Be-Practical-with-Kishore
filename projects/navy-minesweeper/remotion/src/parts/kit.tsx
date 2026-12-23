@@ -197,13 +197,13 @@ export const Honesty: React.FC<{text: string}> = ({text}) => (
 
 /** source credit, top-right */
 export const Credit: React.FC<{text: string}> = ({text}) => (
-	<div style={{position: 'absolute', right: 64, top: 56, maxWidth: 900, textAlign: 'right', fontFamily: F.label, fontWeight: 700, fontSize: 28, color: C.dim, background: 'rgba(3,20,28,0.74)', padding: '4px 12px', letterSpacing: 1}}>
+	<div style={{position: 'absolute', right: 64, top: 56, maxWidth: 900, textAlign: 'right', fontFamily: F.label, fontWeight: 700, fontSize: 28, color: C.dim, background: 'rgba(3,20,28,0.95)', padding: '4px 12px', letterSpacing: 1}}>
 		{text}
 	</div>
 );
 
 /** a place and date, spoken: set low-left in the serif, the way a film titles a location (no card, no box) */
-export const Place: React.FC<{at: number; text: string; sub?: string; x?: number; y?: number; warm?: boolean; scrim?: boolean}> = ({at, text, sub, x = 190, y = 820, warm, scrim}) => {
+export const Place: React.FC<{at: number; text: string; sub?: string; x?: number; y?: number; warm?: boolean; scrim?: boolean}> = ({at, text, sub, x = 190, y = 690, warm, scrim}) => {
 	const f = useCurrentFrame();
 	const o = tw(f, at, at + 18, 0, 1, ez.arrive);
 	const ls = tw(f, at, at + 60, 14, 6, ez.arrive);

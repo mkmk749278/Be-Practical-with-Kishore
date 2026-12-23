@@ -1,7 +1,7 @@
 import React from 'react';
 import type {Overlay, Part, Shot} from '../Film';
 import {Count, Label, Place} from '../parts/kit';
-import {Bucket, Call, Compare, Deal, Doc, EndCard, Form, Gulf, HallShip, Ledger, type LP, MagMine, Outside, Print, Shock, Slip, SubscribePill, Walk, Words} from '../parts/made';
+import {Bucket, Call, Compare, Deal, Doc, EndCard, Form, Gulf, HallShip, Ledger, type LP, MagMine, Outside, Print, Riga, Shock, Slip, SubscribePill, Walk, Words} from '../parts/made';
 import {C} from '../theme';
 import {DURATION, s0, s1, w0} from '../timing';
 import {ft, ILLV, lab, mk, rel} from './common';
@@ -25,10 +25,10 @@ const mine: Part = {
 	],
 	overlays: [
 		o(w0(6, 'special') - 6, s0(7) - 6, low(w0(6, 'special') - 6, 'A MINE-HUNTING SHIP', 'this one is Australia’s')),
-		o(w0(7, 'India'), s0(8) - 6, <><Label at={w0(7, 'India')} text="INDIA’S NAVY" x={190} y={560} size={66} /><Label at={w0(7, 'even') - 4} text="0" x={190} y={670} size={210} color={C.oursLit} /></>),
+		o(w0(7, 'India'), s0(8) - 6, <><Label at={w0(7, 'India')} text="INDIA’S NAVY" x={190} y={490} size={66} /><Label at={w0(7, 'even') - 4} text="0" x={190} y={598} size={210} color={C.oursLit} /></>),
 		o(w0(8, 'Goa'), w0(8, 'hall') - 14, <Place at={w0(8, 'Goa')} text="Goa" />),
-		o(w0(9, 'six') - 20, s0(10) - 6, <Label at={w0(9, 'six') - 20} text="OPEN SINCE 2020" x={960} y={905} size={62} align="center" color={C.oursLit} />),
-		o(s0(11), s0(12) - 12, <Label at={s0(11)} text="WHERE’S THE SHIP?" x={190} y={745} size={92} color={C.oursLit} />),
+		o(w0(9, 'six') - 20, s0(10) - 6, <Label at={w0(9, 'six') - 20} text="OPEN SINCE 2020" x={960} y={765} size={62} align="center" color={C.oursLit} />),
+		o(s0(11), s0(12) - 40, <Label at={s0(11)} text="WHERE’S THE SHIP?" x={190} y={725} size={92} color={C.oursLit} />),
 	],
 };
 
@@ -41,9 +41,9 @@ const kitchen: Part = {
 		ft(s0(17), 'tanker', {tag: ILLV}),
 		ft(s0(18), 'us_deck2', {tag: ILLV}),
 		ft(w0(18, 'spent') - 8, 'us_float', {tag: ILLV}),
-		ft(s0(19) - 10, 'au_dive', {tag: ILLV}),
+		ft(s0(19) - 10, 'us_men', {tag: ILLV}),
 		ft(s0(20) - 10, 'us_board', {tag: ILLV}),
-		ft(s0(21), 'jalebi', {tag: ILLV}),
+		ft(s0(21), 'gascarrier', {tag: ILLV, from: [1.25, 0, 0], to: [1.4, 0, 0]}),
 		ft(s0(22), 'us_wake', {tag: ILLV}),
 		ft(w0(22, 'smaller') - 8, 'us_reel', {tag: ILLV}),
 		ft(s0(23), 'ng_side', {tag: ILLV}),
@@ -57,7 +57,7 @@ const kitchen: Part = {
 		o(w0(21, 'more'), s0(22) - 6, low(w0(21, 'more'), 'GAS FROM MORE COUNTRIES')),
 		o(w0(22, 'clip'), s0(23) - 6, low(w0(22, 'clip'), 'CLIP-ON SWEEPS: INDIA HAS THEM', 'the gear shown is American')),
 		o(w0(23, 'ship'), s0(24) - 14, low(w0(23, 'ship'), 'A SHIP BUILT FOR THE JOB', 'this one is Dutch')),
-		o(s0(24), s0(25) - 14, <Label at={s0(24)} text="INDIA: 0" x={190} y={690} size={150} color={C.oursLit} />),
+		o(s0(24), s0(25) - 25, <Label at={s0(24)} text="INDIA: 0" x={190} y={660} size={150} color={C.oursLit} />),
 	],
 };
 
@@ -92,7 +92,7 @@ const w39 = s0(39) - 14;
 const back: Part = {
 	shots: [
 		ft(s0(38) - 14, 'keys', {tag: ILLV}),
-		mk(w39, 'walk0', (d) => <Walk dur={d} far path={[[rel(w0(39, 'backwards'), w39) - 20, 2026], [rel(w0(39, 'one year'), w39) + 24, 2023], [rel(w0(39, 'until'), w39) + 6, 2020], [rel(w0(39, 'where'), w39) + 12, 2019]]} />, {tag: ''}),
+		mk(w39, 'walk0', (d) => <Walk dur={d} far path={[[rel(w0(39, 'backwards'), w39) - 20, 2026], [rel(w0(39, 'time'), w39) + 24, 2023]]} />, {tag: ''}),
 		ft(s0(40), 'walk', {tag: ILLV}),
 		mk(s0(41) - 40, 'walk1', (d) => <Walk dur={d} path={[[0, 2023], [rel(w0(41, 'twenty'), s0(41) - 40), 2020]]} />, {tag: ''}),
 		mk(s0(42), 'call', (d) => <Call dur={d} clip="hero_hall" />),
@@ -106,35 +106,34 @@ const back: Part = {
 		mk(s0(49), 'kozsea', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1300} z={[1.02, 1.14]} />, cap(NAVY)),
 	],
 	overlays: [
-		o(w0(42, 'video'), s0(43) - 6, <Label at={w0(42, 'video')} text="OPENED ONLINE · JULY 2020" x={960} y={905} size={60} align="center" color={C.oursLit} />),
-		o(w0(46, 'thirteen') - 20, s0(47) - 6, <Count a={w0(46, 'thirteen') - 20} b={w0(46, 'crore')} from={9000} to={13000} prefix="₹" unit="CRORE+" x={190} y={690} size={120} sub="ships on order at Goa Shipyard" />),
-		o(w0(47, 'underused'), s0(48) - 26, <Label at={w0(47, 'underused') - 6} text="THE HALL’S GEAR: UNDERUSED" x={960} y={905} size={60} align="center" color={C.oursLit} />),
-		o(w0(49, 'too'), s0(50) - 6, <Label at={w0(49, 'too') - 10} text="RETIRED TOO EARLY?" x={960} y={905} size={66} align="center" />),
+		o(w0(42, 'video'), s0(43) - 6, <Label at={w0(42, 'video')} text="OPENED ONLINE · JULY 2020" x={960} y={765} size={60} align="center" color={C.oursLit} />),
+		o(w0(46, 'more'), s0(47) - 6, <Count a={w0(46, 'more')} b={w0(46, 'thirteen') + 6} from={9000} to={13000} prefix="₹" unit="CRORE+" x={190} y={640} size={120} sub="ships on order at Goa Shipyard" />),
+		o(w0(47, 'underused'), s0(48) - 26, <Label at={w0(47, 'underused') - 6} text="THE HALL’S GEAR: UNDERUSED" x={960} y={765} size={60} align="center" color={C.oursLit} />),
+		o(w0(49, 'too'), s0(50) - 6, <Label at={w0(49, 'too') - 10} text="RETIRED TOO EARLY?" x={960} y={765} size={66} align="center" />),
 	],
 };
 
 const sunset: Part = {
 	shots: [
-		ft(s0(50) - 20, 'walk', {tag: ILLV, startAt: 1.4, from: [1.16, 0, 0], to: [1.26, 0, 0]}),
+		ft(s0(50) - 20, 'seaset', {tag: ILLV}),
 		mk(s0(51), 'walk3', (d) => <Walk dur={d} no={[2020]} path={[[0, 2019]]} z={[1.05, 1.12]} />, {tag: ''}),
 		ft(s0(52), 'vizag', {tag: ILLV, grade: 'sunset'}),
 		mk(s0(53) - 16, 'kozport', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.0, 1.1]} />, cap(NAVY)),
 		mk(s0(54), 'kozport2', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.55, 1.68]} ox="62% 45%" rot={0} />, cap(NAVY)),
 		mk(s0(55), 'kozsea2', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1450} z={[1.3, 1.16]} rot={0.8} />, cap(NAVY)),
-		mk(w0(55, 'Riga') - 10, 'kozport3', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.25, 1.36]} ox="30% 40%" rot={0.5} />, cap(NAVY)),
+		mk(w0(55, 'Riga') - 10, 'riga', (d) => <Riga dur={d} at={14} />),
 		ft(s0(57), 'dusk', {tag: ILLV}),
 		mk(s0(58) - 30, 'walkno2', (d) => <Walk dur={d} no={[2020]} path={[[0, 2019]]} noAt={{2019: 30 + 12}} />, {tag: ''}),
 		mk(s0(60) - 10, 'kozsea3', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1300} z={[1.04, 1.12]} rot={-0.6} />, cap(NAVY)),
-		ft(s0(61), 'goa2', {tag: ILLV}),
+		ft(s0(61), 'vizag', {tag: ILLV, grade: 'sunset', startAt: 2.2, from: [1.5, -120, -40], to: [1.62, -150, -50]}),
 		ft(s0(62), 'clear', {tag: ILLV}),
 	],
 	overlays: [
-		o(s0(51), s0(52) - 6, <Label at={s0(51)} text="APRIL" x={960} y={885} size={84} align="center" color={C.oursLit} />),
+		o(s0(51), s0(52) - 6, <Label at={s0(51)} text="APRIL" x={960} y={690} size={84} align="center" color={C.oursLit} />),
 		o(s0(52), s0(53) - 22, <Place at={s0(52)} text="Visakhapatnam" sub="13 APRIL 2019" scrim />),
-		o(w0(53, 'last'), s0(54) - 6, <Label at={w0(53, 'last')} text="INS KOZHIKODE · INDIA’S LAST MINESWEEPER" x={960} y={905} size={56} align="center" />),
+		o(w0(53, 'last'), s0(54) - 6, <Label at={w0(53, 'last')} text="INS KOZHIKODE · INDIA’S LAST MINESWEEPER" x={960} y={765} size={56} align="center" />),
 		o(w0(54, 'Commodore'), s0(55) - 6, <Label at={w0(54, 'Commodore')} text="COMMODORE SAMIR ADVANI (RETD.)" sub="her first captain · a guest that evening" x={190} y={745} size={60} />),
-		o(w0(55, 'Riga'), s0(57) - 6, <Label at={w0(55, 'Riga')} text="JOINED THE NAVY AT RIGA, 1988" x={960} y={905} size={58} align="center" color={C.oursLit} />),
-		o(w0(60, 'Thirty'), s0(61) - 6, <Count a={w0(60, 'Thirty')} b={w0(60, 'life')} from={1} to={30} unit="YEARS OF SERVICE" x={960} y={885} align="center" size={100} />),
+		o(s0(60) - 10, s0(61) - 6, <Count a={s0(60) - 40} b={w0(60, 'Thirty') + 8} from={1} to={30} unit="YEARS OF SERVICE" x={960} y={735} align="center" size={100} />),
 		o(w0(62, 'next'), s0(63) - 40, low(w0(62, 'next'), 'WHERE IS THE NEXT ONE?', undefined, C.oursLit)),
 	],
 };
@@ -146,13 +145,13 @@ const deal: Part = {
 		mk(dA, 'deal1', (d) => <Deal dur={d} rows={[{side: 0, at: rel(w0(65, 'twelve'), dA), big: '12 ships'}, {side: 0, at: rel(w0(65, 'learn'), dA), big: 'the know-how', sub: 'how to make them itself'}]} />, {tag: ''}),
 		ft(s0(66), 'busan2', {tag: ILLV}),
 		mk(s0(67), 'deal2', (d) => <Deal dur={d} rows={[{side: 0, at: 0, big: '12 ships'}, {side: 0, at: 0, big: 'the know-how', sub: 'how to make them itself'}, {side: 1, at: rel(w0(67, 'billion'), s0(67)), big: '$1 billion+', sub: 'for design and know-how', color: C.theirs}, {side: 1, at: rel(w0(68, 'rights'), s0(67)) - 14, big: 'No to the rights terms', color: C.red}]} />, {tag: 'AS TOLD BY AN INDIAN OFFICIAL'}),
-		ft(s0(69), 'files', {tag: ILLV}),
+		ft(s0(69), 'archive', {tag: ILLV}),
 		mk(s0(70), 'deal3', (d) => <Deal dur={d} endAt={rel(w0(70, 'end'), s0(70))} penAt={rel(w0(71, 'signed') - 40, s0(70))} rows={[{side: 0, at: -20, big: '12 ships'}, {side: 0, at: -20, big: 'the know-how', sub: 'how to make them itself'}, {side: 1, at: -20, big: '$1 billion+', sub: 'for design and know-how', color: C.theirs}, {side: 1, at: -20, big: 'No to the rights terms', color: C.red}]} />, {tag: 'AS TOLD BY AN INDIAN OFFICIAL'}),
 		mk(s0(73) - 22, 'walk5', (d) => <Walk dur={d} no={[2020, 2019]} path={[[0, 2018]]} noAt={{2018: rel(s0(74), s0(73) - 22)}} />, {tag: ''}),
 		mk(s0(75) - 14, 'kozgrey', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.14, 1.02]} grey={[rel(w0(75, 'retiring'), s0(75) - 14) - 70, rel(w0(75, 'retiring'), s0(75) - 14) + 20]} />, cap(NAVY)),
 	],
 	overlays: [
-		o(s0(64), s0(65) - 6, <Label at={s0(64)} text="JANUARY" x={960} y={885} size={84} align="center" color={C.oursLit} />),
+		o(s0(64), s0(65) - 6, <Label at={s0(64)} text="JANUARY" x={960} y={690} size={84} align="center" color={C.oursLit} />),
 		o(w0(66, 'Korean'), s0(67) - 6, low(w0(66, 'Korean'), 'KANGNAM, SOUTH KOREA', 'the only company left at the table', C.theirsLit)),
 		o(w0(69, 'side'), s0(70) - 6, low(w0(69, 'side'), 'KANGNAM’S SIDE: NOT FOUND')),
 	],
@@ -162,7 +161,7 @@ const paper: Part = {
 	shots: [
 		mk(s0(76) - 40, 'walk6', (d) => <Walk dur={d} no={[2020, 2019, 2018]} path={[[8, 2018], [rel(w0(76, 'seventeen'), s0(76) - 40) + 6, 2017]]} />, {tag: ''}),
 		mk(s0(77), 'sc25', (d) => <Doc dur={d} k="sc25" ats={[rel(w0(78, 'One'), s0(77)), rel(w0(78, 'almost'), s0(77))]} from={[0.5, 0.5, 1250]} to={[0.505, 0.33, 1850]} />, cap('PARLIAMENT: DEFENCE COMMITTEE, 25TH REPORT')),
-		ft(s0(79) - 14, 'files', {tag: ILLV, startAt: 1.6, from: [1.2, 0, 0], to: [1.3, 0, 0]}),
+		ft(s0(79) - 14, 'paperstack', {tag: ILLV}),
 		mk(s0(80), 'walk7', (d) => <Walk dur={d} no={[2020, 2019, 2018]} path={[[8, 2017], [rel(w0(80, 'fourteen'), s0(80)), 2014]]} />, {tag: ''}),
 		mk(s0(81), 'slip', (d) => <Slip dur={d} date="2014 · THE DEFENCE MINISTER’S REASON" lines={[{at: rel(w0(81, 'agents'), s0(81)) - 6, t: 'Agents were named in the deal'}, {at: rel(w0(81, 'rules'), s0(81)), t: 'Our rules don’t allow agents', color: C.red}]} />, {tag: 'WHAT HE SAID, IN OUR WORDS'}),
 		ft(s0(82) - 20, 'burner', {tag: ILLV}),
@@ -171,9 +170,9 @@ const paper: Part = {
 		mk(s0(85), 'kozgrey2', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1450} z={[1.1, 1.2]} rot={0.6} grey={[20, 100]} />, cap(NAVY)),
 	],
 	overlays: [
-		o(w0(78, 'One') + 4, s0(79) - 20, <Label at={w0(78, 'no decision')} text="ALMOST A YEAR · NO DECISION" x={960} y={905} size={62} align="center" color={C.oursLit} />),
-		o(w0(80, 'called'), s0(81) - 6, <Label at={w0(80, 'called')} text="EARLIER KANGNAM DEAL: CALLED OFF" x={960} y={905} size={60} align="center" color={C.redLit} />),
-		o(w0(83, 'Burn'), s0(84) - 20, <Words at={w0(83, 'Burn')} text="“Burn your tongue on hot milk once, and you’ll blow even on buttermilk.”" quote size={84} />),
+		o(w0(78, 'One') + 4, s0(79) - 20, <Label at={w0(78, 'no decision')} text="ALMOST A YEAR · NO DECISION" x={960} y={765} size={62} align="center" color={C.oursLit} />),
+		o(w0(80, 'called'), s0(81) - 6, <Label at={w0(80, 'called')} text="EARLIER KANGNAM DEAL: CALLED OFF" x={960} y={690} size={60} align="center" color={C.redLit} />),
+		o(w0(83, 'Burn'), s0(84) - 20, <Words at={w0(83, 'Burn')} text="“Burn your tongue on hot milk once, and you’ll blow even on buttermilk.”" quote size={84} y={630} />),
 	],
 };
 
@@ -185,18 +184,18 @@ const crack: Part = {
 		mk(s0(91) - 18, 'walk9', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} path={[[0, 2010]]} here={2010} z={[1.04, 1.12]} />, {tag: ''}),
 		ft(s0(92) - 14, 'marigold', {tag: ILLV}),
 		ft(w0(92, 'other family') - 8, 'wedhands', {tag: ILLV}),
-		ft(s0(93) - 20, 'nn_out', {tag: ILLV}),
+		ft(s0(93) - 20, 'nn_out', {tag: ILLV + ' · A FOREIGN YARD'}),
 		ft(s0(94), 'el_lay2', {tag: ILLV}),
 		mk(s0(95) - 14, 'walk10', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} path={[[0, 2010]]} here={2010} z={[1, 1.1]} />, {tag: ''}),
 		ft(s0(97), 'binders', {tag: ILLV}),
 	],
 	overlays: [
-		o(s0(87), s0(88) - 22, <Label at={s0(87)} text="OCTOBER" x={960} y={885} size={84} align="center" color={C.oursLit} />),
-		o(w0(88, 'four'), s0(89) - 6, <Label at={w0(88, 'four')} text="₹400 CRORE FOR THE HALL" x={960} y={905} size={66} align="center" color={C.oursLit} />),
+		o(s0(87), s0(88) - 22, <Label at={s0(87)} text="OCTOBER" x={960} y={690} size={84} align="center" color={C.oursLit} />),
+		o(w0(88, 'four'), s0(89) - 6, <Label at={w0(88, 'four')} text="₹400 CRORE FOR THE HALL" x={960} y={765} size={66} align="center" color={C.oursLit} />),
 		o(w0(92, 'booked'), w0(92, 'other family') - 12, low(w0(92, 'booked'), 'THE HALL: BOOKED', undefined, C.oursLit)),
 		o(w0(92, 'said') - 20, s0(93) - 26, low(w0(92, 'said') - 20, 'THE OTHER FAMILY: NO “YES” YET')),
 		o(w0(94, 'good'), s0(95) - 20, low(w0(94, 'good'), 'SIGNED IN TIME? “GOOD PLANNING”')),
-		o(w0(95, 'finger') - 10, s0(97) - 6, <Label at={w0(95, 'finger') - 10} text="LOST HERE" sub="our reading, not a verdict" x={960} y={865} size={84} align="center" color={C.oursLit} />),
+		o(w0(95, 'finger') - 10, s0(97) - 6, <Label at={w0(95, 'finger') - 10} text="LOST HERE" sub="our reading, not a verdict" x={960} y={690} size={84} align="center" color={C.oursLit} />),
 		o(w0(97, 'one'), s0(98) - 6, low(w0(97, 'one'), 'NO ONE VILLAIN')),
 	],
 };
@@ -207,7 +206,7 @@ const forward: Part = {
 		mk(s0(98), 'hallship2', (d) => <HallShip dur={d} hallAt={rel(w0(98, 'money'), s0(98))} shipAt={rel(s0(99), s0(98))} hall="A BUILDING" hallSub="the part we knew" ship="THE HULL" shipSub="the part we didn’t" />),
 		ft(w0(99, 'how') - 8, 'el_roll2', {tag: ILLV}),
 		mk(s0(100) - 40, 'walkfwd', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} here={2023} path={[[40, 2010], [rel(w0(100, 'this is'), s0(100) - 40) + 30, 2023]]} />, {tag: ''}),
-		mk(s0(101) - 14, 'rfi1', (d) => <Doc dur={d} k="rfi1" ats={[rel(w0(101, 'asked'), s0(101)), rel(w0(101, 'twelve'), s0(101))]} from={[0.5, 0.42, 1200]} to={[0.5, 0.15, 2000]} move={[30, 330]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
+		mk(s0(101) - 14, 'rfi1', (d) => <Doc dur={d} k="rfi1" ats={[rel(w0(101, 'asked'), s0(101)), rel(w0(101, 'twelve'), s0(101))]} from={[0.5, 0.42, 1200]} to={[0.5, 0.12, 2000]} move={[30, 330]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
 		ft(s0(102), 'hero_layers', {startAt: 3}),
 		mk(s0(103) - 26, 'rfi10', (d) => <Doc dur={d} k="rfi10" ats={[rel(s0(103), s0(103) - 26) + 8, 9999]} from={[0.5, 0.42, 1500]} to={[0.5, 0.34, 1900]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
 		mk(c104, 'compare', (d) => <Compare dur={d} lenAt={rel(w0(104, 'eighty'), c104) - 6} wtAt={rel(w0(105, 'weighs'), c104)} />, {tag: 'OUR CALCULATION · DRAWN TO ONE SCALE'}),
@@ -216,8 +215,8 @@ const forward: Part = {
 		mk(s0(108) - 14, 'steel2', (d) => <MagMine dur={d} kind="steel" boomAt={rel(w0(109, 'mine'), s0(108) - 14)} />),
 	],
 	overlays: [
-		o(w0(101, 'hundred') - 6, s0(102) - 6, <Label at={w0(101, 'hundred') - 6} text="115 PAGES" x={960} y={905} size={72} align="center" color={C.oursLit} />),
-		o(w0(106, 'steel') - 6, s0(107) - 26, <Label at={w0(106, 'steel') - 6} text="THE HULL: STEEL" x={960} y={905} size={80} align="center" color={C.theirsLit} />),
+		o(w0(101, 'hundred') - 6, s0(102) - 6, <Label at={w0(101, 'hundred') - 6} text="115 PAGES" x={960} y={765} size={72} align="center" color={C.oursLit} />),
+		o(w0(106, 'steel') - 6, s0(107) - 26, <Label at={w0(106, 'steel') - 6} text="THE HULL: STEEL" x={960} y={765} size={80} align="center" color={C.theirsLit} />),
 	],
 };
 
@@ -235,7 +234,8 @@ const outside: Part = {
 		ft(s0(118) - 20, 'cranes', {tag: ILLV}),
 		mk(s0(119), 'rfi1b', (d) => <Doc dur={d} k="rfi1" ats={[rel(w0(119, 'first'), s0(119)) - 20, 9999]} from={[0.52, 0.14, 1900]} to={[0.52, 0.06, 2700]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
 		mk(s0(120) - 12, 'slip2', (d) => <Slip dur={d} date="DECEMBER 2026 · ONE NEWSPAPER" tilt={0.8} lines={[{at: rel(w0(120, 'real'), s0(120)), t: 'The real tender has gone out'}, {at: rel(w0(121, 'looked'), s0(120)), t: 'What’s in it? We couldn’t find it', hand: true, color: C.red}]} />, {tag: ''}),
-		mk(s0(122) - 20, 'form', (d) => <Form dur={d} at={rel(w0(122, 'one line'), s0(122) - 20)} />),
+		ft(s0(122) - 20, 'gs_name', {from: [1.2, 0, 30], to: [1.32, 0, 50]}),
+		mk(w0(122, 'look') - 6, 'form', (d) => <Form dur={d} at={rel(w0(122, 'one line'), w0(122, 'look') - 6)} />),
 	],
 	overlays: [
 		o(w0(113, 'nobody') - 10, s0(114) - 20, low(w0(113, 'nobody') - 10, 'NOBODY ON BOARD', undefined, C.oursLit)),
@@ -253,7 +253,7 @@ const L: LP[] = [ // as our Tejas radar film left the list (projects/channel-res
 const c128 = s0(128);
 const close: Part = {
 	shots: [
-		ft(s0(124) - 24, 'ng_sun', {tag: ILLV, grade: 'sunset'}),
+		ft(s0(124) - 24, 'ng_sun', {tag: ILLV + ' · A DUTCH SHIP', grade: 'sunset'}),
 		ft(s0(125), 'us_far', {tag: ILLV}),
 		mk(s0(126) - 16, 'ar66', (d) => <Doc dur={d} k="ar66" ats={[rel(w0(126, 'boat'), s0(126)) - 10]} from={[0.7, 0.7, 1900]} to={[0.76, 0.825, 3300]} />, cap('GOA SHIPYARD, ANNUAL REPORT 2025-26')),
 		ft(w0(126, 'for our') - 8, 'us_usv3', {tag: ILLV}),
@@ -262,12 +262,12 @@ const close: Part = {
 		mk(s0(130) - 8, 'ledger', (d) => <Ledger dur={d} heads={[0, 6, 12]} parts={[...L, {name: 'Minesweeper', sub: 'the hall is ready', col: 0, at: rel(w0(130, 'this one'), s0(130) - 8), flash: rel(w0(130, 'stays'), s0(130) - 8)}]} />, {tag: ''}),
 		ft(s0(131) - 24, 'ocean', {startAt: 0.6, from: [1.12, 0, 0], to: [1.2, 0, 0]}),
 		ft(s0(133) - 14, 'hero_hall', {startAt: 0.2}),
-		ft(s0(134) - 30, 'ng_away', {tag: ILLV}),
+		ft(s0(134) - 30, 'ng_away', {tag: ILLV + ' · A DUTCH SHIP'}),
 		mk(s0(135) - 18, 'end', (d) => <EndCard dur={d} sayAt={rel(s0(136), s0(135) - 18)} cardAt={rel(s1(136), s0(135) - 18) + 24} />, {tag: '', hard: false}),
 	],
 	overlays: [
 		o(w0(125, 'nobody'), s0(126) - 22, low(w0(125, 'nobody'), 'NOBODY HAS TO SAIL OVER THE MINE', undefined, C.oursLit)),
-		o(w0(126, 'for our') + 6, s0(127) - 30, <Label at={w0(126, 'for our') + 6} text="GOA’S PROTOTYPE: A BOAT WITH NO CREW" sub="the boat in the footage is American" x={190} y={850} size={56} color={C.oursLit} />),
+		o(w0(126, 'for our') + 6, s0(127) - 30, <Label at={w0(126, 'for our') + 6} text="GOA’S PROTOTYPE: A BOAT WITH NO CREW" sub="the boat in the footage is American" x={190} y={715} size={56} color={C.oursLit} />),
 		o(w0(127, 'Tejas'), c128 - 6, low(w0(127, 'Tejas'), 'TEJAS RADAR: MADE, WAITING', undefined, C.oursLit)),
 		o(s0(134), s0(134) + 210, <SubscribePill at={s0(134)} press={w0(134, 'find')} />),
 	],

@@ -293,8 +293,8 @@ export const Gulf: React.FC<{dur: number; pctAt: number; ringAt: number; out?: n
 				<Txt at={10} x={P([57.2, 29.6])[0]} y={P([57.2, 29.6])[1]} text="IRAN" size={50} color="#efe9cf" ls={8} />
 				<Txt at={10} x={P([74.6, 23.2])[0]} y={P([74.6, 23.2])[1]} text="INDIA" size={56} color="#fff" ls={8} />
 			</div>
-			<div style={{opacity: tw(f, pctAt - 8, pctAt + 10, 0, 1, ez.arrive), position: 'absolute', left: 190, top: 690}}>
-				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 190, lineHeight: 0.95, color: C.oursLit, textShadow: '0 8px 40px rgba(0,0,0,0.7)'}}>{Math.round(tw(f, pctAt - 8, pctAt + 46, 40, 90, ez.sweep))}%</div>
+			<div style={{opacity: tw(f, pctAt - 46, pctAt - 26, 0, 1, ez.arrive), position: 'absolute', left: 190, top: 570}}>
+				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 190, lineHeight: 0.95, color: C.oursLit, textShadow: '0 8px 40px rgba(0,0,0,0.7)'}}>{Math.round(tw(f, pctAt - 46, pctAt + 6, 40, 90, ez.sweep))}%</div>
 				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 46, color: C.ink, background: C.glass, padding: '4px 16px', whiteSpace: 'nowrap'}}>OF INDIA’S IMPORTED COOKING GAS</div>
 				<div style={{display: 'inline-block', marginTop: 6, fontFamily: F.label, fontWeight: 700, fontSize: 36, color: C.dim, background: C.glass, padding: '2px 16px', whiteSpace: 'nowrap'}}>before this year’s trouble</div>
 			</div>
@@ -304,6 +304,35 @@ export const Gulf: React.FC<{dur: number; pctAt: number; ringAt: number; out?: n
 };
 
 /** the opening by video call: the hall in one window, empty chairs of light in the others */
+/** where she joined the Navy: the Baltic, today's borders, one pin on Riga */
+export const Riga: React.FC<{dur: number; at: number}> = ({dur, at}) => {
+	const f = useCurrentFrame();
+	const {land, lva, x, y} = useMemo(() => {
+		const pr = geoMercator().center([25, 57.6]).scale(2900).translate([960, 540]);
+		const gp = geoPath(pr);
+		const keep = ['SWE', 'FIN', 'EST', 'LTU', 'RUS', 'BLR', 'POL', 'NOR', 'DNK', 'DEU', 'ALD'];
+		const [px, py] = pr([24.1, 56.95]) as [number, number];
+		return {land: WORLD.features.filter((g) => keep.includes(g.properties.iso)).map((g) => gp(g) ?? ''), lva: WORLD.features.filter((g) => g.properties.iso === 'LVA').map((g) => gp(g) ?? ''), x: px, y: py};
+	}, []);
+	const k = tw(f, at, at + 26, 0, 1, ez.arrive);
+	return (
+		<AbsoluteFill style={{background: 'radial-gradient(ellipse 1400px 900px at 50% 45%, #14607a 0%, #0a3a4c 60%, #052029 100%)', overflow: 'hidden'}}>
+			<AbsoluteFill style={{transform: `scale(${tw(f, 0, dur, 1.02, 1.2, ez.lin)})`, transformOrigin: `${x}px ${y}px`}}>
+				<svg width={1920} height={1080} style={{overflow: 'visible'}}>
+					{land.map((d, i) => <path key={i} d={d} fill="#7f7a5f" stroke="#c6bf9c" strokeOpacity={0.5} strokeWidth={1.6} />)}
+					{lva.map((d, i) => <path key={i} d={d} fill="#a59c74" stroke="#efe9cf" strokeWidth={2.5} />)}
+					<circle cx={x} cy={y} r={17 * k} fill={C.oursLit} stroke="#0a2a36" strokeWidth={4} />
+					<circle cx={x} cy={y} r={17 + ((f * 0.7) % 50)} fill="none" stroke={C.oursLit} strokeWidth={5} opacity={k * (1 - ((f * 0.7) % 50) / 50)} />
+				</svg>
+			</AbsoluteFill>
+			<div style={{position: 'absolute', left: x + 60, top: y - 130, opacity: k}}>
+				<div style={{display: 'inline-block', fontFamily: F.label, fontWeight: 800, fontSize: 110, lineHeight: 1.1, color: C.oursLit, background: C.glass, padding: '0 24px'}}>RIGA, 1988</div>
+				<div><span style={{display: 'inline-block', marginTop: 8, fontFamily: F.label, fontWeight: 700, fontSize: 44, color: C.ink, background: C.glass, padding: '4px 18px', whiteSpace: 'nowrap'}}>INS Kozhikode joins the Navy</span></div>
+				<div><span style={{display: 'inline-block', marginTop: 6, fontFamily: F.label, fontWeight: 700, fontSize: 34, color: C.dim, background: C.glass, padding: '2px 18px', whiteSpace: 'nowrap'}}>then in the Soviet Union, today in Latvia</span></div>
+			</div>
+		</AbsoluteFill>
+	);
+};
 export const Call: React.FC<{dur: number; clip: string}> = ({dur, clip}) => {
 	const f = useCurrentFrame();
 	const s = useSpring(0, 110, 18);
