@@ -1,0 +1,73 @@
+# name	source (assets/)	start	end	crop	note (each use <= 4.8 s of source)
+au_ship	footage/01_HOK8J8UTQ94.mp4	0.1	3.0		Defence Australia: HMAS Gascoyne, a plastic-hulled minehunter
+au_scr	footage/01_HOK8J8UTQ94.mp4	5.6	10.4		Defence Australia: sonar room
+au_dive	footage/01_HOK8J8UTQ94.mp4	48.4	51.5		Defence Australia: a clearance diver in bubbles
+au_dive2	footage/01_HOK8J8UTQ94.mp4	56.0	58.6		Defence Australia: two divers
+au_rib	footage/01_HOK8J8UTQ94.mp4	23.8	26.5		Defence Australia: divers and their boat
+au_rov	footage/01_HOK8J8UTQ94.mp4	37.2	40.4		Defence Australia: mine-disposal robot on deck
+au_crew	footage/01_HOK8J8UTQ94.mp4	74.8	77.2		Defence Australia: crew on deck
+ng_side	footage/03_sZE34UnPhxg.mp4	70.2	75.0		Naval Group: the Dutch ship Vlissingen (M840), side
+ng_low	footage/03_sZE34UnPhxg.mp4	64.6	69.3		Naval Group: M840 at sea
+ng_boat	footage/03_sZE34UnPhxg.mp4	61.0	64.0		Naval Group: a crewless boat leaves M840
+ng_top	footage/03_sZE34UnPhxg.mp4	89.8	93.5		Naval Group: M840 from above
+ng_door	footage/03_sZE34UnPhxg.mp4	94.2	98.9		Naval Group: the boat bay closes
+ng_away	footage/03_sZE34UnPhxg.mp4	118.0	122.8		Naval Group: M840 sails on
+ng_sun	footage/03_sZE34UnPhxg.mp4	57.2	60.4		Naval Group: M840 against the light
+nn_door	footage/02_5U_LllZCvew.mp4	241.8	244.4	1690:950:0:130	Naval News: M840 afloat, seen through the hall door
+nn_out	footage/02_5U_LllZCvew.mp4	223.7	227.6	1690:950:0:130	Naval News: M840 leaves its building hall
+nn_men	footage/02_5U_LllZCvew.mp4	228.1	231.0	1690:950:0:130	Naval News: workers under the hull
+nn_tug	footage/02_5U_LllZCvew.mp4	271.7	274.8	1690:950:0:130	Naval News: tugs and the hull
+el_cloth	footage/05_BXL6CAjwyFc.mp4	168.5	170.9	1440:810:240:0	Elan Yachts: glass cloth
+el_roll	footage/05_BXL6CAjwyFc.mp4	134.2	138.8	1440:810:240:0	Elan Yachts: resin rolled into cloth
+el_roll2	footage/05_BXL6CAjwyFc.mp4	139.2	142.4	1440:810:240:0	Elan Yachts: a worker with a roller
+el_hull	footage/05_BXL6CAjwyFc.mp4	366.2	369.9	1440:810:240:0	Elan Yachts: a crew inside a hull
+el_lay	footage/05_BXL6CAjwyFc.mp4	374.4	377.8	1440:810:240:0	Elan Yachts: laying cloth on a hull wall
+el_lay2	footage/05_BXL6CAjwyFc.mp4	356.6	361.2	1440:810:240:0	Elan Yachts: cloth fixed to a hull wall
+el_blue	footage/05_BXL6CAjwyFc.mp4	96.7	101.4	1440:810:240:0	Elan Yachts: a hull under vacuum film
+el_resin	footage/05_BXL6CAjwyFc.mp4	184.1	186.6	1440:810:240:0	Elan Yachts: resin drawn in
+us_wake	footage/dvids/1021674.mp4	3.3	8.1		US Navy: a sweep float
+us_deck	footage/dvids/1021674.mp4	21.9	24.6		US Navy: sweep gear on deck
+us_deck2	footage/dvids/1021674.mp4	17.2	21.6		US Navy: a sailor hauls a line
+us_float	footage/dvids/1021674.mp4	38.2	43.0		US Navy: a float runs out
+us_reel	footage/dvids/1021674.mp4	67.8	72.0		US Navy: the sweep cable reel
+us_board	footage/dvids/1021674.mp4	61.6	66.4		US Navy: a sweep board in low sun
+us_fox	footage/dvids/373099.mp4	4.4	9.2	1010:568:7:4	US Navy: Sea Fox robot
+us_fox2	footage/dvids/373099.mp4	190.0	194.8	1010:568:7:4	US Navy: Sea Fox lowered to the water
+us_fox3	footage/dvids/373099.mp4	270.0	274.8	1010:568:7:4	US Navy: Sea Fox in the water
+us_men	footage/dvids/373099.mp4	140.0	144.8	1010:568:7:4	US Navy: crew swing Sea Fox out
+us_usv	footage/dvids/1023077.mp4	56.4	61.2		US Marine Corps: a boat with no crew
+us_usv2	footage/dvids/1023077.mp4	1.2	2.3		US Marine Corps: the same boat
+us_usv3	footage/dvids/1023077.mp4	5.0	8.3		US Marine Corps: the boat alone
+us_rov	footage/dvids/968784.mp4	1.0	5.8		US Navy: an underwater robot goes in
+us_rov2	footage/dvids/968784.mp4	39.0	43.8		US Navy: the robot dives
+us_scr	footage/dvids/968784.mp4	57.0	61.8		US Navy: its screen
+us_joy	footage/dvids/965015.mp4	186.0	190.8		US Navy: hands on a controller
+us_far	footage/dvids/965015.mp4	196.0	200.8		US Navy: the boat out alone
+us_reef	footage/dvids/953292.mp4	50.0	52.7	1560:878:0:0	US Navy: a robot over the seabed
+jalebi	footage/pixabay/jalebi.mp4	17.0	21.8		Pixabay: jalebi in a kadhai
+cookstall	footage/pixabay/cookstall.mp4	6.6	11.4		Pixabay: a woman cooks on gas, India
+goa1	footage/pixabay/goa1.mp4	13.0	17.8		Pixabay: Goa riverside
+goa2	footage/pixabay/goa2.mp4	6.0	10.8		Pixabay: Goa at dusk
+vizag	footage/pixabay/vizag.mp4	1.0	5.8		Pixabay: coast tagged Visakhapatnam
+keys	footage/pixabay/keys.mp4	0.2	4.9		Pixabay: keys in a door
+milk	footage/pixabay/milk.mp4	8.0	12.8		Pixabay: milk poured
+busan2	footage/pixabay/busan2.mp4	2.0	6.8		Pixabay: Busan harbour
+files	footage/pixabay/files.mp4	2.0	6.8		Pixabay: a hand in a row of files
+wedhands	footage/pixabay/wedhands.mp4	2.0	6.8		Pixabay: an Indian wedding
+marigold	footage/pixabay/marigold.mp4	2.0	6.8		Pixabay: marigold strings
+tanker	footage/pixabay/tanker.mp4	1.0	5.8	1920:1080:0:300	Pixabay: a tanker's deck
+dusk	footage/pixabay/dusk.mp4	8.0	12.8		Pixabay: sunset
+goldsea	footage/pixabay/goldsea.mp4	3.0	7.8		Pixabay: ships at anchor
+goldsea2	footage/pixabay/goldsea.mp4	14.0	18.8		Pixabay: evening sea
+weld	footage/pixabay/weld.mp4	1.0	5.8		Pixabay: a welder
+flame	footage/pixabay/flame.mp4	0.3	5.1		Pixabay: a gas flame
+burner	footage/pixabay/burner.mp4	3.0	7.8		Pixabay: a burner
+walk	footage/pixabay/walk.mp4	2.0	6.8		Pixabay: feet on sand
+cranes	footage/pixabay/cranes.mp4	2.0	6.8		Pixabay: harbour cranes
+ocean	footage/pixabay/ocean.mp4	5.0	9.8		Pixabay: open sea
+clear	footage/pixabay/clear.mp4	5.0	9.8		Pixabay: clear shallows
+welcome	footage/pixabay/welcome.mp4	0.5	5.3		Pixabay: a wedding welcome band
+gs_yard	footage/gsl/gsl_launch_3120-3135.mp4	10.4	14.8		Goa Shipyard Limited: launch day, 2025
+gs_name	footage/gsl/gsl_launch_3120-3135.mp4	0.4	3.6		Goa Shipyard Limited: launch day, the ship named
+gs_guest	footage/gsl/gsl_launch_720-735.mp4	1.0	5.0		Goa Shipyard Limited: launch day guests
+weld2	footage/pixabay/weld2.mp4	0.5	5.3		Pixabay: welding

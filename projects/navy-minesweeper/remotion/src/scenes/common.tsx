@@ -1,0 +1,37 @@
+import React from 'react';
+import type {Overlay, Shot} from '../Film';
+import {Clip, Credit, Honesty, type Grade} from '../parts/kit';
+
+// Shot-list helpers. Every shot starts on its word (timing.ts); tags and credits ride outside the camera move.
+const CR: Record<string, string> = {
+	au_: 'VIDEO: DEFENCE AUSTRALIA', ng_: 'VIDEO: NAVAL GROUP', nn_: 'VIDEO: NAVAL NEWS', el_: 'VIDEO: ELAN YACHTS', us_: 'VIDEO: US NAVY · DVIDS', gs_: 'VIDEO: GOA SHIPYARD LIMITED',
+};
+export const ILL = 'OUR ILLUSTRATION';
+export const ILLV = 'ILLUSTRATIVE FOOTAGE';
+export const KAV = 'FROM OUR TEJAS RADAR FILM · ILLUSTRATION';
+
+type Opts = {tag?: string; credit?: string; hard?: boolean};
+export const shot = (at: number, name: string, el: (dur: number, lead: number) => React.ReactNode, o: Opts = {}): Shot => ({
+	at,
+	name,
+	hard: o.hard,
+	el,
+	fixed: o.tag || o.credit ? <>{o.tag ? <Honesty text={o.tag} /> : null}{o.credit ? <Credit text={o.credit} /> : null}</> : undefined,
+	fixedKey: `${o.tag ?? ''}|${o.credit ?? ''}`,
+});
+export const lab = (from: number, to: number, name: string, el: React.ReactNode): Overlay => ({from, to, name, el});
+
+type FtOpts = {tag?: string; grade?: Grade; from?: [number, number, number]; to?: [number, number, number]; startAt?: number; hard?: boolean; rate?: number; then?: string[]};
+/** a clip, credited from its name's prefix; our Blender heroes (hero_*, kv_*) tagged as illustration */
+export const ft = (at: number, name: string, o: FtOpts = {}) => {
+	const made = name.startsWith('hero_') || name.startsWith('kv_');
+	return shot(at, `${name}@${at}`, (dur) => <Clip name={name} dur={dur} grade={o.grade ?? (made ? 'none' : 'factory')} from={o.from ?? (made ? [1, 0, 0] : undefined)} to={o.to ?? (made ? [1.02, 0, 0] : undefined)} startAt={o.startAt} rate={o.rate} then={o.then} />, {
+		tag: o.tag ?? (name.startsWith('hero_') ? ILL : name.startsWith('kv_') ? KAV : undefined),
+		credit: name.startsWith('us_usv') ? 'VIDEO: US MARINE CORPS · DVIDS' : CR[name.slice(0, 3)],
+		hard: o.hard,
+	});
+};
+/** a made shot (our illustration unless said) */
+export const mk = (at: number, name: string, el: (dur: number, lead: number) => React.ReactNode, o: Opts = {}) => shot(at, name, el, {tag: o.tag === undefined ? ILL : o.tag || undefined, credit: o.credit, hard: o.hard});
+/** a global frame as a shot's local frame (a shot's sequence starts LEAD frames before its word, for the dissolve) */
+export const rel = (x: number, at: number): number => x - at + 12;
