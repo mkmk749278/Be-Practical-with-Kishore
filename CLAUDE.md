@@ -201,7 +201,9 @@ Starting points, kind C. Break any with a reason in `treatment.md`.
   hero readable in one second, at most 3 words, bottom-right empty; title under 45 characters with a number.
 - Description: 2–4 plain lines and chapters, no links. Our own SRT. All in `youtube/metadata.json`.
 - **Claude uploads** (owner, 1 DEC): after the owner approves the 4K, `scripts/yt_upload.py` uploads it Private and
-  scheduled in the slot above, with our SRT, the playlist and the AI answer No. The owner checks Studio, adds the Test &
+  scheduled in the slot above, with our SRT, the playlist and the AI answer No. **Then Monetisation ON, before the slot,
+  every film** (owner, 23 DEC: "We are here to earn money right"): the API can't set it and every upload arrives Off, so
+  Claude asks the owner to switch it on straight after the upload and gets his "on" before release (§15.4). The owner checks Studio, adds the Test &
   Compare challengers and the end screen (most related film), and pins Kishore's comment (sources in his first reply).
   **Freeze title, thumbnail and description while a Browse seed wave is running.** Studio and
   `scripts/yt_audience.py` at 24 h, 7 d and 28 d; the bet's result goes in `handoff.md`.

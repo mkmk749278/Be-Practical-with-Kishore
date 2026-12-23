@@ -46,6 +46,7 @@ Owner, 22 DEC: "Every repo has to know what's actually we have." No keys, addres
 Android app → GitHub Actions + the existing Play Console. Timer or watcher → GitHub Actions. Research and first drafts → Gemini. Decisions, checks, code → Claude. Money and live trading → the server, alone.
 
 **Decisions log (newest first; date, decision, why):**
+- 23 DEC, Be Practical: monetisation is switched On for every film before it goes public (owner: "We are here to earn money right"). The YouTube API cannot set it and API uploads arrive Off, so Claude asks him right after each upload and gets his "on"; applies to every channel we upload to once it is in the Partner Programme.
 - 22 DEC ~6:40 PM IST, BPK: Be Practical now uses the shared Gemini pool (owner, 22 DEC: "all gemini accounts work together"): a request/answer pair per task (`to_gemini_<task>.md` / `from_gemini_<task>`), no handoff emails either way, our rules sent to Drive with each request. The other film repos that still print a `[GEMINI-HANDOFF]` email should drop it too, or two Geminis can do the same job.
 - 22 DEC ~11 PM IST, BPK: owner: next film "mostly defence side bottle necks… where actually did mistake": Claude picked `navy-minesweeper` (no minesweeper since 2019; Hormuz mines live); rare earth sequel waits.
 - 22 DEC ~10:30 PM IST, BPK: owner approved the tejas-radar cut and 4K and said "Schedule": `xsnK2nqPmI0`, public 23 DEC 11:00 AM IST, ahead of the first Mk1A handover expected by the end of December.

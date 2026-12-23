@@ -7,7 +7,7 @@ script was lost with `Creator`).
 Uploads as Private (resumable, 64 MB chunks), sets title, description, tags, category, language, made-for-kids No,
 the AI-use answer (`containsSyntheticMedia`, §8), and, with --publish-at, schedules it (Private until then). Then the
 main thumbnail, our SRT (as "English") and the film's playlist. Prints the video id; writes it to youtube/upload.json.
-Not possible through the API, so left for Studio: Test & Compare challengers, the end screen, pinning a comment.
+Not possible through the API, so left for Studio: **Monetisation, which arrives Off** (§15.4), Test & Compare challengers, the end screen, pinning a comment.
 
   python3 scripts/yt_upload.py projects/<slug> --comment VIDEO_ID   posts the pinned comment and its sources reply
 
@@ -96,6 +96,10 @@ def upload_video(path: Path, meta: dict, publish_at: str | None) -> str:
     sys.exit("upload ended without a video id")
 
 
+MONETISE = ("\n*** MONETISATION IS OFF on every API upload. Ask the owner now, and get his 'on' before the slot: Studio app -> "
+            "the video -> Edit -> Monetisation -> On -> Save (PLAYBOOK 15.4) ***")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("film")
@@ -113,6 +117,7 @@ def main() -> None:
         cid = top["id"]
         call("POST", API + "comments?part=snippet", {"snippet": {"parentId": cid, "textOriginal": meta["pinned_reply"]}})
         print("comment", cid, "and its sources reply posted; pin it in Studio")
+        print(MONETISE)
         return
     if len(meta["title"]) > 100 or "<" in meta["description"]:
         sys.exit("title over 100 characters or '<' in the description")
@@ -142,6 +147,7 @@ def main() -> None:
     (film / "youtube/upload.json").write_text(json.dumps({"video_id": vid, "publish_at": a.publish_at,
                                                           "uploaded_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, indent=1) + "\n")
     print(f"https://youtu.be/{vid}")
+    print(MONETISE)
 
 
 if __name__ == "__main__":

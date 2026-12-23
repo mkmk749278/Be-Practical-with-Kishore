@@ -17,3 +17,4 @@
   copy to `assets/media/clips/hero_<shot>.mp4` + Drive `render-media/clips/`, then `remotion-render` (film navy-minesweeper, drive English/navy-minesweeper, comp minesweeper, 2/3) -> review-cut checks -> Gemini cut-audit -> the owner.
 - `remotion/stills.mjs` + `shotlist.mjs`: a still of any frame, and every shot's start and length.
 - The yard's report says its plastic-hull line can take ships of 70-80 m: never say the 87 m ship "does not fit".
+- **At upload: Monetisation ON before the slot** (PLAYBOOK §15.4; owner, 23 DEC). At 7:22 it is under 8:00, so no mid-rolls.

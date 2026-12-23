@@ -291,7 +291,7 @@ Three principles run through every step:
 | 11 | **720p review cut**, finished like the final | Drive `renders/`, `review.md` | our review (§13.1) clean |
 | 12 | **Independent viewer review** (§13.2) | `review_ack_rN.md` | **owner approves the cut** |
 | 13 | **4K master**, once | Drive `renders/` | |
-| 14 | **The package** from the lock (§15; thumbnails already made at step 3), the fresh-facts gate (§8), release | `youtube/`; Claude uploads Private and scheduled (§15.4) | owner picks the slot, checks Studio |
+| 14 | **The package** from the lock (§15; thumbnails already made at step 3), the fresh-facts gate (§8), release | `youtube/`; Claude uploads Private and scheduled (§15.4) | owner picks the slot, **turns Monetisation On**, checks Studio |
 
 Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-media`, `/review-cut`,
 `/parallel-render`, `/deliver`. Each film keeps `handoff.md` current: where it stands and the next steps in order.
@@ -1235,6 +1235,15 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   --publish-at <slot>` uploads it Private and scheduled, with title, description and chapters, tags, our SRT, the
   playlist, the main thumbnail and the AI-use answer No; it writes `youtube/upload.json`. The API can't do Test &
   Compare, the end screen or pinning, so the owner does those in Studio (the chat gives the click-to-copy text).
+- **Monetisation ON before every film goes public (owner, 23 DEC 2026: "We are here to earn money right").** The YouTube
+  API has no monetisation setting, and Studio's upload defaults only reach uploads made in a browser (Help 2660027), so
+  every film we upload arrives with it **Off**. Right after the upload, Claude's **first** request to the owner is:
+  Studio app → the video → Edit → Monetisation → On → Save (Help 94522). Claude asks for his "on", writes it with the time in
+  `handoff.md`, and asks again before the slot if it is missing; no film is called ready or released without it.
+  Switching it on is not a package change: do it even during a frozen wave. *Why:* tejas-radar went public Off because
+  this step was in no list, and views before the switch earn nothing.
+  **Mid-roll ads need 8:00 or more** (Help 6175006): from 8:00, turn them on too, at chapter breaks; a shorter film
+  carries only the ads around it. Say this trade at the plan when choosing the length, but never pad a film to reach it.
 - **When it is ready (owner, 2026-11-23: "don't commit a time"):** a film goes up when it passes, usually 3–5 days
   after the last (10, 13, 17, 22 NOV); the owner picks the day. **The slot: 10:30–11:30 AM IST** (owner, 5 DEC 2026).
   *Why:* of 14 long films, the seven released 10:30 AM–4:45 PM IST have a median of about 17,000 views, the seven
@@ -1242,7 +1251,7 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   3 hours, then nothing overnight while our 65+ family-TV viewers slept (`projects/channel-research/2026-12-05/`).
   No Short goes public in the 3 hours before a long film. Upload and schedule as soon as the final passes;
   45 minutes ahead at the least (4K60 processing can take hours; under 3 hours is a risk).
-- **Before the slot:** the fresh-facts gate (§8) done and logged; Content ID and ad-suitability checks finished; the
+- **Before the slot:** **Monetisation On, confirmed by the owner**; the fresh-facts gate (§8) done and logged; Content ID and ad-suitability checks finished; the
   AI-use answer (§8); title, thumbnail and challengers in Test & Compare; description and chapters; the film's playlist
   (§1); cards and **an end screen pointing at the most related film** (the same machine, supplier or bottleneck), then
   the playlist; our SRT. *Why:* nearly every viewer is new; the next click is how they come back.

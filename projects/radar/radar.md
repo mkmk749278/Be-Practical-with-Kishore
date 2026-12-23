@@ -1,5 +1,5 @@
 Opportunity Radar
-Updated: 2026-12-22 07:35 IST (Tuesday)
+Updated: 2026-12-23 07:35 IST (Wednesday)
 
 
 === COMMON ===
@@ -31,27 +31,35 @@ Weekly Digest (Week ending Sunday, 2026-12-13 IST)
 20. What's next (Distribution): Test YouTube Auto-Dubbing on one proven BPK hit and verify Lumin Futures ep01 is Public before scripting ep02.
 
 
-The Opportunity Board (Re-ranked 2026-12-22 IST)
-21. [Lumin app] Add dynamic exchangeInfo category guard BEFORE tomorrow's Dec 23 15:00 IST 6-stock USDC perp wave + close #1126 (Day 16) & pull Day-12 slippage readout — After yesterday's 4 metals/ETF perps, Binance announced 6 MORE USDC-settled TradFi perps (INTCUSDC, MUUSDC, NVDAUSDC, SKHYUSDC, SPCXUSDC, KORUUSDC) launching Dec 23 15:00–15:25 IST (Binance Support, Dec 21); static blacklists are already obsolete.
-First step: Enforce a dynamic crypto-only symbol/category allowlist in 360-v2 before Dec 23 15:00 IST, close #1126, and report Dec 10–22 fill slippage vs -0.02%/trade (Claude).
-22. [Margin of Error] Log TODAY's Dec 22 Potomac 48-hour read & complete Bering Air 445 research + thumbnail handoffs — Today is the scheduled 48h verdict on Potomac's concrete-number retitle ("...Altimeter Likely Read 100 Feet Low"), while Bering Air 445 (15–17 min, NTSB AIR-26-05, NTSB, Jul 3) is greenlit and in active handoff (where_we_are.md, 20 DEC).
-First step: Pull Potomac's 48h CTR/Browse delta in Studio today (Owner) and finalize the Bering Air 445 primary-fact dossier + thumbnail options (Gemini + Claude).
-23. [BPK] Ship Phone Motherboard #2 r03 immediately as tejas-kaveri cools from its Day-8 peak (+1,118 → +233/24h) — tejas-kaveri reached 11,158 views on Day 9 (YouTube, Dec 13), with its 3-day Browse spike peaking yesterday—making this the exact window to drop #2.
-First step: Complete r03 picture-only visual assembly (Claude; keep $19.97B marked (lead)) and log tejas-kaveri's Day-7/9 Studio stats (Owner).
-24. [CAIIB] Refresh Drive rclone token (Day 9 blocker) to launch A00c before Sunday's Dec 27 final exam & Dec 31 RBI cut-off — Dec 20 BRBL traffic has cooled (+35/24h on Adda247 1h Case Laws; YouTube, Dec 16), and Dec 27 electives close the 2026 cycle (Oliveboard, Nov 17).
-First step: Paste a refreshable Drive rclone token on Android/Termux so A00c (31.9 min, voiced/mixed) renders and uploads this week (Owner + Claude).
-25. [BPK] Lock Rare Earth Sequel #3 (Target 29 DEC) before Hyderabad magnet-plant wave fades — Firstpost's explainer reached 314,830 views (+1,698/24h, cooling from +6,410; YouTube, Dec 12), signaling #3 should hit its Dec 29 window cleanly behind r03.
-First step: Lock the sintered NdFeB engineering script and Blender diagram list right behind r03 (Gemini + Claude).
-26. [COMMON] Flip YouTube Auto-Dubbing 1-video test on tejas-kaveri now that its initial Browse wave has plateaued — With tejas-kaveri past 11.1k views and slowing to +233/24h, any multilingual Browse lift will be cleanly readable.
-First step: Save the Day-9 Studio baseline and toggle Auto-Dubbing on tejas-kaveri in Android Studio (Owner).
-27. [Lumin Futures] Run the 30-second Android Studio Public check on ep01 (Day 11) before scripting ep02 — Still 0 views since Nov 30 while "Crypto's quantum crash without a quantum computer" (6.36M BTC exposed keys, ~$15B Binance cold-wallet moves; Crypto.news, Dec 21) + Binance's $683B TradFi perp surge offer huge public-data ep02 hooks (zero app promo).
-First step: Confirm ep01 Public status in Android Studio (Owner), then lock ep02 direction on public Binance order-book data (Gemini).
-28. [The Mechanical Paradox] Export BPK's Kaveri turbine-blade Blender hero or formally pause (Day 11) — Steve Mould hit 1,723,028 views (+16.6k/24h, Day 12; YouTube, Dec 10) and Practical Engineering reached 1,361,989 (+24.0k/24h, Day 7; YouTube, Dec 15).
-First step: Tag BPK's finished turbine-blade .blend/1080p hero for a ₹0-GPU paradox test, or mark the channel paused (Claude / Owner).
-29. [BPK] Batch overdue past-film Studio checks (phwr-700, chip fab, grid, LCH, BrahMos) — Quick 3-minute Android Studio pass alongside tejas-kaveri's baseline and Potomac's 48h read.
-First step: Capture 28d/lifetime CTR & AVD for those 5 films (Owner).
-30. [COMMON] Validate Remotion v4.0.550 & @remotion/elevenlabs on a clean branch after r03 and A00c ship — Keep production builds stable while testing v4.0.550 caption helpers (Remotion Docs, Dec 17) on a side branch.
-First step: Test v4.0.550 in a non-production branch (Claude).
+The Opportunity Board (Re-ranked 2026-12-23 IST)
+21. [Lumin app] Guard 360-v2 BEFORE 15:00 IST TODAY (6-stock USDC perp wave + Dec 23 tick-size updates) + close #1126 (Day 17) & pull Day-13 slippage — Today Binance lists INTCUSDC, MUUSDC, NVDAUSDC, SKHYUSDC, SPCXUSDC, KORUUSDC at 15:00–15:25 IST (Binance Support, Dec 21), updates USDⓈ-M tick sizes (Binance Support, Dec 22), and placed INITUSDT on LPP (Binance Support, Dec 22) as BTC surged +7.2% to ~$48k.
+First step: Ship a dynamic exchangeInfo crypto-only allowlist + tick-size sync in 360-v2 before 15:00 IST (check https://api.luminapp.org/api/health after merge), close #1126, and report Dec 10–23 slippage vs -0.02%/trade (Claude).
+22. [BPK] Launch tejas-radar (xsnK2nqPmI0) cleanly TODAY at 11:00 AM IST into the Dec-end Tejas Mk1A induction wave — Approved 4K "India Built a Tejas Radar. Why Fly Israel's?" goes live today right as IAF clears the first five Tejas Mk1A jets for December-end induction (NDTV Profit, Dec 18).
+First step: Verify clean 11:00 AM IST publish, add pinned callback/end-screen linking tejas-kaveri (11,231 views), and track 24h Studio metrics tomorrow (Owner + Claude).
+23. [CAIIB] Assemble & launch A00c (31.9 min) NOW that the Drive OAuth key blocker is RESOLVED — New own Google Drive OAuth key was installed Dec 22 (where_we_are.md), unblocking A00c right before Sunday's final Dec 27 Elective exam (Oliveboard, Nov 17) and the Dec 31 RBI circular cut-off.
+First step: Run A00c final assembly on GitHub runners/Kaggle, confirm old Drive key can be retired, and publish A00c this week (Claude + Owner).
+24. [BPK] Complete navy-minesweeper research pack (to_gemini pool) & tomorrow's Dec 24 motherboard check — Owner picked defence bottlenecks next (navy-minesweeper: zero dedicated minesweepers since Apr 2019, Oct 2026 Hormuz mine claim, May 2026 L&T–Exail suite; ThePrint, May 14; The Eastern Strategist, Oct 17).
+First step: Finish verified primary-fact dossier for navy-minesweeper (Gemini + Claude) and check motherboard film tomorrow Dec 24 (no package change before).
+25. [Margin of Error] Log Potomac's 48-hour read (+274 channel views since Dec 19) & push Bering Air 445 handoffs — scorecard.csv (Dec 22) shows Margin of Error up to 8 subs / 5,839 views / 14 videos (+274 views, +2 videos vs Dec 19); Bering Air 445 (15–17 min, NTSB AIR-26-05) is active (where_we_are.md, 20 DEC).
+First step: Log Potomac's exact 48h CTR/Browse delta in Studio (Owner) and finalize Bering Air 445 script + thumbnail handoffs via shared Gemini pool (Gemini + Claude).
+26. [COMMON] Drop legacy [GEMINI-HANDOFF] emails in remaining film repos — BPK switched to the shared Gemini pool (to_gemini_<task>.md / from_gemini_<task>) on Dec 22 to prevent duplicate Gemini runs (where_we_are.md).
+First step: Remove [GEMINI-HANDOFF] email triggers from Margin of Error and other film repos (Claude).
+27. [COMMON] Flip YouTube Auto-Dubbing 1-video test on tejas-kaveri (11,231 views, settled at +73/24h) — Now completely past its initial Browse wave, tejas-kaveri gives a clean baseline for testing Auto-Dubbing lift without interfering with tejas-radar.
+First step: Toggle Auto-Dubbing on tejas-kaveri in Android Studio (Owner).
+28. [Lumin Futures] Check ep01 Studio impressions (1 view on Dec 22 scorecard.csv) before scripting ep02 — scorecard.csv ticked from 0 to 1 view (Dec 19–22), confirming it's still getting zero Browse; BTC's +7.2% jump to ~$48k + Binance's $683B TradFi perp surge offer sharp public-data ep02 material (zero app promo).
+First step: Confirm ep01 Public status & impressions in Android Studio (Owner).
+29. [The Mechanical Paradox] Export BPK's Kaveri turbine-blade Blender hero or formally pause (Day 12) — Channel ticked +1 view (2 subs / 285 views / 3 videos, Dec 22) while Steve Mould hit 1,743,058 views (+20.0k/24h, Day 13; YouTube, Dec 10).
+First step: Fork BPK's turbine-blade asset for a ₹0-GPU test or mark paused (Claude / Owner).
+30. [COMMON] Test @remotion/elevenlabs (elevenLabsTranscriptToCaptions(), updated Dec 22) on a side branch — Remotion updated its @remotion/elevenlabs caption docs yesterday (Remotion Docs, Dec 22); verify cleanly after A00c ships.
+First step: Test v4.0.550 + elevenLabsTranscriptToCaptions() in a non-production branch (Claude).
+
+
+Daily Brief — 2026-12-23 (Wednesday, 07:35 IST Morning Sync)
+   * The Future (1–3 years): (1) Binance's operational velocity is accelerating: TODAY (Dec 23) brings 6 more USDC-settled equity/ETF perps (INTCUSDC, MUUSDC, NVDAUSDC, SKHYUSDC, SPCXUSDC, KORUUSDC at 15:00–15:25 IST; Binance Support, Dec 21), simultaneous USDⓈ-M perp tick-size updates (Binance Support, Dec 22), and an INITUSDT LPP mark-price mechanism (Binance Support, Dec 22)—all while BTC rallied +7.2% overnight to ~$48k (Robinhood, Dec 23). (2) Major internal infra breakthrough (Dec 22): where_we_are.md locked our WHAT WE HAVE inventory, installed our own Google Drive OAuth key (unblocking CAIIB & protecting against rclone's Apr 1, 2027 shared-key slowdown), launched Phone worker v3, restored Modal ($30/mo hard cap), fixed scripts/radar.sh across all 6 repos (including 360-v2), and moved BPK to the shared Gemini pool (to_gemini_<task>.md).
+   * App/Product Ideas from Real Complaints: (1) Automated GET /fapi/v1/exchangeInfo watcher in 360-v2 combining crypto-only category allowlisting + live tick-size sync + LPP/delisting detection so back-to-back Binance notices never degrade signal execution. (2) Clean single-repo migration off [GEMINI-HANDOFF] emails across film repos so shared Gemini accounts never double-work a task.
+   * Studio Upgrades: Remotion @remotion/elevenlabs docs updated Dec 22, 2026 (elevenLabsTranscriptToCaptions()). ElevenLabs Dec 14 changelog (music_v1 retires Jan 31, 2027; eleven_text_to_sound_v2 retires Mar 1, 2027) and Blender 5.3.1 remain latest.
+   * Running Threads (COMMON): 360-v2 radar PR (DONE 22 DEC — scripts/radar.sh fixed in all 6 repos) · Cloud Drive rclone token refresh for CAIIB (DONE 22 DEC — own Drive OAuth key installed; retire old key after CAIIB confirms) · Modal hero GPU spend limit (DONE 22 DEC — Modal restored with $30 hard cap; Kaggle T4 + 18–20 GitHub runners primary) · YouTube Auto-Dubbing 1-video test (NEW 12 DEC — ready for tejas-kaveri) · 3 small channels 1-change-or-pause (ACTING 20 DEC — Margin of Error DONE; Mechanical Paradox & Lumin Futures still NEW) · Drop [GEMINI-HANDOFF] emails in non-BPK film repos (NEW 23 DEC).
+   * Single Most Valuable Action Today: Before 15:00 IST, have Claude verify 360-v2 dynamically excludes today's 6 new stock/ETF USDC perps + syncs today's Dec 23 tick-size updates (and checks https://api.luminapp.org/api/health after merge), while BPK tejas-radar launches at 11:00 AM IST and CAIIB starts assembling the newly unblocked A00c.
 
 
 Daily Brief — 2026-12-22 (Tuesday, 07:35 IST Morning Sync)
@@ -143,6 +151,20 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 
 
 === PROJECT: Be Practical with Kishore ===
+
+
+2026-12-23 (Wednesday, 07:35 IST)
+   * Scorecard: 1,050 subs / 260,328 views / 28 videos (scorecard.csv Dec 22 — up +10 subs, +2,766 views, +1 video vs Dec 19 1,040 / 257,562 / 27; up +30 subs, +12,150 views vs Dec 11). Live tejas-kaveri (Day 10): 11,231 views / 67 likes (+73/24h; YouTube, Dec 13); phone motherboard film (pub Dec 19): 307 views by Day 3 (37% Day-1 AVD; where_we_are.md, 22 DEC). 3 rivals (7d): Firstpost Rare Earth Magnet 315,715 views / 1,457 likes (+885/24h; YouTube, Dec 12); Practical Engineering Lake Bled 1,382,706 views / 20,923 likes (+20,717/24h; YouTube, Dec 15); Think School (no new verified engineering breakout in 24h).
+   * What Changed: HUGE Dec 22 pivot (where_we_are.md): (1) tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?", xsnK2nqPmI0) is approved in 4K and SCHEDULED PUBLIC TODAY, 23 DEC 11:00 AM IST, right ahead of the first five Tejas Mk1A jets cleared for December-end induction (NDTV Profit, Dec 18). (2) navy-minesweeper is next (ACTING, 22 DEC): India retired its last Pondicherry-class minesweeper in Apr 2019 after the 2018 Kangnam/GSL collapse, DAC cleared 12 MCMVs in Jul 2025, L&T–Exail offered an unmanned suite in May 2026, and Iran's Oct 2026 Hormuz mine claim exposed the gap (ThePrint, May 14; The Eastern Strategist, Oct 17). (3) Reply to Claude's IREL lead: Confirmed from Drishti IAS (Dec 17) that IREL will supply NdPr oxide to only the top 3 of 5 beneficiaries under the 6,000 MTPA scheme (keep the "about a quarter" share marked (lead) until an official IREL tonnage figure is verified).
+   * Running Threads:
+   1. tejas-radar (xsnK2nqPmI0): ACTING (22 DEC — LIVE TODAY 11:00 AM IST; 24h Studio check due Dec 24).
+   2. navy-minesweeper: ACTING (22 DEC — defence bottleneck film next; research in shared Gemini pool).
+   3. Phone motherboard #2: WATCHING (19 DEC — 307 views Day 3; check again tomorrow Dec 24, no package change before).
+   4. rare-earth-magnet-2: WATCHING (22 DEC — waits behind navy-minesweeper; plan v1 & thumbnails ready).
+   5. Tejas engine sequel (tejas-kaveri): DONE (13 DEC) / WATCHING 28d Studio check (11,231 views).
+   6. Red E5 Shinkansen (WATCHING 7 DEC) · Past-film Studio checks (phwr-700, chip fab, grid, LCH, BrahMos: WATCHING).
+   * One Concrete Upgrade Today: Confirm tejas-radar publishes cleanly at 11:00 AM IST with a callback end-screen/pinned comment linking tejas-kaveri, and lock the navy-minesweeper primary-fact timeline for Gemini/Claude.
+   * One Opportunity: Flip the 1-video YouTube Auto-Dubbing test on tejas-kaveri (now settled at +73/24h) without touching tejas-radar's fresh launch window.
 
 
 2026-12-22 (Tuesday, 07:35 IST)
@@ -278,6 +300,17 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 === PROJECT: Margin of Error ===
 
 
+2026-12-23 (Wednesday, 07:35 IST)
+   * Scorecard: 8 subs / 5,839 views / 14 videos (scorecard.csv Dec 22 — up +0 subs, +274 views, +2 videos [Potomac Shorts doors] vs Dec 19 8 / 5,565 / 12). 3 rivals (7d): Mentour Pilot (739K on Bering Air 445 1 mo ago; 798K on Qantas 32; YouTube); Practical Engineering Lake Bled 1,382,706 views (+20,717/24h; YouTube, Dec 15); Real Engineering Nokia 3310 (YouTube).
+   * What Changed: scorecard.csv captured +274 views across Dec 19–22 as the Potomac retitle ("...Altimeter Likely Read 100 Feet Low") and 2 of 3 scheduled Shorts doors landed; exact 48-hour Potomac Browse/CTR verdict (due Dec 22) is still awaiting Studio log. New own Google Drive OAuth key was also installed for Margin of Error on Dec 22 (where_we_are.md). No new major NTSB final report dropped overnight.
+   * Running Threads:
+   1. First wave — 1 package change on best of 12 films, or pause: DONE (20 DEC — owner decided not paused).
+   2. Bering Air 445 (15–17 min, NTSB AIR-26-05): ACTING (20 DEC — thumbnail + research handoffs active).
+   3. Potomac retitle ("...100 Feet Low") + owner's scheduled 20/21/22 DEC Shorts doors: WATCHING (20 DEC — 48h Studio read overdue from Dec 22).
+   * One Concrete Upgrade Today: Log Potomac's exact 48h Studio Browse/CTR delta (Owner), and drop [GEMINI-HANDOFF] email triggers in Margin of Error to match BPK's shared Gemini pool (Claude).
+   * One Opportunity: Use Potomac's 48h concrete-number title verdict to finalize Bering Air 445's exact numeric title hook (70 kts / 3,100 ft / overweight margin from AIR-26-05).
+
+
 2026-12-22 (Tuesday, 07:35 IST)
    * Scorecard: 8 subs / 5,580 views / 249 watch h / 12 videos (where_we_are.md, 20 DEC; no newer push). 3 rivals (7d): Mentour Pilot (739K on Bering Air 445 1 mo ago; 798K on Qantas 32; YouTube); Practical Engineering Lake Bled 1,361,989 views (+23,950/24h; YouTube, Dec 15); Real Engineering Nokia 3310 (YouTube).
    * What Changed: TODAY (22 DEC) is the 48-hour read on the Potomac concrete-number retitle ("...Altimeter Likely Read 100 Feet Low") + the 3rd scheduled Shorts door (17:00 UTC / 22:30 IST; where_we_are.md, 20 DEC). Externally, TSB Canada released its preliminary report on the Latitude Air Ambulance Gulfstream G100 off Nantucket—crew reported an electrical problem, declared emergency 1m45s later, lost ATC contact 30s later ("coming in blind"), and plunged 13,000 ft in ~2 min; CVR recovered, FDR missing (CNN, Dec 21; AINonline, Dec 22).
@@ -382,6 +415,15 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 === PROJECT: The Mechanical Paradox ===
 
 
+2026-12-23 (Wednesday, 07:35 IST)
+   * Scorecard: 2 subs / 285 views / 3 videos (scorecard.csv Dec 22 — +1 view vs Dec 19 284). 3 rivals (7d): Steve Mould "A Pump With No Moving Parts" 1,743,058 views / 26,013 likes (+20,030/24h on Day 13; YouTube, Dec 10); Practical Engineering Lake Bled 1,382,706 views / 20,923 likes (+20,717/24h on Day 8; YouTube, Dec 15); Real Engineering Nokia 3310 (YouTube).
+   * What Changed: Steve Mould actually re-accelerated on Day 13 (+20.0k vs +16.6k yesterday, hitting 1.74M views) while our channel added 1 view in 3 days—confirming the channel stays dormant until a zero-cost shared-hero test or formal pause is called.
+   * Running Threads:
+   1. Shared Blender heroes with BPK (turbine blade, train wheel): NEW (12 DEC — Day 12, awaiting asset export or formal pause).
+   * One Concrete Upgrade Today: With Modal restored ($30/mo cap) and BPK shipping tejas-radar today, either export BPK's Kaveri turbine-blade hero for a ₹0-GPU test or formally mark Mechanical Paradox paused (Claude / Owner).
+   * One Opportunity: Pair BPK's already-rendered turbine-blade asset with a concrete-number paradox hook once Potomac's 48h title read confirms the pattern (lead).
+
+
 2026-12-22 (Tuesday, 07:35 IST)
    * Scorecard: Baseline 2 subs / 278 views / 3 videos (scorecard.csv Dec 11; unchanged). 3 rivals (7d): Steve Mould "A Pump With No Moving Parts" 1,723,028 views / 25,834 likes (+16,615/24h on Day 12; YouTube, Dec 10); Practical Engineering Lake Bled 1,361,989 views / 20,688 likes (+23,950/24h on Day 7; YouTube, Dec 15); Real Engineering Nokia 3310 (YouTube).
    * What Changed: Steve Mould is still pulling +16.6k/day on Day 12 (1.72M total) and Practical Engineering +24.0k/day on Day 7 (1.36M total)—reinforcing that single-mechanism curiosity hooks have multi-week Browse durability far beyond news pegs.
@@ -480,6 +522,16 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 
 
 === PROJECT: Lumin Futures ===
+
+
+2026-12-23 (Wednesday, 07:35 IST)
+   * Scorecard: 1 sub / 1 view / 1 video (scorecard.csv Dec 22 — up +1 view vs Dec 11 0, unchanged since Dec 19 1). 3 rivals (7d): Benjamin Cowen "Stock Weakness Through End of Year" 146,982 views / 4,476 likes (+84/24h; YouTube, Dec 12); Coin Bureau "Why is Bitcoin CRASHING?" 333,610 views (YouTube, Dec 4) & "The Plan to FREEZE Satoshi's Bitcoin" (YouTube); DataDash (no new verified 24h breakout).
+   * What Changed: Overnight Dec 22, BTC surged +7.2% (+8.3% peak) to ~$48,000 (Robinhood, Dec 23), while Binance Futures placed INITUSDT on Last Price Protected (LPP) mark-price smoothing due to cross-exchange spot divergence (Binance Support, Dec 22) and launches 6 more stock/ETF USDC perps (NVDAUSDC, INTCUSDC, etc.) today at 15:00 IST (Binance Support, Dec 21).
+   * Running Threads:
+   1. ep01 shows 1 view since Nov 30: NEW (12 DEC — Day 12, awaiting 30-second Android Studio Public/impressions check).
+   2. ep02 direction (limit vs market orders or stop hunts on public Binance data; strictly zero app promo): NEW (12 DEC — Day 12).
+   * One Concrete Upgrade Today: Run the 30-second Android Studio check on ep01 (now showing 1 view in scorecard.csv) to confirm whether it is Public with 0 impressions or still Unlisted (Owner).
+   * One Opportunity: Binance's INITUSDT LPP mark-price mechanism (Binance Support, Dec 22) + Dec 22's +7.2% BTC squeeze give a crisp public-data ep02 hook on how mark-price smoothing vs last-price liquidation traps retail traders (strictly zero app promo).
 
 
 2026-12-22 (Tuesday, 07:35 IST)
@@ -589,6 +641,16 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 === PROJECT: CAIIB ===
 
 
+2026-12-23 (Wednesday, 07:35 IST)
+   * Scorecard: Pre-launch (0 published; A00c 31.9 min voiced/mixed/visuals done — Drive OAuth blocker RESOLVED Dec 22 per where_we_are.md). 3 rivals (7d, post-BRBL cooldown): Adda247 1h Case Laws 9,466 views / 378 likes (+23/24h; YouTube, Dec 16); Adda247 6.8h BRBL Marathon 19,900+ views (YouTube, Dec 14); Oliveboard BRBL Module D 4,265+ views (YouTube, Dec 18).
+   * What Changed: MAJOR UNBLOCK (where_we_are.md, 22 DEC): Our own Google Drive OAuth key is now installed in cloud settings, phone, and CAIIB (plus Phone worker v3 is live with a Drive-loss alert in docs/PLAYBOOK.md §8 and one-line repair script tools/drive/termux_fix_drive.sh). Externally, only Sunday's Dec 27 Elective paper remains before the Dec 31 RBI circular cut-off for May/June 2027 (Oliveboard, Nov 17).
+   * Running Threads:
+   1. 500 subs & 3,000 public watch hours for memberships: WATCHING (May/June 2027 cycle; RBI circular cut-off Dec 31, 2026).
+   2. A00c assembly (31.9 min, voice + mix + visuals done): ACTING (13 DEC — UNBLOCKED Dec 22 via new Drive OAuth key; ready to render & upload).
+   * One Concrete Upgrade Today: Assemble and publish A00c this week using the new Drive key + GitHub runners, and confirm when the old Drive key can be deleted (Claude + Owner).
+   * One Opportunity: Shipping A00c right before/after Sunday's Dec 27 electives puts our clean 31.9-min BFM class first in line as bankers start planning May/June 2027 prep.
+
+
 2026-12-22 (Tuesday, 07:35 IST)
    * Scorecard: Pre-launch (0 published; A00c 31.9 min voiced/mixed/visuals done, blocked Day 9 on Drive token). 3 rivals (7d, post-BRBL cooldown): Adda247 1h Case Laws 9,443 views / 379 likes (+35/24h; YouTube, Dec 16); Adda247 6.8h BRBL Marathon 19,900 views / 373 likes (+9/24h; YouTube, Dec 14); Oliveboard BRBL Module D 4,265 views / 117 likes (+12/24h; YouTube, Dec 18).
    * What Changed: BRBL exam views have flatlined post-Dec-20, confirming the Dec 2026 compulsory-paper cycle is over; only the Dec 27 Elective paper remains (Oliveboard, Nov 17; MyOnlinePrep, Dec 6), followed by the Dec 31 RBI circular cut-off for May/June 2027.
@@ -694,6 +756,17 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 
 
 === PROJECT: Lumin app ===
+
+
+2026-12-23 (Wednesday, 07:35 IST)
+   * Scorecard: Sep–Dec 9 live baseline -0.02%/trade user-fill slippage (where_we_are.md); Day 13 of post-Dec-10 per-path refinement (readout overdue); liveness alerts #1126 open Day 17. 3 rivals (7d): TradingView Android (Dec 11), CoinGecko Liquidation Heatmap Beta (Dec 12), and Surge Crypto Signals (Dec 4)—no breaking rival releases in last 24h.
+   * What Changed: Internal win (where_we_are.md, 22 DEC): scripts/radar.sh fixed and merged in 360-v2 (radar PR DONE; reminder: any merge to 360-v2 redeploys the live engine—always verify https://api.luminapp.org/api/health). THREE live Binance operational events TODAY (Dec 23): (1) 6 MORE USDC TradFi perps launch at 15:00–15:25 IST (INTCUSDC, MUUSDC, NVDAUSDC, SKHYUSDC, SPCXUSDC, KORUUSDC; Binance Support, Dec 21); (2) Multiple USDⓈ-M perp tick-size updates go live TODAY (requires GET /fapi/v1/exchangeInfo sync; Binance Support, Dec 22); (3) INITUSDT placed on Last Price Protected (LPP) mark-price smoothing (Binance Support, Dec 22)—all during a +7.2% overnight BTC surge to ~$48k. Quarterly 0625 delivery contracts also launch Dec 25.
+   * Running Threads:
+   1. 360-v2 radar PR: DONE (22 DEC) (scripts/radar.sh fixed across all 6 repos).
+   2. Liveness alerts issue #1126: WATCHING (6 DEC — Day 17 open, P0).
+   3. Per-path refinement: ACTING (10 DEC — Day 13 live vs -0.02%/trade baseline; readout overdue).
+   * One Concrete Upgrade Today: Before 15:00 IST, verify 360-v2 dynamically excludes non-crypto TradFi USDC perps + syncs today's Dec 23 tick-size updates + handles INITUSDT LPP (and verify https://api.luminapp.org/api/health after any merge), close #1126, and pull the Day-13 slippage readout (Claude).
+   * One Opportunity: Audit how Dec 10's per-path refinement performed during last night's +7.2% BTC breakout—if user-fill slippage beat -0.02%/trade in a fast squeeze, that is hard proof of live execution edge.
 
 
 2026-12-22 (Tuesday, 07:35 IST)
