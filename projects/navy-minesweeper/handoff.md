@@ -8,3 +8,4 @@
 - 23 DEC 9:36 AM IST: the owner recorded v2 (`vo/raw/minesweeper_v2_take1.mp3`, 6:23, 184 words a minute). Aligned: 137 of 137, no repeat or squeeze.
   As with the radar film this is a listening take: **narration and audio are NOT approved until he says so by ear.** Pauses opened (`vo/pauses_v2.txt`, 7:22); enhance on Modal, run 51244071725.
 - Footage job waits for Termux on his phone.
+- 23 DEC ~9:50 AM IST: enhanced on Modal, A/B clean (balance within 1 dB, timing the same); listening version `vo/minesweeper_v2_listen.mp3` sent to the owner and to Gemini (`audio-audit`). **WAITING: his ear.**
