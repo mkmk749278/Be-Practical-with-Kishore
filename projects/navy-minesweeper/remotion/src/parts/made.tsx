@@ -72,7 +72,7 @@ export const Walk: React.FC<{dur: number; path: [number, number][]; no?: number[
 					const x = 960 + (wx - cam) * S;
 					if (x < -80 || x > 2000) return null;
 					const up = i % 2 ? -34 : 34;
-					return <g key={i} transform={`translate(${x} ${806 + up}) rotate(-90) scale(1.15)`} fill={C.oursLit} opacity={0.4}><ellipse cx={0} cy={0} rx={11} ry={19} /><ellipse cx={0} cy={26} rx={9} ry={10} />{[-10, -4, 2, 8].map((d, k) => <circle key={k} cx={d} cy={-25 + Math.abs(k - 1) * 2.5} r={4 - k * 0.5} />)}</g>;
+					return <g key={i} transform={`translate(${x} ${806 + up}) rotate(-90) scale(1.7)`} fill={C.oursLit} opacity={0.4}><ellipse cx={0} cy={0} rx={11} ry={19} /><ellipse cx={0} cy={26} rx={9} ry={10} />{[-10, -4, 2, 8].map((d, k) => <circle key={k} cx={d} cy={-25 + Math.abs(k - 1) * 2.5} r={4 - k * 0.5} />)}</g>;
 				})}
 			</svg>
 			{YEARS.map((y) => {
@@ -121,19 +121,19 @@ export const MagMine: React.FC<{dur: number; kind: 'inside' | 'steel' | 'plastic
 	const cam = kind === 'inside' ? tw(f, 0, dur, 2.05, 2.3, lin) : tw(f, 0, dur, 1.06, 1.14, lin);
 	return (
 		<AbsoluteFill style={{background: 'linear-gradient(180deg, #1d8aa3 0%, #0d5a70 34%, #06313f 72%, #04202b 100%)', overflow: 'hidden'}}>
-			<AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: kind === 'inside' ? '52% 88%' : '52% 70%'}}>
+			<AbsoluteFill style={{transform: `scale(${cam})`, transformOrigin: kind === 'inside' ? '52% 88%' : '52% 60%'}}>
 				<svg width={1920} height={1080}>
 					<defs>
 						<radialGradient id="mg"><stop offset="0" stopColor="#ff5a43" stopOpacity={0.75} /><stop offset="1" stopColor="#ff5a43" stopOpacity={0} /></radialGradient>
 						<linearGradient id="sd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8a7a56" /><stop offset="1" stopColor="#3a3322" /></linearGradient>
 					</defs>
-					<path d={`M0 190 ${Array.from({length: 49}, (_, i) => `L${i * 40} ${190 + 7 * Math.sin(i * 0.7 + f / 16)}`).join('')} V0 H0 Z`} fill="#bfe6ee" opacity={0.5} />
+					<path d={`M0 ${kind === 'inside' ? 190 : 330} ${Array.from({length: 49}, (_, i) => `L${i * 40} ${(kind === 'inside' ? 190 : 330) + 7 * Math.sin(i * 0.7 + f / 16)}`).join('')} V0 H0 Z`} fill="#bfe6ee" opacity={0.5} />
 					{Array.from({length: 7}, (_, i) => <path key={i} d={`M${140 + i * 290 + 20 * Math.sin(f / 60 + i)} 190 l-120 760 h130 l70 -760 z`} fill="#c9f4ff" opacity={0.035} />)}
 					<path d={`M0 940 C 300 915, 560 955, 860 938 S 1500 920, 1920 945 V1080 H0 Z`} fill="url(#sd)" />
 					{/* field lines from the hull */}
 					{kind !== 'inside' ? [1, 2, 3, 4, 5].map((n) => {
 						const r = 95 * n + ((f * 0.9) % 95);
-						return <path key={n} d={`M${hx - r * 1.5} ${262} C ${hx - r * 1.5} ${262 + r * 1.45}, ${hx + r * 1.5} ${262 + r * 1.45}, ${hx + r * 1.5} 262`} fill="none" stroke={C.oursLit} strokeWidth={6} strokeDasharray="22 16" opacity={steel ? 0.75 * Math.max(0, 1 - r / 640) : 0} />;
+						return <path key={n} d={`M${hx - r * 1.5} ${395} C ${hx - r * 1.5} ${395 + r * 1.3}, ${hx + r * 1.5} ${395 + r * 1.3}, ${hx + r * 1.5} 395`} fill="none" stroke={C.oursLit} strokeWidth={6} strokeDasharray="22 16" opacity={steel ? 0.75 * Math.max(0, 1 - r / 640) : 0} />;
 					}) : null}
 					{hot > 0 ? <circle cx={1000} cy={860} r={210 + 26 * Math.sin(f / 4)} fill="url(#mg)" opacity={hot} /> : null}
 					{/* the mine, cut open: a compass needle and the explosive behind it */}
@@ -147,7 +147,7 @@ export const MagMine: React.FC<{dur: number; kind: 'inside' | 'steel' | 'plastic
 						<circle cx={96} cy={0} r={6} fill="#b98b33" />
 					</g>
 					<path d="M640 962 C 800 930, 1240 934, 1380 962 V1000 H640 Z" fill="#6c5f42" />
-					{kind !== 'inside' ? <g transform={`rotate(${0.6 * Math.sin(f / 30)} ${hx} 200)`}><Hull x={hx} y={196} L={860} color={steel ? '#4b5a64' : '#d3a045'} line={steel ? '#202a30' : '#7a5414'} /></g> : null}
+					{kind !== 'inside' ? <g transform={`rotate(${0.6 * Math.sin(f / 30)} ${hx} 200)`}><Hull x={hx} y={336} L={860} color={steel ? '#4b5a64' : '#d3a045'} line={steel ? '#202a30' : '#7a5414'} /></g> : null}
 				</svg>
 			</AbsoluteFill>
 			{kind === 'inside' ? null : <Txt at={6} x={190} y={715} text={steel ? 'STEEL SHIP' : 'PLASTIC SHIP'} size={86} color={steel ? C.ink : C.oursLit} />}
@@ -334,17 +334,17 @@ export const Deal: React.FC<{dur: number; rows: {side: 0 | 1; at: number; big: s
 			{[0, 1].map((s) => {
 				const n = [0, 0];
 				return (
-					<div key={s} style={{position: 'absolute', left: (s ? 985 : 95) + (s ? apart : -apart), top: 110, width: 840, height: 850, background: C.paper, transform: `rotate(${(s ? 1.1 : -1.1) + (s ? apart : -apart) * 0.03}deg)`, boxShadow: '0 36px 90px rgba(0,0,0,0.55)', backgroundImage: `repeating-linear-gradient(transparent 0 58px, ${C.rule} 58px 60px)`}}>
+					<div key={s} style={{position: 'absolute', left: (s ? 985 : 95) + (s ? apart : -apart), top: 150, width: 840, height: 810, background: C.paper, transform: `rotate(${(s ? 1.1 : -1.1) + (s ? apart : -apart) * 0.03}deg)`, boxShadow: '0 36px 90px rgba(0,0,0,0.55)', backgroundImage: `repeating-linear-gradient(transparent 0 58px, ${C.rule} 58px 60px)`}}>
 						<div style={{background: s ? C.theirs : C.ours, color: '#fff', fontFamily: F.label, fontWeight: 800, fontSize: 52, padding: '18px 40px', whiteSpace: 'nowrap'}}>{heads[s]}</div>
 						{rows.filter((r) => r.side === s).map((r, i) => {
 							n[s]++;
 							const k = tw(f, r.at, r.at + 18, 0, 1, ez.arrive);
-							return <div key={i} style={{position: 'absolute', left: 44, top: 160 + i * 320, width: 760, opacity: k, transform: `translateY(${(1 - k) * 18}px)`}}><div style={{fontFamily: F.label, fontWeight: 800, fontSize: r.big.length > 12 ? 82 : 130, lineHeight: 1.02, color: r.color ?? C.pencil}}>{r.big}</div>{r.sub ? <div style={{fontFamily: F.serif, fontStyle: 'italic', fontWeight: 600, fontSize: 58, lineHeight: 1.08, color: C.pencil, marginTop: 10}}>{r.sub}</div> : null}</div>;
+							return <div key={i} style={{position: 'absolute', left: 44, top: 130 + i * 262, width: 760, opacity: k, transform: `translateY(${(1 - k) * 18}px)`}}><div style={{fontFamily: F.label, fontWeight: 800, fontSize: r.big.length > 11 ? 92 : 130, lineHeight: 1.02, color: r.color ?? C.pencil}}>{r.big}</div>{r.sub ? <div style={{fontFamily: F.serif, fontStyle: 'italic', fontWeight: 600, fontSize: 58, lineHeight: 1.08, color: C.pencil, marginTop: 10}}>{r.sub}</div> : null}</div>;
 						})}
 					</div>
 				);
 			})}
-			<Stamp at={endAt} text="TALKS END" x={960} y={840} size={120} color={C.red} paper />
+			<Stamp at={endAt} text="TALKS END" x={960} y={880} size={104} color={C.red} paper />
 			{penAt < 1e8 ? <svg width={1920} height={1080} style={{position: 'absolute'}}><g transform={`translate(${tw(f, penAt, penAt + 40, 1200, 520, ez.cam)} ${tw(f, penAt, penAt + 40, 1150, 850, ez.cam) + 7 * Math.sin(f / 16)}) rotate(38)`}><path d="M0 0 L16 -44 L16 -420 H-16 V-44 Z" fill="#16324a" stroke="#0a1720" strokeWidth={4} /><path d="M0 0 L16 -44 H-16 Z" fill="#c9a24a" /><rect x={-19} y={-300} width={38} height={14} fill="#c9a24a" /></g></svg> : null}
 		</Sea>
 	);
@@ -416,8 +416,8 @@ export const Compare: React.FC<{dur: number; lenAt: number; wtAt: number}> = ({d
 			</svg>
 			<Txt at={4} x={190 + 60 * s + 34} y={402} text="60 m" size={76} color={C.oursLit} />
 			<Txt at={lenAt} x={190 + 87 * s - 10} y={918} align="right" text="87 m" size={100} color={C.theirsLit} />
-			<Txt at={6} x={190} y={110} text="GOA’S PLANNED SHIP" size={50} color={C.oursLit} />
-			<Txt at={lenAt} x={190} y={510} text="THE NAVY’S 2023 PAPER" size={50} color={C.theirsLit} />
+			<Txt at={6} x={190 + 60 * s + 34} y={330} text="GOA’S PLAN" size={50} color={C.oursLit} />
+			<Txt at={lenAt} x={890} y={520} text="THE NAVY’S 2023 PAPER" size={50} color={C.theirsLit} />
 			<Txt at={wtAt} x={1660} y={318} align="center" text="800 t" size={64} color={C.oursLit} />
 			<Txt at={wtAt + 20} x={1660} y={610} align="center" text="2,800 t" size={64} color={C.theirsLit} />
 		</Sea>
@@ -460,7 +460,7 @@ export const Form: React.FC<{dur: number; at: number}> = ({dur, at}) => {
 	const on = f >= at ? 0.55 + 0.45 * Math.sin((f - at) / 10) : 0;
 	return (
 		<Sea dur={dur} z={[1.02, 1.14]} ox="50% 62%">
-			<div style={{position: 'absolute', left: 300, top: 80, width: 1320, height: 940, background: C.paper, transform: 'rotate(-0.8deg)', boxShadow: '0 40px 100px rgba(0,0,0,0.6)'}}>
+			<div style={{position: 'absolute', left: 300, top: 126, width: 1320, height: 880, background: C.paper, transform: 'rotate(-0.8deg)', boxShadow: '0 40px 100px rgba(0,0,0,0.6)'}}>
 				<Txt at={4} x={660} y={56} align="center" text="ORDER FOR 12 SHIPS" size={78} color={C.pencil} />
 				{[['Builder', 0], ['Price', 1], ['Delivery', 2]].map(([n, i]) => <div key={n as string} style={{position: 'absolute', left: 90, top: 220 + (i as number) * 110, width: 1140, borderBottom: `4px solid ${C.pencilDim}`, height: 86, fontFamily: F.serif, fontStyle: 'italic', fontWeight: 600, fontSize: 58, color: C.pencilDim}}>{n}</div>)}
 				<div style={{position: 'absolute', left: 60, top: 590, width: 1200, height: 240, border: `10px solid ${C.ours}`, borderRadius: 16, opacity: f >= at ? 1 : 0.25, background: `rgba(255,171,56,${0.10 + on * 0.18})`}}>

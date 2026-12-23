@@ -1,0 +1,153 @@
+{
+ "bed_rms_db": -34.3,
+ "duck_db": -15.5,
+ "voice_filter": "highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,acompressor=threshold=0.09:ratio=2.4:attack=8:release=160:knee=4",
+ "bus_filter": "highpass=f=30,bass=g=4:f=110:w=0.7,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -34.3,
+ "_why": "navy-minesweeper: eight tracks, none from the last three films. Sentence ids 1-based. Voice/bed balance as the owner-approved r03 mix (PLAYBOOK 12).",
+ "slots": [
+  {
+   "track": "Laminar",
+   "from": 0,
+   "to": "s:26+0.6",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "the sea and the mine: slow water, a question"
+  },
+  {
+   "track": "Inside the Crystal",
+   "from": "s:26-0.5",
+   "to": "s:39+0.8",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "the kadhai and the compass, the plastic hull"
+  },
+  {
+   "track": "Investigation",
+   "from": "s:39-0.6",
+   "to": "s:51+0.8",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "lost keys: we walk back and look"
+  },
+  {
+   "track": "A Family's Story",
+   "from": "s:51-0.6",
+   "to": "s:64+0.8",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "the last sunset"
+  },
+  {
+   "track": "Investigation",
+   "from": "s:64-0.6",
+   "to": "s:77+0.6",
+   "offset": 62,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "the table and the price"
+  },
+  {
+   "track": "Old Bombay",
+   "from": "s:77-0.5",
+   "to": "s:87+0.6",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "old papers, the hot milk"
+  },
+  {
+   "track": "Loss",
+   "from": "s:87-0.5",
+   "to": "s:101+0.8",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "2010: found it"
+  },
+  {
+   "track": "Counter-offensive",
+   "from": "s:101-0.6",
+   "to": "s:118+0.4",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "forward again: the surprise"
+  },
+  {
+   "track": "Landing",
+   "from": "s:118-0.5",
+   "to": "s:137+9.0",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 1.4,
+   "why": "the hall, the good news, the sea"
+  }
+ ],
+ "rooms": [
+  {
+   "from": 0,
+   "to": "s:7",
+   "what": "sub_bed",
+   "gain_db": -40,
+   "why": "deep water"
+  },
+  {
+   "from": "s:32",
+   "to": "s:35",
+   "what": "sub_bed",
+   "gain_db": -42,
+   "why": "deep water again"
+  },
+  {
+   "from": "s:51",
+   "to": "s:59",
+   "what": "harbour",
+   "gain_db": -42,
+   "why": "the jetty at sunset"
+  },
+  {
+   "from": 0,
+   "to": "s:137+9.0",
+   "what": "room",
+   "gain_db": -50,
+   "why": "never digital silence between lines"
+  }
+ ],
+ "suckouts": [
+  {
+   "at": "s:8",
+   "len": 0.4,
+   "why": "India's Navy doesn't have even one"
+  },
+  {
+   "at": "s:25",
+   "len": 0.45,
+   "why": "None."
+  },
+  {
+   "at": "s:75",
+   "len": 0.4,
+   "why": "Wait."
+  },
+  {
+   "at": "s:92",
+   "len": 0.45,
+   "why": "Do you see it now?"
+  },
+  {
+   "at": "s:104",
+   "len": 0.4,
+   "why": "It isn't."
+  },
+  {
+   "at": "s:133",
+   "len": 0.45,
+   "why": "Nobody sank it."
+  }
+ ]
+}

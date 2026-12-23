@@ -302,6 +302,14 @@ def synth(name: str, seed: int, dur: float = 0) -> np.ndarray:
     if name == "steam_hiss":  # steam let go, 1.6 s
         n = int(1.6 * SR)
         return _band(rng.standard_normal(n), 2500, 11000) * _env(n, 0.02, 0.6) * 0.5
+    if name == "sonar":  # a soft sonar ping with its echoes (navy-minesweeper), 3 s
+        n = int(3.0 * SR)
+        t = np.arange(n) / SR
+        ping = np.sin(2 * np.pi * (1046 - 14 * t) * t) * _env(n, 0.008, 0.28)
+        for d, a in ((0.42, 0.35), (0.9, 0.18), (1.5, 0.08)):
+            k = int(d * SR)
+            ping[k:] += a * _low(ping[: n - k].copy(), 1400)
+        return ping * 0.6
     if name == "clang":  # a lighter metal hit (the shuttle at the end of the 1961 stroke)
         return synth("metal_slam", seed)[: int(1.5 * SR)] * 0.7
     if name == "whistle":  # a pressure cooker's whistle, 1.4 s

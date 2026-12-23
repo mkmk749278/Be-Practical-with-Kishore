@@ -1,5 +1,5 @@
 # name	source (assets/)	start	end	crop	note (each use <= 4.8 s of source)
-au_ship	footage/01_HOK8J8UTQ94.mp4	0.1	3.0		Defence Australia: HMAS Gascoyne, a plastic-hulled minehunter
+au_ship	footage/01_HOK8J8UTQ94.mp4	0.1	3.0	1136:639:190:430	Defence Australia: HMAS Gascoyne, a plastic-hulled minehunter
 au_scr	footage/01_HOK8J8UTQ94.mp4	5.6	10.4		Defence Australia: sonar room
 au_dive	footage/01_HOK8J8UTQ94.mp4	48.4	51.5		Defence Australia: a clearance diver in bubbles
 au_dive2	footage/01_HOK8J8UTQ94.mp4	56.0	58.6		Defence Australia: two divers
@@ -71,3 +71,4 @@ gs_yard	footage/gsl/gsl_launch_3120-3135.mp4	10.4	14.8		Goa Shipyard Limited: la
 gs_name	footage/gsl/gsl_launch_3120-3135.mp4	0.4	3.6		Goa Shipyard Limited: launch day, the ship named
 gs_guest	footage/gsl/gsl_launch_720-735.mp4	1.0	5.0		Goa Shipyard Limited: launch day guests
 weld2	footage/pixabay/weld2.mp4	0.5	5.3		Pixabay: welding
+binders	footage/pixabay/binders.mp4	0.5	5.3		Pixabay: binders on shelves
