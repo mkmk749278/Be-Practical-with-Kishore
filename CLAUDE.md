@@ -25,8 +25,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** tejas-kaveri ("Kaveri Is Going Into a Tejas. Can It Fly?", 13 DEC, `L5tZO5guya8`; 11.2K views by 22 DEC,
   a second wave 17–19 DEC) and india-electronics-71-parts ("India Makes 99% of Its Phones. Not This Part.", `PI_OkQncOpg`,
   public 19 DEC 4:30 PM IST; 307 views by day 3, watched well but hardly shown or clicked; look again 24 DEC).
-- **Scheduled:** tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?", `xsnK2nqPmI0`, public 23 DEC 11:00 AM IST; owner approved
-  the cut, the 4K and the slot 22 DEC). Handover news check before the slot, comment at the slot, Studio checks at 24 h, 7 d and 28 d
+- **Released:** tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?", `xsnK2nqPmI0`, public since 23 DEC 11:00 AM IST; owner approved
+  the cut, the 4K and the slot 22 DEC). Comment posted; Studio checks at 24 h, 7 d and 28 d
   (`projects/tejas-radar/handoff.md`). **1,050 subscribers on 22 DEC: past the 1,000 goal.**
 - **Next film:** **navy-minesweeper** ("India's Navy Has 0 Minesweepers. How?"; **plan v2, title and thumbnails APPROVED by the owner 23 DEC, morning**; narration v1 with
   Gemini's viewer loop on PR #84; `projects/navy-minesweeper/handoff.md`; runner-up: Bofors drawings to Dhanush). Then **rare-earth-magnet-2**

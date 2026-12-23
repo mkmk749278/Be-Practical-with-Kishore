@@ -63,3 +63,4 @@
 - **4K master checked 22 DEC ~10:30 PM IST** (run 51106448322; Drive `renders/tejas-radar_master_4k.mp4`, id 1oWq0SkMcWzZl27Myx9rdl70x7lXIgsRR): 3840x2160 60 fps, 366.30 s, -14.0 LUFS, -2.4 dBFS, every frame matches the approved r05. Gemini fresh-facts APPROVED. **Owner: "Schedule" (22 DEC ~10:30 PM IST): uploaded as `xsnK2nqPmI0`, Private, public 23 DEC 11:00 AM IST;** thumbnail, SRT, playlist and AI answer No set.
 - **23 DEC:** 10:00 AM IST look for a handover (if one happened, tell the owner before the slot); just after 11:00 AM `yt_upload.py projects/tejas-radar --comment xsnK2nqPmI0`, the owner pins it. Owner in Studio: Test & Compare challengers, end screen to the Kaveri film.
 - 23 DEC 10:02 AM IST: no handover found in the news; schedule and processing checked before the slot.
+- **PUBLIC 23 DEC 11:00 AM IST** (`xsnK2nqPmI0`); comment and sources reply posted 11:03 AM. The owner pins it. Studio checks: 24 h (24 DEC 11 AM), 7 d (30 DEC), 28 d (20 JAN).
