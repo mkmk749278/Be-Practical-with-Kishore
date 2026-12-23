@@ -20,3 +20,4 @@
 - **At upload: Monetisation ON before the slot** (PLAYBOOK §15.4; owner, 23 DEC). At 7:22 it is under 8:00, so no mid-rolls.
 - **23 DEC ~1:55 PM IST:** heroes mine, hall, kadhai, outline are in (local + Drive `render-media/clips/`, which was missing 25 stock clips and is now filled); `layers` (run 51262829383) still rendering: when it lands copy it the same way, still-check frames 6500 and 19814-20055, then dispatch `remotion-render` as `minesweeper_r01_720p.mp4`.
   Fault fixed: the 4.8 s excerpt cap was slowing our own 3D shots (needle never swung); `capRate` now skips `hero_`/`kv_`.
+- **23 DEC ~2:05 PM IST:** internal 720p `minesweeper_r00_internal_720p.mp4` rendering (run 51286259137) for our own review only. **Its two hull-layers spots (6485-6539, 19814-20055) are a blank stand-in, and so is `hero_layers.mp4` in Drive `render-media/clips/`**: overwrite it with `renders/clips/layers_modal.mp4` (run 51262829383) before any cut leaves the studio.
