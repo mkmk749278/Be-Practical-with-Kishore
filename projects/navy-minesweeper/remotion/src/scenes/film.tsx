@@ -20,7 +20,7 @@ const mine: Part = {
 		ft(s0(7), 'ocean'),
 		ft(s0(8), 'goa1'),
 		ft(w0(8, 'hall') - 10, 'hero_hall'),
-		mk(s0(9), 'hallreal', (d) => <Print dur={d} src="hall_goa.jpg" ar={1.497} w={1230} cap="The hall at Goa Shipyard" z={[1.02, 1.14]} />, cap(GSLP)),
+		mk(s0(9), 'hallreal', (d) => <Print dur={d} src="hall_goa.jpg" ar={1.497} w={1230} z={[1.02, 1.14]} />, cap(GSLP)),
 		ft(s0(10), 'hero_hall', {startAt: 6.4}),
 	],
 	overlays: [
@@ -117,7 +117,7 @@ const sunset: Part = {
 	shots: [
 		ft(s0(50) - 20, 'walk', {tag: ILLV, startAt: 1.4, from: [1.16, 0, 0], to: [1.26, 0, 0]}),
 		mk(s0(51), 'walk3', (d) => <Walk dur={d} no={[2020]} path={[[0, 2019]]} z={[1.05, 1.12]} />, {tag: ''}),
-		ft(s0(52), 'vizag', {tag: ILLV}),
+		ft(s0(52), 'vizag', {tag: ILLV, grade: 'sunset'}),
 		mk(s0(53) - 16, 'kozport', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.0, 1.1]} />, cap(NAVY)),
 		mk(s0(54), 'kozport2', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.55, 1.68]} ox="62% 45%" rot={0} />, cap(NAVY)),
 		mk(s0(55), 'kozsea2', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1450} z={[1.3, 1.16]} rot={0.8} />, cap(NAVY)),
@@ -253,7 +253,7 @@ const L: LP[] = [ // as our Tejas radar film left the list (projects/channel-res
 const c128 = s0(128);
 const close: Part = {
 	shots: [
-		ft(s0(124) - 24, 'ng_sun', {tag: ILLV}),
+		ft(s0(124) - 24, 'ng_sun', {tag: ILLV, grade: 'sunset'}),
 		ft(s0(125), 'us_far', {tag: ILLV}),
 		mk(s0(126) - 16, 'ar66', (d) => <Doc dur={d} k="ar66" ats={[rel(w0(126, 'boat'), s0(126)) - 10]} from={[0.7, 0.7, 1900]} to={[0.76, 0.825, 3300]} />, cap('GOA SHIPYARD, ANNUAL REPORT 2025-26')),
 		ft(w0(126, 'for our') - 8, 'us_usv3', {tag: ILLV}),
@@ -267,7 +267,7 @@ const close: Part = {
 	],
 	overlays: [
 		o(w0(125, 'nobody'), s0(126) - 22, low(w0(125, 'nobody'), 'NOBODY HAS TO SAIL OVER THE MINE', undefined, C.oursLit)),
-		o(w0(126, 'no crew') - 6, s0(127) - 30, <Label at={w0(126, 'no crew') - 6} text="GOA’S PROTOTYPE: A BOAT WITH NO CREW" sub="the boat in the footage is American" x={190} y={850} size={56} color={C.oursLit} />),
+		o(w0(126, 'for our') + 6, s0(127) - 30, <Label at={w0(126, 'for our') + 6} text="GOA’S PROTOTYPE: A BOAT WITH NO CREW" sub="the boat in the footage is American" x={190} y={850} size={56} color={C.oursLit} />),
 		o(w0(127, 'Tejas'), c128 - 6, low(w0(127, 'Tejas'), 'TEJAS RADAR: MADE, WAITING', undefined, C.oursLit)),
 		o(s0(134), s0(134) + 210, <SubscribePill at={s0(134)} press={w0(134, 'find')} />),
 	],

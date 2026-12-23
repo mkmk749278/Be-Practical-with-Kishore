@@ -55,13 +55,14 @@ export const Cam: React.FC<{dur: number; from?: [number, number, number]; to?: [
 };
 
 /** grades: 'factory' (real plants, near neutral), 'warm' (the bench lamp), 'anim' (company animation) */
-export type Grade = 'factory' | 'warm' | 'anim' | 'none';
+export type Grade = 'factory' | 'warm' | 'anim' | 'sunset' | 'none';
 const FILTER: Record<Grade, string | undefined> = {
 	// one dark world (owner, 11 DEC): highlights pulled down (the white clean rooms no longer flare), a touch warm like
 	// the bench lamp; faces stay readable (our hard line: real Indian people at work, visible)
 	factory: 'contrast(1.08) brightness(0.95) saturate(0.96) sepia(0.05)',
 	warm: 'contrast(1.04) saturate(1.02) sepia(0.08) brightness(1.02)',
 	anim: 'contrast(1.02) saturate(0.95)',
+	sunset: 'contrast(1.1) brightness(0.98) saturate(1.05) sepia(0.28)',
 	none: undefined,
 };
 
@@ -83,7 +84,8 @@ const Footage: React.FC<{name: string; len: number; startAt: number; r: number; 
 	// the factory grade's top and bottom fall into the dark (white clean-room ceilings stop flaring; the middle, where
 	// the people are, keeps its light)
 	const shade = grade === 'factory' ? <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(4,8,8,0.42) 0%, rgba(4,8,8,0) 32%, rgba(4,8,8,0) 72%, rgba(4,8,8,0.32) 100%)'}} /> : null;
-	if (len <= playable) return <>{v}{shade}</>;
+	const dusk = grade === 'sunset' ? <AbsoluteFill style={{mixBlendMode: 'soft-light', background: 'linear-gradient(180deg, rgba(255,150,60,0.85) 0%, rgba(255,120,50,0.7) 45%, rgba(60,30,60,0.45) 100%)'}} /> : null;
+	if (len <= playable) return <>{v}{shade}{dusk}</>;
 	return (
 		<>
 			<Sequence durationInFrames={playable} layout="none">{v}</Sequence>
@@ -91,6 +93,7 @@ const Footage: React.FC<{name: string; len: number; startAt: number; r: number; 
 				<Freeze frame={playable - 1}>{v}</Freeze>
 			</Sequence>
 			{shade}
+			{dusk}
 		</>
 	);
 };

@@ -296,6 +296,7 @@ export const Gulf: React.FC<{dur: number; pctAt: number; ringAt: number; out?: n
 			<div style={{opacity: tw(f, pctAt - 8, pctAt + 10, 0, 1, ez.arrive), position: 'absolute', left: 190, top: 690}}>
 				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 190, lineHeight: 0.95, color: C.oursLit, textShadow: '0 8px 40px rgba(0,0,0,0.7)'}}>{Math.round(tw(f, pctAt - 8, pctAt + 46, 40, 90, ez.sweep))}%</div>
 				<div style={{fontFamily: F.label, fontWeight: 800, fontSize: 46, color: C.ink, background: C.glass, padding: '4px 16px', whiteSpace: 'nowrap'}}>OF INDIA’S IMPORTED COOKING GAS</div>
+				<div style={{display: 'inline-block', marginTop: 6, fontFamily: F.label, fontWeight: 700, fontSize: 36, color: C.dim, background: C.glass, padding: '2px 16px', whiteSpace: 'nowrap'}}>before this year’s trouble</div>
 			</div>
 			<Txt at={ringAt} x={1010} y={300} text="STRAIT OF HORMUZ" size={76} color="#fff" />
 		</AbsoluteFill>
