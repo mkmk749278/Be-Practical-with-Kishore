@@ -21,8 +21,8 @@ on:
         description: render every Nth frame
         default: "1"
       shards:
-        description: L4 containers in parallel (1-10)
-        default: "1"
+        description: L4 containers in parallel (1-10; a chunk is never over 60 frames)
+        default: "10"
       models:
         description: library model ids the scene imports (space-separated; fetched on the runner)
         default: ""

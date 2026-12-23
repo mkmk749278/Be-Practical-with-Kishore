@@ -22,3 +22,4 @@
   Fault fixed: the 4.8 s excerpt cap was slowing our own 3D shots (needle never swung); `capRate` now skips `hero_`/`kv_`.
 - **23 DEC ~2:05 PM IST:** internal 720p `minesweeper_r00_internal_720p.mp4` rendering (run 51286259137) for our own review only. **Its two hull-layers spots (6485-6539, 19814-20055) are a blank stand-in, and so is `hero_layers.mp4` in Drive `render-media/clips/`**: overwrite it with `renders/clips/layers_modal.mp4` (run 51262829383) before any cut leaves the studio.
 - Run 51286259137: block 9000 failed because `stills/doc_ar65.png` (named in data, not in the scene code) was not in Drive; uploaded, and all the used stills and clips now match Drive by name and size. When the other blocks end: re-run the failed jobs of that run.
+- **23 DEC ~3:40 PM IST:** `layers` run 51262829383 cancelled (killed for memory after finishing, three times over; tool fixed) and restarted on 10 GPUs, frames 0-469 (all the film uses): run 51305708521.

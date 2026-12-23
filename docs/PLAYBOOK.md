@@ -1131,7 +1131,10 @@ Lyria music are not audits and stay).
   first, its seconds per frame × frames = the cost, written in the handoff before the full run; **at most 10 GPUs at once
   across every running job** (the Starter plan's cap: 4 DEC, two hero renders at 8 shards each plus a bench asked for 17,
   Modal emailed "You have reached your GPU limit" and queued the rest; no charge, only delay), so the `shards` of all
-  jobs in flight add up to 10 or fewer; a shot that would
+  jobs in flight add up to 10 or fewer. **Always split a hero (default 10; a chunk is at most 60 frames):** ten GPUs for
+  six minutes cost the same as one for an hour. *Why (23 DEC):* the minesweeper's hull layers ran on one GPU, finished
+  all 516 frames three times and was killed for memory each time while returning them, unseen for 4 hours (about $3).
+  **A hero not back in twice its estimate: read what the job is doing, don't wait.** A shot that would
   pass about $2 moves to Eevee or Three.js. The 4K master on CPU (the 720p course lesson cost $0.09; 4K at 60 fps is
   about 18× the pixels a second, so about $1–3). Budget per film: heroes ≤ $10, master ≤ $5, retries ≤ $5. Anything
   that would cross the free credit stops and goes to the owner.
