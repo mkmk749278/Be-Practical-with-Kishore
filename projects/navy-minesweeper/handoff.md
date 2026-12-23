@@ -5,4 +5,6 @@
 - **23 DEC ~6:45 AM IST: the owner APPROVED plan v2, the title and the three thumbnails.** ("Approved")
 - 23 DEC ~7:15 AM IST: `claims.csv` (36 rows), narration v1 (`vo.txt`, 1,245 words, all gates but the panel), media-scout and narration-review sent to Gemini.
 - 23 DEC ~7:20 AM IST: Gemini's loop back and checked, narration v2 in `vo.txt`; tender now reported issued (Deccan Herald, 5 DEC); footage job queued to the phone.
-- **WAITING: the owner approves the narration.** Then he records it in one take; no audio before that.
+- 23 DEC 9:36 AM IST: the owner recorded v2 (`vo/raw/minesweeper_v2_take1.mp3`, 6:23, 184 words a minute). Aligned: 137 of 137, no repeat or squeeze.
+  As with the radar film this is a listening take: **narration and audio are NOT approved until he says so by ear.** Pauses opened (`vo/pauses_v2.txt`, 7:22); enhance on Modal, run 51244071725.
+- Footage job waits for Termux on his phone.
