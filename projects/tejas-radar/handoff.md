@@ -65,3 +65,4 @@
 - 23 DEC 10:02 AM IST: no handover found in the news; schedule and processing checked before the slot.
 - **PUBLIC 23 DEC 11:00 AM IST** (`xsnK2nqPmI0`); comment and sources reply posted 11:03 AM. The owner pins it. Studio checks: 24 h (24 DEC 11 AM), 7 d (30 DEC), 28 d (20 JAN).
 - **23 DEC 1:26 PM IST: the owner found a film's Monetisation OFF in Studio** (our upload never asked for it; rule now in PLAYBOOK §15.4). WAITING for his "on" for this film and a check of the older ones. 6:07 long, so no mid-rolls.
+- **23 DEC ~1:32 PM IST: the owner turned Monetisation ON for all films** (this one and the older ones).
