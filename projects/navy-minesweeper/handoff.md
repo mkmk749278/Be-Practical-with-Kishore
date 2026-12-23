@@ -12,3 +12,8 @@
 - Gemini's audio audit (23 DEC, 9:49 AM IST): APPROVED (enhanced), no re-takes; it finds 3:02 and 6:14 pauses a little long if no music: carried by music and picture, trim 0.4-0.5 s only if the cut feels empty. Still WAITING for the owner's ear.
 - **23 DEC ~11:18 AM IST: the owner APPROVED the narration (v2) and the audio (enhanced, paused take, 7:22).** Voice locked as `navy-minesweeper_film.wav`. Next: footage, scenes, heroes, 720p cut.
 - Footage job 23 DEC 11:12 AM: 2 of 5 (sZE34UnPhxg, BXL6CAjwyFc). TaoG0Vrn7As is not available on YouTube (dropped); HOK8J8UTQ94 and 5U_LllZCvew gave 403, queued once more. DVIDS downloads work from the cloud.
+- **Build, 23 DEC (~12:05 PM IST):** shot list, made shots, 60 clips, document pages, mix (-14.1 LUFS, same voice/bed balance as the radar film), `treatment.md`, `media_manifest.csv` all in. The two 403 videos arrived on the second try; GSL launch clips in Drive `clips/`.
+- **Heroes on Modal** (3,324 frames, 8.6 s a frame on an L4, about US$6.4 of free credit): mine 51262770247, hall 51262789893, kadhai 51262809416, layers 51262829383, outline 51262849622 -> Drive `renders/clips/<shot>_modal.mp4`;
+  copy to `assets/media/clips/hero_<shot>.mp4` + Drive `render-media/clips/`, then `remotion-render` (film navy-minesweeper, drive English/navy-minesweeper, comp minesweeper, 2/3) -> review-cut checks -> Gemini cut-audit -> the owner.
+- `remotion/stills.mjs` + `shotlist.mjs`: a still of any frame, and every shot's start and length.
+- The yard's report says its plastic-hull line can take ships of 70-80 m: never say the 87 m ship "does not fit".

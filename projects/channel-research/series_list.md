@@ -7,5 +7,6 @@ list change, a stranger understands it in one line. The words, place and picture
 | Tejas full-power engine (GE F404 class) | I_udRtf5Rng | Can't make yet | an Indian engine of that thrust flies in a Tejas |
 | Kaveri | L5tZO5guya8 | Made, but waiting | it flies a Tejas (reported target JUN 2028) |
 | Uttam radar | tejas-radar | Made, but waiting | the first new Tejas is delivered with Uttam |
+| Minesweeper (12 ships; the hall in Goa is ready) | navy-minesweeper (in production) | Can't make yet | a contract is signed; the hull material it names decides if Goa's hall is used |
 
 Add every later film (rare earth magnet next) when its facts are checked.

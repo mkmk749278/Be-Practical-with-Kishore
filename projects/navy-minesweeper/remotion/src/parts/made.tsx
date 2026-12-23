@@ -187,13 +187,13 @@ export const Shock: React.FC<{dur: number; at: number}> = ({dur, at}) => {
 		<AbsoluteFill style={{background: 'linear-gradient(180deg, #1d8aa3 0%, #0d5a70 34%, #06313f 72%, #04202b 100%)'}}>
 			<AbsoluteFill style={{transform: `scale(${tw(f, 0, dur, 1.02, 1.1, lin)}) translateY(${hit * -5}px)`}}>
 				<svg width={1920} height={1080}>
-					<path d={`M0 300 ${Array.from({length: 49}, (_, i) => `L${i * 40} ${300 + (8 + 12 * Math.abs(hit)) * Math.sin(i * 0.8 + f / 13)}`).join('')} V0 H0 Z`} fill="#bfe6ee" opacity={0.5} />
+					<path d={`M0 370 ${Array.from({length: 49}, (_, i) => `L${i * 40} ${370 + (8 + 12 * Math.abs(hit)) * Math.sin(i * 0.8 + f / 13)}`).join('')} V0 H0 Z`} fill="#bfe6ee" opacity={0.5} />
 					{f >= at ? [0, 1, 2].map((n) => {
 						const r = Math.max(0, t - n * 9) * 13;
 						return <circle key={n} cx={980} cy={1010} r={r} fill="none" stroke="#e9fbff" strokeWidth={26 - n * 7} opacity={Math.max(0, 0.75 - r / 1150)} />;
 					}) : null}
 					{f >= at ? <circle cx={980} cy={1010} r={Math.min(190, 60 + t * 5)} fill="#fff3d6" opacity={Math.max(0, 0.9 - t / 46)} /> : null}
-					<g transform={`translate(0 ${hit * -16}) rotate(${hit * 0.9} 960 300)`}><Hull x={960} y={310} L={1330} color="#d3a045" line="#7a5414" /></g>
+					<g transform={`translate(0 ${hit * -16}) rotate(${hit * 0.9} 960 300)`}><Hull x={960} y={382} L={1330} color="#d3a045" line="#7a5414" /></g>
 				</svg>
 			</AbsoluteFill>
 		</AbsoluteFill>
@@ -290,7 +290,7 @@ export const Gulf: React.FC<{dur: number; pctAt: number; ringAt: number; out?: n
 				</svg>
 			</AbsoluteFill>
 			<div style={{opacity: 1 - push}}>
-				<Txt at={10} x={P([53.4, 31.4])[0]} y={P([53.4, 31.4])[1]} text="IRAN" size={50} color="#efe9cf" ls={8} />
+				<Txt at={10} x={P([57.2, 29.6])[0]} y={P([57.2, 29.6])[1]} text="IRAN" size={50} color="#efe9cf" ls={8} />
 				<Txt at={10} x={P([74.6, 23.2])[0]} y={P([74.6, 23.2])[1]} text="INDIA" size={56} color="#fff" ls={8} />
 			</div>
 			<div style={{opacity: tw(f, pctAt - 8, pctAt + 10, 0, 1, ez.arrive), position: 'absolute', left: 190, top: 690}}>

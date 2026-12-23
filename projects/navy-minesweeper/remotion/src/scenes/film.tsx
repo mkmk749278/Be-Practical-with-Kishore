@@ -208,7 +208,7 @@ const forward: Part = {
 		mk(s0(100) - 40, 'walkfwd', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} here={2023} path={[[40, 2010], [rel(w0(100, 'this is'), s0(100) - 40) + 30, 2023]]} />, {tag: ''}),
 		mk(s0(101) - 14, 'rfi1', (d) => <Doc dur={d} k="rfi1" ats={[rel(w0(101, 'asked'), s0(101)), rel(w0(101, 'twelve'), s0(101))]} from={[0.5, 0.42, 1200]} to={[0.5, 0.15, 2000]} move={[30, 330]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
 		ft(s0(102), 'hero_layers', {startAt: 3}),
-		mk(s0(103) - 26, 'rfi10', (d) => <Doc dur={d} k="rfi10" ats={[9999, 9999]} from={[0.5, 0.42, 1500]} to={[0.5, 0.34, 1900]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
+		mk(s0(103) - 26, 'rfi10', (d) => <Doc dur={d} k="rfi10" ats={[rel(s0(103), s0(103) - 26) + 8, 9999]} from={[0.5, 0.42, 1500]} to={[0.5, 0.34, 1900]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
 		mk(c104, 'compare', (d) => <Compare dur={d} lenAt={rel(w0(104, 'eighty'), c104) - 6} wtAt={rel(w0(105, 'weighs'), c104)} />, {tag: 'OUR CALCULATION · DRAWN TO ONE SCALE'}),
 		mk(s0(106) - 12, 'rfi15', (d) => <Doc dur={d} k="rfi15" ats={[rel(w0(106, 'hull'), s0(106)) - 20, rel(w0(106, 'steel'), s0(106)) - 20]} from={[0.45, 0.35, 1500]} to={[0.42, 0.22, 2300]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
 		ft(s0(107) - 20, 'weld2', {tag: ILLV}),
@@ -244,10 +244,10 @@ const outside: Part = {
 	],
 };
 
-const L: LP[] = [
-	{name: 'Kaveri engine', sub: 'for the Tejas', col: 0, at: 6},
-	{name: 'Phone parts', sub: 'the hardest ones', col: 0, at: 14},
-	{name: 'Tejas radar', sub: 'made in India', col: 1, at: 22},
+const L: LP[] = [ // as our Tejas radar film left the list (projects/channel-research/series_list.md)
+	{name: 'Full engine', sub: 'for the Tejas', col: 0, at: 6},
+	{name: 'Kaveri engine', sub: 'its turn in a Tejas', col: 1, at: 14},
+	{name: 'Uttam radar', sub: 'needs time in this jet', col: 1, at: 22},
 ];
 const c128 = s0(128);
 const close: Part = {
@@ -257,7 +257,7 @@ const close: Part = {
 		mk(s0(126) - 16, 'ar66', (d) => <Doc dur={d} k="ar66" ats={[rel(w0(126, 'boat'), s0(126)) - 10]} from={[0.7, 0.7, 1900]} to={[0.76, 0.825, 3300]} />, cap('GOA SHIPYARD, ANNUAL REPORT 2025-26')),
 		ft(w0(126, 'for our') - 8, 'us_usv3', {tag: ILLV}),
 		ft(s0(127) - 24, 'kv_radar'),
-		mk(c128, 'outline2', (d) => <HallShip dur={d} hallAt={rel(w0(129, 'hall'), c128) - 10} shipAt={rel(w0(129, 'the ship'), c128)} hall="THE HALL" hallSub="waiting" ship="THE SHIP" shipSub="never made" />),
+		mk(c128, 'outline2', (d) => <HallShip dur={d} hallAt={8} shipAt={rel(w0(129, 'the ship'), c128)} hall="THE HALL" hallSub="waiting" ship="THE SHIP" shipSub="never made" />),
 		mk(s0(130) - 8, 'ledger', (d) => <Ledger dur={d} heads={[0, 6, 12]} parts={[...L, {name: 'Minesweeper', sub: 'the hall is ready', col: 0, at: rel(w0(130, 'this one'), s0(130) - 8), flash: rel(w0(130, 'stays'), s0(130) - 8)}]} />, {tag: ''}),
 		ft(s0(131) - 24, 'ocean', {startAt: 0.6, from: [1.12, 0, 0], to: [1.2, 0, 0]}),
 		ft(s0(133) - 14, 'hero_hall', {startAt: 0.2}),
