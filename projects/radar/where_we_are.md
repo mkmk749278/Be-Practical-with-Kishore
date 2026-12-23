@@ -97,6 +97,8 @@ and what they did better this week, and one upgrade for today.
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 23 DEC ~3:10 PM IST, YouTube Studio's four ideas (owner sent them), checked with a 30-day scan and our comments: rare earth magnets hot (573K views/day, lift 2.0): goes on as rare-earth-magnet-2 with the Ola ferrite motor
+    as one beat; Zorawar WATCHING (24K views/day on 22 DEC, lift 1.0; the film needs a missing part); navy gas turbines low (8.9K/day, lift 0.2) and no viewer asked; Indian AI "copied?" noisy demand, our AI film got 1.1K: not now.
   - 22 DEC, owner's decisions: (1) next film is tejas-radar, rare-earth-magnet-2 after it; (2) Claude is the channel's admin for
     interest, continuity and satisfaction: solve them, don't ask the owner for story material; (3) every film moves "the
     list" (can't make yet / made, but waiting / working), so the films feel like one conversation; (4) Gemini, not Claude

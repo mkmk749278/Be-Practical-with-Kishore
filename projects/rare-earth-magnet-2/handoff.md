@@ -19,3 +19,4 @@
 2. Close M23 and M24, the powder's colour and the process numbers from papers or handbooks.
 3. After approval: media-scout, then the narration, opening first.
 4. Release at 11:00 AM IST, alone, only once the last film has peaked.
+- **23 DEC, from YouTube Studio's idea list (owner sent it) and our check:** the topic is hot (last 30 days: about 5.7 lakh views a day, small channels carried to 2.0 times their subscribers; best 8.3 lakh). Nobody has made the Ola ferrite motor film this month (1 fresh video, 0 views), but nobody is looking for it by itself either. Two viewers of our first magnet film asked for it. **Put it in this film as the objection "why not skip the magnet, like Ola's ferrite motor?"** (one beat, about 45 s, sourced; it also belongs in the pinned comment). Not a film of its own.

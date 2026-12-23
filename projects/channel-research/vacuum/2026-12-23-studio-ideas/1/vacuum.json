@@ -1,0 +1,75 @@
+[
+ {
+  "topic": "ferrite motor ola",
+  "demand_per_day": 0,
+  "supply": 1,
+  "supply_long": 0,
+  "vacuum": 0,
+  "small_lift": null,
+  "small_n": 0,
+  "hardware_titles": 0,
+  "top": []
+ },
+ {
+  "topic": "rare earth free motor india",
+  "demand_per_day": 29124,
+  "supply": 41,
+  "supply_long": 13,
+  "vacuum": 710,
+  "small_lift": 0.26,
+  "small_n": 24,
+  "hardware_titles": 8,
+  "top": [
+   {
+    "title": "India’s First Rare Earth Magnet Plant: A Big Step for Hyderabad",
+    "channel": "Yash Sanghavi",
+    "views": 185382,
+    "per_day": 22815,
+    "minutes": 2.4,
+    "subs": 5590,
+    "lift": 33.16,
+    "age_days": 8.1
+   },
+   {
+    "title": "BIG NEWS 🔥 Upcoming Ampere Electric Scooter Gets New Rare-Earth-Free Motor! Electric Scooter",
+    "channel": "Rupam Vlogs",
+    "views": 37773,
+    "per_day": 4769,
+    "minutes": 6.2,
+    "subs": 251000,
+    "lift": 0.15,
+    "age_days": 7.9
+   },
+   {
+    "title": "చైనాకు షాక్ ఇచ్చిన భారత్! 🔥 | World's First Magnet-Free Electric Motor? | India's EV Revolution",
+    "channel": "Telugu Factor",
+    "views": 10253,
+    "per_day": 442,
+    "minutes": 11.0,
+    "subs": 322000,
+    "lift": 0.03,
+    "age_days": 23.2
+   },
+   {
+    "title": "Greaves Cotton: Making Rare Earth Magnet -Free Motors – A New Growth Engine? #evstocks #evbatteries",
+    "channel": "Wealthwishersra",
+    "views": 2244,
+    "per_day": 320,
+    "minutes": 5.9,
+    "subs": 8030,
+    "lift": 0.28,
+    "age_days": 7.0
+   },
+   {
+    "title": "Tesla की नई Motor ने बदल दिया खेल! 😱 Rare Earth Free Electric Motor | Elon Musk",
+    "channel": "ROCKS DAILY FACT",
+    "views": 153,
+    "per_day": 159,
+    "minutes": 12.7,
+    "subs": 352,
+    "lift": 0.43,
+    "age_days": 1.0
+   }
+  ]
+ }
+]
