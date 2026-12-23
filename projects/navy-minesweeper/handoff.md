@@ -10,3 +10,5 @@
 - Footage job waits for Termux on his phone.
 - 23 DEC ~9:50 AM IST: enhanced on Modal, A/B clean (balance within 1 dB, timing the same); listening version `vo/minesweeper_v2_listen.mp3` sent to the owner and to Gemini (`audio-audit`). **WAITING: his ear.**
 - Gemini's audio audit (23 DEC, 9:49 AM IST): APPROVED (enhanced), no re-takes; it finds 3:02 and 6:14 pauses a little long if no music: carried by music and picture, trim 0.4-0.5 s only if the cut feels empty. Still WAITING for the owner's ear.
+- **23 DEC ~11:18 AM IST: the owner APPROVED the narration (v2) and the audio (enhanced, paused take, 7:22).** Voice locked as `navy-minesweeper_film.wav`. Next: footage, scenes, heroes, 720p cut.
+- Footage job 23 DEC 11:12 AM: 2 of 5 (sZE34UnPhxg, BXL6CAjwyFc). TaoG0Vrn7As is not available on YouTube (dropped); HOK8J8UTQ94 and 5U_LllZCvew gave 403, queued once more. DVIDS downloads work from the cloud.
