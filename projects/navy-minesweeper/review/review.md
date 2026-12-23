@@ -16,3 +16,6 @@ motion" and "short shot" flags were checked frame by frame at full size: dissolv
 
 Kept on purpose: the year wheel comes back at every step of the walk (it is the film's spine); the hall and the dashed
 ship return three times (the idea of the film); "ocean" opens and closes.
+
+## r02 (23 DEC, run 51314927251)
+26,999 frames, 449.98 s, -14.1 LUFS, peak -2.4 dBFS; no flash, no freeze (the "short" and "uneven" flags are the ones checked in r00). All 120 shots looked at: every cut-audit fix is in, no label in the subtitle band on the changed shots, no overlap. Sent to the owner for approval.
