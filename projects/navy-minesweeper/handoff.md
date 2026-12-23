@@ -18,3 +18,5 @@
 - `remotion/stills.mjs` + `shotlist.mjs`: a still of any frame, and every shot's start and length.
 - The yard's report says its plastic-hull line can take ships of 70-80 m: never say the 87 m ship "does not fit".
 - **At upload: Monetisation ON before the slot** (PLAYBOOK §15.4; owner, 23 DEC). At 7:22 it is under 8:00, so no mid-rolls.
+- **23 DEC ~1:55 PM IST:** heroes mine, hall, kadhai, outline are in (local + Drive `render-media/clips/`, which was missing 25 stock clips and is now filled); `layers` (run 51262829383) still rendering: when it lands copy it the same way, still-check frames 6500 and 19814-20055, then dispatch `remotion-render` as `minesweeper_r01_720p.mp4`.
+  Fault fixed: the 4.8 s excerpt cap was slowing our own 3D shots (needle never swung); `capRate` now skips `hero_`/`kv_`.

@@ -64,7 +64,8 @@ const kitchen: Part = {
 const plastic: Part = {
 	shots: [
 		ft(s0(25) - 14, 'weld', {tag: ILLV}),
-		ft(s0(26) - 14, 'hero_kadhai'),
+		ft(s0(26) - 14, 'jalebi', {tag: ILLV, startAt: 2.8, from: [1.32, -40, 0], to: [1.4, -50, 0]}),
+		ft(s0(27) + 4, 'hero_kadhai'), // real time: the kadhai comes on "bring", the needle swings on "turn"
 		mk(s0(31), 'inside', (d) => <MagMine dur={d} kind="inside" labelAt={rel(w0(31, 'explosive'), s0(31))} />),
 		mk(s0(32) - 20, 'steel', (d) => <MagMine dur={d} kind="steel" boomAt={rel(w0(32, 'ordinary'), s0(32) - 20)} />),
 		mk(s0(33), 'plastic', (d) => <MagMine dur={d} kind="plastic" />),

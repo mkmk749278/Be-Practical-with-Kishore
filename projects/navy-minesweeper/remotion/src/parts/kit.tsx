@@ -13,9 +13,9 @@ export const fitRate = (name: string, durFrames: number, startAt: number): numbe
 	return need <= have ? 1 : Math.max(0.5, have / need);
 };
 /** News and company footage: one use shows at most 4.8 s of the source (owner, 1 DEC: excerpts <= 5 s), so a long
- * shot plays its span slower instead of running on. */
+ * shot plays its span slower instead of running on. Our own 3D shots (hero_, kv_) are not excerpts: real time. */
 export const MAX_SRC = 4.8;
-export const capRate = (r: number, durFrames: number): number => Math.min(r, (MAX_SRC * 60) / durFrames);
+export const capRate = (r: number, durFrames: number, name = ''): number => /^(hero|kv)_/.test(name) ? r : Math.min(r, (MAX_SRC * 60) / durFrames);
 
 export const ez = {
 	cam: Easing.bezier(0.45, 0, 0.2, 1),
@@ -111,7 +111,7 @@ export const Clip: React.FC<{name: string; dur: number; from?: [number, number, 
 	if (!then.length) {
 		return (
 			<Cam dur={dur} from={from} to={to}>
-				<Footage name={name} len={dur} startAt={startAt} r={capRate(rate ?? fitRate(name, dur, startAt), dur)} grade={grade} flip={flip} />
+				<Footage name={name} len={dur} startAt={startAt} r={capRate(rate ?? fitRate(name, dur, startAt), dur, name)} grade={grade} flip={flip} />
 			</Cam>
 		);
 	}
@@ -128,7 +128,7 @@ export const Clip: React.FC<{name: string; dur: number; from?: [number, number, 
 				const el = (
 					<Sequence key={i} from={at} durationInFrames={len} layout="none">
 						<AbsoluteFill>
-							<Footage name={c.n} len={len} startAt={c.s} r={capRate(k, len)} grade={grade} flip={flip} />
+							<Footage name={c.n} len={len} startAt={c.s} r={capRate(k, len, c.n)} grade={grade} flip={flip} />
 						</AbsoluteFill>
 					</Sequence>
 				);
