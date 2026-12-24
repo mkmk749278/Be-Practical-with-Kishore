@@ -4,7 +4,7 @@ import {Count, Label, Place} from '../parts/kit';
 import {Bucket, Call, Compare, Deal, Doc, EndCard, Form, Gulf, HallShip, Ledger, type LP, MagMine, Outside, Print, Riga, Shock, Slip, SubscribePill, Walk, Words} from '../parts/made';
 import {C} from '../theme';
 import {DURATION, s0, s1, w0} from '../timing';
-import {ft, ILLV, lab, mk, rel} from './common';
+import {fly, ft, ILLV, lab, mk, rel} from './common';
 
 // navy-minesweeper, sentence by sentence (ids as in vo/timing.json, 0-based).
 const low = (at: number, text: string, sub?: string, color: string = C.ink) => <Label at={at} text={text} sub={sub} x={190} y={sub ? 715 : 745} size={66} color={color} />;
@@ -18,7 +18,7 @@ const mine: Part = {
 		ft(0, 'hero_mine', {hard: true}),
 		ft(s0(6), 'au_ship'),
 		ft(s0(7), 'ocean'),
-		ft(s0(8), 'goa1'),
+		fly(s0(8) - 6, 'goa'),
 		ft(w0(8, 'hall') - 10, 'hero_hall'),
 		mk(s0(9), 'hallreal', (d) => <Print dur={d} src="hall_goa.jpg" ar={1.497} w={1230} z={[1.02, 1.14]} />, cap(GSLP)),
 		ft(s0(10), 'hero_hall', {startAt: 6.4}),
@@ -37,7 +37,7 @@ const kitchen: Part = {
 		ft(s0(12) - 30, 'cookstall', {tag: ILLV}),
 		ft(s0(13), 'flame', {tag: ILLV}),
 		mk(s0(14), 'gulf', (d) => <Gulf dur={d} pctAt={rel(w0(14, 'ninety'), s0(14))} ringAt={rel(w0(14, 'narrow'), s0(14))} />),
-		ft(s0(16), 'goldsea', {tag: ILLV}),
+		fly(s0(15) - 8, 'hormuz'),
 		ft(s0(17), 'tanker', {tag: ILLV}),
 		ft(s0(18), 'us_deck2', {tag: ILLV}),
 		ft(w0(18, 'spent') - 8, 'us_float', {tag: ILLV}),
@@ -117,7 +117,7 @@ const sunset: Part = {
 	shots: [
 		ft(s0(50) - 20, 'seaset', {tag: ILLV}),
 		mk(s0(51), 'walk3', (d) => <Walk dur={d} no={[2020]} path={[[0, 2019]]} z={[1.05, 1.12]} />, {tag: ''}),
-		ft(s0(52), 'vizag', {tag: ILLV, grade: 'sunset'}),
+		fly(s0(52) - 10, 'vizag', {tag: 'REAL SATELLITE PHOTO IN 3D · EVENING LIGHT ADDED'}),
 		mk(s0(53) - 16, 'kozport', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.0, 1.1]} />, cap(NAVY)),
 		mk(s0(54), 'kozport2', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.55, 1.68]} ox="62% 45%" rot={0} />, cap(NAVY)),
 		mk(s0(55), 'kozsea2', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1450} z={[1.3, 1.16]} rot={0.8} />, cap(NAVY)),
@@ -125,7 +125,7 @@ const sunset: Part = {
 		ft(s0(57), 'dusk', {tag: ILLV}),
 		mk(s0(58) - 30, 'walkno2', (d) => <Walk dur={d} no={[2020]} path={[[0, 2019]]} noAt={{2019: 30 + 12}} />, {tag: ''}),
 		mk(s0(60) - 10, 'kozsea3', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1300} z={[1.04, 1.12]} rot={-0.6} />, cap(NAVY)),
-		ft(s0(61), 'vizag', {tag: ILLV, grade: 'sunset', startAt: 2.2, from: [1.5, -120, -40], to: [1.62, -150, -50]}),
+		fly(s0(61), 'vizag', {tag: 'REAL SATELLITE PHOTO IN 3D · EVENING LIGHT ADDED', startAt: 3.2}),
 		ft(s0(62), 'clear', {tag: ILLV}),
 	],
 	overlays: [

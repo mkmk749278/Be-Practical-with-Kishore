@@ -25,7 +25,10 @@ type FtOpts = {tag?: string; grade?: Grade; from?: [number, number, number]; to?
 // Stock clips never show as stock (owner, 24 DEC: "refine visuals rather than using stock images, own creativity, like
 // drawing"): each is redrawn as pen and wash by scripts/ink_wash.py (media/drawings.tsv) and plays from its first pen line.
 const DRAWN = new Set(['goa1', 'cookstall', 'flame', 'goldsea', 'tanker', 'gascarrier', 'goldsea2', 'weld', 'jalebi', 'keys', 'walk', 'seaset', 'vizag', 'dusk', 'clear', 'busan2', 'archive', 'paperstack', 'burner', 'milk', 'marigold', 'wedhands', 'binders', 'weld2', 'cranes', 'ocean']);
-export const DRAWING = 'OUR DRAWING';
+export const DRAWING = 'DRAWN FROM FOOTAGE';
+/** a real place in 3D: a Sentinel-2 photo laid on true land heights (scripts/fetch_terrain.py, fly_over.py; owner, 24 DEC: "3d maps views, to show real like") */
+export const fly = (at: number, name: string, o: {tag?: string; startAt?: number; hard?: boolean} = {}): Shot =>
+	shot(at, `fly_${name}@${at}`, (dur) => <Clip name={`fly_${name}`} dur={dur} grade="none" rate={1} from={[1, 0, 0]} to={[1, 0, 0]} startAt={o.startAt} />, {tag: o.tag ?? 'REAL SATELLITE PHOTO IN 3D', credit: 'CONTAINS MODIFIED COPERNICUS SENTINEL DATA 2026', hard: o.hard});
 /** a clip, credited from its name's prefix; our Blender heroes (hero_*, kv_*) tagged as illustration */
 export const ft = (at: number, name: string, o: FtOpts = {}): Shot => {
 	if (DRAWN.has(name)) {

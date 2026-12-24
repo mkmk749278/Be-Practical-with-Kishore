@@ -21,8 +21,9 @@ for k in ("film", "--take", "--pauses", "--out"):
 a = ap.parse_args()
 film, out = Path(a.film), Path(a.out)
 out.mkdir(parents=True, exist_ok=True)
-old = {p["after"]: p for p in json.loads((film / "vo/timing_film.json").read_text())["pauses"]}
-T = json.loads((film / "vo/timing.json").read_text())
+base = film / "vo/opened" if (film / "vo/opened").exists() else film / "vo"  # the timing before the reflow
+old = {p["after"]: p for p in json.loads((base / "timing_film.json").read_text())["pauses"]}
+T = json.loads((base / "timing.json").read_text())
 new = {int(k): float(v) for k, v in (p.split(":") for p in (film / a.pauses).read_text().split())}
 assert set(new) <= set(old), f"no cut point for {set(new) - set(old)}"
 x, rng, segs, last, f8 = load(film / a.take), np.random.default_rng(7), [], 0, int(.008 * SR)

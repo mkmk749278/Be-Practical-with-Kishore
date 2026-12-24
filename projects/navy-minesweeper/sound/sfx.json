@@ -19,7 +19,7 @@
   {
    "at": "s:14",
    "sfx": "whoosh",
-   "gain_db": -38
+   "gain_db": -45
   },
   {
    "at": "w:15:narrow",
@@ -34,7 +34,7 @@
   {
    "at": "w:29:turn",
    "sfx": "glint",
-   "gain_db": -34
+   "gain_db": -38
   },
   {
    "at": "w:33:ordinary",
@@ -44,7 +44,7 @@
   {
    "at": "s:36",
    "sfx": "stamp",
-   "gain_db": -32
+   "gain_db": -36
   },
   {
    "at": "w:37:shock",
@@ -54,57 +54,57 @@
   {
    "at": "w:42:twenty",
    "sfx": "whoosh",
-   "gain_db": -36
+   "gain_db": -43
   },
   {
    "at": "s:45",
    "sfx": "stamp",
-   "gain_db": -31
+   "gain_db": -35
   },
   {
    "at": "w:49:year",
    "sfx": "whoosh",
-   "gain_db": -36
+   "gain_db": -43
   },
   {
    "at": "s:59",
    "sfx": "stamp",
-   "gain_db": -34
+   "gain_db": -38
   },
   {
    "at": "w:65:twenty",
    "sfx": "whoosh",
-   "gain_db": -36
+   "gain_db": -43
   },
   {
    "at": "w:71:end",
    "sfx": "stamp",
-   "gain_db": -29
+   "gain_db": -33
   },
   {
    "at": "s:75",
    "sfx": "stamp",
-   "gain_db": -31
+   "gain_db": -35
   },
   {
    "at": "w:77:seventeen",
    "sfx": "whoosh",
-   "gain_db": -36
+   "gain_db": -43
   },
   {
    "at": "w:81:fourteen",
    "sfx": "whoosh",
-   "gain_db": -37
+   "gain_db": -44
   },
   {
    "at": "w:88:twenty",
    "sfx": "whoosh",
-   "gain_db": -35
+   "gain_db": -42
   },
   {
    "at": "w:91:signed",
    "sfx": "stamp",
-   "gain_db": -29
+   "gain_db": -33
   },
   {
    "at": "w:96:finger",
@@ -114,7 +114,7 @@
   {
    "at": "w:101:this",
    "sfx": "whoosh",
-   "gain_db": -34
+   "gain_db": -41
   },
   {
    "at": "w:105:eightyseven",
@@ -144,7 +144,7 @@
   {
    "at": "w:131:stays",
    "sfx": "stamp",
-   "gain_db": -31
+   "gain_db": -35
   },
   {
    "at": "s:133",

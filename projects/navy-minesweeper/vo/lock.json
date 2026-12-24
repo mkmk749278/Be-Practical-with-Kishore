@@ -4,5 +4,7 @@
  "duration": 441.985,
  "approved": "owner, 2026-12-23 (narration v2 and audio)",
  "wav": "vo_full.wav",
- "wav_duration": 441.985
+ "wav_duration": 407.436,
+ "wav_sha256": "13bdda20951eb9cf6e89b5f009d19be8d8e2c2b3fa6399802b0a2085d7f34323",
+ "reflow": "vo/pauses_v4.txt on the approved take; words unchanged; owner to judge by ear (24 DEC)"
 }

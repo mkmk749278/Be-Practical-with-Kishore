@@ -27,3 +27,12 @@ Real footage: US Navy and Marine Corps (public domain), Defence Australia, Naval
 ## Breaks from the defaults, and why
 - **Drawn pictures are about half the film** (documents and photo prints count as drawn in `shot_mix.py`): India has no such ship to film, and the paper trail is the story.
 - **A year fills the screen six times:** that is the bet; it stays under 5 s each time.
+
+## 24 DEC: our own hand, and the real place (owner)
+- *Owner:* "can we refine Visuals rather than using stock images. Own creativity. Like drawing", then "3d maps views, to show real like".
+- **Drawings:** no stock clip shows as stock. Each is redrawn as pen and wash on the chart's own paper (`scripts/ink_wash.py`, `media/drawings.tsv`): the pen draws first,
+  then the colour runs in, twelve drawings a second. Tag: DRAWN FROM FOOTAGE. No generative AI; the YouTube "altered or synthetic" answer stays No.
+- **Real places in 3D:** the Strait of Hormuz, Goa and Visakhapatnam from this winter's satellite photos on true land heights (`fetch_terrain.py`, `fly_over.py`), credited on screen.
+  Visakhapatnam's evening light is ours and says so.
+- **What stays real:** the hall, INS Kozhikode, the papers, launch day, the foreign ships doing the job.
+- **Sound:** 53 opened silences instead of 80 (`vo/pauses_v4.txt`), six calm tracks melting over 4 s instead of nine changes of style.

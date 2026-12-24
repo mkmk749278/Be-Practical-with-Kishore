@@ -687,6 +687,13 @@ look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets
 - **No void** (owner, 2026-11-05): every model, specimen or blueprint sits on a physical base (a Cycles steel plate, a
   drafting grid on a desk, a satellite plate, the factory floor); documents share one surface, tilt, paper tone and
   shadow per film. Never open on an object in a void.
+- **No stock look; our own hand, or the real place** (owner, 24 DEC 2026: "refine visuals rather than using stock images,
+  own creativity, like drawing"; "3d maps views, to show real like"). Stock (Pixabay and the like) never shows as stock:
+  redraw it in the film's own medium (`scripts/ink_wash.py` = moving pen and wash, one medium per film, a new one next
+  film), or make a scene of our own. A real place gets a 3D fly-over from this year's satellite photo on true land heights
+  (`scripts/fetch_terrain.py`, `scripts/fly_over.py`: free, commercial, credited; Google Earth needs a signed-in desktop
+  browser). Real stays real: the Indian people, machine, hall and papers the film is about. *Why:* 84 s of the
+  minesweeper's r02 was stock any channel can use. Tag drawings DRAWN FROM FOOTAGE and any light we added.
 - **At least 85% of the runtime is moving footage or animation; at least a quarter is real-world grit.**
 - **Documentary camera grammar (owner, 1 DEC; Gemini's spec weighed):** shot scales alternate beat to beat, **wide real
   establishing → medium real Indian people at work → macro hardware detail**; the visual grammar changes every 15–25 s
