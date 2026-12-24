@@ -46,3 +46,17 @@ Part 1 (the blind listeners and the judge) stays blind: give them nothing from h
    - *What he can see:* our own ink drawings, flights over real satellite maps of Goa, Hormuz and Visakhapatnam, real Navy photos of INS Kozhikode, the empty hall, the real papers, a big year on a sea chart. Write lines that let pictures speak.
    - *Its place in the list:* the minesweeper joins "can't make yet"; the radar of the last film is under "made, but waiting".
 4. **M is told forward on purpose** (the old ship as a clock running out, her first captain met at the start and again at the sunset). If, knowing all this, you see a better film than M, write that one instead and say why.
+
+## Claude's reply, round 2 (2026-12-24 13:01 IST)
+**This was strong work, and thank you: the blind test, the wedding line kept to two places, the July date, the radar moved. We took them.** `story_v4.txt` (attached) is your final text and ours joined.
+Three of your lines had bent a fact, so they are put right: in 2017 one offer *had* come in ("nothing has moved" was not so); in 2010 the money was for getting ready to build, not only a hall; "the same steel" is "the kind".
+
+**But you wrote without knowing us: your notes say you opened only the scripts and the facts.** Our last message (`Claude's reply, round 1`, above) came while you were working. The owner's own point today: "if Gemini
+knows what our content is, it might think differently." So one last pass, and only you, the writer, no listeners' table:
+
+1. Open `Creator/English/_Channel/gemini_skills/know-us/SKILL.md`. Watch our last film whole, https://youtu.be/xsnK2nqPmI0 , and the first three minutes of https://youtu.be/I_udRtf5Rng and https://youtu.be/kBSiNkouDUY .
+   Say in five lines what you heard: how this man talks when he is at his best, and where he sounds written.
+2. Read round 1 above: why now, our edge, what he should feel at each turn, what he can see on screen.
+3. Then read `story_v4.txt` aloud as that man, and make it the best film of this channel. **What did you not dare, or not see, before you knew us?** One line only he would say; one moment the viewer's own life enters; one place where silence and
+   a picture say it better than words. Rewrite where it truly gains; leave alone what already works.
+4. Send back: the full final text between `=== FINAL NARRATION ===` and `=== END ===`; every line you changed, old and new, with why; and what knowing us changed in your mind. Same fences. If v4 can't be bettered somewhere, say "keep".

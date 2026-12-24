@@ -1,8 +1,7 @@
-# Our check of Gemini's viewer loop (23 DEC): 23 edits, taken except these
-- "Thick layers" back to one thick skin (the yard's page says single skin); "came through" kept (PIB says "come through").
-- "The contract was never signed" not taken: one 2014 report says a deal had been signed. Now "We'd only booked the hall."
-- "So Goa can build the hall" back to "get ready to build these ships" (the 2010 money was for facilities).
-- The list line it cut is back in one short sentence, for the owner's continuity rule.
-- NEW, found by us: Deccan Herald, 5 DEC 2026, says the tender has gone out. The line and claims row are changed; recheck before recording and before release.
-- Scores are Gemini's own (8 in clarity, flow, satisfaction, all three viewers); a forecast, not proof. Our edits after round 2 were not heard again by the panel.
-# Footage list (media-scout): 5 films queued to the phone, 23 DEC. Licences and pictures get checked when the files arrive; foreign company films at most 5 s each.
+# Narration, 24 DEC: the blind A/B and the rewrite, our check
+- Blind listeners: v3 (forward, the ship as the clock) 113/150 against v2 (backwards) 107/150; the non-defence viewer left v2 at 1:00 and stayed with v3. These are model listeners, a guide and not proof.
+- TAKEN: shorter opening and Hormuz block, the wedding line only twice, "July, twenty twenty", the radar moved to the list near the end, "just one line".
+- PUT RIGHT: "nothing has moved" in 2017 (M23: one bid was in) · "build the hall" in 2010 (M26: facilities) · "the same steel" (M30: a warship steel).
+- NOT TAKEN: smoother written phrases ("a dedicated ship built for this job", "nobody could have pointed to one"): our man says it plainer.
+- It worked without our background (started before it came), so one more pass is asked with `know-us` and the films watched.
+- Its ideas: a small countdown "INS KOZHIKODE · 9 YEARS LEFT" on screen instead of so many year cards (TAKEN for the rebuild) · a real kadhai and compass filmed by the owner (offered twice now by two Geminis) · the list as a pinned comment (TAKEN).
