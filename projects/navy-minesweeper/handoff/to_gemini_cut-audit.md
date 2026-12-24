@@ -2,7 +2,7 @@
 repo: Be-Practical-with-Kishore
 slug: navy-minesweeper
 task_type: cut-audit
-created_ist: 2026-12-24 12:17 IST
+created_ist: 2026-12-24 14:20 IST
 return_path: English/navy-minesweeper/handoff/from_gemini_cut-audit.md
 ---
 
@@ -11,18 +11,19 @@ return_path: English/navy-minesweeper/handoff/from_gemini_cut-audit.md
 ## Files in Drive to inspect
 - The review cut in files under 9.5 MB (made with `scripts/cut_for_gemini.sh`, listed at the end of this request):
   `whole_360p.mp4` to watch as the viewer, start to end; the 720p `part_N_from_MMSS.mp4` files to check details (give film
-  time; a part cut mid-sentence is the split, not a fault); `sound_full.mp3` for levels. Full cut: https://drive.google.com/file/d/1l_VE9JsS1UbUTmTjo0sxTGxhYvUJTr19/view
+  time; a part cut mid-sentence is the split, not a fault); `sound_full.mp3` for levels. Full cut: https://drive.google.com/file/d/1zF4asN3nn94szMH4bGmsoXNAOf0EIiV7/view
 - Narration: the captions are in the cut's own words; the script file is in the film's Drive folder `repo/`
 
-- `motion_slow.mp4`: fourteen of our moves and cuts, eight times slower, with the film time written in the corner.
+- `motion_slow.mp4`: twelve of our moves and cuts, eight times slower, with the film time written in the corner.
 
 ## What this cut is
-Version r03, "India's Navy Has 0 Minesweepers. How?", 6:55. Three things are new since any version you may have seen: the sound (the recorded voice, unchanged words, with breath put back
-and music that melts from one piece to the next), our own ink drawings in place of stock pictures, and flights over real satellite ground (Goa, the Strait of Hormuz, Visakhapatnam).
-The recording is approved, so its words stay; order, pictures, music, silences and text on screen can all still change.
+Version r04, "India's Navy Has 0 Minesweepers. How?", 7:28. It is almost a new film since r03, thanks to your story round: it is now told **forward**, 2010 to 2023, with one old ship, INS Kozhikode, as the clock. New: the owner's new recording
+(v5; the owner approved it, so its words stay), her brass clock with soft ticks (2:17, 2:50, 3:09, 3:36, 3:56), a small "years left" pill, the landline (6:12), and new music with five short hushes. Pictures, music, silences and on-screen text can still change.
 
-**Tell us above all:** (a) does it flow, or does any place still feel like a cut? (b) do ink drawings, satellite flights, dark-blue year cards and real footage feel like one film by one hand?
-(c) about thirty cuts go from dark blue to a bright paper drawing or back: does that hurt the eye in a dark room, or give life? (d) the year cards return many times: a thread, or too much?
+**First, show us how you listened** (skill `be-practical-ear-and-eye` §0: download, then `view_file`). Name the second where the ticking stops, and what the music does right after her flag comes down. If you can't hear, say so and judge the picture only.
+
+**Tell us above all:** (a) where did you want to leave, and where did you lean in? (b) does INS Kozhikode become someone you care about, so that her last sunset (3:57 to 4:37) lands? (c) does the clock help you follow the years, or does it come too often?
+(d) does the landline make you smile and understand? (e) is the middle (2:50 to 3:56) still too much office and paper? (f) does it flow, for the ear and for the eye?
 
 ## Specific checks requested
 First the skill `be-practical-ear-and-eye`, all passes, before you read the narration: how does it feel in full motion?

@@ -26,3 +26,8 @@ ship return three times (the idea of the film); "ocean" opens and closes.
 - Not a fault, to be judged by eye: footage at 24 to 30 pictures a second and drawings at 12 inside a 60 film; about 30 cuts between dark blue and bright paper
   (a jump of 75 to 95 in brightness out of 255). Asked Gemini both, with slowed clips.
 - Waiting: Gemini's cut audit (first use of `ear-and-eye` and `free-creator`), then the owner's eye and ear.
+
+## r04 (24 DEC, run 51546930269): told forward, new voice, the ship's clock
+- Measured: 26,900 frames, 448.3 s; −14.1 LUFS, −2.3 dBFS peak; no frozen stretch over 0.8 s, no black.
+- Looked at: one frame of each of the 120 shots from the render, 23 larger. Clock, pills, stamps and the landline land on their words; no overlap except the pen crossing "the know-how" at 3:50 (move it with Gemini's fixes).
+- Waiting: Gemini's cut audit (it must first show it can hear), then the owner.
