@@ -523,6 +523,10 @@ holds is a stronger open loop than a fact they don't know yet.
 2026-11-05; `config/voice.yaml`). Pace: takes run at 172–182 words a minute (measured 22 DEC; the calm comes from the opened pauses, `tools/vo_pauses.py`). The fact-checked `vo.txt` is the recording text.
 - **No tags or brackets of any kind** (*why:* the owner's tests: voice tags changed the voice, emotion tags sounded
   synthetic, pause tags "not coming good"). The feeling comes from the writing.
+- **Open few silences** (owner, 24 DEC, same film): the take's own pauses (0.3-0.6 s) are the flow. Open one only
+  where the story turns: a chapter to about 1.3 s in all, a paragraph to about 0.7 s, the two or three big moments to
+  about 1.5 s; never between two sentences of one thought. *Why:* 80 silences (59 s) in a 184 words-a-minute take made quick speech, dead
+  stop, quick speech; the radar film had about half as much. `scripts/vo_reflow.py` changes silences later and moves the timing.
 - **Pauses from punctuation:** comma = breath, full stop = landing, em-dash = pivot, a blank line between blocks ≈ 1.2 s
   before a reveal, a one-word sentence = hard stop. **Never `...`** (measured: 0–0.16 s at 9 of 9).
 - **Stress:** CAPITALS on one word at most in a beat, 3–6 in a film.
@@ -954,6 +958,10 @@ proxy does not restrict. The owner still sees every job and gets a notification 
   *Why (grid-7pm r02, 4 DEC):* an unpolished voice with a high crest factor drove the master limiter into clipping,
   and the AAC encode overshot on the clipped edges to +3.7 dBTP; with compression and a gentle limiter on the voice
   alone, r03 measured −14.1 LUFS and −2.4 dBTP after AAC.
+- **The music does not jump between sentences** (owner, 24 DEC, navy-minesweeper r02: "audio feeling like cuts rather
+  than flow"): it holds its level through any gap under about 1 s and rises slowly only at a real turn (`score.json`:
+  `duck_hold_s` 0.95, `duck_ramp_s` 1.2, `duck_db` about -7). *Why:* a 15 dB duck with 0.5 s ramps lifted the bed 9 dB in each of
+  about 80 opened gaps, so every sentence sounded edited.
 - **Music about 24 dB under the voice in speech, about 17 dB under in the pauses** (owner-approved chip r03 mix, measured
   1 DEC: voice −15.8 dB RMS in speech, music −40.1 dB under it, −33.2 dB in pauses), and it **shifts with the act
   turns** (one emotional bed per act, swelling into the payoffs, never dead air). History: 27 NOV moved to about 11 dB

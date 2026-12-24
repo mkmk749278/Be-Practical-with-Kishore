@@ -414,8 +414,14 @@ def main() -> None:
     frames = np.sqrt(np.mean(voice[: len(voice) // hop * hop, 0].reshape(-1, hop) ** 2, axis=1))
     speech = (20 * np.log10(frames + 1e-9) > -40).astype(float)
     speech = np.convolve(speech, np.ones(25), mode="same") > 0  # bridge gaps under 0.25 s
+    hold = int(float(score.get("duck_hold_s", 0)) * 100)  # a gap shorter than this keeps the music where it is: it must
+    # not jump up between two sentences (owner, 24 DEC, navy-minesweeper r02: "feeling like cuts rather than flow")
+    edges = np.flatnonzero(np.diff(np.concatenate([[1], speech.astype(int), [1]])))
+    for g0, g1 in zip(edges[::2], edges[1::2]):
+        if g1 - g0 < hold:
+            speech[g0:g1] = True
     duck_db = np.where(speech, float(score.get("duck_db", -11.0)), 0.0)  # score.json may set it (PLAYBOOK §12: −25 under the voice)
-    ramp = 50  # 0.5 s at 100 Hz
+    ramp = int(float(score.get("duck_ramp_s", 0.5)) * 100)  # 0.5 s at 100 Hz
     duck_db = np.convolve(np.pad(duck_db, ramp, mode="edge"), np.ones(ramp) / ramp, mode="same")[ramp:-ramp]
     duck = np.repeat(db(1) ** duck_db, hop)  # 10**(dB/20)
     duck = np.pad(duck, (0, max(0, n - len(duck))), mode="edge")[:n]
