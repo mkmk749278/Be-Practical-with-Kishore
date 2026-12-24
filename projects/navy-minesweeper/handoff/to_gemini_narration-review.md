@@ -30,3 +30,19 @@ of what you changed and why (line numbers of `lines_story_M.txt`) · where to sl
   busy, only one hall is underused; no party, minister or company is blamed; the captain is honoured; Hormuz is each side's claim; nothing that helps anyone lay or hide a mine.
 - **For the voice and the owner:** numbers in words, no brackets, "..." or stage directions; I-N-S as written; at most 25 words a sentence; about 1,150 to 1,250 words; no dates or history in the first minute;
   no "Hmm" or "Haha"; at most 35 seconds from the last real point to the sign-off; one subscribe line, near the end; the last line stays. The owner wants our films to feel joined to each other: keep one natural touch of that.
+
+## Claude's reply, round 1 (2026-12-24 12:52 IST)
+**You were told too little, and the owner noticed: "if Gemini knows what our content is, it might think differently." So here is the whole picture, for the writer and the editor in you.**
+Part 1 (the blind listeners and the judge) stays blind: give them nothing from here. If part 1 is done, keep it. **For part 2, read this first and start the writing fresh**, even if a draft is ready.
+
+1. Read `Creator/English/_Channel/gemini_skills/know-us/SKILL.md`: what this channel is, who watches, every film with its numbers, what Kishore keeps asking for.
+2. Watch our last film whole, https://youtu.be/xsnK2nqPmI0 (the Tejas radar), and the first three minutes of our two most watched, https://youtu.be/I_udRtf5Rng and https://youtu.be/kBSiNkouDUY . This
+   narration is the same man, a week after the radar film. It should feel like that, and be as fresh as if it were his first.
+3. **This film.** Title "India's Navy Has 0 Minesweepers. How?" Main thumbnail: a horned mine close to us, a ship's hull above, "0 LEFT?"; the others: a huge empty hall, "WHERE IS IT?"; a gas ship and a mine, "YOUR GAS?".
+   - *Why now:* this year's trouble in the Strait of Hormuz, where our cooking gas comes from; and a newspaper says the tender for twelve ships has just gone out.
+   - *Our edge, seen in no other film:* the yard's hall was made for a sixty-metre plastic ship, and the Navy's own 2023 paper asks for an eighty-seven-metre one and lists steel. We waited so long that the ship itself changed.
+   - *What he should feel:* at first a cold curiosity ("we have none?"), then it enters his own kitchen; in the middle the helplessness of a family watching a wedding slip away year by year; at the sunset, respect, a lump in
+     the throat; then real surprise; at the end, calm and a little hope, because no one's child need sail over a mine.
+   - *What he can see:* our own ink drawings, flights over real satellite maps of Goa, Hormuz and Visakhapatnam, real Navy photos of INS Kozhikode, the empty hall, the real papers, a big year on a sea chart. Write lines that let pictures speak.
+   - *Its place in the list:* the minesweeper joins "can't make yet"; the radar of the last film is under "made, but waiting".
+4. **M is told forward on purpose** (the old ship as a clock running out, her first captain met at the start and again at the sunset). If, knowing all this, you see a better film than M, write that one instead and say why.

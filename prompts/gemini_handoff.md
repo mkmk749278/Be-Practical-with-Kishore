@@ -45,6 +45,9 @@ a sound, a way to begin. Anything goes inside its four fences. Put it last, unde
 2. Every "now", "today", "currently", "latest" row: still true today? Give the page and its date.
 
 ## task: narration-review
+## The film, so that you can think with us (blind listeners never see this part)
+Read `know-us` first. This film: <fill: what it is about, why now, our edge in one sentence, the feeling we want at the start, the middle and the end, title and thumbnails, what pictures we have, what is still open>
+
 ## Files in Drive to inspect
 - The skill: <fill: Drive link to SKILL.md of viewer-loop>
 - Viewer packs L1, L2, L3 and the takeaway questions: <fill: Drive links>
@@ -158,6 +161,9 @@ The checks above are strict; this part is not. With `be-practical-free-creator`,
 a sound, a way to begin. Anything goes inside its four fences. Put it last, under `# My own ideas`.
 
 ## task: creative
+## The film, so that you can think with us (blind listeners never see this part)
+Read `know-us` first. This film: <fill: what it is about, why now, our edge in one sentence, the feeling we want at the start, the middle and the end, title and thumbnails, what pictures we have, what is still open>
+
 ## What this is
 A blank page for you as the second creative director (`be-practical-free-creator`). <fill: what is open: a film idea, a scene, a script, the whole channel>
 ## Files in Drive

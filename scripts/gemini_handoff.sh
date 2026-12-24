@@ -153,7 +153,7 @@ if pr:
     job["issue"] = int(pr)
 open(f, "a", encoding="utf-8").write(
     "\n## Rules of this project (read first)\n"
-    "Drive `Creator/English/GEMINI.md`" + ", then the skills in `Creator/English/_Channel/gemini_skills/<name>/SKILL.md`: " + ", ".join(
+    "Drive `Creator/English/GEMINI.md`" + ", then the skills in `Creator/English/_Channel/gemini_skills/<name>/SKILL.md`: know-us (who we are, every film, the viewer; not for blind listeners), " + ", ".join(
     [n for n, w in (("viewer-loop", ("narration-review", "cut-audit")), ("ear-and-eye", ("audio-audit", "cut-audit"))) if task in w] + ["free-creator"]) + ". Work in Drive only: no email, no draft, no question to the owner.\n"
     f"Save the answer in this folder as `from_gemini_{task}` (a file or a Google Doc).\n"
     "\n## When you are done: wake Claude (every time)\n"
