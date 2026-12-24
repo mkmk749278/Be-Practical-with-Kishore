@@ -1,0 +1,16 @@
+offset near     0 s: -1 ms, match 0.765
+offset near   202 s: +0 ms, match 0.780
+offset near   344 s: +0 ms, match 0.790
+length 404.04 -> 404.04 s
+median level change +1.6 dB; band balance against it:
+     60-  250 Hz +0.2 dB
+    250- 2000 Hz -0.2 dB
+   2000- 6000 Hz -0.5 dB
+   6000-10000 Hz +0.1 dB
+  10000-16000 Hz +0.8 dB
+  16000-20000 Hz +44.3 dB
+noise in the pauses under the voice: raw 58 dB, enhanced 64 dB
+whole voice: 0 windows of 0.1 s over 8 dB
+s, f, th sounds (5-12 kHz): 2 windows of 0.1 s over 8 dB
+   1:58.2 +9 dB  We still had minesweepers then, old ones.
+   1:21.8 +9 dB  The iron did that from a distance.
