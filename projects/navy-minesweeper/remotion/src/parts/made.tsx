@@ -223,7 +223,7 @@ export const Doc: React.FC<{dur: number; k: DocKey; ats: number[]; from: [number
 				}))}
 				<div style={{position: 'absolute', inset: 0, background: 'linear-gradient(120deg, rgba(120,90,40,0.10), rgba(20,50,60,0.16))', mixBlendMode: 'multiply'}} />
 			</div>
-			<AbsoluteFill style={{background: 'radial-gradient(ellipse 1050px 640px at 50% 50%, transparent 50%, rgba(2,14,20,0.62) 100%)'}} />
+			<AbsoluteFill style={{background: 'radial-gradient(ellipse 1050px 640px at 50% 50%, transparent 50%, rgba(2,14,20,0.62) 100%), linear-gradient(rgba(5,26,36,0.97) 0, rgba(5,26,36,0.97) 118px, rgba(5,26,36,0) 178px)'}} />
 		</Sea>
 	);
 };
@@ -524,6 +524,7 @@ export const Ledger: React.FC<{dur: number; heads: [number, number, number]; par
 					</React.Fragment>
 				);
 			})}
+			{used.length && !parts.some((p) => p.col === 2) ? <div style={{position: 'absolute', left: X[2] + 14, top: 362, width: 456, height: 168, boxSizing: 'border-box', border: `6px dashed ${C.green}`, borderRadius: 12, opacity: 0.75 * tw(f, heads[2] + 10, heads[2] + 40, 0, 1, ez.arrive), display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F.serif, fontStyle: 'italic', fontWeight: 600, fontSize: 54, color: C.green}}>who’ll be first?</div> : null}
 			{parts.map((p, i) => {
 				const slot = used[p.col]++;
 				const k = tw(f, p.at, p.at + 16, 0, 1, ez.arrive);

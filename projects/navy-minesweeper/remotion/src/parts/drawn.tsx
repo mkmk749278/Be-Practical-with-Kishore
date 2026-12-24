@@ -12,22 +12,24 @@ const STEEL = '#9fb4b8';
 const TEAL = '#4b8791';
 const lin = ez.lin;
 
-export const Sheet: React.FC<{dur: number; from?: [number, number, number]; to?: [number, number, number]; t?: [number, number]; night?: boolean; children: React.ReactNode}> = ({dur, from = [1, 0, 0], to = [1.06, 0, 0], t, night, children}) => {
+export const Sheet: React.FC<{dur: number; from?: [number, number, number]; to?: [number, number, number]; t?: [number, number]; night?: boolean; wood?: boolean; children: React.ReactNode}> = ({dur, from = [1, 0, 0], to = [1.06, 0, 0], t, night, wood, children}) => {
 	const f = useCurrentFrame();
 	const k = t ? tw(f, t[0], t[1], 0, 1, ez.cam) : tw(f, 0, dur, 0, 1, lin);
 	const [z, x, y] = from.map((a, i) => a + (to[i] - a) * k);
 	const drift = 1 + 0.025 * (f / dur);
 	return (
-		<AbsoluteFill style={{background: night ? '#0b2c39' : '#d8cba6', overflow: 'hidden', filter: night ? undefined : 'brightness(0.78)'}}>
+		<AbsoluteFill style={{background: night ? '#0b2c39' : wood ? '#5b3520' : '#d8cba6', overflow: 'hidden', filter: night ? undefined : `brightness(${wood ? 0.86 : 0.78})`}}>
 			<AbsoluteFill style={{transform: `scale(${z * drift}) translate(${x}px, ${y}px)`}}>
 				<svg width={1920} height={1080} style={{position: 'absolute', overflow: 'visible'}}>
 					<defs>
 						<filter id="pen" x="-40%" y="-70%" width="180%" height="240%" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency="0.013" numOctaves={2} seed={3 + (Math.floor(f / 8) % 3)} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={7} /></filter>
 						<filter id="wash" x="-20%" y="-20%" width="140%" height="140%" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves={3} seed={11} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={26} result="s" /><feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves={3} seed={5} result="m" /><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.5 0 0 0 0.12" result="a" /><feComposite in="s" in2="a" operator="in" /></filter>
 					</defs>
+					{wood ? <Planks /> : <>
 					{Array.from({length: 19}, (_, i) => <path key={`v${i}`} d={`M${i * 160 - 480} -500V1600`} stroke={TEAL} strokeOpacity={0.16} strokeWidth={2} />)}
 					{Array.from({length: 14}, (_, i) => <path key={`h${i}`} d={`M-500 ${i * 160 - 500}H2500`} stroke={TEAL} strokeOpacity={0.16} strokeWidth={2} />)}
 					{Array.from({length: 60}, (_, i) => <text key={i} x={random(`sx${i}`) * 2600 - 340} y={random(`sy${i}`) * 1700 - 300} fontFamily={F.serif} fontStyle="italic" fontSize={26} fill={TEAL} fillOpacity={0.28}>{Math.round(6 + random(`sn${i}`) * 70)}</text>)}
+					</>}
 					{children}
 				</svg>
 			</AbsoluteFill>
@@ -36,6 +38,19 @@ export const Sheet: React.FC<{dur: number; from?: [number, number, number]; to?:
 	);
 };
 
+/** the wooden table of the compass scene, drawn from above */
+const Planks: React.FC = () => (
+	<g>
+		{Array.from({length: 9}, (_, i) => <rect key={i} x={-500} y={-330 + i * 210} width={2920} height={210} fill={['#6b4028', '#5f3822', '#734630'][i % 3]} />)}
+		{Array.from({length: 9}, (_, i) => <path key={`e${i}`} d={`M-500 ${-330 + i * 210}H2420`} stroke="#2c170c" strokeWidth={7} opacity={0.75} />)}
+		{Array.from({length: 70}, (_, i) => {
+			const x = random(`gx${i}`) * 2700 - 480;
+			const y = random(`gy${i}`) * 1800 - 320;
+			const l = 160 + random(`gl${i}`) * 420;
+			return <path key={`g${i}`} d={`M${x} ${y}q${l / 4} ${random(`gq${i}`) * 26 - 13} ${l / 2} 0t${l / 2} 0`} fill="none" stroke="#2c170c" strokeWidth={3} opacity={0.32} />;
+		})}
+	</g>
+);
 type LnP = {d: string; at?: number; n?: number; w?: number; c?: string; fill?: string; fo?: number; fat?: number; dash?: string; op?: number};
 /** one pen stroke, drawn from `at` over `n` frames; `fill` runs in after it */
 const Ln: React.FC<LnP> = ({d, at = 0, n = 26, w = 7, c = INK, fill, fo = 0.85, fat, dash, op = 1}) => {
@@ -68,7 +83,7 @@ export const Kitchen: React.FC<{dur: number; panAt: number}> = ({dur, panAt}) =>
 	const f = useCurrentFrame();
 	const fl = (i: number) => 58 + 16 * Math.sin(f * 0.5 + i * 2.1) + 8 * Math.sin(f * 0.83 + i);
 	return (
-		<Sheet dur={dur} from={[1.3, 250, -20]} to={[1.04, -30, 0]} t={[panAt - 10, panAt + 80]}>
+		<Sheet dur={dur} from={[1.3, 250, -20]} to={[1.04, -30, 0]} t={panAt > dur ? [0, dur * 1.6] : [panAt - 10, panAt + 80]}>
 			<Ln at={0} d="M-300 790H1330" w={8} />
 			<Hatch x={-280} y={806} w={1560} h={40} at={10} gap={34} />
 			{/* the stove */}
@@ -406,6 +421,110 @@ export const Landline: React.FC<{dur: number; poleAt: number; mobAt: number}> = 
 				<Ln at={poleAt + 16} n={30} w={6} d="M912 220V196M976 220V196M1078 220V196M1142 220V196M1142 196Q1560 330 2300 230M912 196Q1500 400 2300 300" />
 			</g>
 			{[1270, 1450, 1630, 1790].map((x, i) => person(x, i, [AMBER, TEAL, '#b8543c', '#5f9a55'][i]))}
+		</Sheet>
+	);
+};
+
+/** a loose paper on the table, with its own shadow; it slides in from (dx,dy) */
+const Paper: React.FC<{x: number; y: number; w: number; h: number; rot?: number; at?: number; dx?: number; dy?: number; out?: number; ox?: number; fill?: string; children?: React.ReactNode}> = ({x, y, w, h, rot = 0, at = -99, dx = 0, dy = 0, out = 1e9, ox = 0, fill = '#efe6cd', children}) => {
+	const f = useCurrentFrame();
+	const k = tw(f, at, at + 34, 1, 0, ez.arrive);
+	const q = tw(f, out, out + 50, 0, 1, ez.cam);
+	return f < at ? null : (
+		<g transform={`translate(${x + dx * k + ox * q} ${y + dy * k}) rotate(${rot + 5 * k + 3 * q} ${w / 2} ${h / 2})`}>
+			<path d={`M12 18H${w + 14}V${h + 20}H12Z`} fill="#1a0d06" opacity={0.42} />
+			<g filter="url(#pen)"><path d={`M0 0H${w}V${h}H0Z`} fill={fill} stroke={INK} strokeWidth={6} strokeLinejoin="round" /></g>
+			{children}
+		</g>
+	);
+};
+const Big: React.FC<{x: number; y: number; at?: number; t: string; s?: number; c?: string; a?: 'start' | 'middle'}> = ({x, y, at = -99, t, s = 100, c = INK, a = 'middle'}) => {
+	const f = useCurrentFrame();
+	return <text x={x} y={y} textAnchor={a} fontFamily={F.label} fontWeight={800} fontSize={s} fill={c} opacity={tw(f, at, at + 14, 0, 1, ez.arrive)}>{t}</text>;
+};
+const InkStamp: React.FC<{x: number; y: number; at: number; t: string; s?: number; rot?: number}> = ({x, y, at, t, s = 100, rot = -8}) => {
+	const f = useCurrentFrame();
+	const k = tw(f, at, at + 9, 0, 1, ez.arrive);
+	const w = t.length * s * 0.7 + 90;
+	return f < at ? null : <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${1.5 - 0.5 * k})`} opacity={k}><rect x={-w / 2} y={-s * 0.78} width={w} height={s * 1.5} rx={14} fill="rgba(244,238,219,0.88)" stroke={RED} strokeWidth={11} /><text y={s * 0.34} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={s} letterSpacing={4} fill={RED}>{t}</text></g>;
+};
+const SHIP = 'M-50 -5L-49 5Q-48 8 -42 8L34 8Q41 7 50 -8L36 -6ZM-14 -5.5L-13 -13L10 -13L14 -10L20 -10L23 -6.4M-3 -13L-1 -24';
+
+/** the 2018 talks as one table: our drawing of twelve ships, their slip of paper, a pen nobody picks up. All times are local frames. */
+export const Table: React.FC<{dur: number; cam: [[number, number, number], [number, number, number]]; ships?: number; learn?: number; bill?: number; no?: number; pen?: number; end?: number}> = ({dur, cam, ships = -99, learn = -99, bill = 1e9, no = 1e9, pen = 1e9, end = 1e9}) => {
+	const f = useCurrentFrame();
+	return (
+		<Sheet wood dur={dur} from={cam[0]} to={cam[1]}>
+			<Paper x={150} y={170} w={740} h={470} rot={-2.2} fill="#2b6379">
+				{Array.from({length: 12}, (_, i) => <g key={i} transform={`translate(${115 + (i % 4) * 170} ${215 + Math.floor(i / 4) * 95}) scale(1.35)`} opacity={tw(f, ships + i * 3, ships + 10 + i * 3, 0, 1, ez.arrive)}><path d={SHIP} fill="none" stroke="#eaf3ee" strokeWidth={2.6} strokeLinejoin="round" /></g>)}
+				<Big x={370} y={118} at={ships} t="12 SHIPS" s={100} c="#f6efda" />
+			</Paper>
+			<Paper x={210} y={680} w={640} h={132} rot={1.4} at={learn} dy={420}><Word x={320} y={86} at={learn + 6} t="how to make them" s={72} /></Paper>
+			<Paper x={1060} y={200} w={690} h={330} rot={2} at={bill} dx={1000} out={end} ox={330}>
+				<Big x={345} y={166} at={bill + 8} t="$1 billion+" s={122} />
+				<Word x={345} y={262} at={bill + 16} t="for design and know-how" s={58} />
+			</Paper>
+			<Paper x={1130} y={600} w={590} h={150} rot={-1.6} at={no} dx={900} out={end + 6} ox={330}><Word x={295} y={96} at={no + 6} t="No to the rights terms" s={60} c={RED} /></Paper>
+			{f >= pen ? <g transform={`translate(${tw(f, pen, pen + 36, 1500, 975, ez.arrive)} ${tw(f, pen, pen + 36, 1300, 830, ez.arrive)}) rotate(${tw(f, pen, pen + 36, 60, -1, ez.arrive)})`} filter="url(#pen)"><path d="M14 -470L56 -470L56 -70L14 -70Z" fill="#1a0d06" opacity={0.35} /><path d="M0 0L-20 -84H20Z" fill="#d2a24c" stroke={INK} strokeWidth={5} /><path d="M-20 -84V-500H20V-84Z" fill="#1d3c5f" stroke={INK} strokeWidth={6} /><path d="M-22 -300H22" stroke="#d2a24c" strokeWidth={12} /></g> : null}
+			<InkStamp x={960} y={560} at={end} t="TALKS END" s={104} />
+		</Sheet>
+	);
+};
+
+/** 2014: the ministry file on the table, tied with its red tape */
+export const MinistryFile: React.FC<{dur: number; off: number; agents: number; rules: number}> = ({dur, off, agents, rules}) => (
+	<Sheet wood dur={dur} from={[1.12, 60, 0]} to={[1.02, -20, 0]}>
+		<Paper x={250} y={170} w={860} h={640} rot={-2} fill="#c79b52">
+			<path d="M50 70H680V210H50Z" fill="#f4eedb" stroke={INK} strokeWidth={5} />
+			<Big x={365} y={130} t="THE DEFENCE MINISTER" s={48} />
+			<Word x={365} y={192} at={-99} t="2014" s={58} />
+			<g filter="url(#pen)"><path d="M0 330H860M750 0V640" stroke={RED} strokeWidth={24} fill="none" /><path d="M750 330q-90 -84 -120 -20q0 60 120 20q90 -84 120 -20q0 60 -120 20l-60 130m60 -130l70 120" stroke={RED} strokeWidth={15} fill="none" /></g>
+		</Paper>
+		<InkStamp x={620} y={660} at={off} t="CALLED OFF" s={100} />
+		<Paper x={1190} y={250} w={560} h={150} rot={2} at={agents} dx={900}><Word x={280} y={96} at={agents + 6} t="agents named in it" s={64} /></Paper>
+		<Paper x={1170} y={500} w={600} h={150} rot={-1.4} at={rules} dx={900}><Word x={300} y={96} at={rules + 6} t="our rules: no agents" s={64} /></Paper>
+	</Sheet>
+);
+
+/** December 2026: one newspaper's news, and the paper itself we could not find */
+export const NewsOnTable: React.FC<{dur: number; news: number; look: number}> = ({dur, news, look}) => {
+	const f = useCurrentFrame();
+	const sway = 60 * Math.sin((f - look) * 0.05);
+	return (
+		<Sheet wood dur={dur} from={[1.2, 170, -20]} to={[1.02, -10, 0]} t={[look - 40, look + 40]}>
+			<Paper x={190} y={130} w={880} h={760} rot={-1.8}>
+				<Big x={440} y={78} t="DECEMBER 2026 · ONE NEWSPAPER" s={44} />
+				<path d="M40 104H840M40 114H840" stroke={INK} strokeWidth={4} />
+				<Big x={440} y={226} at={news} t="Real tender" s={112} />
+				<Big x={440} y={342} at={news + 8} t="has gone out" s={112} />
+				<g transform="translate(250 520) scale(3.6)"><path d={SHIP} fill="none" stroke={INK} strokeWidth={1.6} strokeDasharray="4 3" /></g>
+				<path d={Array.from({length: 9}, (_, i) => `M480 ${420 + i * 34}H${i % 4 === 3 ? 740 : 836}`).join('')} stroke={INK} strokeWidth={7} opacity={0.3} />
+				<path d={Array.from({length: 4}, (_, i) => `M44 ${590 + i * 34}H${i === 3 ? 360 : 440}`).join('')} stroke={INK} strokeWidth={7} opacity={0.3} />
+			</Paper>
+			<Paper x={1180} y={210} w={560} h={600} rot={2.4} at={look - 24} dx={900}>
+				<Word x={280} y={92} at={look - 10} t="what’s in it?" s={66} />
+				<path d="M60 170H500M60 250H500M60 330H500" stroke={TEAL} strokeWidth={5} strokeDasharray="4 20" />
+				<Word x={280} y={530} at={look + 20} t="I couldn’t find it" s={66} c={RED} />
+			</Paper>
+			<g transform={`translate(${1440 + sway} 470)`} opacity={tw(f, look, look + 14, 0, 1, lin)} filter="url(#pen)"><circle r={92} fill="#dfeef0" fillOpacity={0.45} stroke={INK} strokeWidth={12} /><path d="M66 66L160 160" stroke="#c79b52" strokeWidth={28} strokeLinecap="round" /></g>
+		</Sheet>
+	);
+};
+
+/** her own drawing: the solid ink empties from the stern as her years run out; at the end only the dashes stay (EmptyBerth) */
+export const ShipFades: React.FC<{dur: number; keep: [number, number]}> = ({dur, keep}) => {
+	const f = useCurrentFrame();
+	const k = tw(f, 24, dur - 10, keep[0], keep[1], ez.cam);
+	const x = 1570 - 1100 * k;
+	const hull = 'M480 480L520 640H1420Q1500 600 1560 450L1380 480H1200L1160 380H820L800 480Z';
+	const top = 'M960 380L980 210M940 280H1020M860 420H1120M560 480V430H640V480M1290 480V440H1350V470';
+	return (
+		<Sheet dur={dur} from={[1.12, 0, 0]} to={[1.2, -20, 0]}>
+			<defs><clipPath id="keep" clipPathUnits="userSpaceOnUse"><rect x={x} y={100} width={1300} height={640} /></clipPath></defs>
+			<g opacity={0.75}><Ln at={-99} w={7} dash="24 20" d={hull + top} /></g>
+			<g clipPath="url(#keep)"><path d={hull} fill="#dcd8c4" /><Ln at={-99} w={9} d={hull} fill={STEEL} fo={1} /><Ln at={-99} w={8} d={top} /><path d="M512 610H1450Q1430 640 1420 640H520Z" fill={RED} opacity={0.75} /><Word x={1390} y={572} at={-99} t="M71" s={64} /></g>
+			<Ln at={-99} n={40} w={0} d="M-300 628H2300V1300H-300Z" fill={TEAL} fo={0.9} />
+			<g filter="url(#pen)" stroke={INK} strokeWidth={5} fill="none" opacity={0.6}>{Array.from({length: 16}, (_, i) => <path key={i} d={`M${((i * 397 + f * 0.8) % 2300) - 200} ${668 + (i % 5) * 64}q40 -20 80 0t80 0`} />)}</g>
 		</Sheet>
 	);
 };

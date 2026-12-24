@@ -140,6 +140,16 @@
    "at": "w:135:sank",
    "sfx": "sonar",
    "gain_db": -35
+  },
+  {
+   "at": "s:6+0.4",
+   "sfx": "clang",
+   "gain_db": -42
+  },
+  {
+   "at": "s:136+0.6",
+   "sfx": "clang",
+   "gain_db": -42
   }
  ]
 }
