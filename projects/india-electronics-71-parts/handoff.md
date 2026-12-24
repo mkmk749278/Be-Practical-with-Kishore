@@ -183,3 +183,6 @@
 - Tejas-Kaveri kept rising after this release (radar: +959 on 20 DEC, +1,118 on 21 DEC, +233 on 22 DEC), so this
   film did not stop that wave; it only shared the feed with it.
 - Not closed yet: the rare earth film's wave began on day 4. Look again 24 DEC; no package change before that.
+
+## 24 DEC 11:15 AM IST: the promised second look
+373 views on day 5 (206, 63, 52 a day on 19-21 DEC), 5 likes, 0 comments; 279 of the first 321 views came from the home feed, 5 from search. No second wave. Average view 34-38%. Still needed: impressions and click rate from Studio (the API refuses them). No package change yet: 7-day check 26 DEC.
