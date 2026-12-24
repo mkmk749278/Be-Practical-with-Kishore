@@ -127,14 +127,16 @@ const Flow: React.FC<{at: number}> = ({at}) => {
 /** S65-S67: the title, on paper, on the mat */
 const TitlePaper: React.FC<{at: number}> = ({at}) => {
 	const f = useCurrentFrame();
-	const u1 = rel(w0(66, 'joined'), at);
+	// owner, 19 DEC: the new title keeps the part hidden; "That's the motherboard in the title" names it, so "This Part"
+	// lights on "motherboard"
+	const u1 = rel(w0(65, 'motherboard'), at);
 	return (
 		<Mat zoom={[1.0, 1.07]} dur={420}>
 			<OnMat x={960} y={500} w={1500} h={300} rot={-2}>
 				<div style={{width: 1500, height: 300, background: C.paper, display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 70px', boxSizing: 'border-box'}}>
-					<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 78, color: '#262626', lineHeight: 1.15}}>Your Phone Is Made in India.</div>
+					<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 78, color: '#262626', lineHeight: 1.15}}>India Makes 99% of Its Phones.</div>
 					<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 78, color: '#262626', lineHeight: 1.15}}>
-						Its <span style={{color: f > u1 ? '#a35a12' : '#262626'}}>Motherboard</span> Isn't.
+						Not <span style={{color: f > u1 ? '#a35a12' : '#262626'}}>This Part</span>.
 					</div>
 				</div>
 			</OnMat>

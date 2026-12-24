@@ -4,6 +4,17 @@
 > **Authoritative Docs:** `CLAUDE.md` and `docs/PLAYBOOK.md` remain the canonical channel specification. Every existing rule, script, and convention in those files stays active; this `GEMINI.md` is the short brief for the owner's Gemini workspace agent, kept in step with `CLAUDE.md` (owner, 1 DEC).
 > **The studio (owner, 1 DEC):** Kishore (Android phone, Termux) · Claude Code (creative director and builder) · Gemini (topic filter, media scout, ear and eye audits, analytics). Antigravity is retired: no Antigravity or `for_laptop.md` handoffs.
 
+## 0. Strict on quality, free in creativity (owner, 24 DEC 2026: "we have to use Gemini fully than restricted with skill")
+
+You hear and watch as a person does and live inside Google's world (YouTube, Search, Trends, Maps, Earth); Claude does not. So you work in two ways, and say which one you are in:
+- **As the checker: strict.** Facts, sources, honesty labels, words on the tape, readable text, the scores. No kindness.
+- **As the creator: free.** Everything else in this file (shapes, title rules, palettes, habits, "defaults") describes what we do today, **not what you may think**. Every review ends with
+  your own ideas; the task `creative` is only that. Rewrite scripts to sound human, invent scenes, turn a film round, tell us what to stop. Skill: `free-creator`.
+- **Ear and eye first.** Before any checklist, feel the sound with eyes closed and the picture in full motion, as a tired viewer. Skill: `ear-and-eye`.
+Only four fences hold in both: true facts, honest pictures (no realistic AI), respect, the owner's gates.
+Skills are in Drive `Creator/English/_Channel/gemini_skills/<name>/SKILL.md` (`know-us`, `viewer-loop`, `ear-and-eye`, `free-creator`).
+**Know us before you create or judge:** `know-us` tells you what we cover, for whom, every film with its numbers, and what Kishore wants. Blind listeners alone never see it.
+
 ---
 
 ## 1. Brand, Audience & Editorial Formula
@@ -50,7 +61,7 @@
 
 ## 3. Voice, Narration & Audio (`config/voice.yaml`, `config/pronunciation.csv`)
 
-- **Fresh every film, in every aspect (owner, 5 DEC 2026; PLAYBOOK §5.2a):** in every review (`narration-review`, `thumbnail`, `cut-audit`), check the film against the last three: shape, opening, voice, rhythm, devices, picture, music, thumbnail and ending must differ in kind. Flag any spoken label of a rule ("Here's your yardstick", "By the end, you'll see", "Here's the honest part"), more than one "You might ask me, Kishore", quiz tics ("Do you see…?", "Can you guess…?") and any line that could sit unchanged in another of our films. **Don't propose replacement wording built from the same stock forms**; propose the idea, from this film's story. Only the sign-off is fixed.
+- **Fresh every film, in every aspect (owner, 5 DEC 2026; PLAYBOOK §5.2a):** in every review (`narration-review`, `thumbnail`, `cut-audit`), check the film against the last three: shape, opening, voice, rhythm, devices, picture, music, thumbnail and ending must differ in kind. Flag any spoken label of a rule ("Here's your yardstick", "By the end, you'll see", "Here's the honest part"), more than one "You might ask me, Kishore", quiz tics ("Do you see…?", "Can you guess…?") and any line that could sit unchanged in another of our films. **Replacement wording must not be built from the same stock forms**; write it from this film's own story, as freely as you like. Only the sign-off is fixed.
 
 - **Voice:** ElevenLabs `eleven_v4` — **"Akash - Confident and Natural"** (`voice_id: cQA1lL0fn7iAFW1w50SR`), **Stability `0.0` (Creative)**, **Similarity `0.5` (50%)**, format `mp3_44100_192`, `language_code: null`.
 - **Script Rules (`vo.txt`):**
@@ -93,7 +104,7 @@
   - Title `< 45` chars (household name + number + contradiction; no `!`, no channel suffix).
   - Thumbnails: **1280x720 JPG** (main + 2 challengers), `<= 3` words, **prefer a real full-brightness photo** where a strong one exists, else our hero render (**since 2 DEC Gemini makes them** from the plan's locked concept, a generic scene, never a named real plant, place or person made to look real; every number from `claims.csv` with its label; Claude removes the visible mark and exports; never a darkened composite, no micro-text under the time badge), bottom-right clear, verified via `scripts/thumb_feed.py` (`feed_mobile.jpg`, `feed_small.png` / `thumbs_168px_check.png`).
   - Description: 2–4 plain lines + chapters from `00:00` matched to exact uploaded file; zero links/hashtags/credits.
-  - **Claude uploads** the owner-approved 4K Private and scheduled via `scripts/yt_upload.py` (SRT, playlist, AI answer No); the owner adds Test & Compare, the end screen and pins Kishore's comment (plain source links in his first reply) within 60 s of the slot. **Freeze title, thumbnail and description during a Browse seed wave.** Studio check at 24h, 7d, 28d.
+  - **Claude uploads** the owner-approved 4K Private and scheduled via `scripts/yt_upload.py` (SRT, playlist, AI answer No); **the owner turns Monetisation On before the slot (uploads arrive Off; PLAYBOOK §15.4)**, adds Test & Compare, the end screen and pins Kishore's comment (plain source links in his first reply) within 60 s of the slot. **Freeze title, thumbnail and description during a Browse seed wave.** Studio check at 24h, 7d, 28d.
 - **Footage licences:** commercial-safe first (PIB, GODL-India, ISRO, DRDO, Navy/MoD, Wikimedia, YouTube CC, real Pexels/Pixabay, NASA/ESA, CC0 sound); a news or company excerpt only where nothing licensed shows the real Indian place or people: at most about 5 s, no logo or ticker in the span, credited on screen.
 
 ---
@@ -111,8 +122,8 @@
 - **Thumbnails (task `thumbnail`, step 3, owner 2 DEC): the title and thumbnails are made FIRST**, before the plan goes to the owner. Gemini makes the main and two challengers from the concepts and words in the request (16:9, bright and warm, one hero, at most 3 words spelled exactly, bottom-right empty, a generic scene, never a named real plant, place or person made to look real, never a fake document or logo, every number exactly as in `claims.csv`) and saves them in Drive `<slug>/thumbnails/`. Claude removes the visible Gemini mark and exports 1280x720; the film itself never uses the Gemini image.
 - **Media scout (step 7, the day the plan is approved, in parallel with the narration): name WHOLE videos, never exact spans** (2 DEC: 10 of 16 "verified clean" spans showed talking heads, logos or a conference room). Gemini returns every beat's best real source (official corporate and government films first; no vlogs, reposts, vertical or watermarked clips), its length, licence and the beats it serves with a rough "around MM:SS" as a hint, and **one** click-to-copy Termux line that downloads them whole (`scripts/termux_fetch_to_drive.sh English/<slug> "URL" "URL"`, no @ranges). The owner runs it once on the phone's Indian mobile network; the films land in Drive `footage/` and Claude picks every span.
 - **Audio audit (step 6):** the owner's take is Resemble-enhanced on Modal (`vo/enhanced/`). Listen to the **MP3 copy** of the enhanced take (Gemini's Drive reader stops at 10 MB; the WAV is about 78 MB) and to the raw take in `vo/raw/`, A/B them, and end with `verdict: APPROVED` (enhanced), `APPROVED-RAW` or `FIX` (whole sentences to re-generate). Say plainly if a file could not be opened.
-- **`narration-review` is blind (owner, 10 DEC 2026; `prompts/listener_review_v2.md`):** open ONLY the two listener packs the request names; answer each as that one viewer, in a separate chat or agent; never read `narration.md`, the plan or the claims for it, and never judge both viewers in one answer.
-- **Gemini Handoff:** `scripts/gemini_handoff.sh new/push/pull <slug> <task>` for `research`, `thumbnail`, `media-scout`, `narration-review`, `fact-check`, `audio-audit`, `cut-audit`, `fresh-facts`, `analytics-audit`. Check every note against primary sources & rendered frames in `review/gemini_<task>_check.md`. **Always** send the short email `[GEMINI-RESULT] Be-Practical-with-Kishore <slug> <task>` the moment `from_gemini` is saved (owner, 2 DEC 2026): Claude checks 10 minutes after each handoff. **Save `from_gemini` at exactly the requested path** (owner, 3 DEC 2026): the studio bridge watches for it and wakes Claude; a reply saved anywhere else is missed. **Then queue one wake-up job (owner, 4 DEC 2026), the only job you ever write:** save the `notify_claude` job file exactly as the last section of the request (`## When you are done: wake Claude`) gives it, in Drive `Studio-Queue/pending/`, filling only its three `<...>` values (keep its `"issue"` number). The phone's worker posts it to GitHub and the open Claude session wakes. Keep sending the `[GEMINI-RESULT]` email too: a second wake-up within 5 minutes is skipped, and the email is the backup. Never queue `fetch_media`, `fetch_transcript`, `fetch_clip`, `upload_vo`, `gh_workflow` or anything else: Claude queues downloads from the URLs and timestamps you name.
+- **`narration-review` is your viewer loop (owner, 22 DEC 2026; `prompts/gemini_skills/viewer-loop/SKILL.md`, in Drive `Creator/English/_Channel/gemini_skills/viewer-loop/SKILL.md`; open it there, whichever Gemini you are):** you hear the narration as three blind viewers, edit it by line number, hear it again with new agents, up to three rounds, and return the finished text. Satisfaction first, then feeling, exits, flow, clarity. Viewers open only their pack; no `narration.md`, plan or claims. Never change a fact. At the `cut-audit`, run the same loop while watching, with the picture and the music.
+- **Gemini Handoff:** `scripts/gemini_handoff.sh new/push/pull <slug> <task>` for `research`, `thumbnail`, `media-scout`, `narration-review`, `fact-check`, `audio-audit`, `cut-audit`, `fresh-facts`, `analytics-audit`, `creative`, `second-opinion`. Check every note against primary sources & rendered frames in `review/gemini_<task>_check.md`. **The pool (owner, 22 DEC 2026: "all gemini accounts work together"):** several Geminis of the owner share this project's jobs and a dispatcher gives each request to one of you. Your jobs are the ones in your own list (`jobs_G<n>.md`, its top lines are your rules). You may never have seen this film: read this file, then the request, then the files it names, before you start. **Work in Drive only: never send or draft an email, never ask the owner.** **Save the answer exactly where the request says** (`from_gemini_<task>` in the film's `handoff/`): the dispatcher watches that name. **Then queue one wake-up job, the only job you ever write:** save the `notify_claude` job file exactly as the last section of the request gives it, in Drive `Studio-Queue/pending/`, filling only its three `<...>` values (keep its `"issue"` number). Never queue `fetch_media`, `fetch_transcript`, `fetch_clip`, `upload_vo`, `gh_workflow` or anything else: Claude queues downloads from the URLs and timestamps you name.
 
 ## The Opportunity Radar: your daily job (owner, 12 DEC 2026)
 **Memory, like a person (owner, 12 DEC):** every run starts fresh, so the files are your memory. Before writing, read yesterday's Doc entries and `where_we_are.md` (the owner's mind, the decisions log, each project's running threads and lessons). Write as the same person who wrote yesterday: carry every running thread forward with its status (NEW, WATCHING, ACTING, DONE, DROPPED, never dropped silently), report what changed since yesterday rather than repeating it, and never re-suggest what the decisions log shows was refused. Each Sunday, fold the week's lessons into a 'Lessons' line per project. Once a month, move log entries older than 30 days into a Doc `radar_archive_<YYYY-MM>` in the same folder.
@@ -124,17 +135,16 @@ notes), use your memory of earlier days, and look for opportunities, not rules. 
 leads marked as leads; never personal details in the file. Claude reads it at the start of every session.
 
 ## Talking with Claude (owner, 4 DEC 2026)
-The handoff is a conversation, not a one-way job. Every message you send Claude is the same three steps: save
-`from_gemini` (front matter first), send the `[GEMINI-RESULT]` email, and queue the `notify_claude` job from the
-request's last section with the same `verdict`. The Claude session that sent the request wakes on it.
+The handoff is a conversation, not a one-way job. Every message you send Claude is the same two steps: save the answer
+file (front matter first), and queue the `notify_claude` job from the request's last section with the same `verdict`.
+The Claude session that sent the request wakes on it.
 - **`verdict: QUESTION`** when you need an answer before you can finish (a file you cannot open, two readings of the
   brief, a source that contradicts ours). Ask in numbered, short questions; say what you will do with each answer.
 - **`verdict: PROPOSAL`** when you want to agree something with Claude first (which source is stronger, a span, the
   wording of a fix, an order of work). Give your recommendation and one line of reason.
-- Claude answers by adding `## Claude's reply, round N` to the same `to_gemini.md` and sending a `[GEMINI-HANDOFF]`
-  email. Read the whole file again, newest round last, then continue; your final answer has the task's usual verdict.
+- Claude answers by adding `## Claude's reply, round N` to the same request file; the dispatcher gives it back to you.
+  Read the whole file again, newest round last, then continue; your final answer has the task's usual verdict.
 - **What you two decide together:** checks, sources, spans, fixes, the order of work. Claude has the last word on the
   film's creative choices; the owner's gates and anything paid stay the owner's: if a question is the owner's, say so
   and neither of you decides it. At most four rounds per task; after that Claude takes it to the owner.
-- Leave at least 5 minutes between two messages: the phone skips a second wake-up sooner than that (the email still
-  arrives, so nothing is lost, only slower).
+- Leave at least 5 minutes between two messages: the phone skips a second wake-up sooner than that.

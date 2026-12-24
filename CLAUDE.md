@@ -22,6 +22,15 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** grid-7pm ("India Throws Away Solar. Why Short at Night?", scheduled 4 DEC 7:30 PM IST, `ch2i35mlOtE`).
   Pinned comment and Studio checks at 24 h, 7 d and 28 d due (`projects/grid-7pm/handoff.md`); the 7:30 PM wave stalled
   (1.5K impressions, 2.0% CTR), so the main thumbnail was swapped to "SAME POWER?" at about 8:50 PM IST 5 DEC (owner; 2.4% CTR at 25 h), then frozen until the 7 d check.
+- **Released:** tejas-kaveri ("Kaveri Is Going Into a Tejas. Can It Fly?", 13 DEC, `L5tZO5guya8`; 11.2K views by 22 DEC,
+  a second wave 17–19 DEC) and india-electronics-71-parts ("India Makes 99% of Its Phones. Not This Part.", `PI_OkQncOpg`,
+  public 19 DEC 4:30 PM IST; 307 views by day 3, watched well but hardly shown or clicked; look again 24 DEC).
+- **Released:** tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?", `xsnK2nqPmI0`, public since 23 DEC 11:00 AM IST; owner approved
+  the cut, the 4K and the slot 22 DEC). Comment posted; Studio checks at 24 h, 7 d and 28 d
+  (`projects/tejas-radar/handoff.md`). **1,050 subscribers on 22 DEC: past the 1,000 goal.**
+- **Next film:** **navy-minesweeper** ("India's Navy Has 0 Minesweepers. How?"; plan v2, title, thumbnails approved 23 DEC; narration v5, told forward with INS Kozhikode as the clock, recorded by the owner and its soft-enhanced voice chosen by him 24 DEC;
+  r05 720p rendered and checked 24 DEC, with the owner to watch; **NOT approved yet**; paused by him 24 DEC 3:45 PM IST: start at "CONTINUE HERE" in `projects/navy-minesweeper/handoff.md`; runner-up: Bofors drawings to Dhanush). Then **rare-earth-magnet-2**
+  (plan v1 and thumbnails made, not yet checked or approved; `projects/rare-earth-magnet-2/handoff.md`).
 - **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
   motherboard → Tejas engine sequel (7–8 min test; moved up 12 DEC for the Kaveri-on-Tejas wave) → rare earth sequel →
   ATAGS barrel → CRGO transformer steel → forged wheel → turbine blade (Republic Day week) → bullet train (once confirmed)
@@ -82,6 +91,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 Claude decides angle, story, narration, look, motion, sound, thumbnail concept, title and description. *Why the audit:*
 the owner, 11 DEC: "always stick to rules, then everything came out same only… where is the creativity?" Read every
 rule by its kind:
+
+**Claude is the channel's admin for interest, continuity and satisfaction** (owner, 22 DEC): solve them, don't ask him for material; every film moves
+"the list" (PLAYBOOK §6.1, `projects/channel-research/series_list.md`).
 
 **A. Hard lines: never bend.**
 - **Facts:** only from collected sources (knowledge stops at June 2026); every factual line a `claims.csv` row with a
@@ -149,7 +161,7 @@ against them, everything else pays that promise. **Decide early, build once.** E
    §15.2), cold opens and endings that differ in kind, the creative spine, the beat sheet, the hero shots; independent
    plan review; **the owner approves the plan, the title and the thumbnails** → 4. **Facts** (§8, `claims_check.py`) →
 5. **Narration** (§6): the opening first through the promise check, then the rest, the creative pass, the lean-in
-   test, the blind listener panel (§13.2: two viewers each holding a belief, hearing `vo.txt` only; gate 8+);
+   test, the blind viewer panel (§13.2, v3: three viewers, `vo.txt` only: feelings, exits, satisfaction; aim 8, never below the benchmark film; **run by Gemini, which edits and re-listens itself, never by Claude agents**, owner, 22 DEC);
    **the owner approves the narration** → 6. **Audio** (§7), never before the narration is approved: one take where
    possible, the owner's from the ElevenLabs app; take check, Resemble Enhance on Modal, the A/B check and the Gemini
    `audio-audit` (MP3 copies: its Drive reader stops at 10 MB); **the owner approves the audio** → 7. **Footage** (§11)
@@ -189,7 +201,9 @@ Starting points, kind C. Break any with a reason in `treatment.md`.
   hero readable in one second, at most 3 words, bottom-right empty; title under 45 characters with a number.
 - Description: 2–4 plain lines and chapters, no links. Our own SRT. All in `youtube/metadata.json`.
 - **Claude uploads** (owner, 1 DEC): after the owner approves the 4K, `scripts/yt_upload.py` uploads it Private and
-  scheduled in the slot above, with our SRT, the playlist and the AI answer No. The owner checks Studio, adds the Test &
+  scheduled in the slot above, with our SRT, the playlist and the AI answer No. **Then Monetisation ON, before the slot,
+  every film** (owner, 23 DEC: "We are here to earn money right"): the API can't set it and every upload arrives Off, so
+  Claude asks the owner to switch it on straight after the upload and gets his "on" before release (§15.4). The owner checks Studio, adds the Test &
   Compare challengers and the end screen (most related film), and pins Kishore's comment (sources in his first reply).
   **Freeze title, thumbnail and description while a Browse seed wave is running.** Studio and
   `scripts/yt_audience.py` at 24 h, 7 d and 28 d; the bet's result goes in `handoff.md`.
@@ -199,11 +213,14 @@ Starting points, kind C. Break any with a reason in `treatment.md`.
   at nine gates to save Claude usage: `research`, `thumbnail` (the three thumbnails, at the plan), `media-scout` (the
   day the plan is approved: every beat's real footage as whole official videos and one Termux line), `narration-review`, `fact-check`, `audio-audit`, `cut-audit` (every
   720p cut), `fresh-facts`, `analytics-audit`. `GEMINI.md` is Gemini's short brief, kept in step with this file. The no-repo review sessions of §13.2 become the fallback.
-- `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push` → send the printed `[GEMINI-HANDOFF]` email with the
-  Gmail connector to the owner's own Gmail (never write the address in git) → carry on; one check-in 10 min later (`send_later`; owner, 02 DEC 2026), else the owner's "Gemini done" →
-  `pull <slug>` at the next step (exit 4: read the `[STUDIO-BRIDGE] <slug>` issue, where the bridge posts
-  `@claude [GEMINI-RESULT]` once Gemini saves `from_gemini`; then search Gmail `[GEMINI-RESULT]`) → `review/gemini_<task>_check.md`
-  (CONFIRMED / PARTLY / NOT CONFIRMED) → fix.
+- **Strict on quality, free in creativity** (owner, 24 DEC): the audits start with the skill `ear-and-eye` (how it feels to the naked ear and eye in full motion) and
+  every review ends with Gemini's own ideas (`free-creator`); the task `creative` is a blank page for it. Use it early (story, script, scenes), not only to check.
+- **The Gemini pool (owner, 22 DEC 2026: "all gemini accounts work together"):** three Geminis share the requests of all his
+  projects; a dispatcher in the CAIIB repo gives each request to one of them and moves it on if that one is silent.
+  `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push … --pr <N>` → carry on. **No emails, either way** (an email
+  would put a second Gemini on the same job). Each task has its own pair, `to_gemini_<task>.md` / `from_gemini_<task>`, so several
+  can be open together; `status <slug>` shows who holds a job. The PR comment wakes the session; one check-in after 40 min
+  (`send_later`) in case it is missed → `pull <slug> <task>` → `review/gemini_<task>_check.md` (CONFIRMED / PARTLY / NOT CONFIRMED) → fix.
 - Gemini's answer is a list of leads; every fact still gets its primary source opened by us. No 4K before the cut audit
   is checked and the owner approves the cut. No raw Gemini API calls for audits.
 

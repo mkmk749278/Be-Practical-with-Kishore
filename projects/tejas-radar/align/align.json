@@ -1,0 +1,1142 @@
+[
+ {
+  "line": 1,
+  "start": 0.0,
+  "end": 3.733,
+  "te": "Open the nose of India's newest fighter, and you're looking at its eye.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.44,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "start": 4.331,
+  "end": 8.035,
+  "te": "A flat round plate, packed with hundreds of tiny radios.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.44,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "start": 8.56,
+  "end": 10.423,
+  "te": "And this one was designed in Israel.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.425,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "start": 11.02,
+  "end": 12.997,
+  "te": "You'd think that's because we couldn't make one.",
+  "en": "",
+  "speech_vs_text": 0.77,
+  "boundary_margin": 0.425,
+  "confidence": "high"
+ },
+ {
+  "line": 5,
+  "start": 13.591,
+  "end": 15.243,
+  "te": "But India had already built one.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 2.292,
+  "confidence": "high"
+ },
+ {
+  "line": 6,
+  "start": 15.647,
+  "end": 16.754,
+  "te": "For this very jet.",
+  "en": "",
+  "speech_vs_text": 1.24,
+  "boundary_margin": 0.743,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "start": 17.205,
+  "end": 20.228,
+  "te": "It's called Uttam, and it had already been tested in the air.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.196,
+  "confidence": "high"
+ },
+ {
+  "line": 8,
+  "start": 20.727,
+  "end": 22.162,
+  "te": "So why isn't it in there?",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.196,
+  "confidence": "high"
+ },
+ {
+  "line": 9,
+  "start": 22.772,
+  "end": 25.142,
+  "te": "If that makes you a little angry, hold on to it.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.398,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "start": 25.5,
+  "end": 26.308,
+  "te": "It's a fair question.",
+  "en": "",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 0.398,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "start": 26.845,
+  "end": 29.108,
+  "te": "Put yourself in the chair of the man running the factory.",
+  "en": "",
+  "speech_vs_text": 0.77,
+  "boundary_margin": 0.545,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "start": 29.653,
+  "end": 32.587,
+  "te": "Whichever radar goes in, it goes in under your name.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.545,
+  "confidence": "high"
+ },
+ {
+  "line": 13,
+  "start": 33.039,
+  "end": 34.098,
+  "te": "And you're already late.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.968,
+  "confidence": "high"
+ },
+ {
+  "line": 14,
+  "start": 34.547,
+  "end": 36.651,
+  "te": "Your first jet was due more than a year ago.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "start": 37.046,
+  "end": 38.124,
+  "te": "Not one has gone.",
+  "en": "",
+  "speech_vs_text": 1.3,
+  "boundary_margin": 0.258,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "start": 38.524,
+  "end": 43.153,
+  "te": "You have eighty-three to build, and about half were always going to get the Israeli radar.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.258,
+  "confidence": "high"
+ },
+ {
+  "line": 17,
+  "start": 43.67,
+  "end": 45.614,
+  "te": "It's the other half sitting on your desk today.",
+  "en": "",
+  "speech_vs_text": 0.82,
+  "boundary_margin": 1.789,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "start": 46.203,
+  "end": 47.795,
+  "te": "And those were meant for ours, right?",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.042,
+  "confidence": "check"
+ },
+ {
+  "line": 19,
+  "start": 48.251,
+  "end": 50.98,
+  "te": "And now your own people walk in with bad news.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.042,
+  "confidence": "check"
+ },
+ {
+  "line": 20,
+  "start": 51.458,
+  "end": 53.594,
+  "te": "Ours isn't fully certified for this jet.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 2.162,
+  "confidence": "high"
+ },
+ {
+  "line": 21,
+  "start": 54.107,
+  "end": 54.365,
+  "te": "Wait.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "start": 54.826,
+  "end": 55.991,
+  "te": "Hadn't it already flown?",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 23,
+  "start": 56.375,
+  "end": 56.796,
+  "te": "It had.",
+  "en": "",
+  "speech_vs_text": 1.32,
+  "boundary_margin": 0.189,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "start": 57.136,
+  "end": 59.801,
+  "te": "But flying a radar in air tests is one thing.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.189,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "start": 60.177,
+  "end": 64.47,
+  "te": "Certifying it for this jet, with its missiles and its computers, is another.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "start": 64.957,
+  "end": 66.135,
+  "te": "And there was one more problem.",
+  "en": "",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "start": 66.577,
+  "end": 71.702,
+  "te": "The Indian electronics that protect the jet from enemy missiles, its shield, weren't ready either.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.36,
+  "confidence": "high"
+ },
+ {
+  "line": 28,
+  "start": 72.125,
+  "end": 73.499,
+  "te": "So two people come to your desk.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.36,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "start": 73.973,
+  "end": 76.869,
+  "te": "The first is from D-R-D-O, whose people built Uttam.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.512,
+  "confidence": "high"
+ },
+ {
+  "line": 30,
+  "start": 77.338,
+  "end": 79.429,
+  "te": "Our radar is good enough to build, he says.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.262,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "start": 79.768,
+  "end": 82.4,
+  "te": "Give us a little more time to finish proving it in your jet.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.262,
+  "confidence": "high"
+ },
+ {
+  "line": 32,
+  "start": 82.852,
+  "end": 85.733,
+  "te": "If the shield is late, buy only the shield from outside.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.465,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "start": 86.033,
+  "end": 86.945,
+  "te": "But keep our radar.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 1.627,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "start": 87.432,
+  "end": 89.264,
+  "te": "The second is from your own factory.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.183,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "start": 89.679,
+  "end": 94.376,
+  "te": "For three years we've sat in meetings over this, he says, and every time the date has slipped.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.183,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "start": 94.687,
+  "end": 97.642,
+  "te": "If meetings could fly, we'd have a full squadron by now.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.425,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "start": 98.023,
+  "end": 100.843,
+  "te": "This could cost us another twelve to eighteen months.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.64,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "start": 101.262,
+  "end": 103.601,
+  "te": "And outside your door, an Air Force is waiting.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.269,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "start": 103.969,
+  "end": 107.627,
+  "te": "Nearly one in every three of its fighter squadrons is missing.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.206,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "start": 108.127,
+  "end": 113.513,
+  "te": "In twenty twenty-five, the man who really sat in your chair was D K Sunil, the head of H-A-L.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.101,
+  "confidence": "high"
+ },
+ {
+  "line": 41,
+  "start": 113.914,
+  "end": 119.457,
+  "te": "If we wait, he said, and the systems still aren't certified, we're left with no aircraft to hand over.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.101,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "start": 119.903,
+  "end": 121.631,
+  "te": "And this is the part I didn't expect.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.141,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "start": 121.986,
+  "end": 125.287,
+  "te": "He said the headquarters of D-R-D-O had given its own deadline.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.141,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "start": 125.729,
+  "end": 130.05,
+  "te": "If ours isn't certified by the end of twenty twenty-four, you may go ahead without it.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.535,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "start": 130.466,
+  "end": 131.826,
+  "te": "And that date had passed.",
+  "en": "",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 0.128,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "start": 132.207,
+  "end": 136.351,
+  "te": "So why not at least try that middle road, our radar with a bought shield?",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.128,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "start": 136.774,
+  "end": 139.476,
+  "te": "I looked for H-A-L's answer, and I couldn't find one.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.472,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "start": 139.975,
+  "end": 142.008,
+  "te": "And there's one awkward fact on your desk.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.487,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "start": 142.444,
+  "end": 146.406,
+  "te": "Your factory is reported to be helping make the Israeli radar already.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.254,
+  "confidence": "high"
+ },
+ {
+  "line": 50,
+  "start": 146.908,
+  "end": 148.112,
+  "te": "Now you have to sign.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.254,
+  "confidence": "high"
+ },
+ {
+  "line": 51,
+  "start": 148.481,
+  "end": 149.281,
+  "te": "Which one do you pick?",
+  "en": "",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 0.822,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "start": 149.953,
+  "end": 152.334,
+  "te": "H-A-L signed for the Israeli radar.",
+  "en": "",
+  "speech_vs_text": 1.38,
+  "boundary_margin": 0.398,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "start": 152.774,
+  "end": 154.187,
+  "te": "In all eighty-three.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.386,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "start": 154.62,
+  "end": 155.939,
+  "te": "It was the certain choice.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.386,
+  "confidence": "high"
+ },
+ {
+  "line": 55,
+  "start": 156.139,
+  "end": 158.388,
+  "te": "The one that wouldn't keep anybody waiting.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.277,
+  "confidence": "high"
+ },
+ {
+  "line": 56,
+  "start": 158.875,
+  "end": 160.681,
+  "te": "And then, everybody waited.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.277,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "start": 161.058,
+  "end": 161.967,
+  "te": "You know how it goes.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.995,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "start": 162.25,
+  "end": 165.715,
+  "te": "You take the early train to be safe, and that's the one running late.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.6,
+  "confidence": "high"
+ },
+ {
+  "line": 59,
+  "start": 166.096,
+  "end": 168.554,
+  "te": "The engines, which come from America, were late.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.207,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "start": 168.92,
+  "end": 171.083,
+  "te": "We've talked about those jets before, you and I.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.207,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "start": 171.481,
+  "end": 173.68,
+  "te": "Brand new, with nothing in their tails.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.34,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "start": 174.042,
+  "end": 176.902,
+  "te": "But this time, part of the trouble was sitting in the nose.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.34,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "start": 177.243,
+  "end": 178.857,
+  "te": "The Israeli radar itself.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 2.286,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "start": 179.409,
+  "end": 180.229,
+  "te": "A proven radar?",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "start": 180.595,
+  "end": 180.965,
+  "te": "Yes.",
+  "en": "",
+  "speech_vs_text": 1.93,
+  "boundary_margin": 3.263,
+  "confidence": "check"
+ },
+ {
+  "line": 66,
+  "start": 181.288,
+  "end": 184.72,
+  "te": "But now it had to learn this jet, and this jet's missiles.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.347,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "start": 185.209,
+  "end": 187.481,
+  "te": "You see, this flat plate never moves.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.347,
+  "confidence": "high"
+ },
+ {
+  "line": 68,
+  "start": 187.795,
+  "end": 193.487,
+  "te": "Each tiny radio speaks a moment after its neighbour, and that's how the beam swings left and right.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.163,
+  "confidence": "high"
+ },
+ {
+  "line": 69,
+  "start": 193.837,
+  "end": 196.464,
+  "te": "If that timing is off, your missile goes wrong.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.163,
+  "confidence": "high"
+ },
+ {
+  "line": 70,
+  "start": 196.976,
+  "end": 198.442,
+  "te": "You can't prove that on a table.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.294,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "start": 198.83,
+  "end": 201.184,
+  "te": "You fly, you test, you find a fault.",
+  "en": "",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.26,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "start": 201.565,
+  "end": 204.018,
+  "te": "Back it goes for new software, and you fly again.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.26,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "start": 204.446,
+  "end": 207.615,
+  "te": "That's how Ravi K, who runs H-A-L now, described it.",
+  "en": "",
+  "speech_vs_text": 1.27,
+  "boundary_margin": 0.095,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "start": 207.97,
+  "end": 214.961,
+  "te": "In December twenty twenty-six, the Air Force was reported ready to take its first few jets, with some radar fixes still to come.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.095,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "start": 215.403,
+  "end": 215.916,
+  "te": "Which ones?",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 1.289,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "start": 216.216,
+  "end": 219.277,
+  "te": "Nobody has said officially, and I won't guess in front of you.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.215,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "start": 219.726,
+  "end": 221.343,
+  "te": "So was it the wrong decision?",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.215,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "start": 221.767,
+  "end": 225.706,
+  "te": "R K S Bhadauria once led the Indian Air Force, and he says yes.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.211,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "start": 226.022,
+  "end": 226.929,
+  "te": "A bad decision.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.211,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "start": 227.338,
+  "end": 231.048,
+  "te": "Our radar, he says, already gives more range than the one going in.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.993,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "start": 231.418,
+  "end": 236.28,
+  "te": "And he feels H-A-L's larger interest was in the other one, the one it was helping make.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.296,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "start": 236.76,
+  "end": 237.856,
+  "te": "But he's fair, too.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.296,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "start": 238.251,
+  "end": 240.196,
+  "te": "It is a complex process, he said.",
+  "en": "",
+  "speech_vs_text": 1.22,
+  "boundary_margin": 1.24,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "start": 240.503,
+  "end": 241.756,
+  "te": "You can see why they signed.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 85,
+  "start": 242.014,
+  "end": 244.464,
+  "te": "A squadron that's missing can't guard anybody.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 1.747,
+  "confidence": "high"
+ },
+ {
+  "line": 86,
+  "start": 244.883,
+  "end": 249.856,
+  "te": "And nobody can prove that ours would have come any faster, because the trial results aren't public.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.6,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "start": 250.332,
+  "end": 253.593,
+  "te": "But the one they picked for being certain kept you waiting too.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.423,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "start": 253.977,
+  "end": 258.996,
+  "te": "And at the end of all that waiting, the radar that got all that practice wasn't ours.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.088,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "start": 259.4,
+  "end": 262.851,
+  "te": "So, knowing all this, would you still have signed for the same one?",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.088,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "start": 263.237,
+  "end": 265.101,
+  "te": "Either way, the next one matters.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.322,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "start": 265.458,
+  "end": 271.049,
+  "te": "Ninety-seven more of these jets are on order, and the Defence Ministry's own review names Uttam for them.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.061,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "start": 271.426,
+  "end": 278.495,
+  "te": "A Hyderabad company, Astra Microwave, has already won the work on its critical parts, the biggest order it has ever had.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.061,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "start": 278.963,
+  "end": 279.24,
+  "te": "When?",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 2.003,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "start": 279.619,
+  "end": 282.416,
+  "te": "There's no honest date yet, so watch for two signs.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.24,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "start": 282.751,
+  "end": 289.098,
+  "te": "First, a full squadron with the Israeli eye, which the Air Chief expects by the end of March twenty twenty-seven.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.125,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "start": 289.451,
+  "end": 292.396,
+  "te": "Then, the first new jet with Uttam in its nose.",
+  "en": "",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.125,
+  "confidence": "high"
+ },
+ {
+  "line": 97,
+  "start": 292.766,
+  "end": 297.273,
+  "te": "So from today, let's keep a list, the parts missing from India's own machines.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.208,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "start": 297.633,
+  "end": 298.296,
+  "te": "Three columns.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 2.018,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "start": 298.662,
+  "end": 299.474,
+  "te": "Can't make yet.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.423,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "start": 299.854,
+  "end": 301.116,
+  "te": "Made, but waiting.",
+  "en": "",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.279,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "start": 301.458,
+  "end": 302.281,
+  "te": "And working.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.279,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "start": 302.673,
+  "end": 304.311,
+  "te": "The full-power engine for this jet?",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.4,
+  "confidence": "high"
+ },
+ {
+  "line": 103,
+  "start": 304.832,
+  "end": 305.537,
+  "te": "Can't make yet.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.574,
+  "confidence": "high"
+ },
+ {
+  "line": 104,
+  "start": 305.963,
+  "end": 307.409,
+  "te": "Kaveri, our own engine?",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.266,
+  "confidence": "high"
+ },
+ {
+  "line": 105,
+  "start": 307.872,
+  "end": 310.473,
+  "te": "Made, and now getting its turn in a Tejas.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.266,
+  "confidence": "high"
+ },
+ {
+  "line": 106,
+  "start": 310.923,
+  "end": 311.774,
+  "te": "And this radar?",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 3.013,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "start": 312.166,
+  "end": 315.226,
+  "te": "Six minutes ago, you might have put it under can't make.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.259,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "start": 315.556,
+  "end": 316.064,
+  "te": "Cross that out.",
+  "en": "",
+  "speech_vs_text": 0.66,
+  "boundary_margin": 0.212,
+  "confidence": "check"
+ },
+ {
+  "line": 109,
+  "start": 316.471,
+  "end": 317.766,
+  "te": "Made, but waiting.",
+  "en": "",
+  "speech_vs_text": 1.23,
+  "boundary_margin": 0.212,
+  "confidence": "high"
+ },
+ {
+  "line": 110,
+  "start": 318.136,
+  "end": 320.725,
+  "te": "What it needs now is what the Israeli one got.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.561,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "start": 321.144,
+  "end": 322.494,
+  "te": "Time inside this jet.",
+  "en": "",
+  "speech_vs_text": 1.24,
+  "boundary_margin": 0.471,
+  "confidence": "high"
+ },
+ {
+  "line": 112,
+  "start": 322.897,
+  "end": 326.174,
+  "te": "Subscribe, and be here the day we move it to the last column.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.471,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "start": 326.584,
+  "end": 328.335,
+  "te": "This is Be Practical with Kishore.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 2.65,
+  "confidence": "high"
+ },
+ {
+  "line": 114,
+  "start": 328.762,
+  "end": 329.511,
+  "te": "Stay practical.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ }
+]

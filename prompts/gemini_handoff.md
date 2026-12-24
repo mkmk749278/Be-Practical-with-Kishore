@@ -1,6 +1,6 @@
 # Gemini handoff request templates (Be Practical with Kishore)
 
-`scripts/gemini_handoff.sh new <slug> <task>` copies one section below into `projects/<slug>/handoff/to_gemini.md`
+`scripts/gemini_handoff.sh new <slug> <task>` copies one section below into `projects/<slug>/handoff/to_gemini_<task>.md`
 under its front matter. Fill every `<fill: …>` line (push refuses a file that still has one), cut what does not
 apply, add what this film needs. Gemini's answer is a list of leads: we check each point (PLAYBOOK §13.3).
 
@@ -17,7 +17,11 @@ apply, add what this film needs. Gemini's answer is a list of leads: we check ea
 4. Gaps: what no film explains well, and the objections viewers raise that nobody answers.
 5. Real Indian people at work, named towns and states, dated moments we could open on (story bank).
 6. Search words viewers type, in English.
-Do not write a script or a title.
+These six are strict: sourced, no script. Your own title and story ideas go in the free part below.
+
+## And then, as a free creator
+The checks above are strict; this part is not. With `be-practical-free-creator`, at least three ideas of your own for this film or the next: a scene, a line, a turn,
+a sound, a way to begin. Anything goes inside its four fences. Put it last, under `# My own ideas`.
 
 ## task: fact-check
 ## Files in Drive to inspect
@@ -41,15 +45,23 @@ Do not write a script or a title.
 2. Every "now", "today", "currently", "latest" row: still true today? Give the page and its date.
 
 ## task: narration-review
+## The film, so that you can think with us (blind listeners never see this part)
+Read `know-us` first. This film: <fill: what it is about, why now, our edge in one sentence, the feeling we want at the start, the middle and the end, title and thumbnails, what pictures we have, what is still open>
+
 ## Files in Drive to inspect
-- Listener pack L1: <fill: Drive link to review/listener_L1_vN.txt>
-- Listener pack L2: <fill: Drive link to review/listener_L2_vN.txt>
+- The skill: <fill: Drive link to SKILL.md of viewer-loop>
+- Viewer packs L1, L2, L3 and the takeaway questions: <fill: Drive links>
+- Numbered lines for your edits: <fill: Drive link to review/lines_vN.txt>
 
 ## Specific checks requested
-Blind listener review (prompts/listener_review_v2.md, owner 10 DEC 2026). Open ONLY the two pack files above: no
-narration.md, plan, claims, rules, memory of earlier films or web search. Each pack is a prompt addressed to you as
-one viewer: answer it in full, as that viewer, in a fresh chat or a separate agent for each pack (never both viewers in
-one answer). Save both answers, one after the other, under "L1" and "L2" headings.
+Run the skill be-practical-viewer-loop on this narration, start to end, on your own: listen, edit, listen again with new
+agents, at most three rounds. Report in the skill's format, with all edits in one block against the numbered lines given.
+Then, as the free creator: the opening (first 60 seconds) and the ending again in your own way, two versions each that differ in kind, and any passage you would make
+more human, as full text. Facts stay as they are; everything else is yours.
+
+## And then, as a free creator
+The checks above are strict; this part is not. With `be-practical-free-creator`, at least three ideas of your own for this film or the next: a scene, a line, a turn,
+a sound, a way to begin. Anything goes inside its four fences. Put it last, under `# My own ideas`.
 
 ## task: audio-audit
 ## Files in Drive to inspect
@@ -57,20 +69,28 @@ one answer). Save both answers, one after the other, under "L1" and "L2" heading
 - Script read: <fill: Drive link to vo.txt>
 
 ## Specific checks requested
-Listen to every file in full against vo.txt (voice: Akash, warm Indian English, an elder brother over coffee).
+First the skill `be-practical-ear-and-eye`, passes 1 and 2, before you open the script: does it flow for the naked ear?
+Then listen to every file in full against vo.txt (voice: Akash, warm Indian English, an elder brother over coffee).
 1. Wrong, skipped, repeated or added words.
 2. Every number, date and unit read as written; acronyms as written (D-R-D-O letter by letter, Isro as a word).
 3. Indian names and places: any mispronunciation, with how it sounded.
 4. Delivery: uptalk, vocal fry, robotic or glitchy spots, clicks, loudness or room changes, rushed numbers.
 5. Re-take list (exact sentences, in order of importance) and a keep list (5 best moments).
 
+## And then, as a free creator
+The checks above are strict; this part is not. With `be-practical-free-creator`, at least three ideas of your own for this film or the next: a scene, a line, a turn,
+a sound, a way to begin. Anything goes inside its four fences. Put it last, under `# My own ideas`.
+
 ## task: cut-audit
 ## Files in Drive to inspect
-- 720p review cut: <fill: Drive link>
+- The review cut in files under 9.5 MB (made with `scripts/cut_for_gemini.sh`, listed at the end of this request):
+  `whole_360p.mp4` to watch as the viewer, start to end; the 720p `part_N_from_MMSS.mp4` files to check details (give film
+  time; a part cut mid-sentence is the split, not a fault); `sound_full.mp3` for levels. Full cut: <fill: Drive link>
 - Narration: <fill: Drive link to narration.md>
 
 ## Specific checks requested
-Watch it in full as the viewer on a family TV, then as a phone viewer.
+First the skill `be-practical-ear-and-eye`, all passes, before you read the narration: how does it feel in full motion?
+Then watch it again as the viewer on a family TV, then as a phone viewer, for the points below.
 1. Any still over 1.5 s, hold over 5 s, a slide-deck look (cards, bullets, text over 15% of frame), or empty canvas.
 2. Every name, number, place and verb: does its picture land on its word? Drift over 100 ms between voice and
    picture?
@@ -78,6 +98,10 @@ Watch it in full as the viewer on a family TV, then as a phone viewer.
 4. Music too loud under the voice, sudden sound changes, dead silence.
 5. The first 60 seconds: would you keep watching? Where in the film would you leave?
 6. Return a fix list as a Claude Code spec: timestamp, what is wrong, the exact change.
+
+## And then, as a free creator
+The checks above are strict; this part is not. With `be-practical-free-creator`, at least three ideas of your own for this film or the next: a scene, a line, a turn,
+a sound, a way to begin. Anything goes inside its four fences. Put it last, under `# My own ideas`.
 
 ## task: analytics-audit
 ## Files in Drive to inspect
@@ -88,6 +112,10 @@ Watch it in full as the viewer on a family TV, then as a phone viewer.
    new, subscribers per film.
 2. Where viewers leave (timestamps) and why, from the film itself.
 3. Three changes for the next film, most valuable first.
+
+## And then, as a free creator
+The checks above are strict; this part is not. With `be-practical-free-creator`, at least three ideas of your own for this film or the next: a scene, a line, a turn,
+a sound, a way to begin. Anything goes inside its four fences. Put it last, under `# My own ideas`.
 
 ## task: media-scout
 ## Files in Drive to inspect
@@ -128,6 +156,20 @@ Make the three thumbnail images for this film (owner, 2 DEC: Gemini makes them, 
    `thumb_02_challenger_<word>.png`, `thumb_03_challenger_<word>.png`, and reply with their links.
 Claude removes the visible Gemini mark, checks every word and number, and exports 1280x720 JPG.
 
+## And then, as a free creator
+The checks above are strict; this part is not. With `be-practical-free-creator`, at least three ideas of your own for this film or the next: a scene, a line, a turn,
+a sound, a way to begin. Anything goes inside its four fences. Put it last, under `# My own ideas`.
+
+## task: creative
+## The film, so that you can think with us (blind listeners never see this part)
+Read `know-us` first. This film: <fill: what it is about, why now, our edge in one sentence, the feeling we want at the start, the middle and the end, title and thumbnails, what pictures we have, what is still open>
+
+## What this is
+A blank page for you as the second creative director (`be-practical-free-creator`). <fill: what is open: a film idea, a scene, a script, the whole channel>
+## Files in Drive
+- <fill: Drive links to whatever helps; you may open anything else in the film's folder, and any video on YouTube>
+Answer in your own shape and order; the numbered format at the end of this file does not apply here, only the front matter does (verdict: DONE).
+
 ## task: second-opinion
 ## Files in Drive to inspect
 - <fill: Drive links>
@@ -135,9 +177,8 @@ Claude removes the visible Gemini mark, checks every word and number, and export
 ## Specific checks requested
 1. <fill: the exact question>
 
-## How to answer (every task)
-Save the answer as `from_gemini.md` (a file or a Google Doc named from_gemini) at the `return_path` above. If you
-cannot write to Drive, email the whole answer instead, subject `[GEMINI-RESULT] <repo> <slug> <task_type>`.
+## How to answer (every task except creative, which is free in form)
+Save the answer as `from_gemini_<task_type>` (a file or a Google Doc) at the `return_path` above. Drive only: no email.
 Start with this front matter, then the sections:
 ```
 ---

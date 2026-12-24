@@ -1,0 +1,8 @@
+date,reviewer,film,forecast_0_30,real_0_30,forecast_1_00,real_1_00,forecast_exit,real_exit,exit_hit,note
+2026-12-22,Claude agent,grid-7pm,62,65,46,55,0:12-0:17,0:17-0:23,near,same passage (the 21 May date and time)
+2026-12-22,Claude agent,lch-prachand,64,54,48,43,0:08-0:13,0:16-0:21,miss,too kind; missed that the promise was already paid
+2026-12-22,Claude agent,tejas-kaveri,71,70,57,56,0:16-0:21,0:14-0:19,hit,ranked best of three correctly
+2026-12-22,Claude agent,ranking,,,,,C B A,C A B,one of three,not fully blind: agents load CLAUDE.md and it names these films
+2026-12-22,Gemini,grid-7pm,64,65,44,55,0:57-1:02,0:17-0:23,miss,
+2026-12-22,Gemini,lch-prachand,73,54,56,43,0:49-0:54,0:16-0:21,miss,ranked it first; it was last
+2026-12-22,Gemini,tejas-kaveri,71,70,50,56,0:34-0:39,0:14-0:19,miss,

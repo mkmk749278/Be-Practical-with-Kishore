@@ -13,6 +13,8 @@
 | 8 | 2 FEB | Bullet train: India building its own line | cracking, open | only once JR East or NHSRCL confirms the E5 for India; never "why can't it carry passengers" |
 | 9 | 9 FEB | MRI magnet | cracking | moved from #4 |
 | 10 | 16 FEB | open: chosen from films 1–9's numbers | – | |
+**22 DEC (owner): the Tejas Mk1A radar film (`tejas-radar`) goes in before #3; the rest follow in order.**
+**22 DEC, later (owner): a defence film on a bottleneck and where the mistake was made goes next: `navy-minesweeper`, before the rare earth sequel.**
 Weeks are a plan only: each film goes out at 11:00 AM IST once the last has peaked (§15.4). The board of missing parts
 lives inside the films; thumbnails don't share a template (Gemini: banner blindness). Dropped: cataract lens, penicillin,
 EV cell. Defence-first (5 DEC) is replaced by this list. Check: `review/gemini_second-opinion_check.md`.

@@ -22,6 +22,7 @@ image = (
     .apt_install("libx11-6", "libxrender1", "libxxf86vm1", "libxfixes3", "libxi6", "libxkbcommon0", "libsm6",
                  "libgl1", "libegl1", "libgomp1")
     .pip_install("bpy==5.2.2", "pillow==11.3.0")
+    .env({"NVIDIA_DRIVER_CAPABILITIES": "all"})  # graphics too, or OptiX finds no library (22 DEC)
     .add_local_dir(str(ROOT / "scripts" / "blender"), "/work/scripts/blender")
 )
 # the film's downloaded models and textures (scripts/fetch_3d_assets.py fetch puts them here on the runner; never in git)
@@ -49,7 +50,12 @@ def _render(script, shot, lo, hi, step, extra, gpu):
     return out
 
 
-@app.function(gpu="L4", timeout=6 * 3600)
+CHUNK = 60   # frames a container holds and returns at most
+
+
+# 23 DEC: one container rendered all 516 frames of a shot three times over; each time it was killed for memory while
+# returning the PNGs, and Modal started it from frame 0 (4 h, about $3). So: small chunks, and memory asked for openly.
+@app.function(gpu="L4", timeout=6 * 3600, memory=16384, max_containers=10)
 def render_l4(script: str, shot: str, lo: int, hi: int, step: int, extra: str):
     return _render(script, shot, lo, hi, step, extra, True)
 
@@ -60,7 +66,7 @@ def main(script: str, shot: str, frames: str, outdir: str, step: int = 1, shards
     # shards split the stepped frame list, so every shard stays on the same frame grid (1 DEC: shards starting on odd
     # frames broke the even-frame spacing of a step-2 render)
     want = list(range(lo, hi + 1, step))
-    size = -(-len(want) // shards)
+    size = min(CHUNK, -(-len(want) // shards))
     jobs = [(script, shot, c[0], c[-1], step, extra) for c in (want[i:i + size] for i in range(0, len(want), size))]
     out = pathlib.Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
@@ -70,7 +76,7 @@ def main(script: str, shot: str, frames: str, outdir: str, step: int = 1, shards
         for name, data in res.items():
             (out / name).write_bytes(data)
             total += 1
-    print(f"done: {total} frames in {time.time() - t:.0f} s wall, {len(jobs)} L4 containers")
+    print(f"done: {total} frames in {time.time() - t:.0f} s wall, {len(jobs)} chunks")
 
 
 # ---------------------------------------------------------------- a film's edit list in one run (brahmos-3d, 6 DEC)

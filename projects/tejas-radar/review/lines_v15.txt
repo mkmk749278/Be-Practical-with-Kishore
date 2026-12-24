@@ -1,0 +1,46 @@
+N001 | Open the nose of India's newest fighter, and you're looking at its eye.
+N002 | A flat round plate, packed with hundreds of tiny radios. And this one was designed in Israel.
+N003 | You'd think that's because we couldn't make one.
+N004 | But India had already built one. For this very jet. It's called Uttam, and it had already been tested in the air.
+N005 | So why isn't it in there?
+N006 | If that makes you a little angry, hold on to it. It's a fair question.
+N007 | Put yourself in the chair of the man running the factory. Whichever radar goes in, it goes in under your name.
+N008 | ---
+N009 | And you're already late. Your first jet was due more than a year ago. Not one has gone.
+N010 | You have eighty-three to build. About half were always going to get the Israeli radar. That was the plan. It's the other half you're deciding today. Those were meant for ours, right?
+N011 | And now your own people walk in with bad news. Ours isn't fully certified for this jet.
+N012 | Wait. Hadn't it already flown?
+N013 | It had. But flying a radar in air tests is one thing. Certifying it for this jet, with its missiles and its computers, is another.
+N014 | And there was one more problem. The Indian electronics that protect the jet from enemy missiles, its shield, weren't ready either.
+N015 | ---
+N016 | So two people come to your desk.
+N017 | The first is from D-R-D-O, whose people built Uttam. Our radar is good enough to build, he says. Give us a little more time to finish proving it in your jet. If the shield is late, buy only the shield from outside. But keep our radar.
+N018 | The second is from your own factory. For three years we've sat in meetings over this, he says, and every time the date has slipped. This could cost us another twelve to eighteen months.
+N019 | And outside your door, an Air Force is waiting. Nearly one in every three of its fighter squadrons is missing.
+N020 | In twenty twenty-five, the man who really sat in your chair was D K Sunil, the head of H-A-L. If we wait, he said, and the systems still aren't certified, we're left with no aircraft to hand over.
+N021 | And this is the part I didn't expect. He said the headquarters of D-R-D-O had given its own deadline. If ours isn't certified by the end of twenty twenty-four, you may go ahead without it. And that date had passed.
+N022 | So why not at least try that middle road, our radar with a bought shield? I looked for H-A-L's answer, and I couldn't find one.
+N023 | And there's one awkward fact on your desk. Your factory is reported to be helping make the Israeli radar already.
+N024 | Now you have to sign. Which one do you pick?
+N025 | ---
+N026 | H-A-L signed for the Israeli radar. In all eighty-three.
+N027 | It was the certain choice. The one that wouldn't keep anybody waiting.
+N028 | And then, everybody waited.
+N029 | The engines, which come from America, were late. But part of the trouble was sitting right there in the nose. The Israeli radar itself.
+N030 | A proven radar? Yes. But now it had to learn this jet, and this jet's missiles.
+N031 | You see, this flat plate never moves. Each tiny radio speaks a moment after its neighbour, and that's how the beam swings left and right. If that timing is off, your missile goes wrong.
+N032 | You can't prove that on a table. You fly, you test, you find a fault. Back it goes for new software, and you fly again. That's how Ravi K, who runs H-A-L now, described it.
+N033 | In December twenty twenty-six, the Air Force was reported ready to take its first few jets. Some points on that radar will still be put right afterwards. Which points? Nobody has said officially, and I won't guess in front of you.
+N034 | ---
+N035 | So was it the wrong decision?
+N036 | R K S Bhadauria once led the Indian Air Force, and he says yes. A bad decision. Our radar, he says, already gives more range than the one going in. And he feels H-A-L's larger interest was in the other one, the one it was helping make.
+N037 | But he's fair, too. It is a complex process, he said.
+N038 | You can see why they signed. A squadron that's missing can't guard anybody. And nobody can prove that ours would have come any faster, because the trial results aren't public.
+N039 | But the one they picked for being certain kept you waiting too. And at the end of all that waiting, the radar that got all that practice wasn't ours.
+N040 | So, knowing all this, would you still have signed for the same one?
+N041 | Either way, the next one matters. And is a next one coming? Yes. Ninety-seven more of these jets are on order, and the Defence Ministry's own review names Uttam for them. A Hyderabad company, Astra Microwave, has already won the work on its critical parts, the biggest order it has ever had.
+N042 | When? There's no honest date yet, so watch for two signs. First, a full squadron with the Israeli eye, which the Air Chief expects by the end of March twenty twenty-seven. Then, the first new jet with Uttam in its nose.
+N043 | And the next time somebody says India couldn't make this radar, you can tell him. We made it. Now give it what the Israeli one got. Time inside this jet.
+N044 | ---
+N045 | Subscribe if you want to be here the day Uttam goes into a new Tejas.
+N046 | This is Be Practical with Kishore. Stay practical.

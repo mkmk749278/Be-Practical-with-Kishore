@@ -30,7 +30,11 @@ for line in lines:
 
 from faster_whisper import WhisperModel
 m = WhisperModel(a.model, device="cpu", compute_type="int8")
-segs, info = m.transcribe(a.wav, language="en", word_timestamps=True, beam_size=5, vad_filter=False,
+# decoded here by ffmpeg: faster-whisper's own reader breaks with newer PyAV versions (24 DEC 2026)
+import numpy as np
+pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", a.wav, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                                   capture_output=True, check=True).stdout, np.float32)
+segs, info = m.transcribe(pcm, language="en", word_timestamps=True, beam_size=5, vad_filter=False,
                           initial_prompt=" ".join(lines[:a.prompt_lines]) or None)
 heard = [w for seg in segs for w in seg.words]
 H = [norm(w.word) for w in heard]; S = [norm(w["w"]) for w in words]

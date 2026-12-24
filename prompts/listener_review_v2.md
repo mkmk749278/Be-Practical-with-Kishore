@@ -1,3 +1,5 @@
+> **Superseded 22 DEC 2026 by `viewer_review_v3.md`** (feelings, exits, satisfaction, calibration). Kept as history.
+
 # Listener review, v2: two viewers who only hear the voice (owner, 10 DEC 2026; replaces `audience_review_v1.md`)
 
 **Why v2.** On 10 DEC the owner read narration v2 of `india-electronics-71-parts` and said the big failure was still

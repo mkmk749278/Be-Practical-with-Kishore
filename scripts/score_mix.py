@@ -302,6 +302,21 @@ def synth(name: str, seed: int, dur: float = 0) -> np.ndarray:
     if name == "steam_hiss":  # steam let go, 1.6 s
         n = int(1.6 * SR)
         return _band(rng.standard_normal(n), 2500, 11000) * _env(n, 0.02, 0.6) * 0.5
+    if name == "sonar":  # a soft sonar ping with its echoes (navy-minesweeper), 3 s
+        n = int(3.0 * SR)
+        t = np.arange(n) / SR
+        ping = np.sin(2 * np.pi * (1046 - 14 * t) * t) * _env(n, 0.008, 0.28)
+        for d, a in ((0.42, 0.35), (0.9, 0.18), (1.5, 0.08)):
+            k = int(d * SR)
+            ping[k:] += a * _low(ping[: n - k].copy(), 1400)
+        return ping * 0.6
+    if name == "ticks":  # a ship's clock, two soft ticks a second for `dur` (navy-minesweeper: the last ship as the clock)
+        n = int(dur * SR)
+        x = np.zeros(n)
+        for i, a in enumerate(np.arange(0, dur - 0.05, 0.5)):
+            m = min(int(0.05 * SR), n - int(a * SR))
+            x[int(a * SR): int(a * SR) + m] += _band(rng.standard_normal(m), 900 if i % 2 else 1300, 4200) * _env(m, 0.001, 0.012)
+        return x
     if name == "clang":  # a lighter metal hit (the shuttle at the end of the 1961 stroke)
         return synth("metal_slam", seed)[: int(1.5 * SR)] * 0.7
     if name == "whistle":  # a pressure cooker's whistle, 1.4 s
@@ -406,8 +421,14 @@ def main() -> None:
     frames = np.sqrt(np.mean(voice[: len(voice) // hop * hop, 0].reshape(-1, hop) ** 2, axis=1))
     speech = (20 * np.log10(frames + 1e-9) > -40).astype(float)
     speech = np.convolve(speech, np.ones(25), mode="same") > 0  # bridge gaps under 0.25 s
+    hold = int(float(score.get("duck_hold_s", 0)) * 100)  # a gap shorter than this keeps the music where it is: it must
+    # not jump up between two sentences (owner, 24 DEC, navy-minesweeper r02: "feeling like cuts rather than flow")
+    edges = np.flatnonzero(np.diff(np.concatenate([[1], speech.astype(int), [1]])))
+    for g0, g1 in zip(edges[::2], edges[1::2]):
+        if g1 - g0 < hold:
+            speech[g0:g1] = True
     duck_db = np.where(speech, float(score.get("duck_db", -11.0)), 0.0)  # score.json may set it (PLAYBOOK §12: −25 under the voice)
-    ramp = 50  # 0.5 s at 100 Hz
+    ramp = int(float(score.get("duck_ramp_s", 0.5)) * 100)  # 0.5 s at 100 Hz
     duck_db = np.convolve(np.pad(duck_db, ramp, mode="edge"), np.ones(ramp) / ramp, mode="same")[ramp:-ramp]
     duck = np.repeat(db(1) ** duck_db, hop)  # 10**(dB/20)
     duck = np.pad(duck, (0, max(0, n - len(duck))), mode="edge")[:n]

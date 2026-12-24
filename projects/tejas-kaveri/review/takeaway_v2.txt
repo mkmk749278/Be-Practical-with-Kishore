@@ -1,0 +1,92 @@
+Below are some questions, then the full narration of a YouTube video, exactly as it is spoken. Answer each question ONLY from the narration, as a viewer who heard it once. For each say ANSWERED, PARTLY or NOT ANSWERABLE, give the answer in one line in your own words, and quote the line that answers it. Do not use any outside knowledge; if the narration doesn't say it, it's NOT ANSWERABLE.
+
+QUESTIONS
+1. What exactly did the Air Force give, to whom, and to do what?
+2. How much push is the Kaveri short by, and what does that gap feel like in the film's comparison?
+3. Why can't the Kaveri simply be slid into the space where the American engine sits?
+4. What can a ground run and taxi trials prove, and what can't they?
+5. Has the Kaveri ever flown? Where and how?
+6. Why not just wait for the American engines? What does the film say about their delivery?
+7. Will the Kaveri replace the American engine in the Tejas? What is the film's honest answer?
+8. What date should the viewer watch, and why?
+
+--- NARRATION START ---
+This month, the Indian Air Force gave away one of its own fighter jets. You heard that right.
+Not to another country. To our own engine makers in Bengaluru, to fit India's own engine, the Kaveri.
+The Air Chief even said this Tejas might fly on it.
+But hold on. The Kaveri was reported at seventy two kilonewtons of push. The Tejas needs eighty three to eighty five.
+Roughly one push in every seven, missing. You'd notice that in any engine.
+So why would you put a short engine into a fighter jet? And can it really leave the ground?
+Come with me, and let's climb this the way the engineers will. One test at a time, from the hangar floor to the sky.
+
+Step one. The empty bay.
+If you open the back of a Tejas, you'll find a tunnel shaped for one engine. Today that engine is American. The G-E F four oh four.
+It's a fine engine, I'll give you that. The highest thrust version of its family, rated around eighty four kilonewtons.
+It's about four metres long, and it weighs a little over a thousand kilos. Every second, it swallows seventy kilos of air. That's about your own weight, gone in one breath.
+And you know what? It isn't only metal. A computer on board runs it, second by second. G-E calls it full authority digital control.
+Now imagine you slide the Kaveri into that same tunnel.
+You can't, not just like that. The Kaveri is a different machine. Different size, different weight, different mounting points.
+So the back of the jet itself has to change around it, the way you'd rebuild a cupboard for a new fridge. A different heart, with a different brain.
+Here's the one piece of luck. The Kaveri was drawn for this very jet. When the government sanctioned it in nineteen eighty nine, one of its two goals was to power the Tejas.
+If you were thirty years old that year, you're nearly seventy now. Your whole working life. That's how long this engine has waited for its jet.
+So what went wrong, you ask?
+The engine came up short on push. In two thousand eight, it was officially cut loose from the Tejas.
+For years after that, India tried to find a foreign partner to lift its power to what a fighter with a pilot needs. That never came through.
+So the jet went on with the American engine. And the Kaveri went looking for another way to prove itself.
+
+Step two. The ground run.
+The Tejas stays on the ground, and the Kaveri is lit inside it for the first time. If you stood beside it, you'd feel it in your chest.
+This step won't prove to you that the Kaveri can fly. It proves something smaller, and just as important.
+Does the air flowing into the jet suit the engine? Does the heat stay where it should? Do the pipes, the wires and the computers understand each other?
+See, you can think of it like this. An engine on a test stand is a student in a classroom. An engine inside a fighter is a student on his first day at work. You remember your first day at work, right? Nothing goes the way the book said.
+The Air Chief, Ashutosh Dixit, put it simply. This will give us so much data, he said, that we'll be able to go to the next stage.
+On a test stand, the engineers control everything. The air, the fuel, the load. Inside a jet, the jet decides, and you find out what you didn't know you didn't know.
+That's the real prize. Not one flight. Data.
+
+Now you're probably wondering. Has the Kaveri ever flown at all? You'd be surprised.
+It has. I was surprised too. Just not in a fighter.
+In November twenty ten, in Russia, a Kaveri took the place of one of the four engines on a big Il-seventy-six transport plane.
+It ran from take-off to landing, six thousand metres up.
+And this year, reports from Russia said a version without the afterburner had beaten the push it was expected to give, in high altitude trials.
+Forty six expected. Forty eight and a half, reported.
+That version, about forty nine kilonewtons, is meant for India's Ghaa-tuk, a stealth drone with no pilot inside. The military's own safety testers now have to study those results.
+So the engine has flown. What it has never done, as far as we know, is carry an Indian fighter.
+
+Step three. Taxi. And you'll like this one.
+Now the Tejas rolls out on its own wheels, pushed by its own engine, for the first time. Think about what you're watching there.
+Every turn, every brake, every push of the throttle is now the Kaveri's job. If you've ever driven a new car out of the showroom, you know that feeling. Careful. Slow. Listening to every sound.
+The Air Chief has set a target of one and a half years for this whole climb. Taxiing first. Then high speed taxiing.
+By the time this climb ends, the Kaveri programme will be nearly forty years old. Forty years for one engine? Yes. That's how hard this is.
+
+Step four. High speed taxi.
+This is where you'd see the jet race down the runway, fast, and still stay on the ground.
+It's as close to flying as you can get without flying. One hand on the throttle, ready to pull it all back.
+
+And step five. The sky.
+The Air Chief chose his words carefully. Perhaps, he said. If every flight safety requirement is met.
+So let me be honest with you about where the bar sits.
+Does one good test make an engine ready for the Air Force? No. That takes certification, and a long list of flights after the first one.
+Picture your car, fully loaded with the family, going up a steep ghat road, with one of every seven horses gone from the engine. It will climb. Just not with everything you packed.
+Wait. Then why not simply wait for the American engines?
+Because, as you'll see, we've been waiting.
+G-E is contracted to supply ninety nine engines for the Tejas, under a deal signed in twenty twenty one.
+And when did the first of those engines reach H-A-L? March twenty twenty five, about two years late.
+In April this year, H-A-L's chairman at the time said G-E had promised twenty engines between June and December.
+It has now delivered sixteen, with four more expected by the end of December.
+One engine that arrived in May developed a technical problem. And H-A-L has put penalties on G-E for the delays.
+And remember, the Air Force has ordered one hundred and eighty of these new jets.
+How many have reached it so far? Not one.
+In February, H-A-L said nine finished jets were standing, waiting for their engines. Picture that, if you can. Nine fighters, and nothing in their tails.
+Every one of them waits on a factory in another country. You'd call that renting, wouldn't you?
+
+So, can the Kaveri fly the Tejas? Here's what I think.
+Maybe. The Air Chief said perhaps, and that's the honest answer.
+Can it replace the American engine tomorrow? No. Not this one.
+But that was never the test.
+The test is whether India learns to put its own engine inside its own fighter, and live with what it finds. Every leak. Every hot spot. Every lesson you can only learn by doing it.
+An engine you own, even a weaker one, teaches you more than a stronger one you rent.
+If this climb is finished, the next Indian engine won't start at step one. It'll start at step five.
+Mark your calendar for June twenty twenty eight, when the year and a half runs out.
+Subscribe, and when this Tejas reaches step five, you'll be right there with me.
+This is Be Practical with Kishore. Stay practical.
+--- NARRATION END ---

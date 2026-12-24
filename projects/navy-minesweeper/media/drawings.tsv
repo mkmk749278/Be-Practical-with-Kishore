@@ -1,0 +1,27 @@
+# name	source clip	start	lift	speed
+dr_goa1	goa1	0	1	1
+dr_cookstall	cookstall	0	.8	1
+dr_flame	flame	0	.6	1
+dr_goldsea	goldsea	0	1	1
+dr_tanker	tanker	0	.9	1
+dr_gascarrier	gascarrier	0	.9	1
+dr_goldsea2	goldsea2	0	1	1.5
+dr_weld	weld	0	.55	1
+dr_jalebi	jalebi	2.8	.9	1.6
+dr_keys	keys	0	.8	1
+dr_walk	walk	0	1	1
+dr_seaset	seaset	0	.55	1.4
+dr_vizag	vizag	0	1	1
+dr_dusk	dusk	0	.6	1
+dr_clear	clear	0	1	1
+dr_busan2	busan2	0	.9	1
+dr_archive	archive	0	.7	1
+dr_paperstack	paperstack	0	1	1.3
+dr_burner	burner	0	1	1.6
+dr_milk	milk	0	1	1
+dr_marigold	marigold	0	.8	1.6
+dr_wedhands	wedhands	0	.9	1
+dr_binders	binders	0	.8	1.2
+dr_weld2	weld2	0	.55	1
+dr_cranes	cranes	0	.7	1.6
+dr_ocean	ocean	0	.85	1

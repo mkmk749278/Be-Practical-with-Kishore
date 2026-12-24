@@ -291,7 +291,7 @@ Three principles run through every step:
 | 11 | **720p review cut**, finished like the final | Drive `renders/`, `review.md` | our review (§13.1) clean |
 | 12 | **Independent viewer review** (§13.2) | `review_ack_rN.md` | **owner approves the cut** |
 | 13 | **4K master**, once | Drive `renders/` | |
-| 14 | **The package** from the lock (§15; thumbnails already made at step 3), the fresh-facts gate (§8), release | `youtube/`; Claude uploads Private and scheduled (§15.4) | owner picks the slot, checks Studio |
+| 14 | **The package** from the lock (§15; thumbnails already made at step 3), the fresh-facts gate (§8), release | `youtube/`; Claude uploads Private and scheduled (§15.4) | owner picks the slot, **turns Monetisation On**, checks Studio |
 
 Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-media`, `/review-cut`,
 `/parallel-render`, `/deliver`. Each film keeps `handoff.md` current: where it stands and the next steps in order.
@@ -484,6 +484,21 @@ famous name ("Vande Bharat: built in Bharat, all of it, right?"), let it stand a
 never "you're stupid", and the rest of the belief is honoured with proof. *Why:* the owner's ear: a belief the viewer
 holds is a stronger open loop than a fact they don't know yet.
 
+- **One man, one long conversation** (owner, 22 DEC 2026, after hearing the radar take: "every video feel like stranger to each… missing some feel of
+  human and natural"). When a story touches an earlier film, one passing line after 1:00 remembers it, at the place where a friend would say it, clear to someone who
+  has seen nothing: "We've talked about those jets before. Brand new, with nothing in their tails." Never a recap, never "watch our previous video"; a
+  short shot of the older film goes with it, and the end screen leads there. The line's facts are claims rows. Each film also has one real reaction
+  of Kishore's (a surprise, a dead end, a dry joke), never an invented memory, job, family or feeling: those come only from his own answers. *Why:* Gemini
+  watched eight of our items and read 875 comments: our replies are warmer and funnier than our films, only 18% of top comments speak to Kishore, and viewers join
+  Tejas and Arjun themselves (`projects/channel-research/2026-12-22/`). Nothing is promised as "next" unless it is locked (the carrier film promised a
+  submarine that never came next).
+
+- **The list is our continuity** (Claude as admin, 22 DEC 2026; `projects/channel-research/series_list.md`): each film ends by placing its part in one of three columns (can't make
+  yet; made, but waiting; working) or moving one. *Why:* it gives the viewer a clear answer at the end, a reason to return, and one story across the films.
+- **Continuity, interest and satisfaction are Claude's to solve** (owner, 22 DEC: "you need to use your creativity in this areas… treat yourself as admin"):
+  never send the owner questions for story material. Kishore's warmth comes from humour, the viewer's own life and honest research reactions; still no invented
+  memory, job or family (that would mislead viewers). The owner's gates stay.
+
 ### 6.2 Words and rhythm
 - **Simple, warm Indian English, English only** (owner, 2026-11-09): pay, money, heat, steel, crack; "about", "but",
   "so". A technical word only when it is the subject, said once with its plain meaning. Lakh, crore, rupees. One idea
@@ -505,9 +520,13 @@ holds is a stronger open loop than a fact they don't know yet.
 
 ### 6.3 Writing for Akash (Eleven v4)
 **Voice:** "Akash - Confident and Natural", Eleven v4, **Stability "Creative" (0.0), similarity 50%** (owner,
-2026-11-05; `config/voice.yaml`). Pace about 145–160 words a minute. The fact-checked `vo.txt` is the recording text.
+2026-11-05; `config/voice.yaml`). Pace: takes run at 172–182 words a minute (measured 22 DEC; the calm comes from the opened pauses, `tools/vo_pauses.py`). The fact-checked `vo.txt` is the recording text.
 - **No tags or brackets of any kind** (*why:* the owner's tests: voice tags changed the voice, emotion tags sounded
   synthetic, pause tags "not coming good"). The feeling comes from the writing.
+- **Open few silences** (owner, 24 DEC, same film): the take's own pauses (0.3-0.6 s) are the flow. Open one only
+  where the story turns: a chapter to about 1.3 s in all, a paragraph to about 0.7 s, the two or three big moments to
+  about 1.5 s; never between two sentences of one thought. *Why:* 80 silences (59 s) in a 184 words-a-minute take made quick speech, dead
+  stop, quick speech; the radar film had about half as much. `scripts/vo_reflow.py` changes silences later and moves the timing.
 - **Pauses from punctuation:** comma = breath, full stop = landing, em-dash = pivot, a blank line between blocks ≈ 1.2 s
   before a reveal, a one-word sentence = hard stop. **Never `...`** (measured: 0–0.16 s at 9 of 9).
 - **Stress:** CAPITALS on one word at most in a beat, 3–6 in a film.
@@ -580,6 +599,13 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
   (its first grid-7pm answer judged the raw take only). The enhanced take is used unless it is audibly worse.
   The enhanced WAV is 44.1 kHz 24-bit; the raw MP3 starts about 15 ms later (encoder priming), so re-time on the file
   the film uses.
+- **The A/B check is a script** (22 DEC 2026): `scripts/vo_ab_check.py RAW ENH sentences.json`; a voice window more than 8 dB down is lifted with
+  `tools/vo_level_fix.py` (volume only) and checked again.
+- **What the enhance does, tested** (24 DEC 2026, navy-minesweeper v5): Resemble redraws the whole voice; on a clean ElevenLabs take it changes tone by about 1 dB. **Use the soft setting** (`variants` = `soft:0:0.2:pause` in `modal-enhance.yml`): nearest the
+  raw take, joins only in the pauses, no jump in the "s" sounds. The owner could hardly tell it from the raw take and chose it for the feel; Gemini, blind, liked it by a hair. We enhance for the ear, never to get past an AI-voice detector.
+- **Gemini's hearing is tested, not assumed:** one of the three got only transcripts. Its sound letters must say how it listened (`ear-and-eye` §0); in doubt send a short file with hidden knocks and bells first.
+- **Modal out of credit** (22 DEC 2026, "exceeded its spend limit"): never raise the limit without the owner; `tools/enhance_cpu.py` runs the same enhance in the
+  session for free, about 5 minutes per minute of audio, in the background.
 - **Generate:** `scripts/vo_blocks.py projects/<slug>/vo.txt --prefix <xx> --title "<film>" --limit 9990`, then
   `scripts/eleven_tts.py --blocks … --outdir projects/<slug>/assets/vo` (MP3 44.1 kHz 192 kbps, the Creator plan's
   best). Credits: about 129,000 characters a month, reset on the 3rd; a 15-minute film is about 13,000. Check the balance
@@ -664,6 +690,14 @@ look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets
 - **No void** (owner, 2026-11-05): every model, specimen or blueprint sits on a physical base (a Cycles steel plate, a
   drafting grid on a desk, a satellite plate, the factory floor); documents share one surface, tilt, paper tone and
   shadow per film. Never open on an object in a void.
+- **No stock look; our own hand, or the real place** (owner, 24 DEC 2026: "refine visuals rather than using stock images,
+  own creativity, like drawing"; "3d maps views, to show real like"). Stock (Pixabay and the like) never shows as stock.
+  A home picture or a metaphor gets a drawing of our own, line by line on its word (minesweeper `parts/drawn.tsx`); only slow,
+  wide views may be stock redrawn (`scripts/ink_wash.py`): a filter on a stock idea is still a stock idea (Gemini, 24 DEC).
+  One medium per film, a new one next film. A real place gets a 3D fly-over from this year's satellite photo on true land heights
+  (`scripts/fetch_terrain.py`, `scripts/fly_over.py`: free, commercial, credited; Google Earth needs a signed-in desktop
+  browser). Real stays real: the Indian people, machine, hall and papers the film is about. *Why:* 84 s of the
+  minesweeper's r02 was stock any channel can use. Tag drawings DRAWN FROM FOOTAGE and any light we added.
 - **At least 85% of the runtime is moving footage or animation; at least a quarter is real-world grit.**
 - **Documentary camera grammar (owner, 1 DEC; Gemini's spec weighed):** shot scales alternate beat to beat, **wide real
   establishing → medium real Indian people at work → macro hardware detail**; the visual grammar changes every 15–25 s
@@ -740,6 +774,26 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
 - **Design from real photos first:** collect reference photos and drawings, contact-sheet them, write
   `design-reference.md` (element → reference → what to copy), then draw.
 
+### 10.1a The picture budget and engine v2 (owner, 12 DEC 2026: "most visuals are repeated… I'm not connected to visuals"; then "proceed as you recommended, but every video should feel different")
+- **Real Indian footage and real people at work for at least half the runtime;** our drawn plates (charts, maps,
+  cutaways) at most a quarter, never two back to back, always between real shots.
+- **No clip more than twice in a film,** and a second use shows a different moment of it. Check before every render:
+  run `python3 scripts/shot_mix.py projects/<slug>/remotion` (the shares and every repeat); a third use is a blocker.
+- **Every comparison gets its literal picture:** "a steep ghat road" is a real Indian hill road with vehicles on it, not
+  a drawn line (licensed stock first: Pixabay has Sikkim and Ladakh; vlogs are not licensed).
+- **Camera motion is one-way:** eased, monotonic pushes and turns; no swaying, ping-pong or reversing pan loops (sine
+  and cosine stay allowed for geometry, such as an orbit or an angle, not for a camera that drifts back and forth).
+- **Silent camera:** no whooshes or risers on moves and cuts; a sound only where something on screen moves (a flap
+  clicks, a pen draws).
+- **Motion check before the 4K:** every moving plate checked at 8 frames a second, not only the 1-a-second sheet.
+- **Engine v2 is a toolbox, never a template** (the owner's engine v2 spec, 12 DEC): moving treatments
+  for stills (push with depth, punch-in, loupe), a split-flap readout, a globe route with India's official boundary
+  (`scripts/world_geo.py`, `lib/remotion/map/worldGeo.ts`, d3-geo 3.1.1), engineering plates. **Each film picks
+  different pieces, and none is used two films running in the same role;** the dark blueprint palette is for the
+  drawn plates only, never the brand. *Why:* one film's tools become the next film's sameness (§5.2a).
+- *Why:* the tejas-kaveri r02 cut used 19 clips for 7 min 54 s (one hero shot eight times, three others five times
+  each) and drew the ghat-road comparison as a plain line; the owner, as a viewer, felt the loop and no connection.
+
 ### 10.2 Remotion
 - Every `remotion` and `@remotion/*` package pinned to one exact version (4.0.534); upgrade between films only.
 - 1920×1080 at 60 fps; 4K with `--scale=2`; review cuts at `--scale=2/3`.
@@ -762,6 +816,9 @@ frame read at 480p size. No dense HUD clutter: few, warm words in the narration'
   Haven, `scripts/blender/ph_assets.py`) with grime, an HDRI plus a hard key and a cool fill, thin haze so the key draws
   shafts, bevelled edges, depth of field, **keyframed** motion so motion blur works. Test four stills at 640 px first;
   render only the frames the cut uses.
+- **On Modal read the log's `device` line before paying for a full run.** *Why:* OptiX failed to start (22 DEC) and Cycles fell
+  back to the CPU without a word, 115 s a frame on a paid L4; on CUDA the same scene took 8 s. `use_gpu()` now stops
+  instead. Hundreds of small glowing faces: `emission_sampling = "NONE"`, or each one is sampled as a lamp.
 - AgX tone mapping for saturated glows; ambient occlusion only on hero close-ups; grain and vignette in the final pass.
   Labels pinned to 3D points: update the camera matrix before projecting.
 - Real models before procedural ones (Smithsonian, NASA, NIH 3D), licence logged; the viewer's own seat (the run up the
@@ -884,16 +941,16 @@ proxy does not restrict. The owner still sees every job and gets a notification 
 - **The two-way loop with Gemini (owner, 4 DEC 2026: "when Gemini is done, notify you; that's it"):** the session
   pushes the request with `scripts/gemini_handoff.sh push <slug> <task> --pr <N>`, N being its own open PR (open a
   draft PR for the branch first if there is none), and calls `subscribe_pr_activity` on that PR. `push` appends the
-  exact `notify_claude` job to the request. Gemini saves `from_gemini`, emails `[GEMINI-RESULT]` and queues that one job
+  exact `notify_claude` job to the request. Gemini saves `from_gemini_<task>` and queues that one job; if it forgets, the pool does it
   (the only job Gemini ever writes). The worker comments `@claude [GEMINI-RESULT] <repo> <slug> <task>` on PR N, and
   the comment wakes the same session, which runs `pull` and checks the reply (§13.3). No second Claude runs anywhere.
   *Why the job, not a watcher:* the worker has no `from_gemini` watcher; without the job nothing posts. Without `--pr`
-  the worker comments on the issue `[STUDIO-BRIDGE] <slug>` instead, which wakes nobody: the 10-minute check-in reads
-  it. The worker skips a second `notify_claude` for the same repo within 300 s, so the check-in also reads Gmail.
+  the worker comments on the issue `[STUDIO-BRIDGE] <slug>` instead, which wakes nobody: the check-in reads
+  it. The worker skips a second `notify_claude` for the same repo within 300 s, so the check-in also runs `pull`.
 - **A conversation, any session (owner, 4 DEC 2026: "Gemini can ask you something too; you both can decide some
   things"; sessions are new after every piece of work).** Gemini's message may be a result, a `QUESTION` or a
   `PROPOSAL` (GEMINI.md). The session answers with `scripts/gemini_handoff.sh reply <slug> <task> MSG.md --pr <N>`
-  (appends `## Claude's reply, round N` to the request, pushes it, prints the email to send), at most four rounds,
+  (appends `## Claude's reply, round N` to the request, pushes it; the pool gives it back to the same Gemini), at most four rounds,
   then the owner. Each `pull` keeps the earlier rounds as `review/gemini_<task>_r<k>.md`. Decided together:
   checks, sources, spans, fixes, the order of work; the creative last word stays Claude's and every owner gate the
   owner's. **Every session starts with `scripts/bridge_inbox.sh`**: a message whose session has ended waits there;
@@ -912,6 +969,10 @@ proxy does not restrict. The owner still sees every job and gets a notification 
   *Why (grid-7pm r02, 4 DEC):* an unpolished voice with a high crest factor drove the master limiter into clipping,
   and the AAC encode overshot on the clipped edges to +3.7 dBTP; with compression and a gentle limiter on the voice
   alone, r03 measured −14.1 LUFS and −2.4 dBTP after AAC.
+- **The music does not jump between sentences** (owner, 24 DEC, navy-minesweeper r02: "audio feeling like cuts rather
+  than flow"): it holds its level through any gap under about 1 s and rises slowly only at a real turn (`score.json`:
+  `duck_hold_s` 0.95, `duck_ramp_s` 1.2, `duck_db` about -7). *Why:* a 15 dB duck with 0.5 s ramps lifted the bed 9 dB in each of
+  about 80 opened gaps, so every sentence sounded edited.
 - **Music about 24 dB under the voice in speech, about 17 dB under in the pauses** (owner-approved chip r03 mix, measured
   1 DEC: voice −15.8 dB RMS in speech, music −40.1 dB under it, −33.2 dB in pauses), and it **shifts with the act
   turns** (one emotional bed per act, swelling into the payoffs, never dead air). History: 27 NOV moved to about 11 dB
@@ -968,7 +1029,17 @@ stand-ins, no tickers · no welcome, sting or title card before the outro · all
 pass · captions rebuilt after any timing change.
 
 ### 13.2 Independent reviews (owner, 2026-11-05; the listener panel v2, 10 DEC 2026)
-**The narration and every cut are judged by viewers who only hear the voice** (`prompts/listener_review_v2.md`).
+**The narration and every cut are judged by viewers who only hear the voice** (`prompts/viewer_review_v3.md`; v3, owner, 22 DEC 2026).
+**v3, why:** v2 listeners gave "keep watching 8" while half our real viewers leave by 1:00 and 12 in 100 reach the end. v3 asks
+for the feeling every 30 seconds, the exact exit lines, and **satisfaction**; it adds Arun, 34 (86% of the Kaveri film's viewers
+were 25 to 54), scores with anchors, and a calibration against our real curves (`projects/channel-research/viewer_calibration.csv`).
+Gate: aim for 8 in clarity, flow and satisfaction, never below the benchmark film (Kaveri: 7, 5 to 6, 6), and no exit named by two or more viewers left unanswered. The
+forecast of how many stay is compared with the curve at 7 days, never used as a gate. Where the text below differs, v3 wins.
+**Gemini runs every viewer round; Claude runs no viewer agents** (owner, 22 DEC: "you are wasting claude usage"; 14 Claude agents had just
+found what Gemini found alone). The method is CAIIB's listen-and-adjust: Gemini hears the text, edits it by line number, hears it again, up to
+three rounds, and returns the finished text (`prompts/gemini_skills/viewer-loop/SKILL.md`). `scripts/viewer_loop.py apply` puts the edits in and
+flags every changed number, name and attribution; Claude checks those against `claims.csv` (*why:* in CAIIB a High error was once Gemini's own
+wrong fact). Real curves go into the skill's table after every film. Gemini's mail trigger rests 15 to 20 min after a run and sweeps hourly.
 *Why (owner, 10 DEC):* narration v2 of the electronics film passed our reviews, yet the owner found the big failure
 still there: the film didn't connect with what the viewer already believes. Our sister course (`mkmk749278/caiib`)
 found the same on 7–8 DEC: reviews that read a script **with** its notes scored it 8, a real listener called it
@@ -981,8 +1052,7 @@ clumsy, and reviews of the spoken text alone scored it 5 and 4. Notes explain wh
   `research/audience_beliefs.md`, one from each camp, and says whether the film took it seriously and where it called
   him right or wrong (the connection test). They answer recall first ("what do I remember, in my own words"), then
   every jump, lost moment and scripted line with the quote, then scores. A third reader answers 4–8 takeaway
-  questions written from the plan beforehand, from the voice alone. Claude runs all three as fresh agents that open
-  only their pack; Gemini runs the two packs as the `narration-review` handoff (packs only). Claude does the content
+  questions written from the plan beforehand, from the voice alone. Gemini runs them all as the `narration-review` handoff (packs only). Claude does the content
   half: `claims_check.py`, every factual line mapped, a diff against the last approved `vo.txt` (nothing sourced or
   answering an objection lost; a rewrite never adds a fact). **Gate:** in all four listener answers clarity, flow and
   keep-watching ≥ 8 and the belief taken seriously; takeaway all but one answered; content clean; at most four
@@ -997,10 +1067,17 @@ clumsy, and reviews of the spoken text alone scored it 5 and 4. Notes explain wh
   timings and a rendered frame (*why:* of twelve points in one review, five were right, five had another cause, two
   were wrong). A reviewer's rewrite never adds a fact.
 
-### 13.3 The Gemini handoff: Drive bus, Gmail bell (owner, 2026-11-26)
-- **One open request at a time** (2026-12-01): Drive keeps one `handoff/to_gemini.md` per film, so a second push
-  overwrites a request Gemini hasn't answered; when two gates are due together, send one combined request. *Why:* the
-  grid film's media-scout request was nearly replaced by the narration review the same evening.
+### 13.3 The Gemini handoff: Drive bus, one shared pool (owner, 2026-11-26; pool 2026-12-22)
+- **One pool for all his Geminis (owner, 2026-12-22: "all gemini accounts work together… if gemini 1 reaches its limit it goes to
+  another").** Three Geminis share the requests of all his projects. The dispatcher (CAIIB repo, `tools/gemini/pool.py`, a GitHub
+  job there) reads only Drive: it finds a new `to_gemini*.md`, gives it to one free Gemini (ours is Gemini 2 first), and moves it to
+  the next after 35 min without a start or 90 min without an answer. The phone worker starts the dispatcher when a request is new.
+  **So we send no email:** Drive has no lock, and an email would put a second Gemini on the same job. What this changes for us:
+  - Each task has its own files, `to_gemini_<task>.md` and `from_gemini_<task>`: several can be open at once and none overwrites
+    another (*why:* the old single file nearly lost the grid film's media-scout on 1 DEC, and blurred which answer was for which).
+  - **Any Gemini may get our job, one that never saw this channel.** So a request must stand alone: every file by link, no "as
+    before" or "your skill". `push` puts the current `GEMINI.md` and the viewer-loop skill in Drive each time and the request names them
+    (*why:* the Drive copy had stayed at 2 DEC, missing three weeks of rules).
 The owner's Gemini workspace agent (account memory, the three custom skills, Drive, YouTube search, live web, and it
 can listen to audio and watch video) does the **first pass** at nine gates, so the Claude session spends its usage
 on building, not on reading and watching. *Why:* the owner asked to "make films better, simpler, more optimised and
@@ -1018,29 +1095,35 @@ Lyria music are not audits and stay).
 | Step 6 audio, before the owner's approval | `audio-audit` | the owner listening for faults alone |
 | Step 11–12, every 720p cut | `cut-audit` | the no-repo viewer session (§13.2); that session is the fallback |
 | Release −24 h | `fresh-facts` | part of the fresh-facts gate (we still run it) |
+| Any time an idea is open: a film, a scene, a script, the channel | `creative` | nothing: a blank page for Gemini as second creative director |
 | Studio at 24 h / 7 d / 28 d | `analytics-audit` | the session reading Studio screenshots |
 
+**Strict on quality, free in creativity (owner, 24 DEC 2026: "we have to use gemini fully than restricted with skill… for quality we have to
+restrict, but for creativity… no need").** Two skills carry it (`prompts/gemini_skills/`): `ear-and-eye` (the audio and cut audits start by feeling the film with
+the naked ear and eye in full motion, before any checklist) and `free-creator` (every review ends with Gemini's own ideas, scripts and scenes; `creative` is
+only that). A third, `know-us`, tells it what we cover, for whom, every film's numbers and the owner's wishes, and each creative request says what this film is and wants (owner, 24 DEC: "if it knows
+it might think differently"); only the blind listeners are kept blind. Refresh its film table after every release. Its fences are four: facts, honest pictures, respect, the owner's gates. *Why:* the owner's ear found "cuts rather than flow" in a mix both
+of us had passed on numbers, and Gemini's first free letter changed the minesweeper's pictures the same hour. We take an idea or say why not in the check file;
+an unread idea is a wasted one.
+
 **The loop:**
-1. `scripts/gemini_handoff.sh new <slug> <task>` writes `projects/<slug>/handoff/to_gemini.md` from
+1. `scripts/gemini_handoff.sh new <slug> <task>` writes `projects/<slug>/handoff/to_gemini_<task>.md` from
    `prompts/gemini_handoff.md`; fill every `<fill: …>` line with Drive view links (takes, cut, narration, claims are
    in Drive already, §14.3), and add this film's own checks.
 2. `scripts/gemini_handoff.sh push <slug> <task> [--attach FILE …]` lints it (no placeholders, secrets or email
-   addresses), uploads it to `Creator/English/<slug>/handoff/to_gemini.md` and prints the wake-up email.
-3. The session sends that email with the **Gmail connector** (`send_message`, plain text, to the owner's own Gmail:
-   the account the connector is signed in to; the address is never written in the repo). Subject
-   `[GEMINI-HANDOFF] <repo> <slug> <task>`. Gemini Spark's Gmail monitor wakes on it; a twice-daily scheduled check
-   is the backup. **Then carry on with other work; never poll or wait.**
-4. At the start of the next step: `scripts/gemini_handoff.sh pull <slug>` saves the newest reply newer than the
-   request to `projects/<slug>/review/gemini_<task>.md` (a Google Doc reply is exported and un-escaped). Exit 4 = no
-   reply yet: read the issue `[STUDIO-BRIDGE] <slug>` and its comments (the bridge posts `@claude [GEMINI-RESULT]`
-   there once `from_gemini` is saved, §11.1), then search Gmail for `subject:"[GEMINI-RESULT]" <slug>` (Gemini's
-   fallback when it cannot write to Drive); if none, tell the owner in one line and use the fallback review.
+   addresses) and uploads it to `Creator/English/<slug>/handoff/to_gemini_<task>.md` with the current `GEMINI.md` and skills.
+   **A cut goes as small files** (22 DEC 2026: Gemini downloads at most 10 MB a file from Drive, so our 186 MB cut came back as a
+   QUESTION): `scripts/cut_for_gemini.sh CUT OUTDIR` (about 4 min), then `push … --attach OUTDIR/*`. Never an unlisted YouTube upload for a review.
+3. Nothing to send. The pool gives it out within about 5 minutes; if the phone is off, at its hourly round (17 past).
+   `status <slug>` shows which Gemini holds it. **Carry on with other work; never poll or wait.** One check-in after 40 min.
+4. When the PR comment arrives (or at the check-in): `scripts/gemini_handoff.sh pull <slug> <task>` saves the answer newer than
+   that task's request to `projects/<slug>/review/gemini_<task>.md` (a Google Doc is exported and un-escaped). Exit 4 = none
+   yet: `status`; after four silent tries the pool itself reports it, then tell the owner in one line and use the fallback review.
 5. Check every point (§13.2 "outside notes are leads"): `review/gemini_<task>_check.md`, CONFIRMED / PARTLY / NOT
    CONFIRMED with the evidence, then fix. A Gemini fact is a lead until its primary source is opened by us.
 - **Hard stops:** no 4K master before the Gemini cut audit is checked and the owner approves the cut; no audio sent
   for approval with an unchecked audio audit; Gemini never writes to the repo or decides a gate.
-- The owner's one-time Gemini setup (the Spark Gmail monitor and its standing instructions) is in the owner's
-  Gemini, not in git.
+- Each Gemini's own triggers (its email from the dispatcher, an hourly look at its list) live in the owner's Geminis, not in git.
 - *Tested 2026-11-26:* the Gmail monitor fired the minute the email arrived and the answer was right (it quoted the
   check word from the attached file). Two lessons: an unattended run stops at Gemini's "create files in Drive?"
   prompt unless Drive is set to always allowed in Gemini's app permissions (the owner set it); and a 5-hour usage
@@ -1076,7 +1159,10 @@ Lyria music are not audits and stay).
   first, its seconds per frame × frames = the cost, written in the handoff before the full run; **at most 10 GPUs at once
   across every running job** (the Starter plan's cap: 4 DEC, two hero renders at 8 shards each plus a bench asked for 17,
   Modal emailed "You have reached your GPU limit" and queued the rest; no charge, only delay), so the `shards` of all
-  jobs in flight add up to 10 or fewer; a shot that would
+  jobs in flight add up to 10 or fewer. **Always split a hero (default 10; a chunk is at most 60 frames):** ten GPUs for
+  six minutes cost the same as one for an hour. *Why (23 DEC):* the minesweeper's hull layers ran on one GPU, finished
+  all 516 frames three times and was killed for memory each time while returning them, unseen for 4 hours (about $3).
+  **A hero not back in twice its estimate: read what the job is doing, don't wait.** A shot that would
   pass about $2 moves to Eevee or Three.js. The 4K master on CPU (the 720p course lesson cost $0.09; 4K at 60 fps is
   about 18× the pixels a second, so about $1–3). Budget per film: heroes ≤ $10, master ≤ $5, retries ≤ $5. Anything
   that would cross the free credit stops and goes to the owner.
@@ -1160,7 +1246,7 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   `thumbnail` handoff (or the owner pastes the same prompt in the Gemini app); Gemini saves them in Drive
   `<slug>/thumbnails/`; Claude checks them against the plan, removes Gemini's visible sparkle mark (inpaint on flat
   backgrounds, reverse alpha-blend on busy ones: the mark is white at about 30% opacity, about 48 px, centred near
-  1256,648 on a 1376×768 image), crops to 16:9, exports 1280×720 JPG and runs `thumb_feed.py`. `scripts/thumb_finish.py IN.png OUT.jpg` does it: it unblends the measured mark (`config/gemini_mark_alpha.png`, about 28% white) at that fixed place, then fills a thin rim. *Why (02 DEC 2026, 27 images):* the mark never moved, but brightness detection missed it on pale floors and walls; one image had no mark, and unblending a missing mark leaves a dark star, so look at every corner at 100% and pass `--keep` for an image without one. **Brief Gemini for urgency, not safety (owner, 2 DEC 2026):** a first refresh set asked for calm, bright, generic, unmarked scenes and the owner rejected all 15 as weak; the second, where Gemini planned each for click-through inside the hard lines only, was approved. The winners (Tejas 57k, Arjun 18k, carrier 31k) share the failure in the frame, night or glow light, the famous Indian machine with its markings, a glowing callout on the missing part and 2–4 words that state the contradiction. Still check each image: Gemini drew an unofficial India outline and a broken-rail claim the facts couldn't support. **Limits that still
+  1256,648 on a 1376×768 image), crops to 16:9, exports 1280×720 JPG and runs `thumb_feed.py`. `scripts/thumb_finish.py IN.png OUT.jpg` does it (**look for the mark first:** on 22 DEC 2026 three 2560×1440 images had a smaller mark nearer the corner, so the usual place left a dark star and missed the mark; pass `--at 2447,1327,46`): it unblends the measured mark (`config/gemini_mark_alpha.png`, about 28% white) at that fixed place, then fills a thin rim. *Why (02 DEC 2026, 27 images):* the mark never moved, but brightness detection missed it on pale floors and walls; one image had no mark, and unblending a missing mark leaves a dark star, so look at every corner at 100% and pass `--keep` for an image without one. **Brief Gemini for urgency, not safety (owner, 2 DEC 2026):** a first refresh set asked for calm, bright, generic, unmarked scenes and the owner rejected all 15 as weak; the second, where Gemini planned each for click-through inside the hard lines only, was approved. The winners (Tejas 57k, Arjun 18k, carrier 31k) share the failure in the frame, night or glow light, the famous Indian machine with its markings, a glowing callout on the missing part and 2–4 words that state the contradiction. Still check each image: Gemini drew an unofficial India outline and a broken-rail claim the facts couldn't support. **Limits that still
   hold:** the film itself stays free of AI images and video (§11), so the upload's AI answer stays No; a thumbnail shows a
   generic scene, never a named real plant, place or person made to look real, nor an event that didn't happen; every
   number on it is a `claims.csv` row with its honesty label (e.g. "EXCHANGE PRICE"); the film's first frame shows the
@@ -1180,6 +1266,15 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   --publish-at <slot>` uploads it Private and scheduled, with title, description and chapters, tags, our SRT, the
   playlist, the main thumbnail and the AI-use answer No; it writes `youtube/upload.json`. The API can't do Test &
   Compare, the end screen or pinning, so the owner does those in Studio (the chat gives the click-to-copy text).
+- **Monetisation ON before every film goes public (owner, 23 DEC 2026: "We are here to earn money right").** The YouTube
+  API has no monetisation setting, and Studio's upload defaults only reach uploads made in a browser (Help 2660027), so
+  every film we upload arrives with it **Off**. Right after the upload, Claude's **first** request to the owner is:
+  Studio app → the video → Edit → Monetisation → On → Save (Help 94522). Claude asks for his "on", writes it with the time in
+  `handoff.md`, and asks again before the slot if it is missing; no film is called ready or released without it.
+  Switching it on is not a package change: do it even during a frozen wave. *Why:* tejas-radar went public Off because
+  this step was in no list, and views before the switch earn nothing.
+  **Mid-roll ads need 8:00 or more** (Help 6175006): from 8:00, turn them on too, at chapter breaks; a shorter film
+  carries only the ads around it. Say this trade at the plan when choosing the length, but never pad a film to reach it.
 - **When it is ready (owner, 2026-11-23: "don't commit a time"):** a film goes up when it passes, usually 3–5 days
   after the last (10, 13, 17, 22 NOV); the owner picks the day. **The slot: 10:30–11:30 AM IST** (owner, 5 DEC 2026).
   *Why:* of 14 long films, the seven released 10:30 AM–4:45 PM IST have a median of about 17,000 views, the seven
@@ -1187,7 +1282,7 @@ draws the viewers who stay. Misleading packaging is against the rules and costs 
   3 hours, then nothing overnight while our 65+ family-TV viewers slept (`projects/channel-research/2026-12-05/`).
   No Short goes public in the 3 hours before a long film. Upload and schedule as soon as the final passes;
   45 minutes ahead at the least (4K60 processing can take hours; under 3 hours is a risk).
-- **Before the slot:** the fresh-facts gate (§8) done and logged; Content ID and ad-suitability checks finished; the
+- **Before the slot:** **Monetisation On, confirmed by the owner**; the fresh-facts gate (§8) done and logged; Content ID and ad-suitability checks finished; the
   AI-use answer (§8); title, thumbnail and challengers in Test & Compare; description and chapters; the film's playlist
   (§1); cards and **an end screen pointing at the most related film** (the same machine, supplier or bottleneck), then
   the playlist; our SRT. *Why:* nearly every viewer is new; the next click is how they come back.

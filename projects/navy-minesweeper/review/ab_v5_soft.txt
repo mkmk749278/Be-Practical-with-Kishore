@@ -1,0 +1,14 @@
+offset near     0 s: -1 ms, match 0.770
+offset near   202 s: +0 ms, match 0.782
+offset near   344 s: +0 ms, match 0.794
+length 404.04 -> 404.04 s
+median level change +1.5 dB; band balance against it:
+     60-  250 Hz +0.3 dB
+    250- 2000 Hz -0.1 dB
+   2000- 6000 Hz -0.3 dB
+   6000-10000 Hz +0.1 dB
+  10000-16000 Hz +0.1 dB
+  16000-20000 Hz +44.6 dB
+noise in the pauses under the voice: raw 58 dB, enhanced 63 dB
+whole voice: 0 windows of 0.1 s over 8 dB
+s, f, th sounds (5-12 kHz): 0 windows of 0.1 s over 8 dB

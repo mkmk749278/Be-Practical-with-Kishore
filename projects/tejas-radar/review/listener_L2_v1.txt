@@ -1,0 +1,110 @@
+I am Venkatesh, 58, a former bank officer from Coimbatore; I now live with my son's family in Dubai. I watch YouTube in the evening on the family TV in the living room; my wife or son is often in the room. My English is good but it is not my first language, and I keep the English subtitles on. YouTube recommended this video, titled "India Built a Tejas Radar. Why Fly Israel's?", and I clicked it.
+
+What I already believe about this, before I press play: "HAL took the Israeli radar because buying from abroad is easier for them. Good Indian work is always pushed aside like this."
+
+Below is the full narration of the video, exactly as the voice says it, read by an Indian English voice. Read it AS ME: hearing it once, at normal speed, unable to rewind, with no picture to help. Do not act as a critic, editor or expert. React as me.
+
+--- NARRATION START ---
+Open the nose of India's newest fighter, and you're looking at its eye.
+A flat round plate, packed with hundreds of tiny radios. And this one was designed in Israel.
+Fair enough, you'd think. A fighter radar is a hard thing to make, so you buy one.
+But India had already built one. For this very jet. It's called Uttam, and it had already been tested in the air.
+So one eye was ours, one was theirs, and there's only one nose.
+Before you get angry with anybody, sit down for a minute. There's a chair here, a sheet of paper, and a pen.
+The jet is yours to build now. Whichever radar goes in, it goes in under your name.
+Which one do you sign for?
+
+You'd want to know how the thing sees, first.
+An older radar is a man with a torch. To look left, he has to turn.
+The plate in front of you doesn't turn. It never moves at all, and still its beam can jump from one side of the sky to the other.
+How? You've seen a village tank early in the morning, the water dead flat. Now put twenty people along its edge, each holding a pebble.
+If they all let go together, one long ripple travels straight out.
+But let the first man drop his, then the next, then the next, quickly down the line. The ripple goes out at a slant.
+Nobody moved his feet. Only the timing changed.
+That's the whole trick. Hundreds of little radios, each speaking a tiny moment after its neighbour, and the beam swings wherever the pilot needs it.
+What does that buy you? It scans faster. It follows several aircraft at once. And it's harder to jam.
+
+You'd pay for that trick, though. Every one of those radios runs hot.
+Engineers fight to keep them under eighty degrees, cooler than the tea boiling in your kitchen. So liquid has to flow behind that plate the whole time it's working.
+And where do you put the cooling plant? If you've ever looked inside a fighter, you know there's hardly any room.
+Then there's the software. And the missiles, which have to trust whatever this eye tells them.
+So you're never just swapping a plate. Change the eye, and you're touching the whole head.
+Keep that in mind. It comes back.
+
+Now, your chair. The year is twenty twenty-five, and you run H-A-L, the company that builds the Tejas.
+You're already late. The first of these jets was due in February of last year, and not one has gone.
+The plan on your desk was a sensible one. Forty jets with the Israeli radar, then ours, from the forty-first onwards. Your own company had told its investors so.
+But the forty-first jet is coming closer, and the certificate isn't.
+And without that certificate, what do you have? A brilliant radar on a bench.
+It isn't coming alone, either. An Indian electronic warfare system, the part that protects the jet from enemy radars and missiles, is meant to go in with it. That one isn't certified either.
+
+Imagine two people in front of your table. Both of them are ours.
+One is from D-R-D-O, whose people built Uttam. His officials have said it plainly. The radar was cleared for production back in twenty twenty-three. Give us a little more time. And if our warfare system is late, put our radar in with an imported one for now.
+That's a fair offer.
+The other is from your own factory. For three years there have been meetings, he says, and for three years the date has slipped.
+The man who really sat in your chair was D K Sunil. If we wait, he said, and the systems still aren't certified, we're left with no aircraft to hand over.
+And he said D-R-D-O's own headquarters had given a directive a year earlier. If it isn't certified by the end of the year, H-A-L may go ahead.
+That's fair too.
+And behind them both stands an Air Force that's running short. Twenty-nine fighter squadrons today. It's meant to have forty-two.
+Nobody in this room is a villain. That's what makes it hard.
+So take the pen. Go on. What did you write?
+
+Whatever it was, keep it to yourself for now.
+H-A-L signed for the Israeli radar. Not for forty jets. For the whole first order.
+And with that, the hard part should have been over. The certain choice was made, so the jets could go.
+They didn't go. Why not?
+American engines came late, and we've told you that story. But part of the trouble was sitting right there in the nose.
+The Israeli radar itself.
+You could call it a finished product. It just wasn't finished with this jet. Remember the whole head? The radar had to learn to work with this aircraft and its missiles.
+So the work became a circle. H-A-L's present chairman has described it. Fly the jet. Test the radar. Find a fault. Send it back for new software. Load it, and fly again.
+And again.
+This September, he put it at ninety to ninety-five percent done. If you've ever built a house, you know how long that last five percent can take.
+
+Then, this month, some good news. The Air Force is reported ready to accept the jet.
+But there's a catch, two people who know the matter told a news site, ThePrint. The Air Force has made limited concessions on how the Israeli radar works.
+In plain words, it takes the jets now, and those points get put right after the first few arrive.
+Which points, you ask? Nobody has said officially. I don't know, and I won't guess in front of you.
+
+Now you know something the man in that chair couldn't. The certain road had a long queue on it too.
+So was it the wrong road?
+R K S Bhadauria says yes, and he once led the Indian Air Force. A bad decision, to my mind, he called it last month. The aircraft got delayed in any case.
+He says our radar already gives more range than the one going in. And he's blunt about the reason. H-A-L was already co-producing the other radar, and he feels that was its larger interest.
+That's a serious charge, so hear the answer with the same ear. The reason H-A-L's chairman gave was the missing certificate. When the jets are late, he said, the risk becomes ours.
+And there's one thing neither man can show you. If our radar had gone in, would it have gone round that same circle? Fly, fault, fix, fly? Maybe for longer. Maybe not.
+The trial results aren't public, so nobody outside can settle it for you.
+
+And Uttam? Did its story end in that room? No.
+Ninety-seven more of these jets are on order, and this time the Defence Ministry's own review names our radar.
+And in July, a company in Hyderabad called Astra Microwave won about two thousand two hundred crore rupees of work on its critical parts. It's the biggest single order in that company's history.
+So the eye that missed the first jets is being made for the next ones.
+Watch the end of March. By then, the Air Chief expects his first squadron of the new Tejas.
+
+And here's your sheet of paper again. Same chair, same pen.
+Wait for ours, and perhaps keep the Air Force waiting longer. Or take theirs, and look after two different radars in one family of jets for years.
+A borrowed eye will get you through tonight. Your own takes years, and it only learns by looking.
+Subscribe, and the day an Indian eye goes into a new Tejas, we'll open that nose together.
+So which one did you sign for? And would you sign it again?
+This is Be Practical with Kishore. Stay practical.
+--- NARRATION END ---
+
+Tell me honestly, quoting the exact lines:
+
+1. The first 30 seconds: did it give me what the title promised, and would I stay? If not, the line where I'd reach for the remote.
+
+2. After watching once, what do I actually remember? Write it in my own words, as I would tell my son or a friend tonight, without looking back. Then say what is fuzzy.
+
+3. My belief: did the video take what I believed seriously? Where did it say I was right, and where wrong? Did I feel respected, talked down to, mocked or flattered? Would I accept the correction from this man? Quote the lines.
+
+4. Does it feel like one story, or points stuck together? Every place where I'd think "wait, why are we talking about this now?": quote the line where the jump happens.
+
+5. Where would I get lost? A word not explained, a name not introduced, too many numbers together, a number I can't picture, a count that doesn't match, a reason not given. Quote the line.
+
+6. Where does it sound scripted, robotic, choppy, repetitive, like a news reader or a YouTuber, or like a lecture? Any stretched word or pause that sounds put on? Quote the lines.
+
+7. The places where the narrator talks to me directly or asks me a question: do they draw me in or break the flow? Which to keep, which to drop?
+
+8. For each place in 3 to 6, say how he could put it better: the idea, in one or two sentences of simple spoken Indian English. Use only facts already in the narration.
+
+9. Scores out of 10: clarity, flow, how likely I am to keep watching to the end, how much I trust him. Would I subscribe after this? Why or why not?
+
+Be blunt. Praise only what truly works. Do not rewrite the whole script.

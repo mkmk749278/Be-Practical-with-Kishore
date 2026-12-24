@@ -1,0 +1,68 @@
+[
+ {
+  "topic": "zorawar tank",
+  "error": "'NoneType' object has no attribute 'groups'"
+ },
+ {
+  "topic": "sarvam ai india",
+  "demand_per_day": 679740,
+  "supply": 50,
+  "supply_long": 20,
+  "vacuum": 13594,
+  "small_lift": 1.64,
+  "small_n": 36,
+  "hardware_titles": 0,
+  "top": [
+   {
+    "title": "Is this all just hypocrisy?😡 #shorts",
+    "channel": "Think With Yash",
+    "views": 3714585,
+    "per_day": 612667,
+    "minutes": 2.2,
+    "subs": 1370000,
+    "lift": 2.71,
+    "age_days": 6.1
+   },
+   {
+    "title": "Who is actually winning the AI race? #AI #TechNews #Innovation",
+    "channel": "RiseLedger",
+    "views": 133532,
+    "per_day": 32705,
+    "minutes": 2.5,
+    "subs": 472,
+    "lift": 282.91,
+    "age_days": 4.1
+   },
+   {
+    "title": "India's AI Is F*cked And Everyone Is Laughing",
+    "channel": "Siddharth Chopra",
+    "views": 78255,
+    "per_day": 6538,
+    "minutes": 21.9,
+    "subs": 61100,
+    "lift": 1.28,
+    "age_days": 12.0
+   },
+   {
+    "title": "BREAKING: ShareChat's Founders Built Taara - The Humanoid Robot the Indian Army Just Showcased",
+    "channel": "AIM Network",
+    "views": 33154,
+    "per_day": 4784,
+    "minutes": 5.7,
+    "subs": 387000,
+    "lift": 0.09,
+    "age_days": 6.9
+   },
+   {
+    "title": "India funded 12 teams to build its own AI. Eleven have models, but who's using them?",
+    "channel": "ThePrint",
+    "views": 25077,
+    "per_day": 4010,
+    "minutes": 9.7,
+    "subs": 3020000,
+    "lift": 0.01,
+    "age_days": 6.3
+   }
+  ]
+ }
+]

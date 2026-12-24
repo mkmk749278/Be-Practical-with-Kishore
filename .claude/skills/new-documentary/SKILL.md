@@ -36,5 +36,6 @@ reviews). Every step has a creative question; never stop at the obvious answer. 
 12. **Independent viewer review** (PLAYBOOK §13.3) → fixes → `review_ack_rN.md`. **[owner approves the cut]**
 13. **4K master** once → Drive.
 14. **The package** (`/deliver`): the thumbnails made at step 3 (refreshed only if the film changed), title,
-   description, chapters, SRT; the fresh-facts gate; Claude uploads Private and scheduled.
+   description, chapters, SRT; the fresh-facts gate; Claude uploads Private and scheduled;
+    **the owner turns Monetisation On before the slot** (PLAYBOOK §15.4: every upload arrives Off).
 After each film: change the playbook rule each lesson belongs to, with its reason.

@@ -1,0 +1,155 @@
+{
+ "_why": "Synthesized cues only (score_mix.py): a sonar ping for the sea, her clock ticking until it stops, a stamp for \"no\". Ids 1-based; clock spans follow the ShipClock shots.",
+ "cues": [
+  {
+   "at": "s:1+0.3",
+   "sfx": "sonar",
+   "gain_db": -31
+  },
+  {
+   "at": "s:4",
+   "sfx": "impact_low",
+   "gain_db": -31
+  },
+  {
+   "at": "w:12:narrow",
+   "sfx": "sonar",
+   "gain_db": -34
+  },
+  {
+   "at": "s:22",
+   "sfx": "impact_low",
+   "gain_db": -30
+  },
+  {
+   "at": "w:27:turn",
+   "sfx": "glint",
+   "gain_db": -38
+  },
+  {
+   "at": "w:32:ordinary",
+   "sfx": "impact_low",
+   "gain_db": -30
+  },
+  {
+   "at": "s:35-0.35",
+   "sfx": "stamp",
+   "gain_db": -36
+  },
+  {
+   "at": "w:35:shock",
+   "sfx": "impact_low",
+   "gain_db": -27
+  },
+  {
+   "at": "s:39-0.6",
+   "sfx": "whoosh",
+   "gain_db": -43
+  },
+  {
+   "at": "s:43-0.467",
+   "sfx": "ticks",
+   "gain_db": -33,
+   "to": "s:45-0.53"
+  },
+  {
+   "at": "w:48:nothing",
+   "sfx": "stamp",
+   "gain_db": -34
+  },
+  {
+   "at": "s:54-0.567",
+   "sfx": "ticks",
+   "gain_db": -34,
+   "to": "s:55-0.33"
+  },
+  {
+   "at": "w:55:called",
+   "sfx": "stamp",
+   "gain_db": -34
+  },
+  {
+   "at": "s:59-0.567",
+   "sfx": "ticks",
+   "gain_db": -34,
+   "to": "s:60-0.33"
+  },
+  {
+   "at": "s:68-0.567",
+   "sfx": "ticks",
+   "gain_db": -34,
+   "to": "s:69-0.33"
+  },
+  {
+   "at": "w:77:ended",
+   "sfx": "stamp",
+   "gain_db": -33
+  },
+  {
+   "at": "s:78-0.633",
+   "sfx": "ticks",
+   "gain_db": -31,
+   "to": "w:78:stops"
+  },
+  {
+   "at": "w:97:right",
+   "sfx": "impact_low",
+   "gain_db": -31
+  },
+  {
+   "at": "w:103:twenty",
+   "sfx": "whoosh",
+   "gain_db": -41
+  },
+  {
+   "at": "w:106:eightyseven",
+   "sfx": "counter_land",
+   "gain_db": -33
+  },
+  {
+   "at": "w:108:steel",
+   "sfx": "impact_low",
+   "gain_db": -31
+  },
+  {
+   "at": "w:115:stays",
+   "sfx": "sonar",
+   "gain_db": -32
+  },
+  {
+   "at": "w:126:one",
+   "sfx": "counter_land",
+   "gain_db": -34
+  },
+  {
+   "at": "w:128:goes",
+   "sfx": "paper_tear",
+   "gain_db": -40
+  },
+  {
+   "at": "w:128:under",
+   "sfx": "stamp",
+   "gain_db": -35
+  },
+  {
+   "at": "w:129:made",
+   "sfx": "stamp",
+   "gain_db": -37
+  },
+  {
+   "at": "w:135:sank",
+   "sfx": "sonar",
+   "gain_db": -35
+  },
+  {
+   "at": "s:6+0.4",
+   "sfx": "clang",
+   "gain_db": -42
+  },
+  {
+   "at": "s:136+0.6",
+   "sfx": "clang",
+   "gain_db": -42
+  }
+ ]
+}

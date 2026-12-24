@@ -14,6 +14,12 @@ on:
       lambd:
         description: denoise strength 0–1 (0.1 for clean ElevenLabs takes)
         default: "0.1"
+      take:
+        description: only raw files whose name contains this (empty = all)
+        default: ""
+      variants:
+        description: side-by-side settings for an ear test, name:lambd:tau:grid|pause, comma separated (empty = the normal one)
+        default: ""
 
 permissions:
   contents: read
@@ -43,9 +49,13 @@ jobs:
           python-version: "3.11"
       - run: pip install modal==1.6.4
       - name: Pull raw takes from Drive
-        run: scripts/gdrive_pull.sh "English/${{ inputs.slug }}/vo/raw" in && ls -la in
+        run: scripts/gdrive_pull.sh "English/${{ inputs.slug }}/vo/raw" in && find in -type f ! -name "*${TAKE}*" -delete && ls -la in
+        env:
+          TAKE: ${{ inputs.take }}
       - name: Enhance on Modal
-        run: modal run tools/modal/enhance.py --indir in --outdir out --nfe ${{ inputs.nfe }} --lambd ${{ inputs.lambd }}
+        run: modal run tools/modal/enhance.py --indir in --outdir out --nfe ${{ inputs.nfe }} --lambd ${{ inputs.lambd }} --variants "$VARIANTS"
+        env:
+          VARIANTS: ${{ inputs.variants }}
       - name: MP3 copies for the audio audit (Gemini's Drive reader opens files under 10 MB only)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
