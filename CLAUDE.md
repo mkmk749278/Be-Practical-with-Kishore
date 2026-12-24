@@ -28,8 +28,8 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?", `xsnK2nqPmI0`, public since 23 DEC 11:00 AM IST; owner approved
   the cut, the 4K and the slot 22 DEC). Comment posted; Studio checks at 24 h, 7 d and 28 d
   (`projects/tejas-radar/handoff.md`). **1,050 subscribers on 22 DEC: past the 1,000 goal.**
-- **Next film:** **navy-minesweeper** ("India's Navy Has 0 Minesweepers. How?"; **plan v2, title and thumbnails APPROVED by the owner 23 DEC, morning**; narration v1 with
-  Gemini's viewer loop on PR #84; `projects/navy-minesweeper/handoff.md`; runner-up: Bofors drawings to Dhanush). Then **rare-earth-magnet-2**
+- **Next film:** **navy-minesweeper** ("India's Navy Has 0 Minesweepers. How?"; plan v2, title, thumbnails approved 23 DEC; narration v5, told forward with INS Kozhikode as the clock, recorded by the owner and its soft-enhanced voice chosen by him 24 DEC;
+  r05 720p rendering 24 DEC ~2:42 PM IST after Gemini's cut audit; **the owner's approval of the cut is due**; `projects/navy-minesweeper/handoff.md`; PR #84; runner-up: Bofors drawings to Dhanush). Then **rare-earth-magnet-2**
   (plan v1 and thumbnails made, not yet checked or approved; `projects/rare-earth-magnet-2/handoff.md`).
 - **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
   motherboard → Tejas engine sequel (7–8 min test; moved up 12 DEC for the Kaveri-on-Tejas wave) → rare earth sequel →
