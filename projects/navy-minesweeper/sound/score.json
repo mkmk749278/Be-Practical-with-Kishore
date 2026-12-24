@@ -4,88 +4,88 @@
  "voice_filter": "highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,acompressor=threshold=0.09:ratio=2.4:attack=8:release=160:knee=4",
  "bus_filter": "highpass=f=30,bass=g=4:f=110:w=0.7,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
  "bus_rms_db": -39.5,
- "_why": "navy-minesweeper: six calm tracks instead of nine changes of style, each melting into the next over 4 s (Gemini listening 24 DEC: the switches felt like edits). Sentence ids 1-based.",
+ "_why": "Narration v5, told forward (24 DEC): six calm tracks melting over 4 s; the music holds its breath at five places (Gemini's cut audit r03 asked for four). Sentence ids 1-based.",
  "slots": [
   {
    "track": "Laminar",
    "from": 0,
-   "to": "s:39+3",
+   "to": "s:37+3",
    "offset": 0,
    "fade_in": 1.5,
    "fade_out": 4,
-   "why": "the sea, the mine, the kitchen compass: one calm question"
+   "why": "the sea, the kitchen, the compass: one calm question"
   },
   {
    "track": "Inside the Crystal",
-   "from": "s:39-1",
-   "to": "s:51+3",
+   "from": "s:37-1",
+   "to": "s:54+3",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 4,
-   "why": "lost keys: we walk back and look"
-  },
-  {
-   "track": "A Family's Story",
-   "from": "s:51-1",
-   "to": "s:77+3",
-   "offset": 0,
-   "fade_in": 4,
-   "fade_out": 4,
-   "why": "the last sunset, and who broke the deal"
+   "why": "2010: we go back and meet her"
   },
   {
    "track": "Loss",
-   "from": "s:77-1",
-   "to": "s:101+3",
+   "from": "s:54-1",
+   "to": "s:78+2.2",
    "offset": 0,
    "fade_in": 4,
+   "fade_out": 1.6,
+   "why": "the years run out"
+  },
+  {
+   "track": "A Family's Story",
+   "from": "s:79-0.6",
+   "to": "s:101+3",
+   "offset": 0,
+   "fade_in": 2.5,
    "fade_out": 4,
-   "why": "old papers, then 2010: found it"
+   "why": "the last sunset, the hall, where we lost her"
   },
   {
    "track": "Counter-offensive",
    "from": "s:101-1",
-   "to": "s:118+3",
+   "to": "s:121+3",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 4,
-   "why": "forward again: the surprise"
+   "why": "the surprise"
   },
   {
    "track": "Landing",
-   "from": "s:118-1",
-   "to": "s:137+9.0",
+   "from": "s:121-1",
+   "to": "s:139+8.6",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 1.4,
-   "why": "the hall, the good news, the sea"
+   "why": "the hall, the list, the good news, the sea"
   }
  ],
  "rooms": [
   {
    "from": 0,
-   "to": "s:7",
+   "to": "s:4",
    "what": "sub_bed",
    "gain_db": -40,
    "why": "deep water"
   },
   {
-   "from": "s:32",
-   "to": "s:35",
+   "from": "s:30",
+   "to": "s:33",
    "what": "sub_bed",
    "gain_db": -42,
    "why": "deep water again"
   },
   {
-   "from": "s:51",
-   "to": "s:59",
+   "from": "s:79-0.5",
+   "to": "s:89",
    "what": "harbour",
    "gain_db": -42,
    "why": "the jetty at sunset"
   },
   {
    "from": 0,
-   "to": "s:137+9.0",
+   "to": "s:139+8.6",
    "what": "room",
    "gain_db": -50,
    "why": "never digital silence between lines"
@@ -93,14 +93,31 @@
  ],
  "suckouts": [
   {
-   "at": "s:8",
-   "len": 0.4,
-   "why": "India's Navy doesn't have even one"
+   "at": "s:4",
+   "len": 0.45,
+   "why": "India's Navy has none"
   },
   {
-   "at": "s:92",
-   "len": 0.45,
-   "why": "Do you see it now?"
+   "at": "s:86",
+   "len": 1.7,
+   "gain_db": -9,
+   "why": "her flag has come down"
+  },
+  {
+   "at": "s:111",
+   "len": 0.5,
+   "why": "Wait. Steel?"
+  },
+  {
+   "at": "w:118:itself",
+   "len": 0.4,
+   "gain_db": -14,
+   "why": "the ship itself changed"
+  },
+  {
+   "at": "s:135",
+   "len": 0.5,
+   "why": "nobody sank her"
   }
  ],
  "duck_hold_s": 0.95,

@@ -310,6 +310,13 @@ def synth(name: str, seed: int, dur: float = 0) -> np.ndarray:
             k = int(d * SR)
             ping[k:] += a * _low(ping[: n - k].copy(), 1400)
         return ping * 0.6
+    if name == "ticks":  # a ship's clock, two soft ticks a second for `dur` (navy-minesweeper: the last ship as the clock)
+        n = int(dur * SR)
+        x = np.zeros(n)
+        for i, a in enumerate(np.arange(0, dur - 0.05, 0.5)):
+            m = min(int(0.05 * SR), n - int(a * SR))
+            x[int(a * SR): int(a * SR) + m] += _band(rng.standard_normal(m), 900 if i % 2 else 1300, 4200) * _env(m, 0.001, 0.012)
+        return x
     if name == "clang":  # a lighter metal hit (the shuttle at the end of the 1961 stroke)
         return synth("metal_slam", seed)[: int(1.5 * SR)] * 0.7
     if name == "whistle":  # a pressure cooker's whistle, 1.4 s

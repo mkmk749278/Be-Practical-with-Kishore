@@ -1,0 +1,12337 @@
+{
+"fps": 60,
+"audio": "navy-minesweeper_film.wav",
+"sentences": [
+{
+"id": 0,
+"chapter": "The mine",
+"text": "Look at the horns on this mine.",
+"spoken": "Look at the horns on this mine.",
+"start": 0.0,
+"end": 1.544,
+"ratio": 0.99,
+"margin": 9.9,
+"startFrame": 0,
+"endFrame": 93
+},
+{
+"id": 1,
+"chapter": "The mine",
+"text": "A ship has to hit one of them.",
+"spoken": "A ship has to hit one of them.",
+"start": 1.967,
+"end": 3.593,
+"ratio": 1.14,
+"margin": 1.271,
+"startFrame": 118,
+"endFrame": 216
+},
+{
+"id": 2,
+"chapter": "The mine",
+"text": "Now look underneath, on the seabed.",
+"spoken": "Now look underneath, on the seabed.",
+"start": 4.421,
+"end": 6.174,
+"ratio": 0.86,
+"margin": 0.858,
+"startFrame": 265,
+"endFrame": 370
+},
+{
+"id": 3,
+"chapter": "The mine",
+"text": "That one has no horns.",
+"spoken": "That one has no horns.",
+"start": 6.573,
+"end": 8.184,
+"ratio": 1.46,
+"margin": 0.858,
+"startFrame": 394,
+"endFrame": 491
+},
+{
+"id": 4,
+"chapter": "The mine",
+"text": "It doesn't need to be touched.",
+"spoken": "It doesn't need to be touched.",
+"start": 8.444,
+"end": 9.7,
+"ratio": 0.84,
+"margin": 9.9,
+"startFrame": 507,
+"endFrame": 582
+},
+{
+"id": 5,
+"chapter": "The mine",
+"text": "A steel ship only has to pass over it.",
+"spoken": "A steel ship only has to pass over it.",
+"start": 10.122,
+"end": 12.401,
+"ratio": 1.21,
+"margin": 9.9,
+"startFrame": 607,
+"endFrame": 744
+},
+{
+"id": 6,
+"chapter": "The mine",
+"text": "You need a very special ship to hunt that one.",
+"spoken": "You need a very special ship to hunt that one.",
+"start": 13.062,
+"end": 15.318,
+"ratio": 0.97,
+"margin": 9.9,
+"startFrame": 784,
+"endFrame": 919
+},
+{
+"id": 7,
+"chapter": "The mine",
+"text": "And India's Navy doesn't have even one.",
+"spoken": "And India's Navy doesn't have even one.",
+"start": 15.763,
+"end": 18.22,
+"ratio": 1.26,
+"margin": 0.78,
+"startFrame": 946,
+"endFrame": 1093
+},
+{
+"id": 8,
+"chapter": "The mine",
+"text": "But go to Goa, and you'll find a hall made for building exactly that ship.",
+"spoken": "But go to Goa, and you'll find a hall made for building exactly that ship.",
+"start": 19.1,
+"end": 23.18,
+"ratio": 1.05,
+"margin": 0.78,
+"startFrame": 1146,
+"endFrame": 1391
+},
+{
+"id": 9,
+"chapter": "The mine",
+"text": "It's been open for six years.",
+"spoken": "It's been open for six years.",
+"start": 23.586,
+"end": 25.182,
+"ratio": 1.12,
+"margin": 2.919,
+"startFrame": 1415,
+"endFrame": 1511
+},
+{
+"id": 10,
+"chapter": "The mine",
+"text": "So we have the hall.",
+"spoken": "So we have the hall.",
+"start": 25.537,
+"end": 26.546,
+"ratio": 1.04,
+"margin": 9.9,
+"startFrame": 1532,
+"endFrame": 1593
+},
+{
+"id": 11,
+"chapter": "The mine",
+"text": "Where's the ship?",
+"spoken": "Where's the ship?",
+"start": 26.951,
+"end": 27.618,
+"ratio": 0.79,
+"margin": 1.224,
+"startFrame": 1617,
+"endFrame": 1657
+},
+{
+"id": 12,
+"chapter": "Under your cooking pot",
+"text": "And why should you care, sitting far from any sea?",
+"spoken": "And why should you care, sitting far from any sea?",
+"start": 28.873,
+"end": 31.604,
+"ratio": 1.01,
+"margin": 0.913,
+"startFrame": 1732,
+"endFrame": 1896
+},
+{
+"id": 13,
+"chapter": "Under your cooking pot",
+"text": "Because of what's under your cooking pot.",
+"spoken": "Because of what's under your cooking pot.",
+"start": 32.088,
+"end": 34.079,
+"ratio": 0.93,
+"margin": 0.436,
+"startFrame": 1925,
+"endFrame": 2045
+},
+{
+"id": 14,
+"chapter": "Under your cooking pot",
+"text": "Before this year's trouble, about ninety percent of India's imported cooking gas came through one narrow stretch of water.",
+"spoken": "Before this year's trouble, about ninety percent of India's imported cooking gas came through one narrow stretch of water.",
+"start": 34.493,
+"end": 41.021,
+"ratio": 0.98,
+"margin": 0.436,
+"startFrame": 2070,
+"endFrame": 2461
+},
+{
+"id": 15,
+"chapter": "Under your cooking pot",
+"text": "The Strait of Hormuz.",
+"spoken": "The Strait of Hormuz.",
+"start": 41.474,
+"end": 42.592,
+"ratio": 1.01,
+"margin": 0.744,
+"startFrame": 2488,
+"endFrame": 2556
+},
+{
+"id": 16,
+"chapter": "Under your cooking pot",
+"text": "Iran has said, more than once, that ships hit mines there.",
+"spoken": "Iran has said, more than once, that ships hit mines there.",
+"start": 43.213,
+"end": 46.579,
+"ratio": 1.04,
+"margin": 0.722,
+"startFrame": 2593,
+"endFrame": 2795
+},
+{
+"id": 17,
+"chapter": "Under your cooking pot",
+"text": "The American military called at least one of those stories false.",
+"spoken": "The American military called at least one of those stories false.",
+"start": 47.028,
+"end": 50.425,
+"ratio": 0.97,
+"margin": 0.722,
+"startFrame": 2822,
+"endFrame": 3026
+},
+{
+"id": 18,
+"chapter": "Under your cooking pot",
+"text": "But you should know it also says its own people spent months clearing mines there.",
+"spoken": "But you should know it also says its own people spent months clearing mines there.",
+"start": 50.833,
+"end": 55.582,
+"ratio": 1.09,
+"margin": 9.9,
+"startFrame": 3050,
+"endFrame": 3335
+},
+{
+"id": 19,
+"chapter": "Under your cooking pot",
+"text": "Months.",
+"spoken": "Months.",
+"start": 56.03,
+"end": 56.639,
+"ratio": 1.57,
+"margin": 9.9,
+"startFrame": 3362,
+"endFrame": 3398
+},
+{
+"id": 20,
+"chapter": "Under your cooking pot",
+"text": "And that's America.",
+"spoken": "And that's America.",
+"start": 57.014,
+"end": 58.019,
+"ratio": 1.03,
+"margin": 9.9,
+"startFrame": 3421,
+"endFrame": 3481
+},
+{
+"id": 21,
+"chapter": "Under your cooking pot",
+"text": "Your cylinder kept coming because India bought from more countries.",
+"spoken": "Your cylinder kept coming because India bought from more countries.",
+"start": 59.229,
+"end": 62.714,
+"ratio": 0.94,
+"margin": 0.477,
+"startFrame": 3554,
+"endFrame": 3763
+},
+{
+"id": 22,
+"chapter": "Under your cooking pot",
+"text": "Our Navy isn't helpless either, it has clip-on sweeping gear for smaller boats.",
+"spoken": "Our Navy isn't helpless either, it has clip-on sweeping gear for smaller boats.",
+"start": 63.053,
+"end": 67.27,
+"ratio": 0.97,
+"margin": 0.477,
+"startFrame": 3783,
+"endFrame": 4036
+},
+{
+"id": 23,
+"chapter": "Under your cooking pot",
+"text": "But a ship built for this job?",
+"spoken": "But a ship built for this job?",
+"start": 67.601,
+"end": 69.188,
+"ratio": 1.06,
+"margin": 1.688,
+"startFrame": 4056,
+"endFrame": 4151
+},
+{
+"id": 24,
+"chapter": "Under your cooking pot",
+"text": "None.",
+"spoken": "None.",
+"start": 69.605,
+"end": 69.954,
+"ratio": 1.34,
+"margin": 9.9,
+"startFrame": 4176,
+"endFrame": 4197
+},
+{
+"id": 25,
+"chapter": "The compass and the kadhai",
+"text": "And why couldn't any Indian shipyard just weld one?",
+"spoken": "And why couldn't any Indian shipyard just weld one?",
+"start": 70.821,
+"end": 73.467,
+"ratio": 1.0,
+"margin": 9.9,
+"startFrame": 4249,
+"endFrame": 4408
+},
+{
+"id": 26,
+"chapter": "The compass and the kadhai",
+"text": "Try something at home.",
+"spoken": "Try something at home.",
+"start": 74.139,
+"end": 75.093,
+"ratio": 0.82,
+"margin": 9.9,
+"startFrame": 4448,
+"endFrame": 4506
+},
+{
+"id": 27,
+"chapter": "The compass and the kadhai",
+"text": "Put a small compass on the table, and bring an iron kadhai near it.",
+"spoken": "Put a small compass on the table, and bring an iron kadhai near it.",
+"start": 75.435,
+"end": 78.885,
+"ratio": 1.02,
+"margin": 9.9,
+"startFrame": 4526,
+"endFrame": 4733
+},
+{
+"id": 28,
+"chapter": "The compass and the kadhai",
+"text": "Watch the needle turn.",
+"spoken": "Watch the needle turn.",
+"start": 79.696,
+"end": 80.697,
+"ratio": 0.86,
+"margin": 9.9,
+"startFrame": 4782,
+"endFrame": 4842
+},
+{
+"id": 29,
+"chapter": "The compass and the kadhai",
+"text": "You never touched it.",
+"spoken": "You never touched it.",
+"start": 81.086,
+"end": 82.104,
+"ratio": 0.92,
+"margin": 9.9,
+"startFrame": 4865,
+"endFrame": 4926
+},
+{
+"id": 30,
+"chapter": "The compass and the kadhai",
+"text": "The iron did that from a distance.",
+"spoken": "The iron did that from a distance.",
+"start": 82.449,
+"end": 84.33,
+"ratio": 1.08,
+"margin": 1.756,
+"startFrame": 4947,
+"endFrame": 5060
+},
+{
+"id": 31,
+"chapter": "The compass and the kadhai",
+"text": "A magnetic mine is the compass on your table, with explosive behind it.",
+"spoken": "A magnetic mine is the compass on your table, with explosive behind it.",
+"start": 84.904,
+"end": 89.093,
+"ratio": 1.05,
+"margin": 0.72,
+"startFrame": 5094,
+"endFrame": 5346
+},
+{
+"id": 32,
+"chapter": "The compass and the kadhai",
+"text": "So if you're going in close, your ship can't be ordinary steel.",
+"spoken": "So if you're going in close, your ship can't be ordinary steel.",
+"start": 89.68,
+"end": 93.1,
+"ratio": 0.97,
+"margin": 0.637,
+"startFrame": 5381,
+"endFrame": 5586
+},
+{
+"id": 33,
+"chapter": "The compass and the kadhai",
+"text": "The one Goa planned has a hull of plastic.",
+"spoken": "The one Goa planned has a hull of plastic.",
+"start": 93.507,
+"end": 95.984,
+"ratio": 1.16,
+"margin": 0.637,
+"startFrame": 5610,
+"endFrame": 5759
+},
+{
+"id": 34,
+"chapter": "The compass and the kadhai",
+"text": "You're thinking of a bucket?",
+"spoken": "You're thinking of a bucket?",
+"start": 96.339,
+"end": 97.372,
+"ratio": 0.72,
+"margin": 9.9,
+"startFrame": 5780,
+"endFrame": 5842
+},
+{
+"id": 35,
+"chapter": "The compass and the kadhai",
+"text": "Don't.",
+"spoken": "Don't.",
+"start": 97.69,
+"end": 98.076,
+"ratio": 1.49,
+"margin": 2.341,
+"startFrame": 5861,
+"endFrame": 5885
+},
+{
+"id": 36,
+"chapter": "The compass and the kadhai",
+"text": "It's glass fibre and resin, laid up into one thick skin, sixty metres long, and made to take the shock of a blast under water.",
+"spoken": "It's glass fibre and resin, laid up into one thick skin, sixty metres long, and made to take the shock of a blast under water.",
+"start": 98.683,
+"end": 106.564,
+"ratio": 1.14,
+"margin": 1.081,
+"startFrame": 5921,
+"endFrame": 6394
+},
+{
+"id": 37,
+"chapter": "The compass and the kadhai",
+"text": "India had never built a ship like that.",
+"spoken": "India had never built a ship like that.",
+"start": 107.218,
+"end": 109.279,
+"ratio": 1.03,
+"margin": 1.081,
+"startFrame": 6433,
+"endFrame": 6557
+},
+{
+"id": 38,
+"chapter": "2020",
+"text": "When you lose your keys, what do you do?",
+"spoken": "When you lose your keys, what do you do?",
+"start": 110.64,
+"end": 112.549,
+"ratio": 0.88,
+"margin": 0.614,
+"startFrame": 6638,
+"endFrame": 6753
+},
+{
+"id": 39,
+"chapter": "2020",
+"text": "You walk backwards, one year at a time, until you find where you lost them.",
+"spoken": "You walk backwards, one year at a time, until you find where you lost them.",
+"start": 112.973,
+"end": 117.144,
+"ratio": 0.99,
+"margin": 0.614,
+"startFrame": 6778,
+"endFrame": 7029
+},
+{
+"id": 40,
+"chapter": "2020",
+"text": "So let's do that, you and I.",
+"spoken": "So let's do that, you and I.",
+"start": 117.498,
+"end": 119.083,
+"ratio": 1.02,
+"margin": 0.648,
+"startFrame": 7050,
+"endFrame": 7145
+},
+{
+"id": 41,
+"chapter": "2020",
+"text": "July, twenty twenty.",
+"spoken": "July, twenty twenty.",
+"start": 120.224,
+"end": 121.494,
+"ratio": 1.23,
+"margin": 0.697,
+"startFrame": 7213,
+"endFrame": 7290
+},
+{
+"id": 42,
+"chapter": "2020",
+"text": "The hall in Goa is opened over a video call, like everything else that year.",
+"spoken": "The hall in Goa is opened over a video call, like everything else that year.",
+"start": 121.834,
+"end": 125.924,
+"ratio": 0.95,
+"margin": 0.308,
+"startFrame": 7310,
+"endFrame": 7555
+},
+{
+"id": 43,
+"chapter": "2020",
+"text": "Do you think this is where we lost the ship?",
+"spoken": "Do you think this is where we lost the ship?",
+"start": 126.345,
+"end": 128.13,
+"ratio": 0.81,
+"margin": 0.308,
+"startFrame": 7581,
+"endFrame": 7688
+},
+{
+"id": 44,
+"chapter": "2020",
+"text": "No.",
+"spoken": "No.",
+"start": 128.997,
+"end": 129.284,
+"ratio": 2.21,
+"margin": 3.209,
+"startFrame": 7740,
+"endFrame": 7757
+},
+{
+"id": 45,
+"chapter": "2020",
+"text": "If you're angry with the yard, don't be.",
+"spoken": "If you're angry with the yard, don't be.",
+"start": 129.673,
+"end": 131.588,
+"ratio": 0.93,
+"margin": 0.291,
+"startFrame": 7780,
+"endFrame": 7895
+},
+{
+"id": 46,
+"chapter": "2020",
+"text": "The hall was ready, and Goa is busy, with more than thirteen thousand crore rupees of ships on order.",
+"spoken": "The hall was ready, and Goa is busy, with more than thirteen thousand crore rupees of ships on order.",
+"start": 131.869,
+"end": 137.361,
+"ratio": 0.97,
+"margin": 0.291,
+"startFrame": 7912,
+"endFrame": 8242
+},
+{
+"id": 47,
+"chapter": "2020",
+"text": "Yet its yearly report still lists this special part as underused.",
+"spoken": "Yet its yearly report still lists this special part as underused.",
+"start": 137.71,
+"end": 141.809,
+"ratio": 1.17,
+"margin": 1.494,
+"startFrame": 8263,
+"endFrame": 8509
+},
+{
+"id": 48,
+"chapter": "2019",
+"text": "So go back one more year.",
+"spoken": "So go back one more year.",
+"start": 143.002,
+"end": 144.25,
+"ratio": 1.01,
+"margin": 9.9,
+"startFrame": 8580,
+"endFrame": 8655
+},
+{
+"id": 49,
+"chapter": "2019",
+"text": "Were the old ships sent home too early?",
+"spoken": "Were the old ships sent home too early?",
+"start": 144.616,
+"end": 146.548,
+"ratio": 0.96,
+"margin": 9.9,
+"startFrame": 8677,
+"endFrame": 8793
+},
+{
+"id": 50,
+"chapter": "2019",
+"text": "Come and stand here with me.",
+"spoken": "Come and stand here with me.",
+"start": 147.214,
+"end": 148.303,
+"ratio": 0.76,
+"margin": 9.9,
+"startFrame": 8833,
+"endFrame": 8898
+},
+{
+"id": 51,
+"chapter": "2019",
+"text": "April, twenty nineteen.",
+"spoken": "April, twenty nineteen.",
+"start": 148.724,
+"end": 150.01,
+"ratio": 1.04,
+"margin": 0.402,
+"startFrame": 8923,
+"endFrame": 9001
+},
+{
+"id": 52,
+"chapter": "2019",
+"text": "Visakhapatnam, just at sunset.",
+"spoken": "Visakhapatnam, just at sunset.",
+"start": 150.258,
+"end": 152.234,
+"ratio": 1.03,
+"margin": 0.402,
+"startFrame": 9015,
+"endFrame": 9134
+},
+{
+"id": 53,
+"chapter": "2019",
+"text": "I-N-S Kozhikode, the last minesweeper we had, is leaving the Navy.",
+"spoken": "I-N-S Kozhikode, the last minesweeper we had, is leaving the Navy.",
+"start": 152.585,
+"end": 156.638,
+"ratio": 1.09,
+"margin": 0.555,
+"startFrame": 9155,
+"endFrame": 9398
+},
+{
+"id": 54,
+"chapter": "2019",
+"text": "Among the guests is Commodore Samir Advani.",
+"spoken": "Among the guests is Commodore Samir Advani.",
+"start": 157.244,
+"end": 159.655,
+"ratio": 1.03,
+"margin": 0.513,
+"startFrame": 9435,
+"endFrame": 9579
+},
+{
+"id": 55,
+"chapter": "2019",
+"text": "He was her very first captain, when she joined the Navy at Riga, in the old Soviet Union.",
+"spoken": "He was her very first captain, when she joined the Navy at Riga, in the old Soviet Union.",
+"start": 159.905,
+"end": 165.191,
+"ratio": 1.06,
+"margin": 0.474,
+"startFrame": 9594,
+"endFrame": 9911
+},
+{
+"id": 56,
+"chapter": "2019",
+"text": "That was nineteen eighty-eight.",
+"spoken": "That was nineteen eighty-eight.",
+"start": 165.552,
+"end": 167.089,
+"ratio": 0.91,
+"margin": 0.288,
+"startFrame": 9933,
+"endFrame": 10025
+},
+{
+"id": 57,
+"chapter": "2019",
+"text": "And now he's here to see her flag come down.",
+"spoken": "And now he's here to see her flag come down.",
+"start": 167.477,
+"end": 170.036,
+"ratio": 1.09,
+"margin": 0.288,
+"startFrame": 10049,
+"endFrame": 10202
+},
+{
+"id": 58,
+"chapter": "2019",
+"text": "No.",
+"spoken": "No.",
+"start": 171.522,
+"end": 171.78,
+"ratio": 1.99,
+"margin": 4.955,
+"startFrame": 10291,
+"endFrame": 10307
+},
+{
+"id": 59,
+"chapter": "2019",
+"text": "We didn't lose it here.",
+"spoken": "We didn't lose it here.",
+"start": 172.209,
+"end": 173.113,
+"ratio": 0.82,
+"margin": 9.9,
+"startFrame": 10333,
+"endFrame": 10387
+},
+{
+"id": 60,
+"chapter": "2019",
+"text": "Thirty years is a full life for a ship.",
+"spoken": "Thirty years is a full life for a ship.",
+"start": 173.539,
+"end": 175.634,
+"ratio": 1.08,
+"margin": 9.9,
+"startFrame": 10412,
+"endFrame": 10538
+},
+{
+"id": 61,
+"chapter": "2019",
+"text": "Everybody knew this evening was coming.",
+"spoken": "Everybody knew this evening was coming.",
+"start": 176.08,
+"end": 177.821,
+"ratio": 0.81,
+"margin": 1.203,
+"startFrame": 10565,
+"endFrame": 10669
+},
+{
+"id": 62,
+"chapter": "2019",
+"text": "But if you'd asked where the next one was, nobody could've shown you.",
+"spoken": "But if you'd asked where the next one was, nobody could've shown you.",
+"start": 178.164,
+"end": 181.44,
+"ratio": 0.83,
+"margin": 1.203,
+"startFrame": 10690,
+"endFrame": 10886
+},
+{
+"id": 63,
+"chapter": "2018",
+"text": "So who broke the deal?",
+"spoken": "So who broke the deal?",
+"start": 182.674,
+"end": 184.018,
+"ratio": 1.22,
+"margin": 1.243,
+"startFrame": 10960,
+"endFrame": 11041
+},
+{
+"id": 64,
+"chapter": "2018",
+"text": "January, twenty eighteen.",
+"spoken": "January, twenty eighteen.",
+"start": 184.697,
+"end": 186.129,
+"ratio": 1.05,
+"margin": 0.769,
+"startFrame": 11082,
+"endFrame": 11168
+},
+{
+"id": 65,
+"chapter": "2018",
+"text": "India wants twelve ships, and it wants to learn how to make them.",
+"spoken": "India wants twelve ships, and it wants to learn how to make them.",
+"start": 186.541,
+"end": 190.162,
+"ratio": 1.03,
+"margin": 0.769,
+"startFrame": 11192,
+"endFrame": 11410
+},
+{
+"id": 66,
+"chapter": "2018",
+"text": "Across the table is one Korean company, Kangnam.",
+"spoken": "Across the table is one Korean company, Kangnam.",
+"start": 190.481,
+"end": 193.402,
+"ratio": 1.02,
+"margin": 0.315,
+"startFrame": 11429,
+"endFrame": 11604
+},
+{
+"id": 67,
+"chapter": "2018",
+"text": "They wanted more than a billion dollars for the design and the know-how, says an official on our side.",
+"spoken": "They wanted more than a billion dollars for the design and the know-how, says an official on our side.",
+"start": 193.992,
+"end": 198.896,
+"ratio": 0.89,
+"margin": 0.315,
+"startFrame": 11640,
+"endFrame": 11934
+},
+{
+"id": 68,
+"chapter": "2018",
+"text": "And they still wouldn't agree on the rights.",
+"spoken": "And they still wouldn't agree on the rights.",
+"start": 199.19,
+"end": 201.039,
+"ratio": 0.82,
+"margin": 0.378,
+"startFrame": 11951,
+"endFrame": 12062
+},
+{
+"id": 69,
+"chapter": "2018",
+"text": "I looked for the company's side for you, and I couldn't find it.",
+"spoken": "I looked for the company's side for you, and I couldn't find it.",
+"start": 201.353,
+"end": 204.012,
+"ratio": 0.85,
+"margin": 9.9,
+"startFrame": 12081,
+"endFrame": 12241
+},
+{
+"id": 70,
+"chapter": "2018",
+"text": "The talks end there.",
+"spoken": "The talks end there.",
+"start": 204.325,
+"end": 205.405,
+"ratio": 1.04,
+"margin": 1.675,
+"startFrame": 12260,
+"endFrame": 12324
+},
+{
+"id": 71,
+"chapter": "2018",
+"text": "If that was your money, would you have signed?",
+"spoken": "If that was your money, would you have signed?",
+"start": 205.994,
+"end": 208.116,
+"ratio": 0.81,
+"margin": 0.989,
+"startFrame": 12360,
+"endFrame": 12487
+},
+{
+"id": 72,
+"chapter": "2018",
+"text": "I'm not sure I would.",
+"spoken": "I'm not sure I would.",
+"start": 208.78,
+"end": 209.738,
+"ratio": 0.99,
+"margin": 0.989,
+"startFrame": 12527,
+"endFrame": 12584
+},
+{
+"id": 73,
+"chapter": "2018",
+"text": "So the deal broke right here, didn't it?",
+"spoken": "So the deal broke right here, didn't it?",
+"start": 210.34,
+"end": 212.274,
+"ratio": 0.99,
+"margin": 9.9,
+"startFrame": 12620,
+"endFrame": 12736
+},
+{
+"id": 74,
+"chapter": "2018",
+"text": "Wait.",
+"spoken": "Wait.",
+"start": 213.174,
+"end": 213.555,
+"ratio": 1.47,
+"margin": 0.588,
+"startFrame": 12790,
+"endFrame": 12813
+},
+{
+"id": 75,
+"chapter": "2018",
+"text": "Why were talks still dragging in twenty eighteen, when our old ships were already retiring?",
+"spoken": "Why were talks still dragging in twenty eighteen, when our old ships were already retiring?",
+"start": 213.926,
+"end": 219.352,
+"ratio": 1.05,
+"margin": 0.588,
+"startFrame": 12836,
+"endFrame": 13161
+},
+{
+"id": 76,
+"chapter": "2017",
+"text": "Twenty seventeen.",
+"spoken": "Twenty seventeen.",
+"start": 220.533,
+"end": 221.454,
+"ratio": 0.95,
+"margin": 7.744,
+"startFrame": 13232,
+"endFrame": 13287
+},
+{
+"id": 77,
+"chapter": "2017",
+"text": "Open Parliament's defence committee report, and you'll find it in writing.",
+"spoken": "Open Parliament's defence committee report, and you'll find it in writing.",
+"start": 221.775,
+"end": 225.116,
+"ratio": 0.86,
+"margin": 0.059,
+"startFrame": 13306,
+"endFrame": 13507
+},
+{
+"id": 78,
+"chapter": "2017",
+"text": "One offer in, almost a year gone, and no decision.",
+"spoken": "One offer in, almost a year gone, and no decision.",
+"start": 225.449,
+"end": 228.784,
+"ratio": 1.18,
+"margin": 0.059,
+"startFrame": 13527,
+"endFrame": 13727
+},
+{
+"id": 79,
+"chapter": "2017",
+"text": "You can see why people hesitated.",
+"spoken": "You can see why people hesitated.",
+"start": 229.353,
+"end": 230.994,
+"ratio": 0.94,
+"margin": 0.648,
+"startFrame": 13761,
+"endFrame": 13860
+},
+{
+"id": 80,
+"chapter": "2017",
+"text": "In twenty fourteen, an earlier deal with Kangnam was called off.",
+"spoken": "In twenty fourteen, an earlier deal with Kangnam was called off.",
+"start": 231.295,
+"end": 234.689,
+"ratio": 1.01,
+"margin": 0.215,
+"startFrame": 13878,
+"endFrame": 14081
+},
+{
+"id": 81,
+"chapter": "2017",
+"text": "The Defence Minister said agents had been named in it, and our rules don't allow them.",
+"spoken": "The Defence Minister said agents had been named in it, and our rules don't allow them.",
+"start": 234.953,
+"end": 239.281,
+"ratio": 0.9,
+"margin": 0.215,
+"startFrame": 14097,
+"endFrame": 14357
+},
+{
+"id": 82,
+"chapter": "2017",
+"text": "You know what they say at home.",
+"spoken": "You know what they say at home.",
+"start": 239.845,
+"end": 240.972,
+"ratio": 0.72,
+"margin": 0.711,
+"startFrame": 14391,
+"endFrame": 14458
+},
+{
+"id": 83,
+"chapter": "2017",
+"text": "Burn your tongue on hot milk once, and you'll blow even on buttermilk.",
+"spoken": "Burn your tongue on hot milk once, and you'll blow even on buttermilk.",
+"start": 241.258,
+"end": 244.996,
+"ratio": 1.05,
+"margin": 0.193,
+"startFrame": 14475,
+"endFrame": 14700
+},
+{
+"id": 84,
+"chapter": "2017",
+"text": "So we blew on it.",
+"spoken": "So we blew on it.",
+"start": 245.874,
+"end": 247.07,
+"ratio": 1.3,
+"margin": 0.193,
+"startFrame": 14752,
+"endFrame": 14824
+},
+{
+"id": 85,
+"chapter": "2017",
+"text": "And the ships you had kept getting older.",
+"spoken": "And the ships you had kept getting older.",
+"start": 247.397,
+"end": 249.605,
+"ratio": 0.91,
+"margin": 0.546,
+"startFrame": 14844,
+"endFrame": 14976
+},
+{
+"id": 86,
+"chapter": "2010",
+"text": "One more step back.",
+"spoken": "One more step back.",
+"start": 250.856,
+"end": 251.797,
+"ratio": 0.97,
+"margin": 1.228,
+"startFrame": 15051,
+"endFrame": 15108
+},
+{
+"id": 87,
+"chapter": "2010",
+"text": "October, twenty ten.",
+"spoken": "October, twenty ten.",
+"start": 252.111,
+"end": 253.427,
+"ratio": 1.27,
+"margin": 9.9,
+"startFrame": 15127,
+"endFrame": 15206
+},
+{
+"id": 88,
+"chapter": "2010",
+"text": "The government sanctions four hundred crore rupees so Goa can get ready to build these ships.",
+"spoken": "The government sanctions four hundred crore rupees so Goa can get ready to build these ships.",
+"start": 253.942,
+"end": 258.575,
+"ratio": 0.93,
+"margin": 9.9,
+"startFrame": 15237,
+"endFrame": 15514
+},
+{
+"id": 89,
+"chapter": "2010",
+"text": "And the ships themselves?",
+"spoken": "And the ships themselves?",
+"start": 258.848,
+"end": 259.887,
+"ratio": 0.76,
+"margin": 1.669,
+"startFrame": 15531,
+"endFrame": 15593
+},
+{
+"id": 90,
+"chapter": "2010",
+"text": "You'll find a tender out and companies talking, but no signed contract.",
+"spoken": "You'll find a tender out and companies talking, but no signed contract.",
+"start": 260.335,
+"end": 264.432,
+"ratio": 1.02,
+"margin": 1.205,
+"startFrame": 15620,
+"endFrame": 15866
+},
+{
+"id": 91,
+"chapter": "2010",
+"text": "Do you see it now?",
+"spoken": "Do you see it now?",
+"start": 265.031,
+"end": 265.763,
+"ratio": 0.87,
+"margin": 1.205,
+"startFrame": 15902,
+"endFrame": 15946
+},
+{
+"id": 92,
+"chapter": "2010",
+"text": "We'd booked the marriage hall, and the other family hadn't said yes.",
+"spoken": "We'd booked the marriage hall, and the other family hadn't said yes.",
+"start": 266.061,
+"end": 269.374,
+"ratio": 0.92,
+"margin": 1.047,
+"startFrame": 15964,
+"endFrame": 16162
+},
+{
+"id": 93,
+"chapter": "2010",
+"text": "To be fair, without a hall no yard can build anything.",
+"spoken": "To be fair, without a hall no yard can build anything.",
+"start": 270.576,
+"end": 273.808,
+"ratio": 1.13,
+"margin": 0.443,
+"startFrame": 16235,
+"endFrame": 16428
+},
+{
+"id": 94,
+"chapter": "2010",
+"text": "If the deal had gone through, you'd call it good planning today.",
+"spoken": "If the deal had gone through, you'd call it good planning today.",
+"start": 274.109,
+"end": 277.043,
+"ratio": 0.85,
+"margin": 0.443,
+"startFrame": 16447,
+"endFrame": 16623
+},
+{
+"id": 95,
+"chapter": "2010",
+"text": "But if you ask me where we lost the ship, I'd put my finger here.",
+"spoken": "But if you ask me where we lost the ship, I'd put my finger here.",
+"start": 277.629,
+"end": 281.074,
+"ratio": 0.94,
+"margin": 0.426,
+"startFrame": 16658,
+"endFrame": 16864
+},
+{
+"id": 96,
+"chapter": "2010",
+"text": "That's my reading, not a verdict.",
+"spoken": "That's my reading, not a verdict.",
+"start": 281.47,
+"end": 283.147,
+"ratio": 0.88,
+"margin": 0.426,
+"startFrame": 16888,
+"endFrame": 16989
+},
+{
+"id": 97,
+"chapter": "2010",
+"text": "I can't show you one villain.",
+"spoken": "I can't show you one villain.",
+"start": 283.429,
+"end": 284.832,
+"ratio": 0.98,
+"margin": 0.768,
+"startFrame": 17006,
+"endFrame": 17090
+},
+{
+"id": 98,
+"chapter": "2010",
+"text": "The money went first to the part we knew how to make, a building.",
+"spoken": "The money went first to the part we knew how to make, a building.",
+"start": 285.141,
+"end": 288.553,
+"ratio": 0.95,
+"margin": 0.16,
+"startFrame": 17108,
+"endFrame": 17313
+},
+{
+"id": 99,
+"chapter": "2010",
+"text": "And the part we didn't know, how to make that hull, was left in somebody else's hands.",
+"spoken": "And the part we didn't know, how to make that hull, was left in somebody else's hands.",
+"start": 288.859,
+"end": 293.791,
+"ratio": 1.01,
+"margin": 0.16,
+"startFrame": 17332,
+"endFrame": 17627
+},
+{
+"id": 100,
+"chapter": "The ship changed",
+"text": "Now come forward with me, because this is where I got a surprise.",
+"spoken": "Now come forward with me, because this is where I got a surprise.",
+"start": 294.949,
+"end": 298.428,
+"ratio": 0.97,
+"margin": 0.847,
+"startFrame": 17697,
+"endFrame": 17906
+},
+{
+"id": 101,
+"chapter": "The ship changed",
+"text": "In twenty twenty-three, the Navy asked our shipyards about twelve new ships, in a paper of a hundred and fifteen pages.",
+"spoken": "In twenty twenty-three, the Navy asked our shipyards about twelve new ships, in a paper of a hundred and fifteen pages.",
+"start": 298.959,
+"end": 305.709,
+"ratio": 1.07,
+"margin": 0.545,
+"startFrame": 17938,
+"endFrame": 18343
+},
+{
+"id": 102,
+"chapter": "The ship changed",
+"text": "I opened it expecting the plastic ship you've been hearing about.",
+"spoken": "I opened it expecting the plastic ship you've been hearing about.",
+"start": 305.979,
+"end": 309.219,
+"ratio": 0.94,
+"margin": 0.545,
+"startFrame": 18359,
+"endFrame": 18553
+},
+{
+"id": 103,
+"chapter": "The ship changed",
+"text": "It isn't.",
+"spoken": "It isn't.",
+"start": 309.779,
+"end": 310.253,
+"ratio": 1.22,
+"margin": 3.653,
+"startFrame": 18587,
+"endFrame": 18615
+},
+{
+"id": 104,
+"chapter": "The ship changed",
+"text": "This one is eighty-seven metres long, not sixty.",
+"spoken": "This one is eighty-seven metres long, not sixty.",
+"start": 311.014,
+"end": 314.283,
+"ratio": 1.21,
+"margin": 0.184,
+"startFrame": 18661,
+"endFrame": 18857
+},
+{
+"id": 105,
+"chapter": "The ship changed",
+"text": "It weighs more than three times as much.",
+"spoken": "It weighs more than three times as much.",
+"start": 314.574,
+"end": 316.857,
+"ratio": 1.1,
+"margin": 0.184,
+"startFrame": 18874,
+"endFrame": 19011
+},
+{
+"id": 106,
+"chapter": "The ship changed",
+"text": "And in the section on the hull, the material it lists is steel.",
+"spoken": "And in the section on the hull, the material it lists is steel.",
+"start": 317.185,
+"end": 320.675,
+"ratio": 1.03,
+"margin": 0.807,
+"startFrame": 19031,
+"endFrame": 19240
+},
+{
+"id": 107,
+"chapter": "The ship changed",
+"text": "The kind we make our warships from.",
+"spoken": "The kind we make our warships from.",
+"start": 321.389,
+"end": 323.058,
+"ratio": 0.92,
+"margin": 1.506,
+"startFrame": 19283,
+"endFrame": 19383
+},
+{
+"id": 108,
+"chapter": "The ship changed",
+"text": "Steel?",
+"spoken": "Steel?",
+"start": 323.69,
+"end": 324.211,
+"ratio": 1.61,
+"margin": 9.9,
+"startFrame": 19421,
+"endFrame": 19453
+},
+{
+"id": 109,
+"chapter": "The ship changed",
+"text": "Near a mine?",
+"spoken": "Near a mine?",
+"start": 324.654,
+"end": 325.36,
+"ratio": 1.21,
+"margin": 9.9,
+"startFrame": 19479,
+"endFrame": 19522
+},
+{
+"id": 110,
+"chapter": "The ship changed",
+"text": "No.",
+"spoken": "No.",
+"start": 326.259,
+"end": 326.627,
+"ratio": 2.84,
+"margin": 9.9,
+"startFrame": 19576,
+"endFrame": 19598
+},
+{
+"id": 111,
+"chapter": "The ship changed",
+"text": "That's the whole idea.",
+"spoken": "That's the whole idea.",
+"start": 327.047,
+"end": 328.027,
+"ratio": 0.89,
+"margin": 9.9,
+"startFrame": 19623,
+"endFrame": 19682
+},
+{
+"id": 112,
+"chapter": "The ship changed",
+"text": "This ship stays outside.",
+"spoken": "This ship stays outside.",
+"start": 328.483,
+"end": 329.989,
+"ratio": 1.16,
+"margin": 9.9,
+"startFrame": 19709,
+"endFrame": 19799
+},
+{
+"id": 113,
+"chapter": "The ship changed",
+"text": "It sends in robots, small boats and underwater craft with nobody on board.",
+"spoken": "It sends in robots, small boats and underwater craft with nobody on board.",
+"start": 330.318,
+"end": 334.655,
+"ratio": 1.12,
+"margin": 1.053,
+"startFrame": 19819,
+"endFrame": 20079
+},
+{
+"id": 114,
+"chapter": "The ship changed",
+"text": "The Dutch have one already, all steel.",
+"spoken": "The Dutch have one already, all steel.",
+"start": 334.967,
+"end": 337.092,
+"ratio": 0.94,
+"margin": 0.274,
+"startFrame": 20098,
+"endFrame": 20226
+},
+{
+"id": 115,
+"chapter": "The ship changed",
+"text": "And in November, Britain said it's buying ships that work this way too.",
+"spoken": "And in November, Britain said it's buying ships that work this way too.",
+"start": 337.435,
+"end": 341.028,
+"ratio": 0.9,
+"margin": 0.274,
+"startFrame": 20246,
+"endFrame": 20462
+},
+{
+"id": 116,
+"chapter": "The ship changed",
+"text": "We waited so long for the ship that the ship itself changed.",
+"spoken": "We waited so long for the ship that the ship itself changed.",
+"start": 341.718,
+"end": 345.357,
+"ratio": 1.04,
+"margin": 0.702,
+"startFrame": 20503,
+"endFrame": 20721
+},
+{
+"id": 117,
+"chapter": "The ship changed",
+"text": "So will that hall in Goa ever get its ship?",
+"spoken": "So will that hall in Goa ever get its ship?",
+"start": 346.987,
+"end": 349.283,
+"ratio": 1.07,
+"margin": 1.069,
+"startFrame": 20819,
+"endFrame": 20957
+},
+{
+"id": 118,
+"chapter": "The ship changed",
+"text": "I don't know.",
+"spoken": "I don't know.",
+"start": 349.663,
+"end": 350.204,
+"ratio": 0.93,
+"margin": 9.9,
+"startFrame": 20980,
+"endFrame": 21012
+},
+{
+"id": 119,
+"chapter": "The ship changed",
+"text": "That paper was only a first request.",
+"spoken": "That paper was only a first request.",
+"start": 350.552,
+"end": 352.683,
+"ratio": 1.13,
+"margin": 0.406,
+"startFrame": 21033,
+"endFrame": 21161
+},
+{
+"id": 120,
+"chapter": "The ship changed",
+"text": "This December, a newspaper reported that the real tender has now gone out.",
+"spoken": "This December, a newspaper reported that the real tender has now gone out.",
+"start": 353.175,
+"end": 357.198,
+"ratio": 0.96,
+"margin": 0.406,
+"startFrame": 21190,
+"endFrame": 21432
+},
+{
+"id": 121,
+"chapter": "The ship changed",
+"text": "I looked for what's in it, and I couldn't find it.",
+"spoken": "I looked for what's in it, and I couldn't find it.",
+"start": 357.616,
+"end": 359.836,
+"ratio": 0.82,
+"margin": 0.842,
+"startFrame": 21457,
+"endFrame": 21590
+},
+{
+"id": 122,
+"chapter": "The ship changed",
+"text": "So when the order is finally given, look for one line.",
+"spoken": "So when the order is finally given, look for one line.",
+"start": 360.274,
+"end": 363.207,
+"ratio": 0.98,
+"margin": 0.867,
+"startFrame": 21616,
+"endFrame": 21792
+},
+{
+"id": 123,
+"chapter": "The ship changed",
+"text": "What is the hull made of?",
+"spoken": "What is the hull made of?",
+"start": 363.638,
+"end": 365.034,
+"ratio": 1.13,
+"margin": 0.873,
+"startFrame": 21818,
+"endFrame": 21902
+},
+{
+"id": 124,
+"chapter": "The ship changed",
+"text": "And there's something good in this, and you should know it.",
+"spoken": "And there's something good in this, and you should know it.",
+"start": 366.603,
+"end": 368.903,
+"ratio": 0.72,
+"margin": 0.146,
+"startFrame": 21996,
+"endFrame": 22134
+},
+{
+"id": 125,
+"chapter": "The ship changed",
+"text": "With a ship like that, nobody's son or daughter has to sail over the mine.",
+"spoken": "With a ship like that, nobody's son or daughter has to sail over the mine.",
+"start": 369.289,
+"end": 373.322,
+"ratio": 1.0,
+"margin": 0.146,
+"startFrame": 22157,
+"endFrame": 22399
+},
+{
+"id": 126,
+"chapter": "The ship changed",
+"text": "And Goa is already working on a boat with no crew, for our Navy, for exactly this job.",
+"spoken": "And Goa is already working on a boat with no crew, for our Navy, for exactly this job.",
+"start": 373.699,
+"end": 379.544,
+"ratio": 1.18,
+"margin": 0.312,
+"startFrame": 22422,
+"endFrame": 22773
+},
+{
+"id": 127,
+"chapter": "The list",
+"text": "Earlier on this channel, we saw a Tejas radar that was made, and left waiting.",
+"spoken": "Earlier on this channel, we saw a Tejas radar that was made, and left waiting.",
+"start": 380.725,
+"end": 384.81,
+"ratio": 1.03,
+"margin": 0.436,
+"startFrame": 22844,
+"endFrame": 23089
+},
+{
+"id": 128,
+"chapter": "The list",
+"text": "Here it's the other way round.",
+"spoken": "Here it's the other way round.",
+"start": 385.276,
+"end": 386.729,
+"ratio": 0.98,
+"margin": 0.59,
+"startFrame": 23117,
+"endFrame": 23204
+},
+{
+"id": 129,
+"chapter": "The list",
+"text": "The hall is waiting, and the ship was never made.",
+"spoken": "The hall is waiting, and the ship was never made.",
+"start": 387.089,
+"end": 389.851,
+"ratio": 0.97,
+"margin": 0.34,
+"startFrame": 23225,
+"endFrame": 23391
+},
+{
+"id": 130,
+"chapter": "The list",
+"text": "So on our list of India's missing parts, this one stays open.",
+"spoken": "So on our list of India's missing parts, this one stays open.",
+"start": 390.214,
+"end": 393.805,
+"ratio": 1.11,
+"margin": 0.34,
+"startFrame": 23413,
+"endFrame": 23628
+},
+{
+"id": 131,
+"chapter": "The list",
+"text": "You came looking for a lost ship.",
+"spoken": "You came looking for a lost ship.",
+"start": 394.426,
+"end": 396.065,
+"ratio": 0.97,
+"margin": 0.895,
+"startFrame": 23666,
+"endFrame": 23764
+},
+{
+"id": 132,
+"chapter": "The list",
+"text": "Nobody sank it.",
+"spoken": "Nobody sank it.",
+"start": 396.797,
+"end": 397.669,
+"ratio": 1.12,
+"margin": 9.9,
+"startFrame": 23808,
+"endFrame": 23860
+},
+{
+"id": 133,
+"chapter": "The list",
+"text": "We'd only booked the hall.",
+"spoken": "We'd only booked the hall.",
+"start": 398.276,
+"end": 399.664,
+"ratio": 1.07,
+"margin": 0.807,
+"startFrame": 23897,
+"endFrame": 23980
+},
+{
+"id": 134,
+"chapter": "The list",
+"text": "Subscribe, and we'll find the next missing part together.",
+"spoken": "Subscribe, and we'll find the next missing part together.",
+"start": 400.661,
+"end": 403.553,
+"ratio": 0.9,
+"margin": 0.359,
+"startFrame": 24040,
+"endFrame": 24213
+},
+{
+"id": 135,
+"chapter": "The list",
+"text": "This is Be Practical with Kishore.",
+"spoken": "This is Be Practical with Kishore.",
+"start": 404.188,
+"end": 406.057,
+"ratio": 0.95,
+"margin": 0.359,
+"startFrame": 24251,
+"endFrame": 24363
+},
+{
+"id": 136,
+"chapter": "The list",
+"text": "Stay practical.",
+"spoken": "Stay practical.",
+"start": 406.43,
+"end": 407.222,
+"ratio": 0.94,
+"margin": 2.443,
+"startFrame": 24386,
+"endFrame": 24433
+}
+],
+"words": [
+{
+"s": 0,
+"w": "Look",
+"start": 0.0,
+"end": 0.2,
+"startFrame": 0,
+"endFrame": 12,
+"heard": true
+},
+{
+"s": 0,
+"w": "at",
+"start": 0.2,
+"end": 0.32,
+"startFrame": 12,
+"endFrame": 19,
+"heard": true
+},
+{
+"s": 0,
+"w": "the",
+"start": 0.32,
+"end": 0.48,
+"startFrame": 19,
+"endFrame": 29,
+"heard": true
+},
+{
+"s": 0,
+"w": "horns",
+"start": 0.48,
+"end": 0.78,
+"startFrame": 29,
+"endFrame": 47,
+"heard": true
+},
+{
+"s": 0,
+"w": "on",
+"start": 0.78,
+"end": 1.02,
+"startFrame": 47,
+"endFrame": 61,
+"heard": true
+},
+{
+"s": 0,
+"w": "this",
+"start": 1.02,
+"end": 1.2,
+"startFrame": 61,
+"endFrame": 72,
+"heard": true
+},
+{
+"s": 0,
+"w": "mine.",
+"start": 1.2,
+"end": 1.48,
+"startFrame": 72,
+"endFrame": 89,
+"heard": true
+},
+{
+"s": 1,
+"w": "A",
+"start": 1.967,
+"end": 2.08,
+"startFrame": 118,
+"endFrame": 125,
+"heard": true
+},
+{
+"s": 1,
+"w": "ship",
+"start": 2.08,
+"end": 2.26,
+"startFrame": 125,
+"endFrame": 136,
+"heard": true
+},
+{
+"s": 1,
+"w": "has",
+"start": 2.26,
+"end": 2.64,
+"startFrame": 136,
+"endFrame": 158,
+"heard": true
+},
+{
+"s": 1,
+"w": "to",
+"start": 2.64,
+"end": 2.9,
+"startFrame": 158,
+"endFrame": 174,
+"heard": true
+},
+{
+"s": 1,
+"w": "hit",
+"start": 2.9,
+"end": 3.06,
+"startFrame": 174,
+"endFrame": 184,
+"heard": true
+},
+{
+"s": 1,
+"w": "one",
+"start": 3.06,
+"end": 3.26,
+"startFrame": 184,
+"endFrame": 196,
+"heard": true
+},
+{
+"s": 1,
+"w": "of",
+"start": 3.26,
+"end": 3.4,
+"startFrame": 196,
+"endFrame": 204,
+"heard": true
+},
+{
+"s": 1,
+"w": "them.",
+"start": 3.4,
+"end": 3.593,
+"startFrame": 204,
+"endFrame": 216,
+"heard": true
+},
+{
+"s": 2,
+"w": "Now",
+"start": 4.421,
+"end": 4.53,
+"startFrame": 265,
+"endFrame": 272,
+"heard": true
+},
+{
+"s": 2,
+"w": "look",
+"start": 4.53,
+"end": 4.71,
+"startFrame": 272,
+"endFrame": 283,
+"heard": true
+},
+{
+"s": 2,
+"w": "underneath,",
+"start": 4.71,
+"end": 5.21,
+"startFrame": 283,
+"endFrame": 313,
+"heard": true
+},
+{
+"s": 2,
+"w": "on",
+"start": 5.39,
+"end": 5.61,
+"startFrame": 323,
+"endFrame": 337,
+"heard": true
+},
+{
+"s": 2,
+"w": "the",
+"start": 5.61,
+"end": 5.73,
+"startFrame": 337,
+"endFrame": 344,
+"heard": true
+},
+{
+"s": 2,
+"w": "seabed.",
+"start": 5.73,
+"end": 6.13,
+"startFrame": 344,
+"endFrame": 368,
+"heard": true
+},
+{
+"s": 3,
+"w": "That",
+"start": 6.573,
+"end": 6.79,
+"startFrame": 394,
+"endFrame": 407,
+"heard": true
+},
+{
+"s": 3,
+"w": "one",
+"start": 6.79,
+"end": 7.03,
+"startFrame": 407,
+"endFrame": 422,
+"heard": true
+},
+{
+"s": 3,
+"w": "has",
+"start": 7.03,
+"end": 7.33,
+"startFrame": 422,
+"endFrame": 440,
+"heard": true
+},
+{
+"s": 3,
+"w": "no",
+"start": 7.33,
+"end": 7.73,
+"startFrame": 440,
+"endFrame": 464,
+"heard": true
+},
+{
+"s": 3,
+"w": "horns.",
+"start": 7.73,
+"end": 8.07,
+"startFrame": 464,
+"endFrame": 484,
+"heard": true
+},
+{
+"s": 4,
+"w": "It",
+"start": 8.444,
+"end": 8.57,
+"startFrame": 507,
+"endFrame": 514,
+"heard": true
+},
+{
+"s": 4,
+"w": "doesn't",
+"start": 8.57,
+"end": 8.89,
+"startFrame": 514,
+"endFrame": 533,
+"heard": true
+},
+{
+"s": 4,
+"w": "need",
+"start": 8.89,
+"end": 9.07,
+"startFrame": 533,
+"endFrame": 544,
+"heard": true
+},
+{
+"s": 4,
+"w": "to",
+"start": 9.07,
+"end": 9.21,
+"startFrame": 544,
+"endFrame": 553,
+"heard": true
+},
+{
+"s": 4,
+"w": "be",
+"start": 9.21,
+"end": 9.35,
+"startFrame": 553,
+"endFrame": 561,
+"heard": true
+},
+{
+"s": 4,
+"w": "touched.",
+"start": 9.35,
+"end": 9.63,
+"startFrame": 561,
+"endFrame": 578,
+"heard": true
+},
+{
+"s": 5,
+"w": "A",
+"start": 10.122,
+"end": 10.23,
+"startFrame": 607,
+"endFrame": 614,
+"heard": true
+},
+{
+"s": 5,
+"w": "steel",
+"start": 10.23,
+"end": 10.53,
+"startFrame": 614,
+"endFrame": 632,
+"heard": true
+},
+{
+"s": 5,
+"w": "ship",
+"start": 10.53,
+"end": 10.81,
+"startFrame": 632,
+"endFrame": 649,
+"heard": true
+},
+{
+"s": 5,
+"w": "only",
+"start": 10.81,
+"end": 11.17,
+"startFrame": 649,
+"endFrame": 670,
+"heard": true
+},
+{
+"s": 5,
+"w": "has",
+"start": 11.17,
+"end": 11.43,
+"startFrame": 670,
+"endFrame": 686,
+"heard": true
+},
+{
+"s": 5,
+"w": "to",
+"start": 11.43,
+"end": 11.61,
+"startFrame": 686,
+"endFrame": 697,
+"heard": true
+},
+{
+"s": 5,
+"w": "pass",
+"start": 11.61,
+"end": 11.87,
+"startFrame": 697,
+"endFrame": 712,
+"heard": true
+},
+{
+"s": 5,
+"w": "over",
+"start": 11.87,
+"end": 12.17,
+"startFrame": 712,
+"endFrame": 730,
+"heard": true
+},
+{
+"s": 5,
+"w": "it.",
+"start": 12.17,
+"end": 12.401,
+"startFrame": 730,
+"endFrame": 744,
+"heard": true
+},
+{
+"s": 6,
+"w": "You",
+"start": 13.062,
+"end": 13.14,
+"startFrame": 784,
+"endFrame": 788,
+"heard": true
+},
+{
+"s": 6,
+"w": "need",
+"start": 13.14,
+"end": 13.28,
+"startFrame": 788,
+"endFrame": 797,
+"heard": true
+},
+{
+"s": 6,
+"w": "a",
+"start": 13.28,
+"end": 13.42,
+"startFrame": 797,
+"endFrame": 805,
+"heard": true
+},
+{
+"s": 6,
+"w": "very",
+"start": 13.42,
+"end": 13.76,
+"startFrame": 805,
+"endFrame": 826,
+"heard": true
+},
+{
+"s": 6,
+"w": "special",
+"start": 13.76,
+"end": 14.18,
+"startFrame": 826,
+"endFrame": 851,
+"heard": true
+},
+{
+"s": 6,
+"w": "ship",
+"start": 14.18,
+"end": 14.42,
+"startFrame": 851,
+"endFrame": 865,
+"heard": true
+},
+{
+"s": 6,
+"w": "to",
+"start": 14.42,
+"end": 14.62,
+"startFrame": 865,
+"endFrame": 877,
+"heard": true
+},
+{
+"s": 6,
+"w": "hunt",
+"start": 14.62,
+"end": 14.78,
+"startFrame": 877,
+"endFrame": 887,
+"heard": true
+},
+{
+"s": 6,
+"w": "that",
+"start": 14.78,
+"end": 15.04,
+"startFrame": 887,
+"endFrame": 902,
+"heard": true
+},
+{
+"s": 6,
+"w": "one.",
+"start": 15.04,
+"end": 15.318,
+"startFrame": 902,
+"endFrame": 919,
+"heard": true
+},
+{
+"s": 7,
+"w": "And",
+"start": 15.763,
+"end": 15.9,
+"startFrame": 946,
+"endFrame": 954,
+"heard": true
+},
+{
+"s": 7,
+"w": "India's",
+"start": 15.9,
+"end": 16.4,
+"startFrame": 954,
+"endFrame": 984,
+"heard": true
+},
+{
+"s": 7,
+"w": "Navy",
+"start": 16.4,
+"end": 16.58,
+"startFrame": 984,
+"endFrame": 995,
+"heard": true
+},
+{
+"s": 7,
+"w": "doesn't",
+"start": 16.58,
+"end": 17.2,
+"startFrame": 995,
+"endFrame": 1032,
+"heard": true
+},
+{
+"s": 7,
+"w": "have",
+"start": 17.2,
+"end": 17.44,
+"startFrame": 1032,
+"endFrame": 1046,
+"heard": true
+},
+{
+"s": 7,
+"w": "even",
+"start": 17.44,
+"end": 17.78,
+"startFrame": 1046,
+"endFrame": 1067,
+"heard": true
+},
+{
+"s": 7,
+"w": "one.",
+"start": 17.78,
+"end": 18.14,
+"startFrame": 1067,
+"endFrame": 1088,
+"heard": true
+},
+{
+"s": 8,
+"w": "But",
+"start": 19.1,
+"end": 19.2,
+"startFrame": 1146,
+"endFrame": 1152,
+"heard": true
+},
+{
+"s": 8,
+"w": "go",
+"start": 19.2,
+"end": 19.36,
+"startFrame": 1152,
+"endFrame": 1162,
+"heard": true
+},
+{
+"s": 8,
+"w": "to",
+"start": 19.36,
+"end": 19.52,
+"startFrame": 1162,
+"endFrame": 1171,
+"heard": true
+},
+{
+"s": 8,
+"w": "Goa,",
+"start": 19.52,
+"end": 19.86,
+"startFrame": 1171,
+"endFrame": 1192,
+"heard": true
+},
+{
+"s": 8,
+"w": "and",
+"start": 20.16,
+"end": 20.24,
+"startFrame": 1210,
+"endFrame": 1214,
+"heard": true
+},
+{
+"s": 8,
+"w": "you'll",
+"start": 20.24,
+"end": 20.42,
+"startFrame": 1214,
+"endFrame": 1225,
+"heard": true
+},
+{
+"s": 8,
+"w": "find",
+"start": 20.42,
+"end": 20.62,
+"startFrame": 1225,
+"endFrame": 1237,
+"heard": true
+},
+{
+"s": 8,
+"w": "a",
+"start": 20.62,
+"end": 20.78,
+"startFrame": 1237,
+"endFrame": 1247,
+"heard": true
+},
+{
+"s": 8,
+"w": "hall",
+"start": 20.78,
+"end": 21.0,
+"startFrame": 1247,
+"endFrame": 1260,
+"heard": true
+},
+{
+"s": 8,
+"w": "made",
+"start": 21.0,
+"end": 21.28,
+"startFrame": 1260,
+"endFrame": 1277,
+"heard": true
+},
+{
+"s": 8,
+"w": "for",
+"start": 21.28,
+"end": 21.5,
+"startFrame": 1277,
+"endFrame": 1290,
+"heard": true
+},
+{
+"s": 8,
+"w": "building",
+"start": 21.5,
+"end": 21.82,
+"startFrame": 1290,
+"endFrame": 1309,
+"heard": true
+},
+{
+"s": 8,
+"w": "exactly",
+"start": 21.82,
+"end": 22.42,
+"startFrame": 1309,
+"endFrame": 1345,
+"heard": true
+},
+{
+"s": 8,
+"w": "that",
+"start": 22.42,
+"end": 22.84,
+"startFrame": 1345,
+"endFrame": 1370,
+"heard": true
+},
+{
+"s": 8,
+"w": "ship.",
+"start": 22.84,
+"end": 23.12,
+"startFrame": 1370,
+"endFrame": 1387,
+"heard": true
+},
+{
+"s": 9,
+"w": "It's",
+"start": 23.586,
+"end": 23.72,
+"startFrame": 1415,
+"endFrame": 1423,
+"heard": true
+},
+{
+"s": 9,
+"w": "been",
+"start": 23.72,
+"end": 23.84,
+"startFrame": 1423,
+"endFrame": 1430,
+"heard": true
+},
+{
+"s": 9,
+"w": "open",
+"start": 23.84,
+"end": 24.08,
+"startFrame": 1430,
+"endFrame": 1445,
+"heard": true
+},
+{
+"s": 9,
+"w": "for",
+"start": 24.08,
+"end": 24.38,
+"startFrame": 1445,
+"endFrame": 1463,
+"heard": true
+},
+{
+"s": 9,
+"w": "six",
+"start": 24.38,
+"end": 24.68,
+"startFrame": 1463,
+"endFrame": 1481,
+"heard": true
+},
+{
+"s": 9,
+"w": "years.",
+"start": 24.68,
+"end": 25.02,
+"startFrame": 1481,
+"endFrame": 1501,
+"heard": true
+},
+{
+"s": 10,
+"w": "So",
+"start": 25.537,
+"end": 25.68,
+"startFrame": 1532,
+"endFrame": 1541,
+"heard": true
+},
+{
+"s": 10,
+"w": "we",
+"start": 25.68,
+"end": 25.8,
+"startFrame": 1541,
+"endFrame": 1548,
+"heard": true
+},
+{
+"s": 10,
+"w": "have",
+"start": 25.8,
+"end": 26.0,
+"startFrame": 1548,
+"endFrame": 1560,
+"heard": true
+},
+{
+"s": 10,
+"w": "the",
+"start": 26.0,
+"end": 26.16,
+"startFrame": 1560,
+"endFrame": 1570,
+"heard": true
+},
+{
+"s": 10,
+"w": "hall.",
+"start": 26.16,
+"end": 26.44,
+"startFrame": 1570,
+"endFrame": 1586,
+"heard": true
+},
+{
+"s": 11,
+"w": "Where's",
+"start": 26.951,
+"end": 27.18,
+"startFrame": 1617,
+"endFrame": 1631,
+"heard": true
+},
+{
+"s": 11,
+"w": "the",
+"start": 27.18,
+"end": 27.3,
+"startFrame": 1631,
+"endFrame": 1638,
+"heard": true
+},
+{
+"s": 11,
+"w": "ship?",
+"start": 27.3,
+"end": 27.52,
+"startFrame": 1638,
+"endFrame": 1651,
+"heard": true
+},
+{
+"s": 12,
+"w": "And",
+"start": 28.873,
+"end": 29.01,
+"startFrame": 1732,
+"endFrame": 1741,
+"heard": false
+},
+{
+"s": 12,
+"w": "why",
+"start": 29.01,
+"end": 29.23,
+"startFrame": 1741,
+"endFrame": 1754,
+"heard": true
+},
+{
+"s": 12,
+"w": "should",
+"start": 29.23,
+"end": 29.41,
+"startFrame": 1754,
+"endFrame": 1765,
+"heard": true
+},
+{
+"s": 12,
+"w": "you",
+"start": 29.41,
+"end": 29.71,
+"startFrame": 1765,
+"endFrame": 1783,
+"heard": true
+},
+{
+"s": 12,
+"w": "care,",
+"start": 29.71,
+"end": 30.03,
+"startFrame": 1783,
+"endFrame": 1802,
+"heard": true
+},
+{
+"s": 12,
+"w": "sitting",
+"start": 30.25,
+"end": 30.45,
+"startFrame": 1815,
+"endFrame": 1827,
+"heard": true
+},
+{
+"s": 12,
+"w": "far",
+"start": 30.45,
+"end": 30.81,
+"startFrame": 1827,
+"endFrame": 1849,
+"heard": true
+},
+{
+"s": 12,
+"w": "from",
+"start": 30.81,
+"end": 31.07,
+"startFrame": 1849,
+"endFrame": 1864,
+"heard": true
+},
+{
+"s": 12,
+"w": "any",
+"start": 31.07,
+"end": 31.27,
+"startFrame": 1864,
+"endFrame": 1876,
+"heard": true
+},
+{
+"s": 12,
+"w": "sea?",
+"start": 31.27,
+"end": 31.55,
+"startFrame": 1876,
+"endFrame": 1893,
+"heard": true
+},
+{
+"s": 13,
+"w": "Because",
+"start": 32.11,
+"end": 32.31,
+"startFrame": 1927,
+"endFrame": 1939,
+"heard": true
+},
+{
+"s": 13,
+"w": "of",
+"start": 32.31,
+"end": 32.49,
+"startFrame": 1939,
+"endFrame": 1949,
+"heard": true
+},
+{
+"s": 13,
+"w": "what's",
+"start": 32.49,
+"end": 32.83,
+"startFrame": 1949,
+"endFrame": 1970,
+"heard": true
+},
+{
+"s": 13,
+"w": "under",
+"start": 32.83,
+"end": 33.15,
+"startFrame": 1970,
+"endFrame": 1989,
+"heard": true
+},
+{
+"s": 13,
+"w": "your",
+"start": 33.15,
+"end": 33.35,
+"startFrame": 1989,
+"endFrame": 2001,
+"heard": true
+},
+{
+"s": 13,
+"w": "cooking",
+"start": 33.35,
+"end": 33.69,
+"startFrame": 2001,
+"endFrame": 2021,
+"heard": true
+},
+{
+"s": 13,
+"w": "pot.",
+"start": 33.69,
+"end": 34.03,
+"startFrame": 2021,
+"endFrame": 2042,
+"heard": true
+},
+{
+"s": 14,
+"w": "Before",
+"start": 34.51,
+"end": 34.73,
+"startFrame": 2071,
+"endFrame": 2084,
+"heard": true
+},
+{
+"s": 14,
+"w": "this",
+"start": 34.73,
+"end": 34.99,
+"startFrame": 2084,
+"endFrame": 2099,
+"heard": true
+},
+{
+"s": 14,
+"w": "year's",
+"start": 34.99,
+"end": 35.29,
+"startFrame": 2099,
+"endFrame": 2117,
+"heard": true
+},
+{
+"s": 14,
+"w": "trouble,",
+"start": 35.29,
+"end": 35.59,
+"startFrame": 2117,
+"endFrame": 2135,
+"heard": true
+},
+{
+"s": 14,
+"w": "about",
+"start": 35.89,
+"end": 36.09,
+"startFrame": 2153,
+"endFrame": 2165,
+"heard": true
+},
+{
+"s": 14,
+"w": "ninety",
+"start": 36.09,
+"end": 36.413,
+"startFrame": 2165,
+"endFrame": 2185,
+"heard": false
+},
+{
+"s": 14,
+"w": "percent",
+"start": 36.413,
+"end": 36.79,
+"startFrame": 2185,
+"endFrame": 2207,
+"heard": false
+},
+{
+"s": 14,
+"w": "of",
+"start": 36.79,
+"end": 37.15,
+"startFrame": 2207,
+"endFrame": 2229,
+"heard": true
+},
+{
+"s": 14,
+"w": "India's",
+"start": 37.15,
+"end": 37.51,
+"startFrame": 2229,
+"endFrame": 2251,
+"heard": true
+},
+{
+"s": 14,
+"w": "imported",
+"start": 37.51,
+"end": 37.97,
+"startFrame": 2251,
+"endFrame": 2278,
+"heard": true
+},
+{
+"s": 14,
+"w": "cooking",
+"start": 37.97,
+"end": 38.37,
+"startFrame": 2278,
+"endFrame": 2302,
+"heard": true
+},
+{
+"s": 14,
+"w": "gas",
+"start": 38.37,
+"end": 38.73,
+"startFrame": 2302,
+"endFrame": 2324,
+"heard": true
+},
+{
+"s": 14,
+"w": "came",
+"start": 38.73,
+"end": 39.01,
+"startFrame": 2324,
+"endFrame": 2341,
+"heard": true
+},
+{
+"s": 14,
+"w": "through",
+"start": 39.01,
+"end": 39.25,
+"startFrame": 2341,
+"endFrame": 2355,
+"heard": true
+},
+{
+"s": 14,
+"w": "one",
+"start": 39.25,
+"end": 39.63,
+"startFrame": 2355,
+"endFrame": 2378,
+"heard": true
+},
+{
+"s": 14,
+"w": "narrow",
+"start": 39.63,
+"end": 40.11,
+"startFrame": 2378,
+"endFrame": 2407,
+"heard": true
+},
+{
+"s": 14,
+"w": "stretch",
+"start": 40.11,
+"end": 40.41,
+"startFrame": 2407,
+"endFrame": 2425,
+"heard": true
+},
+{
+"s": 14,
+"w": "of",
+"start": 40.41,
+"end": 40.63,
+"startFrame": 2425,
+"endFrame": 2438,
+"heard": true
+},
+{
+"s": 14,
+"w": "water.",
+"start": 40.63,
+"end": 41.01,
+"startFrame": 2438,
+"endFrame": 2461,
+"heard": true
+},
+{
+"s": 15,
+"w": "The",
+"start": 41.474,
+"end": 41.57,
+"startFrame": 2488,
+"endFrame": 2494,
+"heard": true
+},
+{
+"s": 15,
+"w": "Strait",
+"start": 41.57,
+"end": 41.81,
+"startFrame": 2494,
+"endFrame": 2509,
+"heard": true
+},
+{
+"s": 15,
+"w": "of",
+"start": 41.81,
+"end": 42.05,
+"startFrame": 2509,
+"endFrame": 2523,
+"heard": true
+},
+{
+"s": 15,
+"w": "Hormuz.",
+"start": 42.05,
+"end": 42.51,
+"startFrame": 2523,
+"endFrame": 2551,
+"heard": true
+},
+{
+"s": 16,
+"w": "Iran",
+"start": 43.213,
+"end": 43.46,
+"startFrame": 2593,
+"endFrame": 2608,
+"heard": true
+},
+{
+"s": 16,
+"w": "has",
+"start": 43.46,
+"end": 43.7,
+"startFrame": 2608,
+"endFrame": 2622,
+"heard": true
+},
+{
+"s": 16,
+"w": "said,",
+"start": 43.7,
+"end": 43.96,
+"startFrame": 2622,
+"endFrame": 2638,
+"heard": true
+},
+{
+"s": 16,
+"w": "more",
+"start": 44.1,
+"end": 44.34,
+"startFrame": 2646,
+"endFrame": 2660,
+"heard": true
+},
+{
+"s": 16,
+"w": "than",
+"start": 44.34,
+"end": 44.52,
+"startFrame": 2660,
+"endFrame": 2671,
+"heard": true
+},
+{
+"s": 16,
+"w": "once,",
+"start": 44.52,
+"end": 44.82,
+"startFrame": 2671,
+"endFrame": 2689,
+"heard": true
+},
+{
+"s": 16,
+"w": "that",
+"start": 45.14,
+"end": 45.24,
+"startFrame": 2708,
+"endFrame": 2714,
+"heard": true
+},
+{
+"s": 16,
+"w": "ships",
+"start": 45.24,
+"end": 45.52,
+"startFrame": 2714,
+"endFrame": 2731,
+"heard": true
+},
+{
+"s": 16,
+"w": "hit",
+"start": 45.52,
+"end": 45.84,
+"startFrame": 2731,
+"endFrame": 2750,
+"heard": true
+},
+{
+"s": 16,
+"w": "mines",
+"start": 45.84,
+"end": 46.2,
+"startFrame": 2750,
+"endFrame": 2772,
+"heard": true
+},
+{
+"s": 16,
+"w": "there.",
+"start": 46.2,
+"end": 46.579,
+"startFrame": 2772,
+"endFrame": 2795,
+"heard": true
+},
+{
+"s": 17,
+"w": "The",
+"start": 47.028,
+"end": 47.16,
+"startFrame": 2822,
+"endFrame": 2830,
+"heard": true
+},
+{
+"s": 17,
+"w": "American",
+"start": 47.16,
+"end": 47.48,
+"startFrame": 2830,
+"endFrame": 2849,
+"heard": true
+},
+{
+"s": 17,
+"w": "military",
+"start": 47.48,
+"end": 47.88,
+"startFrame": 2849,
+"endFrame": 2873,
+"heard": true
+},
+{
+"s": 17,
+"w": "called",
+"start": 47.88,
+"end": 48.28,
+"startFrame": 2873,
+"endFrame": 2897,
+"heard": true
+},
+{
+"s": 17,
+"w": "at",
+"start": 48.28,
+"end": 48.48,
+"startFrame": 2897,
+"endFrame": 2909,
+"heard": true
+},
+{
+"s": 17,
+"w": "least",
+"start": 48.48,
+"end": 48.68,
+"startFrame": 2909,
+"endFrame": 2921,
+"heard": true
+},
+{
+"s": 17,
+"w": "one",
+"start": 48.68,
+"end": 49.08,
+"startFrame": 2921,
+"endFrame": 2945,
+"heard": true
+},
+{
+"s": 17,
+"w": "of",
+"start": 49.08,
+"end": 49.2,
+"startFrame": 2945,
+"endFrame": 2952,
+"heard": true
+},
+{
+"s": 17,
+"w": "those",
+"start": 49.2,
+"end": 49.42,
+"startFrame": 2952,
+"endFrame": 2965,
+"heard": true
+},
+{
+"s": 17,
+"w": "stories",
+"start": 49.42,
+"end": 49.82,
+"startFrame": 2965,
+"endFrame": 2989,
+"heard": true
+},
+{
+"s": 17,
+"w": "false.",
+"start": 49.82,
+"end": 50.2,
+"startFrame": 2989,
+"endFrame": 3012,
+"heard": true
+},
+{
+"s": 18,
+"w": "But",
+"start": 50.833,
+"end": 50.92,
+"startFrame": 3050,
+"endFrame": 3055,
+"heard": true
+},
+{
+"s": 18,
+"w": "you",
+"start": 50.92,
+"end": 51.08,
+"startFrame": 3055,
+"endFrame": 3065,
+"heard": true
+},
+{
+"s": 18,
+"w": "should",
+"start": 51.08,
+"end": 51.26,
+"startFrame": 3065,
+"endFrame": 3076,
+"heard": true
+},
+{
+"s": 18,
+"w": "know",
+"start": 51.26,
+"end": 51.5,
+"startFrame": 3076,
+"endFrame": 3090,
+"heard": true
+},
+{
+"s": 18,
+"w": "it",
+"start": 51.5,
+"end": 51.76,
+"startFrame": 3090,
+"endFrame": 3106,
+"heard": true
+},
+{
+"s": 18,
+"w": "also",
+"start": 51.76,
+"end": 52.12,
+"startFrame": 3106,
+"endFrame": 3127,
+"heard": true
+},
+{
+"s": 18,
+"w": "says",
+"start": 52.12,
+"end": 52.54,
+"startFrame": 3127,
+"endFrame": 3152,
+"heard": true
+},
+{
+"s": 18,
+"w": "its",
+"start": 52.54,
+"end": 52.88,
+"startFrame": 3152,
+"endFrame": 3173,
+"heard": true
+},
+{
+"s": 18,
+"w": "own",
+"start": 52.88,
+"end": 53.2,
+"startFrame": 3173,
+"endFrame": 3192,
+"heard": true
+},
+{
+"s": 18,
+"w": "people",
+"start": 53.2,
+"end": 53.58,
+"startFrame": 3192,
+"endFrame": 3215,
+"heard": true
+},
+{
+"s": 18,
+"w": "spent",
+"start": 53.58,
+"end": 53.98,
+"startFrame": 3215,
+"endFrame": 3239,
+"heard": true
+},
+{
+"s": 18,
+"w": "months",
+"start": 53.98,
+"end": 54.46,
+"startFrame": 3239,
+"endFrame": 3268,
+"heard": true
+},
+{
+"s": 18,
+"w": "clearing",
+"start": 54.46,
+"end": 54.86,
+"startFrame": 3268,
+"endFrame": 3292,
+"heard": true
+},
+{
+"s": 18,
+"w": "mines",
+"start": 54.86,
+"end": 55.26,
+"startFrame": 3292,
+"endFrame": 3316,
+"heard": true
+},
+{
+"s": 18,
+"w": "there.",
+"start": 55.26,
+"end": 55.582,
+"startFrame": 3316,
+"endFrame": 3335,
+"heard": true
+},
+{
+"s": 19,
+"w": "Months.",
+"start": 56.03,
+"end": 56.639,
+"startFrame": 3362,
+"endFrame": 3398,
+"heard": false
+},
+{
+"s": 20,
+"w": "And",
+"start": 57.04,
+"end": 57.14,
+"startFrame": 3422,
+"endFrame": 3428,
+"heard": true
+},
+{
+"s": 20,
+"w": "that's",
+"start": 57.14,
+"end": 57.48,
+"startFrame": 3428,
+"endFrame": 3449,
+"heard": true
+},
+{
+"s": 20,
+"w": "America.",
+"start": 57.48,
+"end": 57.9,
+"startFrame": 3449,
+"endFrame": 3474,
+"heard": true
+},
+{
+"s": 21,
+"w": "Your",
+"start": 59.229,
+"end": 59.43,
+"startFrame": 3554,
+"endFrame": 3566,
+"heard": true
+},
+{
+"s": 21,
+"w": "cylinder",
+"start": 59.43,
+"end": 59.81,
+"startFrame": 3566,
+"endFrame": 3589,
+"heard": true
+},
+{
+"s": 21,
+"w": "kept",
+"start": 59.81,
+"end": 60.15,
+"startFrame": 3589,
+"endFrame": 3609,
+"heard": true
+},
+{
+"s": 21,
+"w": "coming",
+"start": 60.15,
+"end": 60.59,
+"startFrame": 3609,
+"endFrame": 3635,
+"heard": true
+},
+{
+"s": 21,
+"w": "because",
+"start": 60.59,
+"end": 60.97,
+"startFrame": 3635,
+"endFrame": 3658,
+"heard": true
+},
+{
+"s": 21,
+"w": "India",
+"start": 60.97,
+"end": 61.33,
+"startFrame": 3658,
+"endFrame": 3680,
+"heard": true
+},
+{
+"s": 21,
+"w": "bought",
+"start": 61.33,
+"end": 61.57,
+"startFrame": 3680,
+"endFrame": 3694,
+"heard": true
+},
+{
+"s": 21,
+"w": "from",
+"start": 61.57,
+"end": 61.87,
+"startFrame": 3694,
+"endFrame": 3712,
+"heard": true
+},
+{
+"s": 21,
+"w": "more",
+"start": 61.87,
+"end": 62.15,
+"startFrame": 3712,
+"endFrame": 3729,
+"heard": true
+},
+{
+"s": 21,
+"w": "countries.",
+"start": 62.15,
+"end": 62.57,
+"startFrame": 3729,
+"endFrame": 3754,
+"heard": true
+},
+{
+"s": 22,
+"w": "Our",
+"start": 63.053,
+"end": 63.19,
+"startFrame": 3783,
+"endFrame": 3791,
+"heard": true
+},
+{
+"s": 22,
+"w": "Navy",
+"start": 63.19,
+"end": 63.39,
+"startFrame": 3791,
+"endFrame": 3803,
+"heard": true
+},
+{
+"s": 22,
+"w": "isn't",
+"start": 63.39,
+"end": 63.79,
+"startFrame": 3803,
+"endFrame": 3827,
+"heard": true
+},
+{
+"s": 22,
+"w": "helpless",
+"start": 63.79,
+"end": 64.11,
+"startFrame": 3827,
+"endFrame": 3847,
+"heard": true
+},
+{
+"s": 22,
+"w": "either,",
+"start": 64.11,
+"end": 64.53,
+"startFrame": 3847,
+"endFrame": 3872,
+"heard": true
+},
+{
+"s": 22,
+"w": "it",
+"start": 64.85,
+"end": 64.93,
+"startFrame": 3891,
+"endFrame": 3896,
+"heard": true
+},
+{
+"s": 22,
+"w": "has",
+"start": 64.93,
+"end": 65.11,
+"startFrame": 3896,
+"endFrame": 3907,
+"heard": true
+},
+{
+"s": 22,
+"w": "clip-on",
+"start": 65.11,
+"end": 65.61,
+"startFrame": 3907,
+"endFrame": 3937,
+"heard": false
+},
+{
+"s": 22,
+"w": "sweeping",
+"start": 65.61,
+"end": 65.95,
+"startFrame": 3937,
+"endFrame": 3957,
+"heard": true
+},
+{
+"s": 22,
+"w": "gear",
+"start": 65.95,
+"end": 66.29,
+"startFrame": 3957,
+"endFrame": 3977,
+"heard": true
+},
+{
+"s": 22,
+"w": "for",
+"start": 66.29,
+"end": 66.51,
+"startFrame": 3977,
+"endFrame": 3991,
+"heard": true
+},
+{
+"s": 22,
+"w": "smaller",
+"start": 66.51,
+"end": 66.85,
+"startFrame": 3991,
+"endFrame": 4011,
+"heard": true
+},
+{
+"s": 22,
+"w": "boats.",
+"start": 66.85,
+"end": 67.23,
+"startFrame": 4011,
+"endFrame": 4034,
+"heard": true
+},
+{
+"s": 23,
+"w": "But",
+"start": 67.601,
+"end": 67.73,
+"startFrame": 4056,
+"endFrame": 4064,
+"heard": true
+},
+{
+"s": 23,
+"w": "a",
+"start": 67.73,
+"end": 67.89,
+"startFrame": 4064,
+"endFrame": 4073,
+"heard": true
+},
+{
+"s": 23,
+"w": "ship",
+"start": 67.89,
+"end": 68.05,
+"startFrame": 4073,
+"endFrame": 4083,
+"heard": true
+},
+{
+"s": 23,
+"w": "built",
+"start": 68.05,
+"end": 68.33,
+"startFrame": 4083,
+"endFrame": 4100,
+"heard": true
+},
+{
+"s": 23,
+"w": "for",
+"start": 68.33,
+"end": 68.55,
+"startFrame": 4100,
+"endFrame": 4113,
+"heard": true
+},
+{
+"s": 23,
+"w": "this",
+"start": 68.55,
+"end": 68.79,
+"startFrame": 4113,
+"endFrame": 4127,
+"heard": true
+},
+{
+"s": 23,
+"w": "job?",
+"start": 68.79,
+"end": 69.188,
+"startFrame": 4127,
+"endFrame": 4151,
+"heard": true
+},
+{
+"s": 24,
+"w": "None.",
+"start": 69.71,
+"end": 69.83,
+"startFrame": 4183,
+"endFrame": 4190,
+"heard": true
+},
+{
+"s": 25,
+"w": "And",
+"start": 70.821,
+"end": 70.93,
+"startFrame": 4249,
+"endFrame": 4256,
+"heard": true
+},
+{
+"s": 25,
+"w": "why",
+"start": 70.93,
+"end": 71.13,
+"startFrame": 4256,
+"endFrame": 4268,
+"heard": true
+},
+{
+"s": 25,
+"w": "couldn't",
+"start": 71.13,
+"end": 71.43,
+"startFrame": 4268,
+"endFrame": 4286,
+"heard": true
+},
+{
+"s": 25,
+"w": "any",
+"start": 71.43,
+"end": 71.73,
+"startFrame": 4286,
+"endFrame": 4304,
+"heard": true
+},
+{
+"s": 25,
+"w": "Indian",
+"start": 71.73,
+"end": 72.03,
+"startFrame": 4304,
+"endFrame": 4322,
+"heard": true
+},
+{
+"s": 25,
+"w": "shipyard",
+"start": 72.03,
+"end": 72.49,
+"startFrame": 4322,
+"endFrame": 4349,
+"heard": true
+},
+{
+"s": 25,
+"w": "just",
+"start": 72.49,
+"end": 72.81,
+"startFrame": 4349,
+"endFrame": 4369,
+"heard": true
+},
+{
+"s": 25,
+"w": "weld",
+"start": 72.81,
+"end": 73.09,
+"startFrame": 4369,
+"endFrame": 4385,
+"heard": true
+},
+{
+"s": 25,
+"w": "one?",
+"start": 73.09,
+"end": 73.41,
+"startFrame": 4385,
+"endFrame": 4405,
+"heard": true
+},
+{
+"s": 26,
+"w": "Try",
+"start": 74.139,
+"end": 74.28,
+"startFrame": 4448,
+"endFrame": 4457,
+"heard": true
+},
+{
+"s": 26,
+"w": "something",
+"start": 74.28,
+"end": 74.54,
+"startFrame": 4457,
+"endFrame": 4472,
+"heard": true
+},
+{
+"s": 26,
+"w": "at",
+"start": 74.54,
+"end": 74.78,
+"startFrame": 4472,
+"endFrame": 4487,
+"heard": true
+},
+{
+"s": 26,
+"w": "home.",
+"start": 74.78,
+"end": 75.04,
+"startFrame": 4487,
+"endFrame": 4502,
+"heard": true
+},
+{
+"s": 27,
+"w": "Put",
+"start": 75.435,
+"end": 75.52,
+"startFrame": 4526,
+"endFrame": 4531,
+"heard": true
+},
+{
+"s": 27,
+"w": "a",
+"start": 75.52,
+"end": 75.64,
+"startFrame": 4531,
+"endFrame": 4538,
+"heard": true
+},
+{
+"s": 27,
+"w": "small",
+"start": 75.64,
+"end": 75.98,
+"startFrame": 4538,
+"endFrame": 4559,
+"heard": true
+},
+{
+"s": 27,
+"w": "compass",
+"start": 75.98,
+"end": 76.3,
+"startFrame": 4559,
+"endFrame": 4578,
+"heard": true
+},
+{
+"s": 27,
+"w": "on",
+"start": 76.3,
+"end": 76.56,
+"startFrame": 4578,
+"endFrame": 4594,
+"heard": true
+},
+{
+"s": 27,
+"w": "the",
+"start": 76.56,
+"end": 76.68,
+"startFrame": 4594,
+"endFrame": 4601,
+"heard": true
+},
+{
+"s": 27,
+"w": "table,",
+"start": 76.68,
+"end": 76.96,
+"startFrame": 4601,
+"endFrame": 4618,
+"heard": true
+},
+{
+"s": 27,
+"w": "and",
+"start": 76.96,
+"end": 77.36,
+"startFrame": 4618,
+"endFrame": 4642,
+"heard": true
+},
+{
+"s": 27,
+"w": "bring",
+"start": 77.36,
+"end": 77.54,
+"startFrame": 4642,
+"endFrame": 4652,
+"heard": true
+},
+{
+"s": 27,
+"w": "an",
+"start": 77.54,
+"end": 77.74,
+"startFrame": 4652,
+"endFrame": 4664,
+"heard": true
+},
+{
+"s": 27,
+"w": "iron",
+"start": 77.74,
+"end": 78.06,
+"startFrame": 4664,
+"endFrame": 4684,
+"heard": true
+},
+{
+"s": 27,
+"w": "kadhai",
+"start": 78.06,
+"end": 78.42,
+"startFrame": 4684,
+"endFrame": 4705,
+"heard": true
+},
+{
+"s": 27,
+"w": "near",
+"start": 78.42,
+"end": 78.62,
+"startFrame": 4705,
+"endFrame": 4717,
+"heard": true
+},
+{
+"s": 27,
+"w": "it.",
+"start": 78.62,
+"end": 78.885,
+"startFrame": 4717,
+"endFrame": 4733,
+"heard": true
+},
+{
+"s": 28,
+"w": "Watch",
+"start": 79.696,
+"end": 79.86,
+"startFrame": 4782,
+"endFrame": 4792,
+"heard": false
+},
+{
+"s": 28,
+"w": "the",
+"start": 79.86,
+"end": 80.08,
+"startFrame": 4792,
+"endFrame": 4805,
+"heard": true
+},
+{
+"s": 28,
+"w": "needle",
+"start": 80.08,
+"end": 80.26,
+"startFrame": 4805,
+"endFrame": 4816,
+"heard": true
+},
+{
+"s": 28,
+"w": "turn.",
+"start": 80.26,
+"end": 80.62,
+"startFrame": 4816,
+"endFrame": 4837,
+"heard": true
+},
+{
+"s": 29,
+"w": "You",
+"start": 81.086,
+"end": 81.2,
+"startFrame": 4865,
+"endFrame": 4872,
+"heard": true
+},
+{
+"s": 29,
+"w": "never",
+"start": 81.2,
+"end": 81.52,
+"startFrame": 4872,
+"endFrame": 4891,
+"heard": true
+},
+{
+"s": 29,
+"w": "touched",
+"start": 81.52,
+"end": 81.8,
+"startFrame": 4891,
+"endFrame": 4908,
+"heard": true
+},
+{
+"s": 29,
+"w": "it.",
+"start": 81.8,
+"end": 82.104,
+"startFrame": 4908,
+"endFrame": 4926,
+"heard": true
+},
+{
+"s": 30,
+"w": "The",
+"start": 82.449,
+"end": 82.56,
+"startFrame": 4947,
+"endFrame": 4954,
+"heard": false
+},
+{
+"s": 30,
+"w": "iron",
+"start": 82.56,
+"end": 82.9,
+"startFrame": 4954,
+"endFrame": 4974,
+"heard": true
+},
+{
+"s": 30,
+"w": "did",
+"start": 82.9,
+"end": 83.14,
+"startFrame": 4974,
+"endFrame": 4988,
+"heard": true
+},
+{
+"s": 30,
+"w": "that",
+"start": 83.14,
+"end": 83.38,
+"startFrame": 4988,
+"endFrame": 5003,
+"heard": true
+},
+{
+"s": 30,
+"w": "from",
+"start": 83.38,
+"end": 83.6,
+"startFrame": 5003,
+"endFrame": 5016,
+"heard": true
+},
+{
+"s": 30,
+"w": "a",
+"start": 83.6,
+"end": 83.78,
+"startFrame": 5016,
+"endFrame": 5027,
+"heard": true
+},
+{
+"s": 30,
+"w": "distance.",
+"start": 83.78,
+"end": 84.18,
+"startFrame": 5027,
+"endFrame": 5051,
+"heard": true
+},
+{
+"s": 31,
+"w": "A",
+"start": 84.904,
+"end": 84.99,
+"startFrame": 5094,
+"endFrame": 5099,
+"heard": true
+},
+{
+"s": 31,
+"w": "magnetic",
+"start": 84.99,
+"end": 85.39,
+"startFrame": 5099,
+"endFrame": 5123,
+"heard": true
+},
+{
+"s": 31,
+"w": "mine",
+"start": 85.39,
+"end": 85.77,
+"startFrame": 5123,
+"endFrame": 5146,
+"heard": true
+},
+{
+"s": 31,
+"w": "is",
+"start": 85.77,
+"end": 86.05,
+"startFrame": 5146,
+"endFrame": 5163,
+"heard": true
+},
+{
+"s": 31,
+"w": "the",
+"start": 86.05,
+"end": 86.21,
+"startFrame": 5163,
+"endFrame": 5173,
+"heard": true
+},
+{
+"s": 31,
+"w": "compass",
+"start": 86.21,
+"end": 86.53,
+"startFrame": 5173,
+"endFrame": 5192,
+"heard": true
+},
+{
+"s": 31,
+"w": "on",
+"start": 86.53,
+"end": 86.81,
+"startFrame": 5192,
+"endFrame": 5209,
+"heard": true
+},
+{
+"s": 31,
+"w": "your",
+"start": 86.81,
+"end": 86.97,
+"startFrame": 5209,
+"endFrame": 5218,
+"heard": true
+},
+{
+"s": 31,
+"w": "table,",
+"start": 86.97,
+"end": 87.31,
+"startFrame": 5218,
+"endFrame": 5239,
+"heard": true
+},
+{
+"s": 31,
+"w": "with",
+"start": 87.51,
+"end": 87.77,
+"startFrame": 5251,
+"endFrame": 5266,
+"heard": true
+},
+{
+"s": 31,
+"w": "explosive",
+"start": 87.77,
+"end": 88.31,
+"startFrame": 5266,
+"endFrame": 5299,
+"heard": true
+},
+{
+"s": 31,
+"w": "behind",
+"start": 88.31,
+"end": 88.81,
+"startFrame": 5299,
+"endFrame": 5329,
+"heard": true
+},
+{
+"s": 31,
+"w": "it.",
+"start": 88.81,
+"end": 89.093,
+"startFrame": 5329,
+"endFrame": 5346,
+"heard": true
+},
+{
+"s": 32,
+"w": "So",
+"start": 89.68,
+"end": 89.8,
+"startFrame": 5381,
+"endFrame": 5388,
+"heard": true
+},
+{
+"s": 32,
+"w": "if",
+"start": 89.8,
+"end": 89.9,
+"startFrame": 5388,
+"endFrame": 5394,
+"heard": true
+},
+{
+"s": 32,
+"w": "you're",
+"start": 89.9,
+"end": 90.08,
+"startFrame": 5394,
+"endFrame": 5405,
+"heard": true
+},
+{
+"s": 32,
+"w": "going",
+"start": 90.08,
+"end": 90.28,
+"startFrame": 5405,
+"endFrame": 5417,
+"heard": true
+},
+{
+"s": 32,
+"w": "in",
+"start": 90.28,
+"end": 90.48,
+"startFrame": 5417,
+"endFrame": 5429,
+"heard": true
+},
+{
+"s": 32,
+"w": "close,",
+"start": 90.48,
+"end": 90.8,
+"startFrame": 5429,
+"endFrame": 5448,
+"heard": true
+},
+{
+"s": 32,
+"w": "your",
+"start": 91.28,
+"end": 91.38,
+"startFrame": 5477,
+"endFrame": 5483,
+"heard": true
+},
+{
+"s": 32,
+"w": "ship",
+"start": 91.38,
+"end": 91.64,
+"startFrame": 5483,
+"endFrame": 5498,
+"heard": true
+},
+{
+"s": 32,
+"w": "can't",
+"start": 91.64,
+"end": 92.14,
+"startFrame": 5498,
+"endFrame": 5528,
+"heard": true
+},
+{
+"s": 32,
+"w": "be",
+"start": 92.14,
+"end": 92.3,
+"startFrame": 5528,
+"endFrame": 5538,
+"heard": true
+},
+{
+"s": 32,
+"w": "ordinary",
+"start": 92.3,
+"end": 92.64,
+"startFrame": 5538,
+"endFrame": 5558,
+"heard": true
+},
+{
+"s": 32,
+"w": "steel.",
+"start": 92.64,
+"end": 93.06,
+"startFrame": 5558,
+"endFrame": 5584,
+"heard": true
+},
+{
+"s": 33,
+"w": "The",
+"start": 93.507,
+"end": 93.6,
+"startFrame": 5610,
+"endFrame": 5616,
+"heard": true
+},
+{
+"s": 33,
+"w": "one",
+"start": 93.6,
+"end": 93.8,
+"startFrame": 5616,
+"endFrame": 5628,
+"heard": true
+},
+{
+"s": 33,
+"w": "Goa",
+"start": 93.8,
+"end": 94.16,
+"startFrame": 5628,
+"endFrame": 5650,
+"heard": true
+},
+{
+"s": 33,
+"w": "planned",
+"start": 94.16,
+"end": 94.4,
+"startFrame": 5650,
+"endFrame": 5664,
+"heard": false
+},
+{
+"s": 33,
+"w": "has",
+"start": 94.4,
+"end": 94.72,
+"startFrame": 5664,
+"endFrame": 5683,
+"heard": true
+},
+{
+"s": 33,
+"w": "a",
+"start": 94.72,
+"end": 94.9,
+"startFrame": 5683,
+"endFrame": 5694,
+"heard": true
+},
+{
+"s": 33,
+"w": "hull",
+"start": 94.9,
+"end": 95.08,
+"startFrame": 5694,
+"endFrame": 5705,
+"heard": true
+},
+{
+"s": 33,
+"w": "of",
+"start": 95.08,
+"end": 95.34,
+"startFrame": 5705,
+"endFrame": 5720,
+"heard": true
+},
+{
+"s": 33,
+"w": "plastic.",
+"start": 95.34,
+"end": 95.82,
+"startFrame": 5720,
+"endFrame": 5749,
+"heard": true
+},
+{
+"s": 34,
+"w": "You're",
+"start": 96.339,
+"end": 96.46,
+"startFrame": 5780,
+"endFrame": 5788,
+"heard": true
+},
+{
+"s": 34,
+"w": "thinking",
+"start": 96.46,
+"end": 96.62,
+"startFrame": 5788,
+"endFrame": 5797,
+"heard": true
+},
+{
+"s": 34,
+"w": "of",
+"start": 96.62,
+"end": 96.84,
+"startFrame": 5797,
+"endFrame": 5810,
+"heard": true
+},
+{
+"s": 34,
+"w": "a",
+"start": 96.84,
+"end": 96.98,
+"startFrame": 5810,
+"endFrame": 5819,
+"heard": true
+},
+{
+"s": 34,
+"w": "bucket?",
+"start": 96.98,
+"end": 97.2,
+"startFrame": 5819,
+"endFrame": 5832,
+"heard": true
+},
+{
+"s": 35,
+"w": "Don't.",
+"start": 97.69,
+"end": 98.06,
+"startFrame": 5861,
+"endFrame": 5884,
+"heard": true
+},
+{
+"s": 36,
+"w": "It's",
+"start": 98.683,
+"end": 98.9,
+"startFrame": 5921,
+"endFrame": 5934,
+"heard": true
+},
+{
+"s": 36,
+"w": "glass",
+"start": 98.9,
+"end": 99.16,
+"startFrame": 5934,
+"endFrame": 5950,
+"heard": true
+},
+{
+"s": 36,
+"w": "fibre",
+"start": 99.16,
+"end": 99.52,
+"startFrame": 5950,
+"endFrame": 5971,
+"heard": false
+},
+{
+"s": 36,
+"w": "and",
+"start": 99.52,
+"end": 99.88,
+"startFrame": 5971,
+"endFrame": 5993,
+"heard": true
+},
+{
+"s": 36,
+"w": "resin,",
+"start": 99.88,
+"end": 100.26,
+"startFrame": 5993,
+"endFrame": 6016,
+"heard": true
+},
+{
+"s": 36,
+"w": "laid",
+"start": 100.48,
+"end": 100.74,
+"startFrame": 6029,
+"endFrame": 6044,
+"heard": true
+},
+{
+"s": 36,
+"w": "up",
+"start": 100.74,
+"end": 100.92,
+"startFrame": 6044,
+"endFrame": 6055,
+"heard": true
+},
+{
+"s": 36,
+"w": "into",
+"start": 100.92,
+"end": 101.18,
+"startFrame": 6055,
+"endFrame": 6071,
+"heard": true
+},
+{
+"s": 36,
+"w": "one",
+"start": 101.18,
+"end": 101.56,
+"startFrame": 6071,
+"endFrame": 6094,
+"heard": true
+},
+{
+"s": 36,
+"w": "thick",
+"start": 101.56,
+"end": 101.88,
+"startFrame": 6094,
+"endFrame": 6113,
+"heard": true
+},
+{
+"s": 36,
+"w": "skin,",
+"start": 101.88,
+"end": 102.32,
+"startFrame": 6113,
+"endFrame": 6139,
+"heard": true
+},
+{
+"s": 36,
+"w": "sixty",
+"start": 102.32,
+"end": 102.72,
+"startFrame": 6139,
+"endFrame": 6163,
+"heard": false
+},
+{
+"s": 36,
+"w": "metres",
+"start": 102.72,
+"end": 103.2,
+"startFrame": 6163,
+"endFrame": 6192,
+"heard": false
+},
+{
+"s": 36,
+"w": "long,",
+"start": 103.2,
+"end": 103.66,
+"startFrame": 6192,
+"endFrame": 6220,
+"heard": true
+},
+{
+"s": 36,
+"w": "and",
+"start": 103.66,
+"end": 104.1,
+"startFrame": 6220,
+"endFrame": 6246,
+"heard": true
+},
+{
+"s": 36,
+"w": "made",
+"start": 104.1,
+"end": 104.36,
+"startFrame": 6246,
+"endFrame": 6262,
+"heard": true
+},
+{
+"s": 36,
+"w": "to",
+"start": 104.36,
+"end": 104.52,
+"startFrame": 6262,
+"endFrame": 6271,
+"heard": true
+},
+{
+"s": 36,
+"w": "take",
+"start": 104.52,
+"end": 104.7,
+"startFrame": 6271,
+"endFrame": 6282,
+"heard": true
+},
+{
+"s": 36,
+"w": "the",
+"start": 104.7,
+"end": 104.88,
+"startFrame": 6282,
+"endFrame": 6293,
+"heard": true
+},
+{
+"s": 36,
+"w": "shock",
+"start": 104.88,
+"end": 105.12,
+"startFrame": 6293,
+"endFrame": 6307,
+"heard": true
+},
+{
+"s": 36,
+"w": "of",
+"start": 105.12,
+"end": 105.32,
+"startFrame": 6307,
+"endFrame": 6319,
+"heard": true
+},
+{
+"s": 36,
+"w": "a",
+"start": 105.32,
+"end": 105.58,
+"startFrame": 6319,
+"endFrame": 6335,
+"heard": true
+},
+{
+"s": 36,
+"w": "blast",
+"start": 105.58,
+"end": 105.78,
+"startFrame": 6335,
+"endFrame": 6347,
+"heard": true
+},
+{
+"s": 36,
+"w": "under",
+"start": 105.78,
+"end": 106.172,
+"startFrame": 6347,
+"endFrame": 6370,
+"heard": false
+},
+{
+"s": 36,
+"w": "water.",
+"start": 106.172,
+"end": 106.564,
+"startFrame": 6370,
+"endFrame": 6394,
+"heard": false
+},
+{
+"s": 37,
+"w": "India",
+"start": 107.218,
+"end": 107.45,
+"startFrame": 6433,
+"endFrame": 6447,
+"heard": true
+},
+{
+"s": 37,
+"w": "had",
+"start": 107.45,
+"end": 107.79,
+"startFrame": 6447,
+"endFrame": 6467,
+"heard": true
+},
+{
+"s": 37,
+"w": "never",
+"start": 107.79,
+"end": 108.21,
+"startFrame": 6467,
+"endFrame": 6493,
+"heard": true
+},
+{
+"s": 37,
+"w": "built",
+"start": 108.21,
+"end": 108.45,
+"startFrame": 6493,
+"endFrame": 6507,
+"heard": true
+},
+{
+"s": 37,
+"w": "a",
+"start": 108.45,
+"end": 108.63,
+"startFrame": 6507,
+"endFrame": 6518,
+"heard": true
+},
+{
+"s": 37,
+"w": "ship",
+"start": 108.63,
+"end": 108.75,
+"startFrame": 6518,
+"endFrame": 6525,
+"heard": true
+},
+{
+"s": 37,
+"w": "like",
+"start": 108.75,
+"end": 108.95,
+"startFrame": 6525,
+"endFrame": 6537,
+"heard": true
+},
+{
+"s": 37,
+"w": "that.",
+"start": 108.95,
+"end": 109.18,
+"startFrame": 6537,
+"endFrame": 6551,
+"heard": true
+},
+{
+"s": 38,
+"w": "When",
+"start": 110.64,
+"end": 110.72,
+"startFrame": 6638,
+"endFrame": 6643,
+"heard": false
+},
+{
+"s": 38,
+"w": "you",
+"start": 110.72,
+"end": 110.88,
+"startFrame": 6643,
+"endFrame": 6653,
+"heard": true
+},
+{
+"s": 38,
+"w": "lose",
+"start": 110.88,
+"end": 111.08,
+"startFrame": 6653,
+"endFrame": 6665,
+"heard": true
+},
+{
+"s": 38,
+"w": "your",
+"start": 111.08,
+"end": 111.28,
+"startFrame": 6665,
+"endFrame": 6677,
+"heard": true
+},
+{
+"s": 38,
+"w": "keys,",
+"start": 111.28,
+"end": 111.56,
+"startFrame": 6677,
+"endFrame": 6694,
+"heard": true
+},
+{
+"s": 38,
+"w": "what",
+"start": 111.94,
+"end": 112.08,
+"startFrame": 6716,
+"endFrame": 6725,
+"heard": true
+},
+{
+"s": 38,
+"w": "do",
+"start": 112.08,
+"end": 112.22,
+"startFrame": 6725,
+"endFrame": 6733,
+"heard": true
+},
+{
+"s": 38,
+"w": "you",
+"start": 112.22,
+"end": 112.32,
+"startFrame": 6733,
+"endFrame": 6739,
+"heard": true
+},
+{
+"s": 38,
+"w": "do?",
+"start": 112.32,
+"end": 112.52,
+"startFrame": 6739,
+"endFrame": 6751,
+"heard": true
+},
+{
+"s": 39,
+"w": "You",
+"start": 112.973,
+"end": 113.08,
+"startFrame": 6778,
+"endFrame": 6785,
+"heard": true
+},
+{
+"s": 39,
+"w": "walk",
+"start": 113.08,
+"end": 113.3,
+"startFrame": 6785,
+"endFrame": 6798,
+"heard": true
+},
+{
+"s": 39,
+"w": "backwards,",
+"start": 113.3,
+"end": 113.84,
+"startFrame": 6798,
+"endFrame": 6830,
+"heard": true
+},
+{
+"s": 39,
+"w": "one",
+"start": 114.22,
+"end": 114.48,
+"startFrame": 6853,
+"endFrame": 6869,
+"heard": true
+},
+{
+"s": 39,
+"w": "year",
+"start": 114.48,
+"end": 114.68,
+"startFrame": 6869,
+"endFrame": 6881,
+"heard": true
+},
+{
+"s": 39,
+"w": "at",
+"start": 114.68,
+"end": 114.84,
+"startFrame": 6881,
+"endFrame": 6890,
+"heard": true
+},
+{
+"s": 39,
+"w": "a",
+"start": 114.84,
+"end": 114.98,
+"startFrame": 6890,
+"endFrame": 6899,
+"heard": true
+},
+{
+"s": 39,
+"w": "time,",
+"start": 114.98,
+"end": 115.32,
+"startFrame": 6899,
+"endFrame": 6919,
+"heard": true
+},
+{
+"s": 39,
+"w": "until",
+"start": 115.46,
+"end": 115.74,
+"startFrame": 6928,
+"endFrame": 6944,
+"heard": true
+},
+{
+"s": 39,
+"w": "you",
+"start": 115.74,
+"end": 115.9,
+"startFrame": 6944,
+"endFrame": 6954,
+"heard": true
+},
+{
+"s": 39,
+"w": "find",
+"start": 115.9,
+"end": 116.2,
+"startFrame": 6954,
+"endFrame": 6972,
+"heard": true
+},
+{
+"s": 39,
+"w": "where",
+"start": 116.2,
+"end": 116.48,
+"startFrame": 6972,
+"endFrame": 6989,
+"heard": true
+},
+{
+"s": 39,
+"w": "you",
+"start": 116.48,
+"end": 116.64,
+"startFrame": 6989,
+"endFrame": 6998,
+"heard": true
+},
+{
+"s": 39,
+"w": "lost",
+"start": 116.64,
+"end": 116.84,
+"startFrame": 6998,
+"endFrame": 7010,
+"heard": true
+},
+{
+"s": 39,
+"w": "them.",
+"start": 116.84,
+"end": 117.144,
+"startFrame": 7010,
+"endFrame": 7029,
+"heard": true
+},
+{
+"s": 40,
+"w": "So",
+"start": 117.498,
+"end": 117.62,
+"startFrame": 7050,
+"endFrame": 7057,
+"heard": true
+},
+{
+"s": 40,
+"w": "let's",
+"start": 117.62,
+"end": 117.84,
+"startFrame": 7057,
+"endFrame": 7070,
+"heard": true
+},
+{
+"s": 40,
+"w": "do",
+"start": 117.84,
+"end": 118.0,
+"startFrame": 7070,
+"endFrame": 7080,
+"heard": true
+},
+{
+"s": 40,
+"w": "that,",
+"start": 118.0,
+"end": 118.28,
+"startFrame": 7080,
+"endFrame": 7097,
+"heard": true
+},
+{
+"s": 40,
+"w": "you",
+"start": 118.64,
+"end": 118.76,
+"startFrame": 7118,
+"endFrame": 7126,
+"heard": true
+},
+{
+"s": 40,
+"w": "and",
+"start": 118.76,
+"end": 118.9,
+"startFrame": 7126,
+"endFrame": 7134,
+"heard": true
+},
+{
+"s": 40,
+"w": "I.",
+"start": 118.9,
+"end": 119.083,
+"startFrame": 7134,
+"endFrame": 7145,
+"heard": false
+},
+{
+"s": 41,
+"w": "July,",
+"start": 120.32,
+"end": 120.78,
+"startFrame": 7219,
+"endFrame": 7247,
+"heard": true
+},
+{
+"s": 41,
+"w": "twenty",
+"start": 120.78,
+"end": 121.137,
+"startFrame": 7247,
+"endFrame": 7268,
+"heard": false
+},
+{
+"s": 41,
+"w": "twenty.",
+"start": 121.137,
+"end": 121.494,
+"startFrame": 7268,
+"endFrame": 7290,
+"heard": false
+},
+{
+"s": 42,
+"w": "The",
+"start": 121.86,
+"end": 121.94,
+"startFrame": 7312,
+"endFrame": 7316,
+"heard": true
+},
+{
+"s": 42,
+"w": "hall",
+"start": 121.94,
+"end": 122.12,
+"startFrame": 7316,
+"endFrame": 7327,
+"heard": true
+},
+{
+"s": 42,
+"w": "in",
+"start": 122.12,
+"end": 122.32,
+"startFrame": 7327,
+"endFrame": 7339,
+"heard": true
+},
+{
+"s": 42,
+"w": "Goa",
+"start": 122.32,
+"end": 122.64,
+"startFrame": 7339,
+"endFrame": 7358,
+"heard": true
+},
+{
+"s": 42,
+"w": "is",
+"start": 122.64,
+"end": 122.84,
+"startFrame": 7358,
+"endFrame": 7370,
+"heard": true
+},
+{
+"s": 42,
+"w": "opened",
+"start": 122.84,
+"end": 123.2,
+"startFrame": 7370,
+"endFrame": 7392,
+"heard": true
+},
+{
+"s": 42,
+"w": "over",
+"start": 123.2,
+"end": 123.5,
+"startFrame": 7392,
+"endFrame": 7410,
+"heard": true
+},
+{
+"s": 42,
+"w": "a",
+"start": 123.5,
+"end": 123.68,
+"startFrame": 7410,
+"endFrame": 7421,
+"heard": true
+},
+{
+"s": 42,
+"w": "video",
+"start": 123.68,
+"end": 123.92,
+"startFrame": 7421,
+"endFrame": 7435,
+"heard": true
+},
+{
+"s": 42,
+"w": "call,",
+"start": 123.92,
+"end": 124.2,
+"startFrame": 7435,
+"endFrame": 7452,
+"heard": true
+},
+{
+"s": 42,
+"w": "like",
+"start": 124.52,
+"end": 124.7,
+"startFrame": 7471,
+"endFrame": 7482,
+"heard": true
+},
+{
+"s": 42,
+"w": "everything",
+"start": 124.7,
+"end": 125.16,
+"startFrame": 7482,
+"endFrame": 7510,
+"heard": true
+},
+{
+"s": 42,
+"w": "else",
+"start": 125.16,
+"end": 125.48,
+"startFrame": 7510,
+"endFrame": 7529,
+"heard": true
+},
+{
+"s": 42,
+"w": "that",
+"start": 125.48,
+"end": 125.68,
+"startFrame": 7529,
+"endFrame": 7541,
+"heard": true
+},
+{
+"s": 42,
+"w": "year.",
+"start": 125.68,
+"end": 125.924,
+"startFrame": 7541,
+"endFrame": 7555,
+"heard": true
+},
+{
+"s": 43,
+"w": "Do",
+"start": 126.345,
+"end": 126.46,
+"startFrame": 7581,
+"endFrame": 7588,
+"heard": true
+},
+{
+"s": 43,
+"w": "you",
+"start": 126.46,
+"end": 126.54,
+"startFrame": 7588,
+"endFrame": 7592,
+"heard": true
+},
+{
+"s": 43,
+"w": "think",
+"start": 126.54,
+"end": 126.7,
+"startFrame": 7592,
+"endFrame": 7602,
+"heard": true
+},
+{
+"s": 43,
+"w": "this",
+"start": 126.7,
+"end": 126.98,
+"startFrame": 7602,
+"endFrame": 7619,
+"heard": true
+},
+{
+"s": 43,
+"w": "is",
+"start": 126.98,
+"end": 127.14,
+"startFrame": 7619,
+"endFrame": 7628,
+"heard": true
+},
+{
+"s": 43,
+"w": "where",
+"start": 127.14,
+"end": 127.32,
+"startFrame": 7628,
+"endFrame": 7639,
+"heard": true
+},
+{
+"s": 43,
+"w": "we",
+"start": 127.32,
+"end": 127.46,
+"startFrame": 7639,
+"endFrame": 7648,
+"heard": true
+},
+{
+"s": 43,
+"w": "lost",
+"start": 127.46,
+"end": 127.66,
+"startFrame": 7648,
+"endFrame": 7660,
+"heard": true
+},
+{
+"s": 43,
+"w": "the",
+"start": 127.66,
+"end": 127.88,
+"startFrame": 7660,
+"endFrame": 7673,
+"heard": true
+},
+{
+"s": 43,
+"w": "ship?",
+"start": 127.88,
+"end": 128.02,
+"startFrame": 7673,
+"endFrame": 7681,
+"heard": true
+},
+{
+"s": 44,
+"w": "No.",
+"start": 128.997,
+"end": 129.24,
+"startFrame": 7740,
+"endFrame": 7754,
+"heard": true
+},
+{
+"s": 45,
+"w": "If",
+"start": 129.673,
+"end": 129.76,
+"startFrame": 7780,
+"endFrame": 7786,
+"heard": true
+},
+{
+"s": 45,
+"w": "you're",
+"start": 129.76,
+"end": 129.96,
+"startFrame": 7786,
+"endFrame": 7798,
+"heard": true
+},
+{
+"s": 45,
+"w": "angry",
+"start": 129.96,
+"end": 130.16,
+"startFrame": 7798,
+"endFrame": 7810,
+"heard": true
+},
+{
+"s": 45,
+"w": "with",
+"start": 130.16,
+"end": 130.4,
+"startFrame": 7810,
+"endFrame": 7824,
+"heard": true
+},
+{
+"s": 45,
+"w": "the",
+"start": 130.4,
+"end": 130.54,
+"startFrame": 7824,
+"endFrame": 7832,
+"heard": true
+},
+{
+"s": 45,
+"w": "yard,",
+"start": 130.54,
+"end": 130.82,
+"startFrame": 7832,
+"endFrame": 7849,
+"heard": true
+},
+{
+"s": 45,
+"w": "don't",
+"start": 131.2,
+"end": 131.4,
+"startFrame": 7872,
+"endFrame": 7884,
+"heard": true
+},
+{
+"s": 45,
+"w": "be.",
+"start": 131.4,
+"end": 131.58,
+"startFrame": 7884,
+"endFrame": 7895,
+"heard": true
+},
+{
+"s": 46,
+"w": "The",
+"start": 131.869,
+"end": 131.96,
+"startFrame": 7912,
+"endFrame": 7918,
+"heard": true
+},
+{
+"s": 46,
+"w": "hall",
+"start": 131.96,
+"end": 132.2,
+"startFrame": 7918,
+"endFrame": 7932,
+"heard": false
+},
+{
+"s": 46,
+"w": "was",
+"start": 132.2,
+"end": 132.42,
+"startFrame": 7932,
+"endFrame": 7945,
+"heard": true
+},
+{
+"s": 46,
+"w": "ready,",
+"start": 132.42,
+"end": 132.78,
+"startFrame": 7945,
+"endFrame": 7967,
+"heard": true
+},
+{
+"s": 46,
+"w": "and",
+"start": 133.02,
+"end": 133.26,
+"startFrame": 7981,
+"endFrame": 7996,
+"heard": true
+},
+{
+"s": 46,
+"w": "Goa",
+"start": 133.26,
+"end": 133.5,
+"startFrame": 7996,
+"endFrame": 8010,
+"heard": true
+},
+{
+"s": 46,
+"w": "is",
+"start": 133.5,
+"end": 133.68,
+"startFrame": 8010,
+"endFrame": 8021,
+"heard": true
+},
+{
+"s": 46,
+"w": "busy,",
+"start": 133.68,
+"end": 133.96,
+"startFrame": 8021,
+"endFrame": 8038,
+"heard": true
+},
+{
+"s": 46,
+"w": "with",
+"start": 133.96,
+"end": 134.34,
+"startFrame": 8038,
+"endFrame": 8060,
+"heard": true
+},
+{
+"s": 46,
+"w": "more",
+"start": 134.34,
+"end": 134.52,
+"startFrame": 8060,
+"endFrame": 8071,
+"heard": true
+},
+{
+"s": 46,
+"w": "than",
+"start": 134.52,
+"end": 134.74,
+"startFrame": 8071,
+"endFrame": 8084,
+"heard": true
+},
+{
+"s": 46,
+"w": "thirteen",
+"start": 134.74,
+"end": 135.3,
+"startFrame": 8084,
+"endFrame": 8118,
+"heard": false
+},
+{
+"s": 46,
+"w": "thousand",
+"start": 135.3,
+"end": 135.86,
+"startFrame": 8118,
+"endFrame": 8152,
+"heard": false
+},
+{
+"s": 46,
+"w": "crore",
+"start": 135.86,
+"end": 136.04,
+"startFrame": 8152,
+"endFrame": 8162,
+"heard": true
+},
+{
+"s": 46,
+"w": "rupees",
+"start": 136.04,
+"end": 136.46,
+"startFrame": 8162,
+"endFrame": 8188,
+"heard": true
+},
+{
+"s": 46,
+"w": "of",
+"start": 136.46,
+"end": 136.62,
+"startFrame": 8188,
+"endFrame": 8197,
+"heard": true
+},
+{
+"s": 46,
+"w": "ships",
+"start": 136.62,
+"end": 136.8,
+"startFrame": 8197,
+"endFrame": 8208,
+"heard": true
+},
+{
+"s": 46,
+"w": "on",
+"start": 136.8,
+"end": 137.06,
+"startFrame": 8208,
+"endFrame": 8224,
+"heard": true
+},
+{
+"s": 46,
+"w": "order.",
+"start": 137.06,
+"end": 137.361,
+"startFrame": 8224,
+"endFrame": 8242,
+"heard": true
+},
+{
+"s": 47,
+"w": "Yet",
+"start": 137.71,
+"end": 137.84,
+"startFrame": 8263,
+"endFrame": 8270,
+"heard": true
+},
+{
+"s": 47,
+"w": "its",
+"start": 137.84,
+"end": 138.06,
+"startFrame": 8270,
+"endFrame": 8284,
+"heard": true
+},
+{
+"s": 47,
+"w": "yearly",
+"start": 138.06,
+"end": 138.4,
+"startFrame": 8284,
+"endFrame": 8304,
+"heard": true
+},
+{
+"s": 47,
+"w": "report",
+"start": 138.4,
+"end": 138.84,
+"startFrame": 8304,
+"endFrame": 8330,
+"heard": true
+},
+{
+"s": 47,
+"w": "still",
+"start": 138.84,
+"end": 139.24,
+"startFrame": 8330,
+"endFrame": 8354,
+"heard": true
+},
+{
+"s": 47,
+"w": "lists",
+"start": 139.24,
+"end": 139.58,
+"startFrame": 8354,
+"endFrame": 8375,
+"heard": true
+},
+{
+"s": 47,
+"w": "this",
+"start": 139.58,
+"end": 139.92,
+"startFrame": 8375,
+"endFrame": 8395,
+"heard": true
+},
+{
+"s": 47,
+"w": "special",
+"start": 139.92,
+"end": 140.32,
+"startFrame": 8395,
+"endFrame": 8419,
+"heard": true
+},
+{
+"s": 47,
+"w": "part",
+"start": 140.32,
+"end": 140.66,
+"startFrame": 8419,
+"endFrame": 8440,
+"heard": true
+},
+{
+"s": 47,
+"w": "as",
+"start": 140.66,
+"end": 140.98,
+"startFrame": 8440,
+"endFrame": 8459,
+"heard": true
+},
+{
+"s": 47,
+"w": "underused.",
+"start": 140.98,
+"end": 141.76,
+"startFrame": 8459,
+"endFrame": 8506,
+"heard": true
+},
+{
+"s": 48,
+"w": "So",
+"start": 143.002,
+"end": 143.15,
+"startFrame": 8580,
+"endFrame": 8589,
+"heard": true
+},
+{
+"s": 48,
+"w": "go",
+"start": 143.15,
+"end": 143.29,
+"startFrame": 8589,
+"endFrame": 8597,
+"heard": true
+},
+{
+"s": 48,
+"w": "back",
+"start": 143.29,
+"end": 143.49,
+"startFrame": 8597,
+"endFrame": 8609,
+"heard": true
+},
+{
+"s": 48,
+"w": "one",
+"start": 143.49,
+"end": 143.79,
+"startFrame": 8609,
+"endFrame": 8627,
+"heard": true
+},
+{
+"s": 48,
+"w": "more",
+"start": 143.79,
+"end": 143.99,
+"startFrame": 8627,
+"endFrame": 8639,
+"heard": true
+},
+{
+"s": 48,
+"w": "year.",
+"start": 143.99,
+"end": 144.19,
+"startFrame": 8639,
+"endFrame": 8651,
+"heard": true
+},
+{
+"s": 49,
+"w": "Were",
+"start": 144.63,
+"end": 144.71,
+"startFrame": 8678,
+"endFrame": 8683,
+"heard": true
+},
+{
+"s": 49,
+"w": "the",
+"start": 144.71,
+"end": 144.85,
+"startFrame": 8683,
+"endFrame": 8691,
+"heard": true
+},
+{
+"s": 49,
+"w": "old",
+"start": 144.85,
+"end": 145.15,
+"startFrame": 8691,
+"endFrame": 8709,
+"heard": true
+},
+{
+"s": 49,
+"w": "ships",
+"start": 145.15,
+"end": 145.35,
+"startFrame": 8709,
+"endFrame": 8721,
+"heard": true
+},
+{
+"s": 49,
+"w": "sent",
+"start": 145.35,
+"end": 145.67,
+"startFrame": 8721,
+"endFrame": 8740,
+"heard": true
+},
+{
+"s": 49,
+"w": "home",
+"start": 145.67,
+"end": 145.95,
+"startFrame": 8740,
+"endFrame": 8757,
+"heard": true
+},
+{
+"s": 49,
+"w": "too",
+"start": 145.95,
+"end": 146.19,
+"startFrame": 8757,
+"endFrame": 8771,
+"heard": true
+},
+{
+"s": 49,
+"w": "early?",
+"start": 146.19,
+"end": 146.53,
+"startFrame": 8771,
+"endFrame": 8792,
+"heard": true
+},
+{
+"s": 50,
+"w": "Come",
+"start": 147.214,
+"end": 147.32,
+"startFrame": 8833,
+"endFrame": 8839,
+"heard": true
+},
+{
+"s": 50,
+"w": "and",
+"start": 147.32,
+"end": 147.48,
+"startFrame": 8839,
+"endFrame": 8849,
+"heard": true
+},
+{
+"s": 50,
+"w": "stand",
+"start": 147.48,
+"end": 147.68,
+"startFrame": 8849,
+"endFrame": 8861,
+"heard": true
+},
+{
+"s": 50,
+"w": "here",
+"start": 147.68,
+"end": 147.92,
+"startFrame": 8861,
+"endFrame": 8875,
+"heard": true
+},
+{
+"s": 50,
+"w": "with",
+"start": 147.92,
+"end": 148.08,
+"startFrame": 8875,
+"endFrame": 8885,
+"heard": true
+},
+{
+"s": 50,
+"w": "me.",
+"start": 148.08,
+"end": 148.303,
+"startFrame": 8885,
+"endFrame": 8898,
+"heard": true
+},
+{
+"s": 51,
+"w": "April,",
+"start": 148.76,
+"end": 149.0,
+"startFrame": 8926,
+"endFrame": 8940,
+"heard": true
+},
+{
+"s": 51,
+"w": "twenty",
+"start": 149.0,
+"end": 149.433,
+"startFrame": 8940,
+"endFrame": 8966,
+"heard": false
+},
+{
+"s": 51,
+"w": "nineteen.",
+"start": 149.433,
+"end": 150.01,
+"startFrame": 8966,
+"endFrame": 9001,
+"heard": false
+},
+{
+"s": 52,
+"w": "Visakhapatnam,",
+"start": 150.258,
+"end": 151.36,
+"startFrame": 9015,
+"endFrame": 9082,
+"heard": false
+},
+{
+"s": 52,
+"w": "just",
+"start": 151.36,
+"end": 151.52,
+"startFrame": 9082,
+"endFrame": 9091,
+"heard": true
+},
+{
+"s": 52,
+"w": "at",
+"start": 151.52,
+"end": 151.76,
+"startFrame": 9091,
+"endFrame": 9106,
+"heard": true
+},
+{
+"s": 52,
+"w": "sunset.",
+"start": 151.76,
+"end": 152.14,
+"startFrame": 9106,
+"endFrame": 9128,
+"heard": true
+},
+{
+"s": 53,
+"w": "I-N-S",
+"start": 152.7,
+"end": 152.98,
+"startFrame": 9162,
+"endFrame": 9179,
+"heard": true
+},
+{
+"s": 53,
+"w": "Kozhikode,",
+"start": 152.98,
+"end": 153.86,
+"startFrame": 9179,
+"endFrame": 9232,
+"heard": false
+},
+{
+"s": 53,
+"w": "the",
+"start": 153.86,
+"end": 154.04,
+"startFrame": 9232,
+"endFrame": 9242,
+"heard": true
+},
+{
+"s": 53,
+"w": "last",
+"start": 154.04,
+"end": 154.36,
+"startFrame": 9242,
+"endFrame": 9262,
+"heard": true
+},
+{
+"s": 53,
+"w": "minesweeper",
+"start": 154.36,
+"end": 154.96,
+"startFrame": 9262,
+"endFrame": 9298,
+"heard": true
+},
+{
+"s": 53,
+"w": "we",
+"start": 154.96,
+"end": 155.16,
+"startFrame": 9298,
+"endFrame": 9310,
+"heard": true
+},
+{
+"s": 53,
+"w": "had,",
+"start": 155.16,
+"end": 155.46,
+"startFrame": 9310,
+"endFrame": 9328,
+"heard": true
+},
+{
+"s": 53,
+"w": "is",
+"start": 155.58,
+"end": 155.82,
+"startFrame": 9335,
+"endFrame": 9349,
+"heard": true
+},
+{
+"s": 53,
+"w": "leaving",
+"start": 155.82,
+"end": 156.12,
+"startFrame": 9349,
+"endFrame": 9367,
+"heard": true
+},
+{
+"s": 53,
+"w": "the",
+"start": 156.12,
+"end": 156.34,
+"startFrame": 9367,
+"endFrame": 9380,
+"heard": true
+},
+{
+"s": 53,
+"w": "Navy.",
+"start": 156.34,
+"end": 156.54,
+"startFrame": 9380,
+"endFrame": 9392,
+"heard": true
+},
+{
+"s": 54,
+"w": "Among",
+"start": 157.244,
+"end": 157.41,
+"startFrame": 9435,
+"endFrame": 9445,
+"heard": true
+},
+{
+"s": 54,
+"w": "the",
+"start": 157.41,
+"end": 157.63,
+"startFrame": 9445,
+"endFrame": 9458,
+"heard": true
+},
+{
+"s": 54,
+"w": "guests",
+"start": 157.63,
+"end": 157.87,
+"startFrame": 9458,
+"endFrame": 9472,
+"heard": true
+},
+{
+"s": 54,
+"w": "is",
+"start": 157.87,
+"end": 158.27,
+"startFrame": 9472,
+"endFrame": 9496,
+"heard": true
+},
+{
+"s": 54,
+"w": "Commodore",
+"start": 158.27,
+"end": 158.67,
+"startFrame": 9496,
+"endFrame": 9520,
+"heard": true
+},
+{
+"s": 54,
+"w": "Samir",
+"start": 158.67,
+"end": 159.13,
+"startFrame": 9520,
+"endFrame": 9548,
+"heard": true
+},
+{
+"s": 54,
+"w": "Advani.",
+"start": 159.13,
+"end": 159.55,
+"startFrame": 9548,
+"endFrame": 9573,
+"heard": true
+},
+{
+"s": 55,
+"w": "He",
+"start": 159.905,
+"end": 160.03,
+"startFrame": 9594,
+"endFrame": 9602,
+"heard": true
+},
+{
+"s": 55,
+"w": "was",
+"start": 160.03,
+"end": 160.19,
+"startFrame": 9602,
+"endFrame": 9611,
+"heard": true
+},
+{
+"s": 55,
+"w": "her",
+"start": 160.19,
+"end": 160.37,
+"startFrame": 9611,
+"endFrame": 9622,
+"heard": true
+},
+{
+"s": 55,
+"w": "very",
+"start": 160.37,
+"end": 160.73,
+"startFrame": 9622,
+"endFrame": 9644,
+"heard": true
+},
+{
+"s": 55,
+"w": "first",
+"start": 160.73,
+"end": 161.19,
+"startFrame": 9644,
+"endFrame": 9671,
+"heard": true
+},
+{
+"s": 55,
+"w": "captain,",
+"start": 161.19,
+"end": 161.55,
+"startFrame": 9671,
+"endFrame": 9693,
+"heard": true
+},
+{
+"s": 55,
+"w": "when",
+"start": 161.55,
+"end": 162.13,
+"startFrame": 9693,
+"endFrame": 9728,
+"heard": true
+},
+{
+"s": 55,
+"w": "she",
+"start": 162.13,
+"end": 162.27,
+"startFrame": 9728,
+"endFrame": 9736,
+"heard": true
+},
+{
+"s": 55,
+"w": "joined",
+"start": 162.27,
+"end": 162.51,
+"startFrame": 9736,
+"endFrame": 9751,
+"heard": true
+},
+{
+"s": 55,
+"w": "the",
+"start": 162.51,
+"end": 162.69,
+"startFrame": 9751,
+"endFrame": 9761,
+"heard": true
+},
+{
+"s": 55,
+"w": "Navy",
+"start": 162.69,
+"end": 162.87,
+"startFrame": 9761,
+"endFrame": 9772,
+"heard": true
+},
+{
+"s": 55,
+"w": "at",
+"start": 162.87,
+"end": 163.19,
+"startFrame": 9772,
+"endFrame": 9791,
+"heard": true
+},
+{
+"s": 55,
+"w": "Riga,",
+"start": 163.19,
+"end": 163.55,
+"startFrame": 9791,
+"endFrame": 9813,
+"heard": true
+},
+{
+"s": 55,
+"w": "in",
+"start": 163.55,
+"end": 163.99,
+"startFrame": 9813,
+"endFrame": 9839,
+"heard": true
+},
+{
+"s": 55,
+"w": "the",
+"start": 163.99,
+"end": 164.07,
+"startFrame": 9839,
+"endFrame": 9844,
+"heard": true
+},
+{
+"s": 55,
+"w": "old",
+"start": 164.07,
+"end": 164.35,
+"startFrame": 9844,
+"endFrame": 9861,
+"heard": true
+},
+{
+"s": 55,
+"w": "Soviet",
+"start": 164.35,
+"end": 164.73,
+"startFrame": 9861,
+"endFrame": 9884,
+"heard": true
+},
+{
+"s": 55,
+"w": "Union.",
+"start": 164.73,
+"end": 165.15,
+"startFrame": 9884,
+"endFrame": 9909,
+"heard": true
+},
+{
+"s": 56,
+"w": "That",
+"start": 165.57,
+"end": 165.73,
+"startFrame": 9934,
+"endFrame": 9944,
+"heard": true
+},
+{
+"s": 56,
+"w": "was",
+"start": 165.73,
+"end": 165.97,
+"startFrame": 9944,
+"endFrame": 9958,
+"heard": true
+},
+{
+"s": 56,
+"w": "nineteen",
+"start": 165.97,
+"end": 166.441,
+"startFrame": 9958,
+"endFrame": 9986,
+"heard": false
+},
+{
+"s": 56,
+"w": "eighty-eight.",
+"start": 166.441,
+"end": 167.089,
+"startFrame": 9986,
+"endFrame": 10025,
+"heard": false
+},
+{
+"s": 57,
+"w": "And",
+"start": 167.477,
+"end": 167.59,
+"startFrame": 10049,
+"endFrame": 10055,
+"heard": true
+},
+{
+"s": 57,
+"w": "now",
+"start": 167.59,
+"end": 167.85,
+"startFrame": 10055,
+"endFrame": 10071,
+"heard": true
+},
+{
+"s": 57,
+"w": "he's",
+"start": 167.85,
+"end": 168.33,
+"startFrame": 10071,
+"endFrame": 10100,
+"heard": true
+},
+{
+"s": 57,
+"w": "here",
+"start": 168.33,
+"end": 168.57,
+"startFrame": 10100,
+"endFrame": 10114,
+"heard": true
+},
+{
+"s": 57,
+"w": "to",
+"start": 168.57,
+"end": 168.75,
+"startFrame": 10114,
+"endFrame": 10125,
+"heard": true
+},
+{
+"s": 57,
+"w": "see",
+"start": 168.75,
+"end": 168.93,
+"startFrame": 10125,
+"endFrame": 10136,
+"heard": true
+},
+{
+"s": 57,
+"w": "her",
+"start": 168.93,
+"end": 169.09,
+"startFrame": 10136,
+"endFrame": 10145,
+"heard": true
+},
+{
+"s": 57,
+"w": "flag",
+"start": 169.09,
+"end": 169.39,
+"startFrame": 10145,
+"endFrame": 10163,
+"heard": true
+},
+{
+"s": 57,
+"w": "come",
+"start": 169.39,
+"end": 169.65,
+"startFrame": 10163,
+"endFrame": 10179,
+"heard": true
+},
+{
+"s": 57,
+"w": "down.",
+"start": 169.65,
+"end": 170.036,
+"startFrame": 10179,
+"endFrame": 10202,
+"heard": true
+},
+{
+"s": 58,
+"w": "No.",
+"start": 171.522,
+"end": 171.75,
+"startFrame": 10291,
+"endFrame": 10305,
+"heard": true
+},
+{
+"s": 59,
+"w": "We",
+"start": 172.209,
+"end": 172.33,
+"startFrame": 10333,
+"endFrame": 10340,
+"heard": true
+},
+{
+"s": 59,
+"w": "didn't",
+"start": 172.33,
+"end": 172.55,
+"startFrame": 10340,
+"endFrame": 10353,
+"heard": true
+},
+{
+"s": 59,
+"w": "lose",
+"start": 172.55,
+"end": 172.67,
+"startFrame": 10353,
+"endFrame": 10360,
+"heard": true
+},
+{
+"s": 59,
+"w": "it",
+"start": 172.67,
+"end": 172.89,
+"startFrame": 10360,
+"endFrame": 10373,
+"heard": true
+},
+{
+"s": 59,
+"w": "here.",
+"start": 172.89,
+"end": 173.113,
+"startFrame": 10373,
+"endFrame": 10387,
+"heard": true
+},
+{
+"s": 60,
+"w": "Thirty",
+"start": 173.539,
+"end": 173.85,
+"startFrame": 10412,
+"endFrame": 10431,
+"heard": false
+},
+{
+"s": 60,
+"w": "years",
+"start": 173.85,
+"end": 174.11,
+"startFrame": 10431,
+"endFrame": 10447,
+"heard": true
+},
+{
+"s": 60,
+"w": "is",
+"start": 174.11,
+"end": 174.39,
+"startFrame": 10447,
+"endFrame": 10463,
+"heard": true
+},
+{
+"s": 60,
+"w": "a",
+"start": 174.39,
+"end": 174.51,
+"startFrame": 10463,
+"endFrame": 10471,
+"heard": true
+},
+{
+"s": 60,
+"w": "full",
+"start": 174.51,
+"end": 174.83,
+"startFrame": 10471,
+"endFrame": 10490,
+"heard": true
+},
+{
+"s": 60,
+"w": "life",
+"start": 174.83,
+"end": 175.15,
+"startFrame": 10490,
+"endFrame": 10509,
+"heard": true
+},
+{
+"s": 60,
+"w": "for",
+"start": 175.15,
+"end": 175.37,
+"startFrame": 10509,
+"endFrame": 10522,
+"heard": true
+},
+{
+"s": 60,
+"w": "a",
+"start": 175.37,
+"end": 175.51,
+"startFrame": 10522,
+"endFrame": 10531,
+"heard": true
+},
+{
+"s": 60,
+"w": "ship.",
+"start": 175.51,
+"end": 175.634,
+"startFrame": 10531,
+"endFrame": 10538,
+"heard": true
+},
+{
+"s": 61,
+"w": "Everybody",
+"start": 176.08,
+"end": 176.37,
+"startFrame": 10565,
+"endFrame": 10582,
+"heard": true
+},
+{
+"s": 61,
+"w": "knew",
+"start": 176.37,
+"end": 176.73,
+"startFrame": 10582,
+"endFrame": 10604,
+"heard": true
+},
+{
+"s": 61,
+"w": "this",
+"start": 176.73,
+"end": 176.95,
+"startFrame": 10604,
+"endFrame": 10617,
+"heard": true
+},
+{
+"s": 61,
+"w": "evening",
+"start": 176.95,
+"end": 177.21,
+"startFrame": 10617,
+"endFrame": 10633,
+"heard": true
+},
+{
+"s": 61,
+"w": "was",
+"start": 177.21,
+"end": 177.41,
+"startFrame": 10633,
+"endFrame": 10645,
+"heard": true
+},
+{
+"s": 61,
+"w": "coming.",
+"start": 177.41,
+"end": 177.75,
+"startFrame": 10645,
+"endFrame": 10665,
+"heard": true
+},
+{
+"s": 62,
+"w": "But",
+"start": 178.164,
+"end": 178.27,
+"startFrame": 10690,
+"endFrame": 10696,
+"heard": true
+},
+{
+"s": 62,
+"w": "if",
+"start": 178.27,
+"end": 178.37,
+"startFrame": 10696,
+"endFrame": 10702,
+"heard": true
+},
+{
+"s": 62,
+"w": "you'd",
+"start": 178.37,
+"end": 178.57,
+"startFrame": 10702,
+"endFrame": 10714,
+"heard": true
+},
+{
+"s": 62,
+"w": "asked",
+"start": 178.57,
+"end": 178.73,
+"startFrame": 10714,
+"endFrame": 10724,
+"heard": true
+},
+{
+"s": 62,
+"w": "where",
+"start": 178.73,
+"end": 178.95,
+"startFrame": 10724,
+"endFrame": 10737,
+"heard": true
+},
+{
+"s": 62,
+"w": "the",
+"start": 178.95,
+"end": 179.07,
+"startFrame": 10737,
+"endFrame": 10744,
+"heard": true
+},
+{
+"s": 62,
+"w": "next",
+"start": 179.07,
+"end": 179.35,
+"startFrame": 10744,
+"endFrame": 10761,
+"heard": true
+},
+{
+"s": 62,
+"w": "one",
+"start": 179.35,
+"end": 179.57,
+"startFrame": 10761,
+"endFrame": 10774,
+"heard": true
+},
+{
+"s": 62,
+"w": "was,",
+"start": 179.57,
+"end": 179.91,
+"startFrame": 10774,
+"endFrame": 10795,
+"heard": true
+},
+{
+"s": 62,
+"w": "nobody",
+"start": 180.45,
+"end": 180.59,
+"startFrame": 10827,
+"endFrame": 10835,
+"heard": true
+},
+{
+"s": 62,
+"w": "could've",
+"start": 180.59,
+"end": 181.01,
+"startFrame": 10835,
+"endFrame": 10861,
+"heard": false
+},
+{
+"s": 62,
+"w": "shown",
+"start": 181.01,
+"end": 181.19,
+"startFrame": 10861,
+"endFrame": 10871,
+"heard": true
+},
+{
+"s": 62,
+"w": "you.",
+"start": 181.19,
+"end": 181.44,
+"startFrame": 10871,
+"endFrame": 10886,
+"heard": true
+},
+{
+"s": 63,
+"w": "So",
+"start": 182.674,
+"end": 182.88,
+"startFrame": 10960,
+"endFrame": 10973,
+"heard": true
+},
+{
+"s": 63,
+"w": "who",
+"start": 183.18,
+"end": 183.36,
+"startFrame": 10991,
+"endFrame": 11002,
+"heard": true
+},
+{
+"s": 63,
+"w": "broke",
+"start": 183.36,
+"end": 183.58,
+"startFrame": 11002,
+"endFrame": 11015,
+"heard": true
+},
+{
+"s": 63,
+"w": "the",
+"start": 183.58,
+"end": 183.76,
+"startFrame": 11015,
+"endFrame": 11026,
+"heard": true
+},
+{
+"s": 63,
+"w": "deal?",
+"start": 183.76,
+"end": 184.0,
+"startFrame": 11026,
+"endFrame": 11040,
+"heard": true
+},
+{
+"s": 64,
+"w": "January,",
+"start": 185.07,
+"end": 185.09,
+"startFrame": 11104,
+"endFrame": 11105,
+"heard": true
+},
+{
+"s": 64,
+"w": "twenty",
+"start": 185.09,
+"end": 185.524,
+"startFrame": 11105,
+"endFrame": 11131,
+"heard": false
+},
+{
+"s": 64,
+"w": "eighteen.",
+"start": 185.524,
+"end": 186.129,
+"startFrame": 11131,
+"endFrame": 11168,
+"heard": false
+},
+{
+"s": 65,
+"w": "India",
+"start": 186.79,
+"end": 186.81,
+"startFrame": 11207,
+"endFrame": 11209,
+"heard": true
+},
+{
+"s": 65,
+"w": "wants",
+"start": 186.81,
+"end": 187.13,
+"startFrame": 11209,
+"endFrame": 11228,
+"heard": true
+},
+{
+"s": 65,
+"w": "twelve",
+"start": 187.13,
+"end": 187.47,
+"startFrame": 11228,
+"endFrame": 11248,
+"heard": false
+},
+{
+"s": 65,
+"w": "ships,",
+"start": 187.47,
+"end": 187.79,
+"startFrame": 11248,
+"endFrame": 11267,
+"heard": true
+},
+{
+"s": 65,
+"w": "and",
+"start": 188.27,
+"end": 188.43,
+"startFrame": 11296,
+"endFrame": 11306,
+"heard": true
+},
+{
+"s": 65,
+"w": "it",
+"start": 188.43,
+"end": 188.61,
+"startFrame": 11306,
+"endFrame": 11317,
+"heard": true
+},
+{
+"s": 65,
+"w": "wants",
+"start": 188.61,
+"end": 188.81,
+"startFrame": 11317,
+"endFrame": 11329,
+"heard": true
+},
+{
+"s": 65,
+"w": "to",
+"start": 188.81,
+"end": 189.01,
+"startFrame": 11329,
+"endFrame": 11341,
+"heard": true
+},
+{
+"s": 65,
+"w": "learn",
+"start": 189.01,
+"end": 189.17,
+"startFrame": 11341,
+"endFrame": 11350,
+"heard": true
+},
+{
+"s": 65,
+"w": "how",
+"start": 189.17,
+"end": 189.45,
+"startFrame": 11350,
+"endFrame": 11367,
+"heard": true
+},
+{
+"s": 65,
+"w": "to",
+"start": 189.45,
+"end": 189.61,
+"startFrame": 11367,
+"endFrame": 11377,
+"heard": true
+},
+{
+"s": 65,
+"w": "make",
+"start": 189.61,
+"end": 189.87,
+"startFrame": 11377,
+"endFrame": 11392,
+"heard": true
+},
+{
+"s": 65,
+"w": "them.",
+"start": 189.87,
+"end": 190.162,
+"startFrame": 11392,
+"endFrame": 11410,
+"heard": true
+},
+{
+"s": 66,
+"w": "Across",
+"start": 190.71,
+"end": 190.73,
+"startFrame": 11443,
+"endFrame": 11444,
+"heard": true
+},
+{
+"s": 66,
+"w": "the",
+"start": 190.73,
+"end": 190.95,
+"startFrame": 11444,
+"endFrame": 11457,
+"heard": true
+},
+{
+"s": 66,
+"w": "table",
+"start": 190.95,
+"end": 191.21,
+"startFrame": 11457,
+"endFrame": 11473,
+"heard": true
+},
+{
+"s": 66,
+"w": "is",
+"start": 191.21,
+"end": 191.51,
+"startFrame": 11473,
+"endFrame": 11491,
+"heard": true
+},
+{
+"s": 66,
+"w": "one",
+"start": 191.51,
+"end": 191.73,
+"startFrame": 11491,
+"endFrame": 11504,
+"heard": true
+},
+{
+"s": 66,
+"w": "Korean",
+"start": 191.73,
+"end": 192.09,
+"startFrame": 11504,
+"endFrame": 11525,
+"heard": true
+},
+{
+"s": 66,
+"w": "company,",
+"start": 192.09,
+"end": 192.59,
+"startFrame": 11525,
+"endFrame": 11555,
+"heard": true
+},
+{
+"s": 66,
+"w": "Kangnam.",
+"start": 193.09,
+"end": 193.31,
+"startFrame": 11585,
+"endFrame": 11599,
+"heard": true
+},
+{
+"s": 67,
+"w": "They",
+"start": 193.992,
+"end": 194.12,
+"startFrame": 11640,
+"endFrame": 11647,
+"heard": true
+},
+{
+"s": 67,
+"w": "wanted",
+"start": 194.12,
+"end": 194.38,
+"startFrame": 11647,
+"endFrame": 11663,
+"heard": true
+},
+{
+"s": 67,
+"w": "more",
+"start": 194.38,
+"end": 194.68,
+"startFrame": 11663,
+"endFrame": 11681,
+"heard": true
+},
+{
+"s": 67,
+"w": "than",
+"start": 194.68,
+"end": 194.84,
+"startFrame": 11681,
+"endFrame": 11690,
+"heard": true
+},
+{
+"s": 67,
+"w": "a",
+"start": 194.84,
+"end": 195.04,
+"startFrame": 11690,
+"endFrame": 11702,
+"heard": true
+},
+{
+"s": 67,
+"w": "billion",
+"start": 195.04,
+"end": 195.34,
+"startFrame": 11702,
+"endFrame": 11720,
+"heard": true
+},
+{
+"s": 67,
+"w": "dollars",
+"start": 195.34,
+"end": 195.82,
+"startFrame": 11720,
+"endFrame": 11749,
+"heard": true
+},
+{
+"s": 67,
+"w": "for",
+"start": 195.82,
+"end": 196.08,
+"startFrame": 11749,
+"endFrame": 11765,
+"heard": true
+},
+{
+"s": 67,
+"w": "the",
+"start": 196.08,
+"end": 196.2,
+"startFrame": 11765,
+"endFrame": 11772,
+"heard": true
+},
+{
+"s": 67,
+"w": "design",
+"start": 196.2,
+"end": 196.58,
+"startFrame": 11772,
+"endFrame": 11795,
+"heard": true
+},
+{
+"s": 67,
+"w": "and",
+"start": 196.58,
+"end": 196.88,
+"startFrame": 11795,
+"endFrame": 11813,
+"heard": true
+},
+{
+"s": 67,
+"w": "the",
+"start": 196.88,
+"end": 197.0,
+"startFrame": 11813,
+"endFrame": 11820,
+"heard": true
+},
+{
+"s": 67,
+"w": "know-how,",
+"start": 197.0,
+"end": 197.58,
+"startFrame": 11820,
+"endFrame": 11855,
+"heard": false
+},
+{
+"s": 67,
+"w": "says",
+"start": 197.58,
+"end": 197.76,
+"startFrame": 11855,
+"endFrame": 11866,
+"heard": true
+},
+{
+"s": 67,
+"w": "an",
+"start": 197.76,
+"end": 197.94,
+"startFrame": 11866,
+"endFrame": 11876,
+"heard": true
+},
+{
+"s": 67,
+"w": "official",
+"start": 197.94,
+"end": 198.2,
+"startFrame": 11876,
+"endFrame": 11892,
+"heard": true
+},
+{
+"s": 67,
+"w": "on",
+"start": 198.2,
+"end": 198.42,
+"startFrame": 11892,
+"endFrame": 11905,
+"heard": true
+},
+{
+"s": 67,
+"w": "our",
+"start": 198.42,
+"end": 198.6,
+"startFrame": 11905,
+"endFrame": 11916,
+"heard": true
+},
+{
+"s": 67,
+"w": "side.",
+"start": 198.6,
+"end": 198.86,
+"startFrame": 11916,
+"endFrame": 11932,
+"heard": true
+},
+{
+"s": 68,
+"w": "And",
+"start": 199.19,
+"end": 199.28,
+"startFrame": 11951,
+"endFrame": 11957,
+"heard": true
+},
+{
+"s": 68,
+"w": "they",
+"start": 199.28,
+"end": 199.42,
+"startFrame": 11957,
+"endFrame": 11965,
+"heard": true
+},
+{
+"s": 68,
+"w": "still",
+"start": 199.42,
+"end": 199.74,
+"startFrame": 11965,
+"endFrame": 11984,
+"heard": true
+},
+{
+"s": 68,
+"w": "wouldn't",
+"start": 199.74,
+"end": 200.14,
+"startFrame": 11984,
+"endFrame": 12008,
+"heard": true
+},
+{
+"s": 68,
+"w": "agree",
+"start": 200.14,
+"end": 200.36,
+"startFrame": 12008,
+"endFrame": 12022,
+"heard": true
+},
+{
+"s": 68,
+"w": "on",
+"start": 200.36,
+"end": 200.52,
+"startFrame": 12022,
+"endFrame": 12031,
+"heard": true
+},
+{
+"s": 68,
+"w": "the",
+"start": 200.52,
+"end": 200.64,
+"startFrame": 12031,
+"endFrame": 12038,
+"heard": true
+},
+{
+"s": 68,
+"w": "rights.",
+"start": 200.64,
+"end": 200.9,
+"startFrame": 12038,
+"endFrame": 12054,
+"heard": true
+},
+{
+"s": 69,
+"w": "I",
+"start": 201.353,
+"end": 201.44,
+"startFrame": 12081,
+"endFrame": 12086,
+"heard": true
+},
+{
+"s": 69,
+"w": "looked",
+"start": 201.44,
+"end": 201.6,
+"startFrame": 12086,
+"endFrame": 12096,
+"heard": true
+},
+{
+"s": 69,
+"w": "for",
+"start": 201.6,
+"end": 201.78,
+"startFrame": 12096,
+"endFrame": 12107,
+"heard": true
+},
+{
+"s": 69,
+"w": "the",
+"start": 201.78,
+"end": 201.92,
+"startFrame": 12107,
+"endFrame": 12115,
+"heard": true
+},
+{
+"s": 69,
+"w": "company's",
+"start": 201.92,
+"end": 202.36,
+"startFrame": 12115,
+"endFrame": 12142,
+"heard": true
+},
+{
+"s": 69,
+"w": "side",
+"start": 202.36,
+"end": 202.52,
+"startFrame": 12142,
+"endFrame": 12151,
+"heard": true
+},
+{
+"s": 69,
+"w": "for",
+"start": 202.52,
+"end": 202.72,
+"startFrame": 12151,
+"endFrame": 12163,
+"heard": true
+},
+{
+"s": 69,
+"w": "you,",
+"start": 202.72,
+"end": 202.9,
+"startFrame": 12163,
+"endFrame": 12174,
+"heard": true
+},
+{
+"s": 69,
+"w": "and",
+"start": 203.06,
+"end": 203.22,
+"startFrame": 12184,
+"endFrame": 12193,
+"heard": true
+},
+{
+"s": 69,
+"w": "I",
+"start": 203.22,
+"end": 203.32,
+"startFrame": 12193,
+"endFrame": 12199,
+"heard": true
+},
+{
+"s": 69,
+"w": "couldn't",
+"start": 203.32,
+"end": 203.56,
+"startFrame": 12199,
+"endFrame": 12214,
+"heard": true
+},
+{
+"s": 69,
+"w": "find",
+"start": 203.56,
+"end": 203.76,
+"startFrame": 12214,
+"endFrame": 12226,
+"heard": true
+},
+{
+"s": 69,
+"w": "it.",
+"start": 203.76,
+"end": 204.0,
+"startFrame": 12226,
+"endFrame": 12240,
+"heard": true
+},
+{
+"s": 70,
+"w": "The",
+"start": 204.325,
+"end": 204.42,
+"startFrame": 12260,
+"endFrame": 12265,
+"heard": true
+},
+{
+"s": 70,
+"w": "talks",
+"start": 204.42,
+"end": 204.66,
+"startFrame": 12265,
+"endFrame": 12280,
+"heard": true
+},
+{
+"s": 70,
+"w": "end",
+"start": 204.66,
+"end": 205.08,
+"startFrame": 12280,
+"endFrame": 12305,
+"heard": true
+},
+{
+"s": 70,
+"w": "there.",
+"start": 205.08,
+"end": 205.4,
+"startFrame": 12305,
+"endFrame": 12324,
+"heard": true
+},
+{
+"s": 71,
+"w": "If",
+"start": 205.994,
+"end": 206.11,
+"startFrame": 12360,
+"endFrame": 12367,
+"heard": true
+},
+{
+"s": 71,
+"w": "that",
+"start": 206.11,
+"end": 206.29,
+"startFrame": 12367,
+"endFrame": 12377,
+"heard": true
+},
+{
+"s": 71,
+"w": "was",
+"start": 206.29,
+"end": 206.49,
+"startFrame": 12377,
+"endFrame": 12389,
+"heard": true
+},
+{
+"s": 71,
+"w": "your",
+"start": 206.49,
+"end": 206.75,
+"startFrame": 12389,
+"endFrame": 12405,
+"heard": true
+},
+{
+"s": 71,
+"w": "money,",
+"start": 206.75,
+"end": 207.07,
+"startFrame": 12405,
+"endFrame": 12424,
+"heard": true
+},
+{
+"s": 71,
+"w": "would",
+"start": 207.37,
+"end": 207.49,
+"startFrame": 12442,
+"endFrame": 12449,
+"heard": true
+},
+{
+"s": 71,
+"w": "you",
+"start": 207.49,
+"end": 207.61,
+"startFrame": 12449,
+"endFrame": 12457,
+"heard": true
+},
+{
+"s": 71,
+"w": "have",
+"start": 207.61,
+"end": 207.77,
+"startFrame": 12457,
+"endFrame": 12466,
+"heard": true
+},
+{
+"s": 71,
+"w": "signed?",
+"start": 207.77,
+"end": 207.99,
+"startFrame": 12466,
+"endFrame": 12479,
+"heard": true
+},
+{
+"s": 72,
+"w": "I'm",
+"start": 208.78,
+"end": 208.93,
+"startFrame": 12527,
+"endFrame": 12536,
+"heard": false
+},
+{
+"s": 72,
+"w": "not",
+"start": 208.93,
+"end": 209.07,
+"startFrame": 12536,
+"endFrame": 12544,
+"heard": true
+},
+{
+"s": 72,
+"w": "sure",
+"start": 209.07,
+"end": 209.29,
+"startFrame": 12544,
+"endFrame": 12557,
+"heard": true
+},
+{
+"s": 72,
+"w": "I",
+"start": 209.29,
+"end": 209.49,
+"startFrame": 12557,
+"endFrame": 12569,
+"heard": true
+},
+{
+"s": 72,
+"w": "would.",
+"start": 209.49,
+"end": 209.738,
+"startFrame": 12569,
+"endFrame": 12584,
+"heard": true
+},
+{
+"s": 73,
+"w": "So",
+"start": 210.34,
+"end": 210.6,
+"startFrame": 12620,
+"endFrame": 12636,
+"heard": true
+},
+{
+"s": 73,
+"w": "the",
+"start": 210.6,
+"end": 211.02,
+"startFrame": 12636,
+"endFrame": 12661,
+"heard": true
+},
+{
+"s": 73,
+"w": "deal",
+"start": 211.02,
+"end": 211.24,
+"startFrame": 12661,
+"endFrame": 12674,
+"heard": true
+},
+{
+"s": 73,
+"w": "broke",
+"start": 211.24,
+"end": 211.52,
+"startFrame": 12674,
+"endFrame": 12691,
+"heard": true
+},
+{
+"s": 73,
+"w": "right",
+"start": 211.52,
+"end": 211.8,
+"startFrame": 12691,
+"endFrame": 12708,
+"heard": true
+},
+{
+"s": 73,
+"w": "here,",
+"start": 211.8,
+"end": 212.274,
+"startFrame": 12708,
+"endFrame": 12736,
+"heard": true
+},
+{
+"s": 73,
+"w": "didn't",
+"start": 212.274,
+"end": 212.294,
+"startFrame": 12736,
+"endFrame": 12738,
+"heard": false
+},
+{
+"s": 73,
+"w": "it?",
+"start": 212.294,
+"end": 212.314,
+"startFrame": 12738,
+"endFrame": 12739,
+"heard": false
+},
+{
+"s": 74,
+"w": "Wait.",
+"start": 213.174,
+"end": 213.555,
+"startFrame": 12790,
+"endFrame": 12813,
+"heard": false
+},
+{
+"s": 75,
+"w": "Why",
+"start": 214.53,
+"end": 214.77,
+"startFrame": 12872,
+"endFrame": 12886,
+"heard": true
+},
+{
+"s": 75,
+"w": "were",
+"start": 214.77,
+"end": 214.99,
+"startFrame": 12886,
+"endFrame": 12899,
+"heard": true
+},
+{
+"s": 75,
+"w": "talks",
+"start": 214.99,
+"end": 215.19,
+"startFrame": 12899,
+"endFrame": 12911,
+"heard": true
+},
+{
+"s": 75,
+"w": "still",
+"start": 215.19,
+"end": 215.57,
+"startFrame": 12911,
+"endFrame": 12934,
+"heard": true
+},
+{
+"s": 75,
+"w": "dragging",
+"start": 215.57,
+"end": 215.93,
+"startFrame": 12934,
+"endFrame": 12956,
+"heard": true
+},
+{
+"s": 75,
+"w": "in",
+"start": 215.93,
+"end": 216.15,
+"startFrame": 12956,
+"endFrame": 12969,
+"heard": true
+},
+{
+"s": 75,
+"w": "twenty",
+"start": 216.15,
+"end": 216.441,
+"startFrame": 12969,
+"endFrame": 12986,
+"heard": false
+},
+{
+"s": 75,
+"w": "eighteen,",
+"start": 216.441,
+"end": 216.83,
+"startFrame": 12986,
+"endFrame": 13010,
+"heard": false
+},
+{
+"s": 75,
+"w": "when",
+"start": 216.83,
+"end": 217.33,
+"startFrame": 13010,
+"endFrame": 13040,
+"heard": true
+},
+{
+"s": 75,
+"w": "our",
+"start": 217.33,
+"end": 217.51,
+"startFrame": 13040,
+"endFrame": 13051,
+"heard": true
+},
+{
+"s": 75,
+"w": "old",
+"start": 217.51,
+"end": 217.85,
+"startFrame": 13051,
+"endFrame": 13071,
+"heard": true
+},
+{
+"s": 75,
+"w": "ships",
+"start": 217.85,
+"end": 218.07,
+"startFrame": 13071,
+"endFrame": 13084,
+"heard": true
+},
+{
+"s": 75,
+"w": "were",
+"start": 218.07,
+"end": 218.35,
+"startFrame": 13084,
+"endFrame": 13101,
+"heard": true
+},
+{
+"s": 75,
+"w": "already",
+"start": 218.35,
+"end": 218.73,
+"startFrame": 13101,
+"endFrame": 13124,
+"heard": true
+},
+{
+"s": 75,
+"w": "retiring?",
+"start": 218.73,
+"end": 219.27,
+"startFrame": 13124,
+"endFrame": 13156,
+"heard": true
+},
+{
+"s": 76,
+"w": "Twenty",
+"start": 220.533,
+"end": 220.901,
+"startFrame": 13232,
+"endFrame": 13254,
+"heard": false
+},
+{
+"s": 76,
+"w": "seventeen.",
+"start": 220.901,
+"end": 221.454,
+"startFrame": 13254,
+"endFrame": 13287,
+"heard": false
+},
+{
+"s": 77,
+"w": "Open",
+"start": 221.86,
+"end": 222.04,
+"startFrame": 13312,
+"endFrame": 13322,
+"heard": true
+},
+{
+"s": 77,
+"w": "Parliament's",
+"start": 222.04,
+"end": 222.6,
+"startFrame": 13322,
+"endFrame": 13356,
+"heard": true
+},
+{
+"s": 77,
+"w": "defence",
+"start": 222.6,
+"end": 222.86,
+"startFrame": 13356,
+"endFrame": 13372,
+"heard": true
+},
+{
+"s": 77,
+"w": "committee",
+"start": 222.86,
+"end": 223.2,
+"startFrame": 13372,
+"endFrame": 13392,
+"heard": true
+},
+{
+"s": 77,
+"w": "report,",
+"start": 223.2,
+"end": 223.58,
+"startFrame": 13392,
+"endFrame": 13415,
+"heard": true
+},
+{
+"s": 77,
+"w": "and",
+"start": 223.58,
+"end": 223.9,
+"startFrame": 13415,
+"endFrame": 13434,
+"heard": true
+},
+{
+"s": 77,
+"w": "you'll",
+"start": 223.9,
+"end": 224.1,
+"startFrame": 13434,
+"endFrame": 13446,
+"heard": true
+},
+{
+"s": 77,
+"w": "find",
+"start": 224.1,
+"end": 224.3,
+"startFrame": 13446,
+"endFrame": 13458,
+"heard": true
+},
+{
+"s": 77,
+"w": "it",
+"start": 224.3,
+"end": 224.48,
+"startFrame": 13458,
+"endFrame": 13469,
+"heard": true
+},
+{
+"s": 77,
+"w": "in",
+"start": 224.48,
+"end": 224.7,
+"startFrame": 13469,
+"endFrame": 13482,
+"heard": true
+},
+{
+"s": 77,
+"w": "writing.",
+"start": 224.7,
+"end": 225.02,
+"startFrame": 13482,
+"endFrame": 13501,
+"heard": true
+},
+{
+"s": 78,
+"w": "One",
+"start": 225.449,
+"end": 225.62,
+"startFrame": 13527,
+"endFrame": 13537,
+"heard": true
+},
+{
+"s": 78,
+"w": "offer",
+"start": 225.62,
+"end": 225.92,
+"startFrame": 13537,
+"endFrame": 13555,
+"heard": true
+},
+{
+"s": 78,
+"w": "in,",
+"start": 225.92,
+"end": 226.22,
+"startFrame": 13555,
+"endFrame": 13573,
+"heard": true
+},
+{
+"s": 78,
+"w": "almost",
+"start": 226.54,
+"end": 226.78,
+"startFrame": 13592,
+"endFrame": 13607,
+"heard": true
+},
+{
+"s": 78,
+"w": "a",
+"start": 226.78,
+"end": 227.06,
+"startFrame": 13607,
+"endFrame": 13624,
+"heard": true
+},
+{
+"s": 78,
+"w": "year",
+"start": 227.06,
+"end": 227.26,
+"startFrame": 13624,
+"endFrame": 13636,
+"heard": true
+},
+{
+"s": 78,
+"w": "gone,",
+"start": 227.26,
+"end": 227.6,
+"startFrame": 13636,
+"endFrame": 13656,
+"heard": true
+},
+{
+"s": 78,
+"w": "and",
+"start": 227.78,
+"end": 228.02,
+"startFrame": 13667,
+"endFrame": 13681,
+"heard": true
+},
+{
+"s": 78,
+"w": "no",
+"start": 228.02,
+"end": 228.28,
+"startFrame": 13681,
+"endFrame": 13697,
+"heard": true
+},
+{
+"s": 78,
+"w": "decision.",
+"start": 228.28,
+"end": 228.6,
+"startFrame": 13697,
+"endFrame": 13716,
+"heard": true
+},
+{
+"s": 79,
+"w": "You",
+"start": 229.353,
+"end": 229.43,
+"startFrame": 13761,
+"endFrame": 13766,
+"heard": true
+},
+{
+"s": 79,
+"w": "can",
+"start": 229.43,
+"end": 229.61,
+"startFrame": 13766,
+"endFrame": 13777,
+"heard": true
+},
+{
+"s": 79,
+"w": "see",
+"start": 229.61,
+"end": 229.85,
+"startFrame": 13777,
+"endFrame": 13791,
+"heard": true
+},
+{
+"s": 79,
+"w": "why",
+"start": 229.85,
+"end": 230.07,
+"startFrame": 13791,
+"endFrame": 13804,
+"heard": true
+},
+{
+"s": 79,
+"w": "people",
+"start": 230.07,
+"end": 230.31,
+"startFrame": 13804,
+"endFrame": 13819,
+"heard": true
+},
+{
+"s": 79,
+"w": "hesitated.",
+"start": 230.31,
+"end": 230.81,
+"startFrame": 13819,
+"endFrame": 13849,
+"heard": true
+},
+{
+"s": 80,
+"w": "In",
+"start": 231.295,
+"end": 231.41,
+"startFrame": 13878,
+"endFrame": 13885,
+"heard": true
+},
+{
+"s": 80,
+"w": "twenty",
+"start": 231.41,
+"end": 231.873,
+"startFrame": 13885,
+"endFrame": 13912,
+"heard": false
+},
+{
+"s": 80,
+"w": "fourteen,",
+"start": 231.873,
+"end": 232.49,
+"startFrame": 13912,
+"endFrame": 13949,
+"heard": false
+},
+{
+"s": 80,
+"w": "an",
+"start": 232.49,
+"end": 232.65,
+"startFrame": 13949,
+"endFrame": 13959,
+"heard": true
+},
+{
+"s": 80,
+"w": "earlier",
+"start": 232.65,
+"end": 233.01,
+"startFrame": 13959,
+"endFrame": 13981,
+"heard": true
+},
+{
+"s": 80,
+"w": "deal",
+"start": 233.01,
+"end": 233.21,
+"startFrame": 13981,
+"endFrame": 13993,
+"heard": true
+},
+{
+"s": 80,
+"w": "with",
+"start": 233.21,
+"end": 233.47,
+"startFrame": 13993,
+"endFrame": 14008,
+"heard": true
+},
+{
+"s": 80,
+"w": "Kangnam",
+"start": 233.47,
+"end": 233.85,
+"startFrame": 14008,
+"endFrame": 14031,
+"heard": false
+},
+{
+"s": 80,
+"w": "was",
+"start": 233.85,
+"end": 234.05,
+"startFrame": 14031,
+"endFrame": 14043,
+"heard": true
+},
+{
+"s": 80,
+"w": "called",
+"start": 234.05,
+"end": 234.33,
+"startFrame": 14043,
+"endFrame": 14060,
+"heard": true
+},
+{
+"s": 80,
+"w": "off.",
+"start": 234.33,
+"end": 234.61,
+"startFrame": 14060,
+"endFrame": 14077,
+"heard": true
+},
+{
+"s": 81,
+"w": "The",
+"start": 234.953,
+"end": 235.03,
+"startFrame": 14097,
+"endFrame": 14102,
+"heard": true
+},
+{
+"s": 81,
+"w": "Defence",
+"start": 235.03,
+"end": 235.31,
+"startFrame": 14102,
+"endFrame": 14119,
+"heard": false
+},
+{
+"s": 81,
+"w": "Minister",
+"start": 235.31,
+"end": 235.59,
+"startFrame": 14119,
+"endFrame": 14135,
+"heard": true
+},
+{
+"s": 81,
+"w": "said",
+"start": 235.59,
+"end": 236.07,
+"startFrame": 14135,
+"endFrame": 14164,
+"heard": true
+},
+{
+"s": 81,
+"w": "agents",
+"start": 236.07,
+"end": 236.63,
+"startFrame": 14164,
+"endFrame": 14198,
+"heard": true
+},
+{
+"s": 81,
+"w": "had",
+"start": 236.63,
+"end": 236.85,
+"startFrame": 14198,
+"endFrame": 14211,
+"heard": true
+},
+{
+"s": 81,
+"w": "been",
+"start": 236.85,
+"end": 237.03,
+"startFrame": 14211,
+"endFrame": 14222,
+"heard": true
+},
+{
+"s": 81,
+"w": "named",
+"start": 237.03,
+"end": 237.25,
+"startFrame": 14222,
+"endFrame": 14235,
+"heard": true
+},
+{
+"s": 81,
+"w": "in",
+"start": 237.25,
+"end": 237.43,
+"startFrame": 14235,
+"endFrame": 14246,
+"heard": true
+},
+{
+"s": 81,
+"w": "it,",
+"start": 237.43,
+"end": 237.69,
+"startFrame": 14246,
+"endFrame": 14261,
+"heard": true
+},
+{
+"s": 81,
+"w": "and",
+"start": 237.85,
+"end": 237.95,
+"startFrame": 14271,
+"endFrame": 14277,
+"heard": true
+},
+{
+"s": 81,
+"w": "our",
+"start": 237.95,
+"end": 238.17,
+"startFrame": 14277,
+"endFrame": 14290,
+"heard": true
+},
+{
+"s": 81,
+"w": "rules",
+"start": 238.17,
+"end": 238.45,
+"startFrame": 14290,
+"endFrame": 14307,
+"heard": true
+},
+{
+"s": 81,
+"w": "don't",
+"start": 238.45,
+"end": 238.79,
+"startFrame": 14307,
+"endFrame": 14327,
+"heard": true
+},
+{
+"s": 81,
+"w": "allow",
+"start": 238.79,
+"end": 239.03,
+"startFrame": 14327,
+"endFrame": 14342,
+"heard": true
+},
+{
+"s": 81,
+"w": "them.",
+"start": 239.03,
+"end": 239.281,
+"startFrame": 14342,
+"endFrame": 14357,
+"heard": true
+},
+{
+"s": 82,
+"w": "You",
+"start": 239.845,
+"end": 239.94,
+"startFrame": 14391,
+"endFrame": 14396,
+"heard": true
+},
+{
+"s": 82,
+"w": "know",
+"start": 239.94,
+"end": 240.08,
+"startFrame": 14396,
+"endFrame": 14405,
+"heard": true
+},
+{
+"s": 82,
+"w": "what",
+"start": 240.08,
+"end": 240.22,
+"startFrame": 14405,
+"endFrame": 14413,
+"heard": true
+},
+{
+"s": 82,
+"w": "they",
+"start": 240.22,
+"end": 240.38,
+"startFrame": 14413,
+"endFrame": 14423,
+"heard": true
+},
+{
+"s": 82,
+"w": "say",
+"start": 240.38,
+"end": 240.54,
+"startFrame": 14423,
+"endFrame": 14432,
+"heard": true
+},
+{
+"s": 82,
+"w": "at",
+"start": 240.54,
+"end": 240.68,
+"startFrame": 14432,
+"endFrame": 14441,
+"heard": true
+},
+{
+"s": 82,
+"w": "home.",
+"start": 240.68,
+"end": 240.92,
+"startFrame": 14441,
+"endFrame": 14455,
+"heard": true
+},
+{
+"s": 83,
+"w": "Burn",
+"start": 241.42,
+"end": 241.5,
+"startFrame": 14485,
+"endFrame": 14490,
+"heard": true
+},
+{
+"s": 83,
+"w": "your",
+"start": 241.5,
+"end": 241.72,
+"startFrame": 14490,
+"endFrame": 14503,
+"heard": true
+},
+{
+"s": 83,
+"w": "tongue",
+"start": 241.72,
+"end": 241.94,
+"startFrame": 14503,
+"endFrame": 14516,
+"heard": true
+},
+{
+"s": 83,
+"w": "on",
+"start": 241.94,
+"end": 242.14,
+"startFrame": 14516,
+"endFrame": 14528,
+"heard": true
+},
+{
+"s": 83,
+"w": "hot",
+"start": 242.14,
+"end": 242.38,
+"startFrame": 14528,
+"endFrame": 14543,
+"heard": true
+},
+{
+"s": 83,
+"w": "milk",
+"start": 242.38,
+"end": 242.62,
+"startFrame": 14543,
+"endFrame": 14557,
+"heard": true
+},
+{
+"s": 83,
+"w": "once,",
+"start": 242.62,
+"end": 242.96,
+"startFrame": 14557,
+"endFrame": 14578,
+"heard": true
+},
+{
+"s": 83,
+"w": "and",
+"start": 243.3,
+"end": 243.4,
+"startFrame": 14598,
+"endFrame": 14604,
+"heard": true
+},
+{
+"s": 83,
+"w": "you'll",
+"start": 243.4,
+"end": 243.62,
+"startFrame": 14604,
+"endFrame": 14617,
+"heard": true
+},
+{
+"s": 83,
+"w": "blow",
+"start": 243.62,
+"end": 243.86,
+"startFrame": 14617,
+"endFrame": 14632,
+"heard": true
+},
+{
+"s": 83,
+"w": "even",
+"start": 243.86,
+"end": 244.22,
+"startFrame": 14632,
+"endFrame": 14653,
+"heard": true
+},
+{
+"s": 83,
+"w": "on",
+"start": 244.22,
+"end": 244.42,
+"startFrame": 14653,
+"endFrame": 14665,
+"heard": true
+},
+{
+"s": 83,
+"w": "buttermilk.",
+"start": 244.42,
+"end": 244.94,
+"startFrame": 14665,
+"endFrame": 14696,
+"heard": true
+},
+{
+"s": 84,
+"w": "So",
+"start": 245.874,
+"end": 246.08,
+"startFrame": 14752,
+"endFrame": 14765,
+"heard": true
+},
+{
+"s": 84,
+"w": "we",
+"start": 246.34,
+"end": 246.5,
+"startFrame": 14780,
+"endFrame": 14790,
+"heard": true
+},
+{
+"s": 84,
+"w": "blew",
+"start": 246.5,
+"end": 246.7,
+"startFrame": 14790,
+"endFrame": 14802,
+"heard": true
+},
+{
+"s": 84,
+"w": "on",
+"start": 246.7,
+"end": 246.88,
+"startFrame": 14802,
+"endFrame": 14813,
+"heard": true
+},
+{
+"s": 84,
+"w": "it.",
+"start": 246.88,
+"end": 247.07,
+"startFrame": 14813,
+"endFrame": 14824,
+"heard": true
+},
+{
+"s": 85,
+"w": "And",
+"start": 247.397,
+"end": 247.5,
+"startFrame": 14844,
+"endFrame": 14850,
+"heard": true
+},
+{
+"s": 85,
+"w": "the",
+"start": 247.5,
+"end": 247.64,
+"startFrame": 14850,
+"endFrame": 14858,
+"heard": true
+},
+{
+"s": 85,
+"w": "ships",
+"start": 247.64,
+"end": 247.84,
+"startFrame": 14858,
+"endFrame": 14870,
+"heard": true
+},
+{
+"s": 85,
+"w": "you",
+"start": 247.84,
+"end": 248.06,
+"startFrame": 14870,
+"endFrame": 14884,
+"heard": true
+},
+{
+"s": 85,
+"w": "had",
+"start": 248.06,
+"end": 248.36,
+"startFrame": 14884,
+"endFrame": 14902,
+"heard": true
+},
+{
+"s": 85,
+"w": "kept",
+"start": 248.36,
+"end": 248.74,
+"startFrame": 14902,
+"endFrame": 14924,
+"heard": true
+},
+{
+"s": 85,
+"w": "getting",
+"start": 248.74,
+"end": 249.14,
+"startFrame": 14924,
+"endFrame": 14948,
+"heard": true
+},
+{
+"s": 85,
+"w": "older.",
+"start": 249.14,
+"end": 249.58,
+"startFrame": 14948,
+"endFrame": 14975,
+"heard": true
+},
+{
+"s": 86,
+"w": "One",
+"start": 250.856,
+"end": 251.01,
+"startFrame": 15051,
+"endFrame": 15061,
+"heard": true
+},
+{
+"s": 86,
+"w": "more",
+"start": 251.01,
+"end": 251.23,
+"startFrame": 15061,
+"endFrame": 15074,
+"heard": true
+},
+{
+"s": 86,
+"w": "step",
+"start": 251.23,
+"end": 251.47,
+"startFrame": 15074,
+"endFrame": 15088,
+"heard": true
+},
+{
+"s": 86,
+"w": "back.",
+"start": 251.47,
+"end": 251.797,
+"startFrame": 15088,
+"endFrame": 15108,
+"heard": true
+},
+{
+"s": 87,
+"w": "October,",
+"start": 252.13,
+"end": 252.43,
+"startFrame": 15128,
+"endFrame": 15146,
+"heard": true
+},
+{
+"s": 87,
+"w": "twenty",
+"start": 252.43,
+"end": 253.095,
+"startFrame": 15146,
+"endFrame": 15186,
+"heard": false
+},
+{
+"s": 87,
+"w": "ten.",
+"start": 253.095,
+"end": 253.427,
+"startFrame": 15186,
+"endFrame": 15206,
+"heard": false
+},
+{
+"s": 88,
+"w": "The",
+"start": 253.942,
+"end": 254.05,
+"startFrame": 15237,
+"endFrame": 15243,
+"heard": true
+},
+{
+"s": 88,
+"w": "government",
+"start": 254.05,
+"end": 254.31,
+"startFrame": 15243,
+"endFrame": 15259,
+"heard": true
+},
+{
+"s": 88,
+"w": "sanctions",
+"start": 254.31,
+"end": 254.83,
+"startFrame": 15259,
+"endFrame": 15290,
+"heard": true
+},
+{
+"s": 88,
+"w": "four",
+"start": 254.83,
+"end": 255.085,
+"startFrame": 15290,
+"endFrame": 15305,
+"heard": false
+},
+{
+"s": 88,
+"w": "hundred",
+"start": 255.085,
+"end": 255.53,
+"startFrame": 15305,
+"endFrame": 15332,
+"heard": false
+},
+{
+"s": 88,
+"w": "crore",
+"start": 255.53,
+"end": 255.79,
+"startFrame": 15332,
+"endFrame": 15347,
+"heard": true
+},
+{
+"s": 88,
+"w": "rupees",
+"start": 255.79,
+"end": 256.27,
+"startFrame": 15347,
+"endFrame": 15376,
+"heard": true
+},
+{
+"s": 88,
+"w": "so",
+"start": 256.27,
+"end": 256.53,
+"startFrame": 15376,
+"endFrame": 15392,
+"heard": true
+},
+{
+"s": 88,
+"w": "Goa",
+"start": 256.53,
+"end": 256.83,
+"startFrame": 15392,
+"endFrame": 15410,
+"heard": true
+},
+{
+"s": 88,
+"w": "can",
+"start": 256.83,
+"end": 257.01,
+"startFrame": 15410,
+"endFrame": 15421,
+"heard": true
+},
+{
+"s": 88,
+"w": "get",
+"start": 257.01,
+"end": 257.17,
+"startFrame": 15421,
+"endFrame": 15430,
+"heard": true
+},
+{
+"s": 88,
+"w": "ready",
+"start": 257.17,
+"end": 257.43,
+"startFrame": 15430,
+"endFrame": 15446,
+"heard": true
+},
+{
+"s": 88,
+"w": "to",
+"start": 257.43,
+"end": 257.65,
+"startFrame": 15446,
+"endFrame": 15459,
+"heard": true
+},
+{
+"s": 88,
+"w": "build",
+"start": 257.65,
+"end": 257.89,
+"startFrame": 15459,
+"endFrame": 15473,
+"heard": true
+},
+{
+"s": 88,
+"w": "these",
+"start": 257.89,
+"end": 258.17,
+"startFrame": 15473,
+"endFrame": 15490,
+"heard": true
+},
+{
+"s": 88,
+"w": "ships.",
+"start": 258.17,
+"end": 258.43,
+"startFrame": 15490,
+"endFrame": 15506,
+"heard": true
+},
+{
+"s": 89,
+"w": "And",
+"start": 258.848,
+"end": 258.95,
+"startFrame": 15531,
+"endFrame": 15537,
+"heard": true
+},
+{
+"s": 89,
+"w": "the",
+"start": 258.95,
+"end": 259.05,
+"startFrame": 15537,
+"endFrame": 15543,
+"heard": true
+},
+{
+"s": 89,
+"w": "ships",
+"start": 259.05,
+"end": 259.21,
+"startFrame": 15543,
+"endFrame": 15553,
+"heard": true
+},
+{
+"s": 89,
+"w": "themselves?",
+"start": 259.21,
+"end": 259.69,
+"startFrame": 15553,
+"endFrame": 15581,
+"heard": true
+},
+{
+"s": 90,
+"w": "You'll",
+"start": 260.335,
+"end": 260.47,
+"startFrame": 15620,
+"endFrame": 15628,
+"heard": false
+},
+{
+"s": 90,
+"w": "find",
+"start": 260.47,
+"end": 260.65,
+"startFrame": 15628,
+"endFrame": 15639,
+"heard": true
+},
+{
+"s": 90,
+"w": "a",
+"start": 260.65,
+"end": 260.83,
+"startFrame": 15639,
+"endFrame": 15650,
+"heard": true
+},
+{
+"s": 90,
+"w": "tender",
+"start": 260.83,
+"end": 261.09,
+"startFrame": 15650,
+"endFrame": 15665,
+"heard": true
+},
+{
+"s": 90,
+"w": "out",
+"start": 261.09,
+"end": 261.41,
+"startFrame": 15665,
+"endFrame": 15685,
+"heard": true
+},
+{
+"s": 90,
+"w": "and",
+"start": 261.65,
+"end": 261.77,
+"startFrame": 15699,
+"endFrame": 15706,
+"heard": true
+},
+{
+"s": 90,
+"w": "companies",
+"start": 261.77,
+"end": 262.11,
+"startFrame": 15706,
+"endFrame": 15727,
+"heard": true
+},
+{
+"s": 90,
+"w": "talking,",
+"start": 262.11,
+"end": 262.53,
+"startFrame": 15727,
+"endFrame": 15752,
+"heard": true
+},
+{
+"s": 90,
+"w": "but",
+"start": 262.93,
+"end": 263.13,
+"startFrame": 15776,
+"endFrame": 15788,
+"heard": true
+},
+{
+"s": 90,
+"w": "no",
+"start": 263.13,
+"end": 263.41,
+"startFrame": 15788,
+"endFrame": 15805,
+"heard": true
+},
+{
+"s": 90,
+"w": "signed",
+"start": 263.41,
+"end": 263.77,
+"startFrame": 15805,
+"endFrame": 15826,
+"heard": true
+},
+{
+"s": 90,
+"w": "contract.",
+"start": 263.77,
+"end": 264.33,
+"startFrame": 15826,
+"endFrame": 15860,
+"heard": true
+},
+{
+"s": 91,
+"w": "Do",
+"start": 265.031,
+"end": 265.12,
+"startFrame": 15902,
+"endFrame": 15907,
+"heard": false
+},
+{
+"s": 91,
+"w": "you",
+"start": 265.12,
+"end": 265.24,
+"startFrame": 15907,
+"endFrame": 15914,
+"heard": true
+},
+{
+"s": 91,
+"w": "see",
+"start": 265.24,
+"end": 265.38,
+"startFrame": 15914,
+"endFrame": 15923,
+"heard": true
+},
+{
+"s": 91,
+"w": "it",
+"start": 265.38,
+"end": 265.52,
+"startFrame": 15923,
+"endFrame": 15931,
+"heard": true
+},
+{
+"s": 91,
+"w": "now?",
+"start": 265.52,
+"end": 265.72,
+"startFrame": 15931,
+"endFrame": 15943,
+"heard": true
+},
+{
+"s": 92,
+"w": "We'd",
+"start": 266.061,
+"end": 266.28,
+"startFrame": 15964,
+"endFrame": 15977,
+"heard": true
+},
+{
+"s": 92,
+"w": "booked",
+"start": 266.28,
+"end": 266.44,
+"startFrame": 15977,
+"endFrame": 15986,
+"heard": true
+},
+{
+"s": 92,
+"w": "the",
+"start": 266.44,
+"end": 266.66,
+"startFrame": 15986,
+"endFrame": 16000,
+"heard": true
+},
+{
+"s": 92,
+"w": "marriage",
+"start": 266.66,
+"end": 266.96,
+"startFrame": 16000,
+"endFrame": 16018,
+"heard": true
+},
+{
+"s": 92,
+"w": "hall,",
+"start": 266.96,
+"end": 267.26,
+"startFrame": 16018,
+"endFrame": 16036,
+"heard": true
+},
+{
+"s": 92,
+"w": "and",
+"start": 267.6,
+"end": 267.62,
+"startFrame": 16056,
+"endFrame": 16057,
+"heard": true
+},
+{
+"s": 92,
+"w": "the",
+"start": 267.62,
+"end": 267.74,
+"startFrame": 16057,
+"endFrame": 16064,
+"heard": true
+},
+{
+"s": 92,
+"w": "other",
+"start": 267.74,
+"end": 268.0,
+"startFrame": 16064,
+"endFrame": 16080,
+"heard": true
+},
+{
+"s": 92,
+"w": "family",
+"start": 268.0,
+"end": 268.32,
+"startFrame": 16080,
+"endFrame": 16099,
+"heard": true
+},
+{
+"s": 92,
+"w": "hadn't",
+"start": 268.32,
+"end": 268.72,
+"startFrame": 16099,
+"endFrame": 16123,
+"heard": true
+},
+{
+"s": 92,
+"w": "said",
+"start": 268.72,
+"end": 268.94,
+"startFrame": 16123,
+"endFrame": 16136,
+"heard": true
+},
+{
+"s": 92,
+"w": "yes.",
+"start": 268.94,
+"end": 269.22,
+"startFrame": 16136,
+"endFrame": 16153,
+"heard": true
+},
+{
+"s": 93,
+"w": "To",
+"start": 270.576,
+"end": 270.64,
+"startFrame": 16235,
+"endFrame": 16238,
+"heard": true
+},
+{
+"s": 93,
+"w": "be",
+"start": 270.64,
+"end": 270.78,
+"startFrame": 16238,
+"endFrame": 16247,
+"heard": true
+},
+{
+"s": 93,
+"w": "fair,",
+"start": 270.78,
+"end": 271.1,
+"startFrame": 16247,
+"endFrame": 16266,
+"heard": true
+},
+{
+"s": 93,
+"w": "without",
+"start": 271.4,
+"end": 271.6,
+"startFrame": 16284,
+"endFrame": 16296,
+"heard": true
+},
+{
+"s": 93,
+"w": "a",
+"start": 271.6,
+"end": 271.82,
+"startFrame": 16296,
+"endFrame": 16309,
+"heard": true
+},
+{
+"s": 93,
+"w": "hall",
+"start": 271.82,
+"end": 272.1,
+"startFrame": 16309,
+"endFrame": 16326,
+"heard": true
+},
+{
+"s": 93,
+"w": "no",
+"start": 272.46,
+"end": 272.58,
+"startFrame": 16348,
+"endFrame": 16355,
+"heard": true
+},
+{
+"s": 93,
+"w": "yard",
+"start": 272.58,
+"end": 272.9,
+"startFrame": 16355,
+"endFrame": 16374,
+"heard": true
+},
+{
+"s": 93,
+"w": "can",
+"start": 272.9,
+"end": 273.14,
+"startFrame": 16374,
+"endFrame": 16388,
+"heard": true
+},
+{
+"s": 93,
+"w": "build",
+"start": 273.14,
+"end": 273.36,
+"startFrame": 16388,
+"endFrame": 16402,
+"heard": true
+},
+{
+"s": 93,
+"w": "anything.",
+"start": 273.36,
+"end": 273.72,
+"startFrame": 16402,
+"endFrame": 16423,
+"heard": true
+},
+{
+"s": 94,
+"w": "If",
+"start": 274.109,
+"end": 274.22,
+"startFrame": 16447,
+"endFrame": 16453,
+"heard": true
+},
+{
+"s": 94,
+"w": "the",
+"start": 274.22,
+"end": 274.36,
+"startFrame": 16453,
+"endFrame": 16462,
+"heard": true
+},
+{
+"s": 94,
+"w": "deal",
+"start": 274.36,
+"end": 274.54,
+"startFrame": 16462,
+"endFrame": 16472,
+"heard": true
+},
+{
+"s": 94,
+"w": "had",
+"start": 274.54,
+"end": 274.74,
+"startFrame": 16472,
+"endFrame": 16484,
+"heard": true
+},
+{
+"s": 94,
+"w": "gone",
+"start": 274.74,
+"end": 274.92,
+"startFrame": 16484,
+"endFrame": 16495,
+"heard": true
+},
+{
+"s": 94,
+"w": "through,",
+"start": 274.92,
+"end": 275.28,
+"startFrame": 16495,
+"endFrame": 16517,
+"heard": true
+},
+{
+"s": 94,
+"w": "you'd",
+"start": 275.6,
+"end": 275.78,
+"startFrame": 16536,
+"endFrame": 16547,
+"heard": true
+},
+{
+"s": 94,
+"w": "call",
+"start": 275.78,
+"end": 275.92,
+"startFrame": 16547,
+"endFrame": 16555,
+"heard": true
+},
+{
+"s": 94,
+"w": "it",
+"start": 275.92,
+"end": 276.12,
+"startFrame": 16555,
+"endFrame": 16567,
+"heard": true
+},
+{
+"s": 94,
+"w": "good",
+"start": 276.12,
+"end": 276.3,
+"startFrame": 16567,
+"endFrame": 16578,
+"heard": true
+},
+{
+"s": 94,
+"w": "planning",
+"start": 276.3,
+"end": 276.66,
+"startFrame": 16578,
+"endFrame": 16600,
+"heard": true
+},
+{
+"s": 94,
+"w": "today.",
+"start": 276.66,
+"end": 277.0,
+"startFrame": 16600,
+"endFrame": 16620,
+"heard": true
+},
+{
+"s": 95,
+"w": "But",
+"start": 277.629,
+"end": 277.69,
+"startFrame": 16658,
+"endFrame": 16661,
+"heard": true
+},
+{
+"s": 95,
+"w": "if",
+"start": 277.69,
+"end": 277.81,
+"startFrame": 16661,
+"endFrame": 16669,
+"heard": true
+},
+{
+"s": 95,
+"w": "you",
+"start": 277.81,
+"end": 277.93,
+"startFrame": 16669,
+"endFrame": 16676,
+"heard": true
+},
+{
+"s": 95,
+"w": "ask",
+"start": 277.93,
+"end": 278.15,
+"startFrame": 16676,
+"endFrame": 16689,
+"heard": true
+},
+{
+"s": 95,
+"w": "me",
+"start": 278.15,
+"end": 278.45,
+"startFrame": 16689,
+"endFrame": 16707,
+"heard": true
+},
+{
+"s": 95,
+"w": "where",
+"start": 278.45,
+"end": 278.63,
+"startFrame": 16707,
+"endFrame": 16718,
+"heard": true
+},
+{
+"s": 95,
+"w": "we",
+"start": 278.63,
+"end": 278.79,
+"startFrame": 16718,
+"endFrame": 16727,
+"heard": true
+},
+{
+"s": 95,
+"w": "lost",
+"start": 278.79,
+"end": 278.95,
+"startFrame": 16727,
+"endFrame": 16737,
+"heard": true
+},
+{
+"s": 95,
+"w": "the",
+"start": 278.95,
+"end": 279.17,
+"startFrame": 16737,
+"endFrame": 16750,
+"heard": true
+},
+{
+"s": 95,
+"w": "ship,",
+"start": 279.17,
+"end": 279.37,
+"startFrame": 16750,
+"endFrame": 16762,
+"heard": true
+},
+{
+"s": 95,
+"w": "I'd",
+"start": 279.75,
+"end": 279.99,
+"startFrame": 16785,
+"endFrame": 16799,
+"heard": true
+},
+{
+"s": 95,
+"w": "put",
+"start": 279.99,
+"end": 280.11,
+"startFrame": 16799,
+"endFrame": 16807,
+"heard": true
+},
+{
+"s": 95,
+"w": "my",
+"start": 280.11,
+"end": 280.31,
+"startFrame": 16807,
+"endFrame": 16819,
+"heard": true
+},
+{
+"s": 95,
+"w": "finger",
+"start": 280.31,
+"end": 280.63,
+"startFrame": 16819,
+"endFrame": 16838,
+"heard": true
+},
+{
+"s": 95,
+"w": "here.",
+"start": 280.63,
+"end": 281.03,
+"startFrame": 16838,
+"endFrame": 16862,
+"heard": true
+},
+{
+"s": 96,
+"w": "That's",
+"start": 281.47,
+"end": 281.67,
+"startFrame": 16888,
+"endFrame": 16900,
+"heard": true
+},
+{
+"s": 96,
+"w": "my",
+"start": 281.67,
+"end": 281.81,
+"startFrame": 16900,
+"endFrame": 16909,
+"heard": true
+},
+{
+"s": 96,
+"w": "reading,",
+"start": 281.81,
+"end": 282.13,
+"startFrame": 16909,
+"endFrame": 16928,
+"heard": true
+},
+{
+"s": 96,
+"w": "not",
+"start": 282.45,
+"end": 282.61,
+"startFrame": 16947,
+"endFrame": 16957,
+"heard": true
+},
+{
+"s": 96,
+"w": "a",
+"start": 282.61,
+"end": 282.75,
+"startFrame": 16957,
+"endFrame": 16965,
+"heard": true
+},
+{
+"s": 96,
+"w": "verdict.",
+"start": 282.75,
+"end": 282.99,
+"startFrame": 16965,
+"endFrame": 16979,
+"heard": true
+},
+{
+"s": 97,
+"w": "I",
+"start": 283.429,
+"end": 283.53,
+"startFrame": 17006,
+"endFrame": 17012,
+"heard": true
+},
+{
+"s": 97,
+"w": "can't",
+"start": 283.53,
+"end": 283.81,
+"startFrame": 17012,
+"endFrame": 17029,
+"heard": true
+},
+{
+"s": 97,
+"w": "show",
+"start": 283.81,
+"end": 283.97,
+"startFrame": 17029,
+"endFrame": 17038,
+"heard": true
+},
+{
+"s": 97,
+"w": "you",
+"start": 283.97,
+"end": 284.15,
+"startFrame": 17038,
+"endFrame": 17049,
+"heard": true
+},
+{
+"s": 97,
+"w": "one",
+"start": 284.15,
+"end": 284.43,
+"startFrame": 17049,
+"endFrame": 17066,
+"heard": true
+},
+{
+"s": 97,
+"w": "villain.",
+"start": 284.43,
+"end": 284.73,
+"startFrame": 17066,
+"endFrame": 17084,
+"heard": true
+},
+{
+"s": 98,
+"w": "The",
+"start": 285.141,
+"end": 285.21,
+"startFrame": 17108,
+"endFrame": 17113,
+"heard": false
+},
+{
+"s": 98,
+"w": "money",
+"start": 285.21,
+"end": 285.43,
+"startFrame": 17113,
+"endFrame": 17126,
+"heard": true
+},
+{
+"s": 98,
+"w": "went",
+"start": 285.43,
+"end": 285.69,
+"startFrame": 17126,
+"endFrame": 17141,
+"heard": true
+},
+{
+"s": 98,
+"w": "first",
+"start": 285.69,
+"end": 286.01,
+"startFrame": 17141,
+"endFrame": 17161,
+"heard": true
+},
+{
+"s": 98,
+"w": "to",
+"start": 286.01,
+"end": 286.23,
+"startFrame": 17161,
+"endFrame": 17174,
+"heard": true
+},
+{
+"s": 98,
+"w": "the",
+"start": 286.23,
+"end": 286.35,
+"startFrame": 17174,
+"endFrame": 17181,
+"heard": true
+},
+{
+"s": 98,
+"w": "part",
+"start": 286.35,
+"end": 286.57,
+"startFrame": 17181,
+"endFrame": 17194,
+"heard": true
+},
+{
+"s": 98,
+"w": "we",
+"start": 286.57,
+"end": 286.81,
+"startFrame": 17194,
+"endFrame": 17209,
+"heard": true
+},
+{
+"s": 98,
+"w": "knew",
+"start": 286.81,
+"end": 287.07,
+"startFrame": 17209,
+"endFrame": 17224,
+"heard": true
+},
+{
+"s": 98,
+"w": "how",
+"start": 287.07,
+"end": 287.31,
+"startFrame": 17224,
+"endFrame": 17239,
+"heard": true
+},
+{
+"s": 98,
+"w": "to",
+"start": 287.31,
+"end": 287.43,
+"startFrame": 17239,
+"endFrame": 17246,
+"heard": true
+},
+{
+"s": 98,
+"w": "make,",
+"start": 287.43,
+"end": 287.67,
+"startFrame": 17246,
+"endFrame": 17260,
+"heard": true
+},
+{
+"s": 98,
+"w": "a",
+"start": 287.97,
+"end": 288.13,
+"startFrame": 17278,
+"endFrame": 17288,
+"heard": true
+},
+{
+"s": 98,
+"w": "building.",
+"start": 288.13,
+"end": 288.41,
+"startFrame": 17288,
+"endFrame": 17305,
+"heard": true
+},
+{
+"s": 99,
+"w": "And",
+"start": 288.87,
+"end": 288.95,
+"startFrame": 17332,
+"endFrame": 17337,
+"heard": true
+},
+{
+"s": 99,
+"w": "the",
+"start": 288.95,
+"end": 289.07,
+"startFrame": 17337,
+"endFrame": 17344,
+"heard": true
+},
+{
+"s": 99,
+"w": "part",
+"start": 289.07,
+"end": 289.27,
+"startFrame": 17344,
+"endFrame": 17356,
+"heard": true
+},
+{
+"s": 99,
+"w": "we",
+"start": 289.27,
+"end": 289.47,
+"startFrame": 17356,
+"endFrame": 17368,
+"heard": true
+},
+{
+"s": 99,
+"w": "didn't",
+"start": 289.47,
+"end": 289.81,
+"startFrame": 17368,
+"endFrame": 17389,
+"heard": true
+},
+{
+"s": 99,
+"w": "know,",
+"start": 289.81,
+"end": 290.01,
+"startFrame": 17389,
+"endFrame": 17401,
+"heard": true
+},
+{
+"s": 99,
+"w": "how",
+"start": 290.27,
+"end": 290.45,
+"startFrame": 17416,
+"endFrame": 17427,
+"heard": true
+},
+{
+"s": 99,
+"w": "to",
+"start": 290.45,
+"end": 290.61,
+"startFrame": 17427,
+"endFrame": 17437,
+"heard": true
+},
+{
+"s": 99,
+"w": "make",
+"start": 290.61,
+"end": 290.79,
+"startFrame": 17437,
+"endFrame": 17447,
+"heard": true
+},
+{
+"s": 99,
+"w": "that",
+"start": 290.79,
+"end": 291.03,
+"startFrame": 17447,
+"endFrame": 17462,
+"heard": true
+},
+{
+"s": 99,
+"w": "hull,",
+"start": 291.03,
+"end": 291.37,
+"startFrame": 17462,
+"endFrame": 17482,
+"heard": true
+},
+{
+"s": 99,
+"w": "was",
+"start": 291.77,
+"end": 291.93,
+"startFrame": 17506,
+"endFrame": 17516,
+"heard": true
+},
+{
+"s": 99,
+"w": "left",
+"start": 291.93,
+"end": 292.21,
+"startFrame": 17516,
+"endFrame": 17533,
+"heard": true
+},
+{
+"s": 99,
+"w": "in",
+"start": 292.21,
+"end": 292.47,
+"startFrame": 17533,
+"endFrame": 17548,
+"heard": true
+},
+{
+"s": 99,
+"w": "somebody",
+"start": 292.47,
+"end": 292.85,
+"startFrame": 17548,
+"endFrame": 17571,
+"heard": true
+},
+{
+"s": 99,
+"w": "else's",
+"start": 292.85,
+"end": 293.39,
+"startFrame": 17571,
+"endFrame": 17603,
+"heard": true
+},
+{
+"s": 99,
+"w": "hands.",
+"start": 293.39,
+"end": 293.69,
+"startFrame": 17603,
+"endFrame": 17621,
+"heard": true
+},
+{
+"s": 100,
+"w": "Now",
+"start": 294.949,
+"end": 295.08,
+"startFrame": 17697,
+"endFrame": 17705,
+"heard": false
+},
+{
+"s": 100,
+"w": "come",
+"start": 295.08,
+"end": 295.26,
+"startFrame": 17705,
+"endFrame": 17716,
+"heard": true
+},
+{
+"s": 100,
+"w": "forward",
+"start": 295.26,
+"end": 295.6,
+"startFrame": 17716,
+"endFrame": 17736,
+"heard": true
+},
+{
+"s": 100,
+"w": "with",
+"start": 295.6,
+"end": 295.8,
+"startFrame": 17736,
+"endFrame": 17748,
+"heard": true
+},
+{
+"s": 100,
+"w": "me,",
+"start": 295.8,
+"end": 296.08,
+"startFrame": 17748,
+"endFrame": 17765,
+"heard": true
+},
+{
+"s": 100,
+"w": "because",
+"start": 296.28,
+"end": 296.52,
+"startFrame": 17777,
+"endFrame": 17791,
+"heard": true
+},
+{
+"s": 100,
+"w": "this",
+"start": 296.52,
+"end": 296.86,
+"startFrame": 17791,
+"endFrame": 17812,
+"heard": true
+},
+{
+"s": 100,
+"w": "is",
+"start": 296.86,
+"end": 297.22,
+"startFrame": 17812,
+"endFrame": 17833,
+"heard": true
+},
+{
+"s": 100,
+"w": "where",
+"start": 297.22,
+"end": 297.42,
+"startFrame": 17833,
+"endFrame": 17845,
+"heard": true
+},
+{
+"s": 100,
+"w": "I",
+"start": 297.42,
+"end": 297.58,
+"startFrame": 17845,
+"endFrame": 17855,
+"heard": true
+},
+{
+"s": 100,
+"w": "got",
+"start": 297.58,
+"end": 297.72,
+"startFrame": 17855,
+"endFrame": 17863,
+"heard": true
+},
+{
+"s": 100,
+"w": "a",
+"start": 297.72,
+"end": 297.88,
+"startFrame": 17863,
+"endFrame": 17873,
+"heard": true
+},
+{
+"s": 100,
+"w": "surprise.",
+"start": 297.88,
+"end": 298.24,
+"startFrame": 17873,
+"endFrame": 17894,
+"heard": true
+},
+{
+"s": 101,
+"w": "In",
+"start": 298.959,
+"end": 299.41,
+"startFrame": 17938,
+"endFrame": 17965,
+"heard": true
+},
+{
+"s": 101,
+"w": "twenty",
+"start": 299.41,
+"end": 299.735,
+"startFrame": 17965,
+"endFrame": 17984,
+"heard": false
+},
+{
+"s": 101,
+"w": "twenty-three,",
+"start": 299.735,
+"end": 300.33,
+"startFrame": 17984,
+"endFrame": 18020,
+"heard": false
+},
+{
+"s": 101,
+"w": "the",
+"start": 300.33,
+"end": 300.43,
+"startFrame": 18020,
+"endFrame": 18026,
+"heard": true
+},
+{
+"s": 101,
+"w": "Navy",
+"start": 300.43,
+"end": 300.63,
+"startFrame": 18026,
+"endFrame": 18038,
+"heard": true
+},
+{
+"s": 101,
+"w": "asked",
+"start": 300.63,
+"end": 301.01,
+"startFrame": 18038,
+"endFrame": 18061,
+"heard": true
+},
+{
+"s": 101,
+"w": "our",
+"start": 301.01,
+"end": 301.21,
+"startFrame": 18061,
+"endFrame": 18073,
+"heard": true
+},
+{
+"s": 101,
+"w": "shipyards",
+"start": 301.21,
+"end": 301.61,
+"startFrame": 18073,
+"endFrame": 18097,
+"heard": true
+},
+{
+"s": 101,
+"w": "about",
+"start": 301.61,
+"end": 301.99,
+"startFrame": 18097,
+"endFrame": 18119,
+"heard": true
+},
+{
+"s": 101,
+"w": "twelve",
+"start": 301.99,
+"end": 302.37,
+"startFrame": 18119,
+"endFrame": 18142,
+"heard": false
+},
+{
+"s": 101,
+"w": "new",
+"start": 302.37,
+"end": 302.69,
+"startFrame": 18142,
+"endFrame": 18161,
+"heard": true
+},
+{
+"s": 101,
+"w": "ships,",
+"start": 302.69,
+"end": 302.97,
+"startFrame": 18161,
+"endFrame": 18178,
+"heard": true
+},
+{
+"s": 101,
+"w": "in",
+"start": 303.25,
+"end": 303.37,
+"startFrame": 18195,
+"endFrame": 18202,
+"heard": true
+},
+{
+"s": 101,
+"w": "a",
+"start": 303.37,
+"end": 303.47,
+"startFrame": 18202,
+"endFrame": 18208,
+"heard": true
+},
+{
+"s": 101,
+"w": "paper",
+"start": 303.47,
+"end": 303.69,
+"startFrame": 18208,
+"endFrame": 18221,
+"heard": true
+},
+{
+"s": 101,
+"w": "of",
+"start": 303.69,
+"end": 303.99,
+"startFrame": 18221,
+"endFrame": 18239,
+"heard": true
+},
+{
+"s": 101,
+"w": "a",
+"start": 303.99,
+"end": 304.037,
+"startFrame": 18239,
+"endFrame": 18242,
+"heard": false
+},
+{
+"s": 101,
+"w": "hundred",
+"start": 304.037,
+"end": 304.363,
+"startFrame": 18242,
+"endFrame": 18262,
+"heard": false
+},
+{
+"s": 101,
+"w": "and",
+"start": 304.363,
+"end": 304.503,
+"startFrame": 18262,
+"endFrame": 18270,
+"heard": false
+},
+{
+"s": 101,
+"w": "fifteen",
+"start": 304.503,
+"end": 304.83,
+"startFrame": 18270,
+"endFrame": 18290,
+"heard": false
+},
+{
+"s": 101,
+"w": "pages.",
+"start": 304.83,
+"end": 305.11,
+"startFrame": 18290,
+"endFrame": 18307,
+"heard": true
+},
+{
+"s": 102,
+"w": "I",
+"start": 305.979,
+"end": 306.09,
+"startFrame": 18359,
+"endFrame": 18365,
+"heard": true
+},
+{
+"s": 102,
+"w": "opened",
+"start": 306.09,
+"end": 306.39,
+"startFrame": 18365,
+"endFrame": 18383,
+"heard": true
+},
+{
+"s": 102,
+"w": "it",
+"start": 306.39,
+"end": 306.71,
+"startFrame": 18383,
+"endFrame": 18403,
+"heard": true
+},
+{
+"s": 102,
+"w": "expecting",
+"start": 306.71,
+"end": 307.11,
+"startFrame": 18403,
+"endFrame": 18427,
+"heard": true
+},
+{
+"s": 102,
+"w": "the",
+"start": 307.11,
+"end": 307.43,
+"startFrame": 18427,
+"endFrame": 18446,
+"heard": true
+},
+{
+"s": 102,
+"w": "plastic",
+"start": 307.43,
+"end": 307.89,
+"startFrame": 18446,
+"endFrame": 18473,
+"heard": true
+},
+{
+"s": 102,
+"w": "ship",
+"start": 307.89,
+"end": 308.19,
+"startFrame": 18473,
+"endFrame": 18491,
+"heard": true
+},
+{
+"s": 102,
+"w": "you've",
+"start": 308.19,
+"end": 308.45,
+"startFrame": 18491,
+"endFrame": 18507,
+"heard": true
+},
+{
+"s": 102,
+"w": "been",
+"start": 308.45,
+"end": 308.55,
+"startFrame": 18507,
+"endFrame": 18513,
+"heard": true
+},
+{
+"s": 102,
+"w": "hearing",
+"start": 308.55,
+"end": 308.79,
+"startFrame": 18513,
+"endFrame": 18527,
+"heard": true
+},
+{
+"s": 102,
+"w": "about.",
+"start": 308.79,
+"end": 309.13,
+"startFrame": 18527,
+"endFrame": 18548,
+"heard": true
+},
+{
+"s": 103,
+"w": "It",
+"start": 309.779,
+"end": 309.9,
+"startFrame": 18587,
+"endFrame": 18594,
+"heard": true
+},
+{
+"s": 103,
+"w": "isn't.",
+"start": 309.9,
+"end": 310.253,
+"startFrame": 18594,
+"endFrame": 18615,
+"heard": true
+},
+{
+"s": 104,
+"w": "This",
+"start": 311.014,
+"end": 311.19,
+"startFrame": 18661,
+"endFrame": 18671,
+"heard": false
+},
+{
+"s": 104,
+"w": "one",
+"start": 311.19,
+"end": 311.47,
+"startFrame": 18671,
+"endFrame": 18688,
+"heard": true
+},
+{
+"s": 104,
+"w": "is",
+"start": 311.47,
+"end": 311.81,
+"startFrame": 18688,
+"endFrame": 18709,
+"heard": true
+},
+{
+"s": 104,
+"w": "eighty-seven",
+"start": 311.81,
+"end": 312.483,
+"startFrame": 18709,
+"endFrame": 18749,
+"heard": false
+},
+{
+"s": 104,
+"w": "metres",
+"start": 312.483,
+"end": 312.85,
+"startFrame": 18749,
+"endFrame": 18771,
+"heard": false
+},
+{
+"s": 104,
+"w": "long,",
+"start": 312.85,
+"end": 313.31,
+"startFrame": 18771,
+"endFrame": 18799,
+"heard": true
+},
+{
+"s": 104,
+"w": "not",
+"start": 313.69,
+"end": 313.79,
+"startFrame": 18821,
+"endFrame": 18827,
+"heard": true
+},
+{
+"s": 104,
+"w": "sixty.",
+"start": 313.79,
+"end": 314.283,
+"startFrame": 18827,
+"endFrame": 18857,
+"heard": false
+},
+{
+"s": 105,
+"w": "It",
+"start": 314.574,
+"end": 314.71,
+"startFrame": 18874,
+"endFrame": 18883,
+"heard": true
+},
+{
+"s": 105,
+"w": "weighs",
+"start": 314.71,
+"end": 314.91,
+"startFrame": 18883,
+"endFrame": 18895,
+"heard": true
+},
+{
+"s": 105,
+"w": "more",
+"start": 314.91,
+"end": 315.23,
+"startFrame": 18895,
+"endFrame": 18914,
+"heard": true
+},
+{
+"s": 105,
+"w": "than",
+"start": 315.23,
+"end": 315.45,
+"startFrame": 18914,
+"endFrame": 18927,
+"heard": true
+},
+{
+"s": 105,
+"w": "three",
+"start": 315.45,
+"end": 315.81,
+"startFrame": 18927,
+"endFrame": 18949,
+"heard": false
+},
+{
+"s": 105,
+"w": "times",
+"start": 315.81,
+"end": 316.21,
+"startFrame": 18949,
+"endFrame": 18973,
+"heard": true
+},
+{
+"s": 105,
+"w": "as",
+"start": 316.21,
+"end": 316.45,
+"startFrame": 18973,
+"endFrame": 18987,
+"heard": true
+},
+{
+"s": 105,
+"w": "much.",
+"start": 316.45,
+"end": 316.83,
+"startFrame": 18987,
+"endFrame": 19010,
+"heard": true
+},
+{
+"s": 106,
+"w": "And",
+"start": 317.185,
+"end": 317.29,
+"startFrame": 19031,
+"endFrame": 19037,
+"heard": true
+},
+{
+"s": 106,
+"w": "in",
+"start": 317.29,
+"end": 317.39,
+"startFrame": 19037,
+"endFrame": 19043,
+"heard": true
+},
+{
+"s": 106,
+"w": "the",
+"start": 317.39,
+"end": 317.51,
+"startFrame": 19043,
+"endFrame": 19051,
+"heard": true
+},
+{
+"s": 106,
+"w": "section",
+"start": 317.51,
+"end": 317.73,
+"startFrame": 19051,
+"endFrame": 19064,
+"heard": true
+},
+{
+"s": 106,
+"w": "on",
+"start": 317.73,
+"end": 317.97,
+"startFrame": 19064,
+"endFrame": 19078,
+"heard": true
+},
+{
+"s": 106,
+"w": "the",
+"start": 317.97,
+"end": 318.13,
+"startFrame": 19078,
+"endFrame": 19088,
+"heard": true
+},
+{
+"s": 106,
+"w": "hull,",
+"start": 318.13,
+"end": 318.33,
+"startFrame": 19088,
+"endFrame": 19100,
+"heard": true
+},
+{
+"s": 106,
+"w": "the",
+"start": 318.79,
+"end": 318.83,
+"startFrame": 19127,
+"endFrame": 19130,
+"heard": true
+},
+{
+"s": 106,
+"w": "material",
+"start": 318.83,
+"end": 319.19,
+"startFrame": 19130,
+"endFrame": 19151,
+"heard": true
+},
+{
+"s": 106,
+"w": "it",
+"start": 319.19,
+"end": 319.47,
+"startFrame": 19151,
+"endFrame": 19168,
+"heard": true
+},
+{
+"s": 106,
+"w": "lists",
+"start": 319.47,
+"end": 319.79,
+"startFrame": 19168,
+"endFrame": 19187,
+"heard": true
+},
+{
+"s": 106,
+"w": "is",
+"start": 319.79,
+"end": 320.19,
+"startFrame": 19187,
+"endFrame": 19211,
+"heard": true
+},
+{
+"s": 106,
+"w": "steel.",
+"start": 320.19,
+"end": 320.59,
+"startFrame": 19211,
+"endFrame": 19235,
+"heard": true
+},
+{
+"s": 107,
+"w": "The",
+"start": 321.389,
+"end": 321.5,
+"startFrame": 19283,
+"endFrame": 19290,
+"heard": true
+},
+{
+"s": 107,
+"w": "kind",
+"start": 321.5,
+"end": 321.68,
+"startFrame": 19290,
+"endFrame": 19301,
+"heard": true
+},
+{
+"s": 107,
+"w": "we",
+"start": 321.68,
+"end": 321.88,
+"startFrame": 19301,
+"endFrame": 19313,
+"heard": true
+},
+{
+"s": 107,
+"w": "make",
+"start": 321.88,
+"end": 322.1,
+"startFrame": 19313,
+"endFrame": 19326,
+"heard": true
+},
+{
+"s": 107,
+"w": "our",
+"start": 322.1,
+"end": 322.26,
+"startFrame": 19326,
+"endFrame": 19336,
+"heard": true
+},
+{
+"s": 107,
+"w": "warships",
+"start": 322.26,
+"end": 322.64,
+"startFrame": 19336,
+"endFrame": 19358,
+"heard": true
+},
+{
+"s": 107,
+"w": "from.",
+"start": 322.64,
+"end": 323.058,
+"startFrame": 19358,
+"endFrame": 19383,
+"heard": true
+},
+{
+"s": 108,
+"w": "Steel?",
+"start": 323.69,
+"end": 324.11,
+"startFrame": 19421,
+"endFrame": 19447,
+"heard": true
+},
+{
+"s": 109,
+"w": "Near",
+"start": 324.654,
+"end": 324.81,
+"startFrame": 19479,
+"endFrame": 19489,
+"heard": true
+},
+{
+"s": 109,
+"w": "a",
+"start": 324.81,
+"end": 324.99,
+"startFrame": 19489,
+"endFrame": 19499,
+"heard": true
+},
+{
+"s": 109,
+"w": "mine?",
+"start": 324.99,
+"end": 325.23,
+"startFrame": 19499,
+"endFrame": 19514,
+"heard": true
+},
+{
+"s": 110,
+"w": "No.",
+"start": 326.259,
+"end": 326.53,
+"startFrame": 19576,
+"endFrame": 19592,
+"heard": true
+},
+{
+"s": 111,
+"w": "That's",
+"start": 327.047,
+"end": 327.27,
+"startFrame": 19623,
+"endFrame": 19636,
+"heard": true
+},
+{
+"s": 111,
+"w": "the",
+"start": 327.27,
+"end": 327.37,
+"startFrame": 19636,
+"endFrame": 19642,
+"heard": true
+},
+{
+"s": 111,
+"w": "whole",
+"start": 327.37,
+"end": 327.55,
+"startFrame": 19642,
+"endFrame": 19653,
+"heard": true
+},
+{
+"s": 111,
+"w": "idea.",
+"start": 327.55,
+"end": 327.93,
+"startFrame": 19653,
+"endFrame": 19676,
+"heard": true
+},
+{
+"s": 112,
+"w": "This",
+"start": 328.483,
+"end": 328.67,
+"startFrame": 19709,
+"endFrame": 19720,
+"heard": true
+},
+{
+"s": 112,
+"w": "ship",
+"start": 328.67,
+"end": 328.91,
+"startFrame": 19720,
+"endFrame": 19735,
+"heard": true
+},
+{
+"s": 112,
+"w": "stays",
+"start": 328.91,
+"end": 329.29,
+"startFrame": 19735,
+"endFrame": 19757,
+"heard": true
+},
+{
+"s": 112,
+"w": "outside.",
+"start": 329.29,
+"end": 329.89,
+"startFrame": 19757,
+"endFrame": 19793,
+"heard": true
+},
+{
+"s": 113,
+"w": "It",
+"start": 330.318,
+"end": 330.43,
+"startFrame": 19819,
+"endFrame": 19826,
+"heard": true
+},
+{
+"s": 113,
+"w": "sends",
+"start": 330.43,
+"end": 330.65,
+"startFrame": 19826,
+"endFrame": 19839,
+"heard": true
+},
+{
+"s": 113,
+"w": "in",
+"start": 330.65,
+"end": 330.87,
+"startFrame": 19839,
+"endFrame": 19852,
+"heard": true
+},
+{
+"s": 113,
+"w": "robots,",
+"start": 330.87,
+"end": 331.29,
+"startFrame": 19852,
+"endFrame": 19877,
+"heard": true
+},
+{
+"s": 113,
+"w": "small",
+"start": 331.67,
+"end": 331.91,
+"startFrame": 19900,
+"endFrame": 19915,
+"heard": true
+},
+{
+"s": 113,
+"w": "boats",
+"start": 331.91,
+"end": 332.25,
+"startFrame": 19915,
+"endFrame": 19935,
+"heard": true
+},
+{
+"s": 113,
+"w": "and",
+"start": 332.25,
+"end": 332.57,
+"startFrame": 19935,
+"endFrame": 19954,
+"heard": true
+},
+{
+"s": 113,
+"w": "underwater",
+"start": 332.57,
+"end": 333.03,
+"startFrame": 19954,
+"endFrame": 19982,
+"heard": true
+},
+{
+"s": 113,
+"w": "craft",
+"start": 333.03,
+"end": 333.43,
+"startFrame": 19982,
+"endFrame": 20006,
+"heard": true
+},
+{
+"s": 113,
+"w": "with",
+"start": 333.43,
+"end": 333.73,
+"startFrame": 20006,
+"endFrame": 20024,
+"heard": true
+},
+{
+"s": 113,
+"w": "nobody",
+"start": 333.73,
+"end": 334.05,
+"startFrame": 20024,
+"endFrame": 20043,
+"heard": true
+},
+{
+"s": 113,
+"w": "on",
+"start": 334.05,
+"end": 334.37,
+"startFrame": 20043,
+"endFrame": 20062,
+"heard": true
+},
+{
+"s": 113,
+"w": "board.",
+"start": 334.37,
+"end": 334.59,
+"startFrame": 20062,
+"endFrame": 20075,
+"heard": true
+},
+{
+"s": 114,
+"w": "The",
+"start": 334.967,
+"end": 335.07,
+"startFrame": 20098,
+"endFrame": 20104,
+"heard": false
+},
+{
+"s": 114,
+"w": "Dutch",
+"start": 335.07,
+"end": 335.25,
+"startFrame": 20104,
+"endFrame": 20115,
+"heard": true
+},
+{
+"s": 114,
+"w": "have",
+"start": 335.25,
+"end": 335.49,
+"startFrame": 20115,
+"endFrame": 20129,
+"heard": true
+},
+{
+"s": 114,
+"w": "one",
+"start": 335.49,
+"end": 335.69,
+"startFrame": 20129,
+"endFrame": 20141,
+"heard": true
+},
+{
+"s": 114,
+"w": "already,",
+"start": 335.69,
+"end": 336.13,
+"startFrame": 20141,
+"endFrame": 20168,
+"heard": true
+},
+{
+"s": 114,
+"w": "all",
+"start": 336.53,
+"end": 336.63,
+"startFrame": 20192,
+"endFrame": 20198,
+"heard": true
+},
+{
+"s": 114,
+"w": "steel.",
+"start": 336.63,
+"end": 337.03,
+"startFrame": 20198,
+"endFrame": 20222,
+"heard": true
+},
+{
+"s": 115,
+"w": "And",
+"start": 337.435,
+"end": 337.55,
+"startFrame": 20246,
+"endFrame": 20253,
+"heard": true
+},
+{
+"s": 115,
+"w": "in",
+"start": 337.55,
+"end": 337.69,
+"startFrame": 20253,
+"endFrame": 20261,
+"heard": true
+},
+{
+"s": 115,
+"w": "November,",
+"start": 337.69,
+"end": 338.09,
+"startFrame": 20261,
+"endFrame": 20285,
+"heard": true
+},
+{
+"s": 115,
+"w": "Britain",
+"start": 338.57,
+"end": 338.69,
+"startFrame": 20314,
+"endFrame": 20321,
+"heard": true
+},
+{
+"s": 115,
+"w": "said",
+"start": 338.69,
+"end": 339.01,
+"startFrame": 20321,
+"endFrame": 20341,
+"heard": true
+},
+{
+"s": 115,
+"w": "it's",
+"start": 339.01,
+"end": 339.33,
+"startFrame": 20341,
+"endFrame": 20360,
+"heard": true
+},
+{
+"s": 115,
+"w": "buying",
+"start": 339.33,
+"end": 339.53,
+"startFrame": 20360,
+"endFrame": 20372,
+"heard": true
+},
+{
+"s": 115,
+"w": "ships",
+"start": 339.53,
+"end": 339.83,
+"startFrame": 20372,
+"endFrame": 20390,
+"heard": true
+},
+{
+"s": 115,
+"w": "that",
+"start": 339.83,
+"end": 340.09,
+"startFrame": 20390,
+"endFrame": 20405,
+"heard": true
+},
+{
+"s": 115,
+"w": "work",
+"start": 340.09,
+"end": 340.31,
+"startFrame": 20405,
+"endFrame": 20419,
+"heard": true
+},
+{
+"s": 115,
+"w": "this",
+"start": 340.31,
+"end": 340.51,
+"startFrame": 20419,
+"endFrame": 20431,
+"heard": true
+},
+{
+"s": 115,
+"w": "way",
+"start": 340.51,
+"end": 340.75,
+"startFrame": 20431,
+"endFrame": 20445,
+"heard": true
+},
+{
+"s": 115,
+"w": "too.",
+"start": 340.75,
+"end": 340.97,
+"startFrame": 20445,
+"endFrame": 20458,
+"heard": true
+},
+{
+"s": 116,
+"w": "We",
+"start": 341.718,
+"end": 341.82,
+"startFrame": 20503,
+"endFrame": 20509,
+"heard": true
+},
+{
+"s": 116,
+"w": "waited",
+"start": 341.82,
+"end": 342.1,
+"startFrame": 20509,
+"endFrame": 20526,
+"heard": true
+},
+{
+"s": 116,
+"w": "so",
+"start": 342.1,
+"end": 342.5,
+"startFrame": 20526,
+"endFrame": 20550,
+"heard": true
+},
+{
+"s": 116,
+"w": "long",
+"start": 342.5,
+"end": 342.82,
+"startFrame": 20550,
+"endFrame": 20569,
+"heard": true
+},
+{
+"s": 116,
+"w": "for",
+"start": 342.82,
+"end": 343.02,
+"startFrame": 20569,
+"endFrame": 20581,
+"heard": true
+},
+{
+"s": 116,
+"w": "the",
+"start": 343.02,
+"end": 343.16,
+"startFrame": 20581,
+"endFrame": 20590,
+"heard": true
+},
+{
+"s": 116,
+"w": "ship",
+"start": 343.16,
+"end": 343.38,
+"startFrame": 20590,
+"endFrame": 20603,
+"heard": true
+},
+{
+"s": 116,
+"w": "that",
+"start": 343.7,
+"end": 343.86,
+"startFrame": 20622,
+"endFrame": 20632,
+"heard": true
+},
+{
+"s": 116,
+"w": "the",
+"start": 343.86,
+"end": 344.0,
+"startFrame": 20632,
+"endFrame": 20640,
+"heard": true
+},
+{
+"s": 116,
+"w": "ship",
+"start": 344.0,
+"end": 344.24,
+"startFrame": 20640,
+"endFrame": 20654,
+"heard": true
+},
+{
+"s": 116,
+"w": "itself",
+"start": 344.24,
+"end": 344.74,
+"startFrame": 20654,
+"endFrame": 20684,
+"heard": true
+},
+{
+"s": 116,
+"w": "changed.",
+"start": 344.74,
+"end": 345.34,
+"startFrame": 20684,
+"endFrame": 20720,
+"heard": true
+},
+{
+"s": 117,
+"w": "So",
+"start": 346.987,
+"end": 347.12,
+"startFrame": 20819,
+"endFrame": 20827,
+"heard": true
+},
+{
+"s": 117,
+"w": "will",
+"start": 347.12,
+"end": 347.26,
+"startFrame": 20827,
+"endFrame": 20836,
+"heard": true
+},
+{
+"s": 117,
+"w": "that",
+"start": 347.26,
+"end": 347.46,
+"startFrame": 20836,
+"endFrame": 20848,
+"heard": true
+},
+{
+"s": 117,
+"w": "hall",
+"start": 347.46,
+"end": 347.74,
+"startFrame": 20848,
+"endFrame": 20864,
+"heard": false
+},
+{
+"s": 117,
+"w": "in",
+"start": 347.74,
+"end": 347.94,
+"startFrame": 20864,
+"endFrame": 20876,
+"heard": true
+},
+{
+"s": 117,
+"w": "Goa",
+"start": 347.94,
+"end": 348.3,
+"startFrame": 20876,
+"endFrame": 20898,
+"heard": true
+},
+{
+"s": 117,
+"w": "ever",
+"start": 348.3,
+"end": 348.58,
+"startFrame": 20898,
+"endFrame": 20915,
+"heard": true
+},
+{
+"s": 117,
+"w": "get",
+"start": 348.58,
+"end": 348.78,
+"startFrame": 20915,
+"endFrame": 20927,
+"heard": true
+},
+{
+"s": 117,
+"w": "its",
+"start": 348.78,
+"end": 348.98,
+"startFrame": 20927,
+"endFrame": 20939,
+"heard": true
+},
+{
+"s": 117,
+"w": "ship?",
+"start": 348.98,
+"end": 349.2,
+"startFrame": 20939,
+"endFrame": 20952,
+"heard": true
+},
+{
+"s": 118,
+"w": "I",
+"start": 349.663,
+"end": 349.84,
+"startFrame": 20980,
+"endFrame": 20990,
+"heard": true
+},
+{
+"s": 118,
+"w": "don't",
+"start": 349.84,
+"end": 350.02,
+"startFrame": 20990,
+"endFrame": 21001,
+"heard": true
+},
+{
+"s": 118,
+"w": "know.",
+"start": 350.02,
+"end": 350.2,
+"startFrame": 21001,
+"endFrame": 21012,
+"heard": true
+},
+{
+"s": 119,
+"w": "That",
+"start": 350.552,
+"end": 350.72,
+"startFrame": 21033,
+"endFrame": 21043,
+"heard": true
+},
+{
+"s": 119,
+"w": "paper",
+"start": 350.72,
+"end": 351.0,
+"startFrame": 21043,
+"endFrame": 21060,
+"heard": true
+},
+{
+"s": 119,
+"w": "was",
+"start": 351.0,
+"end": 351.32,
+"startFrame": 21060,
+"endFrame": 21079,
+"heard": true
+},
+{
+"s": 119,
+"w": "only",
+"start": 351.32,
+"end": 351.68,
+"startFrame": 21079,
+"endFrame": 21101,
+"heard": true
+},
+{
+"s": 119,
+"w": "a",
+"start": 351.68,
+"end": 351.86,
+"startFrame": 21101,
+"endFrame": 21112,
+"heard": true
+},
+{
+"s": 119,
+"w": "first",
+"start": 351.86,
+"end": 352.1,
+"startFrame": 21112,
+"endFrame": 21126,
+"heard": true
+},
+{
+"s": 119,
+"w": "request.",
+"start": 352.1,
+"end": 352.54,
+"startFrame": 21126,
+"endFrame": 21152,
+"heard": true
+},
+{
+"s": 120,
+"w": "This",
+"start": 353.175,
+"end": 353.34,
+"startFrame": 21190,
+"endFrame": 21200,
+"heard": true
+},
+{
+"s": 120,
+"w": "December,",
+"start": 353.34,
+"end": 353.78,
+"startFrame": 21200,
+"endFrame": 21227,
+"heard": true
+},
+{
+"s": 120,
+"w": "a",
+"start": 354.22,
+"end": 354.26,
+"startFrame": 21253,
+"endFrame": 21256,
+"heard": true
+},
+{
+"s": 120,
+"w": "newspaper",
+"start": 354.26,
+"end": 354.54,
+"startFrame": 21256,
+"endFrame": 21272,
+"heard": true
+},
+{
+"s": 120,
+"w": "reported",
+"start": 354.54,
+"end": 355.08,
+"startFrame": 21272,
+"endFrame": 21305,
+"heard": true
+},
+{
+"s": 120,
+"w": "that",
+"start": 355.08,
+"end": 355.38,
+"startFrame": 21305,
+"endFrame": 21323,
+"heard": true
+},
+{
+"s": 120,
+"w": "the",
+"start": 355.38,
+"end": 355.54,
+"startFrame": 21323,
+"endFrame": 21332,
+"heard": true
+},
+{
+"s": 120,
+"w": "real",
+"start": 355.54,
+"end": 355.86,
+"startFrame": 21332,
+"endFrame": 21352,
+"heard": true
+},
+{
+"s": 120,
+"w": "tender",
+"start": 355.86,
+"end": 356.16,
+"startFrame": 21352,
+"endFrame": 21370,
+"heard": true
+},
+{
+"s": 120,
+"w": "has",
+"start": 356.16,
+"end": 356.46,
+"startFrame": 21370,
+"endFrame": 21388,
+"heard": true
+},
+{
+"s": 120,
+"w": "now",
+"start": 356.46,
+"end": 356.7,
+"startFrame": 21388,
+"endFrame": 21402,
+"heard": true
+},
+{
+"s": 120,
+"w": "gone",
+"start": 356.7,
+"end": 356.86,
+"startFrame": 21402,
+"endFrame": 21412,
+"heard": true
+},
+{
+"s": 120,
+"w": "out.",
+"start": 356.86,
+"end": 357.18,
+"startFrame": 21412,
+"endFrame": 21431,
+"heard": true
+},
+{
+"s": 121,
+"w": "I",
+"start": 357.616,
+"end": 357.72,
+"startFrame": 21457,
+"endFrame": 21463,
+"heard": true
+},
+{
+"s": 121,
+"w": "looked",
+"start": 357.72,
+"end": 357.86,
+"startFrame": 21463,
+"endFrame": 21472,
+"heard": true
+},
+{
+"s": 121,
+"w": "for",
+"start": 357.86,
+"end": 358.08,
+"startFrame": 21472,
+"endFrame": 21485,
+"heard": true
+},
+{
+"s": 121,
+"w": "what's",
+"start": 358.08,
+"end": 358.34,
+"startFrame": 21485,
+"endFrame": 21500,
+"heard": true
+},
+{
+"s": 121,
+"w": "in",
+"start": 358.34,
+"end": 358.46,
+"startFrame": 21500,
+"endFrame": 21508,
+"heard": true
+},
+{
+"s": 121,
+"w": "it,",
+"start": 358.46,
+"end": 358.7,
+"startFrame": 21508,
+"endFrame": 21522,
+"heard": true
+},
+{
+"s": 121,
+"w": "and",
+"start": 358.94,
+"end": 359.02,
+"startFrame": 21536,
+"endFrame": 21541,
+"heard": true
+},
+{
+"s": 121,
+"w": "I",
+"start": 359.02,
+"end": 359.14,
+"startFrame": 21541,
+"endFrame": 21548,
+"heard": true
+},
+{
+"s": 121,
+"w": "couldn't",
+"start": 359.14,
+"end": 359.36,
+"startFrame": 21548,
+"endFrame": 21562,
+"heard": true
+},
+{
+"s": 121,
+"w": "find",
+"start": 359.36,
+"end": 359.56,
+"startFrame": 21562,
+"endFrame": 21574,
+"heard": true
+},
+{
+"s": 121,
+"w": "it.",
+"start": 359.56,
+"end": 359.836,
+"startFrame": 21574,
+"endFrame": 21590,
+"heard": true
+},
+{
+"s": 122,
+"w": "So",
+"start": 360.274,
+"end": 360.46,
+"startFrame": 21616,
+"endFrame": 21628,
+"heard": false
+},
+{
+"s": 122,
+"w": "when",
+"start": 360.46,
+"end": 360.5,
+"startFrame": 21628,
+"endFrame": 21630,
+"heard": true
+},
+{
+"s": 122,
+"w": "the",
+"start": 360.5,
+"end": 360.66,
+"startFrame": 21630,
+"endFrame": 21640,
+"heard": true
+},
+{
+"s": 122,
+"w": "order",
+"start": 360.66,
+"end": 360.84,
+"startFrame": 21640,
+"endFrame": 21650,
+"heard": true
+},
+{
+"s": 122,
+"w": "is",
+"start": 360.84,
+"end": 361.08,
+"startFrame": 21650,
+"endFrame": 21665,
+"heard": true
+},
+{
+"s": 122,
+"w": "finally",
+"start": 361.08,
+"end": 361.38,
+"startFrame": 21665,
+"endFrame": 21683,
+"heard": true
+},
+{
+"s": 122,
+"w": "given,",
+"start": 361.38,
+"end": 361.88,
+"startFrame": 21683,
+"endFrame": 21713,
+"heard": true
+},
+{
+"s": 122,
+"w": "look",
+"start": 362.28,
+"end": 362.38,
+"startFrame": 21737,
+"endFrame": 21743,
+"heard": true
+},
+{
+"s": 122,
+"w": "for",
+"start": 362.38,
+"end": 362.62,
+"startFrame": 21743,
+"endFrame": 21757,
+"heard": true
+},
+{
+"s": 122,
+"w": "one",
+"start": 362.62,
+"end": 362.86,
+"startFrame": 21757,
+"endFrame": 21772,
+"heard": true
+},
+{
+"s": 122,
+"w": "line.",
+"start": 362.86,
+"end": 363.207,
+"startFrame": 21772,
+"endFrame": 21792,
+"heard": true
+},
+{
+"s": 123,
+"w": "What",
+"start": 363.638,
+"end": 363.84,
+"startFrame": 21818,
+"endFrame": 21830,
+"heard": true
+},
+{
+"s": 123,
+"w": "is",
+"start": 363.84,
+"end": 364.12,
+"startFrame": 21830,
+"endFrame": 21847,
+"heard": true
+},
+{
+"s": 123,
+"w": "the",
+"start": 364.12,
+"end": 364.3,
+"startFrame": 21847,
+"endFrame": 21858,
+"heard": true
+},
+{
+"s": 123,
+"w": "hull",
+"start": 364.3,
+"end": 364.54,
+"startFrame": 21858,
+"endFrame": 21872,
+"heard": true
+},
+{
+"s": 123,
+"w": "made",
+"start": 364.54,
+"end": 364.86,
+"startFrame": 21872,
+"endFrame": 21892,
+"heard": true
+},
+{
+"s": 123,
+"w": "of?",
+"start": 364.86,
+"end": 365.034,
+"startFrame": 21892,
+"endFrame": 21902,
+"heard": true
+},
+{
+"s": 124,
+"w": "And",
+"start": 366.603,
+"end": 366.7,
+"startFrame": 21996,
+"endFrame": 22002,
+"heard": true
+},
+{
+"s": 124,
+"w": "there's",
+"start": 366.7,
+"end": 366.9,
+"startFrame": 22002,
+"endFrame": 22014,
+"heard": true
+},
+{
+"s": 124,
+"w": "something",
+"start": 366.9,
+"end": 367.08,
+"startFrame": 22014,
+"endFrame": 22025,
+"heard": true
+},
+{
+"s": 124,
+"w": "good",
+"start": 367.08,
+"end": 367.4,
+"startFrame": 22025,
+"endFrame": 22044,
+"heard": true
+},
+{
+"s": 124,
+"w": "in",
+"start": 367.4,
+"end": 367.58,
+"startFrame": 22044,
+"endFrame": 22055,
+"heard": true
+},
+{
+"s": 124,
+"w": "this,",
+"start": 367.58,
+"end": 367.82,
+"startFrame": 22055,
+"endFrame": 22069,
+"heard": true
+},
+{
+"s": 124,
+"w": "and",
+"start": 368.08,
+"end": 368.2,
+"startFrame": 22085,
+"endFrame": 22092,
+"heard": true
+},
+{
+"s": 124,
+"w": "you",
+"start": 368.2,
+"end": 368.32,
+"startFrame": 22092,
+"endFrame": 22099,
+"heard": true
+},
+{
+"s": 124,
+"w": "should",
+"start": 368.32,
+"end": 368.5,
+"startFrame": 22099,
+"endFrame": 22110,
+"heard": true
+},
+{
+"s": 124,
+"w": "know",
+"start": 368.5,
+"end": 368.7,
+"startFrame": 22110,
+"endFrame": 22122,
+"heard": true
+},
+{
+"s": 124,
+"w": "it.",
+"start": 368.7,
+"end": 368.903,
+"startFrame": 22122,
+"endFrame": 22134,
+"heard": true
+},
+{
+"s": 125,
+"w": "With",
+"start": 369.289,
+"end": 369.4,
+"startFrame": 22157,
+"endFrame": 22164,
+"heard": true
+},
+{
+"s": 125,
+"w": "a",
+"start": 369.4,
+"end": 369.54,
+"startFrame": 22164,
+"endFrame": 22172,
+"heard": true
+},
+{
+"s": 125,
+"w": "ship",
+"start": 369.54,
+"end": 369.7,
+"startFrame": 22172,
+"endFrame": 22182,
+"heard": true
+},
+{
+"s": 125,
+"w": "like",
+"start": 369.7,
+"end": 369.92,
+"startFrame": 22182,
+"endFrame": 22195,
+"heard": true
+},
+{
+"s": 125,
+"w": "that,",
+"start": 369.92,
+"end": 370.3,
+"startFrame": 22195,
+"endFrame": 22218,
+"heard": true
+},
+{
+"s": 125,
+"w": "nobody's",
+"start": 370.84,
+"end": 371.28,
+"startFrame": 22250,
+"endFrame": 22277,
+"heard": true
+},
+{
+"s": 125,
+"w": "son",
+"start": 371.28,
+"end": 371.46,
+"startFrame": 22277,
+"endFrame": 22288,
+"heard": true
+},
+{
+"s": 125,
+"w": "or",
+"start": 371.46,
+"end": 371.62,
+"startFrame": 22288,
+"endFrame": 22297,
+"heard": true
+},
+{
+"s": 125,
+"w": "daughter",
+"start": 371.62,
+"end": 371.9,
+"startFrame": 22297,
+"endFrame": 22314,
+"heard": true
+},
+{
+"s": 125,
+"w": "has",
+"start": 371.9,
+"end": 372.16,
+"startFrame": 22314,
+"endFrame": 22330,
+"heard": true
+},
+{
+"s": 125,
+"w": "to",
+"start": 372.16,
+"end": 372.36,
+"startFrame": 22330,
+"endFrame": 22342,
+"heard": true
+},
+{
+"s": 125,
+"w": "sail",
+"start": 372.36,
+"end": 372.64,
+"startFrame": 22342,
+"endFrame": 22358,
+"heard": true
+},
+{
+"s": 125,
+"w": "over",
+"start": 372.64,
+"end": 372.88,
+"startFrame": 22358,
+"endFrame": 22373,
+"heard": true
+},
+{
+"s": 125,
+"w": "the",
+"start": 372.88,
+"end": 373.02,
+"startFrame": 22373,
+"endFrame": 22381,
+"heard": true
+},
+{
+"s": 125,
+"w": "mine.",
+"start": 373.02,
+"end": 373.26,
+"startFrame": 22381,
+"endFrame": 22396,
+"heard": true
+},
+{
+"s": 126,
+"w": "And",
+"start": 373.699,
+"end": 373.86,
+"startFrame": 22422,
+"endFrame": 22432,
+"heard": true
+},
+{
+"s": 126,
+"w": "Goa",
+"start": 373.86,
+"end": 374.2,
+"startFrame": 22432,
+"endFrame": 22452,
+"heard": true
+},
+{
+"s": 126,
+"w": "is",
+"start": 374.2,
+"end": 374.58,
+"startFrame": 22452,
+"endFrame": 22475,
+"heard": true
+},
+{
+"s": 126,
+"w": "already",
+"start": 374.58,
+"end": 375.06,
+"startFrame": 22475,
+"endFrame": 22504,
+"heard": true
+},
+{
+"s": 126,
+"w": "working",
+"start": 375.06,
+"end": 375.44,
+"startFrame": 22504,
+"endFrame": 22526,
+"heard": true
+},
+{
+"s": 126,
+"w": "on",
+"start": 375.44,
+"end": 375.66,
+"startFrame": 22526,
+"endFrame": 22540,
+"heard": true
+},
+{
+"s": 126,
+"w": "a",
+"start": 375.66,
+"end": 375.8,
+"startFrame": 22540,
+"endFrame": 22548,
+"heard": true
+},
+{
+"s": 126,
+"w": "boat",
+"start": 375.8,
+"end": 375.96,
+"startFrame": 22548,
+"endFrame": 22558,
+"heard": true
+},
+{
+"s": 126,
+"w": "with",
+"start": 375.96,
+"end": 376.24,
+"startFrame": 22558,
+"endFrame": 22574,
+"heard": true
+},
+{
+"s": 126,
+"w": "no",
+"start": 376.24,
+"end": 376.54,
+"startFrame": 22574,
+"endFrame": 22592,
+"heard": true
+},
+{
+"s": 126,
+"w": "crew,",
+"start": 376.54,
+"end": 376.8,
+"startFrame": 22592,
+"endFrame": 22608,
+"heard": true
+},
+{
+"s": 126,
+"w": "for",
+"start": 377.12,
+"end": 377.3,
+"startFrame": 22627,
+"endFrame": 22638,
+"heard": true
+},
+{
+"s": 126,
+"w": "our",
+"start": 377.3,
+"end": 377.58,
+"startFrame": 22638,
+"endFrame": 22655,
+"heard": true
+},
+{
+"s": 126,
+"w": "Navy,",
+"start": 377.58,
+"end": 377.78,
+"startFrame": 22655,
+"endFrame": 22667,
+"heard": true
+},
+{
+"s": 126,
+"w": "for",
+"start": 378.1,
+"end": 378.28,
+"startFrame": 22686,
+"endFrame": 22697,
+"heard": true
+},
+{
+"s": 126,
+"w": "exactly",
+"start": 378.28,
+"end": 378.74,
+"startFrame": 22697,
+"endFrame": 22724,
+"heard": true
+},
+{
+"s": 126,
+"w": "this",
+"start": 378.74,
+"end": 379.14,
+"startFrame": 22724,
+"endFrame": 22748,
+"heard": true
+},
+{
+"s": 126,
+"w": "job.",
+"start": 379.14,
+"end": 379.48,
+"startFrame": 22748,
+"endFrame": 22769,
+"heard": true
+},
+{
+"s": 127,
+"w": "Earlier",
+"start": 380.725,
+"end": 380.93,
+"startFrame": 22844,
+"endFrame": 22856,
+"heard": true
+},
+{
+"s": 127,
+"w": "on",
+"start": 380.93,
+"end": 381.17,
+"startFrame": 22856,
+"endFrame": 22870,
+"heard": true
+},
+{
+"s": 127,
+"w": "this",
+"start": 381.17,
+"end": 381.33,
+"startFrame": 22870,
+"endFrame": 22880,
+"heard": true
+},
+{
+"s": 127,
+"w": "channel,",
+"start": 381.33,
+"end": 381.63,
+"startFrame": 22880,
+"endFrame": 22898,
+"heard": true
+},
+{
+"s": 127,
+"w": "we",
+"start": 381.89,
+"end": 381.99,
+"startFrame": 22913,
+"endFrame": 22919,
+"heard": true
+},
+{
+"s": 127,
+"w": "saw",
+"start": 381.99,
+"end": 382.19,
+"startFrame": 22919,
+"endFrame": 22931,
+"heard": true
+},
+{
+"s": 127,
+"w": "a",
+"start": 382.19,
+"end": 382.37,
+"startFrame": 22931,
+"endFrame": 22942,
+"heard": true
+},
+{
+"s": 127,
+"w": "Tejas",
+"start": 382.37,
+"end": 382.67,
+"startFrame": 22942,
+"endFrame": 22960,
+"heard": true
+},
+{
+"s": 127,
+"w": "radar",
+"start": 382.67,
+"end": 382.97,
+"startFrame": 22960,
+"endFrame": 22978,
+"heard": true
+},
+{
+"s": 127,
+"w": "that",
+"start": 382.97,
+"end": 383.29,
+"startFrame": 22978,
+"endFrame": 22997,
+"heard": true
+},
+{
+"s": 127,
+"w": "was",
+"start": 383.29,
+"end": 383.45,
+"startFrame": 22997,
+"endFrame": 23007,
+"heard": true
+},
+{
+"s": 127,
+"w": "made,",
+"start": 383.45,
+"end": 383.79,
+"startFrame": 23007,
+"endFrame": 23027,
+"heard": true
+},
+{
+"s": 127,
+"w": "and",
+"start": 383.79,
+"end": 384.11,
+"startFrame": 23027,
+"endFrame": 23047,
+"heard": true
+},
+{
+"s": 127,
+"w": "left",
+"start": 384.11,
+"end": 384.33,
+"startFrame": 23047,
+"endFrame": 23060,
+"heard": true
+},
+{
+"s": 127,
+"w": "waiting.",
+"start": 384.33,
+"end": 384.73,
+"startFrame": 23060,
+"endFrame": 23084,
+"heard": true
+},
+{
+"s": 128,
+"w": "Here",
+"start": 385.276,
+"end": 385.47,
+"startFrame": 23117,
+"endFrame": 23128,
+"heard": true
+},
+{
+"s": 128,
+"w": "it's",
+"start": 385.47,
+"end": 385.85,
+"startFrame": 23128,
+"endFrame": 23151,
+"heard": true
+},
+{
+"s": 128,
+"w": "the",
+"start": 385.85,
+"end": 385.99,
+"startFrame": 23151,
+"endFrame": 23159,
+"heard": true
+},
+{
+"s": 128,
+"w": "other",
+"start": 385.99,
+"end": 386.19,
+"startFrame": 23159,
+"endFrame": 23171,
+"heard": true
+},
+{
+"s": 128,
+"w": "way",
+"start": 386.19,
+"end": 386.41,
+"startFrame": 23171,
+"endFrame": 23185,
+"heard": true
+},
+{
+"s": 128,
+"w": "round.",
+"start": 386.41,
+"end": 386.65,
+"startFrame": 23185,
+"endFrame": 23199,
+"heard": true
+},
+{
+"s": 129,
+"w": "The",
+"start": 387.089,
+"end": 387.19,
+"startFrame": 23225,
+"endFrame": 23231,
+"heard": false
+},
+{
+"s": 129,
+"w": "hall",
+"start": 387.19,
+"end": 387.51,
+"startFrame": 23231,
+"endFrame": 23251,
+"heard": true
+},
+{
+"s": 129,
+"w": "is",
+"start": 387.51,
+"end": 387.69,
+"startFrame": 23251,
+"endFrame": 23261,
+"heard": true
+},
+{
+"s": 129,
+"w": "waiting,",
+"start": 387.69,
+"end": 387.95,
+"startFrame": 23261,
+"endFrame": 23277,
+"heard": true
+},
+{
+"s": 129,
+"w": "and",
+"start": 387.95,
+"end": 388.49,
+"startFrame": 23277,
+"endFrame": 23309,
+"heard": true
+},
+{
+"s": 129,
+"w": "the",
+"start": 388.49,
+"end": 388.61,
+"startFrame": 23309,
+"endFrame": 23317,
+"heard": true
+},
+{
+"s": 129,
+"w": "ship",
+"start": 388.61,
+"end": 388.85,
+"startFrame": 23317,
+"endFrame": 23331,
+"heard": true
+},
+{
+"s": 129,
+"w": "was",
+"start": 388.85,
+"end": 389.21,
+"startFrame": 23331,
+"endFrame": 23353,
+"heard": true
+},
+{
+"s": 129,
+"w": "never",
+"start": 389.21,
+"end": 389.49,
+"startFrame": 23353,
+"endFrame": 23369,
+"heard": true
+},
+{
+"s": 129,
+"w": "made.",
+"start": 389.49,
+"end": 389.83,
+"startFrame": 23369,
+"endFrame": 23390,
+"heard": true
+},
+{
+"s": 130,
+"w": "So",
+"start": 390.27,
+"end": 390.35,
+"startFrame": 23416,
+"endFrame": 23421,
+"heard": true
+},
+{
+"s": 130,
+"w": "on",
+"start": 390.35,
+"end": 390.49,
+"startFrame": 23421,
+"endFrame": 23429,
+"heard": true
+},
+{
+"s": 130,
+"w": "our",
+"start": 390.49,
+"end": 390.65,
+"startFrame": 23429,
+"endFrame": 23439,
+"heard": true
+},
+{
+"s": 130,
+"w": "list",
+"start": 390.65,
+"end": 390.83,
+"startFrame": 23439,
+"endFrame": 23450,
+"heard": true
+},
+{
+"s": 130,
+"w": "of",
+"start": 390.83,
+"end": 391.07,
+"startFrame": 23450,
+"endFrame": 23464,
+"heard": true
+},
+{
+"s": 130,
+"w": "India's",
+"start": 391.07,
+"end": 391.51,
+"startFrame": 23464,
+"endFrame": 23491,
+"heard": true
+},
+{
+"s": 130,
+"w": "missing",
+"start": 391.51,
+"end": 391.73,
+"startFrame": 23491,
+"endFrame": 23504,
+"heard": true
+},
+{
+"s": 130,
+"w": "parts,",
+"start": 391.73,
+"end": 392.23,
+"startFrame": 23504,
+"endFrame": 23534,
+"heard": true
+},
+{
+"s": 130,
+"w": "this",
+"start": 392.47,
+"end": 392.71,
+"startFrame": 23548,
+"endFrame": 23563,
+"heard": true
+},
+{
+"s": 130,
+"w": "one",
+"start": 392.71,
+"end": 392.95,
+"startFrame": 23563,
+"endFrame": 23577,
+"heard": true
+},
+{
+"s": 130,
+"w": "stays",
+"start": 392.95,
+"end": 393.35,
+"startFrame": 23577,
+"endFrame": 23601,
+"heard": true
+},
+{
+"s": 130,
+"w": "open.",
+"start": 393.35,
+"end": 393.79,
+"startFrame": 23601,
+"endFrame": 23627,
+"heard": true
+},
+{
+"s": 131,
+"w": "You",
+"start": 394.426,
+"end": 394.58,
+"startFrame": 23666,
+"endFrame": 23675,
+"heard": true
+},
+{
+"s": 131,
+"w": "came",
+"start": 394.58,
+"end": 394.76,
+"startFrame": 23675,
+"endFrame": 23686,
+"heard": true
+},
+{
+"s": 131,
+"w": "looking",
+"start": 394.76,
+"end": 394.98,
+"startFrame": 23686,
+"endFrame": 23699,
+"heard": true
+},
+{
+"s": 131,
+"w": "for",
+"start": 394.98,
+"end": 395.26,
+"startFrame": 23699,
+"endFrame": 23716,
+"heard": true
+},
+{
+"s": 131,
+"w": "a",
+"start": 395.26,
+"end": 395.42,
+"startFrame": 23716,
+"endFrame": 23725,
+"heard": true
+},
+{
+"s": 131,
+"w": "lost",
+"start": 395.42,
+"end": 395.6,
+"startFrame": 23725,
+"endFrame": 23736,
+"heard": true
+},
+{
+"s": 131,
+"w": "ship.",
+"start": 395.6,
+"end": 396.02,
+"startFrame": 23736,
+"endFrame": 23761,
+"heard": true
+},
+{
+"s": 132,
+"w": "Nobody",
+"start": 396.797,
+"end": 397.06,
+"startFrame": 23808,
+"endFrame": 23824,
+"heard": true
+},
+{
+"s": 132,
+"w": "sank",
+"start": 397.06,
+"end": 397.36,
+"startFrame": 23824,
+"endFrame": 23842,
+"heard": true
+},
+{
+"s": 132,
+"w": "it.",
+"start": 397.36,
+"end": 397.669,
+"startFrame": 23842,
+"endFrame": 23860,
+"heard": true
+},
+{
+"s": 133,
+"w": "We'd",
+"start": 398.276,
+"end": 398.44,
+"startFrame": 23897,
+"endFrame": 23906,
+"heard": true
+},
+{
+"s": 133,
+"w": "only",
+"start": 398.44,
+"end": 398.82,
+"startFrame": 23906,
+"endFrame": 23929,
+"heard": true
+},
+{
+"s": 133,
+"w": "booked",
+"start": 398.82,
+"end": 399.14,
+"startFrame": 23929,
+"endFrame": 23948,
+"heard": true
+},
+{
+"s": 133,
+"w": "the",
+"start": 399.14,
+"end": 399.4,
+"startFrame": 23948,
+"endFrame": 23964,
+"heard": true
+},
+{
+"s": 133,
+"w": "hall.",
+"start": 399.4,
+"end": 399.64,
+"startFrame": 23964,
+"endFrame": 23978,
+"heard": true
+},
+{
+"s": 134,
+"w": "Subscribe,",
+"start": 400.661,
+"end": 401.08,
+"startFrame": 24040,
+"endFrame": 24065,
+"heard": true
+},
+{
+"s": 134,
+"w": "and",
+"start": 401.08,
+"end": 401.52,
+"startFrame": 24065,
+"endFrame": 24091,
+"heard": true
+},
+{
+"s": 134,
+"w": "we'll",
+"start": 401.52,
+"end": 401.72,
+"startFrame": 24091,
+"endFrame": 24103,
+"heard": true
+},
+{
+"s": 134,
+"w": "find",
+"start": 401.72,
+"end": 401.94,
+"startFrame": 24103,
+"endFrame": 24116,
+"heard": true
+},
+{
+"s": 134,
+"w": "the",
+"start": 401.94,
+"end": 402.14,
+"startFrame": 24116,
+"endFrame": 24128,
+"heard": true
+},
+{
+"s": 134,
+"w": "next",
+"start": 402.14,
+"end": 402.4,
+"startFrame": 24128,
+"endFrame": 24144,
+"heard": true
+},
+{
+"s": 134,
+"w": "missing",
+"start": 402.4,
+"end": 402.72,
+"startFrame": 24144,
+"endFrame": 24163,
+"heard": true
+},
+{
+"s": 134,
+"w": "part",
+"start": 402.72,
+"end": 403.02,
+"startFrame": 24163,
+"endFrame": 24181,
+"heard": true
+},
+{
+"s": 134,
+"w": "together.",
+"start": 403.02,
+"end": 403.5,
+"startFrame": 24181,
+"endFrame": 24210,
+"heard": true
+},
+{
+"s": 135,
+"w": "This",
+"start": 404.188,
+"end": 404.37,
+"startFrame": 24251,
+"endFrame": 24262,
+"heard": true
+},
+{
+"s": 135,
+"w": "is",
+"start": 404.37,
+"end": 404.73,
+"startFrame": 24262,
+"endFrame": 24284,
+"heard": true
+},
+{
+"s": 135,
+"w": "Be",
+"start": 404.73,
+"end": 404.99,
+"startFrame": 24284,
+"endFrame": 24299,
+"heard": true
+},
+{
+"s": 135,
+"w": "Practical",
+"start": 404.99,
+"end": 405.43,
+"startFrame": 24299,
+"endFrame": 24326,
+"heard": true
+},
+{
+"s": 135,
+"w": "with",
+"start": 405.43,
+"end": 405.67,
+"startFrame": 24326,
+"endFrame": 24340,
+"heard": true
+},
+{
+"s": 135,
+"w": "Kishore.",
+"start": 405.67,
+"end": 406.057,
+"startFrame": 24340,
+"endFrame": 24363,
+"heard": true
+},
+{
+"s": 136,
+"w": "Stay",
+"start": 406.49,
+"end": 406.67,
+"startFrame": 24389,
+"endFrame": 24400,
+"heard": true
+},
+{
+"s": 136,
+"w": "practical.",
+"start": 406.67,
+"end": 407.19,
+"startFrame": 24400,
+"endFrame": 24431,
+"heard": true
+}
+],
+"chapters": [
+{
+"title": "The mine",
+"start": 0.0,
+"startFrame": 0
+},
+{
+"title": "Under your cooking pot",
+"start": 28.873,
+"startFrame": 1732
+},
+{
+"title": "The compass and the kadhai",
+"start": 70.821,
+"startFrame": 4249
+},
+{
+"title": "2020",
+"start": 110.64,
+"startFrame": 6638
+},
+{
+"title": "2019",
+"start": 143.002,
+"startFrame": 8580
+},
+{
+"title": "2018",
+"start": 182.674,
+"startFrame": 10960
+},
+{
+"title": "2017",
+"start": 220.533,
+"startFrame": 13232
+},
+{
+"title": "2010",
+"start": 250.856,
+"startFrame": 15051
+},
+{
+"title": "The ship changed",
+"start": 294.949,
+"startFrame": 17697
+},
+{
+"title": "The list",
+"start": 380.725,
+"startFrame": 22844
+}
+],
+"duration": 407.436,
+"voDurationInFrames": 24446,
+"outro": 8.0,
+"durationInFrames": 24926
+}

@@ -1,21 +1,24 @@
 # VO timing: navy-minesweeper
 
-441.99 s · 137 sentences · 1181 words · 10 chapters
+440.34 s · 139 sentences · 1208 words · 11 chapters
 
 ## Chapters
-- 00:00 The mine
-- 00:30 Under your cooking pot
-- 01:14 The compass and the kadhai
-- 01:58 2020
-- 02:32 2019
-- 03:15 2018
-- 03:57 2017
-- 04:29 2010
-- 05:18 The ship changed
-- 06:53 The list
+- 00:00 The mine that waits
+- 00:24 Your red cylinder
+- 01:07 The compass and the kadhai
+- 01:53 2010: her clock starts
+- 02:50 2014 and 2017
+- 03:29 2018: the price
+- 03:57 2019: the last sunset
+- 04:37 The hall opens
+- 05:20 The ship itself changed
+- 06:19 One line to look for
+- 06:52 Nobody over the mine
 
 ## Sentences to check (low margin or odd length)
-- 138.30s ratio 2.21 margin 3.209: No.
-- 183.97s ratio 1.99 margin 4.955: No.
-- 350.14s ratio 1.61 margin 9.9: Steel?
-- 353.61s ratio 2.84 margin 9.9: No.
+- 14.05s ratio 1.85 margin 0.899: Not one.
+- 66.32s ratio 1.63 margin 9.9: No.
+- 257.16s ratio 1.14 margin 0.042: Thirty years earlier, he took charge of her brand new, at Riga, in the
+- 263.00s ratio 0.87 margin 0.042: Now he's come back to watch her flag come down.
+- 347.56s ratio 1.76 margin 9.9: Steel?
+- 351.67s ratio 2.21 margin 1.564: Yes.

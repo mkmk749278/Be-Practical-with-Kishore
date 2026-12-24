@@ -316,3 +316,96 @@ export const EmptyChair: React.FC<{dur: number}> = ({dur}) => (
 		<Ln c="#e9dcb8" at={10} n={24} w={6} d="M560 862H1360" />
 	</Sheet>
 );
+
+const Y0 = 1988;
+const Y1 = 2019.28; // 13 April 2019, her last evening
+const ang = (y: number): number => -150 + (300 * (y - Y0)) / (Y1 - Y0);
+const pt = (deg: number, r: number): [number, number] => [960 + Math.sin((deg * Math.PI) / 180) * r, 450 - Math.cos((deg * Math.PI) / 180) * r];
+const arc = (a: number, b: number, r: number): string => {
+	const [x0, y0] = pt(a, r);
+	const [x1, y1] = pt(b, r);
+	return `M${x0} ${y0}A${r} ${r} 0 ${b - a > 180 ? 1 : 0} 1 ${x1} ${y1}`;
+};
+/** INS Kozhikode as the film's clock: her thirty years round a brass dial, the amber part is what she has left (24 DEC, narration v5: "She's our clock").
+ *  path: [frame it has arrived, year]; at stopAt the seconds hand stops for good */
+export const ShipClock: React.FC<{dur: number; path: [number, number][]; left?: string; leftAt?: number; stopAt?: number; close?: boolean}> = ({dur, path, left, leftAt = 0, stopAt = 1e9, close}) => {
+	const f = useCurrentFrame();
+	let y = path[0][1];
+	for (let i = 1; i < path.length; i++) y += (path[i][1] - path[i - 1][1]) * tw(f, Math.max(path[i - 1][0], path[i][0] - 80), path[i][0], 0, 1, ez.cam);
+	const a = ang(y);
+	const end = ang(Y1);
+	const t = Math.min(f, stopAt);
+	const sec = (Math.floor(t / 30) + tw(t % 30, 0, 6, 0, 1, ez.arrive)) * 12; // two ticks a second
+	const stopped = tw(f, stopAt, stopAt + 40, 0, 1, lin);
+	const [sx, sy] = pt(a, 372);
+	const brass = '#d2a24c';
+	return (
+		<Sheet night dur={dur} from={[close ? 0.94 : 0.88, 0, -10]} to={[close ? 1.0 : 0.93, 0, -10]}>
+			<g filter="url(#pen)" fill="none">
+				<circle cx={960} cy={450} r={420} stroke={brass} strokeWidth={20} fill="#0a2430" />
+				<circle cx={960} cy={450} r={318} stroke={brass} strokeWidth={6} opacity={0.7} />
+				<path d={arc(ang(Y0), Math.max(ang(Y0) + 0.5, a), 372)} stroke="#6d8a92" strokeWidth={30} opacity={0.55} />
+				{end - a > 0.6 ? <path d={arc(a, end, 372)} stroke="#ffab38" strokeWidth={44} /> : null}
+				{Array.from({length: 32}, (_, i) => {
+					const [x0, y0] = pt(ang(Y0 + i), 344);
+					const [x1, y1] = pt(ang(Y0 + i), 400);
+					return <path key={i} d={`M${x0} ${y0}L${x1} ${y1}`} stroke="#e9dcb8" strokeWidth={i % 10 === 2 ? 7 : 3} opacity={0.6} />;
+				})}
+				<path d={`M${pt(end, 334).join(' ')}L${pt(end, 424).join(' ')}`} stroke="#ff7a66" strokeWidth={14} />
+			</g>
+			{/* the seconds hand: it ticks until her last evening */}
+			<g transform={`rotate(${sec} 960 450)`} opacity={0.8 - 0.45 * stopped}><path d="M960 190V150" stroke="#e9dcb8" strokeWidth={9} strokeLinecap="round" /></g>
+			{/* she sails round the dial */}
+			<g transform={`translate(${sx} ${sy}) scale(2.3)`} filter="url(#pen)"><path d="M-50 -5L-49 5Q-48 8 -42 8L34 8Q41 7 50 -8L36 -6ZM-14 -5.5L-13 -13L10 -13L14 -10L20 -10L23 -6.4M-3 -13L-1 -26L1.2 -26L3 -13" fill="#e9dcb8" stroke={INK} strokeWidth={2} /></g>
+			<text x={960} y={488} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={214} letterSpacing={-4} fill="#f3f6f1">{Math.floor(y + 0.02)}</text>
+			<text x={960} y={286} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={52} letterSpacing={4} fill="#d2a24c">INS KOZHIKODE</text>
+			{left ? <text x={960} y={594} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={58} fill="#ffab38" opacity={tw(f, leftAt, leftAt + 14, 0, 1, ez.arrive)}>{left}</text> : null}
+		</Sheet>
+	);
+};
+
+/** her clock kept small in the corner while the papers go by; it swells for a moment when the voice names it */
+export const ClockPill: React.FC<{at: number; text: string; beat?: number}> = ({at, text, beat = 1e9}) => {
+	const f = useCurrentFrame();
+	if (f < at) return null;
+	const b = tw(f, beat, beat + 14, 0, 1, ez.arrive) * tw(f, beat + 70, beat + 100, 1, 0, ez.cam);
+	return (
+		<div style={{position: 'absolute', left: 190, top: 122, opacity: tw(f, at, at + 14, 0, 1, ez.arrive), transform: `scale(${1 + 0.22 * b})`, transformOrigin: '0 0', display: 'flex', alignItems: 'center', gap: 16, background: 'rgba(3,20,28,0.9)', padding: '8px 22px 8px 14px', borderLeft: '6px solid #ffab38'}}>
+			<svg width={84} height={50} viewBox="-54 -30 108 42"><path d="M-50 -5L-49 5Q-48 8 -42 8L34 8Q41 7 50 -8L36 -6ZM-14 -5.5L-13 -13L10 -13L14 -10L20 -10L23 -6.4M-3 -13L-1 -26L1.2 -26L3 -13" fill="#e9dcb8" stroke="#e9dcb8" strokeWidth={1.5} /></svg>
+			<span style={{fontFamily: F.label, fontWeight: 800, fontSize: 46, color: '#ffab38', whiteSpace: 'nowrap'}}>{text}</span>
+		</div>
+	);
+};
+
+/** years of waiting for a landline: the pole comes up the street, and by then everybody has a mobile */
+export const Landline: React.FC<{dur: number; poleAt: number; mobAt: number}> = ({dur, poleAt, mobAt}) => {
+	const f = useCurrentFrame();
+	const ring = f > mobAt ? 7 * Math.sin(f * 0.9) * (Math.sin(f * 0.11) > 0 ? 1 : 0) : 0;
+	const px = tw(f, poleAt, poleAt + 90, 700, 0, ez.cam);
+	const person = (x: number, i: number, c: string) => (
+		<g key={i} transform={`translate(${x} 0)`}>
+			<Ln at={mobAt + i * 7} n={18} w={8} d="M0 520m-34 0a34 34 0 1 0 68 0a34 34 0 1 0 -68 0M-52 790Q-60 580 0 566Q60 580 52 790Z" fill={c} fo={1} />
+			<Ln at={mobAt + 8 + i * 7} n={14} w={9} d="M46 610L84 566L50 528" />
+			<g transform={`rotate(${ring} 48 520)`}><Ln at={mobAt + 10 + i * 7} n={12} w={6} d="M34 494H58V546H34Z" fill="#1d3c5f" fo={1} /></g>
+		</g>
+	);
+	return (
+		<Sheet dur={dur} from={[1.34, 300, -60]} to={[1, 0, 0]} t={[poleAt - 6, poleAt + 80]}>
+			<Ln at={0} n={30} w={9} d="M-300 800H2300" />
+			<Hatch x={-280} y={816} w={2400} h={44} at={10} gap={42} />
+			{/* the table by the door, and the old telephone nobody has connected */}
+			<Ln at={2} n={26} w={9} d="M330 640H830V668H330ZM370 668V800M790 668V800" fill="#a87843" fo={1} />
+			<Ln at={8} n={28} w={9} d="M450 640Q452 540 500 512H660Q708 540 710 640Z" fill="#38474d" fo={1} />
+			<Ln at={14} n={24} w={9} d="M410 486Q400 436 460 440L488 470H672L700 440Q760 436 750 486L716 506L690 486H470L444 506Z" fill="#2a363b" fo={1} />
+			<Ln at={20} n={22} w={7} c="#efe6cb" d="M580 580m-46 0a46 46 0 1 0 92 0a46 46 0 1 0 -92 0M580 580m-14 0a14 14 0 1 0 28 0a14 14 0 1 0 -28 0" />
+			<Ln at={26} n={24} w={7} c={RED} dash="14 16" d="M712 620Q860 600 890 720Q910 790 980 780" />
+			<Word x={580} y={394} at={18} t="applied" s={62} />
+			{/* the pole arrives */}
+			<g transform={`translate(${px} 0)`} opacity={tw(f, poleAt, poleAt + 14, 0, 1, lin)}>
+				<Ln at={poleAt} n={24} w={10} d="M1010 800V150H1044V800ZM900 220H1154V246H900ZM930 300H1124V324H930Z" fill="#7a5a30" fo={1} />
+				<Ln at={poleAt + 16} n={30} w={6} d="M912 220V196M976 220V196M1078 220V196M1142 220V196M1142 196Q1560 330 2300 230M912 196Q1500 400 2300 300" />
+			</g>
+			{[1270, 1450, 1630, 1790].map((x, i) => person(x, i, [AMBER, TEAL, '#b8543c', '#5f9a55'][i]))}
+		</Sheet>
+	);
+};

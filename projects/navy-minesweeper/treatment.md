@@ -36,3 +36,7 @@ Real footage: US Navy and Marine Corps (public domain), Defence Australia, Naval
   Visakhapatnam's evening light is ours and says so.
 - **What stays real:** the hall, INS Kozhikode, the papers, launch day, the foreign ships doing the job.
 - **Sound:** 53 opened silences instead of 80 (`vo/pauses_v4.txt`), six calm tracks melting over 4 s instead of nine changes of style.
+
+## 24 DEC 2026: told forward (narration v5), breaking plan v2's bet
+The bet was the walk **backwards** from 2020 to 2010. Gemini drifted there twice, by ear and on screen, and in the blind test the viewer with no interest in ships left at 1:00. Now the last ship, INS Kozhikode, is the clock: met new in 2010
+with her first captain, a brass dial runs down (`ShipClock`, soft ticks), a small pill keeps the years left on screen, and it stops at her last sunset. **The new bet: one real ship as the countdown of a national delay.** New drawings: the clock, the landline.

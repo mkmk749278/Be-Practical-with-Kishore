@@ -1,5 +1,5 @@
 {
- "_why": "Synthesized cues only (score_mix.py); a sonar ping for the sea, a whoosh for a year walked, a stamp for \"not here\". Ids 1-based.",
+ "_why": "Synthesized cues only (score_mix.py): a sonar ping for the sea, her clock ticking until it stops, a stamp for \"no\". Ids 1-based; clock spans follow the ShipClock shots.",
  "cues": [
   {
    "at": "s:1+0.3",
@@ -8,151 +8,136 @@
   },
   {
    "at": "s:4",
-   "sfx": "sonar",
-   "gain_db": -33
-  },
-  {
-   "at": "s:8",
    "sfx": "impact_low",
    "gain_db": -31
   },
   {
-   "at": "s:14",
-   "sfx": "whoosh",
-   "gain_db": -45
-  },
-  {
-   "at": "w:15:narrow",
+   "at": "w:12:narrow",
    "sfx": "sonar",
    "gain_db": -34
   },
   {
-   "at": "s:25",
+   "at": "s:22",
    "sfx": "impact_low",
    "gain_db": -30
   },
   {
-   "at": "w:29:turn",
+   "at": "w:27:turn",
    "sfx": "glint",
    "gain_db": -38
   },
   {
-   "at": "w:33:ordinary",
+   "at": "w:32:ordinary",
    "sfx": "impact_low",
    "gain_db": -30
   },
   {
-   "at": "s:36",
+   "at": "s:35-0.35",
    "sfx": "stamp",
    "gain_db": -36
   },
   {
-   "at": "w:37:shock",
+   "at": "w:35:shock",
    "sfx": "impact_low",
    "gain_db": -27
   },
   {
-   "at": "w:42:twenty",
+   "at": "s:39-0.6",
    "sfx": "whoosh",
    "gain_db": -43
   },
   {
-   "at": "s:45",
+   "at": "s:43-0.467",
+   "sfx": "ticks",
+   "gain_db": -33,
+   "to": "s:45-0.53"
+  },
+  {
+   "at": "w:48:nothing",
    "sfx": "stamp",
-   "gain_db": -35
+   "gain_db": -34
   },
   {
-   "at": "w:49:year",
-   "sfx": "whoosh",
-   "gain_db": -43
+   "at": "s:54-0.567",
+   "sfx": "ticks",
+   "gain_db": -34,
+   "to": "s:55-0.33"
   },
   {
-   "at": "s:59",
+   "at": "w:55:called",
    "sfx": "stamp",
-   "gain_db": -38
+   "gain_db": -34
   },
   {
-   "at": "w:65:twenty",
-   "sfx": "whoosh",
-   "gain_db": -43
+   "at": "s:59-0.567",
+   "sfx": "ticks",
+   "gain_db": -34,
+   "to": "s:60-0.33"
   },
   {
-   "at": "w:71:end",
+   "at": "s:68-0.567",
+   "sfx": "ticks",
+   "gain_db": -34,
+   "to": "s:69-0.33"
+  },
+  {
+   "at": "w:77:ended",
    "sfx": "stamp",
    "gain_db": -33
   },
   {
-   "at": "s:75",
-   "sfx": "stamp",
-   "gain_db": -35
+   "at": "s:78-0.633",
+   "sfx": "ticks",
+   "gain_db": -31,
+   "to": "w:78:stops"
   },
   {
-   "at": "w:77:seventeen",
-   "sfx": "whoosh",
-   "gain_db": -43
-  },
-  {
-   "at": "w:81:fourteen",
-   "sfx": "whoosh",
-   "gain_db": -44
-  },
-  {
-   "at": "w:88:twenty",
-   "sfx": "whoosh",
-   "gain_db": -42
-  },
-  {
-   "at": "w:91:signed",
-   "sfx": "stamp",
-   "gain_db": -33
-  },
-  {
-   "at": "w:96:finger",
+   "at": "w:97:right",
    "sfx": "impact_low",
-   "gain_db": -29
+   "gain_db": -31
   },
   {
-   "at": "w:101:this",
+   "at": "w:103:twenty",
    "sfx": "whoosh",
    "gain_db": -41
   },
   {
-   "at": "w:105:eightyseven",
+   "at": "w:106:eightyseven",
    "sfx": "counter_land",
    "gain_db": -33
   },
   {
-   "at": "w:107:steel",
+   "at": "w:108:steel",
    "sfx": "impact_low",
-   "gain_db": -30
+   "gain_db": -31
   },
   {
-   "at": "w:113:outside",
+   "at": "w:115:stays",
    "sfx": "sonar",
    "gain_db": -32
   },
   {
-   "at": "w:123:one",
+   "at": "w:126:one",
    "sfx": "counter_land",
    "gain_db": -34
   },
   {
-   "at": "w:131:this",
+   "at": "w:128:goes",
    "sfx": "paper_tear",
    "gain_db": -40
   },
   {
-   "at": "w:131:stays",
+   "at": "w:128:under",
    "sfx": "stamp",
    "gain_db": -35
   },
   {
-   "at": "s:133",
-   "sfx": "impact_low",
-   "gain_db": -32
+   "at": "w:129:made",
+   "sfx": "stamp",
+   "gain_db": -37
   },
   {
-   "at": "w:133:sank",
+   "at": "w:135:sank",
    "sfx": "sonar",
    "gain_db": -35
   }

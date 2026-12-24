@@ -44,3 +44,4 @@
   The owner has two full listening versions, pauses opened (7:20, `vo/pauses_v5.txt`, timing `align/v5/timing_*.json`): **A = raw, B = soft** (Drive `vo/minesweeper_voice_A.mp3`, `_B.mp3`); told only after he chooses. **WAITING: his ear.**
 - **24 DEC ~2:00 PM IST, the voice is B (enhanced, soft 0:0.2:pause).** Owner: "I think A is elevenlabs. But for me both seems to be same", then: "we need to re enhance, just to not being AI tic feel". Film voice: `assets/vo/navy-minesweeper_film.wav` (7:20), timing `align/v5/timing_soft.json`.
   He also hoped it would make an online synthetic-voice test less likely to flag it: told him we enhance for the ear only, never to beat a detector, and that it can't be promised. Next: pictures rebuilt forward.
+- **24 DEC ~2:15 PM IST:** picture rebuilt to v5 (120 shots, all looked at), timing locked on voice B, new mix (ticking clock, five hushes; -14.1 LUFS). r04 720p dispatched (`minesweeper_r04_720p.mp4`).

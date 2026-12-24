@@ -1,0 +1,108 @@
+{
+ "bed_rms_db": -39.5,
+ "duck_db": -7,
+ "voice_filter": "highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,acompressor=threshold=0.09:ratio=2.4:attack=8:release=160:knee=4",
+ "bus_filter": "highpass=f=30,bass=g=4:f=110:w=0.7,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -39.5,
+ "_why": "navy-minesweeper: six calm tracks instead of nine changes of style, each melting into the next over 4 s (Gemini listening 24 DEC: the switches felt like edits). Sentence ids 1-based.",
+ "slots": [
+  {
+   "track": "Laminar",
+   "from": 0,
+   "to": "s:39+3",
+   "offset": 0,
+   "fade_in": 1.5,
+   "fade_out": 4,
+   "why": "the sea, the mine, the kitchen compass: one calm question"
+  },
+  {
+   "track": "Inside the Crystal",
+   "from": "s:39-1",
+   "to": "s:51+3",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 4,
+   "why": "lost keys: we walk back and look"
+  },
+  {
+   "track": "A Family's Story",
+   "from": "s:51-1",
+   "to": "s:77+3",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 4,
+   "why": "the last sunset, and who broke the deal"
+  },
+  {
+   "track": "Loss",
+   "from": "s:77-1",
+   "to": "s:101+3",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 4,
+   "why": "old papers, then 2010: found it"
+  },
+  {
+   "track": "Counter-offensive",
+   "from": "s:101-1",
+   "to": "s:118+3",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 4,
+   "why": "forward again: the surprise"
+  },
+  {
+   "track": "Landing",
+   "from": "s:118-1",
+   "to": "s:137+9.0",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 1.4,
+   "why": "the hall, the good news, the sea"
+  }
+ ],
+ "rooms": [
+  {
+   "from": 0,
+   "to": "s:7",
+   "what": "sub_bed",
+   "gain_db": -40,
+   "why": "deep water"
+  },
+  {
+   "from": "s:32",
+   "to": "s:35",
+   "what": "sub_bed",
+   "gain_db": -42,
+   "why": "deep water again"
+  },
+  {
+   "from": "s:51",
+   "to": "s:59",
+   "what": "harbour",
+   "gain_db": -42,
+   "why": "the jetty at sunset"
+  },
+  {
+   "from": 0,
+   "to": "s:137+9.0",
+   "what": "room",
+   "gain_db": -50,
+   "why": "never digital silence between lines"
+  }
+ ],
+ "suckouts": [
+  {
+   "at": "s:8",
+   "len": 0.4,
+   "why": "India's Navy doesn't have even one"
+  },
+  {
+   "at": "s:92",
+   "len": 0.45,
+   "why": "Do you see it now?"
+  }
+ ],
+ "duck_hold_s": 0.95,
+ "duck_ramp_s": 1.2
+}
