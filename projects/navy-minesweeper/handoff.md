@@ -47,3 +47,4 @@
 - **24 DEC ~2:15 PM IST:** picture rebuilt to v5 (120 shots, all looked at), timing locked on voice B, new mix (ticking clock, five hushes; -14.1 LUFS). r04 720p dispatched (`minesweeper_r04_720p.mp4`).
 - **24 DEC ~2:20 PM IST:** r04 rendered, measured and looked at; Gemini cut-audit requested. Owner's approval of the cut still due.
 - **24 DEC ~2:42 PM IST:** Gemini heard and watched r04 ("close to lock"); its fixes are in (`review/gemini_cut-audit_r4_check.md`). r05 720p dispatched; then the owner's approval of the cut.
+- **24 DEC ~3 PM IST:** r05 checked and sent to the owner: https://drive.google.com/file/d/1DnJRDmnO7r8IH0y41-1ekOXDtqpDYJ1Z/view . **Waiting: the owner's approval of the cut**, then 4K once.

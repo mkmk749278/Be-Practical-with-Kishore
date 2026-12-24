@@ -31,3 +31,7 @@ ship return three times (the idea of the film); "ocean" opens and closes.
 - Measured: 26,900 frames, 448.3 s; −14.1 LUFS, −2.3 dBFS peak; no frozen stretch over 0.8 s, no black.
 - Looked at: one frame of each of the 120 shots from the render, 23 larger. Clock, pills, stamps and the landline land on their words; no overlap except the pen crossing "the know-how" at 3:50 (move it with Gemini's fixes).
 - Waiting: Gemini's cut audit (it must first show it can hear), then the owner.
+
+## r05 (24 DEC, run 51552836279): Gemini's fixes in
+- Measured: 26,900 frames, 448.3 s; −14.1 LUFS, −2.4 dBFS peak; no frozen stretch over 0.8 s, no black.
+- Looked at: one frame of each of the 120 shots from the render: the wooden table, the fading ship, clean paper tops, words as spoken; no overlap seen. Sent to the owner for approval.
