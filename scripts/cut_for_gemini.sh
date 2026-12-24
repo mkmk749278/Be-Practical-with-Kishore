@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Copies of a review cut that Gemini can open: its Drive reader stops at 10 MB (22 DEC 2026: a 186 MB cut came back as a QUESTION).
-#   scripts/cut_for_gemini.sh CUT.mp4 OUTDIR [parts 8] [times in s: 19,45.2,...]
+#   scripts/cut_for_gemini.sh CUT.mp4 OUTDIR [parts 8] [times in s: 19,45.2,...] About 5 min: run it in the background.
 # With times: motion_slow.mp4 = 1.2 s round each time, eight times slower (its reader may see only about a frame a second, so real motion hides from it).
 # whole_360p.mp4 = the full film in one file, to feel the flow; part_N_from_MMSS.mp4 = sharp 720p parts, to check details; sound_full.mp3 = the mix.
 # Every file stays under 9.5 MB. Then: gemini_handoff.sh push|reply ... --attach OUTDIR/* (its times start at 0 in each part).

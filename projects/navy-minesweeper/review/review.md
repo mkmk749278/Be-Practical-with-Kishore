@@ -19,3 +19,10 @@ ship return three times (the idea of the film); "ocean" opens and closes.
 
 ## r02 (23 DEC, run 51314927251)
 26,999 frames, 449.98 s, -14.1 LUFS, peak -2.4 dBFS; no flash, no freeze (the "short" and "uneven" flags are the ones checked in r00). All 120 shots looked at: every cut-audit fix is in, no label in the subtitle band on the changed shots, no overlap. Sent to the owner for approval.
+
+## r03 (24 DEC, run 51526513090): new sound, drawings, satellite flights
+- Measured: 24,926 frames, 415.4 s; −14.2 LUFS, −2.4 dBFS peak; no frozen stretch over 0.8 s, no black. The opening's camera moves on every frame.
+- Looked at: one frame of each of the 116 shots, ten tight ones larger. Labels fit, the Visakhapatnam tag now fits, the maps and drawings read.
+- Not a fault, to be judged by eye: footage at 24 to 30 pictures a second and drawings at 12 inside a 60 film; about 30 cuts between dark blue and bright paper
+  (a jump of 75 to 95 in brightness out of 255). Asked Gemini both, with slowed clips.
+- Waiting: Gemini's cut audit (first use of `ear-and-eye` and `free-creator`), then the owner's eye and ear.
