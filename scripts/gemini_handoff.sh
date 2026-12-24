@@ -21,7 +21,7 @@ FOLDER_ID=${GDRIVE_CREATOR_FOLDER_ID:-1NOCNjqPX5dOzKpp71oyEIIj0xoF-W68M}
 DRIVE_PREFIX="English/"     # path of a film's folder inside the channel root, before <slug>
 LOCAL_PREFIX="projects/"            # the film's folder in this repo, before <slug>
 BAN_SHA=''   # sha256[:16] of 1–3-word phrases a request must never carry (channel isolation)
-TASKS="research media-scout thumbnail fact-check fresh-facts narration-review audio-audit cut-audit analytics-audit second-opinion"
+TASKS="research media-scout thumbnail fact-check fresh-facts narration-review audio-audit cut-audit analytics-audit creative second-opinion"
 RCLONE_VER=v1.71.1
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 CACHE="$ROOT/.cache/rclone"
@@ -153,8 +153,8 @@ if pr:
     job["issue"] = int(pr)
 open(f, "a", encoding="utf-8").write(
     "\n## Rules of this project (read first)\n"
-    "Drive `Creator/English/GEMINI.md`" + (" and the viewer skill `Creator/English/_Channel/gemini_skills/viewer-loop/SKILL.md`"
-    if task in ("narration-review", "cut-audit") else "") + ". Work in Drive only: no email, no draft, no question to the owner.\n"
+    "Drive `Creator/English/GEMINI.md`" + ", then the skills in `Creator/English/_Channel/gemini_skills/<name>/SKILL.md`: " + ", ".join(
+    [n for n, w in (("viewer-loop", ("narration-review", "cut-audit")), ("ear-and-eye", ("audio-audit", "cut-audit"))) if task in w] + ["free-creator"]) + ". Work in Drive only: no email, no draft, no question to the owner.\n"
     f"Save the answer in this folder as `from_gemini_{task}` (a file or a Google Doc).\n"
     "\n## When you are done: wake Claude (every time)\n"
     "After saving the answer, save one file in Drive Studio-Queue/pending/ "

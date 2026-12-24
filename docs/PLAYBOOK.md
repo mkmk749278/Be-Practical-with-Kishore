@@ -1092,7 +1092,15 @@ Lyria music are not audits and stay).
 | Step 6 audio, before the owner's approval | `audio-audit` | the owner listening for faults alone |
 | Step 11–12, every 720p cut | `cut-audit` | the no-repo viewer session (§13.2); that session is the fallback |
 | Release −24 h | `fresh-facts` | part of the fresh-facts gate (we still run it) |
+| Any time an idea is open: a film, a scene, a script, the channel | `creative` | nothing: a blank page for Gemini as second creative director |
 | Studio at 24 h / 7 d / 28 d | `analytics-audit` | the session reading Studio screenshots |
+
+**Strict on quality, free in creativity (owner, 24 DEC 2026: "we have to use gemini fully than restricted with skill… for quality we have to
+restrict, but for creativity… no need").** Two skills carry it (`prompts/gemini_skills/`): `ear-and-eye` (the audio and cut audits start by feeling the film with
+the naked ear and eye in full motion, before any checklist) and `free-creator` (every review ends with Gemini's own ideas, scripts and scenes; `creative` is
+only that). Its fences are four: facts, honest pictures, respect, the owner's gates. *Why:* the owner's ear found "cuts rather than flow" in a mix both
+of us had passed on numbers, and Gemini's first free letter changed the minesweeper's pictures the same hour. We take an idea or say why not in the check file;
+an unread idea is a wasted one.
 
 **The loop:**
 1. `scripts/gemini_handoff.sh new <slug> <task>` writes `projects/<slug>/handoff/to_gemini_<task>.md` from

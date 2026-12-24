@@ -213,6 +213,8 @@ Starting points, kind C. Break any with a reason in `treatment.md`.
   at nine gates to save Claude usage: `research`, `thumbnail` (the three thumbnails, at the plan), `media-scout` (the
   day the plan is approved: every beat's real footage as whole official videos and one Termux line), `narration-review`, `fact-check`, `audio-audit`, `cut-audit` (every
   720p cut), `fresh-facts`, `analytics-audit`. `GEMINI.md` is Gemini's short brief, kept in step with this file. The no-repo review sessions of §13.2 become the fallback.
+- **Strict on quality, free in creativity** (owner, 24 DEC): the audits start with the skill `ear-and-eye` (how it feels to the naked ear and eye in full motion) and
+  every review ends with Gemini's own ideas (`free-creator`); the task `creative` is a blank page for it. Use it early (story, script, scenes), not only to check.
 - **The Gemini pool (owner, 22 DEC 2026: "all gemini accounts work together"):** three Geminis share the requests of all his
   projects; a dispatcher in the CAIIB repo gives each request to one of them and moves it on if that one is silent.
   `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push … --pr <N>` → carry on. **No emails, either way** (an email
