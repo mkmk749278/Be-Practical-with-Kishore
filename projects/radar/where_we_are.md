@@ -10,6 +10,12 @@ session starts fresh. This file and Gemini's radar Doc ARE the memory. So: read 
 Gemini carries every open thread forward and reports only what changed; Claude writes the owner's decisions here the
 same hour they are made. A thread is never silently dropped: it ends as DONE or DROPPED, with the reason.
 
+**See the owner's phone yourself (24 DEC, owner: "Why can't you access studio status? Not only you, all repos").** The studio worker
+on the phone writes its live status every 2 minutes to Drive `Studio-Queue/worker/status.txt`: lanes, the job in work, what waits,
+battery, the last log lines. Every session reads it (rclone, same Drive) before asking the owner for a Termux screenshot. A time older
+than about 10 minutes = phone offline or worker stopped. A stuck download: put `{"action":"restart_heavy"}` as a .json in
+`Studio-Queue/pending/`; its job is done again. Shows a file only after the owner has run the update line of 24 DEC.
+
 **The owner's mind (how Kishore thinks; read this as if it were your own judgment):**
 - Opportunities beat habits. Rules exist to protect facts and respect, not to make every film the same (11 DEC).
 - Think like a person who surfs YouTube, the news and social media every day: know what is rising before being told.
@@ -90,13 +96,15 @@ and what they did better this week, and one upgrade for today.
   720p cut for the owner. 22 DEC: 1,050 subscribers, 260,328 views, 28 videos. Series "India's Missing Parts" locked.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · ACTING (22 DEC) tejas-radar scheduled, public 23 DEC 11:00 AM IST, `xsnK2nqPmI0` · ACTING (22 DEC) navy-minesweeper, research with Gemini · WATCHING (22 DEC) rare-earth-magnet-2, after it · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
+- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · WATCHING (23 DEC) tejas-radar public, `xsnK2nqPmI0`, 5,746 views at 24 h, next look 26 DEC · ACTING (24 DEC) navy-minesweeper: r05 720p waits for the owner's approval · WATCHING (22 DEC) rare-earth-magnet-2, after it · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
   13 DEC 11:00 AM IST; Studio checks at 24 h, 7 d, 28 d due · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 24 DEC ~3:45 PM IST, owner's decisions: (1) minesweeper narration told forward (v5), recorded by him; (2) the soft-enhanced voice; (3) our own drawings and satellite views instead of stock pictures; (4) Gemini strict on quality, free in creativity, and it must know who we are;
+    (5) "merge with handoff, we continue later": r05 720p is with him, not approved. tejas-radar: 5,746 views at 24 h. One Gemini could not hear sound files until told how to open them (skill `ear-and-eye` §0).
   - 23 DEC ~3:10 PM IST, YouTube Studio's four ideas (owner sent them), checked with a 30-day scan and our comments: rare earth magnets hot (573K views/day, lift 2.0): goes on as rare-earth-magnet-2 with the Ola ferrite motor
     as one beat; Zorawar WATCHING (24K views/day on 22 DEC, lift 1.0; the film needs a missing part); navy gas turbines low (8.9K/day, lift 0.2) and no viewer asked; Indian AI "copied?" noisy demand, our AI film got 1.1K: not now.
   - 22 DEC, owner's decisions: (1) next film is tejas-radar, rare-earth-magnet-2 after it; (2) Claude is the channel's admin for
@@ -125,6 +133,8 @@ and what they did better this week, and one upgrade for today.
     so the photomask angle goes into a later film. Auto-dubbing (27 languages) is worth one test on a past hit.
   - 12 DEC: Claude's trend scan (`projects/channel-research/trends/2026-12-12/trends.md`): Tejas, Kaveri and AMCA
     dominate the niche (812K and 1.1M-view videos in 3–4 days).
+  - 23 DEC ~11:05 PM IST (Comments): first 2 comments on the Tejas radar film answered. One blames late engines and no spare test jet, the other says "PPT, design, make, fail, buy abroad". Lead: viewers argue about who is to blame more than about the radar itself.
+  - 24 DEC ~7:05 AM IST (Comments): 7 more comments on the Tejas radar film, 4 replies. One viewer says HAL must know Uttam failed and keeps it quiet, and lists every foreign part in the Tejas. Another mixed up the "shield" (jamming electronics) with the radome. Lead: a short on which Tejas parts turned Indian (wing actuators, radome in trials) would answer the parts list we now get on 2 films.
 
 === PROJECT: Margin of Error ===
 - **Now (12 DEC):** 7 subscribers, 4,852 views, 12 videos (last upload 9 DEC); comment replies started 11 DEC.
@@ -132,6 +142,7 @@ and what they did better this week, and one upgrade for today.
 - **Running threads:** NEW (12 DEC) first wave: one package change on the best of 12 films, or pause.
 - **Lessons:** (add as numbers come in)
 - **20 DEC:** 8 subs, 5,580 views, 249 watch h. First-wave thread CLOSED (owner decided, not paused): demand scan -> Bering Air 445 next (15-17 min, NTSB final report; thumbnail + research handoffs to Gemini today); Potomac retitled ("...Altimeter Likely Read 100 Feet Low") with 3 Shorts doors scheduled 20/21/22 DEC 17:00 UTC; 48-hour read 22 DEC. Lesson: only Titan got Browse (1,876 of 2,117 views); a concrete number in the title is the bet.
+- **23 DEC (night):** 8 subs, 5,985 views, 253.9 watch h. New: channel Shorts about how we work from the record, not cuts of a film. The first (NTSB / Boeing workers' texts, 21 s) had 819 views in its first 4 hours; the film-cut Shorts of the same week had 34 to 261. One sample: read again at 24 h and 7 d. West Reading film in its fifth 720p round, then the independent forensic review and the owner's approval.
 
 === PROJECT: The Mechanical Paradox ===
 - **Now (12 DEC):** 2 subscribers, 278 views, 3 videos; no upload since 17 NOV. Code-rendered physics of everyday
@@ -159,4 +170,9 @@ and what they did better this week, and one upgrade for today.
   dashboard (360ce-ops). 10 DEC engine finding: delivered signals re-scored at the user's fill read about −0.02% a
   trade (Sep to 9 DEC); per-path refinement went live 10 DEC; liveness alerts open since 6 DEC (issue #1126).
 - **Running threads:** WATCHING (6 DEC) liveness alerts, issue #1126 · ACTING (10 DEC) per-path refinement live.
-- **Lessons:** (add as numbers come in)
+- **24 DEC:** the 10 DEC finding is withdrawn: it came from the engine averaging losing signals down in its own
+  record. Re-measured on 4,441 signals at the levels sent: record +0.12% a trade, one entry at the user's fill −0.12%.
+  Filters on existing data do not hold out of sample; the next gain needs a new entry or exit idea, tested forward.
+  The hourly AI analyst is dropped. The server was down about 18 to 21 DEC. Stock perps that slipped in after the
+  reboot: fix in 360-v2 #1134.
+- **Lessons:** compare results only at the price a user could get; join closed trades to what was sent first.

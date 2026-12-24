@@ -1,4 +1,22 @@
 # navy-minesweeper · handoff
+
+## CONTINUE HERE (paused by the owner, 24 DEC 3:45 PM IST: "Merge with handoff we do continue later")
+**Where it stands:** the film is built and rendered at 720p. **The cut is NOT approved yet: it waits for the owner to watch it.** Narration v5 and voice B (soft enhance) are his choices of 24 DEC; plan v2, title and thumbnails approved 23 DEC.
+- The cut: Drive `renders/minesweeper_r05_720p.mp4`, https://drive.google.com/file/d/1DnJRDmnO7r8IH0y41-1ekOXDtqpDYJ1Z/view (7:28, -14.1 LUFS, all 120 shots looked at).
+- Gemini heard and watched r04 ("close to lock"); its fixes are in r05 (`review/gemini_cut-audit_r4_check.md`). Gemini has not seen r05. No Gemini job is open.
+
+**Next, in order:**
+1. Ask the owner about r05: anything that feels like a cut, too slow or too much, with the time. Fix and render r06, or on his yes stop editing.
+2. **4K once, only after his yes:** `remotion-render.yml` with film `navy-minesweeper`, drive `English/navy-minesweeper`, comp `minesweeper`, scale `2`, name `minesweeper_master_4k.mp4`. Check it, then his approval of the 4K.
+3. Fresh-facts gate within 24 h of upload (Gemini `fresh-facts` and our own search): the tender rests on one newspaper (5 DEC); Britain's November buy; the Navy still has none.
+4. Package: thumbnails from Drive `thumbnails/final/`; `youtube/metadata.json` (chapters) and `youtube/navy-minesweeper.en.srt` are already on v5 timing (r05 kept the same timing).
+5. Upload Private and scheduled at 11:00 AM IST, alone, once tejas-radar has peaked (two falling days). **Ask for Monetisation ON straight after the upload.** 7:28 is under 8:00: no mid-rolls.
+6. Offered twice, his choice: his own 10 s phone clip of the compass and the kadhai.
+
+**To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.
+**Other films:** tejas-radar check 26 DEC 11:10 AM IST (a scheduled task of this session), then 30 DEC and 20 JAN; `PI_OkQncOpg` look due 24 DEC; then rare-earth-magnet-2 (open filings M25 to M28, plan v2).
+
+## Log
 - 22 DEC ~11:00 PM IST: owner asked for a defence bottleneck film "where actually did mistake"; Claude picked this; owner: "Ok proceed with the minesweeper film".
 - 22 DEC ~11:35 PM IST: Gemini research checked (`review/gemini_research_check.md`), plan v1 written, thumbnails and plan attack asked from Gemini on PR #84.
 - 22 DEC ~11:55 PM IST: thumbnails back and finished (`thumb_finish.py --at 2447,1327,46`), plan attack taken, the Navy's 2023 request opened (steel, 87 m, robots inside the minefield): plan v2.
