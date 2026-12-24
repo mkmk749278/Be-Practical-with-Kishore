@@ -1,10 +1,5 @@
-# Gemini audio-audit (24 DEC, A/B by ear), checked
-
-| Point | Ours | Done |
-|:--|:--|:--|
-| B flows, A does not (7.5 against 3.5) | CONFIRMED: matches the measured silences | B is the base |
-| Six music switches feel like edits | CONFIRMED: 1.4 s fades between nine tracks | six tracks, 4 s overlaps, whooshes 7 dB softer, stamps 4 dB softer |
-| Ten punchlines rushed | CONFIRMED for nine: +0.3 to +0.45 s each (`vo/pauses_v4.txt`) | done |
-| "No." needs +0.3 s after it | PARTLY: the take already has 0.39 s, and there is no clean cut point there | left |
-| Chime at 0:27 too sharp | NOT CONFIRMED as an effect: none is placed there, it is in the music | left; listen again in r03 |
-| Re-record two lines | optional by its own words | no; the take is approved |
+# The voice question, 24 DEC: our check
+- Round 0 (Gemini 1): transcript only, honestly said, no marks. Round 1 (Gemini 2): a hearing test. It named all three hidden sounds at the right seconds (knocks, bells, wind) and the changed voice, but counted 2 knocks for 3 and 3 bells for 2,
+  and called a muffled voice "tinny" that came back (it never did). So it hears, roughly: trust its large impressions, not its counts or fine tone.
+- Blind pair: pair_1 (= soft enhance, voice B) "slightly warmer, a hair smoother" than pair_2 (= raw): subtle, "with music almost nobody would notice". Same as the owner's choice.
+- Its earlier sound remarks (23 DEC) it says were heard; the creative letter (Gemini 3) is unknown.

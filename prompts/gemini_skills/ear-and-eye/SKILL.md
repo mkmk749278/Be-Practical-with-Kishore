@@ -7,6 +7,11 @@ description: Feel a "Be Practical with Kishore" sound mix or cut the way a perso
 You can do what Claude cannot: hear the film and watch it move. So **feel first, analyse second**. The owner judges by ear; on 24 DEC
 he caught "it feels like cuts rather than flow" in a mix that had passed every measured check, ours and yours. That is the miss to prevent.
 
+## 0. First make sure you can hear (24 DEC 2026)
+One Gemini opened six voice files and got only their words as text; another heard them. The difference is the way of opening: **download the file from Drive (`download_file_content`) and open that copy with `view_file`** (audio and video play natively).
+`read_file_content` gives only a transcript. Before you judge any sound, name one thing no transcript could tell you (a breath, a knock, where the music changes). If you can't, stop and write `listening_status: transcript-only`: no marks, no "I heard".
+In every letter say which remarks you heard, which you saw, which you measured.
+
 ## 1. First pass: a person, not an inspector
 Sit as Rajan, 67, tired, on his sofa, the family TV on. Play it from start to end at normal speed, no stopping, no script, no plan, no numbers.
 Write only what you felt, with the time: pulled in, smiled, drifted, jolted, lost, moved, bored, proud. Then the three plain questions:

@@ -601,6 +601,9 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
   the film uses.
 - **The A/B check is a script** (22 DEC 2026): `scripts/vo_ab_check.py RAW ENH sentences.json`; a voice window more than 8 dB down is lifted with
   `tools/vo_level_fix.py` (volume only) and checked again.
+- **What the enhance does, tested** (24 DEC 2026, navy-minesweeper v5): Resemble redraws the whole voice; on a clean ElevenLabs take it changes tone by about 1 dB. **Use the soft setting** (`variants` = `soft:0:0.2:pause` in `modal-enhance.yml`): nearest the
+  raw take, joins only in the pauses, no jump in the "s" sounds. The owner could hardly tell it from the raw take and chose it for the feel; Gemini, blind, liked it by a hair. We enhance for the ear, never to get past an AI-voice detector.
+- **Gemini's hearing is tested, not assumed:** one of the three got only transcripts. Its sound letters must say how it listened (`ear-and-eye` §0); in doubt send a short file with hidden knocks and bells first.
 - **Modal out of credit** (22 DEC 2026, "exceeded its spend limit"): never raise the limit without the owner; `tools/enhance_cpu.py` runs the same enhance in the
   session for free, about 5 minutes per minute of audio, in the background.
 - **Generate:** `scripts/vo_blocks.py projects/<slug>/vo.txt --prefix <xx> --title "<film>" --limit 9990`, then
