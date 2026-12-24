@@ -375,7 +375,7 @@ export const Deal: React.FC<{dur: number; rows: {side: 0 | 1; at: number; big: s
 				);
 			})}
 			<Stamp at={endAt} text="TALKS END" x={960} y={880} size={104} color={C.red} paper />
-			{penAt < 1e8 ? <svg width={1920} height={1080} style={{position: 'absolute'}}><g transform={`translate(${tw(f, penAt, penAt + 40, 1200, 520, ez.cam)} ${tw(f, penAt, penAt + 40, 1150, 850, ez.cam) + 7 * Math.sin(f / 16)}) rotate(38)`}><path d="M0 0 L16 -44 L16 -420 H-16 V-44 Z" fill="#16324a" stroke="#0a1720" strokeWidth={4} /><path d="M0 0 L16 -44 H-16 Z" fill="#c9a24a" /><rect x={-19} y={-300} width={38} height={14} fill="#c9a24a" /></g></svg> : null}
+			{penAt < 1e8 ? <svg width={1920} height={1080} style={{position: 'absolute'}}><g transform={`translate(${tw(f, penAt, penAt + 40, 1200, 330, ez.cam)} ${tw(f, penAt, penAt + 40, 1180, 925, ez.cam) + 7 * Math.sin(f / 16)}) rotate(64)`}><path d="M0 0 L16 -44 L16 -420 H-16 V-44 Z" fill="#16324a" stroke="#0a1720" strokeWidth={4} /><path d="M0 0 L16 -44 H-16 Z" fill="#c9a24a" /><rect x={-19} y={-300} width={38} height={14} fill="#c9a24a" /></g></svg> : null}
 		</Sea>
 	);
 };
