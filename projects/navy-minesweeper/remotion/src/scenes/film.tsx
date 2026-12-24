@@ -118,7 +118,7 @@ const sunset: Part = {
 	shots: [
 		ft(s0(50) - 20, 'seaset', {tag: ILLV}),
 		mk(s0(51), 'walk3', (d) => <Walk dur={d} no={[2020]} path={[[0, 2019]]} z={[1.05, 1.12]} />, {tag: ''}),
-		fly(s0(52) - 10, 'vizag', {tag: 'REAL SATELLITE PHOTO IN 3D · EVENING LIGHT ADDED'}),
+		fly(s0(52) - 10, 'vizag', {tag: 'SATELLITE PHOTO · OUR EVENING LIGHT'}),
 		mk(s0(53) - 16, 'kozport', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.0, 1.1]} />, cap(NAVY)),
 		mk(s0(54), 'kozport2', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.55, 1.68]} ox="62% 45%" rot={0} />, cap(NAVY)),
 		mk(s0(55), 'kozsea2', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1450} z={[1.3, 1.16]} rot={0.8} />, cap(NAVY)),
@@ -126,7 +126,7 @@ const sunset: Part = {
 		ft(s0(57), 'dusk', {tag: ILLV}),
 		mk(s0(58) - 30, 'walkno2', (d) => <Walk dur={d} no={[2020]} path={[[0, 2019]]} noAt={{2019: 30 + 12}} />, {tag: ''}),
 		mk(s0(60) - 10, 'kozsea3', (d) => <Print dur={d} src="koz_sea.jpg" ar={1.5} w={1300} z={[1.04, 1.12]} rot={-0.6} />, cap(NAVY)),
-		fly(s0(61), 'vizag', {tag: 'REAL SATELLITE PHOTO IN 3D · EVENING LIGHT ADDED', startAt: 3.2}),
+		fly(s0(61), 'vizag', {tag: 'SATELLITE PHOTO · OUR EVENING LIGHT', startAt: 3.2}),
 		mk(s0(62), 'berth', (d) => <EmptyBerth dur={d} at={rel(w0(62, 'nobody'), s0(62)) - 30} />, DR),
 	],
 	overlays: [

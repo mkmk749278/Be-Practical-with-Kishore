@@ -32,3 +32,4 @@
   gemini think like creator". Done: 26 stock clips redrawn as pen and wash (`media/drawings.tsv`), three satellite fly-overs (Hormuz, Goa, Visakhapatnam), the new sound installed (6:55 with the end card; Gemini's
   breaths and six calm tracks; `review/gemini_audio-audit.md`), sound MP3 sent to the owner. Open letter to Gemini on the whole channel: `second-opinion` (PR #84). The timing before the reflow is in `vo/opened/`.
   Next: stills check, `dr_*`/`fly_*` clips and the mix to Drive `render-media/`, r03 720p, Gemini cut-audit, the owner. Canva: its connector can't animate, and its AI images break our no-AI-image rule; not used.
+- **24 DEC ~12:00 PM IST:** Gemini's creator letter in and checked (`review/gemini_second-opinion_check.md`); 14 original drawings (`parts/drawn.tsx`), 8 painted sea views, 3 fly-overs; r03 `minesweeper_r03_720p.mp4` rendering. Next: our check, Gemini cut-audit, the owner (sound and cut both still to be approved).
