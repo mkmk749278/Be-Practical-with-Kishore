@@ -513,7 +513,7 @@ export const Ledger: React.FC<{dur: number; heads: [number, number, number]; par
 	const used = [0, 0, 0];
 	return (
 		<Sea dur={dur} z={z} ox={ox}>
-			<div style={{position: 'absolute', left: 130, top: 60, width: 1660, height: 960, background: C.paper, transform: 'rotate(-0.5deg)', boxShadow: '0 36px 90px rgba(0,0,0,0.6)', backgroundImage: `repeating-linear-gradient(transparent 0 58px, ${C.rule} 58px 60px)`}} />
+			<div style={{position: 'absolute', left: 130, top: 60, width: 1660, height: 960, background: '#beb69c', transform: 'rotate(-0.5deg)', boxShadow: '0 36px 90px rgba(0,0,0,0.6)', backgroundImage: `repeating-linear-gradient(transparent 0 58px, ${C.rule} 58px 60px)`}} />
 			<Txt at={0} x={960} y={104} align="center" text="India’s missing parts" size={96} hand color={C.pencil} />
 			{names.map((n, i) => {
 				const k = tw(f, heads[i], heads[i] + 20, 0, 1, ez.arrive);
@@ -529,7 +529,7 @@ export const Ledger: React.FC<{dur: number; heads: [number, number, number]; par
 				const k = tw(f, p.at, p.at + 16, 0, 1, ez.arrive);
 				const fl = p.flash !== undefined && f > p.flash ? 0.5 + 0.5 * Math.sin((f - p.flash) / 11) : 0;
 				return f < p.at ? null : (
-					<div key={i} style={{position: 'absolute', left: X[p.col] + 10, top: 360 + slot * 200 - (1 - k) * 70, width: 470, height: 176, opacity: k, background: '#fffdf4', borderLeft: `14px solid ${p.color ?? cols[p.col]}`, boxShadow: `0 10px 22px rgba(10,30,40,0.4)${fl ? `, 0 0 0 ${8 * fl}px ${C.red}` : ''}`, transform: `rotate(${[-1.2, 0.9, 1.1][i % 3]}deg)`}}>
+					<div key={i} style={{position: 'absolute', left: X[p.col] + 10, top: 360 + slot * 200 - (1 - k) * 70, width: 470, height: 176, opacity: k, background: '#ebe4cd', borderLeft: `14px solid ${p.color ?? cols[p.col]}`, boxShadow: `0 10px 22px rgba(10,30,40,0.4)${fl ? `, 0 0 0 ${8 * fl}px ${C.red}` : ''}`, transform: `rotate(${[-1.2, 0.9, 1.1][i % 3]}deg)`}}>
 						<div style={{position: 'absolute', left: 24, top: 22, fontFamily: F.label, fontWeight: 800, fontSize: p.name.length > 12 ? 48 : 56, color: C.pencil, whiteSpace: 'nowrap'}}>{p.name}</div>
 						<div style={{position: 'absolute', left: 26, top: 102, fontFamily: F.label, fontWeight: 700, fontSize: 37, color: C.pencilDim, whiteSpace: 'nowrap'}}>{p.sub}</div>
 					</div>
@@ -578,7 +578,7 @@ export const EndCard: React.FC<{dur: number; cardAt: number; sayAt: number}> = (
 				<div style={{fontFamily: F.serif, fontWeight: 600, fontSize: 118, color: C.ink, letterSpacing: 2, marginTop: 24}}>Be Practical with Kishore</div>
 				<div style={{fontFamily: F.label, fontWeight: 700, fontSize: 54, color: C.oursLit, letterSpacing: 10, marginTop: 12, opacity: tw(f, sayAt, sayAt + 16, 0, 1)}}>STAY PRACTICAL</div>
 			</div>
-			<div style={{position: 'absolute', left: 150, top: 200, width: 1010, height: 600, background: '#fffdf4', padding: 16, boxSizing: 'border-box', transform: `rotate(-1deg) translateY(${(1 - c) * 60}px)`, opacity: c, boxShadow: '0 30px 60px rgba(0,0,0,0.6)'}}>
+			<div style={{position: 'absolute', left: 150, top: 200, width: 1010, height: 600, background: '#ebe4cd', padding: 16, boxSizing: 'border-box', transform: `rotate(-1deg) translateY(${(1 - c) * 60}px)`, opacity: c, boxShadow: '0 30px 60px rgba(0,0,0,0.6)'}}>
 				<div style={{position: 'relative', width: '100%', height: '100%', overflow: 'hidden'}}><Clip name="kv_radar" dur={dur} grade="none" from={[1, 0, 0]} to={[1.05, 0, 0]} /></div>
 			</div>
 			<div style={{position: 'absolute', left: 1235, top: 250, width: 580, opacity: c}}>

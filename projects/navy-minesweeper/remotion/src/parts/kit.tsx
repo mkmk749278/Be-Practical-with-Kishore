@@ -240,7 +240,7 @@ export const Label: React.FC<{at: number; text: string; x: number; y: number; si
 			<div style={{display: 'inline-block', fontFamily: F.label, fontWeight: 800, fontSize: size, color, background: C.glass, padding: '4px 18px', letterSpacing: 1, whiteSpace: 'nowrap', borderLeft: `5px solid ${C.ice}`}}>{text}</div>
 			{sub ? (
 				<div>
-					<span style={{display: 'inline-block', marginTop: 6, fontFamily: F.label, fontWeight: 700, fontSize: 34, color: C.dim, background: C.glass, padding: '2px 14px', whiteSpace: 'nowrap'}}>{sub}</span>
+					<span style={{display: 'inline-block', marginTop: 6, fontFamily: F.label, fontWeight: 700, fontSize: 42, color: C.ink, background: C.glass, padding: '2px 14px', whiteSpace: 'nowrap'}}>{sub}</span>
 				</div>
 			) : null}
 		</div>

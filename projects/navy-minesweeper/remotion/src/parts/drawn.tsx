@@ -12,13 +12,13 @@ const STEEL = '#9fb4b8';
 const TEAL = '#4b8791';
 const lin = ez.lin;
 
-export const Sheet: React.FC<{dur: number; from?: [number, number, number]; to?: [number, number, number]; t?: [number, number]; children: React.ReactNode}> = ({dur, from = [1, 0, 0], to = [1.06, 0, 0], t, children}) => {
+export const Sheet: React.FC<{dur: number; from?: [number, number, number]; to?: [number, number, number]; t?: [number, number]; night?: boolean; children: React.ReactNode}> = ({dur, from = [1, 0, 0], to = [1.06, 0, 0], t, night, children}) => {
 	const f = useCurrentFrame();
 	const k = t ? tw(f, t[0], t[1], 0, 1, ez.cam) : tw(f, 0, dur, 0, 1, lin);
 	const [z, x, y] = from.map((a, i) => a + (to[i] - a) * k);
 	const drift = 1 + 0.025 * (f / dur);
 	return (
-		<AbsoluteFill style={{background: '#d8cba6', overflow: 'hidden'}}>
+		<AbsoluteFill style={{background: night ? '#0b2c39' : '#d8cba6', overflow: 'hidden', filter: night ? undefined : 'brightness(0.78)'}}>
 			<AbsoluteFill style={{transform: `scale(${z * drift}) translate(${x}px, ${y}px)`}}>
 				<svg width={1920} height={1080} style={{position: 'absolute', overflow: 'visible'}}>
 					<defs>
@@ -192,10 +192,10 @@ const Foot: React.FC<{x: number; y: number; at: number; c: string; s?: number}> 
 };
 /** "you and I": two pairs of footprints going back together */
 export const TwoWalk: React.FC<{dur: number}> = ({dur}) => (
-	<Sheet dur={dur} from={[1.08, -70, 0]} to={[1.08, 70, 0]}>
+	<Sheet night dur={dur} from={[1.08, -70, 0]} to={[1.08, 70, 0]}>
 		<Ln at={0} n={30} w={5} c={TEAL} dash="22 20" d="M-200 510H2100" />
-		{Array.from({length: 12}, (_, i) => <Foot key={i} x={1840 - i * 156} y={(i % 2 ? 330 : 420)} at={6 + i * 8} c="#b4622a" />)}
-		{Array.from({length: 12}, (_, i) => <Foot key={`b${i}`} x={1780 - i * 156} y={(i % 2 ? 610 : 700)} at={10 + i * 8} c="#2f7482" s={0.9} />)}
+		{Array.from({length: 12}, (_, i) => <Foot key={i} x={1840 - i * 156} y={(i % 2 ? 330 : 420)} at={6 + i * 8} c="#f0a03c" />)}
+		{Array.from({length: 12}, (_, i) => <Foot key={`b${i}`} x={1780 - i * 156} y={(i % 2 ? 610 : 700)} at={10 + i * 8} c="#8fc7d4" s={0.9} />)}
 	</Sheet>
 );
 
@@ -307,12 +307,12 @@ export const Mandap: React.FC<{dur: number; cardAt: number}> = ({dur, cardAt}) =
 
 /** the villain's chair: nobody in it */
 export const EmptyChair: React.FC<{dur: number}> = ({dur}) => (
-	<Sheet dur={dur} from={[1, 0, 0]} to={[1.1, 0, 10]}>
-		<Ln at={0} n={30} w={0} d="M900 90H1020L1420 860H500Z" fill="#f6e6a8" fo={0.95} />
-		<Ln at={0} n={18} w={9} d="M960 -60V40M880 100Q890 40 960 40Q1030 40 1040 100Z" fill="#38474d" fo={1} />
-		<Ln at={2} n={26} w={11} d="M800 300H1120V600H800Z" fill="#a87843" />
-		<Ln at={8} n={26} w={11} d="M770 600H1150L1190 660H730ZM750 660V860M1170 660V860M820 660V800M1100 660V800" fill="#a87843" />
+	<Sheet night dur={dur} from={[1, 0, 0]} to={[1.1, 0, 10]}>
+		<Ln c="#e9dcb8" at={0} n={30} w={0} d="M900 90H1020L1420 860H500Z" fill="#f3d98a" fo={0.34} />
+		<Ln c="#e9dcb8" at={0} n={18} w={9} d="M960 -60V40M880 100Q890 40 960 40Q1030 40 1040 100Z" fill="#5d747b" fo={1} />
+		<Ln c="#e9dcb8" at={2} n={26} w={11} d="M800 300H1120V600H800Z" fill="#a87843" />
+		<Ln c="#e9dcb8" at={8} n={26} w={11} d="M770 600H1150L1190 660H730ZM750 660V860M1170 660V860M820 660V800M1100 660V800" fill="#a87843" />
 		<Hatch x={830} y={330} w={210} h={240} at={14} gap={24} k={0.2} />
-		<Ln at={10} n={24} w={6} d="M560 862H1360" />
+		<Ln c="#e9dcb8" at={10} n={24} w={6} d="M560 862H1360" />
 	</Sheet>
 );

@@ -3,7 +3,7 @@
 export const C = {
 	night: '#03141c',
 	desk: '#0b3140',
-	paper: '#ece8d8',
+	paper: '#d3ccb4',
 	paperDim: '#d6d2be',
 	pencil: '#14252d',
 	pencilDim: '#4a5b60',

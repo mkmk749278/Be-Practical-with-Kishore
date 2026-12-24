@@ -8,7 +8,7 @@ import {BucketSketch, Compass, EmptyBerth, EmptyChair, EmptyFolder, KeyBoard, Ki
 import {fly, ft, ILLV, lab, mk, rel} from './common';
 
 // navy-minesweeper, sentence by sentence (ids as in vo/timing.json, 0-based).
-const low = (at: number, text: string, sub?: string, color: string = C.ink) => <Label at={at} text={text} sub={sub} x={190} y={sub ? 715 : 745} size={66} color={color} />;
+const low = (at: number, text: string, sub?: string, color: string = C.ink) => <Label at={at} text={text} sub={sub} x={190} y={sub ? 700 : 745} size={66} color={color} />;
 const o = (from: number, to: number, el: React.ReactNode): Overlay => lab(from, to, `o${from}`, el);
 const NAVY = 'PHOTO: INDIAN NAVY · GODL-INDIA';
 const GSLP = 'PHOTO: GOA SHIPYARD, ANNUAL REPORT 2025-26';
@@ -66,7 +66,7 @@ const plastic: Part = {
 	shots: [
 		mk(s0(25) - 14, 'weldseam', (d) => <Weld dur={d} />, DR),
 		mk(s0(26) - 14, 'compass', (d) => <Compass dur={d} />, DR),
-		ft(s0(27) + 4, 'hero_kadhai'), // real time: the kadhai comes on "bring", the needle swings on "turn"
+		ft(s0(27) + 4, 'hero_kadhai', {hard: true}), // real time: the kadhai comes on "bring", the needle swings on "turn"
 		mk(s0(31), 'inside', (d) => <MagMine dur={d} kind="inside" labelAt={rel(w0(31, 'explosive'), s0(31))} />),
 		mk(s0(32) - 20, 'steel', (d) => <MagMine dur={d} kind="steel" boomAt={rel(w0(32, 'ordinary'), s0(32) - 20)} />),
 		mk(s0(33), 'plastic', (d) => <MagMine dur={d} kind="plastic" />),
@@ -117,7 +117,6 @@ const back: Part = {
 const sunset: Part = {
 	shots: [
 		ft(s0(50) - 20, 'seaset', {tag: ILLV}),
-		mk(s0(51), 'walk3', (d) => <Walk dur={d} no={[2020]} path={[[0, 2019]]} z={[1.05, 1.12]} />, {tag: ''}),
 		fly(s0(52) - 10, 'vizag', {tag: 'SATELLITE PHOTO · OUR EVENING LIGHT'}),
 		mk(s0(53) - 16, 'kozport', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.0, 1.1]} />, cap(NAVY)),
 		mk(s0(54), 'kozport2', (d) => <Print dur={d} src="koz_port.jpg" ar={1.749} w={1560} z={[1.55, 1.68]} ox="62% 45%" rot={0} />, cap(NAVY)),
@@ -130,7 +129,7 @@ const sunset: Part = {
 		mk(s0(62), 'berth', (d) => <EmptyBerth dur={d} at={rel(w0(62, 'nobody'), s0(62)) - 30} />, DR),
 	],
 	overlays: [
-		o(s0(51), s0(52) - 6, <Label at={s0(51)} text="APRIL" x={960} y={690} size={84} align="center" color={C.oursLit} />),
+		o(s0(51), s0(52) - 6, low(s0(51), 'APRIL 2019', undefined, C.oursLit)),
 		o(s0(52), s0(53) - 22, <Place at={s0(52)} text="Visakhapatnam" sub="13 APRIL 2019" scrim />),
 		o(w0(53, 'last'), s0(54) - 6, <Label at={w0(53, 'last')} text="INS KOZHIKODE · INDIA’S LAST MINESWEEPER" x={960} y={765} size={56} align="center" />),
 		o(w0(54, 'Commodore'), s0(55) - 6, <Label at={w0(54, 'Commodore')} text="COMMODORE SAMIR ADVANI (RETD.)" sub="her first captain · a guest that evening" x={190} y={745} size={60} />),
@@ -140,9 +139,10 @@ const sunset: Part = {
 };
 
 const dA = s0(65);
+const W4 = w0(64, 'twenty') - 74; // already walking when we see it
 const deal: Part = {
 	shots: [
-		mk(s0(63) - 34, 'walk4', (d) => <Walk dur={d} no={[2020, 2019]} path={[[40, 2019], [rel(w0(64, 'twenty'), s0(63) - 34), 2018]]} />, {tag: ''}),
+		mk(W4, 'walk4', (d) => <Walk dur={d} no={[2020, 2019]} path={[[0, 2019], [rel(w0(64, 'twenty'), W4), 2018]]} />, {tag: ''}),
 		mk(dA, 'deal1', (d) => <Deal dur={d} rows={[{side: 0, at: rel(w0(65, 'twelve'), dA), big: '12 ships'}, {side: 0, at: rel(w0(65, 'learn'), dA), big: 'the know-how', sub: 'how to make them itself'}]} />, {tag: ''}),
 		ft(s0(66), 'busan2', {tag: ILLV}),
 		mk(s0(67), 'deal2', (d) => <Deal dur={d} rows={[{side: 0, at: 0, big: '12 ships'}, {side: 0, at: 0, big: 'the know-how', sub: 'how to make them itself'}, {side: 1, at: rel(w0(67, 'billion'), s0(67)), big: '$1 billion+', sub: 'for design and know-how', color: C.theirs}, {side: 1, at: rel(w0(68, 'rights'), s0(67)) - 14, big: 'No to the rights terms', color: C.red}]} />, {tag: 'AS TOLD BY AN INDIAN OFFICIAL'}),
@@ -176,14 +176,13 @@ const paper: Part = {
 
 const crack: Part = {
 	shots: [
-		mk(s0(86) - 40, 'walk8', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} path={[[30, 2017], [rel(w0(87, 'twenty'), s0(86) - 40), 2010]]} />, {tag: ''}),
+		mk(s0(86) - 40, 'walk8', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} noAt={{2014: 14}} path={[[30, 2014], [rel(w0(87, 'twenty'), s0(86) - 40), 2010]]} />, {tag: ''}),
 		mk(s0(88) - 16, 'sc40', (d) => <Doc dur={d} k="sc40" ats={[rel(w0(88, 'sanctions'), s0(88) - 16), rel(w0(88, 'build'), s0(88) - 16) - 30]} from={[0.5, 0.45, 1300]} to={[0.54, 0.545, 2300]} />, cap('PARLIAMENT: DEFENCE COMMITTEE, 40TH REPORT')),
 		mk(s0(89), 'hallship', (d) => <HallShip dur={d} hallAt={0} shipAt={rel(w0(89, 'ships'), s0(89))} hall="THE HALL" hallSub="₹400 crore sanctioned" ship="THE SHIPS" shipSub="a tender, and talks" noAt={rel(w0(90, 'no signed'), s0(89))} />),
-		mk(s0(91) - 18, 'walk9', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} path={[[0, 2010]]} here={2010} z={[1.04, 1.12]} />, {tag: ''}),
 		mk(s0(92) - 14, 'mandap', (d) => <Mandap dur={d} cardAt={rel(w0(92, 'other family'), s0(92) - 14) - 10} />, DR),
 		ft(s0(93) - 20, 'nn_out', {tag: ILLV + ' · A FOREIGN YARD'}),
 		ft(s0(94), 'el_lay2', {tag: ILLV}),
-		mk(s0(95) - 14, 'walk10', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} path={[[0, 2010]]} here={2010} z={[1, 1.1]} />, {tag: ''}),
+		mk(s0(95) - 14, 'walk10', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017, 2014]} path={[[0, 2010]]} here={2010} z={[1, 1.1]} />, {tag: ''}),
 		mk(s0(97), 'chair', (d) => <EmptyChair dur={d} />, DR),
 	],
 	overlays: [
@@ -202,7 +201,7 @@ const forward: Part = {
 	shots: [
 		mk(s0(98), 'hallship2', (d) => <HallShip dur={d} hallAt={rel(w0(98, 'money'), s0(98))} shipAt={rel(s0(99), s0(98))} hall="A BUILDING" hallSub="the part we knew" ship="THE HULL" shipSub="the part we didn’t" />),
 		ft(w0(99, 'how') - 8, 'el_roll2', {tag: ILLV}),
-		mk(s0(100) - 40, 'walkfwd', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017]} here={2023} path={[[40, 2010], [rel(w0(100, 'this is'), s0(100) - 40) + 30, 2023]]} />, {tag: ''}),
+		mk(s0(100) - 40, 'walkfwd', (d) => <Walk dur={d} no={[2020, 2019, 2018, 2017, 2014]} here={2023} path={[[40, 2010], [rel(w0(100, 'this is'), s0(100) - 40) + 30, 2023]]} />, {tag: ''}),
 		mk(s0(101) - 14, 'rfi1', (d) => <Doc dur={d} k="rfi1" ats={[rel(w0(101, 'asked'), s0(101)), rel(w0(101, 'twelve'), s0(101))]} from={[0.5, 0.42, 1200]} to={[0.5, 0.12, 2000]} move={[30, 330]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),
 		ft(s0(102), 'hero_layers', {startAt: 3}),
 		mk(s0(103) - 26, 'rfi10', (d) => <Doc dur={d} k="rfi10" ats={[rel(s0(103), s0(103) - 26) + 8, 9999]} from={[0.5, 0.42, 1500]} to={[0.5, 0.34, 1900]} />, cap('INDIAN NAVY, REQUEST FOR INFORMATION, 2023')),

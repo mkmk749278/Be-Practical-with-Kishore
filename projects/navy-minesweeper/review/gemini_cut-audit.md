@@ -1,185 +1,212 @@
 ---
 
-## repo: Be-Practical-with-Kishore slug: navy-minesweeper task_type: cut-audit issue: 84 verdict: FIX completed_ist: 2026-12-23 16:17 IST
+## repo: Be-Practical-with-Kishore slug: navy-minesweeper task_type: cut-audit version: r03 issue: 84 verdict: needs-polish completed_ist: 2026-12-24 12:31 IST
 
-# Cut Audit: India's Navy Has 0 Minesweepers. How? (`navy-minesweeper`)
+# Cut Audit — *India's Navy Has 0 Minesweepers. How?* (r03, 6:55)
 
-**Verdict: FIX** (targeted picture and picture-timing polish pass before 4K60 master render; **no changes to locked words, voiceover, or overall audio mix**).
-
-All files opened and inspected in full:
-
-- **First viewing:** `whole_360p.mp4` (7:30, start to end with sound) + `sound_full.mp3` (450.02 s, measured -14.5 LUFS in MP3 / -14.1 LUFS master, LRA 3.9 LU, true peak -1.7 dBFS, 0 dead silences).
-- **Second viewing:** `part_1_from_0000.mp4` through `part_10_from_0644.mp4` (all 10 sharp 720p segments) cross-checked against `captions.en.srt` and `claims.csv`. All timestamps below are in **film time**.
+**Verdict:** `needs-polish` — The writing, voice, detective structure, and emotional fairness already hold a 67-year-old family-TV viewer all the way to 6:55. What holds r03 back from a clean release is one real continuity bug on the year timeline (`04:09`), brightness flashes from ~31 dark-to-bright paper cuts in a dim living room, a few redundant year-card pops, lower-third sub-captions sitting in YouTube's bottom-20% subtitle band at <30px, three lingering-text crossfades, and a music bed that never takes a single breath for 6 minutes 55 seconds.
 
 ---
 
-## 1. First Viewing — Three Viewers (One at a Time)
+## Direct Answers to the Four Core Questions
 
-### Score Summary (Hard Marks / 10)
+### (a) Does it flow, or does any place still feel like a cut?
 
-| Viewer | Setting | Would Leave At | Clarity | Flow | Feeling | Satisfaction | Time Well Spent? |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **Rajan (67)** | Family TV, living room | Stays to end (closest drift: **03:41–03:45** on static Kangnam card) | **8** | **7** | **8** | **8** | **Yes** — would watch another tonight; after fixes, close to 9 |
-| **Meena (58)** | Living room with English subtitles ON | **02:40** or **03:09** (subtitle collisions + Goa church confusion in Vizag; stays if not for friction) | **7** | **7** | **8** | **7** | **Mostly yes** — strong story, but YouTube subtitles will cover bottom-20% labels and sub-lines |
-| **Arun (34)** | Phone in bed | **03:36** (spots vinyl records as "files" + slow notebook card hold 03:28–03:45) | **8** | **7** | **7** | **8** | **Yes** — respects the honesty and the 2023 steel-mothership twist |
+Mostly it flows well — the narration cadence and music melts carry you smoothly from chapter to chapter. **Five specific spots still feel like a mechanical cut or seam:**
 
----
+1. **`04:09–04:12` (continuity jolt):** We already moved from `2017` to `2014` at `03:51` and spent 18 seconds in 2014 (Defence Minister + hot milk/buttermilk). Then at `04:09`, the timeline jumps *back* to `2017` crossed out, skips over `2014`, and lands on `2010`. That feels like a broken splice.
+2. **`01:56–02:00` (whiplash flash):** Dark-blue `2023` cuts to bright-cream footprints for barely 2 seconds (`01:57.5–01:59.5`) and snaps right back to dark-blue `2020`.
+3. **`04:42–04:45` (whiplash flash):** Dark-blue `2010 LOST HERE` flashes to bright-cream empty chair under a lamp for 1.75 seconds (`04:43.2–04:45.0`) and snaps right back to dark-blue `A BUILDING`.
+4. **`01:14–01:16` (style-seam ghost):** The flat 2D top-down ink compass crossfades directly over the angled 3D brass compass on a dark wood table (`motion_slow.mp4` at `01:15.400`). Because their perspectives and brightness don't match, the dissolve looks muddy and "two different shows stitched together."
+5. **`00:18.9`, `02:30.0`, and `06:44.0` (lingering text across transitions):** `INDIA'S NAVY 0` lingers over the incoming Goa satellite shot (`00:18.933`), `APRIL` lingers over the Visakhapatnam coast (`02:30.033`), and the `SUBSCRIBE` bar lingers over the end-card fade (`06:44`).
 
-### Viewer 1: Rajan (67, Family TV)
+### (b) Do ink drawings, satellite flights, dark-blue year cards, and real footage feel like one film by one hand?
 
-- **0:10:** Hooked. The underwater seabed mine with no horns and the ship passing overhead immediately makes sense on a big TV.
-- **0:30:** Intrigued — "We have the hall, where's the ship?" is a crisp riddle. Slightly jarred for half a second when `WHERE'S THE SHIP?` lingers onto the roadside snack vendor.
-- **1:00:** Impressed. The 90% cooking gas map and "Months. And that's America" earn real respect; no sensationalism.
-- **Chapter 1 — Hull physics (1:14–1:57):** Loves the iron kadhai + compass test (1:20–1:30); calls it the clearest explanation of a magnetic mine he has seen. Mildly notices the jalebi kadhai clip repeated from 1:02 to 1:18.
-- **Chapter 2 — Walk back: July 2020, Goa (1:58–2:32):** Briefly blinks at 2:04–2:09 when the year wheel rolls down to `2019` and then jumps back to `2023 → 2020`. Appreciates the fair treatment of Goa Shipyard (`₹13,000 crore+` orders) and the highlighted annual report line.
-- **Chapter 3 — April 2019, INS Kozhikode (2:32–3:15):** Genuinely moved by Commodore Samir Advani at Visakhapatnam. Then frowns at **3:09** when the white Goa church reappears during "Everybody knew this evening was coming."
-- **Chapter 4 — January 2018, Kangnam (3:15–3:56):** Understands the \$1B + rights deadlock, likes "I looked for the company's side and couldn't find it." Attention dips slightly during the long static hold on the two-column notebook card (3:39–3:45).
-- **Chapter 5 — 2017 & 2014 Hesitation (3:56–4:29):** Smiles at the hot milk / buttermilk proverb. Appreciates the real Parliament report scan.
-- **Chapter 6 — October 2010, Marriage Hall (4:29–5:18):** Nods hard at "booked the marriage hall, other family hadn't said yes." Assumes the grey ship rolling out of a hall at **4:51** is Goa Shipyard (because it isn't labelled foreign).
-- **Chapter 7 — 2023 Surprise (5:18–6:15):** Big payoff. The 60 m amber outline morphing into the 87 m cyan outline inside the Goa hall (6:10–6:15) makes him sit up.
-- **Chapter 8 — What's Next & Closing (6:15–7:30):** Likes "nobody's son or daughter has to sail over the mine" and the honest "I don't know."
-- **Exact second he would leave:** Would **stay to the end**; closest drift is **03:41–03:45** (16 s spent mostly on a static notebook card).
-- **Time well spent?** Yes. Respectful, fair to the Navy and shipyard, zero shouting.
-- **Scores:** Clarity **8** · Flow **7** · Feeling **8** · Satisfaction **8**.
+**Close, not quite yet.** In practice, r03 has **five** visual hands, not four:
 
-### Viewer 2: Meena (58, Watching with English Subtitles ON)
+- **Works beautifully together:** The dark-teal nautical chart world (year cards, 2D naval diagrams, 60m vs 87m scale comparison, top-down minefield), the 3D satellite flights (Goa, Hormuz, Visakhapatnam — genuinely cinema-grade), and the real naval footage/documents/photos feel like one authoritative documentary.
+- **Where the seam shows:**
+  1. **Bright cream ink drawings** (cooking pot, welding, compass, pink bucket, keys, footprints, hot milk/buttermilk, marriage hall, empty chair, steel bow) are charming and culturally warm, *but* their bright `#e8dfc8` parchment paper clashes in luminance against the `#0c2838` dark-teal chart world. Tinting the paper 25–30% warmer/darker (aged sepia-parchment or dusk cream, ~125–135 mean luma instead of 175–190) would immediately unify them with the rest of the film.
+  2. **"DRAWN FROM FOOTAGE" watercolor-rotoscope clips** (`00:16`, `00:47`, `00:59`, `01:09`, `02:27`, `02:47`, `03:10`, `05:49`, `06:34`) look like a software filter compared to the crisp hand-drawn ink pieces, with faint halftone boiling in the clouds (`01:00`). They are passable on a phone, slightly noticeably filtered on a 55" TV.
+  3. **3D CGI illustrations** (mines `00:00–00:12`, Goa hall `00:21`, compass+kadhai `01:15`, fiberglass mold `01:41`, Tejas radar `06:20`) look clean on their own, especially the Goa hall wireframe morph at `05:41`, but cutting directly between a 2D ink drawing and a 3D CGI render (`01:14→01:15`, `01:35→01:36`) exposes the hand-change.
 
-- **0:10:** Clear and calm; the underwater illustration makes the difference between horned and seabed mines effortless to follow.
-- **0:30:** Good connection to her kitchen ("what's under your cooking pot"). However, at **0:21**, the small `Goa` label at bottom-left is buried behind her subtitles.
-- **1:00:** Follows the Strait of Hormuz map cleanly (90% is big and readable), though the tiny sub-lines (`this one is Australia's`, `its claim`, `on at least one of those stories`, `its own account`) sit directly behind her bottom-20% subtitle bar.
-- **Chapter 1 — Hull physics (1:14–1:57):** Really enjoys the kadhai + compass demo. The `60 METRES LONG` sub-line (`the Goa ship's plan · the hull shown is a yacht`) at 1:49 is obscured by captions.
-- **Chapter 2 — Walk back: July 2020 (1:58–2:32):** Tracks the video-call hall opening nicely. Notices `₹11,257 CRORE+` flashing briefly at 2:24 while subtitles say "thirteen thousand crore."
-- **Chapter 3 — April 2019, INS Kozhikode (2:32–3:15):** At **2:40**, `Visakhapatnam / 13 APRIL 2019` sits right in the subtitle zone and has low contrast over the hazy coastline. Then at **3:09**, seeing the Goa church again makes her wonder if the story moved back to Goa.
-- **Chapter 4 — January 2018 (3:15–3:56):** Reads the two-column card easily, though the sub-line `the only company left at the table` at 3:26 collides with captions.
-- **Chapter 5 — 2017 & 2014 (3:56–4:29):** At **4:19–4:22**, the white italic proverb on the pale milk background collides with her subtitles and washes out.
-- **Chapter 6 — October 2010 (4:29–5:18):** Marriage-hall analogy lands immediately; she smiles at the marigold garland and wedding hands.
-- **Chapter 7 — 2023 Surprise (5:18–6:15):** Very clear visual comparison (`60 m / 800 t` vs `87 m / 2,800 t` at 5:36–5:41) and loves the unmanned-boat diagram (5:53–5:58).
-- **Chapter 8 — What's Next & Closing (6:15–7:30):** Feels a brief drag across the three back-to-back text/document cards (6:21–6:37), then warms right back up at "nobody's son or daughter" (6:41).
-- **Exact second she would leave:** Highest friction at **03:09** (disoriented by Goa church in Vizag + accumulated subtitle-zone collisions on lower-thirds and 02:40 date card). If she pushes past 03:15, she finishes the film.
-- **Time well spent?** Yes, once the subtitle-zone overlaps are raised.
-- **Scores:** Clarity **7** · Flow **7** · Feeling **8** · Satisfaction **7**.
+### (c) ~30 cuts from dark blue to bright paper or back: does that hurt the eye in a dark room, or give life?
 
-### Viewer 3: Arun (34, Phone in Bed)
+**In a dark living room on a 55" TV, it hurts more than it helps.** Measuring luma across the cut confirms **31 dark↔bright swings of ≥75 luma points (0–255 scale) within 0.75s**, with the sharpest punches exceeding **+120 / -135 points** (`01:57.5`, `01:59.5`, `03:51.2`, `04:25.7`, `04:45.0`, `06:30.0`).
 
-- **0:10:** Clean hook; respects that the seabed mine visual immediately proves mines aren't just WWII horned balls.
-- **0:30:** Good pacing; notices `WHERE'S THE SHIP?` bleeding onto the street-food shot at 0:30.
-- **1:00:** Sharp geopolitical hook (Hormuz + US Navy months clearing mines). Notices the Australian Navy credit (`DEFENCE AUSTRALIA`) at **0:58** right when the voice says "America."
-- **Chapter 1 — Hull physics (1:14–1:57):** Likes the 3D kadhai/compass and Elan Yachts GRP layup. Instantly spots the duplicate jalebi clip (1:02 and 1:18) and finds the blue vector bucket (1:43) slightly clip-art compared to the rest.
-- **Chapter 2 — Walk back: July 2020 (1:58–2:32):** Immediately catches the year wheel preview going `2026 → 2023 → 2020 → 2019` (2:01–2:05) and then resetting to `2023 → 2020` (2:08–2:09).
-- **Chapter 3 — April 2019 (2:32–3:15):** Respects the real `M71` photos, notices the barefoot sunny-beach clip (2:37) clashes with Visakhapatnam sunset, and catches the Goa church repeat at **3:09**.
-- **Chapter 4 — January 2018 (3:15–3:56):** At **3:36**, immediately recognizes the B-roll as **vinyl LP records in a record store** (with a `G` divider tab) — breaks immersion right before a long 6-second static hold on the Kangnam notebook card (3:39–3:45).
-- **Chapter 5 — 2017 & 2014 (3:56–4:29):** Spots the same vinyl-record clip again at **4:06**! Likes the real Parliament committee PDF highlight.
-- **Chapter 6 — October 2010 (4:29–5:18):** Strong argument ("we'd booked the marriage hall"). Spots that **4:51** is a European naval yard (`VIDEO: NAVAL NEWS`) without a foreign label.
-- **Chapter 7 — 2023 Surprise (5:18–6:15):** Best minute of the film for him. Real RFI PDF (`DMR 249A Steel`, `87 m`, `2,800 t`), Dutch `M840` *Vlissingen*, and the 60 m → 87 m morph inside the Goa hall.
-- **Chapter 8 — What's Next & Closing (6:15–7:30):** Slight drag on the 16-second card run (6:21–6:37). Notices the unlabelled Dutch ship on the subscribe CTA (7:15).
-- **Exact second he would leave:** **03:36–03:45** (vinyl record store B-roll + 13 s of static Kangnam notebook card). If he stays past 03:56, the 2010 payoff and 2023 steel-mothership twist lock him in to the end.
-- **Time well spent?** Yes — rare Indian defence video that actually opens the 115-page RFI and doesn't yell.
-- **Scores:** Clarity **8** · Flow **7** · Feeling **7** · Satisfaction **8**.
+- **Where brightness gives life:** Chapter-turn moments where you *stay* in the bright paper world for 5–8 seconds (the cooking pot at `00:28`, the hot-milk/buttermilk proverb at `04:00`, the marriage hall at `04:26`).
+- **Where it stabs the eye:** Quick 1.5–2.5 second bright-paper inserts sandwiched between two dark-blue cards (`01:57` footprints, `04:43` empty chair, `01:36` pink bucket, `01:14` drawn compass, `06:30` missing-parts board). Lowering the cream-paper luminance by ~25% and using a 0.30s soft dip/vignette on dark↔bright cuts turns the flash into a comfortable turn of a page.
+
+### (d) Year cards return many times: a thread, or too much?
+
+**Good thread, about 4 visits too many.** The year card appears **14 times** between `01:53` and `04:58`:
+
+- `01:53` (2026→2023), `01:59` (2023→2020), `02:09` (2020 crossed out), `02:23` (2020→2019), `02:29` (2019 APRIL), `02:51` (2019 crossed out), `03:02` (2019→2018 JAN), `03:30` (2018 crossed out), `03:40` (2018→2017), `03:51` (2017→2014), `04:10` (2017 crossed out → 2010 OCT — bug), `04:25` (2010 orange), `04:37` (2010 orange LOST HERE), `04:54` (2010 → fast-forward → 2023).
+- **The verdict:** Keep the *one* step-back card per chapter (`2020`, `2019`, `2018`, `2017`, `2014`, `2010`, and the forward sweep to `2023`). **Cut the redundant mid-chapter pop-backs** — specifically `02:29` (`2019 APRIL` popping back 5 seconds after `2019` just appeared, interrupting the sunset mood before Visakhapatnam — Visakhapatnam already says `13 APRIL 2019` on screen!), `03:02` (showing crossed-out `2019` a second time right after `02:51`), `04:25` (brief 1-second flash of orange `2010` right before the marriage hall when `2010 LOST HERE` comes back 12 seconds later), and `04:54` (start the forward sweep from `2010` cleanly without lingering on white `2010` first). Cutting those 3–4 repeats keeps the detective thread crisp instead of tic-like.
 
 ---
 
-## 2. Picture, Music & Creator Continuity (vs. Tejas Radar Film)
+## Ear-and-Eye Audit (`be-practical-ear-and-eye`)
 
-- **What picture added:** The real primary-source PDF scans with animated yellow highlights (GSL Annual Report p. 86 & p. 87, Parliament 25th & 40th Reports, 2023 Navy RFI), the 3D kadhai + compass demo (1:20), the 60 m vs 87 m scale comparison (5:36), and the morphing hull inside the Goa hall (6:10) give the film genuine investigative authority — it feels like someone who actually read the papers and built visual proof.
-- **What picture took away:** A handful of mismatched stock/B-roll choices (vinyl records for government files at 3:36/4:06, the Goa church reappearing in Visakhapatnam at 3:09, sunny barefoot beach feet at 2:37, duplicate jalebi clip at 1:02/1:18, and 3 unlabelled foreign ship/yard clips) briefly break the documentary illusion.
-- **What music added:** The score does real emotional work without overpowering the voice. The shift to warm strings for `INS Kozhikode`'s sunset (2:38–3:15), the measured pulse for the 2018 talks (3:17–3:56), the reflective piano for 2010's "no one villain" (4:29–5:17), and the forward lift at 2023 (5:19–6:15) make it feel like a composed film rather than background wallpaper.
-- **Does it feel like the same creator as the Tejas radar film (`xsnK2nqPmI0`)?** **Yes — unmistakably the same man, while still feeling fresh in shape.** The calm elder-brother tone, honest disclaimers (`AS TOLD BY AN INDIAN OFFICIAL`, `WHAT HE SAID, IN OUR WORDS`, `our reading, not a verdict`), tactile paper/document aesthetic, and the `India's missing parts` board (7:03) tie cleanly to the Tejas radar film, while the reverse-chronology "lost keys" spine, year wheel, and everyday Indian metaphors (kadhai, hot milk/buttermilk, marriage hall) keep it distinct rather than templated.
+### Pass 1 — First Pass as Rajan (67, Family TV, No Script / No Numbers)
 
----
+I sat down with my evening tea, and the first 30 seconds grabbed me immediately — the underwater mine with horns, then the quiet cylinder lying on the seabed, then *"India's Navy doesn't have even one"*, and then the huge empty hall in Goa. The cooking-gas connection made me sit up; I hadn't linked minesweepers to my kitchen cylinder. The compass and iron kadhai explanation was crystal clear — I could explain it to my grandson tomorrow.
 
-## 3. Does the Walk Back Through the Years Stay Clear?
+Walking backwards year by year felt like a good detective story, and I appreciated that the narrator wasn't shouting or blaming anyone lazily. The Visakhapatnam sunset for INS Kozhikode and her first captain returning after 30 years genuinely moved me. The marriage-hall line made me smile and nod — every Indian parent understands that instantly. And the 2023 twist ("we waited so long for the ship that the ship itself changed" — steel ship staying outside, sending robots so nobody's son or daughter sails over a mine) felt like a real discovery, not recycled news.
 
-Mostly **yes** — the year wheel with footsteps and red strike-throughs (`2020✗ → 2019✗ → 2018✗ → 2017✗ → 2014 → 2010 [gold] → 2023 [gold]`) is an excellent orientation device. **Two exact spots cause momentary confusion:**
+What bothered my eyes in a dim room: every few minutes the dark blue screen suddenly flashed bright cream-white for two seconds (especially the footprints and the empty chair) and jumped straight back to dark blue. And around 2014–2010, I briefly got confused when `2017` popped up again with a red line through it after we had already talked about 2014. On the couch, a couple of the tiny white lines under the big labels (like "the gear shown is American" or "its own account") were too small to read comfortably. Still, I watched every second to the end and I'd click the Tejas radar video next.
 
-1. **02:04–02:09:** During *"You walk backwards, one year at a time, until you find where you lost them"*, the wheel scrolls all the way down to **`2019`** (02:04–02:05), cuts to feet on sand (02:06–02:07), and then at **02:08–02:09** jumps *back up* to **`2023 → 2020`** for *"July, twenty twenty"*. Viewers briefly wonder why `2020` is appearing after `2019`.
-2. **03:09–03:10:** In the middle of the April 2019 Visakhapatnam chapter, cutting back to the exact **Goa church** clip from 00:20 makes viewers momentarily think the location jumped back to Goa.
+### Pass 2 — Ear Pass (Eyes Closed, `sound_full.mp3`)
 
-Every other year jump (`2020 → 2019` at 2:32, `2019 → 2018` at 3:17, `2018 → 2017` at 3:56, `2017 → 2014` at 4:08, `2017 → 2010` at 4:29, `2010 → 2023` at 5:19) is crystal clear.
+- **Voice:** Warm, unhurried, trustworthy. Restoring natural breaths worked wonders — it sounds like a thoughtful man across the dining table, not a stitched AI voice. Enunciation of Indian names (*Visakhapatnam*, *INS Kozhikode*, *Commodore Samir Advani*, *kadhai*) and pauses before punchlines (*"None."*, *"Months. And that's America."*, *"It isn't."*, *"Nobody sank it. We'd only booked the hall."*) are very well judged.
+- **Music:** Clean, tasteful piano-and-strings underscore that melts smoothly between sections with zero harsh music edits, and stays politely tucked under the voice (`-14.61 LUFS` integrated, `-2.32 dBTP` true peak, `3.0 LU` LRA).
+- **The one ear flaw:** **Zero true silence or musical breath in 6 minutes 55 seconds** (confirmed afterward: 0 silences below -40 dB for ≥0.5s). Because the soft piano keeps playing evenly underneath *every* beat, four huge emotional/dramatic lines don't hit as hard as they could:
+  1. `00:17` — *"And India's Navy doesn't have even one."* (A 1.2s drop to near-silence / faint ocean swell would make "0" land like a bell.)
+  2. `02:49` — *"...to see her flag come down."* (Let the music hold on a single bare note or fade out for 1.5s before `2019` is crossed out.)
+  3. `05:44` — *"We waited so long for the ship that the ship itself changed."* (Let the strings swell gently, then drop out for 1 second before *"So will that hall in Goa ever get its ship?"*.)
+  4. `06:36` — *"Nobody sank it. We'd only booked the hall."* (Pull the piano out for 1.5s on *"Nobody sank it"*, then bring it back softly on *"Subscribe..."*.)
 
----
+### Pass 3 — Eye Pass (Sound Off, Then With Sound + `motion_slow.mp4`)
 
-## 4. Second Viewing — Word-to-Picture Lock, Drift (>100 ms) & Accuracy
+- **Sound-off comprehension:** Very strong! Even muted, you can follow ~80% of the story purely from the visuals: horned mine vs seabed mine → 0 ships → empty Goa hall → cooking pot → 90% Hormuz → compass + kadhai → magnetic mine → glass fibre → walking backwards 2020→2019→2018→2017→2014→2010 → marriage hall → 2023 87m steel ship staying outside minefield → Goa hall hull morph → missing-parts board.
+- **`motion_slow.mp4` (8× slowed) findings:**
+  - **Smooth & clean:** Seabed mine caustic drift (`00:08.95–10.08`), cooking-pot steam/flame (`00:29.90–31.01`), Hormuz satellite glide (`00:42.63–43.75`), keys ink draw-on (`01:50.45–51.58`), hot milk steam (`04:02.40–03.53`), steel ship bow (`05:21.45–22.58`), Tejas radar push-in (`06:22.48–23.48`). No frame-rate judder or choppy easing.
+  - **Caught in 8× slow motion:**
+    - `00:18.933`: `INDIA'S NAVY 0` dark box stays visible over the Goa satellite map during the crossfade.
+    - `01:00.28–01:01.28`: Halftone sky blotches on the rotoscoped LNG ship subtly boil/flicker.
+    - `01:15.400`: Flat 2D ink compass ghosts awkwardly over the angled 3D brass compass during the crossfade.
+    - `02:24.500`: `2019` white digits stay semi-opaque over INS Kozhikode for ~0.2s.
+    - `02:30.033`: `APRIL` orange-bar badge lingers over Visakhapatnam coastline after `2019` has faded.
 
-- **Real people & factual integrity (`claims.csv`):** **PASS.** No picture contradicts the spoken facts or makes a real person (Commodore Samir Advani, the 2014 Defence Minister, the unnamed 2018 official, or Goa Shipyard) look as if they said or did something they did not. All attributions (`its claim`, `on at least one of those stories`, `its own account`, `AS TOLD BY AN INDIAN OFFICIAL`, `WHAT HE SAID, IN OUR WORDS`, `our reading, not a verdict`, `OUR CALCULATION · DRAWN TO ONE SCALE`) match `claims.csv` faithfully.
-- **Timing drift (>100 ms) & lingering graphics:**
-  - **00:30.0–00:30.7:** `WHERE'S THE SHIP?` bleeds ~600–700 ms past the hard cut from the Goa hall onto the roadside snack vendor.
-  - **00:38.0–00:38.7:** Counter reads `80%` while the voice says *"ninety percent"*, only landing on `90%` ~500 ms late.
-  - **01:14.0–01:14.6:** `INDIA: 0` bleeds ~500–600 ms past the cut from the sea onto the welder clip.
-  - **02:23.5–02:24.8:** Counter sits on `₹11,257 CRORE+` during *"thirteen thousand crore"*, only hitting `₹13,000 CRORE+` after the cut at 02:25.
-  - **03:06.0–03:06.8:** Counter sits on `2 YEARS OF SERVICE` during *"Thirty years"*, only reaching `30` at 03:07.
-- **Picture-to-voice mismatches:**
-  - **00:58–00:59:** Shows an **Australian** diver (`VIDEO: DEFENCE AUSTRALIA`) right under *"Months. And that's America."*
-  - **01:02–01:05 & 01:18–01:19:** Exact same street-side jalebi kadhai clip used twice 14 seconds apart; at 01:02 it does not illustrate *"Your cylinder kept coming because India bought from more countries."*
-  - **02:37–02:38:** Sunny midday barefoot beach clip (reused from 02:06) clashes with *"Come and stand here with me. April, twenty nineteen. Visakhapatnam, just at sunset."*
-  - **03:09–03:10:** Goa church clip (from 00:20) used inside the Visakhapatnam chapter.
-  - **03:36–03:38 & 04:06–04:07:** Hands flipping through **vinyl LP records** (`G` divider tab visible) used twice to represent searching company statements / government files.
+### Pass 4 — Cause & Cure (Most Harmful First) + 10 Best Seconds
 
----
+2. **Timeline continuity error (`04:09–04:12`) — HIGH:** *Cause:* The 2017→2010 transition clip wasn't updated after 2014 was inserted, so `2017` returns and gets crossed out after we've already been in 2014. *Cure:* Cross out `2014` at `04:09` and scroll directly `2014 → 2010 OCTOBER`.
+3. **Dark↔Bright luminance flashes (31 swings ≥75 luma) — HIGH:** *Cause:* Ink-on-paper scenes sit at ~175–190 mean luma while dark-teal chart cards sit at ~50–60. *Cure:* Dim all cream-paper backgrounds by ~25% (warm dusk parchment, target ~125–135 mean luma) and dark-theme the two 2-second bright flashes (`01:57` footprints on dark-teal chart; `04:43` empty chair on dark charcoal room).
+4. **Lower-third sub-caption size & bottom-20% subtitle collision — MEDIUM-HIGH:** *Cause:* Secondary caption lines (`this one is Australia's`, `its claim`, `the gear shown is American`, `before this year's trouble`, `her first captain · a guest that evening`, etc.) sit at Y ≈ 82–88% of frame height (right inside YouTube's CC bar) and render at roughly 22–26px at 1080p (under the 30px floor). *Cure:* Lift all lower-third callout blocks up to Y ≤ 78% (above the bottom 20% safe zone) and bump secondary caption text to ≥32px (1080p) with higher contrast.
+5. **Redundant year-card returns (`02:29`, `03:02`, `04:25`) — MEDIUM:** *Cause:* Every mini-beat cuts back to the full-screen year card. *Cure:* Cut `02:29` (`2019 APRIL` — Visakhapatnam already displays `13 APRIL 2019`), cut the duplicate `2019` strike at `03:02`, and drop the 1-second `2010` flash at `04:25`.
+6. **Lingering overlay text on crossfades (`00:18.9`, `02:30.0`, `06:44.0`) & compass perspective ghost (`01:15.4`) — MEDIUM:** *Cause:* Text layers fade out slower than the underlying clip, or mismatched 2D/3D compasses crossfade. *Cure:* Fade text layers out 0.25s *before* scene transitions; replace the `01:14–01:15` compass crossfade with a clean 0.15s dip-to-dark or start directly on the 3D brass compass.
+7. **Non-stop music bed (zero breath) — MEDIUM:** *Cause:* Continuous underscore without strategic dropouts. *Cure:* Pull music down to -42 dB / near-silence for 1.0–1.5s at `00:17`, `02:49`, `05:45`, and `06:36`.
 
-## 5. Holds >5 s, Slide-Like Pages & Drawn Stretches
+**10 Best Seconds of the Film: `05:40–05:50`** In the empty Goa hall, the glowing orange wireframe of the 60-metre fiberglass ship hovers over the cradles — and then, right on *"We waited so long for the ship that the ship itself changed"*, it expands into the much larger blue wireframe of the 87-metre steel ship overflowing the hall, cutting smoothly into the real Goa Shipyard photo (`The hall at Goa Shipyard`) as the narrator asks *"So will that hall in Goa ever get its ship? I don't know."* One image carries the entire thesis of the film without a single bullet point.
 
-- **03:28–03:35 (7 s) + 03:39–03:45 (6 s):** The two-column Kangnam notebook card holds flatly (especially 03:39–03:45 after `TALKS END` stamps on) — feels the most like a static slide in the film.
-- **06:21–06:37 (16 s continuous text/card stretch):** RFI PDF (06:21–06:22) → `DECEMBER 2026 · ONE NEWSPAPER` card (06:23–06:30, 7 s) → `ORDER FOR 12 SHIPS` card (06:31–06:37, 6.5 s). Too many text cards in a row; 06:31–06:37 goes slightly flat.
-- **02:43–02:58 (15 s):** Cycles between only two still photos of `INS Kozhikode` (`M71`) across four cuts; adding a quick Riga (1988) map beat at 02:54–02:58 would lift the visual variety.
-- **01:43–01:44:** Blue vector bucket looks noticeably flatter/more clip-art than the 3D kadhai/compass just before it. (The rest of 01:30–01:42 works well and moves cleanly.)
-- **Intentional repeats respected (not flagged):** Year wheel, 3× Goa hall / dashed ship, opening/closing sea.
+### Pass 5 — Strict Marks (/10)
 
----
+*(Rule applied: any jolt noticed by two passes caps its mark at 7.)*
 
-## 6. TV Logos, Tickers, Credits & Unlabelled Foreign Ships
-
-- **TV channel logos, tickers, or burned-in captions:** **None** — no fix needed.
-- **Wrong or missing credits:** All source credits (`GOA SHIPYARD, ANNUAL REPORT 2025-26`, `PARLIAMENT: DEFENCE COMMITTEE, 25TH/40TH REPORT`, `INDIAN NAVY, REQUEST FOR INFORMATION, 2023`, `INDIAN NAVY · GODL-INDIA`, `DEFENCE AUSTRALIA`, `US NAVY - DVIDS`, `US MARINE CORPS - DVIDS`, `NAVAL GROUP`, `ELAN YACHTS`, `GOA SHIPYARD LIMITED`, `NAVAL NEWS`) are present and accurate. (Minor: `00:20` Goa church lacks `ILLUSTRATIVE FOOTAGE`, whereas the same clip at `03:09` carries it.)
-- **Foreign ships/yards that could pass as Indian (FIX REQUIRED):**
-  1. **04:51–04:54:** Aerial shot of a grey naval vessel emerging from a covered hall (`VIDEO: NAVAL NEWS`, `ILLUSTRATIVE FOOTAGE`) right after discussing Goa Shipyard's hall — **no foreign label**. Easily mistaken for Goa Shipyard.
-  2. **07:15–07:17:** Dutch `M840` (*Vlissingen*) mothership at sea (`VIDEO: NAVAL GROUP`, `ILLUSTRATIVE FOOTAGE`) directly behind the `BE PRACTICAL WITH KISHORE · SUBSCRIBE` pill — **no foreign label**.
-  3. **06:38–06:40:** Naval Group ship silhouette at sunset (`VIDEO: NAVAL GROUP`, `ILLUSTRATIVE FOOTAGE`) — **no foreign label**.
-
----
-
-## 7. Phone / 480p Readability, Subtitles & Covered/Cut-Off Text
-
-- **Bottom-20% YouTube subtitle zone collisions (critical for 1/3 of viewers with CC ON):**
-  - **00:21:** `Goa` (small thin white serif, no backing plate) sits directly in the subtitle band.
-  - **02:40–02:42:** `Visakhapatnam / 13 APRIL 2019` (small serif, low-contrast amber over hazy grey town) sits in the subtitle band and degrades at 480p.
-  - **04:19–04:22:** White italic milk proverb sits in the subtitle band over a bright white/grey milk background (low contrast on phone).
-  - **00:15, 00:46, 00:50, 00:56, 01:08, 01:11, 01:49, 02:49, 03:26, 05:02, 06:07, 06:50:** All 12 explanatory sub-lines below the lower-third bars (e.g., `this one is Australia's`, `the gear shown is American`, `the boat in the footage is American`) are ~22–26 px (below the 30 px floor) and sit inside the bottom-20% subtitle zone — meaning **Meena's subtitles will cover the very labels that identify foreign ships!**
-  - **02:15, 02:21, 06:16:** Polaroid bottom-left captions (`The hall at Goa Shipyard`, `Goa Shipyard`) sit in the bottom 12% under subtitles (minor).
-- **Top-right credit pill covering PDF text:**
-  - **05:25:** `INDIAN NAVY, REQUEST FOR INFORMATION, 2023` directly covers the right end of the document heading `...VESSELS (MCMVs)`.
-  - **06:46–06:47:** `GOA SHIPYARD, ANNUAL REPORT 2025-26` overlaps readable body text in the top-right corner of the annual report scan.
+| Dimension | Mark | Why |
+| :---- | ----: | :---- |
+| **Voice flow** | **8.5 / 10** | Natural breaths, warm Indian English cadence, zero robotic clips, strong pacing and pauses. |
+| **Music flow** | **7.0 / 10** | Smooth melts and clean `-14.6 LUFS` balance, capped at 7 because zero silence/breathing room across 6:55 blunts 4 key emotional peaks. |
+| **Picture smoothness** | **6.5 / 10** | Smooth 3D/satellite motion in `motion_slow.mp4`, capped ≤7 by the `04:09` `2017` timeline bug, 31 dark↔bright flashes, 3 lingering-text dissolves, and the `01:15` compass ghost. |
+| **One world** | **6.5 / 10** | Satellite flights, naval charts, and real footage cohere well; capped ≤7 because bright cream ink inserts and glossy 3D CGI clash at transitions (`01:15`, `01:36`, `01:57`, `04:43`). |
+| **Human feeling** | **9.0 / 10** | Fair, respectful, emotionally grounded — INS Kozhikode's farewell, the marriage hall, and "nobody's son or daughter" feel genuinely human. |
+| **"I'd watch it to the end"** | **8.5 / 10** | Strong hook, clear stakes, genuine 2023 twist, memorable ending. Rajan stays to 6:55. |
 
 ---
 
-## 8. Audio, Music & Sound Design
+## Specific Checks (TV + Phone Viewer)
 
-- **Overall mix & loudness:** **No fix needed.** `sound_full.mp3` measures -14.5 LUFS (-14.1 LUFS master), LRA 3.9 LU, true peak -1.7 dBFS, with 0 dead silences. Voice is warm, present, and cleanly separated from the score across all 7:30.
-- **Music levels & transitions:** **No fix needed.** Ducked cleanly under speech, swells naturally in pauses, smooth act transitions, clean 7-second end-screen outro fade at 07:22–07:29.
-- **Unmotivated SFX:** **No fix needed.** Every sound cue ties to visible motion (wheel step, red strike, stamp, highlighter).
-- *(Optional micro-polish: at **02:42.5**, soften the bass transition swell into `INS Kozhikode` by ~2 dB so it matches the gentle elegiac strings that follow.)*
+### 1. Stills >1.5s, Holds >5s, Slide-Deck Look, Empty Canvas
 
----
+- **Stills >1.5s:** **0** in the body of the film (the only near-still hold ≥1.5s is `06:44.25–06:46.50`, 2.25s on the end-logo card before `STAY PRACTICAL` fades in — acceptable).
+- **Long low-motion holds >5s:** Four shots sit >5s with very low visual motion and could use a subtle extra beat or tighter trim:
+  - `04:37.25–04:43.25` (6.0s): `2010 / LOST HERE` holds still after the badge lands.
+  - `05:53.00–05:59.75` (6.75s): `DECEMBER 2026 · ONE NEWSPAPER` card holds 6.75s.
+  - `03:14.00–03:21.25` (7.25s): Two-column `INDIA WANTS / KANGNAM` card holds 7.25s (lines animate in, so readable, just slightly long).
+  - `04:18.75–04:24.75` (6.0s): `THE HALL / THE SHIPS` holds 4s before `NOT SIGNED` stamps on.
+- **Slide-deck look (>15% text, bullets, cards):** Mostly clean! Zero bullet-point slides. Watch two card-heavy stretches: `03:06–03:29` (two-column Kangnam table) and `06:30–06:34` (`India's missing parts` 3-column board) — both are crisp and sparse, *not* cluttered, though `06:30` should stay ≤4s and use darker parchment.
+- **Empty canvas:** None.
 
-## 9. Prioritized Fix List (Most Important First)
+### 2. Word-to-Picture Sync (Names, Numbers, Places, Verbs; Drift >100ms)
 
-*(Picture, picture-timing, and sound only — zero changes to locked narration or voice.)*
+- **Tight & on-beat:** `0` (`00:17`), `Goa` (`00:19`), `OPEN SINCE 2020` (`00:24`), `90%` counter hitting 90 right on "ninety percent" (`00:36`), `STRAIT OF HORMUZ` (`00:40`), compass needle turning right on "Watch the needle turn" (`01:20`), `60 METRES LONG` (`01:42`), `₹13,000 CRORE+` (`02:14`), `INS KOZHIKODE` (`02:33`), `COMMODORE SAMIR ADVANI` (`02:38`), `RIGA, 1988` (`02:43`), `30 YEARS OF SERVICE` (`02:54`), `$1 billion+` (`03:15`), `₹400 CRORE FOR THE HALL` (`04:15`), `NOT SIGNED` (`04:23`), `87 m` / `2,800 t` (`05:12–05:15`), `DMR 249A Steel` (`05:19`), `THE SHIP ITSELF CHANGED` (`05:44`).
+- **Minor sync drifts (>100ms) to tighten:**
+  - `00:18.933`: `INDIA'S NAVY 0` lingers ~200ms into *"But go to Goa"*.
+  - `02:30.033`: `APRIL` lingers ~250ms over *"Visakhapatnam"*.
+  - `03:11.850`: `KANGNAM, SOUTH KOREA` appears ~300ms *before* the voice says *"Kangnam"* (`03:12.5`).
+  - `04:09–04:12`: Wrong year (`2017` crossed out) appears during *"One more step back"* before `2010`.
 
-| Priority | Film Time | What Is Wrong | Exact Change |
+### 3. Phone/480p Readability, Safe Zones & Official India Map Check
+
+- **Text too small (<30px at 1080p) & bottom-20% subtitle collision:**
+  - Nearly every lower-third secondary line sits in the **bottom 14–21% of the frame** AND renders at ~22–26px at 1080p (hard to read on a phone at 480p and covered whenever YouTube captions are on):
+    - `00:14` `this one is Australia's`
+    - `00:35–00:40` `before this year's trouble`
+    - `00:43` `its claim`
+    - `00:48` `on at least one of those stories`
+    - `00:53` `its own account`
+    - `01:05` `the gear shown is American`
+    - `01:08` `this one is Dutch`
+    - `01:42` `the Goa ship's plan · the hull shown is a yacht`
+    - `02:38` `her first captain · a guest that evening`
+    - `03:12` `the only company left at the table`
+    - `05:39` `the craft shown are Dutch and American`
+    - `06:17` `the boat in the footage is American`
+    - `06:40–06:43` `BE PRACTICAL WITH KISHORE · SUBSCRIBE` bar
+  - **Source tags (top-left / top-right):** `OUR ILLUSTRATION`, `VIDEO: ...`, `PHOTO: ...`, `CONTAINS MODIFIED COPERNICUS SENTINEL DATA 2026` sit neatly in the top 5–8% margin. Note: `VIDEO: ...` / `PHOTO: ...` sits in the **top-right corner** (where YouTube's info card `"i"` / suggested pill occasionally pops up for 3–5s). Acceptable for attribution, and no story-critical text sits there.
+  - **Document zooms (`02:18`, `03:42`, `04:14`, `04:59`, `05:09`, `05:17`, `06:13`):** Yellow-highlighted lines are legible on TV and passable on a phone, *except* `04:59` (wide zoom-out before zoom-in) and `05:17` (`DMR 249A Steel` inside the table is slightly small on 480p phone — good that `THE HULL: STEEL` big callout appears at `05:20`).
+- **Map of India official boundary check (`00:34–00:40`):**
+  - At `00:34–00:40`, the orange map of India shows western, central, and southern India, while **northern India (Jammu & Kashmir, Ladakh, Punjab, Himachal) is cropped off above the top edge of the frame**. Because J\&K/Ladakh are off-frame, no incorrect northern border is drawn — **however**, if your channel policy strictly forbids *any* cropped/partial map of India (requiring the full Survey of India official boundary whenever India appears), zoom out slightly and draw the full official Survey of India northern boundary, or crop tighter to just the Arabian Sea coastline / Gujarat-Konkan ports without showing a northern land border terminating at the frame edge.
+
+### 4. Audio Balance
+
+- Integrated loudness: **`-14.61 LUFS`**, True Peak: **`-2.32 dBTP`**, Loudness Range: **`3.0 LU`**. Spot-on for YouTube and family TV.
+- Voice is always clear above the music; zero clipping, zero sudden volume jumps, zero dead silences.
+- Only fix needed: carve 4 intentional 1.0–1.5s music breaths (`00:17`, `02:49`, `05:45`, `06:36`) so the biggest story beats land with weight.
+
+### 5. First 60 Seconds Retention & Drop-Off Risks
+
+- **0:00–0:27:** **9/10 hook.** Horned mine → seabed mine → "0" → Goa empty hall → *"So we have the hall. Where's the ship?"* No throat-clearing, no logo intro, immediate curiosity gap.
+- **0:28–1:00:** **8.5/10 stakes.** Kitchen cooking pot → 90% LPG through Hormuz → Iran/US mines → *"Months. And that's America."* Keeps both defense fans and everyday viewers locked in.
+- **Only drop-off risk in the whole film:** **`03:30–04:15`** (the 2018 → 2017 → 2014 bureaucracy stretch). It's three consecutive stops on procurement paperwork/hesitation; the hot-milk/buttermilk metaphor at `04:00` rescues it, and fixing the `04:09` `2017` timeline bug + trimming redundant year-card pops will keep viewers gliding straight into the `2010` marriage-hall payoff.
+
+### 6. Fix List — Claude Code Spec
+
+| Priority | Timestamp | What is wrong | Exact change |
 | :---- | :---- | :---- | :---- |
-| **1 (Must fix)** | **00:15, 00:46, 00:50, 00:56, 01:08, 01:11, 01:49, 02:49, 03:26, 05:02, 06:07, 06:50** | Lower-third sub-lines (~22–26 px) sit inside the bottom-20% YouTube subtitle zone — captions will cover foreign-ship and claim labels. | Raise all lower-third stacks up by **60–80 px** (above bottom 20%), increase sub-line size to **≥ 30 px**, and place on a solid dark pill (`#0d1117` at 88% opacity). |
-| **2 (Must fix)** | **04:51–04:54** | Foreign shipyard/ship (`VIDEO: NAVAL NEWS`) is unlabelled right after talking about Goa's hall; easily mistaken for Goa Shipyard. | Add a clear lower-left label (`foreign shipyard · illustrative`) above the bottom 20%, OR swap the clip to `VIDEO: GOA SHIPYARD LIMITED` hall/yard footage. |
-| **3 (Must fix)** | **03:09–03:10** | Exact Goa church clip (from 00:20) appears inside the April 2019 Visakhapatnam chapter, disorienting viewers. | Replace 03:09–03:10 with Visakhapatnam dusk/coastline footage (matching 02:40) or a harbour sunset shot. |
-| **4 (Must fix)** | **02:01–02:09** | Year-wheel preview rolls down to `2019` (02:04–02:05), then jumps back to `2023 → 2020` at 02:08–02:09 for "July, twenty twenty." | Cap the 02:01–02:05 preview roll at `2026 → 2025 → 2024 → 2023` (never showing `2020` or `2019` early) so 02:08 rolls cleanly `2023 → 2020`. |
-| **5 (Must fix)** | **03:36–03:38 & 04:06–04:07** | B-roll shows hands flipping through **vinyl LP records** (`G` divider tab) to illustrate searching statements/government files, and repeats twice in 30 s. | Replace both spans with real paper file folders / archival binders (matching 05:06) or two distinct desk-document search shots. |
-| **6 (Must fix)** | **07:15–07:17 & 06:38–06:40** | Foreign Naval Group ships (`M840` at 07:15 behind the Subscribe pill; silhouette at 06:38) lack a foreign-ship label. | Swap 07:15–07:17 to open sea or Goa Shipyard aerial (or add `Dutch ship · illustrative`), and label 06:38–06:40 `Dutch/Belgian ship · illustrative`. |
-| **7 (High)** | **00:30.0 & 01:14.0** | `WHERE'S THE SHIP?` bleeds onto the street vendor at 00:30; `INDIA: 0` bleeds onto the welder at 01:14 (>500 ms drift). | Cut `WHERE'S THE SHIP?` out cleanly at 00:29.8 and `INDIA: 0` out cleanly at 01:13.8 on the exact frame of the video cut. |
-| **8 (High)** | **00:38, 02:24, 03:06** | Animated number counters lag behind the spoken word (`80%` on "ninety", `₹11,257 CRORE+` on "thirteen thousand", `2 YEARS` on "Thirty"). | Shift each count-up start 0.5–0.7 s earlier so `90%`, `₹13,000 CRORE+`, and `30` lock within 100 ms of the spoken number. |
-| **9 (High)** | **00:21, 02:40–02:42, 04:19–04:22** | `Goa` (00:21), `Visakhapatnam / 13 APRIL 2019` (02:40), and the milk proverb (04:19) sit in the bottom-20% subtitle zone with low contrast on phone/480p. | Move all three above the bottom 20%, bump size to ≥ 36 px bold, and add a dark backing plate / gradient scrim for ≥ 7:1 contrast. |
-| **10 (High)** | **05:25 & 06:46–06:47** | Top-right credit pill covers live readable text on the 2023 RFI PDF heading (05:25) and GSL Annual Report (06:46). | Shift the PDF framing down ~50 px or add a clean top margin bar so the credit badge sits over empty margin, never over text. |
-| **11 (Medium)** | **01:02–01:05 & 01:18–01:19** | Exact same street jalebi kadhai clip plays twice 14 s apart; 01:02 doesn't match "Your cylinder kept coming." | Replace 01:02–01:05 with LPG cylinder / domestic gas stove or cargo tanker footage; keep the kadhai clip once (or use a home kitchen shot at 01:18). |
-| **12 (Medium)** | **00:58–00:59** | `DEFENCE AUSTRALIA` diver plays while voice says *"Months. And that's America."* | Swap 00:58–00:59 to a `US NAVY - DVIDS` mine-clearance diver clip. |
-| **13 (Medium)** | **03:39–03:45 & 06:21–06:37** | Flat 6 s hold on Kangnam notebook card (03:39–03:45) and 16 s continuous text-card stretch (06:21–06:37, including 6.5 s on `ORDER FOR 12 SHIPS`). | Cut from Kangnam card at 03:41 to Goa's empty hall/yard for *"If that was your money..."*; insert a 2.5 s real shipyard/harbour cutaway at 06:27–06:30 to break up the card run. |
-| **14 (Low)** | **02:37–02:38 & 02:54–02:58** | Sunny midday beach feet (02:37) jar against Visakhapatnam sunset; `M71` still repeats 4× in 15 s. | Replace 02:37–02:38 with a dusk pier/harbour shot, and add a brief Riga (1988) map beat at 02:54–02:57. |
-| **15 (Low)** | **01:43–01:44** | Flat blue vector bucket feels slightly clip-art next to the 3D kadhai/compass. | Optional: swap to a textured 3D bucket or real photo/clip of a household plastic bucket. |
-| **—** | **TV logos / tickers / audio mix** | Checked across all 10 parts and `sound_full.mp3`. | **No fix needed** (optional -2 dB trim on the 02:42.5 transition bass swell). |
+| **P0 (Bug)** | `04:09.5–04:12.0` | After covering `2014` (`03:51–04:09`), the timeline jumps back to `2017` crossed out and skips `2014` on its way to `2010`. | Replace the `2017` crossed-out start state with `2014` getting the red strike-through, then scroll cleanly `2014 → 2010` with the `OCTOBER` badge landing on `"October 2010"`. |
+| **P0 (Eye)** | All cream-paper ink scenes (`00:28`, `01:11`, `01:14`, `01:36`, `01:50`, `01:57`, `02:58`, `03:21`, `03:49`, `04:00`, `04:26`, `04:43`, `05:21`, `06:30`) | 31 dark↔bright swings ≥75 luma (up to +123 / -136) flash painfully on a TV in a dark room. | Lower cream-paper background luminance by ~25% (e.g., from `#e8dfc8` to `#b9ae94`, target mean luma ~125–135) and add a soft radial vignette + 0.30s dip-through-midtone on dark↔bright cuts. |
+| **P0 (Eye)** | `01:57.5–01:59.5` & `04:43.2–04:45.0` | Two short (<2s) bright-cream inserts (`footprints` and `empty chair`) sandwiched between dark-blue year cards cause severe double-flash whiplash (`+120 / -112` and `+88 / -125`). | Render the `01:57` footprints directly on the dark-teal nautical chart background (matching the year-card footprints), and darken the `04:43` interrogation-lamp room so the background around the cone of light is deep charcoal/navy (`luma ≤ 70`) rather than bright cream. |
+| **P1 (Phone/CC)** | `00:14`, `00:35`, `00:43`, `00:48`, `00:53`, `01:05`, `01:08`, `01:42`, `02:38`, `03:12`, `05:39`, `06:17`, `06:40` | Lower-third secondary captions sit in the bottom 14–21% YouTube subtitle zone and render at ~22–26px (1080p equiv., below 30px floor). | Shift the lower-third anchor up so the bottom edge of every caption box sits at **Y ≤ 78%** (leaving ≥22% clear at bottom for CC), and increase secondary caption font size to **≥32px at 1080p** (primary ≥48px). |
+| **P1 (Pacing)** | `02:29.0–02:30.2`, `03:02.0–03:03.5`, `04:25.0–04:26.0` | Redundant year-card returns interrupt emotional flow (`2019 APRIL` 5s after `2019`, duplicate `2019` strike, 1s `2010` flash before marriage hall). | Cut `02:29` `2019 APRIL` card (go straight from sunset boats to Visakhapatnam satellite, which already displays `13 APRIL 2019`); at `03:02` transition directly into `2018 JANUARY` without re-holding crossed-out `2019`; at `04:25` cut straight from `NOT SIGNED` to the marriage hall (keeping `2010` for `04:37 LOST HERE`). |
+| **P1 (Polish)** | `00:18.9`, `02:30.0`, `06:44.0` | Text overlays (`INDIA'S NAVY 0`, `APRIL`, `SUBSCRIBE` bar) linger ~200–400ms over the incoming shot during crossfades. | Fade out overlay text layers 0.25s *before* the background video crossfade begins. |
+| **P1 (Polish)** | `01:14.4–01:15.6` | Flat 2D top-down ink compass crossfades awkwardly onto angled 3D brass compass (`motion_slow.mp4` `01:15.4`). | Replace the 2D→3D crossfade with a 0.2s dip-to-dark, or cut the 1s 2D ink compass and open `"Try something at home"` directly on the 3D brass compass on the wooden table. |
+| **P2 (Ear)** | `00:17.0`, `02:49.0`, `05:45.0`, `06:36.0` | Continuous piano bed leaves zero breathing room on the 4 biggest emotional lines. | Duck music smoothly down to -42 dB (or fade out for 1.0–1.5s) right under *"doesn't have even one"*, *"see her flag come down"*, after *"the ship itself changed"*, and under *"Nobody sank it"*, swelling back gently on the next beat. |
+| **P2 (Map)** | `00:34.5–00:40.5` | India's northern boundary (J\&K/Ladakh) is cropped off by the top frame edge. | Verify against channel map policy: if partial India maps are disallowed, reframe slightly wider with the full official Survey of India northern boundary visible, or tighten focus onto the Arabian Sea shipping lane + west coast without a cropped northern border. |
+| **P2 (Hold)** | `04:37.2–04:43.2` | `2010 / LOST HERE` holds 6.0s with minimal motion (`avg_diff=0.83`). | Add a gentle slow push-in (1.00× → 1.04×) plus a subtle highlight pulse under `LOST HERE` on *"I'd put my finger here"*. |
 
+---
+
+# My own ideas
+
+*(Following `be-practical-free-creator` — original ideas, not fixes; strongest first; approved voiceover words stay, no realistic AI in film, no face on camera.)*
+
+### 1. The "One-Line Watchlist" Pinboard — Turn the Ending Into a Live Series Ritual (This Film + Next Films)
+
+- **The idea:** Right now, at `06:30`, *India's missing parts* shows a tidy three-column board (`CAN'T MAKE YET` / `MADE, BUT WAITING` / `WORKING`) with three cards, and `WORKING` is completely empty. Make that physical cork-and-cardboard pinboard the signature closing ritual of the entire channel — with a real handwritten **date stamp** on each card (e.g., `DEC 2026 · STILL OPEN`) and, whenever a real milestone actually happens in a future episode (say, the Uttam radar clears a flight milestone, or the 12-ship MCMV tender reveals steel vs GRP), physically *slide* that card across into `WORKING` on screen with a green tick and the date.
+- **Why the 45+ TV viewer cares:** Older Indian viewers are tired of news channels that shout about a defence story for two nights and never tell you what happened two years later. A quiet, honest scoreboard that *remembers* — and promises to move a card to `WORKING` the day India actually finishes it — builds lifelong trust and gives them a real reason to subscribe and check back.
+- **Cost:** Cheap (one reusable motion-graphics template shared across episodes; zero extra VO needed in this film, just add the `DEC 2026` date stamp to the existing `06:30` board and carry it forward).
+- **How we'd know it worked:** Higher end-screen CTR to the Tejas radar film (`06:48`) and comments on future videos specifically asking *"When does the Minesweeper card move to Working?"* or *"Check the Kaveri card next."*
+
+### 2. Real Kitchen Table Demonstration (Phone-Shot B-Roll) for the Compass & Iron Kadhai (Next Film / Optional Pickup)
+
+- **The idea:** In this film (`01:15–01:24`), the compass and iron kadhai are a 3D CGI render. In a future explainer — or even as a 10-second real pickup shot on your own phone over a real Indian dining table — actually film a ₹150 pocket compass and a seasoned black cast-iron kadhai sliding into frame, watching the real red needle swing by itself with a tiny natural *clink* of the handle on wood. No face on camera, just hands or a slow slide.
+- **Why the 45+ TV viewer cares:** The whole brand is *Be Practical*. Watching a *real* needle jump next to a *real* kadhai on a real table hits a primal "oh, that's actually true!" nerve that CGI never quite triggers — and makes a parent or grandparent literally try it at home with their grandkids the next morning.
+- **Cost:** Cheap (15 minutes with a phone camera on a tripod, a ₹150 compass, and a kitchen kadhai; zero realistic AI).
+- **How we'd know it worked:** Retention spike / replay peak on the YouTube graph at that exact 10-second timestamp, plus viewers commenting *"I just tried this with my iron tawa and phone compass!"*
+
+### 3. Next-Episode Companion Follow-Up: *"The Boat With No Crew — Inside India's Unmanned Sea Race"*
+
+- **The idea:** At `06:13`, you plant a quiet, hopeful seed: Goa Shipyard's own 2025–26 Annual Report says it is already building an autonomous unmanned boat for MCM and ASW. Make the next episode in the naval thread a grounded, practical explainer on *how* a 10-metre crewless boat actually hunts a mine in choppy Indian Ocean swells (sonar tether, acoustic/magnetic decoy sweep, disposal charge), comparing what Indian yards (GSL, Sagar Defence, Mazagon) have actually put in the water vs what is still on paper — and explicitly checking if the `Minesweeper` card on the pinboard has moved.
+- **Why the 45+ TV viewer cares:** It honors the emotional promise you made at `06:10` (*"nobody's son or daughter has to sail over the mine"*). Parents and retired service families care deeply about both Indian engineering self-reliance *and* keeping young sailors out of harm's way.
+- **Cost:** Medium (same documentary pipeline: Annual Reports, Navy/DVIDS/public footage, 2D nautical diagrams, one satellite flight).
+- **How we'd know it worked:** Strong browse/suggested click-through from viewers of *India's Navy Has 0 Minesweepers* (≥8% CTR from end-screen/suggested) and >55% average view duration.
+
+---
+
+## Transparency: What I Watched/Heard vs Read vs Measured vs Guessed
+
+- **Actually watched & heard directly:** `whole_360p.mp4` (all 6:55), `sound_full.mp3` (all 6:55), `motion_slow.mp4` (all 2:15 of 8× slowed clips), and all eight 720p parts (`part_1_from_0000.mp4` through `part_8_from_0603.mp4`). Note: because video inspection samples frames at ~1 fps on normal-speed clips, sub-second micro-stutters between sampled frames could be missed outside the 14 clips included in `motion_slow.mp4` (where 8× slowing let me inspect ~8 real frames per second).
+- **Read directly (only after the naked ear-and-eye pass):** `vo.txt`, `to_gemini_cut-audit.md`, `be-practical-ear-and-eye`, `be-practical-free-creator`, `be-practical-viewer-loop`, and `Creator/English/GEMINI.md`.
+- **Measured with ffmpeg/ffprobe (after the naked ear-and-eye pass):** Integrated loudness (`-14.61 LUFS`), true peak (`-2.32 dBTP`), LRA (`3.0 LU`), silence count (`0` silences below -40 dB for ≥0.5s), luma swings at 4 fps (`31` swings ≥75 luma within 0.75s, `37` jumps ≥55 in 0.25s), near-still holds ≥1.5s (`1`, at end-card `06:44.25–06:46.50`), and low-motion shots >5s (`04:37.25–04:43.25` at `avg_diff=0.83`).
+- **Estimated / judged by eye:** Exact 1080p pixel font heights of the lower-third secondary captions (`~22–26px`) and exact Y-coordinates (`~82–88%`) were judged visually against the 720p frames rather than measured with a pixel ruler; verify exact CSS/Remotion values in code.

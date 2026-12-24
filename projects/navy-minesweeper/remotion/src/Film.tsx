@@ -81,7 +81,11 @@ const OverlayFade: React.FC<{dur: number; children: React.ReactNode}> = ({dur, c
 export const Film: React.FC<{parts: Part[]; from?: number; to?: number; audio?: boolean}> = ({parts, from = 0, to = DURATION, audio = true}) => {
 	loadFonts();
 	const shots = parts.flatMap((p) => p.shots).sort((a, b) => a.at - b.at);
-	const overlays = parts.flatMap((p) => p.overlays);
+	// a label never hangs over the next picture: it is gone when that picture's dissolve begins (Gemini's cut audit r03, 24 DEC)
+	const overlays = parts.flatMap((p) => p.overlays).map((o) => {
+		const n = shots.find((s) => o.from < s.at - LEAD - 20 && o.to > s.at - LEAD && o.to <= s.at + 40);
+		return n ? {...o, to: n.at - (n.hard ? 0 : LEAD) + 2} : o;
+	});
 	return (
 		<AbsoluteFill style={{background: C.night}}>
 			{shots.map((s, i) => {

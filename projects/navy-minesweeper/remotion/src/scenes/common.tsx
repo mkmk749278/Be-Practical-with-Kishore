@@ -34,7 +34,7 @@ export const fly = (at: number, name: string, o: {tag?: string; startAt?: number
 export const ft = (at: number, name: string, o: FtOpts = {}): Shot => {
 	if (DRAWN.has(name)) {
 		const again = o.startAt !== undefined && name !== 'jalebi'; // a second look at a finished drawing keeps its place and framing
-		return shot(at, `dr_${name}@${at}`, (dur) => <div style={{position: 'absolute', inset: 0, filter: 'brightness(0.9)'}}><Clip name={`dr_${name}`} dur={dur} grade="none" from={again ? o.from : [1, 0, 0]} to={again ? o.to : [1.035, 0, 0]} startAt={again ? o.startAt : 0} /></div>, {tag: DRAWING, hard: o.hard});
+		return shot(at, `dr_${name}@${at}`, (dur) => <div style={{position: 'absolute', inset: 0, filter: 'brightness(0.78)'}}><Clip name={`dr_${name}`} dur={dur} grade="none" from={again ? o.from : [1, 0, 0]} to={again ? o.to : [1.035, 0, 0]} startAt={again ? o.startAt : 0} /></div>, {tag: DRAWING, hard: o.hard});
 	}
 	const made = name.startsWith('hero_') || name.startsWith('kv_');
 	return shot(at, `${name}@${at}`, (dur) => <Clip name={name} dur={dur} grade={o.grade ?? (made ? 'none' : 'factory')} from={o.from ?? (made ? [1, 0, 0] : undefined)} to={o.to ?? (made ? [1.02, 0, 0] : undefined)} startAt={o.startAt} rate={o.rate} then={o.then} />, {
