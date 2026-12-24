@@ -2,25 +2,31 @@
 repo: Be-Practical-with-Kishore
 slug: navy-minesweeper
 task_type: narration-review
-created_ist: 2026-12-23 06:49 IST
+created_ist: 2026-12-24 12:47 IST
 return_path: English/navy-minesweeper/handoff/from_gemini_narration-review.md
 ---
 
-# Request for Gemini: narration-review, navy-minesweeper
+# Request for Gemini: two tellings of one story, which is the best film for the ear, and how do we make it better still?
 
-## Files in this folder (handoff/)
-- skills/viewer-loop (sent with this request): your rules for the whole task.
-- viewer_L1_v1.txt, viewer_L2_v1.txt, viewer_L3_v1.txt: one for each viewer agent in round 1. takeaway_v1.txt: the last step, with your final text in it.
-- lines_v1.txt: the numbered lines, for your edits only.
+The owner, 24 DEC: "I do record, no problem in that. We need the best." So nothing here is fixed and no kindness is wanted. Two complete scripts tell the same true story, "India's Navy Has 0
+Minesweepers. How?": `story_M.txt` and `story_R.txt`. **We don't tell you where either comes from.** Don't open older reviews, the plan or the cut.
 
-## Notes for this film
-- The bet: the film walks backwards in time, like a man looking for lost keys. Tell me at each jump (2020, 2019, 2018, 2017, 2010) whether each viewer still knows where he is and why.
-- Look hardest at 0:14 to 0:28, at the explanation of the hull (about 1:00 to 1:30), and at the middle, where two paperwork stops sit close together.
-- The owner's ear, his own words: earlier films "feel like stranger to each", "missing some feel of human and natural". Judge if this sounds like one man talking to one person.
-- Keep these as they are in meaning: "That's my reading, not a verdict"; every "says an official", "the minister said", "Iran has said"; "underused"; "only a first request". You may
-  smooth them. Never add a fact, a memory of Kishore's, or blame for a person. No tags, no dots, no Hmm, no laughter; "you" at least 3 per 100 words.
-- It may get shorter: 1,100 words would be welcome. It may not get longer.
+## 1. Hear both, as strangers (skills `ear-and-eye` part 1 and `viewer-loop` part 1)
+Six new listeners, each hears **one** story only, spoken in your head at a calm speed: three hear M, three hear R (Rajan 67, family TV; Venkatesh 58, Dubai; Meena 41, Indore, no interest in ships).
+Each says: would I have stayed at 0:20, at 1:00, at 3:00, and the exact line where my mind left · what I felt, and where it was strongest · what I would tell my family at dinner · did a man talk to
+me, or read to me · satisfaction, feeling, flow, clarity, ending, each out of 10. Then a judge who sees only these answers: which one, by how much, and why.
 
-## Specific checks requested
-Run the skill be-practical-viewer-loop on this narration, start to end, on your own: listen, edit, listen again with new
-agents, at most three rounds. Report in the skill's format, with all edits in one block against the numbered lines given.
+## 2. Make M the best it can be (the free creator, with an editor's hand)
+Whatever won, improve **M**, the one that can still be recorded: steal the best of R, add what neither has, cut what is only there because a writer liked it. Rewrite whole passages when that is better.
+Look hardest at the first 25 seconds, at every place where the year changes, at the evening in Visakhapatnam, and at the last 40 seconds. Read every line aloud: if a man wouldn't say it to a friend, change it.
+Then hear it again with three new listeners. Up to three rounds. Stop when it is truly better, not when it is only different.
+
+## 3. Send back
+Front matter (`verdict: DONE`), then: the winner and the scores, first and last round · the full final text of M between `=== FINAL NARRATION ===` and `=== END ===`, ready to record · a short list
+of what you changed and why (line numbers of `lines_story_M.txt`) · where to slow down, where to smile, where to go quiet · your own ideas, last.
+
+## The only fences
+- **Facts** are in `facts.csv`. Add none, bend none; "reported", "says an official", "I couldn't find it" and "my reading, not a verdict" stay. India is never called defenceless; the yard is good and
+  busy, only one hall is underused; no party, minister or company is blamed; the captain is honoured; Hormuz is each side's claim; nothing that helps anyone lay or hide a mine.
+- **For the voice and the owner:** numbers in words, no brackets, "..." or stage directions; I-N-S as written; at most 25 words a sentence; about 1,150 to 1,250 words; no dates or history in the first minute;
+  no "Hmm" or "Haha"; at most 35 seconds from the last real point to the sign-off; one subscribe line, near the end; the last line stays. The owner wants our films to feel joined to each other: keep one natural touch of that.
