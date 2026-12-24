@@ -1,5 +1,8 @@
 # Plan v1 · rare-earth-magnet-2 (22 DEC 2026; waiting for the owner)
 
+> **24 DEC: v1 is overtaken.** Plan v2 is built from `review/gemini_creative_check.md`: the granite family at the centre, a 90 s pour, the 25–30% price, four winners so far (not five), and the
+> turn that the builder of the first plant came fifth, where no powder is reserved. Main title below is dropped.
+
 ## The promise
 - **Title (main):** "India's ₹7,280 Cr Magnet Plan Is Missing 75%" (`fit_check` 5/6)
 - **Alternatives:** "5 Magnet Factories, Powder for Just One. Why?" (5/6) · "Your EV's Magnet Can Be Indian. Its
