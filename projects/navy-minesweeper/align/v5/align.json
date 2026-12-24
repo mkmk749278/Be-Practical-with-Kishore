@@ -1,0 +1,1392 @@
+[
+ {
+  "line": 1,
+  "start": 0.0,
+  "end": 3.081,
+  "te": "There's a weapon in the sea that never has to touch your ship.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.397,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "start": 3.574,
+  "end": 7.088,
+  "te": "It lies on the seabed, and it waits for steel to pass above it.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.249,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "start": 7.628,
+  "end": 11.486,
+  "te": "To hunt it, you need a very special warship, a minesweeper.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.249,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "start": 12.191,
+  "end": 13.564,
+  "te": "India's Navy has none.",
+  "en": "",
+  "speech_vs_text": 1.31,
+  "boundary_margin": 0.603,
+  "confidence": "high"
+ },
+ {
+  "line": 5,
+  "start": 14.057,
+  "end": 14.678,
+  "te": "Not one.",
+  "en": "",
+  "speech_vs_text": 1.67,
+  "boundary_margin": 0.881,
+  "confidence": "check"
+ },
+ {
+  "line": 6,
+  "start": 15.361,
+  "end": 18.996,
+  "te": "But in Goa, there's a hall made for building exactly that ship.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.881,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "start": 19.415,
+  "end": 20.843,
+  "te": "It's been open for six years.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 2.764,
+  "confidence": "high"
+ },
+ {
+  "line": 8,
+  "start": 21.441,
+  "end": 22.392,
+  "te": "So we have the hall.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 9,
+  "start": 22.853,
+  "end": 23.529,
+  "te": "Where's the ship?",
+  "en": "",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 1.158,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "start": 24.125,
+  "end": 26.79,
+  "te": "And why should it bother you, sitting far from any sea?",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 1.018,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "start": 27.604,
+  "end": 29.765,
+  "te": "Look at the blue flame under your cooking pot.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.379,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "start": 30.311,
+  "end": 38.552,
+  "te": "Before this year's trouble, about ninety percent of India's imported cooking gas came through one narrow stretch of water, the Strait of Hormuz.",
+  "en": "",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.379,
+  "confidence": "high"
+ },
+ {
+  "line": 13,
+  "start": 39.173,
+  "end": 41.205,
+  "te": "Iran has said ships hit mines there.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.48,
+  "confidence": "high"
+ },
+ {
+  "line": 14,
+  "start": 41.718,
+  "end": 44.976,
+  "te": "The American military called at least one of those stories false.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.283,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "start": 45.445,
+  "end": 50.257,
+  "te": "But even America says its own people spent months clearing mines in those waters.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.283,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "start": 50.64,
+  "end": 51.175,
+  "te": "Months.",
+  "en": "",
+  "speech_vs_text": 1.44,
+  "boundary_margin": 4.685,
+  "confidence": "check"
+ },
+ {
+  "line": 17,
+  "start": 51.569,
+  "end": 52.388,
+  "te": "And that's America.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 2.013,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "start": 53.025,
+  "end": 57.911,
+  "te": "The red cylinder still reached your kitchen this year, because India bought gas from more countries.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 1.337,
+  "confidence": "high"
+ },
+ {
+  "line": 19,
+  "start": 58.532,
+  "end": 59.895,
+  "te": "And our Navy isn't helpless.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.748,
+  "confidence": "high"
+ },
+ {
+  "line": 20,
+  "start": 60.262,
+  "end": 62.902,
+  "te": "It has sweeping gear that clips on to smaller boats.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.748,
+  "confidence": "high"
+ },
+ {
+  "line": 21,
+  "start": 63.413,
+  "end": 64.752,
+  "te": "But a ship made for this job?",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 1.042,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "start": 65.318,
+  "end": 65.508,
+  "te": "No.",
+  "en": "",
+  "speech_vs_text": 1.54,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 23,
+  "start": 66.177,
+  "end": 68.234,
+  "te": "Our yards can weld a modern warship.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "start": 68.58,
+  "end": 69.482,
+  "te": "So why not this one?",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "start": 70.117,
+  "end": 71.22,
+  "te": "Try something at home tonight.",
+  "en": "",
+  "speech_vs_text": 0.71,
+  "boundary_margin": 0.754,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "start": 71.768,
+  "end": 76.706,
+  "te": "Put a small compass on your dining table, and slowly bring an iron kadhai close to it.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.754,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "start": 77.266,
+  "end": 78.109,
+  "te": "See the needle turn?",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 1.818,
+  "confidence": "high"
+ },
+ {
+  "line": 28,
+  "start": 78.594,
+  "end": 79.605,
+  "te": "You never touched it.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "start": 79.972,
+  "end": 81.856,
+  "te": "The iron did that from a distance.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 30,
+  "start": 82.306,
+  "end": 84.648,
+  "te": "That's how a magnetic mine finds a ship.",
+  "en": "",
+  "speech_vs_text": 1.22,
+  "boundary_margin": 0.912,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "start": 85.063,
+  "end": 88.123,
+  "te": "It's the compass on your table, with explosive behind it.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.79,
+  "confidence": "high"
+ },
+ {
+  "line": 32,
+  "start": 88.774,
+  "end": 91.907,
+  "te": "So a ship that sails in close can't be ordinary steel.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.572,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "start": 92.388,
+  "end": 94.312,
+  "te": "The one Goa planned was plastic.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.285,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "start": 94.738,
+  "end": 96.325,
+  "te": "I know, you're thinking of a bucket.",
+  "en": "",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.285,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "start": 96.858,
+  "end": 105.271,
+  "te": "This is glass fibre and resin, laid up into one thick skin, sixty metres long, made to take the shock of a blast under water.",
+  "en": "",
+  "speech_vs_text": 1.25,
+  "boundary_margin": 0.631,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "start": 105.778,
+  "end": 107.605,
+  "te": "India had never built a ship like that.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.66,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "start": 108.172,
+  "end": 110.355,
+  "te": "So how did we end up with a hall and no ship?",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.74,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "start": 111.057,
+  "end": 113.991,
+  "te": "Come with me to the start, and see where you think it slipped.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.74,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "start": 114.677,
+  "end": 115.347,
+  "te": "Twenty ten.",
+  "en": "",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 2.321,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "start": 115.859,
+  "end": 118.285,
+  "te": "We still had minesweepers then, old ones.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.302,
+  "confidence": "high"
+ },
+ {
+  "line": 41,
+  "start": 118.782,
+  "end": 121.532,
+  "te": "Keep your eye on one of them, I-N-S Kozhikode.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.302,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "start": 122.124,
+  "end": 127.377,
+  "te": "She joined the Navy in nineteen eighty-eight, and her first captain was a man called Samir Advani.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.463,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "start": 127.917,
+  "end": 129.631,
+  "te": "She has less than nine years left.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.13,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "start": 130.006,
+  "end": 130.802,
+  "te": "She's our clock.",
+  "en": "",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.13,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "start": 131.615,
+  "end": 137.483,
+  "te": "That October, the government sanctions four hundred crore rupees so Goa can get ready to build the new ones.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.575,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "start": 137.862,
+  "end": 138.879,
+  "te": "And the ships themselves?",
+  "en": "",
+  "speech_vs_text": 0.78,
+  "boundary_margin": 0.414,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "start": 139.357,
+  "end": 143.594,
+  "te": "There's a tender out, and a Korean company, Kangnam, has made the lowest bid.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.414,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "start": 144.039,
+  "end": 145.206,
+  "te": "But nothing is signed.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.797,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "start": 145.758,
+  "end": 146.94,
+  "te": "You see it already, don't you?",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.656,
+  "confidence": "high"
+ },
+ {
+  "line": 50,
+  "start": 147.483,
+  "end": 150.716,
+  "te": "We've booked the marriage hall, and the other family hasn't said yes.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.364,
+  "confidence": "high"
+ },
+ {
+  "line": 51,
+  "start": 151.287,
+  "end": 153.423,
+  "te": "To be fair, somebody has to book the hall.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.24,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "start": 153.802,
+  "end": 156.247,
+  "te": "Without one, no yard can build anything.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.24,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "start": 156.597,
+  "end": 160.17,
+  "te": "If it all works out, everybody will tell you how wise you were.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.419,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "start": 160.656,
+  "end": 162.63,
+  "te": "Four years later, twenty fourteen.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.442,
+  "confidence": "high"
+ },
+ {
+  "line": 55,
+  "start": 163.095,
+  "end": 164.254,
+  "te": "The deal is called off.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.442,
+  "confidence": "high"
+ },
+ {
+  "line": 56,
+  "start": 164.777,
+  "end": 169.287,
+  "te": "The Defence Minister says agents were named in it, and our rules don't allow agents.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.153,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "start": 169.712,
+  "end": 170.827,
+  "te": "So we start again.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.153,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "start": 171.262,
+  "end": 173.931,
+  "te": "And Kozhikode has less than five years left.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.1,
+  "confidence": "high"
+ },
+ {
+  "line": 59,
+  "start": 174.299,
+  "end": 175.072,
+  "te": "Twenty seventeen.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.1,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "start": 175.565,
+  "end": 176.976,
+  "te": "There's one offer on the table.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 1.179,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "start": 177.378,
+  "end": 180.579,
+  "te": "It's been lying there almost a year, and nobody has decided.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.298,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "start": 181.02,
+  "end": 183.512,
+  "te": "Parliament's own defence committee put that in writing.",
+  "en": "",
+  "speech_vs_text": 0.82,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "start": 183.917,
+  "end": 185.432,
+  "te": "And I can understand the fear.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "start": 185.823,
+  "end": 186.88,
+  "te": "You know what they say at home.",
+  "en": "",
+  "speech_vs_text": 0.71,
+  "boundary_margin": 0.912,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "start": 187.26,
+  "end": 190.862,
+  "te": "Burn your tongue on hot milk once, and you'll blow even on buttermilk.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.136,
+  "confidence": "high"
+ },
+ {
+  "line": 66,
+  "start": 191.401,
+  "end": 194.079,
+  "te": "So we sat there, blowing on the buttermilk.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.136,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "start": 194.468,
+  "end": 196.636,
+  "te": "And Kozhikode has two years left.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.009,
+  "confidence": "check"
+ },
+ {
+  "line": 68,
+  "start": 197.04,
+  "end": 198.369,
+  "te": "January, twenty eighteen.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.009,
+  "confidence": "check"
+ },
+ {
+  "line": 69,
+  "start": 198.867,
+  "end": 200.706,
+  "te": "It's Kangnam again across the table.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.516,
+  "confidence": "high"
+ },
+ {
+  "line": 70,
+  "start": 201.108,
+  "end": 204.056,
+  "te": "We want twelve ships, and we want to learn how to make them.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.516,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "start": 204.491,
+  "end": 209.497,
+  "te": "They asked for more than a billion dollars, says an official on our side, for the design and the know-how.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.456,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "start": 209.876,
+  "end": 211.613,
+  "te": "And they still wouldn't agree on the rights.",
+  "en": "",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 0.456,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "start": 212.037,
+  "end": 214.807,
+  "te": "I looked for the company's side for you, and I couldn't find it.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.486,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "start": 215.188,
+  "end": 217.472,
+  "te": "If that was your money, would you have signed?",
+  "en": "",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.486,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "start": 217.915,
+  "end": 218.757,
+  "te": "I'm not sure I would.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.581,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "start": 219.263,
+  "end": 219.942,
+  "te": "Nobody signed.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.626,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "start": 220.402,
+  "end": 221.562,
+  "te": "The talks ended there.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.179,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "start": 222.023,
+  "end": 224.556,
+  "te": "Then, one evening, the clock stops.",
+  "en": "",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.179,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "start": 224.977,
+  "end": 226.216,
+  "te": "April, twenty nineteen.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.431,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "start": 226.644,
+  "end": 228.641,
+  "te": "Visakhapatnam, just at sunset.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.431,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "start": 228.981,
+  "end": 231.097,
+  "te": "I-N-S Kozhikode is leaving the Navy.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.432,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "start": 231.519,
+  "end": 233.201,
+  "te": "She's the last minesweeper we have.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.432,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "start": 233.726,
+  "end": 238.864,
+  "te": "Among the guests is a retired officer, Commodore Samir Advani, her very first captain.",
+  "en": "",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.288,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "start": 239.26,
+  "end": 244.859,
+  "te": "Thirty years earlier, he took charge of her brand new, at Riga, in the old Soviet Union.",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.024,
+  "confidence": "check"
+ },
+ {
+  "line": 85,
+  "start": 245.1,
+  "end": 247.227,
+  "te": "Now he's come back to watch her flag come down.",
+  "en": "",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.024,
+  "confidence": "check"
+ },
+ {
+  "line": 86,
+  "start": 247.722,
+  "end": 249.928,
+  "te": "Thirty years is a full life for a ship.",
+  "en": "",
+  "speech_vs_text": 1.19,
+  "boundary_margin": 1.409,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "start": 250.368,
+  "end": 251.948,
+  "te": "Everybody knew this evening was coming.",
+  "en": "",
+  "speech_vs_text": 0.77,
+  "boundary_margin": 0.187,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "start": 252.392,
+  "end": 256.094,
+  "te": "Only, when the sun went down, there was no ship to take her place.",
+  "en": "",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.187,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "start": 256.587,
+  "end": 257.424,
+  "te": "And the hall in Goa?",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.895,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "start": 257.81,
+  "end": 263.55,
+  "te": "It opened the very next year, in July, twenty twenty, over a video call, like everything else that year.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.67,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "start": 263.943,
+  "end": 264.801,
+  "te": "The hall was ready.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.374,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "start": 265.122,
+  "end": 266.321,
+  "te": "The ship was nowhere.",
+  "en": "",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.374,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "start": 266.726,
+  "end": 271.821,
+  "te": "The yard did its part, and it's busy, with more than thirteen thousand crore rupees of ships on order.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.214,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "start": 272.274,
+  "end": 277.141,
+  "te": "But this one special part, its own yearly report still lists as underused.",
+  "en": "",
+  "speech_vs_text": 1.23,
+  "boundary_margin": 0.203,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "start": 277.468,
+  "end": 279.659,
+  "te": "So, did you find the place where we lost her?",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.203,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "start": 280.05,
+  "end": 281.479,
+  "te": "I can't show you one villain.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 97,
+  "start": 281.894,
+  "end": 284.436,
+  "te": "If you ask me, we lost her right at the start.",
+  "en": "",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "start": 284.751,
+  "end": 287.93,
+  "te": "We paid first for the part we knew how to make, a building.",
+  "en": "",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.187,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "start": 288.37,
+  "end": 292.989,
+  "te": "The part we didn't know, how to make that hull, stayed in somebody else's hands.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.187,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "start": 293.405,
+  "end": 295.069,
+  "te": "That's my reading, not a verdict.",
+  "en": "",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 0.149,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "start": 295.444,
+  "end": 296.908,
+  "te": "I thought the story ended there.",
+  "en": "",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.149,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "start": 297.416,
+  "end": 297.825,
+  "te": "It doesn't.",
+  "en": "",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.816,
+  "confidence": "high"
+ },
+ {
+  "line": 103,
+  "start": 298.282,
+  "end": 304.833,
+  "te": "In twenty twenty-three, the Navy asked our shipyards about twelve new ships, in a paper of a hundred and fifteen pages.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.284,
+  "confidence": "high"
+ },
+ {
+  "line": 104,
+  "start": 305.195,
+  "end": 307.481,
+  "te": "I opened it looking for our plastic ship.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.049,
+  "confidence": "check"
+ },
+ {
+  "line": 105,
+  "start": 307.709,
+  "end": 308.646,
+  "te": "She isn't in it.",
+  "en": "",
+  "speech_vs_text": 1.38,
+  "boundary_margin": 0.049,
+  "confidence": "check"
+ },
+ {
+  "line": 106,
+  "start": 309.093,
+  "end": 312.954,
+  "te": "The ship in those pages is eighty-seven metres long, not sixty.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.21,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "start": 313.395,
+  "end": 315.301,
+  "te": "She weighs more than three times as much.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.21,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "start": 315.66,
+  "end": 317.734,
+  "te": "And for the hull, it lists steel.",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.235,
+  "confidence": "high"
+ },
+ {
+  "line": 109,
+  "start": 318.147,
+  "end": 319.753,
+  "te": "The kind we make our warships from.",
+  "en": "",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.777,
+  "confidence": "high"
+ },
+ {
+  "line": 110,
+  "start": 320.166,
+  "end": 320.435,
+  "te": "Wait.",
+  "en": "",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "start": 320.771,
+  "end": 321.301,
+  "te": "Steel?",
+  "en": "",
+  "speech_vs_text": 1.72,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 112,
+  "start": 321.656,
+  "end": 323.533,
+  "te": "After what your kadhai did to that compass?",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "start": 323.877,
+  "end": 324.269,
+  "te": "Yes.",
+  "en": "",
+  "speech_vs_text": 2.11,
+  "boundary_margin": 1.566,
+  "confidence": "check"
+ },
+ {
+  "line": 114,
+  "start": 324.605,
+  "end": 326.417,
+  "te": "Because this ship never goes in.",
+  "en": "",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.432,
+  "confidence": "high"
+ },
+ {
+  "line": 115,
+  "start": 326.797,
+  "end": 332.964,
+  "te": "She stays outside the minefield and sends in robots, small boats and underwater craft with nobody on board.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.292,
+  "confidence": "high"
+ },
+ {
+  "line": 116,
+  "start": 333.329,
+  "end": 335.501,
+  "te": "The Dutch already have one, all steel.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.255,
+  "confidence": "high"
+ },
+ {
+  "line": 117,
+  "start": 335.935,
+  "end": 339.447,
+  "te": "And in November, Britain said it's buying ships that work this way too.",
+  "en": "",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.255,
+  "confidence": "high"
+ },
+ {
+  "line": 118,
+  "start": 339.878,
+  "end": 343.37,
+  "te": "We waited so long for the ship that the ship itself changed.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.528,
+  "confidence": "high"
+ },
+ {
+  "line": 119,
+  "start": 343.72,
+  "end": 345.557,
+  "te": "It's like waiting years for a landline.",
+  "en": "",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.59,
+  "confidence": "high"
+ },
+ {
+  "line": 120,
+  "start": 345.967,
+  "end": 349.124,
+  "te": "By the time the pole reaches your street, everybody has a mobile.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.083,
+  "confidence": "high"
+ },
+ {
+  "line": 121,
+  "start": 349.573,
+  "end": 351.989,
+  "te": "So will that hall ever get its ship?",
+  "en": "",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.083,
+  "confidence": "high"
+ },
+ {
+  "line": 122,
+  "start": 352.368,
+  "end": 352.804,
+  "te": "I don't know.",
+  "en": "",
+  "speech_vs_text": 0.78,
+  "boundary_margin": 0.954,
+  "confidence": "high"
+ },
+ {
+  "line": 123,
+  "start": 353.238,
+  "end": 356.581,
+  "te": "That paper was only a first request, and it can still change.",
+  "en": "",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.264,
+  "confidence": "high"
+ },
+ {
+  "line": 124,
+  "start": 356.959,
+  "end": 360.551,
+  "te": "This December, a newspaper reported that the real tender has gone out.",
+  "en": "",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.264,
+  "confidence": "high"
+ },
+ {
+  "line": 125,
+  "start": 360.984,
+  "end": 363.229,
+  "te": "I looked for what's in it, and I couldn't find it.",
+  "en": "",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.62,
+  "confidence": "high"
+ },
+ {
+  "line": 126,
+  "start": 363.545,
+  "end": 366.637,
+  "te": "So the day that order is given, look for just one line.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.62,
+  "confidence": "high"
+ },
+ {
+  "line": 127,
+  "start": 367.123,
+  "end": 368.449,
+  "te": "What is the hull made of?",
+  "en": "",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.251,
+  "confidence": "high"
+ },
+ {
+  "line": 128,
+  "start": 368.987,
+  "end": 374.135,
+  "te": "Until then, she goes on our list of India's missing parts, under can't make yet.",
+  "en": "",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.091,
+  "confidence": "high"
+ },
+ {
+  "line": 129,
+  "start": 374.486,
+  "end": 378.893,
+  "te": "The Tejas radar from our last film is one column over, made, but waiting.",
+  "en": "",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.091,
+  "confidence": "high"
+ },
+ {
+  "line": 130,
+  "start": 379.345,
+  "end": 381.288,
+  "te": "But there's one thing here that makes me happy.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.186,
+  "confidence": "high"
+ },
+ {
+  "line": 131,
+  "start": 381.679,
+  "end": 385.666,
+  "te": "With a ship like that, nobody's son or daughter has to sail over the mine.",
+  "en": "",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.226,
+  "confidence": "high"
+ },
+ {
+  "line": 132,
+  "start": 386.056,
+  "end": 387.647,
+  "te": "And Goa hasn't been sitting still.",
+  "en": "",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 1.035,
+  "confidence": "high"
+ },
+ {
+  "line": 133,
+  "start": 387.991,
+  "end": 393.053,
+  "te": "It's already working on a boat with no crew, for our Navy, for exactly this job.",
+  "en": "",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.491,
+  "confidence": "high"
+ },
+ {
+  "line": 134,
+  "start": 393.549,
+  "end": 395.123,
+  "te": "You came looking for a lost ship.",
+  "en": "",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.491,
+  "confidence": "high"
+ },
+ {
+  "line": 135,
+  "start": 395.556,
+  "end": 396.41,
+  "te": "Nobody sank her.",
+  "en": "",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 1.077,
+  "confidence": "high"
+ },
+ {
+  "line": 136,
+  "start": 396.759,
+  "end": 397.84,
+  "te": "We'd only booked the hall.",
+  "en": "",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 0.189,
+  "confidence": "high"
+ },
+ {
+  "line": 137,
+  "start": 398.195,
+  "end": 400.988,
+  "te": "Subscribe, and we'll find the next missing part together.",
+  "en": "",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.189,
+  "confidence": "high"
+ },
+ {
+  "line": 138,
+  "start": 401.356,
+  "end": 402.82,
+  "te": "This is Be Practical with Kishore.",
+  "en": "",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 2.325,
+  "confidence": "high"
+ },
+ {
+  "line": 139,
+  "start": 403.112,
+  "end": 403.818,
+  "te": "Stay practical.",
+  "en": "",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ }
+]

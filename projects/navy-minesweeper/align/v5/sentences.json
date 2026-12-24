@@ -1,0 +1,836 @@
+[
+{
+"line": 1,
+"en": "There's a weapon in the sea that never has to touch your ship.",
+"start": 0.0,
+"end": 3.081
+},
+{
+"line": 2,
+"en": "It lies on the seabed, and it waits for steel to pass above it.",
+"start": 3.574,
+"end": 7.088
+},
+{
+"line": 3,
+"en": "To hunt it, you need a very special warship, a minesweeper.",
+"start": 7.628,
+"end": 11.486
+},
+{
+"line": 4,
+"en": "India's Navy has none.",
+"start": 12.191,
+"end": 13.564
+},
+{
+"line": 5,
+"en": "Not one.",
+"start": 14.057,
+"end": 14.678
+},
+{
+"line": 6,
+"en": "But in Goa, there's a hall made for building exactly that ship.",
+"start": 15.361,
+"end": 18.996
+},
+{
+"line": 7,
+"en": "It's been open for six years.",
+"start": 19.415,
+"end": 20.843
+},
+{
+"line": 8,
+"en": "So we have the hall.",
+"start": 21.441,
+"end": 22.392
+},
+{
+"line": 9,
+"en": "Where's the ship?",
+"start": 22.853,
+"end": 23.529
+},
+{
+"line": 10,
+"en": "And why should it bother you, sitting far from any sea?",
+"start": 24.125,
+"end": 26.79
+},
+{
+"line": 11,
+"en": "Look at the blue flame under your cooking pot.",
+"start": 27.604,
+"end": 29.765
+},
+{
+"line": 12,
+"en": "Before this year's trouble, about ninety percent of India's imported cooking gas came through one narrow stretch of water, the Strait of Hormuz.",
+"start": 30.311,
+"end": 38.552
+},
+{
+"line": 13,
+"en": "Iran has said ships hit mines there.",
+"start": 39.173,
+"end": 41.205
+},
+{
+"line": 14,
+"en": "The American military called at least one of those stories false.",
+"start": 41.718,
+"end": 44.976
+},
+{
+"line": 15,
+"en": "But even America says its own people spent months clearing mines in those waters.",
+"start": 45.445,
+"end": 50.257
+},
+{
+"line": 16,
+"en": "Months.",
+"start": 50.64,
+"end": 51.175
+},
+{
+"line": 17,
+"en": "And that's America.",
+"start": 51.569,
+"end": 52.388
+},
+{
+"line": 18,
+"en": "The red cylinder still reached your kitchen this year, because India bought gas from more countries.",
+"start": 53.025,
+"end": 57.911
+},
+{
+"line": 19,
+"en": "And our Navy isn't helpless.",
+"start": 58.532,
+"end": 59.895
+},
+{
+"line": 20,
+"en": "It has sweeping gear that clips on to smaller boats.",
+"start": 60.262,
+"end": 62.902
+},
+{
+"line": 21,
+"en": "But a ship made for this job?",
+"start": 63.413,
+"end": 64.752
+},
+{
+"line": 22,
+"en": "No.",
+"start": 65.318,
+"end": 65.508
+},
+{
+"line": 23,
+"en": "Our yards can weld a modern warship.",
+"start": 66.177,
+"end": 68.234
+},
+{
+"line": 24,
+"en": "So why not this one?",
+"start": 68.58,
+"end": 69.482
+},
+{
+"line": 25,
+"en": "Try something at home tonight.",
+"start": 70.117,
+"end": 71.22
+},
+{
+"line": 26,
+"en": "Put a small compass on your dining table, and slowly bring an iron kadhai close to it.",
+"start": 71.768,
+"end": 76.706
+},
+{
+"line": 27,
+"en": "See the needle turn?",
+"start": 77.266,
+"end": 78.109
+},
+{
+"line": 28,
+"en": "You never touched it.",
+"start": 78.594,
+"end": 79.605
+},
+{
+"line": 29,
+"en": "The iron did that from a distance.",
+"start": 79.972,
+"end": 81.856
+},
+{
+"line": 30,
+"en": "That's how a magnetic mine finds a ship.",
+"start": 82.306,
+"end": 84.648
+},
+{
+"line": 31,
+"en": "It's the compass on your table, with explosive behind it.",
+"start": 85.063,
+"end": 88.123
+},
+{
+"line": 32,
+"en": "So a ship that sails in close can't be ordinary steel.",
+"start": 88.774,
+"end": 91.907
+},
+{
+"line": 33,
+"en": "The one Goa planned was plastic.",
+"start": 92.388,
+"end": 94.312
+},
+{
+"line": 34,
+"en": "I know, you're thinking of a bucket.",
+"start": 94.738,
+"end": 96.325
+},
+{
+"line": 35,
+"en": "This is glass fibre and resin, laid up into one thick skin, sixty metres long, made to take the shock of a blast under water.",
+"start": 96.858,
+"end": 105.271
+},
+{
+"line": 36,
+"en": "India had never built a ship like that.",
+"start": 105.778,
+"end": 107.605
+},
+{
+"line": 37,
+"en": "So how did we end up with a hall and no ship?",
+"start": 108.172,
+"end": 110.355
+},
+{
+"line": 38,
+"en": "Come with me to the start, and see where you think it slipped.",
+"start": 111.057,
+"end": 113.991
+},
+{
+"line": 39,
+"en": "Twenty ten.",
+"start": 114.677,
+"end": 115.347
+},
+{
+"line": 40,
+"en": "We still had minesweepers then, old ones.",
+"start": 115.859,
+"end": 118.285
+},
+{
+"line": 41,
+"en": "Keep your eye on one of them, I-N-S Kozhikode.",
+"start": 118.782,
+"end": 121.532
+},
+{
+"line": 42,
+"en": "She joined the Navy in nineteen eighty-eight, and her first captain was a man called Samir Advani.",
+"start": 122.124,
+"end": 127.377
+},
+{
+"line": 43,
+"en": "She has less than nine years left.",
+"start": 127.917,
+"end": 129.631
+},
+{
+"line": 44,
+"en": "She's our clock.",
+"start": 130.006,
+"end": 130.802
+},
+{
+"line": 45,
+"en": "That October, the government sanctions four hundred crore rupees so Goa can get ready to build the new ones.",
+"start": 131.615,
+"end": 137.483
+},
+{
+"line": 46,
+"en": "And the ships themselves?",
+"start": 137.862,
+"end": 138.879
+},
+{
+"line": 47,
+"en": "There's a tender out, and a Korean company, Kangnam, has made the lowest bid.",
+"start": 139.357,
+"end": 143.594
+},
+{
+"line": 48,
+"en": "But nothing is signed.",
+"start": 144.039,
+"end": 145.206
+},
+{
+"line": 49,
+"en": "You see it already, don't you?",
+"start": 145.758,
+"end": 146.94
+},
+{
+"line": 50,
+"en": "We've booked the marriage hall, and the other family hasn't said yes.",
+"start": 147.483,
+"end": 150.716
+},
+{
+"line": 51,
+"en": "To be fair, somebody has to book the hall.",
+"start": 151.287,
+"end": 153.423
+},
+{
+"line": 52,
+"en": "Without one, no yard can build anything.",
+"start": 153.802,
+"end": 156.247
+},
+{
+"line": 53,
+"en": "If it all works out, everybody will tell you how wise you were.",
+"start": 156.597,
+"end": 160.17
+},
+{
+"line": 54,
+"en": "Four years later, twenty fourteen.",
+"start": 160.656,
+"end": 162.63
+},
+{
+"line": 55,
+"en": "The deal is called off.",
+"start": 163.095,
+"end": 164.254
+},
+{
+"line": 56,
+"en": "The Defence Minister says agents were named in it, and our rules don't allow agents.",
+"start": 164.777,
+"end": 169.287
+},
+{
+"line": 57,
+"en": "So we start again.",
+"start": 169.712,
+"end": 170.827
+},
+{
+"line": 58,
+"en": "And Kozhikode has less than five years left.",
+"start": 171.262,
+"end": 173.931
+},
+{
+"line": 59,
+"en": "Twenty seventeen.",
+"start": 174.299,
+"end": 175.072
+},
+{
+"line": 60,
+"en": "There's one offer on the table.",
+"start": 175.565,
+"end": 176.976
+},
+{
+"line": 61,
+"en": "It's been lying there almost a year, and nobody has decided.",
+"start": 177.378,
+"end": 180.579
+},
+{
+"line": 62,
+"en": "Parliament's own defence committee put that in writing.",
+"start": 181.02,
+"end": 183.512
+},
+{
+"line": 63,
+"en": "And I can understand the fear.",
+"start": 183.917,
+"end": 185.432
+},
+{
+"line": 64,
+"en": "You know what they say at home.",
+"start": 185.823,
+"end": 186.88
+},
+{
+"line": 65,
+"en": "Burn your tongue on hot milk once, and you'll blow even on buttermilk.",
+"start": 187.26,
+"end": 190.862
+},
+{
+"line": 66,
+"en": "So we sat there, blowing on the buttermilk.",
+"start": 191.401,
+"end": 194.079
+},
+{
+"line": 67,
+"en": "And Kozhikode has two years left.",
+"start": 194.468,
+"end": 196.636
+},
+{
+"line": 68,
+"en": "January, twenty eighteen.",
+"start": 197.04,
+"end": 198.369
+},
+{
+"line": 69,
+"en": "It's Kangnam again across the table.",
+"start": 198.867,
+"end": 200.706
+},
+{
+"line": 70,
+"en": "We want twelve ships, and we want to learn how to make them.",
+"start": 201.108,
+"end": 204.056
+},
+{
+"line": 71,
+"en": "They asked for more than a billion dollars, says an official on our side, for the design and the know-how.",
+"start": 204.491,
+"end": 209.497
+},
+{
+"line": 72,
+"en": "And they still wouldn't agree on the rights.",
+"start": 209.876,
+"end": 211.613
+},
+{
+"line": 73,
+"en": "I looked for the company's side for you, and I couldn't find it.",
+"start": 212.037,
+"end": 214.807
+},
+{
+"line": 74,
+"en": "If that was your money, would you have signed?",
+"start": 215.188,
+"end": 217.472
+},
+{
+"line": 75,
+"en": "I'm not sure I would.",
+"start": 217.915,
+"end": 218.757
+},
+{
+"line": 76,
+"en": "Nobody signed.",
+"start": 219.263,
+"end": 219.942
+},
+{
+"line": 77,
+"en": "The talks ended there.",
+"start": 220.402,
+"end": 221.562
+},
+{
+"line": 78,
+"en": "Then, one evening, the clock stops.",
+"start": 222.023,
+"end": 224.556
+},
+{
+"line": 79,
+"en": "April, twenty nineteen.",
+"start": 224.977,
+"end": 226.216
+},
+{
+"line": 80,
+"en": "Visakhapatnam, just at sunset.",
+"start": 226.644,
+"end": 228.641
+},
+{
+"line": 81,
+"en": "I-N-S Kozhikode is leaving the Navy.",
+"start": 228.981,
+"end": 231.097
+},
+{
+"line": 82,
+"en": "She's the last minesweeper we have.",
+"start": 231.519,
+"end": 233.201
+},
+{
+"line": 83,
+"en": "Among the guests is a retired officer, Commodore Samir Advani, her very first captain.",
+"start": 233.726,
+"end": 238.864
+},
+{
+"line": 84,
+"en": "Thirty years earlier, he took charge of her brand new, at Riga, in the old Soviet Union.",
+"start": 239.26,
+"end": 244.859
+},
+{
+"line": 85,
+"en": "Now he's come back to watch her flag come down.",
+"start": 245.1,
+"end": 247.227
+},
+{
+"line": 86,
+"en": "Thirty years is a full life for a ship.",
+"start": 247.722,
+"end": 249.928
+},
+{
+"line": 87,
+"en": "Everybody knew this evening was coming.",
+"start": 250.368,
+"end": 251.948
+},
+{
+"line": 88,
+"en": "Only, when the sun went down, there was no ship to take her place.",
+"start": 252.392,
+"end": 256.094
+},
+{
+"line": 89,
+"en": "And the hall in Goa?",
+"start": 256.587,
+"end": 257.424
+},
+{
+"line": 90,
+"en": "It opened the very next year, in July, twenty twenty, over a video call, like everything else that year.",
+"start": 257.81,
+"end": 263.55
+},
+{
+"line": 91,
+"en": "The hall was ready.",
+"start": 263.943,
+"end": 264.801
+},
+{
+"line": 92,
+"en": "The ship was nowhere.",
+"start": 265.122,
+"end": 266.321
+},
+{
+"line": 93,
+"en": "The yard did its part, and it's busy, with more than thirteen thousand crore rupees of ships on order.",
+"start": 266.726,
+"end": 271.821
+},
+{
+"line": 94,
+"en": "But this one special part, its own yearly report still lists as underused.",
+"start": 272.274,
+"end": 277.141
+},
+{
+"line": 95,
+"en": "So, did you find the place where we lost her?",
+"start": 277.468,
+"end": 279.659
+},
+{
+"line": 96,
+"en": "I can't show you one villain.",
+"start": 280.05,
+"end": 281.479
+},
+{
+"line": 97,
+"en": "If you ask me, we lost her right at the start.",
+"start": 281.894,
+"end": 284.436
+},
+{
+"line": 98,
+"en": "We paid first for the part we knew how to make, a building.",
+"start": 284.751,
+"end": 287.93
+},
+{
+"line": 99,
+"en": "The part we didn't know, how to make that hull, stayed in somebody else's hands.",
+"start": 288.37,
+"end": 292.989
+},
+{
+"line": 100,
+"en": "That's my reading, not a verdict.",
+"start": 293.405,
+"end": 295.069
+},
+{
+"line": 101,
+"en": "I thought the story ended there.",
+"start": 295.444,
+"end": 296.908
+},
+{
+"line": 102,
+"en": "It doesn't.",
+"start": 297.416,
+"end": 297.825
+},
+{
+"line": 103,
+"en": "In twenty twenty-three, the Navy asked our shipyards about twelve new ships, in a paper of a hundred and fifteen pages.",
+"start": 298.282,
+"end": 304.833
+},
+{
+"line": 104,
+"en": "I opened it looking for our plastic ship.",
+"start": 305.195,
+"end": 307.481
+},
+{
+"line": 105,
+"en": "She isn't in it.",
+"start": 307.709,
+"end": 308.646
+},
+{
+"line": 106,
+"en": "The ship in those pages is eighty-seven metres long, not sixty.",
+"start": 309.093,
+"end": 312.954
+},
+{
+"line": 107,
+"en": "She weighs more than three times as much.",
+"start": 313.395,
+"end": 315.301
+},
+{
+"line": 108,
+"en": "And for the hull, it lists steel.",
+"start": 315.66,
+"end": 317.734
+},
+{
+"line": 109,
+"en": "The kind we make our warships from.",
+"start": 318.147,
+"end": 319.753
+},
+{
+"line": 110,
+"en": "Wait.",
+"start": 320.166,
+"end": 320.435
+},
+{
+"line": 111,
+"en": "Steel?",
+"start": 320.771,
+"end": 321.301
+},
+{
+"line": 112,
+"en": "After what your kadhai did to that compass?",
+"start": 321.656,
+"end": 323.533
+},
+{
+"line": 113,
+"en": "Yes.",
+"start": 323.877,
+"end": 324.269
+},
+{
+"line": 114,
+"en": "Because this ship never goes in.",
+"start": 324.605,
+"end": 326.417
+},
+{
+"line": 115,
+"en": "She stays outside the minefield and sends in robots, small boats and underwater craft with nobody on board.",
+"start": 326.797,
+"end": 332.964
+},
+{
+"line": 116,
+"en": "The Dutch already have one, all steel.",
+"start": 333.329,
+"end": 335.501
+},
+{
+"line": 117,
+"en": "And in November, Britain said it's buying ships that work this way too.",
+"start": 335.935,
+"end": 339.447
+},
+{
+"line": 118,
+"en": "We waited so long for the ship that the ship itself changed.",
+"start": 339.878,
+"end": 343.37
+},
+{
+"line": 119,
+"en": "It's like waiting years for a landline.",
+"start": 343.72,
+"end": 345.557
+},
+{
+"line": 120,
+"en": "By the time the pole reaches your street, everybody has a mobile.",
+"start": 345.967,
+"end": 349.124
+},
+{
+"line": 121,
+"en": "So will that hall ever get its ship?",
+"start": 349.573,
+"end": 351.989
+},
+{
+"line": 122,
+"en": "I don't know.",
+"start": 352.368,
+"end": 352.804
+},
+{
+"line": 123,
+"en": "That paper was only a first request, and it can still change.",
+"start": 353.238,
+"end": 356.581
+},
+{
+"line": 124,
+"en": "This December, a newspaper reported that the real tender has gone out.",
+"start": 356.959,
+"end": 360.551
+},
+{
+"line": 125,
+"en": "I looked for what's in it, and I couldn't find it.",
+"start": 360.984,
+"end": 363.229
+},
+{
+"line": 126,
+"en": "So the day that order is given, look for just one line.",
+"start": 363.545,
+"end": 366.637
+},
+{
+"line": 127,
+"en": "What is the hull made of?",
+"start": 367.123,
+"end": 368.449
+},
+{
+"line": 128,
+"en": "Until then, she goes on our list of India's missing parts, under can't make yet.",
+"start": 368.987,
+"end": 374.135
+},
+{
+"line": 129,
+"en": "The Tejas radar from our last film is one column over, made, but waiting.",
+"start": 374.486,
+"end": 378.893
+},
+{
+"line": 130,
+"en": "But there's one thing here that makes me happy.",
+"start": 379.345,
+"end": 381.288
+},
+{
+"line": 131,
+"en": "With a ship like that, nobody's son or daughter has to sail over the mine.",
+"start": 381.679,
+"end": 385.666
+},
+{
+"line": 132,
+"en": "And Goa hasn't been sitting still.",
+"start": 386.056,
+"end": 387.647
+},
+{
+"line": 133,
+"en": "It's already working on a boat with no crew, for our Navy, for exactly this job.",
+"start": 387.991,
+"end": 393.053
+},
+{
+"line": 134,
+"en": "You came looking for a lost ship.",
+"start": 393.549,
+"end": 395.123
+},
+{
+"line": 135,
+"en": "Nobody sank her.",
+"start": 395.556,
+"end": 396.41
+},
+{
+"line": 136,
+"en": "We'd only booked the hall.",
+"start": 396.759,
+"end": 397.84
+},
+{
+"line": 137,
+"en": "Subscribe, and we'll find the next missing part together.",
+"start": 398.195,
+"end": 400.988
+},
+{
+"line": 138,
+"en": "This is Be Practical with Kishore.",
+"start": 401.356,
+"end": 402.82
+},
+{
+"line": 139,
+"en": "Stay practical.",
+"start": 403.112,
+"end": 403.818
+}
+]
