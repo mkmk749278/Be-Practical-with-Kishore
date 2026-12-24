@@ -260,7 +260,7 @@ const close: Part = {
 		ft(s0(127) - 24, 'kv_radar'),
 		mk(c128, 'outline2', (d) => <HallShip dur={d} hallAt={8} shipAt={rel(w0(129, 'the ship'), c128)} hall="THE HALL" hallSub="waiting" ship="THE SHIP" shipSub="never made" />),
 		mk(s0(130) - 8, 'ledger', (d) => <Ledger dur={d} heads={[0, 6, 12]} parts={[...L, {name: 'Minesweeper', sub: 'the hall is ready', col: 0, at: rel(w0(130, 'this one'), s0(130) - 8), flash: rel(w0(130, 'stays'), s0(130) - 8)}]} />, {tag: ''}),
-		ft(s0(131) - 24, 'ocean', {startAt: 0.6, from: [1.12, 0, 0], to: [1.2, 0, 0]}),
+		ft(s0(131) - 24, 'ocean'),
 		ft(s0(133) - 14, 'hero_hall', {startAt: 0.2}),
 		ft(s0(134) - 30, 'ng_away', {tag: ILLV + ' · A DUTCH SHIP'}),
 		mk(s0(135) - 18, 'end', (d) => <EndCard dur={d} sayAt={rel(s0(136), s0(135) - 18)} cardAt={rel(s1(136), s0(135) - 18) + 24} />, {tag: '', hard: false}),
