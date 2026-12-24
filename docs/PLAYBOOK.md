@@ -688,9 +688,10 @@ look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets
   drafting grid on a desk, a satellite plate, the factory floor); documents share one surface, tilt, paper tone and
   shadow per film. Never open on an object in a void.
 - **No stock look; our own hand, or the real place** (owner, 24 DEC 2026: "refine visuals rather than using stock images,
-  own creativity, like drawing"; "3d maps views, to show real like"). Stock (Pixabay and the like) never shows as stock:
-  redraw it in the film's own medium (`scripts/ink_wash.py` = moving pen and wash, one medium per film, a new one next
-  film), or make a scene of our own. A real place gets a 3D fly-over from this year's satellite photo on true land heights
+  own creativity, like drawing"; "3d maps views, to show real like"). Stock (Pixabay and the like) never shows as stock.
+  A home picture or a metaphor gets a drawing of our own, line by line on its word (minesweeper `parts/drawn.tsx`); only slow,
+  wide views may be stock redrawn (`scripts/ink_wash.py`): a filter on a stock idea is still a stock idea (Gemini, 24 DEC).
+  One medium per film, a new one next film. A real place gets a 3D fly-over from this year's satellite photo on true land heights
   (`scripts/fetch_terrain.py`, `scripts/fly_over.py`: free, commercial, credited; Google Earth needs a signed-in desktop
   browser). Real stays real: the Indian people, machine, hall and papers the film is about. *Why:* 84 s of the
   minesweeper's r02 was stock any channel can use. Tag drawings DRAWN FROM FOOTAGE and any light we added.

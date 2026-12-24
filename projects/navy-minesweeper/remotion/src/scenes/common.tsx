@@ -23,8 +23,9 @@ export const lab = (from: number, to: number, name: string, el: React.ReactNode)
 
 type FtOpts = {tag?: string; grade?: Grade; from?: [number, number, number]; to?: [number, number, number]; startAt?: number; hard?: boolean; rate?: number; then?: string[]};
 // Stock clips never show as stock (owner, 24 DEC: "refine visuals rather than using stock images, own creativity, like
-// drawing"): each is redrawn as pen and wash by scripts/ink_wash.py (media/drawings.tsv) and plays from its first pen line.
-const DRAWN = new Set(['goa1', 'cookstall', 'flame', 'goldsea', 'tanker', 'gascarrier', 'goldsea2', 'weld', 'jalebi', 'keys', 'walk', 'seaset', 'vizag', 'dusk', 'clear', 'busan2', 'archive', 'paperstack', 'burner', 'milk', 'marigold', 'wedhands', 'binders', 'weld2', 'cranes', 'ocean']);
+// drawing"): each slow, wide sea or harbour view is redrawn as pen and wash by scripts/ink_wash.py (media/drawings.tsv) and plays from its first pen line.
+// Everything closer to the story is a drawing of our own (parts/drawn.tsx).
+const DRAWN = new Set(['tanker', 'gascarrier', 'goldsea2', 'seaset', 'dusk', 'busan2', 'cranes', 'ocean']);
 export const DRAWING = 'DRAWN FROM FOOTAGE';
 /** a real place in 3D: a Sentinel-2 photo laid on true land heights (scripts/fetch_terrain.py, fly_over.py; owner, 24 DEC: "3d maps views, to show real like") */
 export const fly = (at: number, name: string, o: {tag?: string; startAt?: number; hard?: boolean} = {}): Shot =>
@@ -33,7 +34,7 @@ export const fly = (at: number, name: string, o: {tag?: string; startAt?: number
 export const ft = (at: number, name: string, o: FtOpts = {}): Shot => {
 	if (DRAWN.has(name)) {
 		const again = o.startAt !== undefined && name !== 'jalebi'; // a second look at a finished drawing keeps its place and framing
-		return shot(at, `dr_${name}@${at}`, (dur) => <Clip name={`dr_${name}`} dur={dur} grade="none" from={again ? o.from : [1, 0, 0]} to={again ? o.to : [1.035, 0, 0]} startAt={again ? o.startAt : 0} />, {tag: DRAWING, hard: o.hard});
+		return shot(at, `dr_${name}@${at}`, (dur) => <div style={{position: 'absolute', inset: 0, filter: 'brightness(0.9)'}}><Clip name={`dr_${name}`} dur={dur} grade="none" from={again ? o.from : [1, 0, 0]} to={again ? o.to : [1.035, 0, 0]} startAt={again ? o.startAt : 0} /></div>, {tag: DRAWING, hard: o.hard});
 	}
 	const made = name.startsWith('hero_') || name.startsWith('kv_');
 	return shot(at, `${name}@${at}`, (dur) => <Clip name={name} dur={dur} grade={o.grade ?? (made ? 'none' : 'factory')} from={o.from ?? (made ? [1, 0, 0] : undefined)} to={o.to ?? (made ? [1.02, 0, 0] : undefined)} startAt={o.startAt} rate={o.rate} then={o.then} />, {

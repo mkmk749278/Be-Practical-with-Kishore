@@ -30,7 +30,7 @@ Real footage: US Navy and Marine Corps (public domain), Defence Australia, Naval
 
 ## 24 DEC: our own hand, and the real place (owner)
 - *Owner:* "can we refine Visuals rather than using stock images. Own creativity. Like drawing", then "3d maps views, to show real like".
-- **Drawings:** no stock clip shows as stock. Each is redrawn as pen and wash on the chart's own paper (`scripts/ink_wash.py`, `media/drawings.tsv`): the pen draws first,
+- **Drawings:** the home pictures are our own (`remotion/src/parts/drawn.tsx`: the stove and the red cylinder, the empty key hook, hot milk and buttermilk, the marriage hall and the two families, the empty berth ...). Slow, wide sea views from stock are redrawn as pen and wash on the chart's own paper (`scripts/ink_wash.py`, `media/drawings.tsv`): the pen draws first,
   then the colour runs in, twelve drawings a second. Tag: DRAWN FROM FOOTAGE. No generative AI; the YouTube "altered or synthetic" answer stays No.
 - **Real places in 3D:** the Strait of Hormuz, Goa and Visakhapatnam from this winter's satellite photos on true land heights (`fetch_terrain.py`, `fly_over.py`), credited on screen.
   Visakhapatnam's evening light is ours and says so.

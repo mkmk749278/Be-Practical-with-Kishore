@@ -1,0 +1,318 @@
+import React from 'react';
+import {AbsoluteFill, random, useCurrentFrame} from 'remotion';
+import {ez, tw} from './kit';
+import {F} from '../theme';
+
+// Our own drawings for the story's home pictures (owner, 24 DEC: "own creativity, like drawing"; Gemini the same day: a filter on a
+// stock clip is still a stock idea). Pen line first, then the wash, each on its word; the hand never sits quite still (three wobbles, 8 a second).
+const INK = '#1b3038';
+const RED = '#c3402c';
+const AMBER = '#dd8a2a';
+const STEEL = '#9fb4b8';
+const TEAL = '#4b8791';
+const lin = ez.lin;
+
+export const Sheet: React.FC<{dur: number; from?: [number, number, number]; to?: [number, number, number]; t?: [number, number]; children: React.ReactNode}> = ({dur, from = [1, 0, 0], to = [1.06, 0, 0], t, children}) => {
+	const f = useCurrentFrame();
+	const k = t ? tw(f, t[0], t[1], 0, 1, ez.cam) : tw(f, 0, dur, 0, 1, lin);
+	const [z, x, y] = from.map((a, i) => a + (to[i] - a) * k);
+	const drift = 1 + 0.025 * (f / dur);
+	return (
+		<AbsoluteFill style={{background: '#d8cba6', overflow: 'hidden'}}>
+			<AbsoluteFill style={{transform: `scale(${z * drift}) translate(${x}px, ${y}px)`}}>
+				<svg width={1920} height={1080} style={{position: 'absolute', overflow: 'visible'}}>
+					<defs>
+						<filter id="pen" x="-40%" y="-70%" width="180%" height="240%" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency="0.013" numOctaves={2} seed={3 + (Math.floor(f / 8) % 3)} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={7} /></filter>
+						<filter id="wash" x="-20%" y="-20%" width="140%" height="140%" filterUnits="userSpaceOnUse" primitiveUnits="userSpaceOnUse"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves={3} seed={11} result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale={26} result="s" /><feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves={3} seed={5} result="m" /><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.5 0 0 0 0.12" result="a" /><feComposite in="s" in2="a" operator="in" /></filter>
+					</defs>
+					{Array.from({length: 19}, (_, i) => <path key={`v${i}`} d={`M${i * 160 - 480} -500V1600`} stroke={TEAL} strokeOpacity={0.16} strokeWidth={2} />)}
+					{Array.from({length: 14}, (_, i) => <path key={`h${i}`} d={`M-500 ${i * 160 - 500}H2500`} stroke={TEAL} strokeOpacity={0.16} strokeWidth={2} />)}
+					{Array.from({length: 60}, (_, i) => <text key={i} x={random(`sx${i}`) * 2600 - 340} y={random(`sy${i}`) * 1700 - 300} fontFamily={F.serif} fontStyle="italic" fontSize={26} fill={TEAL} fillOpacity={0.28}>{Math.round(6 + random(`sn${i}`) * 70)}</text>)}
+					{children}
+				</svg>
+			</AbsoluteFill>
+			<AbsoluteFill style={{background: 'radial-gradient(ellipse 1350px 900px at 50% 46%, rgba(0,0,0,0) 45%, rgba(40,26,8,0.42) 100%)'}} />
+		</AbsoluteFill>
+	);
+};
+
+type LnP = {d: string; at?: number; n?: number; w?: number; c?: string; fill?: string; fo?: number; fat?: number; dash?: string; op?: number};
+/** one pen stroke, drawn from `at` over `n` frames; `fill` runs in after it */
+const Ln: React.FC<LnP> = ({d, at = 0, n = 26, w = 7, c = INK, fill, fo = 0.85, fat, dash, op = 1}) => {
+	const f = useCurrentFrame();
+	const k = tw(f, at, at + n, 0, 1, ez.sweep);
+	const p = tw(f, fat ?? at + n * 0.6, (fat ?? at + n * 0.6) + 34, 0, 1, ez.arrive);
+	if (f < at) return null;
+	return (
+		<g opacity={op}>
+			{fill ? <g filter="url(#wash)" opacity={p * fo}><path d={d} fill={fill} /></g> : null}
+			{w ? <g filter="url(#pen)">{dash ? <path d={d} fill="none" stroke={c} strokeWidth={w} strokeDasharray={dash} strokeLinecap="round" opacity={k} /> : <path d={d} pathLength={1} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" strokeDasharray="1 1.2" strokeDashoffset={1 - k} />}</g> : null}
+		</g>
+	);
+};
+const Hatch: React.FC<{x: number; y: number; w: number; h: number; at?: number; gap?: number; k?: number}> = ({x, y, w, h, at = 0, gap = 17, k = 0.5}) => (
+	<Ln at={at} n={30} w={3.5} op={0.55} d={Array.from({length: Math.floor(w / gap)}, (_, i) => `M${x + i * gap} ${y + h}L${x + i * gap + h * k} ${y}`).join('')} />
+);
+const Steam: React.FC<{x: number; y: number; at: number; out?: number; s?: number; c?: string}> = ({x, y, at, out = 1e9, s = 1, c = INK}) => {
+	const f = useCurrentFrame();
+	const o = tw(f, at, at + 30, 0, 0.75, lin) * tw(f, out, out + 24, 1, 0, lin);
+	return <g opacity={o} filter="url(#pen)">{[-62, 0, 62].map((dx, i) => <path key={i} fill="none" stroke={c} strokeWidth={6 * s} strokeLinecap="round" d={`M${x + dx * s} ${y}${Array.from({length: 22}, (_, j) => `L${(x + dx * s + Math.sin(j * 0.55 - f * 0.09 + i) * (4 + j * 1.2) * s).toFixed(1)} ${(y - j * 9 * s).toFixed(1)}`).join('')}`} />)}</g>;
+};
+export const Word: React.FC<{x: number; y: number; at: number; t: string; s?: number; c?: string; a?: 'start' | 'middle' | 'end'; rot?: number}> = ({x, y, at, t, s = 62, c = INK, a = 'middle', rot = 0}) => {
+	const f = useCurrentFrame();
+	return <text transform={`translate(${x} ${y}) rotate(${rot})`} textAnchor={a} fontFamily={F.serif} fontStyle="italic" fontWeight={600} fontSize={s} fill={c} opacity={tw(f, at, at + 18, 0, 1, ez.arrive)}>{t}</text>;
+};
+
+/** the pot on the stove, then down the hose to the red cylinder */
+export const Kitchen: React.FC<{dur: number; panAt: number}> = ({dur, panAt}) => {
+	const f = useCurrentFrame();
+	const fl = (i: number) => 58 + 16 * Math.sin(f * 0.5 + i * 2.1) + 8 * Math.sin(f * 0.83 + i);
+	return (
+		<Sheet dur={dur} from={[1.3, 250, -20]} to={[1.04, -30, 0]} t={[panAt - 10, panAt + 80]}>
+			<Ln at={0} d="M-300 790H1330" w={8} />
+			<Hatch x={-280} y={806} w={1560} h={40} at={10} gap={34} />
+			{/* the stove */}
+			<Ln at={4} n={30} d="M330 790V690Q330 668 352 668H1010Q1032 668 1032 690V790Z" fill={STEEL} />
+			<Ln at={16} n={22} d="M430 730m-30 0a30 30 0 1 0 60 0a30 30 0 1 0 -60 0M430 730L430 706" fill="#38474d" />
+			<Ln at={16} n={22} d="M930 730m-30 0a30 30 0 1 0 60 0a30 30 0 1 0 -60 0M930 730L914 712" fill="#38474d" />
+			<Ln at={14} n={20} d="M560 668L540 584M800 668L820 584M604 668V640H756V668" />
+			{/* the flame */}
+			<g filter="url(#pen)" opacity={tw(f, 34, 52, 0, 1, lin)}>{Array.from({length: 9}, (_, i) => <path key={i} d={`M${584 + i * 24} 640Q${572 + i * 24} ${640 - fl(i) * 0.5} ${584 + i * 24} ${640 - fl(i)}Q${597 + i * 24} ${640 - fl(i) * 0.5} ${584 + i * 24} 640Z`} fill="#3f8fc4" fillOpacity={0.75} stroke="#1f5d8c" strokeWidth={3.5} />)}</g>
+			{/* the kadhai */}
+			<Ln at={0} n={34} w={9} d="M400 420H960Q940 584 680 584Q420 584 400 420Z" fill="#47555a" fo={1} />
+			<Ln at={12} n={24} w={8} d="M400 432Q340 420 346 462Q352 496 414 482M960 432Q1020 420 1014 462Q1008 496 946 482" />
+			<Ln at={20} n={24} w={6} d="M420 420Q500 372 680 372Q860 372 940 420" fill={AMBER} />
+			<Hatch x={470} y={478} w={330} h={80} at={30} />
+			<Ln at={26} n={22} w={9} d="M812 398L1010 236" />
+			<Steam x={650} y={350} at={36} s={1.1} />
+			{/* the hose and the cylinder */}
+			<Ln at={panAt} n={46} w={13} c={AMBER} d="M1032 742C1120 742 1080 880 1190 880C1330 880 1250 300 1420 300C1480 300 1500 320 1504 352" />
+			<Ln at={panAt + 26} n={34} w={9} d="M1330 470Q1330 420 1400 408H1610Q1680 420 1680 470V800Q1680 850 1620 850H1390Q1330 850 1330 800Z" fill={RED} fo={1} />
+			<Ln at={panAt + 40} n={22} w={8} d="M1418 408V330H1592V408M1470 408V362H1540V408M1352 850V884H1658V850" fill="#b13a28" />
+			<Ln at={panAt + 44} n={26} w={5} d="M1332 500Q1505 536 1678 500M1332 776Q1505 812 1678 776" />
+			<Hatch x={1580} y={560} w={70} h={190} at={panAt + 50} gap={15} k={0.2} />
+		</Sheet>
+	);
+};
+
+/** two plates and a torch: the seam grows, the sparks fly */
+export const Weld: React.FC<{dur: number}> = ({dur}) => {
+	const f = useCurrentFrame();
+	const k = tw(f, 26, dur, 0.06, 0.86, lin);
+	const x = 200 + 1500 * k;
+	const y = 640 - 150 * k;
+	return (
+		<Sheet dur={dur} from={[1.02, 0, 0]} to={[1.12, -60, 10]}>
+			<Ln at={0} n={30} w={9} d="M-100 670L1980 462V1200H-100Z" fill="#8ea3a7" />
+			<Ln at={4} n={30} w={9} d="M-100 648L1980 440L1720 60L60 220Z" fill="#a9bbbd" />
+			{[0, 1, 2, 3].map((i) => <Ln key={i} at={16 + i * 5} n={14} w={5} d={`M${180 + i * 430} ${800 - i * 40}m-14 0a14 14 0 1 0 28 0a14 14 0 1 0 -28 0`} />)}
+			<Hatch x={-60} y={850} w={1900} h={90} at={18} gap={40} />
+			<g filter="url(#pen)">{Array.from({length: Math.max(0, Math.floor((x - 60) / 26))}, (_, i) => <path key={i} d={`M${60 + i * 26} ${668 - i * 2.6 - 24}q26 22 4 44`} stroke={INK} strokeWidth={6} fill="none" />)}</g>
+			<circle cx={x} cy={y} r={120 + 24 * Math.sin(f * 1.3)} fill="#fff6d8" opacity={0.55 * tw(f, 22, 30, 0, 1, lin)} filter="url(#wash)" />
+			<circle cx={x} cy={y} r={34 + 7 * Math.sin(f * 1.9)} fill="#fffdf2" opacity={tw(f, 22, 30, 0, 1, lin)} />
+			<g opacity={tw(f, 24, 32, 0, 1, lin)}>{Array.from({length: 34}, (_, i) => {
+				const p = ((f + random(`q${i}`) * 40) % 34) / 34;
+				const a = -Math.PI * (0.08 + 0.84 * random(`a${i}${Math.floor((f + random(`q${i}`) * 40) / 34)}`));
+				const r = 60 + 330 * p * (0.5 + random(`r${i}`));
+				const sx = x + Math.cos(a) * r;
+				const sy = y + Math.sin(a) * r + 330 * p * p;
+				return <path key={i} d={`M${sx} ${sy}l${-Math.cos(a) * 26} ${-Math.sin(a) * 26 - 14 * p}`} stroke={i % 3 ? '#e0701a' : '#c3402c'} strokeWidth={6 * (1 - p) + 2} strokeLinecap="round" opacity={1 - p * 0.7} />;
+			})}</g>
+			<g transform={`translate(${x} ${y})`}><Ln at={8} n={22} w={9} d="M12 -16L120 -210L170 -184L44 0ZM120 -210L330 -470L396 -420L170 -184" fill="#4d5d62" fo={1} /></g>
+		</Sheet>
+	);
+};
+
+/** a warship's bow on the slip, a little from the side: steel plates, the anchor, the red below her waterline */
+export const Prow: React.FC<{dur: number}> = ({dur}) => (
+	<Sheet dur={dur} from={[1, -260, 0]} to={[1.1, -200, 20]}>
+		<Ln at={0} n={36} w={10} d="M2100 300L1500 286L760 196Q800 420 880 610Q920 720 990 800H2100Z" fill="#93a8ad" fo={1} />
+		<Ln at={10} n={30} w={8} d="M880 610Q920 720 990 800H2100V600Q1400 640 880 610Z" fill="#a8432f" fo={1} />
+		<Ln at={8} n={30} w={9} d="M760 196L790 150L1500 236L2100 250" />
+		<Ln at={16} n={26} w={5} d="M800 330Q1400 420 2100 410M836 470Q1400 540 2100 510M1080 244V606M1360 276V622M1640 292V612M1900 300V606" />
+		<Ln at={22} n={20} w={9} d="M930 330V420M894 392Q930 452 966 392M912 346H948" />
+		<Ln at={14} n={28} w={9} d="M1560 236V90H1720L1760 20H1960V246M1600 130H1700M1800 70H1940M1850 20V-120M1800 -60H1900" fill="#b4c5c8" fo={1} />
+		<Hatch x={1130} y={330} w={190} h={210} at={26} gap={18} k={0.25} />
+		<Ln at={18} n={28} w={9} d="M300 930H2100M1100 930V800M1330 930V800M1560 930V800M1790 930V800M1060 860H2100" fill="#8a6a43" fo={0.6} />
+		<Ln at={22} n={24} w={8} d="M560 930L850 470M660 930L884 620" />
+	</Sheet>
+);
+
+/** a pocket compass on the kitchen table, before the kadhai comes */
+export const Compass: React.FC<{dur: number}> = ({dur}) => {
+	const f = useCurrentFrame();
+	const a = 34 * Math.exp(-f / 46) * Math.cos(f * 0.13);
+	return (
+		<Sheet dur={dur} from={[1, 0, 0]} to={[1.1, 0, 10]}>
+			<Ln at={0} n={30} w={10} d="M960 480m-330 0a330 330 0 1 0 660 0a330 330 0 1 0 -660 0" fill="#d2a24c" />
+			<Ln at={6} n={28} w={6} d="M960 480m-272 0a272 272 0 1 0 544 0a272 272 0 1 0 -544 0" fill="#efe6cb" fo={1} />
+			<Ln at={14} n={22} w={6} d={Array.from({length: 24}, (_, i) => {const q = (i * Math.PI) / 12; const r = i % 6 ? 236 : 210; return `M${960 + Math.cos(q) * r} ${480 + Math.sin(q) * r}L${960 + Math.cos(q) * 258} ${480 + Math.sin(q) * 258}`;}).join('')} />
+			<Word x={960} y={326} at={12} t="N" s={76} />
+			<g transform={`rotate(${a} 960 480)`} opacity={tw(f, 8, 20, 0, 1, lin)} filter="url(#pen)"><path d="M960 362L992 480H928Z" fill={RED} stroke={INK} strokeWidth={6} /><path d="M960 640L992 480H928Z" fill="#7c9297" stroke={INK} strokeWidth={6} /><circle cx={960} cy={480} r={16} fill={INK} /></g>
+			<Ln at={10} n={20} w={9} d="M960 150V112M960 112m-34 -34a34 34 0 1 0 68 0a34 34 0 1 0 -68 0" />
+		</Sheet>
+	);
+};
+
+/** the bucket, and not the bucket */
+export const BucketSketch: React.FC<{dur: number; noAt: number}> = ({dur, noAt}) => (
+	<Sheet dur={dur} from={[1, 0, 0]} to={[1.08, 0, 0]}>
+		<Ln at={0} n={30} w={10} d="M660 300L740 800Q960 850 1180 800L1260 300" fill="#d98b8b" fo={0.95} />
+		<Ln at={4} n={30} w={10} d="M660 300Q960 210 1260 300Q960 390 660 300Z" fill="#b86a6a" />
+		<Ln at={12} n={26} w={8} d="M668 316C700 30 1220 30 1252 316M676 420Q960 500 1244 420" />
+		<Hatch x={1080} y={470} w={90} h={290} at={18} gap={18} k={0.12} />
+		<Ln at={noAt} n={12} w={26} c={RED} d="M520 850L1400 170" />
+	</Sheet>
+);
+
+const Key: React.FC<{x: number; at: number; c: string; r?: number}> = ({x, at, c, r = 0}) => (
+	<g transform={`rotate(${r} ${x} 330)`}><Ln at={at} n={20} w={8} d={`M${x} 330V392M${x} 452m-56 0a56 56 0 1 0 112 0a56 56 0 1 0 -112 0M${x} 452m-22 0a22 22 0 1 0 44 0a22 22 0 1 0 -44 0M${x - 15} 508V710H${x + 15}V676H${x + 44}V642H${x + 15}V612H${x + 36}V582H${x + 15}V508`} fill={c} /></g>
+);
+/** the key board by the door: one hook is empty */
+export const KeyBoard: React.FC<{dur: number; at: number}> = ({dur, at}) => {
+	const f = useCurrentFrame();
+	const sw = (i: number) => 5 * Math.sin(f * 0.07 + i) * Math.exp(-f / 160);
+	return (
+		<Sheet dur={dur} from={[1, 0, 0]} to={[1.24, -170, 20]} t={[at - 10, at + 70]}>
+			<Ln at={0} n={30} w={10} d="M400 200H1520V318H400Z" fill="#a87843" fo={0.95} />
+			<Hatch x={430} y={214} w={1010} h={84} at={14} gap={52} k={0.8} />
+			{[540, 820, 1100, 1380].map((x, i) => <Ln key={i} at={10 + i * 4} n={14} w={9} d={`M${x} 262V316Q${x} 344 ${x + 24} 334`} />)}
+			<Key x={540} at={12} c="#c9a14a" r={sw(0)} />
+			<Key x={820} at={17} c="#8fa5aa" r={sw(1)} />
+			<Key x={1380} at={22} c="#b5803c" r={sw(2)} />
+			<Ln at={at} n={20} w={7} c={RED} dash="16 20" d="M1100 330V392M1100 452m-56 0a56 56 0 1 0 112 0a56 56 0 1 0 -112 0M1085 508V710H1115V676H1144V642H1115V612H1136V582H1115V508" />
+			<Word x={1100} y={830} at={at + 6} t="?" s={130} c={RED} />
+		</Sheet>
+	);
+};
+
+const Foot: React.FC<{x: number; y: number; at: number; c: string; s?: number}> = ({x, y, at, c, s = 1}) => {
+	const f = useCurrentFrame();
+	return <g transform={`translate(${x} ${y}) rotate(-90) scale(${2.5 * s})`} opacity={tw(f, at, at + 8, 0, 0.9, lin)} filter="url(#pen)"><g fill={c}><path d="M-10 -14Q0 -24 12 -14Q16 4 8 18Q12 34 2 38Q-12 38 -9 20Q-15 2 -10 -14Z" />{[-11, -5, 2, 8, 13].map((d, k) => <circle key={k} cx={d} cy={-27 + Math.abs(k - 1) * 2.6} r={4.6 - k * 0.5} />)}</g></g>;
+};
+/** "you and I": two pairs of footprints going back together */
+export const TwoWalk: React.FC<{dur: number}> = ({dur}) => (
+	<Sheet dur={dur} from={[1.08, -70, 0]} to={[1.08, 70, 0]}>
+		<Ln at={0} n={30} w={5} c={TEAL} dash="22 20" d="M-200 510H2100" />
+		{Array.from({length: 12}, (_, i) => <Foot key={i} x={1840 - i * 156} y={(i % 2 ? 330 : 420)} at={6 + i * 8} c="#b4622a" />)}
+		{Array.from({length: 12}, (_, i) => <Foot key={`b${i}`} x={1780 - i * 156} y={(i % 2 ? 610 : 700)} at={10 + i * 8} c="#2f7482" s={0.9} />)}
+	</Sheet>
+);
+
+/** the berth where the next ship should be */
+export const EmptyBerth: React.FC<{dur: number; at: number}> = ({dur, at}) => {
+	const f = useCurrentFrame();
+	return (
+		<Sheet dur={dur} from={[1.06, 0, 0]} to={[1, 0, 0]}>
+			<Ln at={0} n={40} w={0} d="M-300 620H2300V1300H-300Z" fill={TEAL} fo={0.9} />
+			<g filter="url(#pen)" stroke={INK} strokeWidth={5} fill="none" opacity={0.6}>{Array.from({length: 16}, (_, i) => <path key={i} d={`M${((i * 397 + f * 0.8) % 2300) - 200} ${660 + (i % 5) * 64}q40 -20 80 0t80 0`} />)}</g>
+			<g opacity={tw(f, at, at + 70, 0.85, 0.12, lin)}><Ln at={8} n={30} w={7} dash="24 20" d="M480 480L520 640H1420Q1500 600 1560 450L1380 480H1200L1160 380H820L800 480ZM960 380L980 210M940 280H1020M860 420H1120" /></g>
+			<Ln at={2} n={30} w={10} d="M-200 700H420V640H-200M60 700V1000M240 700V1000" fill="#a98d62" fo={1} />
+			<Ln at={12} n={22} w={9} d="M300 640V590M270 590H330Q340 566 300 566Q260 566 270 590Z" fill="#38474d" fo={1} />
+			<Ln at={24} n={34} w={8} c="#7a5a30" d="M300 604C400 640 440 760 420 860C410 930 470 930 480 880" />
+			<Ln at={18} n={22} w={6} d="M1560 230q34 -34 60 0q26 -34 60 0M1700 310q26 -26 46 0q20 -26 46 0" />
+		</Sheet>
+	);
+};
+
+/** a folder with the company's name, and nothing in it */
+export const EmptyFolder: React.FC<{dur: number; at: number}> = ({dur, at}) => {
+	const f = useCurrentFrame();
+	const lx = 760 + 380 * (0.5 + 0.5 * Math.sin(f * 0.045 - 1.2));
+	const ly = 500 + 90 * Math.sin(f * 0.07);
+	return (
+		<Sheet dur={dur} from={[1, 0, 0]} to={[1.08, 0, 0]}>
+			<Ln at={0} n={34} w={10} d="M420 250H760L820 180H1160L1200 250H1500V830H420Z" fill="#c79b52" fo={1} />
+			<Ln at={14} n={30} w={7} d="M520 300H1400V800H520Z" fill="#f4eedb" fo={1} />
+			<Word x={990} y={238} at={12} t="Kangnam’s side" s={54} />
+			<Ln at={at} n={24} w={5} c={TEAL} dash="4 22" d="M600 400H1320M600 480H1320M600 560H1320M600 640H1320" op={0.7} />
+			<g transform={`translate(${lx} ${ly})`} opacity={tw(f, 20, 34, 0, 1, lin)} filter="url(#pen)"><circle r={118} fill="#dfeef0" fillOpacity={0.5} stroke={INK} strokeWidth={12} /><path d="M84 84L220 224" stroke="#7a5a30" strokeWidth={30} strokeLinecap="round" /></g>
+		</Sheet>
+	);
+};
+
+/** the pen that waits over the line */
+export const PenWaits: React.FC<{dur: number}> = ({dur}) => {
+	const f = useCurrentFrame();
+	const dx = 26 * Math.sin(f * 0.06);
+	const dy = -46 + 30 * Math.sin(f * 0.1);
+	return (
+		<Sheet dur={dur} from={[1.04, 0, 0]} to={[1.14, 0, -10]}>
+			<Ln at={0} n={30} w={8} d="M330 60L1640 130L1600 1180H290Z" fill="#f4eedb" fo={1} />
+			<Ln at={8} n={24} w={5} c={TEAL} d="M480 230L1440 280M476 310L1436 360M472 390L1180 428" />
+			<Ln at={14} n={24} w={8} d="M640 700L1360 736" />
+			<Word x={640} y={810} at={16} t="signed" s={60} a="start" rot={3} />
+			<g transform={`translate(${860 + dx} ${694 + dy})`} opacity={tw(f, 10, 22, 0, 1, lin)} filter="url(#pen)"><path d="M0 0L34 -88L84 -58Z" fill="#d2a24c" stroke={INK} strokeWidth={7} /><path d="M34 -88L300 -560L352 -530L84 -58Z" fill="#1d3c5f" stroke={INK} strokeWidth={8} /><path d="M150 -294L202 -264" stroke="#d2a24c" strokeWidth={12} /></g>
+			<ellipse cx={880 + dx} cy={716} rx={60} ry={9} fill={INK} opacity={0.18} />
+		</Sheet>
+	);
+};
+
+/** hot milk in a steel tumbler; then the cool buttermilk, still being blown on */
+export const Milk: React.FC<{dur: number; hotAt: number; coolAt: number; blowAt: number}> = ({dur, hotAt, coolAt, blowAt}) => {
+	const f = useCurrentFrame();
+	const blow = (a: number, x: number, y: number, k: string) => <g key={k} opacity={tw(f, a, a + 14, 0, 0.85, lin)} filter="url(#pen)">{[0, 1, 2, 3].map((i) => <path key={i} fill="none" stroke={TEAL} strokeWidth={9} strokeLinecap="round" strokeDasharray="120 70" strokeDashoffset={-f * 7 - i * 40} d={`M${x - 330} ${y + i * 44}Q${x - 180} ${y - 34 + i * 44} ${x - 30} ${y + i * 40 - 8}T${x + 170} ${y + i * 30}`} />)}</g>;
+	return (
+		<Sheet dur={dur} from={[1.24, 330, 0]} to={[1.24, -330, 0]} t={[coolAt - 34, coolAt + 40]}>
+			<Ln at={0} n={30} w={8} d="M-300 800H2300" />
+			<Hatch x={-280} y={814} w={2300} h={44} at={12} gap={40} />
+			{/* the tumbler in its davara */}
+			<Ln at={2} n={28} w={9} d="M350 640H910Q900 790 820 796H440Q360 790 350 640Z" fill={STEEL} fo={1} />
+			<Ln at={0} n={30} w={9} d="M460 330H800L768 660H492Z" fill="#b4c5c8" fo={1} />
+			<Ln at={8} n={24} w={8} d="M446 330Q630 280 814 330Q630 380 446 330Z" fill="#fbf6e8" fo={1} />
+			<Hatch x={690} y={390} w={60} h={230} at={18} gap={16} k={0.1} />
+			<Steam x={630} y={286} at={20} s={1.2} c={RED} />
+			<g opacity={tw(f, hotAt, hotAt + 8, 0, 1, lin) * tw(f, coolAt - 20, coolAt, 1, 0, lin)}><Ln at={hotAt} n={10} w={13} c={RED} d="M860 250L930 180M890 330L990 310M800 190L820 100" /></g>
+			<Word x={630} y={740} at={14} t="hot milk" s={64} />
+			{/* the glass of buttermilk */}
+			<Ln at={coolAt - 20} n={28} w={9} d="M1130 300H1450L1416 796H1164Z" fill="#f3f0dd" fo={1} />
+			<Ln at={coolAt - 10} n={22} w={7} d="M1138 400Q1290 440 1442 400M1130 300Q1290 262 1450 300" />
+			<Ln at={coolAt} n={20} w={6} c="#3f7a45" d="M1240 372q30 -56 64 -14q-20 42 -64 14M1310 392q44 -40 66 4q-30 30 -66 -4" fill="#5f9a55" />
+			<Hatch x={1360} y={470} w={56} h={280} at={coolAt + 6} gap={16} k={0.08} />
+			<Word x={1290} y={650} at={coolAt + 4} t="buttermilk" s={58} />
+			{blow(coolAt + 22, 1130, 190, 'a')}
+			{blow(blowAt, 1080, 330, 'b')}
+		</Sheet>
+	);
+};
+
+/** the marriage hall is booked; one family has said yes */
+export const Mandap: React.FC<{dur: number; cardAt: number}> = ({dur, cardAt}) => {
+	const f = useCurrentFrame();
+	return (
+		<Sheet dur={dur} from={[1.22, 240, 20]} to={[1.02, 0, 0]} t={[cardAt - 24, cardAt + 44]}>
+			<Ln at={0} n={30} w={10} d="M150 800H1090" />
+			<Ln at={0} n={34} w={10} d="M210 800V400H1030V800" fill="#e2c58f" />
+			<Ln at={6} n={30} w={10} d="M160 400L620 170L1080 400Z" fill="#b8543c" fo={0.95} />
+			{[250, 430, 760, 940].map((x, i) => <Ln key={x} at={10 + i * 3} n={20} w={8} d={`M${x} 410H${x + 54}V800H${x}Z`} fill="#f4eedb" fo={1} />)}
+			<Ln at={14} n={22} w={9} d="M520 800V560Q620 460 720 560V800" fill="#6d3b2c" fo={0.95} />
+			{/* marigold strings */}
+			<g filter="url(#pen)">{Array.from({length: 48}, (_, i) => {
+				const s = Math.floor(i / 12);
+				const u = (i % 12) / 11;
+				const x = 220 + s * 200 + u * 200;
+				const y = 420 + 96 * 4 * u * (1 - u) * 0.72;
+				return <circle key={i} cx={x} cy={y} r={15 * tw(f, 18 + i, 28 + i, 0, 1, ez.arrive)} fill={i % 2 ? '#e8902a' : '#f0b53a'} stroke="#9b5312" strokeWidth={3} />;
+			})}</g>
+			{/* the card with two families */}
+			<Ln at={cardAt} n={26} w={9} d="M1200 270H1740V800H1200Z" fill="#f6efda" fo={1} />
+			<Ln at={cardAt + 8} n={20} w={4} c={AMBER} d="M1226 296H1714V774H1226Z" />
+			<Word x={1262} y={430} at={cardAt + 10} t="Our family" s={62} a="start" />
+			<Ln at={cardAt + 22} n={16} w={13} c="#2f7d4d" d="M1590 410L1620 446L1680 366" />
+			<Word x={1262} y={600} at={cardAt + 24} t="Their family" s={62} a="start" />
+			<Ln at={cardAt + 36} n={24} w={7} c={RED} dash="14 16" d="M1266 690H1676" />
+		</Sheet>
+	);
+};
+
+/** the villain's chair: nobody in it */
+export const EmptyChair: React.FC<{dur: number}> = ({dur}) => (
+	<Sheet dur={dur} from={[1, 0, 0]} to={[1.1, 0, 10]}>
+		<Ln at={0} n={30} w={0} d="M900 90H1020L1420 860H500Z" fill="#f6e6a8" fo={0.95} />
+		<Ln at={0} n={18} w={9} d="M960 -60V40M880 100Q890 40 960 40Q1030 40 1040 100Z" fill="#38474d" fo={1} />
+		<Ln at={2} n={26} w={11} d="M800 300H1120V600H800Z" fill="#a87843" />
+		<Ln at={8} n={26} w={11} d="M770 600H1150L1190 660H730ZM750 660V860M1170 660V860M820 660V800M1100 660V800" fill="#a87843" />
+		<Hatch x={830} y={330} w={210} h={240} at={14} gap={24} k={0.2} />
+		<Ln at={10} n={24} w={6} d="M560 862H1360" />
+	</Sheet>
+);
