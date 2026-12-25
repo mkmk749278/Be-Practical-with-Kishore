@@ -9,8 +9,8 @@
 #     English/rare-earth-magnets "https://www.youtube.com/watch?v=ID" "https://www.youtube.com/watch?v=ID2@01:10-01:40"
 #
 # Arguments: <Channel>/<slug>, then URLs; URL@MM:SS-MM:SS downloads only that range. Max 1080p MP4.
-# First run only: installs python, ffmpeg, nodejs, rclone and a pinned yt-dlp, then creates the rclone remote
-# "creator" (Google Drive): a browser opens, sign in with the account that owns the Creator folder, tap Allow.
+# First run only: installs python, ffmpeg, nodejs, rclone and a pinned yt-dlp.
+# The Drive sign-in "creator" is already on the phone; this script never asks for one.
 set -uo pipefail
 DEST="${1:?usage: termux_fetch_to_drive.sh <Channel>/<slug> URL [URL@START-END ...]}"; shift
 [[ $# -ge 1 ]] || { echo "give at least one URL" >&2; exit 2; }
@@ -23,9 +23,11 @@ command -v rclone >/dev/null && command -v ffmpeg >/dev/null && command -v node 
   || pkg install -y python ffmpeg nodejs rclone
 python3 -m pip show yt-dlp 2>/dev/null | grep -q "^Version: 2026.8.19" || python3 -m pip install -q "yt-dlp==2026.8.19"
 
-if ! rclone listremotes | grep -q "^creator:$"; then
-  echo "One-time Google Drive sign-in: a browser opens; choose the account that owns the Creator folder and tap Allow."
-  rclone config create creator drive scope=drive root_folder_id="$CREATOR_FOLDER_ID" >/dev/null || { echo "rclone sign-in failed" >&2; exit 3; }
+# One Drive sign-in for the whole phone: "creator", the one the studio worker uses and tests before every job. Never make or renew one here: the old check
+# (listremotes | grep -q under pipefail) could say "missing" while it was there, and then a new sign-in replaced the working one (26 DEC 2026).
+DRIVE="creator,root_folder_id=$CREATOR_FOLDER_ID:"
+if ! rclone lsf "$DRIVE" --max-depth 1 --contimeout 20s </dev/null >/dev/null; then
+  echo "Google Drive did not answer through the phone's sign-in (creator). Files already downloaded are kept. Tell Claude: phone Drive sign-in." >&2; exit 3
 fi
 
 # "Sign in to confirm you're not a bot" (seen on the mobile IP, 2026-10-30): sign in with a THROWAWAY Google account's
@@ -60,7 +62,7 @@ for entry in "$@"; do
 done
 echo "$ok of $n downloaded. Uploading to Drive: Creator/$DEST/footage/"
 rclone copy --drive-chunk-size 64M --retries 4 --stats-one-line --stats 20s \
-  --include "*.mp4" --include "fetched.csv" . "creator:$DEST/footage" && {
+  --include "*.mp4" --include "fetched.csv" . "${DRIVE}$DEST/footage" && {
   echo "Done. Tell Claude: footage is in Drive, Creator/$DEST/footage ($ok clips)."
-  rclone link "creator:$DEST/footage" 2>/dev/null || true
+  rclone link "${DRIVE}$DEST/footage" 2>/dev/null || true
 }

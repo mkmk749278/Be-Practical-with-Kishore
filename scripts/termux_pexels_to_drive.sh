@@ -21,9 +21,11 @@ SLUG=$(basename "$DEST")
 OUT="$HOME/creator_fetch/$SLUG/pexels"
 mkdir -p "$OUT" && cd "$OUT" || exit 1
 command -v rclone >/dev/null && command -v python3 >/dev/null && command -v curl >/dev/null || pkg install -y curl python rclone
-if ! rclone listremotes | grep -q "^creator:$"; then
-  echo "One-time Google Drive sign-in: a browser opens; choose the account that owns the Creator folder and tap Allow."
-  rclone config create creator drive scope=drive root_folder_id="$CREATOR_FOLDER_ID" >/dev/null || { echo "rclone sign-in failed" >&2; exit 3; }
+# One Drive sign-in for the whole phone: "creator", the one the studio worker uses and tests before every job. Never make or renew one here: the old check
+# (listremotes | grep -q under pipefail) could say "missing" while it was there, and then a new sign-in replaced the working one (26 DEC 2026).
+DRIVE="creator,root_folder_id=$CREATOR_FOLDER_ID:"
+if ! rclone lsf "$DRIVE" --max-depth 1 --contimeout 20s </dev/null >/dev/null; then
+  echo "Google Drive did not answer through the phone's sign-in (creator). Files already downloaded are kept. Tell Claude: phone Drive sign-in." >&2; exit 3
 fi
 UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36"
 # Append, never overwrite: a second run for the same film keeps the first run's titles (india-chip-fab-wall, 30 NOV 2026:
@@ -62,5 +64,5 @@ print(title); print(best[0] if best else 0); print(best[1] if best else "")
   sleep 2
 done
 echo "Uploading $ok of $n clips to Drive: Creator/$DEST/footage/pexels/"
-rclone copy "$OUT" "creator:$DEST/footage/pexels" --include "*.mp4" --include "pexels_fetched.csv" --stats-one-line --stats 20s
+rclone copy "$OUT" "${DRIVE}$DEST/footage/pexels" --include "*.mp4" --include "pexels_fetched.csv" --stats-one-line --stats 20s
 echo "Done: $ok of $n downloaded. Tell the session: pexels clips are in Drive."

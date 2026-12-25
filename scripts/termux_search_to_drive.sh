@@ -20,9 +20,11 @@ rm -rf "$OUT" && mkdir -p "$OUT" && cd "$OUT" || exit 1
 command -v rclone >/dev/null && command -v ffmpeg >/dev/null && command -v node >/dev/null && command -v python3 >/dev/null \
   || pkg install -y python ffmpeg nodejs rclone
 python3 -m pip show yt-dlp 2>/dev/null | grep -q "^Version: 2026.8.19" || python3 -m pip install -q "yt-dlp==2026.8.19"
-if ! rclone listremotes | grep -q "^creator:$"; then
-  echo "One-time Google Drive sign-in: a browser opens; choose the account that owns the Creator folder and tap Allow."
-  rclone config create creator drive scope=drive root_folder_id="$CREATOR_FOLDER_ID" >/dev/null || { echo "rclone sign-in failed" >&2; exit 3; }
+# One Drive sign-in for the whole phone: "creator", the one the studio worker uses and tests before every job. Never make or renew one here: the old check
+# (listremotes | grep -q under pipefail) could say "missing" while it was there, and then a new sign-in replaced the working one (26 DEC 2026).
+DRIVE="creator,root_folder_id=$CREATOR_FOLDER_ID:"
+if ! rclone lsf "$DRIVE" --max-depth 1 --contimeout 20s </dev/null >/dev/null; then
+  echo "Google Drive did not answer through the phone's sign-in (creator). Files already downloaded are kept. Tell Claude: phone Drive sign-in." >&2; exit 3
 fi
 
 echo "query,n,id,title,channel,duration_s,upload_date,url" > results.csv
@@ -35,4 +37,4 @@ for query in "$@"; do
     "ytsearch12:$query" >> results.csv || echo "   search $q had errors (kept what came back)" >&2
 done
 echo "$(($(wc -l < results.csv) - 1)) results. Uploading to Drive: Creator/$DEST/search/"
-rclone copy --retries 4 . "creator:$DEST/search" && echo "Done. Tell Claude: search results are in Drive, Creator/$DEST/search."
+rclone copy --retries 4 . "${DRIVE}$DEST/search" && echo "Done. Tell Claude: search results are in Drive, Creator/$DEST/search."

@@ -230,6 +230,9 @@ Starting points, kind C. Break any with a reason in `treatment.md`.
   click-to-copy Termux line per film (`scripts/termux_fetch_to_drive.sh`, every span as `URL@MM:SS-MM:SS`, straight
   into Drive `footage/`), or one Cowork request (the home laptop); never a VPN or proxy around a block.
 - **Drive:** one folder per film, `Creator/English/<slug>/`; media never in git. Upload with `scripts/upload_gdrive.sh`.
+- **One Google sign-in on the phone (owner, 26 DEC 2026: "permanent, seamless").** Every phone job and script uses the rclone remote `creator` with this project's
+  folder id (`creator,root_folder_id=<id>:`). **Never ask the owner to run `rclone config reconnect` or `create`,** and never give a script its own remote. If a job
+  says Drive did not answer, read `Studio-Queue/worker/status.txt` first: the worker keeps the job and sends it again when Drive is back.
 - **The studio bridge (owner, 3 DEC 2026; worker v2 4 DEC; PLAYBOOK §11.1):** a Termux worker on the owner's phone runs
   jobs from Drive `Studio-Queue/pending/`, queued with `scripts/studio_job.sh`: `fetch_media` (whole videos),
   `fetch_transcript` (English subtitles only, to scout long recordings), `fetch_clip` (exact spans, ≤1080p),
