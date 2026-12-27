@@ -3,7 +3,8 @@
 ## The promise
 In one sentence: India has built its first big rare earth magnet plant and picked five makers to go further. Why does its own refiner have powder for only about one of them, and
 why did the family that built the first plant come last in the queue for it?
-- **Title (main):** "They Built India's Magnet Plant. Came 5th." (42 characters, `fit_check` 5/6). It never says "first plant", so the old small magnet plants stay respected.
+- **Title (final, 27 DEC, with Gemini's strangers):** "India's Big Magnet Plant Came Last. Why?" (40). Backup: "India Plans 5 Magnet Plants. 1/4 the Powder." (`review/gemini_narration-review_check.md`)
+- **Title before that:** "They Built India's Magnet Plant. Came 5th." (42 characters, `fit_check` 5/6). It never says "first plant", so the old small magnet plants stay respected.
 - **Alternatives:** "India's Rare Earth Plan Has 1/4 the Powder" (42, 6/6: IREL's 500 tonnes of the 2,000 needed, M08, M09) · "India's Magnet Plan Has Powder for 1 in 4" (41, 5/6)
 - **Dropped:** "India Plans 5 Magnet Factories. Powder for 1." Gemini's fan dealer took a "Powder for 1" title to mean one factory gets it all. In truth three share it: 200, 167 and 133 tonnes (M10).
 - **The gap:** India can now make the magnet, but it can promise the powder for only a quarter of what it plans to make.
