@@ -1,6 +1,6 @@
 # Recording file: rare earth magnets
 
-1386 words · 1 blocks · about 9–10 minutes at 145–155 words a minute.
+1389 words · 1 blocks · about 9–10 minutes at 145–155 words a minute.
 
 **Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/rem_bNN.mp3` (NN = block number).
 
@@ -94,7 +94,7 @@ Even the pan at the front of the line is only half full.
 
 Wait, don't we have millions of tonnes of this in our beach sand? You and I have walked on that beach before, in an earlier film. Yes, we do. Only, by the government's own figure, a whole tonne of that sand holds a little over half a kilo.
 
-And a motor that runs hot usually wants a pinch of one more metal, dysprosium, which that sand hardly gives us. I-R-E-L has just opened its first real unit for it.
+And when your scooter's motor runs hot, its magnets usually want a pinch of one more metal, dysprosium, which that sand hardly gives us. I-R-E-L has just opened its first real unit for it.
 
 So is India moving? Yes. Just slower than the plants.
 
@@ -114,7 +114,7 @@ This is Be Practical with Kishore. Stay practical.
 
 ## Recording blocks (tap to copy)
 
-### Block 1 of 1 · 7663 characters · save as `voice/rem2_b01.mp3`
+### Block 1 of 1 · 7688 characters · save as `voice/rem2_b01.mp3`
 
 ```
 Try pulling this little silver block off a steel plate. You'll need both hands.
@@ -205,7 +205,7 @@ Even the pan at the front of the line is only half full.
 
 Wait, don't we have millions of tonnes of this in our beach sand? You and I have walked on that beach before, in an earlier film. Yes, we do. Only, by the government's own figure, a whole tonne of that sand holds a little over half a kilo.
 
-And a motor that runs hot usually wants a pinch of one more metal, dysprosium, which that sand hardly gives us. I-R-E-L has just opened its first real unit for it.
+And when your scooter's motor runs hot, its magnets usually want a pinch of one more metal, dysprosium, which that sand hardly gives us. I-R-E-L has just opened its first real unit for it.
 
 So is India moving? Yes. Just slower than the plants.
 
