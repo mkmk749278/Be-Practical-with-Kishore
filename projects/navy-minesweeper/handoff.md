@@ -7,8 +7,8 @@
 - Fresh facts, 27 DEC ~1 PM IST (own search, 4 queries): no official tender notice or contract; Iran's mine claims and the American denials are in the news again this week, and the narration's wording still holds.
 
 **Next, in order:**
-1. ~1:33 PM IST: confirm it is public.
-2. After it is public: `scripts/yt_upload.py projects/navy-minesweeper --comment OZ8KhKBN32I`; the owner pins it, adds the two Test & Compare thumbnails and the end screen (tejas-radar).
+1. DONE: public, confirmed 1:33 PM IST; comment and sources reply posted (`UgySu3o1v84y209sieR4AaABAg`).
+2. The owner pins the comment, adds the two Test & Compare thumbnails and the end screen (tejas-radar).
 3. Studio checks: 24 h (28 DEC 1:30 PM IST), 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
 
 **To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.

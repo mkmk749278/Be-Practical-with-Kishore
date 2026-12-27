@@ -52,6 +52,7 @@ Owner, 22 DEC: "Every repo has to know what's actually we have." No keys, addres
 Android app → GitHub Actions + the existing Play Console. Timer or watcher → GitHub Actions. Research and first drafts → Gemini. Decisions, checks, code → Claude. Money and live trading → the server, alone.
 
 **Decisions log (newest first; date, decision, why):**
+- 27 DEC ~1 PM IST, BPK: owner approved the minesweeper 4K and asked for today at the best time left: public 1:30 PM IST (`OZ8KhKBN32I`), Monetisation ON by the owner. A Sunday early-afternoon slot test; Hormuz mine claims are in this week's news.
 - 23 DEC, Be Practical: monetisation is switched On for every film before it goes public (owner: "We are here to earn money right"). The YouTube API cannot set it and API uploads arrive Off, so Claude asks him right after each upload and gets his "on"; applies to every channel we upload to once it is in the Partner Programme.
 - 22 DEC ~6:40 PM IST, BPK: Be Practical now uses the shared Gemini pool (owner, 22 DEC: "all gemini accounts work together"): a request/answer pair per task (`to_gemini_<task>.md` / `from_gemini_<task>`), no handoff emails either way, our rules sent to Drive with each request. The other film repos that still print a `[GEMINI-HANDOFF]` email should drop it too, or two Geminis can do the same job.
 - 22 DEC ~11 PM IST, BPK: owner: next film "mostly defence side bottle necks… where actually did mistake": Claude picked `navy-minesweeper` (no minesweeper since 2019; Hormuz mines live); rare earth sequel waits.
@@ -96,7 +97,7 @@ and what they did better this week, and one upgrade for today.
   720p cut for the owner. 22 DEC: 1,050 subscribers, 260,328 views, 28 videos. Series "India's Missing Parts" locked.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · WATCHING (23 DEC) tejas-radar public, `xsnK2nqPmI0`, 5,746 views at 24 h, next look 26 DEC · ACTING (24 DEC) navy-minesweeper: r05 720p waits for the owner's approval · WATCHING (22 DEC) rare-earth-magnet-2, after it · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
+- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · WATCHING (23 DEC) tejas-radar public, `xsnK2nqPmI0`, 5,746 views at 24 h, next look 26 DEC · WATCHING (27 DEC) navy-minesweeper public, `OZ8KhKBN32I`, since 27 DEC 1:30 PM IST, next look 28 DEC 1:30 PM · WATCHING (22 DEC) rare-earth-magnet-2, after it · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
   13 DEC 11:00 AM IST; Studio checks at 24 h, 7 d, 28 d due · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
