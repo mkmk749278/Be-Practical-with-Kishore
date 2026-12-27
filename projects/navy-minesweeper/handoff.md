@@ -1,17 +1,15 @@
 # navy-minesweeper · handoff
 
-## CONTINUE HERE (paused by the owner, 24 DEC 3:45 PM IST: "Merge with handoff we do continue later")
-**Where it stands:** the film is built and rendered at 720p. **The cut is NOT approved yet: it waits for the owner to watch it.** Narration v5 and voice B (soft enhance) are his choices of 24 DEC; plan v2, title and thumbnails approved 23 DEC.
-- The cut: Drive `renders/minesweeper_r05_720p.mp4`, https://drive.google.com/file/d/1DnJRDmnO7r8IH0y41-1ekOXDtqpDYJ1Z/view (7:28, -14.1 LUFS, all 120 shots looked at).
-- Gemini heard and watched r04 ("close to lock"); its fixes are in r05 (`review/gemini_cut-audit_r4_check.md`). Gemini has not seen r05. No Gemini job is open.
+## CONTINUE HERE (27 DEC, ~10:25 AM IST)
+**The owner, 27 DEC: "continue next video render in 4k with refinements".** Taken as his go for the 4K after our refinements; his approval of the finished 4K is still due before any upload.
+- Refinements to r05 are in (`review/review.md`, "r06"); timing, voice and mix unchanged, no separate 720p of them.
+- **4K rendering: run 52058471868**, branch `claude/charming-heisenberg-6h83cc` (PR #87), Drive `renders/minesweeper_master_4k.mp4`, with the heavier Blender masters from Drive `render-media-4k/`. (Run 52058323057 was cancelled: it had started before that folder was complete.)
 
 **Next, in order:**
-1. Ask the owner about r05: anything that feels like a cut, too slow or too much, with the time. Fix and render r06, or on his yes stop editing.
-2. **4K once, only after his yes:** `remotion-render.yml` with film `navy-minesweeper`, drive `English/navy-minesweeper`, comp `minesweeper`, scale `2`, name `minesweeper_master_4k.mp4`. Check it, then his approval of the 4K.
-3. Fresh-facts gate within 24 h of upload (Gemini `fresh-facts` and our own search): the tender rests on one newspaper (5 DEC); Britain's November buy; the Navy still has none.
-4. Package: thumbnails from Drive `thumbnails/final/`; `youtube/metadata.json` (chapters) and `youtube/navy-minesweeper.en.srt` are already on v5 timing (r05 kept the same timing).
-5. Upload Private and scheduled at 11:00 AM IST, alone, once tejas-radar has peaked (two falling days). **Ask for Monetisation ON straight after the upload.** 7:28 is under 8:00: no mid-rolls.
-6. Offered twice, his choice: his own 10 s phone clip of the compass and the kadhai.
+1. Check the 4K (size, length 448.3 s, -14.1 LUFS, no freeze, the changed shots), then the owner watches it and approves.
+2. Fresh-facts gate within 24 h of upload (Gemini `fresh-facts` and our own search): the tender rests on one newspaper (5 DEC). Our search of 27 DEC found nothing newer.
+3. Upload Private and scheduled at 11:00 AM IST, alone. tejas-radar has peaked (6,085, then 2,264, then about 800 a day), so the slot is open from 28 DEC. **Ask for Monetisation ON straight after the upload.** 7:28: no mid-rolls.
+4. Package is ready: `youtube/metadata.json`; thumbnails in `assets/thumbs_final/` (Drive `thumbnails/final/`).
 
 **To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.
 **Other films:** tejas-radar check 26 DEC 11:10 AM IST (a scheduled task of this session), then 30 DEC and 20 JAN; `PI_OkQncOpg` look due 24 DEC; then rare-earth-magnet-2 (open filings M25 to M28, plan v2).
@@ -66,3 +64,4 @@
 - **24 DEC ~2:20 PM IST:** r04 rendered, measured and looked at; Gemini cut-audit requested. Owner's approval of the cut still due.
 - **24 DEC ~2:42 PM IST:** Gemini heard and watched r04 ("close to lock"); its fixes are in (`review/gemini_cut-audit_r4_check.md`). r05 720p dispatched; then the owner's approval of the cut.
 - **24 DEC ~3 PM IST:** r05 checked and sent to the owner: https://drive.google.com/file/d/1DnJRDmnO7r8IH0y41-1ekOXDtqpDYJ1Z/view . **Waiting: the owner's approval of the cut**, then 4K once.
+- **27 DEC ~10:15 AM IST:** r05 looked at again shot by shot (two frames of each of the 120): ten small flaws fixed, 4K dispatched.

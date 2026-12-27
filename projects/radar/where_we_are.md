@@ -103,6 +103,8 @@ and what they did better this week, and one upgrade for today.
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 27 DEC ~10:20 AM IST, owner's decision: navy-minesweeper goes to 4K with refinements (ACTING; his approval of the 4K before upload). tejas-radar WATCHING: 10,003 views on day 4, first minute kept 57%, but only 0.7 subscribers
+    per 1,000 views; its wave is falling. Electronics (`PI_OkQncOpg`) 383 views on day 8: DONE, no second wave. Channel 1,050 subscribers, 270,719 views.
   - 24 DEC ~3:45 PM IST, owner's decisions: (1) minesweeper narration told forward (v5), recorded by him; (2) the soft-enhanced voice; (3) our own drawings and satellite views instead of stock pictures; (4) Gemini strict on quality, free in creativity, and it must know who we are;
     (5) "merge with handoff, we continue later": r05 720p is with him, not approved. tejas-radar: 5,746 views at 24 h. One Gemini could not hear sound files until told how to open them (skill `ear-and-eye` §0).
   - 23 DEC ~3:10 PM IST, YouTube Studio's four ideas (owner sent them), checked with a 30-day scan and our comments: rare earth magnets hot (573K views/day, lift 2.0): goes on as rare-earth-magnet-2 with the Ola ferrite motor

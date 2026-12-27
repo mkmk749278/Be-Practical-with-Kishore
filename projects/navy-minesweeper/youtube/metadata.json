@@ -8,8 +8,11 @@
     }
   ],
   "thumbnails": {
-    "main": "TO SET: Drive thumbnails/final, '0 LEFT?'",
-    "challengers": [],
+    "main": "assets/thumbs_final/thumb_01_main_0left.jpg",
+    "challengers": [
+      "assets/thumbs_final/thumb_02_challenger_whereisit.jpg",
+      "assets/thumbs_final/thumb_03_challenger_yourgas.jpg"
+    ],
     "sources": "made by Gemini at the plan, mark removed; the film itself has no AI image"
   },
   "description": "India's Navy has no minesweeper today. Yet a hall made for building them has been open in Goa since 2020.\n\nWe follow one old ship, INS Kozhikode, from 2010 to her last sunset in 2019, to find where India lost the next one. Then a surprise in the Navy's own 115-page paper, and the one line to look for when the order comes.\n\nIllustrations are marked; what is reported or claimed is said to be.\n\n0:00 The mine that waits\n0:24 Your red cylinder\n1:07 The compass and the kadhai\n1:53 2010: her clock starts\n2:50 2014 and 2017\n3:29 2018: the price\n3:57 2019: the last sunset\n4:37 The hall opens\n5:20 The ship itself changed\n6:19 One line to look for\n6:52 Nobody over the mine\n\nSatellite pictures: contains modified Copernicus Sentinel data 2026. Land heights: Copernicus DEM, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.",
@@ -85,6 +88,6 @@
   ],
   "captions": "youtube/navy-minesweeper.en.srt",
   "end_screen": "the Tejas radar film (xsnK2nqPmI0), then the playlist; set in Studio (the API cannot)",
-  "pinned_comment": "Thank you for walking back with me till the end.\n\nYou might ask me, Kishore, is our Navy blind to mines then? No. It has clip-on sweeping gear that smaller boats can carry. What it does not have is a ship built for that job, and the last one left in April 2019.\n\nOne fact to keep: Goa Shipyard says it is already developing a boat with no crew, for our Navy, for mine work.\n\nIf you served on our minesweepers, or worked in a yard, tell me what the papers leave out. And for everyone: in 2010, would you have built the hall first, or signed for the ship first?\n\nWhen the order is given, we will read the hull line together. Subscribe, and be here for it.",
+  "pinned_comment": "Thank you for walking with me till the end.\n\nYou might ask me, Kishore, is our Navy blind to mines then? No. It has clip-on sweeping gear that smaller boats can carry. What it does not have is a ship built for that job, and the last one left in April 2019.\n\nOne fact to keep: Goa Shipyard says it is already developing a boat with no crew, for our Navy, for mine work.\n\nIf you served on our minesweepers, or worked in a yard, tell me what the papers leave out. And for everyone: in 2010, would you have built the hall first, or signed for the ship first?\n\nWhen the order is given, we will read the hull line together. Subscribe, and be here for it.",
   "pinned_reply": "The sources for this film:\nhttps://www.globalmilitary.net/news/crewed-minehunters-vs-drone-motherships-how-navies-find-and-destroy-sea-mines-explainer/\nhttps://www.navalnews.com/naval-news/2023/08/india-launches-hunt-for-new-mcm-vessels/\nhttps://goashipyard.in/products/mine-counter-measure-vessel-mcmv\nhttps://gcaptain.com/u-s-rejects-irans-mine-claim-as-hormuz-shipping-threat-remains-severe/\nhttps://defensemirror.com/news/24224/Indian_Navy_to_buy_Mine_Counter_measures_from_Thales_Australia\nhttps://www.thehindu.com/news/national/andhra-pradesh/ins-kozhikode-sails-into-the-sunset/article26832018.ece\nhttps://www.defensenews.com/naval/2018/01/09/india-cancels-minesweepers-deal-with-south-korea\nhttps://www.business-standard.com/article/news-ians/rs-3-crore-bond-from-korean-defence-firm-confiscated-114113000357_1.html\nhttps://indiannavy.gov.in/sites/default/files/RFI%20for%20Procurement%20of%2012%20x%20%20Mine%20Counter%20Measure%20Vessels%20%28MCMVs%29.pdf\nhttps://www.deccanherald.com/india/navys-next-generation-destroyers-to-pack-indigenous-weapons-construction-in-3-years-4243534\nAlso: Goa Shipyard's annual report 2025-26, and the 25th and 40th reports of Parliament's Standing Committee on Defence."
 }
