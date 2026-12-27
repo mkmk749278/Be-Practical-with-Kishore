@@ -30,3 +30,4 @@
 - **27 DEC ~6:10 PM IST: Gemini's answer checked, `plan.md` v3 written, two thumbnails finished (Drive `thumbnails/final/`), the third asked again. WAITING: the owner approves plan, title and thumbnails.**
 - 27 DEC ~6:55 PM IST: owner's screenshot: Gemini 2 finished the third-thumbnail job but its safety check refused to save to Drive without his explicit consent (five CAIIB reports too), so no wake-up comes. He has the consent line to paste.
   **If a pool job stays silent, ask for the Gemini chat screen before waiting longer.**
+- 27 DEC ~7:20 PM IST: the third thumbnail reached Drive after the owner stepped in; finished and sent to him. **WAITING only for his approval of the plan, title and three thumbnails.**

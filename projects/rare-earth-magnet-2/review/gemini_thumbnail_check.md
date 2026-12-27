@@ -12,3 +12,4 @@
 | Subscribe for a real follow-up, not a list | fair; "in February we check" promises a date | TAKEN without the date |
 | Two January dates at the end | China's pause may change before release | NOT the ending; release-day check |
 | No film tells the fifth place | our own YouTube search shows no such title; we did not watch them all | said that way in the plan |
+| "NONE LEFT?" (`gemini_thumbnail_v3.md`) | words right, no other text, mark removed and corner clean; a question, not a claim: none is reserved for the fifth (M26) | CHALLENGER |

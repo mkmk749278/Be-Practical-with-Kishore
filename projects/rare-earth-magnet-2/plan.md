@@ -8,7 +8,7 @@ why did the family that built the first plant come last in the queue for it?
 - **Dropped:** "India Plans 5 Magnet Factories. Powder for 1." Gemini's fan dealer took a "Powder for 1" title to mean one factory gets it all. In truth three share it: 200, 167 and 133 tonnes (M10).
 - **The gap:** India can now make the magnet, but it can promise the powder for only a quarter of what it plans to make.
 - **Thumbnails** (Drive `thumbnails/final/`; mark removed, checked at phone size): 1. **"LAST IN LINE?"** (main) five steel pans, three with less and less powder, two empty, a silver magnet beside the last ·
-  2. **"WHERE'S THE REST?"** a scooter motor with only some of its magnet slots filled · 3. a new one is being made. The hoppers image ("POWDER FOR ONE?") is dropped: it shows one getting everything.
+  2. **"WHERE'S THE REST?"** a scooter motor with only some of its magnet slots filled · 3. **"NONE LEFT?"** a steel scoop scraping an empty tin, a silver magnet beside it. The hoppers image ("POWDER FOR ONE?") is dropped: it shows one getting everything.
 
 ## The edge
 Everyone tells China against India, or lists the five names. **We read the queue.** The tender gives IREL's powder to whoever asks the government for the least money. The one winner that had
