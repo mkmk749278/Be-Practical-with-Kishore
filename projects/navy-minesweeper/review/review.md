@@ -50,3 +50,6 @@ ship return three times (the idea of the film); "ocean" opens and closes.
 | 6:01 | label ran over the Dutch ship | split in two lines, clear of her |
 | hero shots | 7 to 17 Mbps clips | the 12 to 47 Mbps masters, same frames (Drive `render-media-4k/clips/`) |
 Fresh facts, our search 27 DEC: no contract or official notice found; the tender still rests on one newspaper, as the voice says. To repeat within 24 h of upload.
+
+4K master check, 27 DEC: sound bit-identical to r05; `cut_check.py` reports no flash and no freeze, only the short-shot and uneven-motion notes of the kind r05 had; one frame of each of the 120 shots looked at, every fix in, nothing missing.
+The one new motion flag (0:39) was opened frame by frame: the map moves on every frame, as in r05.

@@ -3,10 +3,10 @@
 ## CONTINUE HERE (27 DEC, ~10:25 AM IST)
 **The owner, 27 DEC: "continue next video render in 4k with refinements".** Taken as his go for the 4K after our refinements; his approval of the finished 4K is still due before any upload.
 - Refinements to r05 are in (`review/review.md`, "r06"); timing, voice and mix unchanged, no separate 720p of them.
-- **4K rendering: run 52058471868**, branch `claude/charming-heisenberg-6h83cc` (PR #87), Drive `renders/minesweeper_master_4k.mp4`, with the heavier Blender masters from Drive `render-media-4k/`. (Run 52058323057 was cancelled: it had started before that folder was complete.)
+- **4K master DONE and checked (27 DEC, ~11:20 AM IST)**: run 52058471868, Drive `renders/minesweeper_master_4k.mp4` (id `1bO1MEdgoj4aNa4deP0MSwgR8GW6X_Gro`): 3840x2160, 60 fps, 448.33 s, 21.9 Mbps, 1.22 GB, -14.1 LUFS, sound bit-identical to r05, one frame of all 120 shots looked at. **Waiting for the owner's yes on it and on the slot (proposed Tue 29 DEC, 11:00 AM IST).**
 
 **Next, in order:**
-1. Check the 4K (size, length 448.3 s, -14.1 LUFS, no freeze, the changed shots), then the owner watches it and approves.
+1. The owner watches the 4K and approves it with the slot (the check is done).
 2. Fresh-facts gate within 24 h of upload (Gemini `fresh-facts` and our own search): the tender rests on one newspaper (5 DEC). Our search of 27 DEC found nothing newer.
 3. Upload Private and scheduled at 11:00 AM IST, alone. tejas-radar has peaked (6,085, then 2,264, then about 1,600 over 25 to 27 DEC), so the slot is open from 28 DEC. **Ask for Monetisation ON straight after the upload.** 7:28: no mid-rolls.
 4. Package is ready: `youtube/metadata.json`; thumbnails in `assets/thumbs_final/` (Drive `thumbnails/final/`).
