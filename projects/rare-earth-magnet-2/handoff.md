@@ -28,3 +28,5 @@
 - IREL's bids open 1 JAN and China's pause ends 10 JAN: both can change lines, so they are rechecked before release, and the film doesn't depend on either.
 - 27 DEC ~5:05 PM IST: Gemini's thumbnail job passed from Gemini 3 (no answer) to Gemini 2; last look about 7 PM IST. Process numbers sourced (M43–M46).
 - **27 DEC ~6:10 PM IST: Gemini's answer checked, `plan.md` v3 written, two thumbnails finished (Drive `thumbnails/final/`), the third asked again. WAITING: the owner approves plan, title and thumbnails.**
+- 27 DEC ~6:55 PM IST: owner's screenshot: Gemini 2 finished the third-thumbnail job but its safety check refused to save to Drive without his explicit consent (five CAIIB reports too), so no wake-up comes. He has the consent line to paste.
+  **If a pool job stays silent, ask for the Gemini chat screen before waiting longer.**
