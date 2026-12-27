@@ -45,7 +45,7 @@ Judged at 7 days: subscribers per 1,000 views (Tejas radar: 7 from 10,003 views;
 | 0:00 | A small silver block, pulled off a steel plate with both hands. Sixty people near Hyderabad are making these now, in trial runs | the magnet; the pans just behind it (= main thumbnail) |
 | 0:18 | The paradox: India plans five factories like this. Our own refiner has powder enough for about one, and three of them must share it. And in that line, the people who already built theirs are standing last | five pans, the empty ring |
 | 0:40 | The loop: who gets the powder, and who made that rule? | the table, seen from the last pan |
-| 1:00 | What they are making, in 90 seconds: their own batch. Oxide to metal, metal to powder, and then every grain turned to face one way | Blender: grains turning as one (set piece) |
+| 1:00 | What they are making, in 90 seconds: their own batch. Oxide to metal, metal to powder, and then every grain turned to face one way, baked at over a thousand degrees, coming out smaller than it went in (M43–M46) | Blender: grains turning as one (set piece) |
 | 2:30 | Who they are: a granite family that learned to make the tools that cut the stone, then this. A year late, and we say so | granite, diamond tools, the plant |
 | 3:10 | The sting: their magnet costs 25 to 30% more than China's. Why would anyone pay? July 2025: Chetak output halves when Chinese magnets stop | two quotations on one desk; Chetak line |
 | 4:00 | "Then skip the magnet": Ola's ferrite motor. Ola says tests found it matches on net power (M41); the magnet itself is weaker for its size (M42) | two motors, same job |
@@ -74,5 +74,5 @@ H1 the five pans, pour and ring · H2 grains turning into line · H3 oxide to me
 - NFTDC, the laboratory behind the plant by the government's account, stands with Coal India in second place. Told as a fact, not a betrayal. The company says "in-house" technology.
 
 ## Still open, none changes the shape
-temperatures and grain size from a paper · the first bidder's site and any sales news, rechecked within 24 h of
+powder and air (why oxygen ruins a batch) from a paper · the first bidder's site and any sales news, rechecked within 24 h of
 release · clean footage of the plant.
