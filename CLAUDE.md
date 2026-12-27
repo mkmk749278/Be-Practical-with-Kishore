@@ -29,8 +29,9 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
   the cut, the 4K and the slot 22 DEC). Comment posted; Studio checks at 24 h, 7 d and 28 d
   (`projects/tejas-radar/handoff.md`). **1,050 subscribers on 22 DEC: past the 1,000 goal.**
 - **Just released:** **navy-minesweeper** ("India's Navy Has 0 Minesweepers. How?"; plan v2, title, thumbnails approved 23 DEC; narration v5, told forward with INS Kozhikode as the clock, recorded by the owner and its soft-enhanced voice chosen by him 24 DEC;
-  r05 720p checked 24 DEC; **owner 27 DEC: "render in 4k with refinements"**: ten fixes in, 4K rendered and checked 27 DEC, approved by the owner 27 DEC, uploaded `OZ8KhKBN32I`, public since 27 DEC 1:30 PM IST, 24 h check 28 DEC; start at "CONTINUE HERE" in `projects/navy-minesweeper/handoff.md`; runner-up: Bofors drawings to Dhanush). **Next film: rare-earth-magnet-2**
-  (plan v1 and thumbnails made, not yet checked or approved; `projects/rare-earth-magnet-2/handoff.md`).
+  r05 720p checked 24 DEC; **owner 27 DEC: "render in 4k with refinements"**: ten fixes in, 4K rendered and checked 27 DEC, approved by the owner 27 DEC, uploaded `OZ8KhKBN32I`, public since 27 DEC 1:30 PM IST, 24 h check 28 DEC; start at "CONTINUE HERE" in `projects/navy-minesweeper/handoff.md`; runner-up: Bofors drawings to Dhanush).
+- **Open film: rare-earth-magnet-2** ("They Built India's Magnet Plant. Came 5th."; owner, 27 DEC: "Ok start next film", then "finalise everything"): plan v3, title and
+  three thumbnails final under the delegation below; narration finalised with Gemini, then the owner records (`projects/rare-earth-magnet-2/handoff.md`).
 - **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
   motherboard → Tejas engine sequel (7–8 min test; moved up 12 DEC for the Kaveri-on-Tejas wave) → rare earth sequel →
   ATAGS barrel → CRGO transformer steel → forged wheel → turbine blade (Republic Day week) → bullet train (once confirmed)
@@ -94,6 +95,9 @@ rule by its kind:
 
 **Claude is the channel's admin for interest, continuity and satisfaction** (owner, 22 DEC): solve them, don't ask him for material; every film moves
 "the list" (PLAYBOOK §6.1, `projects/channel-research/series_list.md`).
+**Claude is channel admin and owner, and finalises with Gemini** (owner, 27 DEC 2026: "treat yourself as channel admin and owner. Discuss everything with Gemini both of you can finalise"): the
+plan, title, thumbnails and narration are finalised by Claude and Gemini and reported to him, not sent for approval. He records, and still approves the audio, the 720p cut and the 4K. Asked first, always:
+money, deletions, public posts in his name, channel-wide settings. Limits and reason: PLAYBOOK §2.
 
 **A. Hard lines: never bend.**
 - **Facts:** only from collected sources (knowledge stops at June 2026); every factual line a `claims.csv` row with a
@@ -159,10 +163,10 @@ against them, everything else pays that promise. **Decide early, build once.** E
    sentence**, the objection ledger, the story bank, search words; no edge, no film → 3. **The plan** (§5): **the bet** (§0) and the locked
    promise with **the title and the three thumbnails made first** (Gemini `thumbnail` handoff, Claude removes the mark;
    §15.2), cold opens and endings that differ in kind, the creative spine, the beat sheet, the hero shots; independent
-   plan review; **the owner approves the plan, the title and the thumbnails** → 4. **Facts** (§8, `claims_check.py`) →
+   plan review; **Claude and Gemini finalise the plan, the title and the thumbnails** (owner, 27 DEC) → 4. **Facts** (§8, `claims_check.py`) →
 5. **Narration** (§6): the opening first through the promise check, then the rest, the creative pass, the lean-in
    test, the blind viewer panel (§13.2, v3: three viewers, `vo.txt` only: feelings, exits, satisfaction; aim 8, never below the benchmark film; **run by Gemini, which edits and re-listens itself, never by Claude agents**, owner, 22 DEC);
-   **the owner approves the narration** → 6. **Audio** (§7), never before the narration is approved: one take where
+   **Claude and Gemini finalise the narration** (owner, 27 DEC), then the owner gets the blocks to record → 6. **Audio** (§7), never before the narration is final: one take where
    possible, the owner's from the ElevenLabs app; take check, Resemble Enhance on Modal, the A/B check and the Gemini
    `audio-audit` (MP3 copies: its Drive reader stops at 10 MB); **the owner approves the audio** → 7. **Footage** (§11)
    **in parallel from plan approval**: the Gemini `media-scout` the same day names whole official videos, one Termux

@@ -104,6 +104,7 @@ and what they did better this week, and one upgrade for today.
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 27 DEC ~7:50 PM IST, owner's decision: "treat yourself as channel admin and owner... both of you can finalise": Claude with Gemini finalises plan, title, thumbnails and narration; he records, and keeps audio, cut and 4K. rare-earth-magnet-2 ACTING: narration v1 with Gemini.
   - 27 DEC ~3:10 PM IST: owner: "Ok start next film": rare-earth-magnet-2 ACTING. Fact check: a fifth magnet winner (BaRupOn-IRP, 3 DEC) ranked first; Midwest, which built the first plant, ranked fifth, so no IREL
     powder is reserved for its next plant (today's plant has supply until 2028). Plan v2 tells the film from that place in the queue. Watch: IREL's oxide bids open 1 JAN; China's export pause ends 10 JAN.
   - 27 DEC ~10:20 AM IST, owner's decision: navy-minesweeper goes to 4K with refinements (ACTING; his approval of the 4K before upload). tejas-radar WATCHING: 10,003 views on day 4, first minute kept 57%, but only 0.7 subscribers

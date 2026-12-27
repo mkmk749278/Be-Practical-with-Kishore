@@ -16,11 +16,11 @@ reviews). Every step has a creative question; never stop at the obvious answer. 
    question, turn, picture, sound, music), 2–3 signature moments, the hero 3D shots, what was cut (zero sodhi).
    **Title and thumbnails first:** the locked title and 2 alternatives, three thumbnail concepts with their words →
    Gemini `thumbnail` handoff → remove the visible mark, check, export 1280×720 (PLAYBOOK §15.2).
-   Independent plan review (PLAYBOOK §13.3) → fixes. **[owner approves the plan, the title and the thumbnails]**
+   Independent plan review (PLAYBOOK §13.3) → fixes. **[Claude and Gemini finalise the plan, the title and the thumbnails; owner, 27 DEC 2026, PLAYBOOK §2]**
 4. **Facts:** `/fact-check` on everything the plan claims; `scripts/claims_check.py` passes.
 5. **Narration** → `vo.txt`: creative pass, lean-in test, `spoken_english_check.py`, new terms in
    `config/pronunciation.csv`, independent narration review → `narration.md` sent with SendUserFile.
-   **[owner approves the narration]** In parallel from plan approval: footage requests (step 7) and Blender hero
+   **[Claude and Gemini finalise the narration, then the owner gets the blocks to record]** In parallel from plan approval: footage requests (step 7) and Blender hero
    shots on GitHub.
 6. **Audio** (PLAYBOOK §7): recording blocks to the chat → the owner's take from the ElevenLabs app into Drive
    `vo/raw/` (fallback `eleven_tts.py`) → `align_script.py` + `vo_take_check.py` → `modal-enhance.yml` (Resemble) →

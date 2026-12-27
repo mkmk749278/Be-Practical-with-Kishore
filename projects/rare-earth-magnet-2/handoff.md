@@ -31,3 +31,8 @@
 - 27 DEC ~6:55 PM IST: owner's screenshot: Gemini 2 finished the third-thumbnail job but its safety check refused to save to Drive without his explicit consent (five CAIIB reports too), so no wake-up comes. He has the consent line to paste.
   **If a pool job stays silent, ask for the Gemini chat screen before waiting longer.**
 - 27 DEC ~7:20 PM IST: the third thumbnail reached Drive after the owner stepped in; finished and sent to him. **WAITING only for his approval of the plan, title and three thumbnails.**
+- **27 DEC 7:50 PM IST, owner: "treat yourself as channel admin and owner. Discuss everything with Gemini both of you can finalise... So finalise everything. Give the blocks to record."** Read as: plan v3 and the three thumbnails are
+  final; Claude and Gemini finalise title and narration; he records. Audio, 720p cut and 4K stay his. The Studio and competitor analysis runs in the thread "Run the YouTube channel".
+- 27 DEC ~8:05 PM IST: narration v1 written (1,333 words, about 8 min), M47–M53 added. `vo.txt` passes sameness and the opening check; spoken English one point short ("you" 2.9 per 100). Changes from plan v3, from that thread's findings:
+  a little over 8 min, the subscribe reason at the payoff, the fan returns at the end, and the title is tested again on strangers ("They" and "5th" may be unclear). "20 bids" had no source and is out. Sent to Gemini (`narration-review`, PR #88).
+- **Next:** pull its answer → check every edit against `claims.csv` → `vo.txt` final → `vo_blocks.py` → blocks to the owner in the chat → `media-scout`.
