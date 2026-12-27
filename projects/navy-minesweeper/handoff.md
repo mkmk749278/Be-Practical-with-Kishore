@@ -3,13 +3,13 @@
 ## CONTINUE HERE (27 DEC, ~1:05 PM IST)
 **The owner approved the 4K, 27 DEC: "Schedule today best time from now. First upload as unlisted or private after processing make public in best time."**
 - 4K master: Drive `renders/minesweeper_master_4k.mp4` (id `1bO1MEdgoj4aNa4deP0MSwgR8GW6X_Gro`), checked (`review/review.md`).
-- **Uploaded Private 12:58 PM IST: `OZ8KhKBN32I`** (thumbnail, SRT, playlist set; AI answer No). **Scheduled public today 3:30 PM IST**, the owner's choice of today; our morning slot (11:00) had passed.
+- **Uploaded Private 12:58 PM IST: `OZ8KhKBN32I`** (thumbnail, SRT, playlist set; AI answer No). **Scheduled public today 1:30 PM IST** (first set for 3:30, moved up when processing finished at ~1:08), the owner's choice of today; **Monetisation ON, confirmed by the owner ~1:08 PM IST**; our morning slot (11:00) had passed.
 - Fresh facts, 27 DEC ~1 PM IST (own search, 4 queries): no official tender notice or contract; Iran's mine claims and the American denials are in the news again this week, and the narration's wording still holds.
 
 **Next, in order:**
-1. ~3:10 PM IST: YouTube processing finished? If not, move the time with a `videos.update` of `status.publishAt`. Monetisation ON is the owner's (asked at upload).
+1. ~1:33 PM IST: confirm it is public.
 2. After it is public: `scripts/yt_upload.py projects/navy-minesweeper --comment OZ8KhKBN32I`; the owner pins it, adds the two Test & Compare thumbnails and the end screen (tejas-radar).
-3. Studio checks: 24 h (28 DEC 3:30 PM IST), 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
+3. Studio checks: 24 h (28 DEC 1:30 PM IST), 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
 
 **To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.
 **Other films:** tejas-radar check 26 DEC 11:10 AM IST (a scheduled task of this session), then 30 DEC and 20 JAN; `PI_OkQncOpg` look due 24 DEC; then rare-earth-magnet-2 (open filings M25 to M28, plan v2).
