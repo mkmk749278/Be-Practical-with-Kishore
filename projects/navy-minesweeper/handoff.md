@@ -8,7 +8,7 @@
 **Next, in order:**
 1. Check the 4K (size, length 448.3 s, -14.1 LUFS, no freeze, the changed shots), then the owner watches it and approves.
 2. Fresh-facts gate within 24 h of upload (Gemini `fresh-facts` and our own search): the tender rests on one newspaper (5 DEC). Our search of 27 DEC found nothing newer.
-3. Upload Private and scheduled at 11:00 AM IST, alone. tejas-radar has peaked (6,085, then 2,264, then about 800 a day), so the slot is open from 28 DEC. **Ask for Monetisation ON straight after the upload.** 7:28: no mid-rolls.
+3. Upload Private and scheduled at 11:00 AM IST, alone. tejas-radar has peaked (6,085, then 2,264, then about 1,600 over 25 to 27 DEC), so the slot is open from 28 DEC. **Ask for Monetisation ON straight after the upload.** 7:28: no mid-rolls.
 4. Package is ready: `youtube/metadata.json`; thumbnails in `assets/thumbs_final/` (Drive `thumbnails/final/`).
 
 **To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.
