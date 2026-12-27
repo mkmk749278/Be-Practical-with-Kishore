@@ -97,13 +97,15 @@ and what they did better this week, and one upgrade for today.
   720p cut for the owner. 22 DEC: 1,050 subscribers, 260,328 views, 28 videos. Series "India's Missing Parts" locked.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · WATCHING (23 DEC) tejas-radar public, `xsnK2nqPmI0`, 5,746 views at 24 h, next look 26 DEC · WATCHING (27 DEC) navy-minesweeper public, `OZ8KhKBN32I`, since 27 DEC 1:30 PM IST, next look 28 DEC 1:30 PM · WATCHING (22 DEC) rare-earth-magnet-2, after it · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
+- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · WATCHING (23 DEC) tejas-radar public, `xsnK2nqPmI0`, 5,746 views at 24 h, next look 26 DEC · WATCHING (27 DEC) navy-minesweeper public, `OZ8KhKBN32I`, since 27 DEC 1:30 PM IST, next look 28 DEC 1:30 PM · ACTING (27 DEC) rare-earth-magnet-2, plan v2 with Gemini, then the owner's approval · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
   13 DEC 11:00 AM IST; Studio checks at 24 h, 7 d, 28 d due · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 27 DEC ~3:10 PM IST: owner: "Ok start next film": rare-earth-magnet-2 ACTING. Fact check: a fifth magnet winner (BaRupOn-IRP, 3 DEC) ranked first; Midwest, which built the first plant, ranked fifth, so no IREL
+    powder is reserved for its next plant (today's plant has supply until 2028). Plan v2 tells the film from that place in the queue. Watch: IREL's oxide bids open 1 JAN; China's export pause ends 10 JAN.
   - 27 DEC ~10:20 AM IST, owner's decision: navy-minesweeper goes to 4K with refinements (ACTING; his approval of the 4K before upload). tejas-radar WATCHING: 10,003 views on day 4, first minute kept 57%, but only 0.7 subscribers
     per 1,000 views; its wave is falling. Electronics (`PI_OkQncOpg`) 383 views on day 8: DONE, no second wave. Channel 1,050 subscribers, 270,719 views.
   - 24 DEC ~3:45 PM IST, owner's decisions: (1) minesweeper narration told forward (v5), recorded by him; (2) the soft-enhanced voice; (3) our own drawings and satellite views instead of stock pictures; (4) Gemini strict on quality, free in creativity, and it must know who we are;

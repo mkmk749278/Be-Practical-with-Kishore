@@ -45,7 +45,7 @@ Judged at 7 days: subscribers per 1,000 views (Tejas radar: 7 from 10,003 views;
 | 1:00 | What they are making, in 90 seconds: their own batch. Oxide to metal, metal to powder, and then every grain turned to face one way | Blender: grains turning as one (set piece) |
 | 2:30 | Who they are: a granite family that learned to make the tools that cut the stone, then this. A year late, and we say so | granite, diamond tools, the plant |
 | 3:10 | The sting: their magnet costs 25 to 30% more than China's. Why would anyone pay? July 2025: Chetak output halves when Chinese magnets stop | two quotations on one desk; Chetak line |
-| 4:00 | "Then skip the magnet": Ola's ferrite motor. It works for some scooters; the magnet inside is weaker for its size | two motors, same job |
+| 4:00 | "Then skip the magnet": Ola's ferrite motor. Ola says tests found it matches on net power (M41); the magnet itself is weaker for its size (M42) | two motors, same job |
 | 4:35 | The queue. One rule: ask the government for the least, stand first. Zero. Zero. ₹243. About ₹450. ₹505 | pans fill: 200, 167, 133, ring, ring |
 | 5:20 | The turn: the first in line has not yet announced where its plant will be. The last has one running. Why ask for more? In her words: having built it, she knew what it costs | the magnet beside the empty pan |
 | 5:50 | To be fair: the rule saves public money, today's plant has its own supply until 2028, and buying powder abroad is allowed | the pan slides back; a second door opens |
@@ -71,5 +71,5 @@ H1 the five pans, pour and ring · H2 grains turning into line · H3 oxide to me
 - NFTDC, the laboratory behind the plant by the government's account, stands with Coal India in second place. Told as a fact, not a betrayal. The company says "in-house" technology.
 
 ## Still open, none changes the shape
-M39 (China's pause ending 10 January, opened at the notice) · temperatures and grain size from a paper · Ola's ferrite motor claims · the first bidder's site and any sales news, rechecked within 24 h of
+temperatures and grain size from a paper · the first bidder's site and any sales news, rechecked within 24 h of
 release · clean footage of the plant.
