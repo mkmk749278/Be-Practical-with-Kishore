@@ -4,6 +4,9 @@
 In one sentence: India has built its first big rare earth magnet plant and picked five makers to go further. Why does its own refiner have powder for only about one of them, and
 why did the family that built the first plant come last in the queue for it?
 - **Title (main):** "India Plans 5 Magnet Factories. Powder for 1." (45 characters, `fit_check` 5/6). It says "plans", because four of the five are not built.
+- **What the "1" means:** the total powder, not the number of makers served. The tender (clause 3.1.1) says IREL's 500 tonnes of oxide make about 1,500 tonnes of magnets; a full-size plant is 1,200
+  (clause 3.1.7), so that is 1.25 plants (M09, M38, OUR CALCULATION). It is shared among three makers: 200, 167 and 133 tonnes (M10). The film says both by 0:40, so nobody thinks one maker gets it all.
+  If a viewer in Gemini's test reads it as "one maker gets it", the title changes.
 - **Alternatives:** "They Built India's Magnet Plant. Came 5th." (42, 5/6; the human one) · "5 Rare Earth Factories. Powder for 1. Why?" (42, 6/6; has the search words, but "plans" is lost)
 - **The gap:** India can now make the magnet, but it can promise the powder for only a quarter of what it plans to make.
 - **Thumbnails** (bright daylight, warm; at most 3 words; bottom-right empty):
@@ -40,7 +43,7 @@ Judged at 7 days: subscribers per 1,000 views (Tejas radar: 7 from 10,003 views;
 | Time | Beat | Picture |
 |---|---|---|
 | 0:00 | A small silver block, pulled off a steel plate with both hands. Sixty people near Hyderabad are making these now, in trial runs | the magnet; the pans just behind it (= main thumbnail) |
-| 0:18 | The paradox: India plans five factories like this. Our own refiner has powder enough for about one. And in that line, the people who already built theirs are standing last | five pans, the empty ring |
+| 0:18 | The paradox: India plans five factories like this. Our own refiner has powder enough for about one, and three of them must share it. And in that line, the people who already built theirs are standing last | five pans, the empty ring |
 | 0:40 | The loop: who gets the powder, and who made that rule? | the table, seen from the last pan |
 | 1:00 | What they are making, in 90 seconds: their own batch. Oxide to metal, metal to powder, and then every grain turned to face one way | Blender: grains turning as one (set piece) |
 | 2:30 | Who they are: a granite family that learned to make the tools that cut the stone, then this. A year late, and we say so | granite, diamond tools, the plant |
