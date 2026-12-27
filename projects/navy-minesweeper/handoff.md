@@ -1,17 +1,15 @@
 # navy-minesweeper · handoff
 
-## CONTINUE HERE (paused by the owner, 24 DEC 3:45 PM IST: "Merge with handoff we do continue later")
-**Where it stands:** the film is built and rendered at 720p. **The cut is NOT approved yet: it waits for the owner to watch it.** Narration v5 and voice B (soft enhance) are his choices of 24 DEC; plan v2, title and thumbnails approved 23 DEC.
-- The cut: Drive `renders/minesweeper_r05_720p.mp4`, https://drive.google.com/file/d/1DnJRDmnO7r8IH0y41-1ekOXDtqpDYJ1Z/view (7:28, -14.1 LUFS, all 120 shots looked at).
-- Gemini heard and watched r04 ("close to lock"); its fixes are in r05 (`review/gemini_cut-audit_r4_check.md`). Gemini has not seen r05. No Gemini job is open.
+## CONTINUE HERE (27 DEC, ~1:05 PM IST)
+**The owner approved the 4K, 27 DEC: "Schedule today best time from now. First upload as unlisted or private after processing make public in best time."**
+- 4K master: Drive `renders/minesweeper_master_4k.mp4` (id `1bO1MEdgoj4aNa4deP0MSwgR8GW6X_Gro`), checked (`review/review.md`).
+- **Uploaded Private 12:58 PM IST: `OZ8KhKBN32I`** (thumbnail, SRT, playlist set; AI answer No). **Scheduled public today 1:30 PM IST** (first set for 3:30, moved up when processing finished at ~1:08), the owner's choice of today; **Monetisation ON, confirmed by the owner ~1:08 PM IST**; our morning slot (11:00) had passed.
+- Fresh facts, 27 DEC ~1 PM IST (own search, 4 queries): no official tender notice or contract; Iran's mine claims and the American denials are in the news again this week, and the narration's wording still holds.
 
 **Next, in order:**
-1. Ask the owner about r05: anything that feels like a cut, too slow or too much, with the time. Fix and render r06, or on his yes stop editing.
-2. **4K once, only after his yes:** `remotion-render.yml` with film `navy-minesweeper`, drive `English/navy-minesweeper`, comp `minesweeper`, scale `2`, name `minesweeper_master_4k.mp4`. Check it, then his approval of the 4K.
-3. Fresh-facts gate within 24 h of upload (Gemini `fresh-facts` and our own search): the tender rests on one newspaper (5 DEC); Britain's November buy; the Navy still has none.
-4. Package: thumbnails from Drive `thumbnails/final/`; `youtube/metadata.json` (chapters) and `youtube/navy-minesweeper.en.srt` are already on v5 timing (r05 kept the same timing).
-5. Upload Private and scheduled at 11:00 AM IST, alone, once tejas-radar has peaked (two falling days). **Ask for Monetisation ON straight after the upload.** 7:28 is under 8:00: no mid-rolls.
-6. Offered twice, his choice: his own 10 s phone clip of the compass and the kadhai.
+1. DONE: public, confirmed 1:33 PM IST; comment and sources reply posted (`UgySu3o1v84y209sieR4AaABAg`).
+2. The owner pins the comment, adds the two Test & Compare thumbnails and the end screen (tejas-radar).
+3. Studio checks: 24 h (28 DEC 1:30 PM IST), 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
 
 **To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.
 **Other films:** tejas-radar check 26 DEC 11:10 AM IST (a scheduled task of this session), then 30 DEC and 20 JAN; `PI_OkQncOpg` look due 24 DEC; then rare-earth-magnet-2 (open filings M25 to M28, plan v2).
@@ -66,3 +64,4 @@
 - **24 DEC ~2:20 PM IST:** r04 rendered, measured and looked at; Gemini cut-audit requested. Owner's approval of the cut still due.
 - **24 DEC ~2:42 PM IST:** Gemini heard and watched r04 ("close to lock"); its fixes are in (`review/gemini_cut-audit_r4_check.md`). r05 720p dispatched; then the owner's approval of the cut.
 - **24 DEC ~3 PM IST:** r05 checked and sent to the owner: https://drive.google.com/file/d/1DnJRDmnO7r8IH0y41-1ekOXDtqpDYJ1Z/view . **Waiting: the owner's approval of the cut**, then 4K once.
+- **27 DEC ~10:15 AM IST:** r05 looked at again shot by shot (two frames of each of the 120): ten small flaws fixed, 4K dispatched.

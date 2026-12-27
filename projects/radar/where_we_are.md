@@ -52,6 +52,7 @@ Owner, 22 DEC: "Every repo has to know what's actually we have." No keys, addres
 Android app → GitHub Actions + the existing Play Console. Timer or watcher → GitHub Actions. Research and first drafts → Gemini. Decisions, checks, code → Claude. Money and live trading → the server, alone.
 
 **Decisions log (newest first; date, decision, why):**
+- 27 DEC ~1 PM IST, BPK: owner approved the minesweeper 4K and asked for today at the best time left: public 1:30 PM IST (`OZ8KhKBN32I`), Monetisation ON by the owner. A Sunday early-afternoon slot test; Hormuz mine claims are in this week's news.
 - 23 DEC, Be Practical: monetisation is switched On for every film before it goes public (owner: "We are here to earn money right"). The YouTube API cannot set it and API uploads arrive Off, so Claude asks him right after each upload and gets his "on"; applies to every channel we upload to once it is in the Partner Programme.
 - 22 DEC ~6:40 PM IST, BPK: Be Practical now uses the shared Gemini pool (owner, 22 DEC: "all gemini accounts work together"): a request/answer pair per task (`to_gemini_<task>.md` / `from_gemini_<task>`), no handoff emails either way, our rules sent to Drive with each request. The other film repos that still print a `[GEMINI-HANDOFF]` email should drop it too, or two Geminis can do the same job.
 - 22 DEC ~11 PM IST, BPK: owner: next film "mostly defence side bottle necks… where actually did mistake": Claude picked `navy-minesweeper` (no minesweeper since 2019; Hormuz mines live); rare earth sequel waits.
@@ -96,13 +97,15 @@ and what they did better this week, and one upgrade for today.
   720p cut for the owner. 22 DEC: 1,050 subscribers, 260,328 views, 28 videos. Series "India's Missing Parts" locked.
 - **Rivals to track:** The Chanakya Dialogues, Defence Squad, DEF Tallks, World Affairs by Unacademy, Palki Sharma
   (India Global Review) on defence and India-vs-China; they win with talk and news speed, none shows the hardware.
-- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · WATCHING (23 DEC) tejas-radar public, `xsnK2nqPmI0`, 5,746 views at 24 h, next look 26 DEC · ACTING (24 DEC) navy-minesweeper: r05 720p waits for the owner's approval · WATCHING (22 DEC) rare-earth-magnet-2, after it · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
+- **Running threads:** WATCHING (19 DEC) phone motherboard film public, 307 views by day 3: look again 24 DEC, no package change before · WATCHING (23 DEC) tejas-radar public, `xsnK2nqPmI0`, 5,746 views at 24 h, next look 26 DEC · WATCHING (27 DEC) navy-minesweeper public, `OZ8KhKBN32I`, since 27 DEC 1:30 PM IST, next look 28 DEC 1:30 PM · WATCHING (22 DEC) rare-earth-magnet-2, after it · DONE (13 DEC) Tejas engine sequel: 4K approved, scheduled
   13 DEC 11:00 AM IST; Studio checks at 24 h, 7 d, 28 d due · ACTING (12 DEC) rare earth sequel moved to #3 (29 DEC) for the 14 DEC plant start · WATCHING (7 DEC) red E5 Shinkansen: bullet-train film only once JR East or
   NHSRCL confirms · DUE: Studio checks for phwr-700, chip fab, grid, LCH, BrahMos.
 - **Lessons (what our numbers taught; never relearn):** a "famous national thing + the part it lacks" title is our
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 27 DEC ~10:20 AM IST, owner's decision: navy-minesweeper goes to 4K with refinements (ACTING; his approval of the 4K before upload). tejas-radar WATCHING: 10,003 views on day 4, first minute kept 57%, but only 0.7 subscribers
+    per 1,000 views; its wave is falling. Electronics (`PI_OkQncOpg`) 383 views on day 8: DONE, no second wave. Channel 1,050 subscribers, 270,719 views.
   - 24 DEC ~3:45 PM IST, owner's decisions: (1) minesweeper narration told forward (v5), recorded by him; (2) the soft-enhanced voice; (3) our own drawings and satellite views instead of stock pictures; (4) Gemini strict on quality, free in creativity, and it must know who we are;
     (5) "merge with handoff, we continue later": r05 720p is with him, not approved. tejas-radar: 5,746 views at 24 h. One Gemini could not hear sound files until told how to open them (skill `ear-and-eye` §0).
   - 23 DEC ~3:10 PM IST, YouTube Studio's four ideas (owner sent them), checked with a 30-day scan and our comments: rare earth magnets hot (573K views/day, lift 2.0): goes on as rare-earth-magnet-2 with the Ola ferrite motor
@@ -135,6 +138,7 @@ and what they did better this week, and one upgrade for today.
     dominate the niche (812K and 1.1M-view videos in 3–4 days).
   - 23 DEC ~11:05 PM IST (Comments): first 2 comments on the Tejas radar film answered. One blames late engines and no spare test jet, the other says "PPT, design, make, fail, buy abroad". Lead: viewers argue about who is to blame more than about the radar itself.
   - 24 DEC ~7:05 AM IST (Comments): 7 more comments on the Tejas radar film, 4 replies. One viewer says HAL must know Uttam failed and keeps it quiet, and lists every foreign part in the Tejas. Another mixed up the "shield" (jamming electronics) with the radome. Lead: a short on which Tejas parts turned Indian (wing actuators, radome in trials) would answer the parts list we now get on 2 films.
+  - 24 DEC ~7:15 PM IST (Comments): 1 new comment on the Tejas radar film ("Fake news. Stop lying! Bharat built the best radar"), answered with the 2025 HAL decision. Lead: a viewer can read the title as "India has no radar"; the answer is that Uttam is named for the next 97 jets.
 
 === PROJECT: Margin of Error ===
 - **Now (12 DEC):** 7 subscribers, 4,852 views, 12 videos (last upload 9 DEC); comment replies started 11 DEC.
@@ -143,6 +147,7 @@ and what they did better this week, and one upgrade for today.
 - **Lessons:** (add as numbers come in)
 - **20 DEC:** 8 subs, 5,580 views, 249 watch h. First-wave thread CLOSED (owner decided, not paused): demand scan -> Bering Air 445 next (15-17 min, NTSB final report; thumbnail + research handoffs to Gemini today); Potomac retitled ("...Altimeter Likely Read 100 Feet Low") with 3 Shorts doors scheduled 20/21/22 DEC 17:00 UTC; 48-hour read 22 DEC. Lesson: only Titan got Browse (1,876 of 2,117 views); a concrete number in the title is the bet.
 - **23 DEC (night):** 8 subs, 5,985 views, 253.9 watch h. New: channel Shorts about how we work from the record, not cuts of a film. The first (NTSB / Boeing workers' texts, 21 s) had 819 views in its first 4 hours; the film-cut Shorts of the same week had 34 to 261. One sample: read again at 24 h and 7 d. West Reading film in its fifth 720p round, then the independent forensic review and the owner's approval.
+- **25 DEC:** 8 subs, 8,363 views. The two channel Shorts lead the recent uploads: Boeing 1,247 views, Titan 1,023 in its first day. West Reading's 4K master is done; the owner schedules it later. Next film started: a second Titan film from the official paper trail (8.4M views on long Titan films in six months); thumbnails and treatment review with Gemini.
 
 === PROJECT: The Mechanical Paradox ===
 - **Now (12 DEC):** 2 subscribers, 278 views, 3 videos; no upload since 17 NOV. Code-rendered physics of everyday
@@ -159,6 +164,7 @@ and what they did better this week, and one upgrade for today.
 - **Lessons:** (add as numbers come in)
 
 === PROJECT: CAIIB ===
+- 25 Dec 2026: every class script of ABFM and BRBL (the last two compulsory subjects) is now written from the past questions and the law; fresh Gemini listeners and the zero-miss question check run now. Lock rule: two fresh listens at 8+, every past question answered with a quote. JAIIB runs in its own session.
 - **Now (12 DEC):** YouTube is the product (owner, 8 DEC): BFM public, the other papers members-only; memberships open
   at 500 subscribers and 3,000 public watch hours. Exam May/June 2027.
 - **Running threads:** WATCHING: 500 subscribers and 3,000 public watch hours for memberships.

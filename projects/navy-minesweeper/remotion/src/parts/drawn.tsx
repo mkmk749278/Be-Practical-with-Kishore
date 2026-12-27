@@ -81,11 +81,12 @@ export const Word: React.FC<{x: number; y: number; at: number; t: string; s?: nu
 /** the pot on the stove, then down the hose to the red cylinder */
 export const Kitchen: React.FC<{dur: number; panAt: number}> = ({dur, panAt}) => {
 	const f = useCurrentFrame();
+	const still = panAt > dur; // alone it pushes in to the blue flame, as the voice asks
 	const fl = (i: number) => 58 + 16 * Math.sin(f * 0.5 + i * 2.1) + 8 * Math.sin(f * 0.83 + i);
 	return (
-		<Sheet dur={dur} from={[1.3, 250, -20]} to={[1.04, -30, 0]} t={panAt > dur ? [0, dur * 1.6] : [panAt - 10, panAt + 80]}>
-			<Ln at={0} d="M-300 790H1330" w={8} />
-			<Hatch x={-280} y={806} w={1560} h={40} at={10} gap={34} />
+		<Sheet dur={dur} from={still ? [1.18, 280, 0] : [1.3, 250, -20]} to={still ? [1.8, 280, -62] : [1.04, -30, 0]} t={still ? [20, dur * 0.8] : [panAt - 10, panAt + 80]}>
+			<Ln at={0} d={still ? 'M-500 790H2100' : 'M-300 790H1330'} w={8} />
+			<Hatch x={still ? -480 : -280} y={806} w={still ? 2560 : 1560} h={40} at={10} gap={34} />
 			{/* the stove */}
 			<Ln at={4} n={30} d="M330 790V690Q330 668 352 668H1010Q1032 668 1032 690V790Z" fill={STEEL} />
 			<Ln at={16} n={22} d="M430 730m-30 0a30 30 0 1 0 60 0a30 30 0 1 0 -60 0M430 730L430 706" fill="#38474d" />
@@ -292,7 +293,7 @@ export const Milk: React.FC<{dur: number; hotAt: number; coolAt: number; blowAt:
 };
 
 /** the marriage hall is booked; one family has said yes */
-export const Mandap: React.FC<{dur: number; cardAt: number}> = ({dur, cardAt}) => {
+export const Mandap: React.FC<{dur: number; cardAt: number; notYet: number}> = ({dur, cardAt, notYet}) => {
 	const f = useCurrentFrame();
 	return (
 		<Sheet dur={dur} from={[1.22, 240, 20]} to={[1.02, 0, 0]} t={[cardAt - 24, cardAt + 44]}>
@@ -315,7 +316,8 @@ export const Mandap: React.FC<{dur: number; cardAt: number}> = ({dur, cardAt}) =
 			<Word x={1262} y={430} at={cardAt + 10} t="Our family" s={62} a="start" />
 			<Ln at={cardAt + 22} n={16} w={13} c="#2f7d4d" d="M1590 410L1620 446L1680 366" />
 			<Word x={1262} y={600} at={cardAt + 24} t="Their family" s={62} a="start" />
-			<Ln at={cardAt + 36} n={24} w={7} c={RED} dash="14 16" d="M1266 690H1676" />
+			<Ln at={cardAt + 36} n={24} w={7} c={RED} dash="14 16" d="M1266 716H1676" />
+			<Word x={1270} y={694} at={notYet} t="no “yes” yet" s={74} c={RED} a="start" />
 		</Sheet>
 	);
 };
@@ -369,7 +371,7 @@ export const ShipClock: React.FC<{dur: number; path: [number, number][]; left?: 
 				<path d={`M${pt(end, 334).join(' ')}L${pt(end, 424).join(' ')}`} stroke="#ff7a66" strokeWidth={14} />
 			</g>
 			{/* the seconds hand: it ticks until her last evening */}
-			<g transform={`rotate(${sec} 960 450)`} opacity={0.8 - 0.45 * stopped}><path d="M960 190V150" stroke="#e9dcb8" strokeWidth={9} strokeLinecap="round" /></g>
+			<g transform={`rotate(${sec} 960 450)`} opacity={0.8 - 0.45 * stopped}><path d="M960 124V34" stroke="#f3e8c8" strokeWidth={8} strokeLinecap="round" /></g>
 			{/* she sails round the dial */}
 			<g transform={`translate(${sx} ${sy}) scale(2.3)`} filter="url(#pen)"><path d="M-50 -5L-49 5Q-48 8 -42 8L34 8Q41 7 50 -8L36 -6ZM-14 -5.5L-13 -13L10 -13L14 -10L20 -10L23 -6.4M-3 -13L-1 -26L1.2 -26L3 -13" fill="#e9dcb8" stroke={INK} strokeWidth={2} /></g>
 			<text x={960} y={488} textAnchor="middle" fontFamily={F.label} fontWeight={800} fontSize={214} letterSpacing={-4} fill="#f3f6f1">{Math.floor(y + 0.02)}</text>

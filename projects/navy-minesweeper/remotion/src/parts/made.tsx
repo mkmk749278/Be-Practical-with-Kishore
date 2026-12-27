@@ -479,7 +479,7 @@ export const Outside: React.FC<{dur: number; stopAt: number; goAt: number; subAt
 				<g transform={`translate(${sx} 520)`}><path d="M-300 -62 H130 Q230 -40 268 0 Q230 40 130 62 H-300 Q-318 0 -300 -62 Z" fill="#5fb6da" stroke="#174a63" strokeWidth={7} /><rect x={-90} y={-38} width={170} height={76} rx={10} fill="#d8eef6" stroke="#174a63" strokeWidth={5} /><rect x={-275} y={-40} width={110} height={80} rx={8} fill="#2d7a9a" /></g>
 			</svg>
 			<Txt at={6} x={1390} y={908} align="center" text="MINES" size={64} color={C.redLit} ls={10} />
-			<Txt at={stopAt} x={420} y={655} align="center" text="STAYS OUTSIDE" size={76} />
+			<Txt at={stopAt} x={440} y={812} align="center" text="STAYS OUTSIDE" size={76} />
 		</Sea>
 	);
 };
