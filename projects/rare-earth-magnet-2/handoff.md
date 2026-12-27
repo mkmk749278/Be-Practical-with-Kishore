@@ -27,3 +27,4 @@
 - **Next:** Gemini's answer → check, `thumb_finish.py` → **the owner approves plan, title and thumbnails** → media-scout and the narration, opening first.
 - IREL's bids open 1 JAN and China's pause ends 10 JAN: both can change lines, so they are rechecked before release, and the film doesn't depend on either.
 - 27 DEC ~5:05 PM IST: Gemini's thumbnail job passed from Gemini 3 (no answer) to Gemini 2; last look about 7 PM IST. Process numbers sourced (M43–M46).
+- **27 DEC ~6:10 PM IST: Gemini's answer checked, `plan.md` v3 written, two thumbnails finished (Drive `thumbnails/final/`), the third asked again. WAITING: the owner approves plan, title and thumbnails.**
