@@ -1,0 +1,1462 @@
+[
+ {
+  "line": 1,
+  "start": 0.0,
+  "end": 2.961,
+  "te": "Try pulling this little silver block off a steel plate.",
+  "en": "Try pulling this little silver block off a steel plate.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "start": 3.405,
+  "end": 4.493,
+  "te": "You'll need both hands.",
+  "en": "You'll need both hands.",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 1.322,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "start": 4.94,
+  "end": 9.841,
+  "te": "India is only now learning to make it, in its first big plant for this kind of magnet.",
+  "en": "India is only now learning to make it, in its first big plant for this kind of magnet.",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 1.059,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "start": 10.35,
+  "end": 12.873,
+  "te": "Sixty people near Hyderabad, on trial runs.",
+  "en": "Sixty people near Hyderabad, on trial runs.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.198,
+  "confidence": "high"
+ },
+ {
+  "line": 5,
+  "start": 13.267,
+  "end": 16.313,
+  "te": "Meanwhile, five groups have been picked to make a lot more.",
+  "en": "Meanwhile, five groups have been picked to make a lot more.",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.198,
+  "confidence": "high"
+ },
+ {
+  "line": 6,
+  "start": 16.831,
+  "end": 18.548,
+  "te": "And the people who'd already built a plant?",
+  "en": "And the people who'd already built a plant?",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 1.163,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "start": 19.048,
+  "end": 19.657,
+  "te": "They came fifth.",
+  "en": "They came fifth.",
+  "speech_vs_text": 0.51,
+  "boundary_margin": 0.407,
+  "confidence": "check"
+ },
+ {
+  "line": 8,
+  "start": 20.3,
+  "end": 20.693,
+  "te": "Last.",
+  "en": "Last.",
+  "speech_vs_text": 1.56,
+  "boundary_margin": 0.407,
+  "confidence": "check"
+ },
+ {
+  "line": 9,
+  "start": 21.198,
+  "end": 23.413,
+  "te": "And in this line, your place matters.",
+  "en": "And in this line, your place matters.",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.83,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "start": 23.888,
+  "end": 26.429,
+  "te": "Every one of them needs the same special powder.",
+  "en": "Every one of them needs the same special powder.",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.83,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "start": 26.867,
+  "end": 28.831,
+  "te": "The first three have some kept aside for them.",
+  "en": "The first three have some kept aside for them.",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "start": 29.377,
+  "end": 30.175,
+  "te": "The fourth and the fifth?",
+  "en": "The fourth and the fifth?",
+  "speech_vs_text": 0.63,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 13,
+  "start": 30.71,
+  "end": 31.003,
+  "te": "Nothing.",
+  "en": "Nothing.",
+  "speech_vs_text": 0.66,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 14,
+  "start": 31.519,
+  "end": 34.758,
+  "te": "So how do you build first, and still end up standing last?",
+  "en": "So how do you build first, and still end up standing last?",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.564,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "start": 35.277,
+  "end": 37.453,
+  "te": "Before you answer, look at the fan above you.",
+  "en": "Before you answer, look at the fan above you.",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.564,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "start": 37.892,
+  "end": 42.499,
+  "te": "If it's one of the new ones that came with a remote, it may be turning on magnets like this.",
+  "en": "If it's one of the new ones that came with a remote, it may be turning on magnets like this.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 17,
+  "start": 42.96,
+  "end": 48.686,
+  "te": "Within a few years, the government expects fans like yours to need nearly a thousand tonnes of them a year.",
+  "en": "Within a few years, the government expects fans like yours to need nearly a thousand tonnes of them a year.",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "start": 49.134,
+  "end": 51.792,
+  "te": "Electric vehicles will need more than three times that.",
+  "en": "Electric vehicles will need more than three times that.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.292,
+  "confidence": "high"
+ },
+ {
+  "line": 19,
+  "start": 52.182,
+  "end": 54.58,
+  "te": "And we've already seen what a missing magnet can do.",
+  "en": "And we've already seen what a missing magnet can do.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 20,
+  "start": 55.312,
+  "end": 56.731,
+  "te": "July, twenty twenty-five.",
+  "en": "July, twenty twenty-five.",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.747,
+  "confidence": "high"
+ },
+ {
+  "line": 21,
+  "start": 57.268,
+  "end": 64.718,
+  "te": "The Chinese magnets run short, and in one month, Bajaj makes only about half as many Chetak scooters as it did the July before.",
+  "en": "The Chinese magnets run short, and in one month, Bajaj makes only about half as many Chetak scooters as it did the July before.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.747,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "start": 65.147,
+  "end": 67.983,
+  "te": "Suppose one of those was yours, booked and paid for.",
+  "en": "Suppose one of those was yours, booked and paid for.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.183,
+  "confidence": "high"
+ },
+ {
+  "line": 23,
+  "start": 68.464,
+  "end": 69.282,
+  "te": "What's holding it up?",
+  "en": "What's holding it up?",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.183,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "start": 69.691,
+  "end": 71.354,
+  "te": "Something that fits in your palm.",
+  "en": "Something that fits in your palm.",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.402,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "start": 71.853,
+  "end": 73.886,
+  "te": "By August the line was running again.",
+  "en": "By August the line was running again.",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 1.01,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "start": 74.332,
+  "end": 76.201,
+  "te": "But you don't forget a July like that.",
+  "en": "But you don't forget a July like that.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 1.047,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "start": 76.63,
+  "end": 79.948,
+  "te": "So who looks at that and says, fine, we'll make it ourselves?",
+  "en": "So who looks at that and says, fine, we'll make it ourselves?",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.444,
+  "confidence": "high"
+ },
+ {
+  "line": 28,
+  "start": 80.468,
+  "end": 82.096,
+  "te": "A family that cuts stone.",
+  "en": "A family that cuts stone.",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.323,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "start": 82.558,
+  "end": 86.758,
+  "te": "Raghava Reddy started with a granite quarry in Hyderabad, in nineteen eighty-one.",
+  "en": "Raghava Reddy started with a granite quarry in Hyderabad, in nineteen eighty-one.",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.323,
+  "confidence": "high"
+ },
+ {
+  "line": 30,
+  "start": 87.159,
+  "end": 90.647,
+  "te": "Then the family learned to make the diamond tools that cut the granite.",
+  "en": "Then the family learned to make the diamond tools that cut the granite.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.231,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "start": 90.959,
+  "end": 94.703,
+  "te": "And now his daughter, Soumya Kollareddy, runs the magnet company.",
+  "en": "And now his daughter, Soumya Kollareddy, runs the magnet company.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.231,
+  "confidence": "high"
+ },
+ {
+  "line": 32,
+  "start": 95.128,
+  "end": 96.693,
+  "te": "I won't make it prettier than it is.",
+  "en": "I won't make it prettier than it is.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.541,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "start": 97.074,
+  "end": 100.1,
+  "te": "The magnets were meant to come by December twenty twenty-five.",
+  "en": "The magnets were meant to come by December twenty twenty-five.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.354,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "start": 100.599,
+  "end": 104.872,
+  "te": "A year later, they're still in trials, with the first sales due in January.",
+  "en": "A year later, they're still in trials, with the first sales due in January.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.354,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "start": 105.357,
+  "end": 107.156,
+  "te": "And do you know what's harder than being late?",
+  "en": "And do you know what's harder than being late?",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 0.793,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "start": 107.482,
+  "end": 111.722,
+  "te": "Their magnet will cost twenty-five to thirty percent more than the Chinese one.",
+  "en": "Their magnet will cost twenty-five to thirty percent more than the Chinese one.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "start": 112.238,
+  "end": 113.222,
+  "te": "Now you be the buyer.",
+  "en": "Now you be the buyer.",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "start": 113.64,
+  "end": 114.554,
+  "te": "You make scooters.",
+  "en": "You make scooters.",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.73,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "start": 114.924,
+  "end": 117.73,
+  "te": "Two boxes on your desk, same size, same job.",
+  "en": "Two boxes on your desk, same size, same job.",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.277,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "start": 118.102,
+  "end": 122.643,
+  "te": "For every hundred rupees in this one, that one asks you for up to thirty more.",
+  "en": "For every hundred rupees in this one, that one asks you for up to thirty more.",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.277,
+  "confidence": "high"
+ },
+ {
+  "line": 41,
+  "start": 123.055,
+  "end": 124.054,
+  "te": "You love your country.",
+  "en": "You love your country.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 1.412,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "start": 124.405,
+  "end": 126.029,
+  "te": "You also have a price to match.",
+  "en": "You also have a price to match.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "start": 126.401,
+  "end": 127.45,
+  "te": "Which box do you open?",
+  "en": "Which box do you open?",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "start": 127.844,
+  "end": 130.036,
+  "te": "And remember who's selling you the cheaper one.",
+  "en": "And remember who's selling you the cheaper one.",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.525,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "start": 130.462,
+  "end": 137.004,
+  "te": "In twenty twenty-four, if you'd picked up a hundred magnets like this anywhere in the world, about ninety-four came from China.",
+  "en": "In twenty twenty-four, if you'd picked up a hundred magnets like this anywhere in the world, about ninety-four came from China.",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.585,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "start": 137.36,
+  "end": 139.142,
+  "te": "They've had years to bring the price down.",
+  "en": "They've had years to bring the price down.",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.445,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "start": 139.513,
+  "end": 141.907,
+  "te": "This family has had a few weeks of trials.",
+  "en": "This family has had a few weeks of trials.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.402,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "start": 142.242,
+  "end": 147.215,
+  "te": "So if every buyer says, come back when you're cheaper, they'll never get the chance to become cheaper.",
+  "en": "So if every buyer says, come back when you're cheaper, they'll never get the chance to become cheaper.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.402,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "start": 147.652,
+  "end": 148.323,
+  "te": "What would you do?",
+  "en": "What would you do?",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 1.464,
+  "confidence": "high"
+ },
+ {
+  "line": 50,
+  "start": 148.655,
+  "end": 150.014,
+  "te": "I don't have a neat answer.",
+  "en": "I don't have a neat answer.",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.643,
+  "confidence": "high"
+ },
+ {
+  "line": 51,
+  "start": 150.487,
+  "end": 153.518,
+  "te": "Maybe you're thinking, why not skip this magnet altogether?",
+  "en": "Maybe you're thinking, why not skip this magnet altogether?",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.4,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "start": 154.004,
+  "end": 156.699,
+  "te": "It's a fair thought, and Ola Electric has done it.",
+  "en": "It's a fair thought, and Ola Electric has done it.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.4,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "start": 157.284,
+  "end": 162.877,
+  "te": "They've built a scooter motor with ferrite, the ordinary black magnet you'll find in an old loudspeaker.",
+  "en": "They've built a scooter motor with ferrite, the ordinary black magnet you'll find in an old loudspeaker.",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.583,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "start": 163.462,
+  "end": 167.792,
+  "te": "Ola says government tests found it matched the costly kind on power.",
+  "en": "Ola says government tests found it matched the costly kind on power.",
+  "speech_vs_text": 1.18,
+  "boundary_margin": 0.277,
+  "confidence": "high"
+ },
+ {
+  "line": 55,
+  "start": 168.223,
+  "end": 169.521,
+  "te": "So, problem solved?",
+  "en": "So, problem solved?",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.277,
+  "confidence": "high"
+ },
+ {
+  "line": 56,
+  "start": 170.061,
+  "end": 170.706,
+  "te": "Not quite.",
+  "en": "Not quite.",
+  "speech_vs_text": 1.28,
+  "boundary_margin": 1.246,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "start": 171.345,
+  "end": 173.165,
+  "te": "Ferrite is weaker for its size.",
+  "en": "Ferrite is weaker for its size.",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 1.357,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "start": 173.618,
+  "end": 175.034,
+  "te": "Where you have room, good.",
+  "en": "Where you have room, good.",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.283,
+  "confidence": "high"
+ },
+ {
+  "line": 59,
+  "start": 175.459,
+  "end": 180.079,
+  "te": "Where every gram and every inch counts, you still want the little silver block.",
+  "en": "Where every gram and every inch counts, you still want the little silver block.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "start": 180.602,
+  "end": 182.724,
+  "te": "So somebody here has to make it.",
+  "en": "So somebody here has to make it.",
+  "speech_vs_text": 1.24,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "start": 183.052,
+  "end": 184.48,
+  "te": "Which brings us back to that line.",
+  "en": "Which brings us back to that line.",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.194,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "start": 184.972,
+  "end": 186.525,
+  "te": "Come, stand in it with me.",
+  "en": "Come, stand in it with me.",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.194,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "start": 187.06,
+  "end": 188.028,
+  "te": "There's just one rule.",
+  "en": "There's just one rule.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.925,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "start": 188.531,
+  "end": 192.307,
+  "te": "For every kilo they sell, the government will pay them a little extra.",
+  "en": "For every kilo they sell, the government will pay them a little extra.",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.757,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "start": 192.792,
+  "end": 195.259,
+  "te": "Whoever asks for the least stands first.",
+  "en": "Whoever asks for the least stands first.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.308,
+  "confidence": "high"
+ },
+ {
+  "line": 66,
+  "start": 195.636,
+  "end": 198.409,
+  "te": "The first two are reported to have asked for zero.",
+  "en": "The first two are reported to have asked for zero.",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.308,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "start": 198.792,
+  "end": 199.698,
+  "te": "Not one rupee.",
+  "en": "Not one rupee.",
+  "speech_vs_text": 1.31,
+  "boundary_margin": 0.383,
+  "confidence": "high"
+ },
+ {
+  "line": 68,
+  "start": 200.243,
+  "end": 203.147,
+  "te": "The third, two hundred and forty-three rupees a kilo.",
+  "en": "The third, two hundred and forty-three rupees a kilo.",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.311,
+  "confidence": "high"
+ },
+ {
+  "line": 69,
+  "start": 203.623,
+  "end": 205.63,
+  "te": "The fourth, about four hundred and fifty.",
+  "en": "The fourth, about four hundred and fifty.",
+  "speech_vs_text": 0.61,
+  "boundary_margin": 0.203,
+  "confidence": "check"
+ },
+ {
+  "line": 70,
+  "start": 206.105,
+  "end": 207.268,
+  "te": "And the family with the plant?",
+  "en": "And the family with the plant?",
+  "speech_vs_text": 0.77,
+  "boundary_margin": 0.203,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "start": 207.788,
+  "end": 208.808,
+  "te": "Five hundred and five.",
+  "en": "Five hundred and five.",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 0.305,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "start": 209.325,
+  "end": 210.872,
+  "te": "Now watch the powder being poured.",
+  "en": "Now watch the powder being poured.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.305,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "start": 211.375,
+  "end": 213.414,
+  "te": "First pan, two hundred tonnes a year.",
+  "en": "First pan, two hundred tonnes a year.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.262,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "start": 213.786,
+  "end": 215.831,
+  "te": "Second, one hundred and sixty-seven.",
+  "en": "Second, one hundred and sixty-seven.",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.262,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "start": 216.234,
+  "end": 218.075,
+  "te": "Third, one hundred and thirty-three.",
+  "en": "Third, one hundred and thirty-three.",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.303,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "start": 218.545,
+  "end": 219.029,
+  "te": "Fourth pan.",
+  "en": "Fourth pan.",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 2.398,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "start": 219.476,
+  "end": 219.727,
+  "te": "Tap it.",
+  "en": "Tap it.",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "start": 220.317,
+  "end": 220.635,
+  "te": "Empty.",
+  "en": "Empty.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "start": 221.087,
+  "end": 221.354,
+  "te": "Fifth.",
+  "en": "Fifth.",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "start": 221.833,
+  "end": 222.17,
+  "te": "Empty.",
+  "en": "Empty.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 1.953,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "start": 222.607,
+  "end": 228.093,
+  "te": "Open the government's own paper, and in the box where you'd look for their tonnes, there's only a small dash.",
+  "en": "Open the government's own paper, and in the box where you'd look for their tonnes, there's only a small dash.",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.242,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "start": 228.497,
+  "end": 231.407,
+  "te": "To be clear, the plant they've already built won't starve.",
+  "en": "To be clear, the plant they've already built won't starve.",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.242,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "start": 231.826,
+  "end": 235.256,
+  "te": "The government says it has supplies secured until twenty twenty-eight.",
+  "en": "The government says it has supplies secured until twenty twenty-eight.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.371,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "start": 235.68,
+  "end": 239.751,
+  "te": "It's their next one, more than twice as big, that has nothing kept aside.",
+  "en": "It's their next one, more than twice as big, that has nothing kept aside.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.371,
+  "confidence": "high"
+ },
+ {
+  "line": 85,
+  "start": 240.197,
+  "end": 240.608,
+  "te": "But wait.",
+  "en": "But wait.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 1.468,
+  "confidence": "high"
+ },
+ {
+  "line": 86,
+  "start": 240.963,
+  "end": 244.335,
+  "te": "Why would the only ones with a plant ask for the most money?",
+  "en": "Why would the only ones with a plant ask for the most money?",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.297,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "start": 244.849,
+  "end": 247.109,
+  "te": "I think it's because they had a plant.",
+  "en": "I think it's because they had a plant.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.297,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "start": 247.582,
+  "end": 250.622,
+  "te": "They'd already put two hundred and fifty crore rupees into it.",
+  "en": "They'd already put two hundred and fifty crore rupees into it.",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.36,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "start": 251.005,
+  "end": 256.621,
+  "te": "And that, says Soumya Kollareddy, gave them a basis to work out what a magnet really costs.",
+  "en": "And that, says Soumya Kollareddy, gave them a basis to work out what a magnet really costs.",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.384,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "start": 256.94,
+  "end": 259.784,
+  "te": "So let's open the furnace and see what she's talking about.",
+  "en": "So let's open the furnace and see what she's talking about.",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.64,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "start": 260.244,
+  "end": 266.001,
+  "te": "First, you grind the metal so fine that ten grains, side by side, wouldn't cross one hair.",
+  "en": "First, you grind the metal so fine that ten grains, side by side, wouldn't cross one hair.",
+  "speech_vs_text": 1.27,
+  "boundary_margin": 0.409,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "start": 266.384,
+  "end": 271.8,
+  "te": "Then you switch on a strong magnetic field, and every grain turns to face the same way.",
+  "en": "Then you switch on a strong magnetic field, and every grain turns to face the same way.",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.409,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "start": 272.152,
+  "end": 274.124,
+  "te": "Like a full stadium when the ball goes up.",
+  "en": "Like a full stadium when the ball goes up.",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.182,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "start": 274.542,
+  "end": 279.12,
+  "te": "You press it, and you bake it at over a thousand degrees, with the air pumped out.",
+  "en": "You press it, and you bake it at over a thousand degrees, with the air pumped out.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.182,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "start": 279.572,
+  "end": 282.211,
+  "te": "And when you open the door, your magnet has shrunk.",
+  "en": "And when you open the door, your magnet has shrunk.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.263,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "start": 282.661,
+  "end": 286.417,
+  "te": "Sometimes by a quarter of its length, and not evenly either.",
+  "en": "Sometimes by a quarter of its length, and not evenly either.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.263,
+  "confidence": "high"
+ },
+ {
+  "line": 97,
+  "start": 286.859,
+  "end": 289.101,
+  "te": "So each piece has to be cut to size.",
+  "en": "So each piece has to be cut to size.",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.228,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "start": 289.487,
+  "end": 292.233,
+  "te": "Cutting something hard, to the exact size.",
+  "en": "Cutting something hard, to the exact size.",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.199,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "start": 292.674,
+  "end": 295.585,
+  "te": "Now who has been doing that since nineteen eighty-one?",
+  "en": "Now who has been doing that since nineteen eighty-one?",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.199,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "start": 295.987,
+  "end": 297.941,
+  "te": "You won't find any of this on a bid form.",
+  "en": "You won't find any of this on a bid form.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.127,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "start": 298.312,
+  "end": 300.471,
+  "te": "You learn it when the first batch comes out.",
+  "en": "You learn it when the first batch comes out.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.127,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "start": 300.815,
+  "end": 303.313,
+  "te": "That's how I read those five hundred and five rupees.",
+  "en": "That's how I read those five hundred and five rupees.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.371,
+  "confidence": "high"
+ },
+ {
+  "line": 103,
+  "start": 303.725,
+  "end": 306.179,
+  "te": "It's the price of having opened the furnace.",
+  "en": "It's the price of having opened the furnace.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.371,
+  "confidence": "high"
+ },
+ {
+  "line": 104,
+  "start": 306.415,
+  "end": 309.611,
+  "te": "Now walk to the front of the line, because they have a case too.",
+  "en": "Now walk to the front of the line, because they have a case too.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.595,
+  "confidence": "high"
+ },
+ {
+  "line": 105,
+  "start": 310.049,
+  "end": 311.873,
+  "te": "Asking for less isn't cheating.",
+  "en": "Asking for less isn't cheating.",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.356,
+  "confidence": "high"
+ },
+ {
+  "line": 106,
+  "start": 312.224,
+  "end": 313.803,
+  "te": "It's your tax money they're saving.",
+  "en": "It's your tax money they're saving.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.356,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "start": 314.215,
+  "end": 320.96,
+  "te": "Officials say help from the states, and up to a hundred and fifty crore for each plant, made those low bids possible.",
+  "en": "Officials say help from the states, and up to a hundred and fifty crore for each plant, made those low bids possible.",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.255,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "start": 321.327,
+  "end": 327.675,
+  "te": "And second in line is Coal India, with the same Hyderabad laboratory that the government says is behind the first plant.",
+  "en": "And second in line is Coal India, with the same Hyderabad laboratory that the government says is behind the first plant.",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.255,
+  "confidence": "high"
+ },
+ {
+  "line": 109,
+  "start": 328.062,
+  "end": 332.606,
+  "te": "So I went looking for somebody to be angry with, and I came back with nobody.",
+  "en": "So I went looking for somebody to be angry with, and I came back with nobody.",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.218,
+  "confidence": "high"
+ },
+ {
+  "line": 110,
+  "start": 333.008,
+  "end": 334.929,
+  "te": "Just one small line in a rule.",
+  "en": "Just one small line in a rule.",
+  "speech_vs_text": 1.33,
+  "boundary_margin": 0.218,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "start": 335.42,
+  "end": 337.245,
+  "te": "It counts how little you ask for.",
+  "en": "It counts how little you ask for.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.13,
+  "confidence": "high"
+ },
+ {
+  "line": 112,
+  "start": 337.587,
+  "end": 340.064,
+  "te": "It gives you nothing extra for having done it before.",
+  "en": "It gives you nothing extra for having done it before.",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.13,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "start": 340.453,
+  "end": 344.972,
+  "te": "And honestly, you and I wouldn't be talking about that rule if there was enough powder.",
+  "en": "And honestly, you and I wouldn't be talking about that rule if there was enough powder.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 114,
+  "start": 345.394,
+  "end": 346.491,
+  "te": "That's the real trouble.",
+  "en": "That's the real trouble.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 115,
+  "start": 346.849,
+  "end": 350.093,
+  "te": "All five plants together need about two thousand tonnes a year.",
+  "en": "All five plants together need about two thousand tonnes a year.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.155,
+  "confidence": "high"
+ },
+ {
+  "line": 116,
+  "start": 350.457,
+  "end": 356.632,
+  "te": "We have one refiner, a government company called I-R-E-L, and it can promise them up to five hundred.",
+  "en": "We have one refiner, a government company called I-R-E-L, and it can promise them up to five hundred.",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.155,
+  "confidence": "high"
+ },
+ {
+  "line": 117,
+  "start": 357.08,
+  "end": 357.571,
+  "te": "A quarter.",
+  "en": "A quarter.",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 1.552,
+  "confidence": "high"
+ },
+ {
+  "line": 118,
+  "start": 357.971,
+  "end": 360.29,
+  "te": "Even the pan in front is only half full.",
+  "en": "Even the pan in front is only half full.",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.127,
+  "confidence": "high"
+ },
+ {
+  "line": 119,
+  "start": 360.714,
+  "end": 363.776,
+  "te": "But don't we have millions of tonnes of this in our beach sand?",
+  "en": "But don't we have millions of tonnes of this in our beach sand?",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.127,
+  "confidence": "high"
+ },
+ {
+  "line": 120,
+  "start": 364.129,
+  "end": 367.068,
+  "te": "You and I have walked on that beach before, in another film.",
+  "en": "You and I have walked on that beach before, in another film.",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.187,
+  "confidence": "high"
+ },
+ {
+  "line": 121,
+  "start": 367.484,
+  "end": 368.362,
+  "te": "Yes, we do.",
+  "en": "Yes, we do.",
+  "speech_vs_text": 1.59,
+  "boundary_margin": 0.179,
+  "confidence": "check"
+ },
+ {
+  "line": 122,
+  "start": 368.722,
+  "end": 373.944,
+  "te": "Only, by the government's own figure, a whole tonne of it holds a little over half a kilo.",
+  "en": "Only, by the government's own figure, a whole tonne of it holds a little over half a kilo.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.179,
+  "confidence": "high"
+ },
+ {
+  "line": 123,
+  "start": 374.319,
+  "end": 381.033,
+  "te": "And a motor that runs hot usually wants a pinch of one more metal, dysprosium, which that sand hardly gives us.",
+  "en": "And a motor that runs hot usually wants a pinch of one more metal, dysprosium, which that sand hardly gives us.",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.254,
+  "confidence": "high"
+ },
+ {
+  "line": 124,
+  "start": 381.386,
+  "end": 384.69,
+  "te": "I-R-E-L has just opened its first real unit for it.",
+  "en": "I-R-E-L has just opened its first real unit for it.",
+  "speech_vs_text": 1.38,
+  "boundary_margin": 0.552,
+  "confidence": "high"
+ },
+ {
+  "line": 125,
+  "start": 384.94,
+  "end": 385.913,
+  "te": "So is it moving?",
+  "en": "So is it moving?",
+  "speech_vs_text": 1.29,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 126,
+  "start": 386.245,
+  "end": 386.617,
+  "te": "Yes.",
+  "en": "Yes.",
+  "speech_vs_text": 1.97,
+  "boundary_margin": 9.9,
+  "confidence": "check"
+ },
+ {
+  "line": 127,
+  "start": 386.908,
+  "end": 388.373,
+  "te": "Just slower than the plants.",
+  "en": "Just slower than the plants.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.705,
+  "confidence": "high"
+ },
+ {
+  "line": 128,
+  "start": 388.749,
+  "end": 393.309,
+  "te": "You know, in any village, the man who digs the well shouldn't be the last one to drink.",
+  "en": "You know, in any village, the man who digs the well shouldn't be the last one to drink.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.705,
+  "confidence": "high"
+ },
+ {
+  "line": 129,
+  "start": 393.749,
+  "end": 394.264,
+  "te": "So will he?",
+  "en": "So will he?",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 1.022,
+  "confidence": "high"
+ },
+ {
+  "line": 130,
+  "start": 394.645,
+  "end": 397.517,
+  "te": "Forget the speeches, and wait for two pieces of paper.",
+  "en": "Forget the speeches, and wait for two pieces of paper.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.415,
+  "confidence": "high"
+ },
+ {
+  "line": 131,
+  "start": 397.873,
+  "end": 402.674,
+  "te": "One is a long contract for powder, with the name of number four or number five on it.",
+  "en": "One is a long contract for powder, with the name of number four or number five on it.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.415,
+  "confidence": "high"
+ },
+ {
+  "line": 132,
+  "start": 402.976,
+  "end": 404.082,
+  "te": "The other is a bill.",
+  "en": "The other is a bill.",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.602,
+  "confidence": "high"
+ },
+ {
+  "line": 133,
+  "start": 404.385,
+  "end": 407.873,
+  "te": "Somebody buying that first box from Hyderabad, at the higher price.",
+  "en": "Somebody buying that first box from Hyderabad, at the higher price.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.331,
+  "confidence": "high"
+ },
+ {
+  "line": 134,
+  "start": 408.194,
+  "end": 411.433,
+  "te": "The company says carmakers have already approved its samples.",
+  "en": "The company says carmakers have already approved its samples.",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.331,
+  "confidence": "high"
+ },
+ {
+  "line": 135,
+  "start": 411.798,
+  "end": 413.059,
+  "te": "But approving is free.",
+  "en": "But approving is free.",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.285,
+  "confidence": "high"
+ },
+ {
+  "line": 136,
+  "start": 413.454,
+  "end": 414.518,
+  "te": "Buying isn't.",
+  "en": "Buying isn't.",
+  "speech_vs_text": 1.32,
+  "boundary_margin": 0.045,
+  "confidence": "check"
+ },
+ {
+  "line": 137,
+  "start": 414.782,
+  "end": 418.11,
+  "te": "Somebody will buy that first box, or nobody will.",
+  "en": "Somebody will buy that first box, or nobody will.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.045,
+  "confidence": "check"
+ },
+ {
+  "line": 138,
+  "start": 418.462,
+  "end": 420.847,
+  "te": "Subscribe, and we'll come back and tell you which.",
+  "en": "Subscribe, and we'll come back and tell you which.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.141,
+  "confidence": "high"
+ },
+ {
+  "line": 139,
+  "start": 421.154,
+  "end": 424.623,
+  "te": "Till then, our list of India's missing parts gets one change.",
+  "en": "Till then, our list of India's missing parts gets one change.",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 1.767,
+  "confidence": "high"
+ },
+ {
+  "line": 140,
+  "start": 425.045,
+  "end": 428.487,
+  "te": "A year ago, you'd have found this magnet under can't make yet.",
+  "en": "A year ago, you'd have found this magnet under can't make yet.",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.474,
+  "confidence": "high"
+ },
+ {
+  "line": 141,
+  "start": 428.873,
+  "end": 430.379,
+  "te": "Today I'm moving it across.",
+  "en": "Today I'm moving it across.",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.302,
+  "confidence": "high"
+ },
+ {
+  "line": 142,
+  "start": 430.654,
+  "end": 431.873,
+  "te": "Made, but waiting.",
+  "en": "Made, but waiting.",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.302,
+  "confidence": "high"
+ },
+ {
+  "line": 143,
+  "start": 432.205,
+  "end": 435.378,
+  "te": "The Tejas radar is there already, so it won't be lonely.",
+  "en": "The Tejas radar is there already, so it won't be lonely.",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 144,
+  "start": 435.726,
+  "end": 443.716,
+  "te": "And tonight, when that fan is going round above you, think of sixty people near Hyderabad, trying to get a small silver block exactly right.",
+  "en": "And tonight, when that fan is going round above you, think of sixty people near Hyderabad, trying to get a small silver block exactly right.",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.184,
+  "confidence": "high"
+ },
+ {
+  "line": 145,
+  "start": 444.044,
+  "end": 445.79,
+  "te": "This is Be Practical with Kishore.",
+  "en": "This is Be Practical with Kishore.",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.24,
+  "confidence": "high"
+ },
+ {
+  "line": 146,
+  "start": 446.217,
+  "end": 446.865,
+  "te": "Stay practical.",
+  "en": "Stay practical.",
+  "speech_vs_text": 0.79,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ }
+]

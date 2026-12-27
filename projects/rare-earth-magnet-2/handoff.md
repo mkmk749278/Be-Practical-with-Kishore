@@ -36,3 +36,6 @@
 - 27 DEC ~8:05 PM IST: narration v1 written (1,333 words, about 8 min), M47–M53 added. `vo.txt` passes sameness and the opening check; spoken English one point short ("you" 2.9 per 100). Changes from plan v3, from that thread's findings:
   a little over 8 min, the subscribe reason at the payoff, the fan returns at the end, and the title is tested again on strangers ("They" and "5th" may be unclear). "20 bids" had no source and is out. Sent to Gemini (`narration-review`, PR #88).
 - **Next:** pull its answer → check every edit against `claims.csv` → `vo.txt` final → `vo_blocks.py` → blocks to the owner in the chat → `media-scout`.
+- **27 DEC 9:03 PM IST: the owner recorded our checked version in one take** (Drive `vo/raw/rem_b01.mp3`, 7:27, 180 words a minute). Aligned 146 of 146 sentences, take check OK (length only: nobody here has heard the words). Enhanced soft on Modal (run 52131156107), A/B: 0 windows
+  changed by 8 dB. Pauses opened by 29 s (`vo/pauses_v1.txt`): film voice 7:56, plus a 5 s outro = just over 8:00. Listening copy `vo/magnet_voice_v1.mp3`. **WAITING: the owner's ear.**
+- `vo.txt` is now the recorded text: it changes only for a wrong fact or a line that truly loses viewers. Gemini holds `narration-review` (title still open), `audio-audit` and `media-scout`.
