@@ -35,3 +35,18 @@ ship return three times (the idea of the film); "ocean" opens and closes.
 ## r05 (24 DEC, run 51552836279): Gemini's fixes in
 - Measured: 26,900 frames, 448.3 s; −14.1 LUFS, −2.4 dBFS peak; no frozen stretch over 0.8 s, no black.
 - Looked at: one frame of each of the 120 shots from the render: the wooden table, the fading ship, clean paper tops, words as spoken; no overlap seen. Sent to the owner for approval.
+
+## r06 refinements for the 4K (27 DEC, from the frames of r05; timing and sound unchanged)
+| Time | Issue in r05 | Fix |
+|---|---|---|
+| 0:25 | stove drawn to the left, right third empty | camera pushes in to the blue flame as the voice asks |
+| 2:15, 2:51, 3:05, 3:30, 3:58 | the clock's hand crossed "INS KOZHIKODE" like a stray dash | the hand runs on the dial's rim |
+| 2:24, 5:29, 5:43 | labels lay on the text of the papers | labels sit in the dark strip above the page |
+| 2:33 to 2:39 | "years left" pill on the hall's roof; label over door and card | pill off here; "no “yes” yet" written on the card |
+| 3:10 | label covered "signed" | label moved beside the pen |
+| 4:42 | label ran into the "GOA SHIPYARD" name tag | moved up |
+| 5:48 | "STEEL?" covered the compass | moved clear |
+| 5:55 | "STAYS OUTSIDE" on top of a robot boat | moved below |
+| 6:01 | label ran over the Dutch ship | split in two lines, clear of her |
+| hero shots | 7 to 17 Mbps clips | the 12 to 47 Mbps masters, same frames (Drive `render-media-4k/clips/`) |
+Fresh facts, our search 27 DEC: no contract or official notice found; the tender still rests on one newspaper, as the voice says. To repeat within 24 h of upload.

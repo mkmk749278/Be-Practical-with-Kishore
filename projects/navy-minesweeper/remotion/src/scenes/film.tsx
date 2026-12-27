@@ -107,7 +107,7 @@ const y2010: Part = {
 		mk(s0(45) - 6, 'hallship', (d) => <HallShip dur={d} hallAt={0} shipAt={rel(w0(45, 'ships'), s0(45) - 6)} hall="THE HALL" hallSub="₹400 crore sanctioned" ship="THE SHIPS" shipSub="a tender is out" />),
 		ft(w0(46, 'Korean') - 10, 'busan2', {tag: ILLV}),
 		mk(s0(47) - 8, 'hallship1', (d) => <HallShip dur={d} hallAt={-60} shipAt={-60} hall="THE HALL" hallSub="₹400 crore sanctioned" ship="THE SHIPS" shipSub="only a lowest bid" noAt={rel(w0(47, 'nothing'), s0(47) - 8)} />),
-		mk(s0(48) - 12, 'mandap', (d) => <Mandap dur={d} cardAt={rel(w0(49, 'other family'), s0(48) - 12) - 10} />, DR),
+		mk(s0(48) - 12, 'mandap', (d) => <Mandap dur={d} cardAt={rel(w0(49, 'other family'), s0(48) - 12) - 10} notYet={rel(w0(49, 'said') - 20, s0(48) - 12)} />, DR),
 		ft(s0(50) - 16, 'nn_out', {tag: ILLV + ' · A FOREIGN YARD'}),
 		ft(s0(51) - 6, 'el_lay2', {tag: ILLV}),
 		ft(s0(52) - 8, 'cranes', {tag: ILLV}),
@@ -116,10 +116,9 @@ const y2010: Part = {
 		o(w0(40, 'I-N-S') - 4, s0(41) - 14, <Label at={w0(40, 'I-N-S') - 4} text="INS KOZHIKODE" sub="an old minesweeper, on duty in 2010" x={190} y={700} size={72} />),
 		o(w0(41, 'nineteen'), w0(41, 'first') - 16, low(w0(41, 'nineteen'), 'JOINED THE NAVY IN 1988')),
 		o(w0(41, 'first'), C42 - 6, low(w0(41, 'first'), 'HER FIRST CAPTAIN: SAMIR ADVANI')),
-		o(w0(44, 'four'), s0(45) - 12, <Label at={w0(44, 'four')} text="₹400 CRORE · OCTOBER 2010" x={960} y={765} size={66} align="center" color={C.oursLit} />),
+		o(w0(44, 'four'), s0(45) - 12, <Label at={w0(44, 'four')} text="₹400 CRORE · OCTOBER 2010" x={190} y={24} size={56} color={C.oursLit} />),
 		o(w0(46, 'Korean'), s0(47) - 14, low(w0(46, 'Korean'), 'KANGNAM, SOUTH KOREA', 'the lowest bid', C.theirsLit)),
 		o(w0(49, 'booked'), w0(49, 'other family') - 12, low(w0(49, 'booked'), 'THE HALL: BOOKED', undefined, C.oursLit)),
-		o(w0(49, 'said') - 20, s0(50) - 22, low(w0(49, 'said') - 20, 'THE OTHER FAMILY: NO “YES” YET')),
 		o(w0(52, 'how wise'), s0(53) - 30, low(w0(52, 'how wise'), 'IF IT WORKS OUT: “HOW WISE!”')),
 	],
 };
@@ -140,11 +139,12 @@ const slow: Part = {
 		mk(s0(66) - 8, 'fade2', (d) => <ShipFades dur={d} keep={[0.62, 0.28]} />, DR),
 	],
 	overlays: [
-		o(s0(45) + 4, C53 - 2, <ClockPill at={s0(45) + 4} text="UNDER 9 YEARS LEFT" />),
+		o(s0(45) + 4, s0(48) - 14, <ClockPill at={s0(45) + 4} text="UNDER 9 YEARS LEFT" />), // not over the hall's roof
+		o(s0(50) - 10, C53 - 2, <ClockPill at={s0(50) - 10} text="UNDER 9 YEARS LEFT" />),
 		o(s0(56), C58 - 2, <ClockPill at={s0(56)} text="UNDER 5 YEARS LEFT" beat={w0(57, 'less') - 4} />),
 		o(s0(59) + 10, s0(61) - 14, <ClockPill at={s0(59) + 10} text="2 YEARS LEFT" />),
 		o(s0(66), s0(67) - 24, <ClockPill at={s0(66)} text="2 YEARS LEFT" beat={w0(66, 'two') - 4} />),
-		o(w0(60, 'almost'), s0(61) - 14, <Label at={w0(60, 'almost')} text="ALMOST A YEAR · NO DECISION" x={960} y={765} size={62} align="center" color={C.oursLit} />),
+		o(w0(60, 'almost'), s0(61) - 14, <Label at={w0(60, 'almost')} text="ALMOST A YEAR" sub="no decision" x={1080} y={470} size={62} color={C.oursLit} />),
 	],
 };
 
@@ -209,7 +209,7 @@ const hall: Part = {
 		ft(s0(99) - 6, 'dusk', {tag: ILLV}),
 	],
 	overlays: [
-		o(w0(89, 'video'), s0(90) - 14, <Label at={w0(89, 'video')} text="OPENED ONLINE · JULY 2020" x={960} y={765} size={60} align="center" color={C.oursLit} />),
+		o(w0(89, 'video'), s0(90) - 14, <Label at={w0(89, 'video')} text="OPENED ONLINE · JULY 2020" x={1190} y={655} size={60} align="right" color={C.oursLit} />),
 		o(w0(92, 'more'), s0(93) - 14, <Count a={w0(92, 'more')} b={w0(92, 'thirteen') + 6} from={13000} to={13000} prefix="₹" unit="CRORE+" x={190} y={640} size={120} sub="ships on order at Goa Shipyard" />),
 		o(w0(93, 'underused') - 6, s0(94) - 18, <Label at={w0(93, 'underused') - 6} text="THE HALL’S GEAR: UNDERUSED" x={960} y={765} size={60} align="center" color={C.oursLit} />),
 		o(w0(95, 'one') - 9, s0(96) - 16, low(w0(95, 'one') - 9, 'NO ONE VILLAIN')),
@@ -232,9 +232,9 @@ const changed: Part = {
 		ft(s0(110) - 8, 'hero_kadhai', {startAt: 4.2}),
 	],
 	overlays: [
-		o(w0(102, 'hundred') - 6, s0(103) - 12, <Label at={w0(102, 'hundred') - 6} text="115 PAGES" x={960} y={765} size={72} align="center" color={C.oursLit} />),
-		o(w0(107, 'steel') - 6, s0(108) - 14, <Label at={w0(107, 'steel') - 6} text="THE HULL: STEEL" x={960} y={765} size={80} align="center" color={C.theirsLit} />),
-		o(s0(110), s0(111) - 6, <Label at={s0(110)} text="STEEL?" x={190} y={690} size={130} color={C.theirsLit} />),
+		o(w0(102, 'hundred') - 6, s0(103) - 12, <Label at={w0(102, 'hundred') - 6} text="115 PAGES" x={190} y={20} size={62} color={C.oursLit} />),
+		o(w0(107, 'steel') - 6, s0(108) - 14, <Label at={w0(107, 'steel') - 6} text="THE HULL: STEEL" x={190} y={20} size={62} color={C.theirsLit} />),
+		o(s0(110), s0(111) - 6, <Label at={s0(110)} text="STEEL?" x={800} y={775} size={130} color={C.theirsLit} />),
 	],
 };
 
@@ -258,7 +258,7 @@ const outside: Part = {
 	],
 	overlays: [
 		o(w0(114, 'nobody') - 10, s0(115) - 14, low(w0(114, 'nobody') - 10, 'NOBODY ON BOARD', undefined, C.oursLit)),
-		o(w0(115, 'Dutch'), s0(116) - 12, low(w0(115, 'Dutch'), 'THE NETHERLANDS: ALL STEEL', undefined, C.theirsLit)),
+		o(w0(115, 'Dutch'), s0(116) - 12, low(w0(115, 'Dutch'), 'THE NETHERLANDS', 'all steel', C.theirsLit)),
 		o(w0(116, 'Britain') - 6, s0(117) - 20, low(w0(116, 'Britain') - 6, 'BRITAIN: BUYING THIS KIND TOO', 'the craft shown are Dutch and American', C.theirsLit)),
 		o(w0(117, 'ship itself') - 4, L118 - 6, low(w0(117, 'ship itself') - 4, 'THE SHIP ITSELF CHANGED')),
 	],
