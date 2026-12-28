@@ -110,7 +110,7 @@ const P3: Part = {
 	overlays: [
 		L(w0(40, 'hundred'), s0(42) - 8, '₹100', 500, 250, {size: 110, align: 'center'}),
 		L(w0(40, 'thirty'), s0(42) - 8, 'UP TO ₹130', 1420, 250, {size: 110, align: 'center', color: C.amber}),
-		L(w0(45, 'ninety'), s0(46) - 8, '94 OF EVERY 100', 190, 130, {size: 84, sub: 'MADE IN CHINA, 2024 · IEA'}),
+		L(w0(45, 'ninety'), s0(46) - 8, '94 OF EVERY 100', 1150, 100, {size: 76, sub: 'MADE IN CHINA, 2024 · IEA'}),
 		L(w0(53, 'ferrite'), s0(54) - 8, 'FERRITE', 560, 180, {size: 72, align: 'center'}),
 		L(w0(54, 'matched'), s0(55) - 8, 'OLA SAYS: MATCHED ON POWER', 190, 860, {size: 60}),
 		L(w0(57, 'weaker'), s0(59) - 8, 'WEAKER FOR ITS SIZE', 190, 860, {size: 64}),
