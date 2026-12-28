@@ -7,3 +7,9 @@
 - "Every company must find outside": the paper says own arrangements. Now "on its own".
 - "Look up at your ceiling fan" already opened a carrier-catapult line: reworded as a question.
 - Last round 5 of 5 with no weak point: too good to rest on. One more hard listen asked, on the corrected text (`script_C.txt`).
+
+## Last listen (5:58 PM IST): four listeners stayed and retold it; READY TO RECORD
+- Zero bids unbelievable for three minutes: CONFIRMED. "How can anyone ask for zero? We'll come to that." (block 3). Gemini's "relying on other support" said more than we know.
+- Soumya's line stiff: CONFIRMED, plainer; Gemini's "showed them what they really cost" went past her words ("a basis for estimating").
+- "Remember our list" is an inside joke to a newcomer: CONFIRMED, block 6.
+- S21 loses its source ("the government expects"): NOT TAKEN. S48, S117: small wording, left.

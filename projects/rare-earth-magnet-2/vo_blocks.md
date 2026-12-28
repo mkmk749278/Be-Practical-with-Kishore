@@ -1,6 +1,6 @@
 # Recording file: India's Big Magnet Plant Came Last. Why?
 
-1539 words · 6 blocks · about 10–11 minutes at 145–155 words a minute.
+1550 words · 6 blocks · about 10–11 minutes at 145–155 words a minute.
 
 **Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/mag3_bNN.mp3` (NN = block number).
 
@@ -54,7 +54,7 @@ Whoever asked for the least came first. You've used the same rule yourself whene
 
 So here's what each one asked for.
 
-The first two companies are reported to have asked for nothing. Zero rupees a kilo. The third asked for two hundred and forty-three rupees. The fourth, about four hundred and fifty.
+The first two companies are reported to have asked for nothing. Zero rupees a kilo. How can anyone ask for zero? We'll come to that. The third asked for two hundred and forty-three rupees. The fourth, about four hundred and fifty.
 
 And the family from Hyderabad? Five hundred and five rupees a kilo. The highest of all five. So they came fifth.
 
@@ -82,7 +82,7 @@ It's their next plant, more than twice as big, that has nothing kept aside.
 
 Now ask yourself one question. You built the first big plant. And you know that whoever asks for the least gets the powder. So why ask for five hundred and five rupees?
 
-I think it's because they built a plant. Spending two hundred and fifty crore rupees gave them a basis to estimate real costs, says Soumya Kollareddy.
+I think it's because they built a plant. Soumya Kollareddy says the money they had already spent helped them estimate what these magnets really cost.
 
 Open the furnace for a minute, and you'll understand her.
 
@@ -144,7 +144,7 @@ Second, does somebody actually pay for that first box from Hyderabad? The compan
 
 In any village, the man who digs the well shouldn't be the last one to drink. Subscribe, and we'll come back and tell you if he did.
 
-And you remember our list of missing parts? This magnet moves today. From the ones we can't make, to the ones we're just beginning to make.
+We keep a list of the parts India can't make. Today, this magnet moves. From the ones we can't make, to the ones we're just beginning to make.
 
 Tonight, when that ceiling fan turns above you, think of sixty people near Hyderabad, trying to get one small silver block exactly right.
 
@@ -208,14 +208,14 @@ How much extra money do you want for every kilo you sell?
 
 Listen for: Bajaj, Reddy, Hyderabad, Soumya, Kollareddy, kilo. Every word clear, nothing said twice, the last word not cut off.
 
-### Block 3 of 6 · 1422 characters · save as `voice/mag3_b03.mp3`
+### Block 3 of 6 · 1471 characters · save as `voice/mag3_b03.mp3`
 
 ```
 Whoever asked for the least came first. You've used the same rule yourself whenever you gave a job to the lowest quotation.
 
 So here's what each one asked for.
 
-The first two companies are reported to have asked for nothing. Zero rupees a kilo. The third asked for two hundred and forty-three rupees. The fourth, about four hundred and fifty.
+The first two companies are reported to have asked for nothing. Zero rupees a kilo. How can anyone ask for zero? We'll come to that. The third asked for two hundred and forty-three rupees. The fourth, about four hundred and fifty.
 
 And the family from Hyderabad? Five hundred and five rupees a kilo. The highest of all five. So they came fifth.
 
@@ -242,14 +242,14 @@ Let me be fair here. The plant the family has already built near Hyderabad won't
 
 Listen for: kilo, Hyderabad, I-R-E-L. Every word clear, nothing said twice, the last word not cut off.
 
-### Block 4 of 6 · 1451 characters · save as `voice/mag3_b04.mp3`
+### Block 4 of 6 · 1450 characters · save as `voice/mag3_b04.mp3`
 
 ```
 It's their next plant, more than twice as big, that has nothing kept aside.
 
 Now ask yourself one question. You built the first big plant. And you know that whoever asks for the least gets the powder. So why ask for five hundred and five rupees?
 
-I think it's because they built a plant. Spending two hundred and fifty crore rupees gave them a basis to estimate real costs, says Soumya Kollareddy.
+I think it's because they built a plant. Soumya Kollareddy says the money they had already spent helped them estimate what these magnets really cost.
 
 Open the furnace for a minute, and you'll understand her.
 
@@ -270,7 +270,7 @@ Now walk to the front of the line, because you'd want me to be fair to the other
 Were the first two wrong to ask for zero rupees? No. I don't see a villain in this story.
 ```
 
-Listen for: Soumya, Kollareddy. Every word clear, nothing said twice, the last word not cut off.
+Listen for: Kollareddy. Every word clear, nothing said twice, the last word not cut off.
 
 ### Block 5 of 6 · 1427 characters · save as `voice/mag3_b05.mp3`
 
@@ -302,7 +302,7 @@ The family's first magnets will cost twenty-five to thirty percent more than the
 
 Listen for: Coal, Hyderabad, kilo. Every word clear, nothing said twice, the last word not cut off.
 
-### Block 6 of 6 · 1418 characters · save as `voice/mag3_b06.mp3`
+### Block 6 of 6 · 1421 characters · save as `voice/mag3_b06.mp3`
 
 ```
 Put yourself in the buyer's chair for a moment. You make electric scooters. Two boxes sit on your desk, same size, same job.
@@ -323,7 +323,7 @@ Second, does somebody actually pay for that first box from Hyderabad? The compan
 
 In any village, the man who digs the well shouldn't be the last one to drink. Subscribe, and we'll come back and tell you if he did.
 
-And you remember our list of missing parts? This magnet moves today. From the ones we can't make, to the ones we're just beginning to make.
+We keep a list of the parts India can't make. Today, this magnet moves. From the ones we can't make, to the ones we're just beginning to make.
 
 Tonight, when that ceiling fan turns above you, think of sixty people near Hyderabad, trying to get one small silver block exactly right.
 
