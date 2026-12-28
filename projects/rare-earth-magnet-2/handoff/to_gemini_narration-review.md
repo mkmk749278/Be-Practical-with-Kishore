@@ -2,7 +2,7 @@
 repo: Be-Practical-with-Kishore
 slug: rare-earth-magnet-2
 task_type: narration-review
-created_ist: 2026-12-28 16:12 IST (second version, replaces the one of 4:05 PM)
+created_ist: 2026-12-28 16:12 IST (third version, 4:20 PM: only the first four sentences of script_B.txt changed, so the magnet is named at once. If you have started, keep your answers and test this opening beside your three)
 return_path: English/rare-earth-magnet-2/handoff/from_gemini_narration-review.md
 ---
 
