@@ -378,6 +378,20 @@ def run_furnace(a, sc):
     for j in range(3):
         for i in range(4):
             m = mat(f"green{i}{j}", (0.10, 0.095, 0.09), 0.5, 0.75, ((1.0, 0.17, 0.015), 0.0))
+            nt = m.node_tree                            # pressed grain on the skin, and a glow that is hotter in the middle than at the edges
+            bs, tc, nz, bp = nt.nodes["Principled BSDF"], nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeTexNoise"), nt.nodes.new("ShaderNodeBump")
+            nz.inputs["Scale"].default_value, nz.inputs["Detail"].default_value = 60, 6
+            bp.inputs["Strength"].default_value, bp.inputs["Distance"].default_value = 0.35, 0.002
+            nt.links.new(tc.outputs["Object"], nz.inputs["Vector"])
+            nt.links.new(nz.outputs["Fac"], bp.inputs["Height"])
+            nt.links.new(bp.outputs[0], bs.inputs["Normal"])
+            lw, ra = nt.nodes.new("ShaderNodeTexNoise"), nt.nodes.new("ShaderNodeValToRGB")
+            lw.inputs["Scale"].default_value, lw.inputs["Detail"].default_value = 9, 3
+            nt.links.new(tc.outputs["Object"], lw.inputs["Vector"])
+            nt.links.new(lw.outputs["Fac"], ra.inputs[0])
+            ra.color_ramp.elements[0].position, ra.color_ramp.elements[1].position = 0.32, 0.68
+            ra.color_ramp.elements[0].color, ra.color_ramp.elements[1].color = (0.42, 0.045, 0.004, 1), (1.0, 0.20, 0.02, 1)
+            nt.links.new(ra.outputs[0], bs.inputs["Emission Color"])
             o = prim("cube", "blk", m, None, size=1)
             o.scale = (0.105, 0.20, 0.075)
             bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
@@ -397,14 +411,14 @@ def run_furnace(a, sc):
         hot = seg(s, 0.9, 3.4) * (1 - seg(s, 5.2, 7.6))
         gone = seg(s, 2.6, 5.4)                         # it shrinks while it is hot
         clean = seg(s, 5.4, 7.6)
-        rb.inputs["Emission Strength"].default_value = 3.2 * hot
-        heat.data.energy = 9 * hot
+        rb.inputs["Emission Strength"].default_value = 2.6 * hot
+        heat.data.energy = 12 * hot
         day.data.energy = 130 * (1 - 0.85 * seg(s, 0.4, 1.4) * (1 - seg(s, 5.8, 7.4)))
         for o, b, x, y, (sx, sy, sz), tw in blocks:
             o.scale = (lerp(1, sx, gone), lerp(1, sy, gone), lerp(1, sz, gone))
             o.location = (x, y, 0.1722 + 0.0375 * o.scale.z)
             o.rotation_euler.z = 0.035 * tw * gone
-            b.inputs["Emission Strength"].default_value = 0.75 * hot
+            b.inputs["Emission Strength"].default_value = 0.42 * hot
             b.inputs["Base Color"].default_value = (*(col[0].lerp(col[1], clean)), 1)
             b.inputs["Metallic"].default_value, b.inputs["Roughness"].default_value = lerp(0.5, 1.0, clean), lerp(0.75, 0.33, clean)
         cam = keys(f, (0, V((-0.10, -0.92, 0.74))), (330, V((-0.02, -0.62, 0.66))), (600, V((0.02, -0.30, 0.56))), (990, V((0.05, -0.12, 0.50))))
