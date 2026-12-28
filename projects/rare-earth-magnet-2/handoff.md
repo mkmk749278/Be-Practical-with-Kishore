@@ -51,3 +51,4 @@
   After his yes: renumber `word_map.md` to 143 sentences, re-time `magnet_hero.py`, Modal bench and cost.
 - **28 DEC 7:32 AM IST, owner, asked to listen: "I said gemini and you decide".** The audio is Claude's and Gemini's to approve (docs updated). Go when Gemini's `audio-audit` says it heard real sound and any fault it names is checked. The 720p cut and the 4K still go to him.
 - **Media scout r1 is in** (answered 27 DEC 11:48 PM IST without a wake-up; `review/gemini_media-scout_r1.md`): 7 new videos, 11 owned clips of Part 1, Pexels, five CC0 sounds. Downloads queued to the phone. No clean film of the Bollaram plant exists beyond DD News; no official film of Raghava Reddy.
+- **28 DEC 7:37 AM IST:** Modal benches of 10 frames running (pour 52206962007, grain 52206964296, furnace 52206966498); phone job `20261228_0733_..._fetch_media` is on video 2 of 7. Full renders wait for the audio decision.
