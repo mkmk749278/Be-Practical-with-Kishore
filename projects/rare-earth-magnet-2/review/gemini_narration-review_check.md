@@ -1,7 +1,9 @@
-# Check of Gemini's narration review (27 DEC 2026, ~11 PM IST)
-Listeners: round 1 clarity 7 to 8, flow 6, satisfaction 6 to 7; round 2 (its rewrite) all 8 or more, all 8 questions answered. These are models: the 7-day curve decides.
-- **TAKEN:** nearly its whole text. "Under the government's new magnet plan" (who picked the five), the fan no longer says "before you answer", the buyer's chair, the furnace verbs, the join before the line.
-- **CORRECTED:** "nobody who makes scooters has forgotten" (no source) · "the winners have a case too" (the family is a winner as well) · "your place decides whether you get the powder" (today's plant has its own supply) · "a year ago this magnet sat under can't make yet" (the list is five days old).
-- **NOT TAKEN:** the subscribe line after the list. Our Kaveri curve keeps 27% at 40 s before the end and 14% at 15 s, so it stays at the payoff (the trial in PLAYBOOK §5.3). The list was shortened instead.
-- **TITLE:** its winner, "India's 5 Magnet Plants Have 1/4 the Powder" (5 of 5 taps), says five plants exist; only one does. Its runner-up, **"India's Big Magnet Plant Came Last. Why?"** (4 of 5), names India and the magnet and fits "LAST IN LINE?" on the main picture: chosen. `fit_check` 4/6 (no
-  number, no household name). In a strict reading it was the plant's builder that came last, and the film says so within 25 seconds. Second choice, true to the facts: "India Plans 5 Magnet Plants. 1/4 the Powder.", with the "NONE LEFT?" picture.
+# Our check of Gemini's narration review, 28 DEC 2026 (4:50 PM IST)
+- Control (old script): both listeners left near 2:45 and couldn't retell. CONFIRMED against the owner's own reaction.
+- Order, plain words, lowest quotation, stone-cutting callback, fan opening: TAKEN.
+- "Inside both sits a small silver rare earth magnet": WRONG (ordinary ceiling fans have none; Ola's motor uses ferrite, M41). Reworded with "may".
+- "Almost every motor in your home depended on China": NO SOURCE. Removed.
+- "Nobody cheated": can't be proved. Now "I don't see a villain".
+- "Every company must find outside": the paper says own arrangements. Now "on its own".
+- "Look up at your ceiling fan" already opened a carrier-catapult line: reworded as a question.
+- Last round 5 of 5 with no weak point: too good to rest on. One more hard listen asked, on the corrected text (`script_C.txt`).
