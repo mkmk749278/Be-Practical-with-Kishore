@@ -1,227 +1,333 @@
-# Recording file: rare earth magnets
+# Recording file: India's Big Magnet Plant Came Last. Why?
 
-1389 words · 1 blocks · about 9–10 minutes at 145–155 words a minute.
+1539 words · 6 blocks · about 10–11 minutes at 145–155 words a minute.
 
-**Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/rem_bNN.mp3` (NN = block number).
+**Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/mag3_bNN.mp3` (NN = block number).
 
 ## Full narration
 
-Try pulling this little silver block off a steel plate. You'll need both hands.
+Does your ceiling fan have a remote? Then there may be a small silver magnet turning it. It's called a rare earth magnet.
 
-India is only now learning to make it, in its first big plant for this kind of magnet. Sixty people near Hyderabad, on trial runs.
+Until now, every one that you and I used came from abroad. China makes almost all of them.
 
-Meanwhile, under the government's new magnet plan, five groups have been picked to make a lot more. And the people who'd already built a plant? They came fifth. Last.
+So one family in Hyderabad spent two hundred and fifty crore rupees, and built India's first big plant for these magnets.
 
-And in this line, your place decides everything. Behind every magnet is a special powder. The first three have some kept aside for them. The fourth and the fifth? Nothing.
+Then the Indian government ran a contest, to pick five companies for five new plants. And that family came fifth. Last.
 
-How do you build first, and still end up standing last?
+Coming last isn't only about pride. The first three winners get Indian raw material kept aside for them. This family gets none for its next plant.
 
-You don't have to guess why this tiny block matters. Look at the ceiling fan above you. If it's one of the new ones with a remote, it may be turning on magnets like this.
+How do the people who built first end up last? And what does that have to do with the next fan or scooter you buy?
 
-Within a few years, the government expects fans like yours to need nearly a thousand tonnes of them a year. Electric vehicles will need more than three times that.
+You know the ordinary black magnet, the one behind an old loudspeaker. This silver one is far stronger for its size. Put it on a steel plate, and you'll need both hands to pull it off.
 
-We've already seen what happens when that magnet goes missing. July, twenty twenty-five. Chinese magnets run short, and in one month, Bajaj makes only about half as many Chetak scooters as it did the July before.
+So your motor can stay small, and still pull hard. That's why you'll find it in some of the newest fans, and in electric scooters.
 
-Suppose one of those was yours, booked and paid for. What stopped it? Something that fits in your palm. By August the line was running again, but you don't forget a July like that.
+And India will need a lot of them. Within a few years, the government expects our fans alone to need nearly a thousand tonnes a year.
 
-So who looks at that and says, fine, we'll make it ourselves? A family that cuts stone.
+And our electric vehicles? They'll need more than three times that.
 
-Raghava Reddy started with a granite quarry in Hyderabad, in nineteen eighty-one. Then the family learned to make the diamond tools that cut that granite. Now his daughter, Soumya Kollareddy, runs the magnet company.
+What happens to you when those magnets stop coming? We found out in July, twenty twenty-five.
 
-I won't make it prettier than it is. The magnets were meant to come by December twenty twenty-five. A year later, they're still in trials, with the first sales due in January.
+Chinese magnets ran short. That month, Bajaj made only about half as many Chetak scooters as it made the July before.
 
-And do you know what's harder than being late? Their magnet will cost twenty-five to thirty percent more than the Chinese one.
+Imagine you had booked one, paid your money, and waited at the showroom. A whole scooter line slowed down for something that fits in your palm.
 
-Now put yourself in the buyer's chair. You make scooters. Two boxes sit on your desk, same size, same job. For every hundred rupees this box asks for, that one asks for up to thirty more.
+By August, Bajaj was back to full speed. But you don't forget a scare like that. India had to make this magnet itself.
 
-You love your country. You also have a price to beat on the showroom floor. Which box do you open?
+And the people who tried first at this size weren't a giant carmaker. They were a family that cuts stone.
 
-Remember who's selling you the cheaper one. In twenty twenty-four, about ninety-four of every hundred such magnets in the world were made in China. They've had years to push the price down. This family has had a few weeks of trials.
+Raghava Reddy started a granite quarry in Hyderabad in nineteen eighty-one. Later, the family made the diamond tools that cut that stone. Today, his daughter, Soumya Kollareddy, runs the magnet company.
 
-If every buyer says, come back when you're cheaper, they'll never get the chance to become cheaper. What would you do? Honestly, I don't have a neat answer.
+Their plant stands near Hyderabad, with sixty people. You should know the weak side too. It's a year late, and still doing trial runs. The first sales are due in January.
 
-Maybe you're thinking, why not skip this magnet altogether?
+Even so, the furnaces are in. For this kind of magnet, at this size, nobody in India had done that before.
 
-It's a fair thought, and Ola Electric has tried it. They've built a scooter motor with ferrite, the ordinary black magnet from an old loudspeaker. Ola says government tests found it matched the costly kind on power.
+One plant isn't enough for a whole country, though. So the government launched a bigger plan. Five companies, five new plants, with government help for each.
 
-So, problem solved? Not quite. Ferrite is weaker for its size. Where you have room, it works well. Where every gram and every inch counts, you still want the little silver block.
+That help has two parts. First, up to a hundred and fifty crore rupees towards building each plant. Second, a little extra money for every kilo of magnets sold.
 
-Which brings us right back to that government line, and why the people who already have a plant are standing at the back of it.
+So how do you decide who comes first? Every company first passed a technical check. After that, the ranking came down to one question.
 
-Come, stand in that line with me. The rule is one sentence. For every kilo of magnets you sell, the government will pay you a little extra. Whoever asks for the least stands first.
+How much extra money do you want for every kilo you sell?
 
-The first two are reported to have asked for zero. Not one rupee. The third, two hundred and forty-three rupees a kilo. The fourth, about four hundred and fifty.
+Whoever asked for the least came first. You've used the same rule yourself whenever you gave a job to the lowest quotation.
 
-And the family that already built a plant? Five hundred and five.
+So here's what each one asked for.
 
-Now watch the special powder being poured out. First pan, two hundred tonnes a year. Second, one hundred and sixty-seven. Third, one hundred and thirty-three.
+The first two companies are reported to have asked for nothing. Zero rupees a kilo. The third asked for two hundred and forty-three rupees. The fourth, about four hundred and fifty.
+
+And the family from Hyderabad? Five hundred and five rupees a kilo. The highest of all five. So they came fifth.
+
+Now, why does your place in line matter if all five won?
+
+Because of the raw material. These magnets are mostly iron, plus a rare metal that reaches the factory as a fine powder.
+
+Remember that powder. No powder, no magnet. The new fans and the electric scooters all wait on it.
+
+Where do you get it in India? From one government company, I-R-E-L. And it can't make enough for five big plants.
+
+So the government keeps Indian powder aside for the top three winners only.
+
+Watch the five pans being filled. First company, two hundred tonnes a year. Second, one hundred and sixty-seven. Third, one hundred and thirty-three.
 
 Fourth pan. Tap it. Empty.
 
-Fifth. Empty.
+Fifth. Tap it. Empty.
 
-Open the government's own paper, and in the box where you'd look for their tonnes, there's only a small dash.
+Open the government's own paper. Next to number four and number five, in the box for Indian powder, you'll see just a small dash.
 
-To be clear, the plant they've already built near Hyderabad won't starve. The government says it has supplies secured until twenty twenty-eight. It's their next plant, more than twice as big, that has nothing kept aside.
+Let me be fair here. The plant the family has already built near Hyderabad won't starve. The government says it has supplies secured until twenty twenty-eight.
 
-Hold on. Why would the people who actually built a plant ask for the most money?
+It's their next plant, more than twice as big, that has nothing kept aside.
 
-I think it's because they built a plant. They'd already put two hundred and fifty crore rupees into it. And that, says Soumya Kollareddy, gave them a basis to work out what a magnet really costs.
+Now ask yourself one question. You built the first big plant. And you know that whoever asks for the least gets the powder. So why ask for five hundred and five rupees?
 
-Let's open the furnace and see what she's talking about.
+I think it's because they built a plant. Spending two hundred and fifty crore rupees gave them a basis to estimate real costs, says Soumya Kollareddy.
 
-First, you grind the metal so fine that ten grains, side by side, wouldn't cross a single hair. Then you switch on a strong magnetic field, and every grain snaps to face the same way. Like a full stadium turning when the ball goes up.
+Open the furnace for a minute, and you'll understand her.
 
-You press that dust hard, and you bake it at over a thousand degrees, with all the air pumped out.
+In any plant making these magnets, the metal is ground so fine that ten grains wouldn't cross a single hair on your head.
 
-When you open the furnace door, your magnet has shrunk. Sometimes by a quarter of its length, and not evenly either. Every single piece has to be cut back to exact size.
+Then a strong magnetic field switches on. Every grain snaps to face the same way, like a cricket stadium turning when the ball goes up.
 
-Cutting something hard, down to the exact size. Who has been doing that since nineteen eighty-one?
+That dust is pressed hard and baked at over a thousand degrees, with all the air pumped out.
 
-You won't find any of this on a bid form. You only feel the cost when the first batch comes out shrunk and uneven. That's how I read those five hundred and five rupees. It's the price of having opened the furnace.
+When the furnace door opens, the magnet has shrunk. Sometimes by a quarter of its length, and not evenly either. Every piece has to be cut back to exact size.
 
-Now walk to the front of the line, because the others have a case too.
+Cutting something very hard, down to the exact size you need. Who has been doing that since nineteen eighty-one?
 
-Asking for less isn't cheating. It's your tax money they're saving. Officials say help from state governments, plus up to a hundred and fifty crore for each plant, made those low bids possible. And second in line is Coal India, working with the same Hyderabad laboratory that the government says is behind the first plant.
+You can't feel that cost on a form. You feel it when your first batch comes out uneven. That's how I read those five hundred and five rupees. It's the price of having opened the furnace.
 
-So I went looking for somebody to be angry with, and I came back with nobody. Just one small line in a rule. It counts how little you ask for. It gives you nothing extra for having done it before.
+Now walk to the front of the line, because you'd want me to be fair to the others too.
 
-And honestly, you and I wouldn't be talking about that rule if there was enough powder. That's the real trouble.
+Were the first two wrong to ask for zero rupees? No. I don't see a villain in this story.
 
-All five plants together need about two thousand tonnes of powder a year. We have one refiner, a government company called I-R-E-L, and it can promise them up to five hundred. Just a quarter.
+When they ask for less, it's your tax money they save. Officials say help from state governments, plus that building money, made low bids possible.
 
-Even the pan at the front of the line is only half full.
+And number two is Coal India, working with the same Hyderabad laboratory that the government says is behind the first plant. These are serious people.
 
-Wait, don't we have millions of tonnes of this in our beach sand? You and I have walked on that beach before, in an earlier film. Yes, we do. Only, by the government's own figure, a whole tonne of that sand holds a little over half a kilo.
+The rule simply counted how little you asked for. It gave you nothing extra for having built a plant before.
 
-And when your scooter's motor runs hot, its magnets usually want a pinch of one more metal, dysprosium, which that sand hardly gives us. I-R-E-L has just opened its first real unit for it.
+When I started reading, I thought that rule was the real problem. It isn't.
 
-So is India moving? Yes. Just slower than the plants.
+Suppose the Hyderabad family had come first. Then another Indian company would be standing there with an empty pan. Because there isn't enough powder to go round.
 
-You know, in any village, the man who digs the well shouldn't be the last one to drink. So will he?
+All five plants in the plan need about two thousand tonnes of powder a year. I-R-E-L can promise up to five hundred. Just one quarter.
 
-Forget the speeches, and watch for two pieces of paper. One is a long contract for powder, with the name of number four or number five on it.
+Even the winner in first place gets only half of what a full-size plant needs. The rest, each company has to find on its own.
 
-The other is a bill. Somebody actually buying that first box from Hyderabad, at the higher price. The company says carmakers have already approved its samples. Approving is free. Buying isn't.
+Now you may ask, doesn't India have millions of tonnes of rare earths in our beach sand?
 
-Somebody will buy that first box, or nobody will. Subscribe, and we'll come back and tell you which.
+Yes, we do. Only, it's spread very thin. By the government's own figure, a whole tonne of sand holds a little over half a kilo.
 
-Till then, our list of India's missing parts gets one change. This magnet moves out of can't make yet, and into made, but waiting. The Tejas radar is there already, so it won't be lonely.
+Getting it out is slow, difficult, and costly. So what do you have? Plants coming faster than the powder.
 
-And tonight, when that fan turns above you, think of sixty people near Hyderabad, trying to get a small silver block exactly right.
+And there's one more test ahead, and it isn't in the government's hands. It's about price.
+
+The family's first magnets will cost twenty-five to thirty percent more than the Chinese ones.
+
+Put yourself in the buyer's chair for a moment. You make electric scooters. Two boxes sit on your desk, same size, same job.
+
+For every hundred rupees the Chinese box costs, the Hyderabad box costs up to a hundred and thirty.
+
+You love your country. You also have a scooter price to beat on the showroom floor. Which box do you buy?
+
+Honestly, I don't have a neat answer for you. China made about ninety-four of every hundred of these magnets in the world in twenty twenty-four. It has had years to push its price down. This family has had a few weeks of trial runs.
+
+If every buyer says, come back when you're cheaper, they'll never get the chance to become cheaper.
+
+So from here, watch for two pieces of paper.
+
+First, does company number four or number five sign a long contract for powder?
+
+Second, does somebody actually pay for that first box from Hyderabad? The company says carmakers have approved its samples. Approving is free. Buying isn't.
+
+In any village, the man who digs the well shouldn't be the last one to drink. Subscribe, and we'll come back and tell you if he did.
+
+And you remember our list of missing parts? This magnet moves today. From the ones we can't make, to the ones we're just beginning to make.
+
+Tonight, when that ceiling fan turns above you, think of sixty people near Hyderabad, trying to get one small silver block exactly right.
 
 This is Be Practical with Kishore. Stay practical.
 
 ## Recording blocks (tap to copy)
 
-### Block 1 of 1 · 7688 characters · save as `voice/rem2_b01.mp3`
+### Block 1 of 6 · 1457 characters · save as `voice/mag3_b01.mp3`
 
 ```
-Try pulling this little silver block off a steel plate. You'll need both hands.
+Does your ceiling fan have a remote? Then there may be a small silver magnet turning it. It's called a rare earth magnet.
 
-India is only now learning to make it, in its first big plant for this kind of magnet. Sixty people near Hyderabad, on trial runs.
+Until now, every one that you and I used came from abroad. China makes almost all of them.
 
-Meanwhile, under the government's new magnet plan, five groups have been picked to make a lot more. And the people who'd already built a plant? They came fifth. Last.
+So one family in Hyderabad spent two hundred and fifty crore rupees, and built India's first big plant for these magnets.
 
-And in this line, your place decides everything. Behind every magnet is a special powder. The first three have some kept aside for them. The fourth and the fifth? Nothing.
+Then the Indian government ran a contest, to pick five companies for five new plants. And that family came fifth. Last.
 
-How do you build first, and still end up standing last?
+Coming last isn't only about pride. The first three winners get Indian raw material kept aside for them. This family gets none for its next plant.
 
-You don't have to guess why this tiny block matters. Look at the ceiling fan above you. If it's one of the new ones with a remote, it may be turning on magnets like this.
+How do the people who built first end up last? And what does that have to do with the next fan or scooter you buy?
 
-Within a few years, the government expects fans like yours to need nearly a thousand tonnes of them a year. Electric vehicles will need more than three times that.
+You know the ordinary black magnet, the one behind an old loudspeaker. This silver one is far stronger for its size. Put it on a steel plate, and you'll need both hands to pull it off.
 
-We've already seen what happens when that magnet goes missing. July, twenty twenty-five. Chinese magnets run short, and in one month, Bajaj makes only about half as many Chetak scooters as it did the July before.
+So your motor can stay small, and still pull hard. That's why you'll find it in some of the newest fans, and in electric scooters.
 
-Suppose one of those was yours, booked and paid for. What stopped it? Something that fits in your palm. By August the line was running again, but you don't forget a July like that.
+And India will need a lot of them. Within a few years, the government expects our fans alone to need nearly a thousand tonnes a year.
 
-So who looks at that and says, fine, we'll make it ourselves? A family that cuts stone.
+And our electric vehicles? They'll need more than three times that.
 
-Raghava Reddy started with a granite quarry in Hyderabad, in nineteen eighty-one. Then the family learned to make the diamond tools that cut that granite. Now his daughter, Soumya Kollareddy, runs the magnet company.
+What happens to you when those magnets stop coming? We found out in July, twenty twenty-five.
 
-I won't make it prettier than it is. The magnets were meant to come by December twenty twenty-five. A year later, they're still in trials, with the first sales due in January.
+Chinese magnets ran short. That month, Bajaj made only about half as many Chetak scooters as it made the July before.
+```
 
-And do you know what's harder than being late? Their magnet will cost twenty-five to thirty percent more than the Chinese one.
+Listen for: Hyderabad, Bajaj, Chetak. Every word clear, nothing said twice, the last word not cut off.
 
-Now put yourself in the buyer's chair. You make scooters. Two boxes sit on your desk, same size, same job. For every hundred rupees this box asks for, that one asks for up to thirty more.
+### Block 2 of 6 · 1370 characters · save as `voice/mag3_b02.mp3`
 
-You love your country. You also have a price to beat on the showroom floor. Which box do you open?
+```
+Imagine you had booked one, paid your money, and waited at the showroom. A whole scooter line slowed down for something that fits in your palm.
 
-Remember who's selling you the cheaper one. In twenty twenty-four, about ninety-four of every hundred such magnets in the world were made in China. They've had years to push the price down. This family has had a few weeks of trials.
+By August, Bajaj was back to full speed. But you don't forget a scare like that. India had to make this magnet itself.
 
-If every buyer says, come back when you're cheaper, they'll never get the chance to become cheaper. What would you do? Honestly, I don't have a neat answer.
+And the people who tried first at this size weren't a giant carmaker. They were a family that cuts stone.
 
-Maybe you're thinking, why not skip this magnet altogether?
+Raghava Reddy started a granite quarry in Hyderabad in nineteen eighty-one. Later, the family made the diamond tools that cut that stone. Today, his daughter, Soumya Kollareddy, runs the magnet company.
 
-It's a fair thought, and Ola Electric has tried it. They've built a scooter motor with ferrite, the ordinary black magnet from an old loudspeaker. Ola says government tests found it matched the costly kind on power.
+Their plant stands near Hyderabad, with sixty people. You should know the weak side too. It's a year late, and still doing trial runs. The first sales are due in January.
 
-So, problem solved? Not quite. Ferrite is weaker for its size. Where you have room, it works well. Where every gram and every inch counts, you still want the little silver block.
+Even so, the furnaces are in. For this kind of magnet, at this size, nobody in India had done that before.
 
-Which brings us right back to that government line, and why the people who already have a plant are standing at the back of it.
+One plant isn't enough for a whole country, though. So the government launched a bigger plan. Five companies, five new plants, with government help for each.
 
-Come, stand in that line with me. The rule is one sentence. For every kilo of magnets you sell, the government will pay you a little extra. Whoever asks for the least stands first.
+That help has two parts. First, up to a hundred and fifty crore rupees towards building each plant. Second, a little extra money for every kilo of magnets sold.
 
-The first two are reported to have asked for zero. Not one rupee. The third, two hundred and forty-three rupees a kilo. The fourth, about four hundred and fifty.
+So how do you decide who comes first? Every company first passed a technical check. After that, the ranking came down to one question.
 
-And the family that already built a plant? Five hundred and five.
+How much extra money do you want for every kilo you sell?
+```
 
-Now watch the special powder being poured out. First pan, two hundred tonnes a year. Second, one hundred and sixty-seven. Third, one hundred and thirty-three.
+Listen for: Bajaj, Reddy, Hyderabad, Soumya, Kollareddy, kilo. Every word clear, nothing said twice, the last word not cut off.
+
+### Block 3 of 6 · 1422 characters · save as `voice/mag3_b03.mp3`
+
+```
+Whoever asked for the least came first. You've used the same rule yourself whenever you gave a job to the lowest quotation.
+
+So here's what each one asked for.
+
+The first two companies are reported to have asked for nothing. Zero rupees a kilo. The third asked for two hundred and forty-three rupees. The fourth, about four hundred and fifty.
+
+And the family from Hyderabad? Five hundred and five rupees a kilo. The highest of all five. So they came fifth.
+
+Now, why does your place in line matter if all five won?
+
+Because of the raw material. These magnets are mostly iron, plus a rare metal that reaches the factory as a fine powder.
+
+Remember that powder. No powder, no magnet. The new fans and the electric scooters all wait on it.
+
+Where do you get it in India? From one government company, I-R-E-L. And it can't make enough for five big plants.
+
+So the government keeps Indian powder aside for the top three winners only.
+
+Watch the five pans being filled. First company, two hundred tonnes a year. Second, one hundred and sixty-seven. Third, one hundred and thirty-three.
 
 Fourth pan. Tap it. Empty.
 
-Fifth. Empty.
+Fifth. Tap it. Empty.
 
-Open the government's own paper, and in the box where you'd look for their tonnes, there's only a small dash.
+Open the government's own paper. Next to number four and number five, in the box for Indian powder, you'll see just a small dash.
 
-To be clear, the plant they've already built near Hyderabad won't starve. The government says it has supplies secured until twenty twenty-eight. It's their next plant, more than twice as big, that has nothing kept aside.
+Let me be fair here. The plant the family has already built near Hyderabad won't starve. The government says it has supplies secured until twenty twenty-eight.
+```
 
-Hold on. Why would the people who actually built a plant ask for the most money?
+Listen for: kilo, Hyderabad, I-R-E-L. Every word clear, nothing said twice, the last word not cut off.
 
-I think it's because they built a plant. They'd already put two hundred and fifty crore rupees into it. And that, says Soumya Kollareddy, gave them a basis to work out what a magnet really costs.
+### Block 4 of 6 · 1451 characters · save as `voice/mag3_b04.mp3`
 
-Let's open the furnace and see what she's talking about.
+```
+It's their next plant, more than twice as big, that has nothing kept aside.
 
-First, you grind the metal so fine that ten grains, side by side, wouldn't cross a single hair. Then you switch on a strong magnetic field, and every grain snaps to face the same way. Like a full stadium turning when the ball goes up.
+Now ask yourself one question. You built the first big plant. And you know that whoever asks for the least gets the powder. So why ask for five hundred and five rupees?
 
-You press that dust hard, and you bake it at over a thousand degrees, with all the air pumped out.
+I think it's because they built a plant. Spending two hundred and fifty crore rupees gave them a basis to estimate real costs, says Soumya Kollareddy.
 
-When you open the furnace door, your magnet has shrunk. Sometimes by a quarter of its length, and not evenly either. Every single piece has to be cut back to exact size.
+Open the furnace for a minute, and you'll understand her.
 
-Cutting something hard, down to the exact size. Who has been doing that since nineteen eighty-one?
+In any plant making these magnets, the metal is ground so fine that ten grains wouldn't cross a single hair on your head.
 
-You won't find any of this on a bid form. You only feel the cost when the first batch comes out shrunk and uneven. That's how I read those five hundred and five rupees. It's the price of having opened the furnace.
+Then a strong magnetic field switches on. Every grain snaps to face the same way, like a cricket stadium turning when the ball goes up.
 
-Now walk to the front of the line, because the others have a case too.
+That dust is pressed hard and baked at over a thousand degrees, with all the air pumped out.
 
-Asking for less isn't cheating. It's your tax money they're saving. Officials say help from state governments, plus up to a hundred and fifty crore for each plant, made those low bids possible. And second in line is Coal India, working with the same Hyderabad laboratory that the government says is behind the first plant.
+When the furnace door opens, the magnet has shrunk. Sometimes by a quarter of its length, and not evenly either. Every piece has to be cut back to exact size.
 
-So I went looking for somebody to be angry with, and I came back with nobody. Just one small line in a rule. It counts how little you ask for. It gives you nothing extra for having done it before.
+Cutting something very hard, down to the exact size you need. Who has been doing that since nineteen eighty-one?
 
-And honestly, you and I wouldn't be talking about that rule if there was enough powder. That's the real trouble.
+You can't feel that cost on a form. You feel it when your first batch comes out uneven. That's how I read those five hundred and five rupees. It's the price of having opened the furnace.
 
-All five plants together need about two thousand tonnes of powder a year. We have one refiner, a government company called I-R-E-L, and it can promise them up to five hundred. Just a quarter.
+Now walk to the front of the line, because you'd want me to be fair to the others too.
 
-Even the pan at the front of the line is only half full.
+Were the first two wrong to ask for zero rupees? No. I don't see a villain in this story.
+```
 
-Wait, don't we have millions of tonnes of this in our beach sand? You and I have walked on that beach before, in an earlier film. Yes, we do. Only, by the government's own figure, a whole tonne of that sand holds a little over half a kilo.
+Listen for: Soumya, Kollareddy. Every word clear, nothing said twice, the last word not cut off.
 
-And when your scooter's motor runs hot, its magnets usually want a pinch of one more metal, dysprosium, which that sand hardly gives us. I-R-E-L has just opened its first real unit for it.
+### Block 5 of 6 · 1427 characters · save as `voice/mag3_b05.mp3`
 
-So is India moving? Yes. Just slower than the plants.
+```
+When they ask for less, it's your tax money they save. Officials say help from state governments, plus that building money, made low bids possible.
 
-You know, in any village, the man who digs the well shouldn't be the last one to drink. So will he?
+And number two is Coal India, working with the same Hyderabad laboratory that the government says is behind the first plant. These are serious people.
 
-Forget the speeches, and watch for two pieces of paper. One is a long contract for powder, with the name of number four or number five on it.
+The rule simply counted how little you asked for. It gave you nothing extra for having built a plant before.
 
-The other is a bill. Somebody actually buying that first box from Hyderabad, at the higher price. The company says carmakers have already approved its samples. Approving is free. Buying isn't.
+When I started reading, I thought that rule was the real problem. It isn't.
 
-Somebody will buy that first box, or nobody will. Subscribe, and we'll come back and tell you which.
+Suppose the Hyderabad family had come first. Then another Indian company would be standing there with an empty pan. Because there isn't enough powder to go round.
 
-Till then, our list of India's missing parts gets one change. This magnet moves out of can't make yet, and into made, but waiting. The Tejas radar is there already, so it won't be lonely.
+All five plants in the plan need about two thousand tonnes of powder a year. I-R-E-L can promise up to five hundred. Just one quarter.
 
-And tonight, when that fan turns above you, think of sixty people near Hyderabad, trying to get a small silver block exactly right.
+Even the winner in first place gets only half of what a full-size plant needs. The rest, each company has to find on its own.
+
+Now you may ask, doesn't India have millions of tonnes of rare earths in our beach sand?
+
+Yes, we do. Only, it's spread very thin. By the government's own figure, a whole tonne of sand holds a little over half a kilo.
+
+Getting it out is slow, difficult, and costly. So what do you have? Plants coming faster than the powder.
+
+And there's one more test ahead, and it isn't in the government's hands. It's about price.
+
+The family's first magnets will cost twenty-five to thirty percent more than the Chinese ones.
+```
+
+Listen for: Coal, Hyderabad, kilo. Every word clear, nothing said twice, the last word not cut off.
+
+### Block 6 of 6 · 1418 characters · save as `voice/mag3_b06.mp3`
+
+```
+Put yourself in the buyer's chair for a moment. You make electric scooters. Two boxes sit on your desk, same size, same job.
+
+For every hundred rupees the Chinese box costs, the Hyderabad box costs up to a hundred and thirty.
+
+You love your country. You also have a scooter price to beat on the showroom floor. Which box do you buy?
+
+Honestly, I don't have a neat answer for you. China made about ninety-four of every hundred of these magnets in the world in twenty twenty-four. It has had years to push its price down. This family has had a few weeks of trial runs.
+
+If every buyer says, come back when you're cheaper, they'll never get the chance to become cheaper.
+
+So from here, watch for two pieces of paper.
+
+First, does company number four or number five sign a long contract for powder?
+
+Second, does somebody actually pay for that first box from Hyderabad? The company says carmakers have approved its samples. Approving is free. Buying isn't.
+
+In any village, the man who digs the well shouldn't be the last one to drink. Subscribe, and we'll come back and tell you if he did.
+
+And you remember our list of missing parts? This magnet moves today. From the ones we can't make, to the ones we're just beginning to make.
+
+Tonight, when that ceiling fan turns above you, think of sixty people near Hyderabad, trying to get one small silver block exactly right.
 
 This is Be Practical with Kishore. Stay practical.
 ```
 
-Listen for: Hyderabad, Bajaj, Chetak, Reddy, Soumya, Kollareddy, Ola, Electric, gram, kilo, Coal, I-R-E-L, Tejas, Be, Practical, Kishore. Every word clear, nothing said twice, the last word not cut off.
+Listen for: Hyderabad, Be, Practical, Kishore. Every word clear, nothing said twice, the last word not cut off.
