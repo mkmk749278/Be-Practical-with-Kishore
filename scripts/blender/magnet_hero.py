@@ -8,6 +8,10 @@ Shots (60 fps, every frame a pure function of its number):
   empty   6.2 s   the fourth and fifth pans close up, bright and bare, with a small tremble when each is tapped
   grain   15.5 s   ten grains side by side across a hair; then a field comes on and every grain turns one way (4 and 70 thousandths of a millimetre, general process)
   furnace 16.5 s  pressed blocks in a vacuum furnace: they glow, shrink unevenly (up to a quarter of their length), they cool to silver; scribed lines show where they ended
+  pull    5 s     (28 DEC) a strap hauls the block up, the steel plate comes with it, it tears free at 4.0 s
+  front   10 s    the walk from the fifth pan to the first
+  hundred 6 s     a hundred small magnets, ninety-four slide away from six (IEA, 2024)
+  views   stills  frame number = view: each pan, from above, two boxes, ferrite beside the silver block (ten times its volume), contract, bill, taped box
 Heaps keep the true shares: 200 : 167 : 133 by volume. A full pan would be 400 (a 1,200-tonne plant), so the first is half full.
 General shapes only, never the real plant. Textures: Poly Haven (CC0). Helpers from tejas_kaveri_hero.py and minesweeper_hero.py.
 """
@@ -427,9 +431,226 @@ def run_furnace(a, sc):
     frames(a, sc, state)
 
 
+# ---------------------------------------------------------------- the same table, other visits (28 DEC)
+def _strap(m, parent):
+    """a webbing strap round the block, both ends going up out of the picture"""
+    for sg in (-1, 1):
+        prim("cube", "strap", m, parent, size=1, location=(sg * 0.0605, 0, 0.40), scale=(0.004, 0.05, 0.86))
+    prim("cube", "strap", m, parent, size=1, location=(0, 0, -0.0455), scale=(0.125, 0.05, 0.004))
+
+
+def run_pull(a, sc):
+    """0:00: the block is hauled up by a strap and the steel plate comes with it, until it tears free at 4.0 s"""
+    M, pans, heaps, bl = workshop(sc)
+    bl.hide_render = True
+    red = tex_free("strap", (0.42, 0.05, 0.02))
+    plate = prim("cube", "plate", brushed("plate", (0.42, 0.42, 0.43), 0.34, (4, 120, 4), 0.06), None, size=1, scale=(0.52, 0.40, 0.022))
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    plate.modifiers.new("b", "BEVEL").width = 0.003
+    root = add(bpy.data.objects.new("lift", None))
+    mg = prim("cube", "mag", M["block"], root, size=1, scale=(0.115, 0.23, 0.085))
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    bv = mg.modifiers.new("b", "BEVEL")
+    bv.width, bv.segments = 0.007, 3
+    _strap(red, root)
+    X, Y = -0.62, -0.18
+
+    def state(f):
+        s = f / 60
+        strain = seg(s, 0.5, 2.2)                       # one end of the plate comes up with the block
+        shake = 0.0016 * math.sin(s * 41) * strain * (s < 4.0)
+        up = 0.075 * strain + 0.030 * seg(s, 2.6, 3.9)
+        free = max(0.0, s - 4.0)
+        th = up / 0.40 if s < 4.0 else max(0.0, (up / 0.40) - 2.4 * free * free * 9.8 / 0.4)
+        bounce = 0.006 * math.exp(-9 * max(0, free - 0.12)) * abs(math.sin(38 * max(0, free - 0.12))) if s > 4.12 else 0
+        plate.rotation_euler = (0, th + bounce, 0)      # hinged on its far edge
+        plate.location = (X + 0.26 - 0.26 * math.cos(th), Y, TOP + 0.011 + 0.26 * math.sin(th))
+        if s < 4.0:
+            px = -0.10
+            root.location = (X + 0.26 - (0.26 - px) * math.cos(th) + shake, Y, TOP + 0.022 + 0.043 + (0.26 - px) * math.sin(th))
+            root.rotation_euler = (0, th, 0)
+        else:
+            root.location = (X - 0.10, Y, TOP + 0.065 + 0.36 * up / 0.40 + 0.46 * (1 - math.exp(-7 * free)))
+            root.rotation_euler = (0, up / 0.40 * math.exp(-6 * free) + 0.10 * math.sin(9 * free) * math.exp(-2 * free), 0)
+        t = f / 300
+        look = V((-0.50, -0.10, 1.00 + 0.05 * seg(s, 3.9, 4.6)))
+        cam = lerp(V((-1.02, -1.42, 1.34)), V((-0.92, -1.26, 1.30)), t)
+        camera(sc, cam, look, lens=34, fstop=4.0, focus=(V((-0.62, -0.2, 1.0)) - cam).length)
+    frames(a, sc, state)
+
+
+def tex_free(name, col, scale=30, bump=0.5):
+    """woven cloth, or card: a colour with a fine weave"""
+    m = mat(name, col, 0.0, 0.8)
+    nt = m.node_tree
+    tc, w, bp = nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeTexWave"), nt.nodes.new("ShaderNodeBump")
+    w.bands_direction, w.inputs["Scale"].default_value = "Z", scale
+    nt.links.new(tc.outputs["Object"], w.inputs["Vector"])
+    bp.inputs["Strength"].default_value, bp.inputs["Distance"].default_value = bump, 0.002
+    nt.links.new(w.outputs["Fac"], bp.inputs["Height"])
+    nt.links.new(bp.outputs[0], nt.nodes["Principled BSDF"].inputs["Normal"])
+    return m
+
+
+def run_front(a, sc):
+    """the only walk to the front: from the fifth pan, along the table, to the first, half full"""
+    M, pans, heaps, bl = workshop(sc)
+    for k in range(5):
+        heaps[k].set(SHARE[k] / 400)
+
+    def state(f):
+        t = ease(min(1.0, f / 540))
+        bob = 0.006 * math.sin(f / 60 * 2 * math.pi * 0.95) * math.sin(math.pi * min(1, f / 540))
+        cam = lerp(V((-1.10, -1.12, 1.62)), V((1.72, -1.02, 1.58)), t) + V((0, 0, bob))
+        look = lerp(V((0.10, 0.0, 0.95)), V((2.46, 0.03, 0.95)), t)
+        camera(sc, cam, look, lens=32, fstop=5.0, focus=(look - cam).length)
+    frames(a, sc, state)
+
+
+def run_hundred(a, sc):
+    """a hundred small magnets on the table; ninety-four slide to one side, six stay"""
+    M, pans, heaps, bl = workshop(sc)
+    for p in pans:
+        p.location.y = 9
+        for c in p.children_recursive:
+            c.hide_render = True
+    bl.hide_render = True
+    bpy.data.objects["sun"].data.energy = 4.0
+    rng, B = random.Random(5), []
+    for i in range(100):
+        o = prim("cube", "m", M["block"], None, size=1, scale=(0.052, 0.034, 0.018))
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+        bv = o.modifiers.new("b", "BEVEL")
+        bv.width, bv.segments = 0.0025, 2
+        c, r = i % 10, i // 10
+        stay = c == 9 and r in (2, 3, 4, 5, 6, 7)
+        B.append((o, (c - 4.5) * 0.074, (r - 4.5) * 0.056, stay, 0.05 * c + 0.012 * r, rng.uniform(-.05, .05)))
+
+    def state(f):
+        s = f / 60
+        for o, x, y, stay, d, tw in B:
+            e = seg(s, 1.4 + d, 2.5 + d)
+            dx = 0.15 if stay else -0.09
+            o.location = (0.9 + x + dx * e, y - 0.12, TOP + 0.009)
+            o.rotation_euler = (0, 0, tw)
+        t = f / 360
+        cam = lerp(V((0.90, -1.04, 1.80)), V((0.92, -0.98, 1.75)), t)
+        look = V((0.93, -0.12, TOP))
+        camera(sc, cam, look, lens=36, fstop=6.3, focus=(look - cam).length)
+    frames(a, sc, state)
+
+
+def board(name, x, y, w, d, h, rot, tape=True):
+    """a plain cardboard box, taped shut"""
+    m = tex_free("cb", (0.36, 0.215, 0.115), 150, 0.10) if not bpy.data.materials.get("cb") else bpy.data.materials["cb"]
+    tp = bpy.data.materials.get("tape") or mat("tape", (0.50, 0.36, 0.20), 0.0, 0.25, None, 0.5)
+    root = add(bpy.data.objects.new(name, None))
+    root.location, root.rotation_euler = (x, y, TOP), (0, 0, rot)
+    b = prim("cube", "box", m, root, size=1, scale=(w, d, h), location=(0, 0, h / 2))
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    b.modifiers.new("b", "BEVEL").width = 0.004
+    if tape:
+        prim("cube", "tp", tp, root, size=1, scale=(w + 0.002, 0.052, 0.0015), location=(0, 0, h + 0.0004))
+        for sg in (-1, 1):
+            prim("cube", "tp", tp, root, size=1, scale=(0.0015, 0.052, 0.07), location=(sg * (w / 2 + 0.0004), 0, h - 0.035))
+    return root
+
+
+def sheet_mat(name, kind):
+    """a blank form: ruled lines and an empty box, no words and no real company"""
+    from PIL import Image, ImageDraw
+    im = Image.new("RGB", (1240, 1754), (238, 233, 220))
+    d = ImageDraw.Draw(im)
+    ink = (70, 72, 78)
+    d.rectangle((110, 120, 620 if kind == "bill" else 860, 176), fill=ink)
+    if kind == "bill":
+        for r in range(9):
+            y = 420 + r * 96
+            d.line((110, y, 1130, y), fill=ink, width=8)
+        for x in (110, 640, 880, 1130):
+            d.line((x, 420, x, 1188), fill=ink, width=8)
+        d.rectangle((760, 1290, 1130, 1420), outline=(150, 40, 30), width=9)
+    else:
+        for r in range(17):
+            y = 300 + r * 58
+            d.line((110, y, 1130 - (230 if r % 5 == 4 else 0), y), fill=(120, 120, 124), width=12)
+        d.line((110, 1500, 520, 1500), fill=ink, width=5)
+        d.line((700, 1500, 1130, 1500), fill=ink, width=5)
+    p = os.path.join("/tmp", f"sheet_{kind}_{os.getpid()}.png")
+    im.save(p)
+    m = mat(name, (0.8, 0.8, 0.75), 0.0, 0.85)
+    ti = m.node_tree.nodes.new("ShaderNodeTexImage")
+    ti.image = bpy.data.images.load(p)
+    ti.image.pack()
+    m.node_tree.links.new(ti.outputs[0], m.node_tree.nodes["Principled BSDF"].inputs["Base Color"])
+    return m
+
+
+def run_views(a, sc):
+    """one still per frame number, for slow moves in the edit: 0-4 the pan of rank 1-5 with its share, 5 all five from above, 6 the first pan from above,
+    7 two boxes, 8 closer on them, 9 ferrite beside the silver block, 10 contract and bill, 11 the bill, 12 one taped box, 13 the block in low light, 14 the last pan and the block"""
+    M, pans, heaps, bl = workshop(sc)
+    for k in range(5):
+        heaps[k].set(SHARE[k] / 400)
+    home = bl.location.copy()
+    sets = {"box": [board("b1", 0.72, -0.12, 0.34, 0.26, 0.20, 0.10), board("b2", 1.24, -0.12, 0.34, 0.26, 0.20, -0.08)], "one": [board("b3", 0.95, -0.12, 0.34, 0.26, 0.20, 0.16)]}
+    fe = prim("cube", "ferrite", mat("ferrite", (0.022, 0.021, 0.022), 0.0, 0.62), None, size=1, scale=(0.34, 0.23, 0.17), location=(0.74, -0.14, TOP + 0.085), rotation=(0, 0, 0.12))
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    fe.modifiers.new("b", "BEVEL").width = 0.006
+    nd = prim("cube", "small", M["block"], None, size=1, scale=(0.115, 0.23, 0.05), location=(1.12, -0.16, TOP + 0.025), rotation=(0, 0, -0.2))
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    nd.modifiers.new("b", "BEVEL").width = 0.005
+    pp = []
+    for kind, x, r in (("contract", 0.76, 0.10), ("bill", 1.16, -0.07)):
+        o = prim("plane", kind, sheet_mat("m_" + kind, kind), None, size=1, location=(x, -0.14, TOP + 0.0015), rotation=(0, 0, r))
+        o.scale = (0.30, 0.424, 1)
+        pp.append(o)
+    sets["fe"], sets["paper"] = [fe, nd], pp
+
+    def show(which):
+        for n, obs in sets.items():
+            for o in obs:
+                for c in [o] + list(o.children_recursive):
+                    c.hide_render = n != which
+        for k, p in enumerate(pans):
+            for c in p.children_recursive:
+                c.hide_render = which is not None or (c is heaps[k].o and SHARE[k] == 0)
+        bl.hide_render = which is not None
+
+    def state(f):
+        show({7: "box", 8: "box", 9: "fe", 10: "paper", 11: "paper", 12: "one"}.get(f))
+        bl.location = home
+        bpy.data.objects["sun"].data.energy = 5.0 if 7 <= f <= 12 else 15.0
+        if f <= 4:
+            x = (4 - f) * STEP
+            cam, look, lens = V((x - 0.78, -1.02, 1.56)), V((x + 0.04, -0.02, 0.95)), 34
+        elif f == 5:
+            cam, look, lens = V((1.24, -0.62, 3.05)), V((1.24, 0.02, 0.9)), 21
+        elif f == 6:
+            cam, look, lens = V((2.44, -0.42, 1.95)), V((2.48, 0.0, 0.92)), 32
+        elif f == 7:
+            cam, look, lens = V((0.98, -1.30, 1.55)), V((0.98, -0.08, 0.99)), 32
+        elif f == 8:
+            cam, look, lens = V((1.02, -1.02, 1.36)), V((1.10, -0.08, 1.00)), 36
+        elif f == 9:
+            cam, look, lens = V((0.92, -1.10, 1.36)), V((0.92, -0.12, 0.97)), 34
+        elif f == 10:
+            cam, look, lens = V((0.96, -0.80, 1.74)), V((0.96, -0.12, 0.90)), 34
+        elif f == 11:
+            cam, look, lens = V((1.18, -0.60, 1.52)), V((1.17, -0.15, 0.90)), 36
+        elif f == 12:
+            cam, look, lens = V((0.62, -1.12, 1.42)), V((0.96, -0.10, 0.99)), 34
+        elif f == 13:
+            cam, look, lens = V((-0.62, -1.06, 1.20)), V((-0.02, -0.44, 0.96)), 40
+        else:
+            cam, look, lens = V((-0.75, -0.95, 1.50)), V((0.02, -0.18, 0.93)), 34
+        camera(sc, cam, look, lens=lens, fstop=5.6, focus=(look - cam).length)
+    frames(a, sc, state)
+
+
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--shot", required=True, choices=["line", "pour", "empty", "grain", "furnace"])
+    p.add_argument("--shot", required=True, choices=["line", "pour", "empty", "grain", "furnace", "pull", "front", "hundred", "views"])
     p.add_argument("--out", required=True)
     p.add_argument("--frames", default="0-0")
     p.add_argument("--step", type=int, default=1)
