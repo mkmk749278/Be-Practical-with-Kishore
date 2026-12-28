@@ -20,7 +20,7 @@ concurrency:
 jobs:
   backup:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 45  # the film copies alone took over 12 min on 27 DEC 2026 (Drive is slow from the runners); 20 cut them off
     env:
       GDRIVE_RCLONE_TOKEN: ${{ secrets.GDRIVE_RCLONE_TOKEN }}
     steps:
