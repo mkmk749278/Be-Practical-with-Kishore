@@ -19,6 +19,7 @@ export const Page: React.FC<{src: string; dur: number; go: number; dimAt?: numbe
 				{children}
 			</AbsoluteFill>
 			<AbsoluteFill style={{background: 'radial-gradient(ellipse at 38% 30%, rgba(255,214,150,0.16), rgba(60,36,10,0.20) 90%)', opacity: tw(f, 0, dur, 0.9, 1)}} />
+			<AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(28,21,14,0.94) 0%, rgba(28,21,14,0.94) 10%, rgba(28,21,14,0) 14.5%)'}} />
 			{dimAt === undefined ? null : <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(28,21,14,0) 62%, rgba(28,21,14,0.92) 74%)', opacity: tw(f, dimAt - 20, dimAt + 10, 0, 1)}} />}
 		</AbsoluteFill>
 	);

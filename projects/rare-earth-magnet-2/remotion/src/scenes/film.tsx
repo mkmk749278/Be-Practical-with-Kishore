@@ -12,8 +12,10 @@ const KU = 'PHOTO: SWAROOP · WIKIMEDIA COMMONS · CC BY-SA 4.0';
 const TEN = 'GOVERNMENT TENDER, 20 MAR 2026';
 
 /** a word on the picture: from its word until `to` */
+// 28 DEC (cut audit r01): labels low in the frame sit higher, clear of YouTube's own subtitles
+const up = (y: number, sub?: string) => (y < 740 ? y : y - (sub ? 100 : 70));
 const L = (at: number, to: number, text: string, x: number, y: number, o: {size?: number; sub?: string; color?: string; align?: 'left' | 'center' | 'right'} = {}) =>
-	lab(at, to, `${text}@${at}`, <Label at={at} text={text} x={x} y={y} {...o} />);
+	lab(at, to, `${text}@${at}`, <Label at={at} text={text} x={x} y={up(y, o.sub)} {...o} />);
 
 const A: Part = {
 	shots: [
@@ -29,10 +31,10 @@ const A: Part = {
 		view(s0(14), 14, [1.02, 0, 0], [1.16, 40, -30]),
 		view(s0(15), 18, [1.0, 0, 0], [1.1, 0, -20]),
 		ft(s0(16), 'st_fan'),
-		ft(s0(17), 'st_fan2', {tag: 'ILLUSTRATIVE FOOTAGE'}),
+		ft(w0(17, 'new'), 'ff_hand', {startAt: 0.2}),
 		ft(w0(17, 'turning'), 'ff_rotor'),
 		ft(s0(18), 'ff_stator', {rate: 0.8}),
-		ft(w0(18, 'expects'), 'ff_hand', {startAt: 0.2}),
+		ft(w0(18, 'expects'), 'st_fan2'),
 		ft(s0(19), 'ck_side'),
 		ft(w0(19, 'more'), 'ck_motors'),
 	],
@@ -72,9 +74,9 @@ const B: Part = {
 	],
 	overlays: [
 		L(w0(21, 'July'), s0(22) - 8, 'JULY 2025', 190, 840, {size: 84}),
-		lab(w0(22, 'only about'), s0(23) - 8, 'chetak', <Count a={w0(22, 'only about')} b={w0(22, 'Chetak') + 20} from={20384} to={10824} x={190} y={700} size={130} sub="CHETAKS MADE IN JULY · 20,384 THE JULY BEFORE" />),
+		lab(w0(22, 'only about'), s0(23) - 8, 'chetak', <Count a={w0(22, 'only about')} b={w0(22, 'many') + 6} from={20384} to={10824} x={190} y={640} size={130} sub="CHETAKS MADE IN JULY · 20,384 THE JULY BEFORE" />),
 		L(w0(26, 'August'), w0(26, 'but') - 8, 'AUGUST 2025', 190, 840),
-		lab(w0(29, 'nineteen'), s0(30) - 8, '1981', <Place at={w0(29, 'nineteen')} text="1981" sub="HYDERABAD" y={760} scrim />),
+		lab(w0(29, 'nineteen'), s0(30) - 8, '1981', <Place at={w0(29, 'nineteen')} text="1981" sub="HYDERABAD" y={700} scrim />),
 		L(w0(31, 'Soumya'), s0(32) - 8, 'SOUMYA KOLLAREDDY', 190, 850, {size: 60, sub: 'RUNS THE MAGNET COMPANY'}),
 		L(w0(33, 'December'), s0(34) - 8, 'PROMISED: DEC 2025', 190, 850, {size: 60}),
 		L(w0(34, 'still in'), s0(35) - 8, 'STILL IN TRIALS', 190, 750, {size: 60}),
@@ -95,6 +97,7 @@ const P3: Part = {
 		ft(s0(46), 'bm_grind'),
 		ft(s0(47), 'cn_hall', {from: [1.16, 0, 0], to: [1.08, 0, 0]}),
 		view(s0(48), 12, [1.1, 0, 0], [1.22, -20, -20]),
+		ft(s0(49), 'dd_furn', {from: [1.14, 0, 0], to: [1.06, 0, 0]}),
 		view(s0(50), 8, [1.16, 60, 0], [1.24, 60, 0]),
 		view(s0(51), 18, [1.12, 0, 0], [1.02, 0, 0]),
 		ft(s0(52), 'ol_work'),
@@ -121,13 +124,19 @@ const pay = '#ffe9c4';
 const P4: Part = {
 	shots: [
 		view(s0(61), 16, [1.0, 0, 0], [1.1, 0, -10]),
-		view(s0(62), 14, [1.14, 40, 0], [1.04, 0, 0]),
+		shot(s0(62), 'rule1', (dur) => (
+			<Page src="doc_rule.png" dur={dur} go={40} to={[1.75, 950, 490]}>
+				<Mark at={rel(w0(62, 'one'), s0(62))} x={182} y={426} w={1700} h={132} d={40} />
+			</Page>
+		), {credit: TEN, tag: 'THE REAL PAGE 51'}),
+		view(s0(63), 12, [1.06, 0, 0], [1.14, -10, -10]),
 		view(w0(63, 'the government'), 13, [1.0, 0, 0], [1.08, -20, -10]),
 		view(s0(64), 17, [1.02, 0, 0], [1.14, -60, -60]),
-		view(s0(65), 0, [1.02, 0, 0], [1.1, 20, 0]),
-		view(s0(67), 2, [1.02, 0, 0], [1.08, 0, 0]),
-		view(s0(68), 3, [1.02, 0, 0], [1.08, 0, 0]),
-		view(s0(69), 4, [1.0, 0, 0], [1.12, 40, -10]),
+		view(s0(65), 25, [1.02, 0, 0], [1.1, 0, -10]),
+		view(s0(67), 26, [1.02, 0, 0], [1.08, 0, 0]),
+		view(s0(68), 27, [1.02, 0, 0], [1.08, 0, 0]),
+		view(s0(69), 4, [1.0, 0, 0], [1.05, 14, -4]),
+		view(w0(70, 'Five'), 28, [1.05, 14, -4], [1.12, 34, -12]),
 		view(s0(71), 1, [1.04, 0, 0], [1.08, 0, 0]),
 		hero(s0(72), 'pour', 0.36),
 		hero(s0(75), 'empty', 0.05),
@@ -144,12 +153,12 @@ const P4: Part = {
 	overlays: [
 		L(w0(63, 'extra'), s0(64) - 8, 'EXTRA FOR EVERY KILO SOLD', 190, 850, {size: 60}),
 		L(w0(64, 'least'), s0(65) - 8, 'ASKS LEAST = STANDS FIRST', 190, 880, {size: 60}),
-		L(w0(65, 'first two'), s0(67) - 8, '1ST: ₹0', 940, 200, {size: 88, align: 'center', color: pay}),
-		L(w0(65, 'first two') + 20, s0(67) - 8, '2ND: ₹0', 330, 330, {size: 88, align: 'center', color: pay}),
-		L(w0(65, 'reported'), s0(67) - 8, 'REPORTED', 1500, 880, {size: 50, align: 'center'}),
-		L(w0(67, 'two hundred'), s0(68) - 8, '3RD: ₹243 A KILO', 960, 170, {size: 88, align: 'center', color: pay}),
-		L(w0(68, 'four'), s0(69) - 8, '4TH: ABOUT ₹450', 960, 170, {size: 88, align: 'center', color: pay}),
-		L(w0(70, 'Five'), s0(71) - 8, '5TH: ₹505 A KILO', 960, 170, {size: 100, align: 'center', color: C.amber}),
+		L(w0(65, 'first two'), s0(67) - 8, '1ST', 1440, 60, {size: 72, align: 'center', color: pay}),
+		L(w0(65, 'first two') + 20, s0(67) - 8, '2ND', 760, 160, {size: 72, align: 'center', color: pay}),
+		L(w0(65, 'reported'), s0(67) - 8, 'REPORTED BIDS, PER KILO', 1330, 850, {size: 56, align: 'center'}),
+		L(w0(67, 'two hundred'), s0(68) - 8, '3RD: ₹243 A KILO', 1330, 850, {size: 76, align: 'center', color: pay}),
+		L(w0(68, 'four'), s0(69) - 8, '4TH: ABOUT ₹450', 1330, 850, {size: 76, align: 'center', color: pay}),
+		L(w0(70, 'Five'), s0(71) - 8, '5TH: ₹505 A KILO', 960, 110, {size: 92, align: 'center', color: C.amber}),
 		L(w0(72, 'two hundred'), s0(73) - 6, '200 TONNES', 960, 860, {size: 92, align: 'center'}),
 		L(w0(73, 'one hundred'), s0(74) - 6, '167', 960, 860, {size: 92, align: 'center'}),
 		L(w0(74, 'one hundred'), s0(75) - 6, '133', 960, 860, {size: 92, align: 'center'}),
@@ -180,7 +189,8 @@ const P5: Part = {
 		hero(s0(103), 'front'),
 		view(w0(106, 'plus'), 19, [1.1, 40, 0], [1.02, 0, 0]),
 		view(s0(107), 20, [1.02, 0, 0], [1.1, 30, 0]),
-		view(w0(107, 'same'), 22, [1.1, -60, 0], [1.18, -80, -30]),
+		ft(w0(107, 'Coal') - 14, 'ci_mine'),
+		ft(w0(107, 'same'), 'cn_bldg', {from: [1.12, 0, 0], to: [1.02, 0, 0]}),
 	],
 	overlays: [
 		L(w0(85, 'most'), s0(86) - 8, '₹505 A KILO', 960, 130, {size: 88, align: 'center', color: C.amber}),
@@ -192,8 +202,8 @@ const P5: Part = {
 		L(w0(101, 'five'), s0(102) - 8, '₹505 = THE PRICE OF KNOWING', 960, 130, {size: 68, align: 'center', color: C.amber, sub: 'OUR READING'}),
 		L(w0(105, 'tax'), s0(106) - 8, 'YOUR TAX MONEY, SAVED', 190, 850, {size: 64}),
 		L(w0(106, 'hundred and'), s0(107) - 8, 'UP TO ₹150 CRORE A PLANT', 190, 850, {size: 68, sub: 'CENTRAL HELP TO BUILD IT'}),
-		L(w0(107, 'Coal'), s0(108) - 8, '2ND: COAL INDIA', 190, 150, {size: 76}),
-		L(w0(107, 'laboratory'), s0(108) - 8, 'SAME HYDERABAD LAB', 190, 860, {size: 64}),
+		L(w0(107, 'Coal'), w0(107, 'same') - 14, '2ND: COAL INDIA', 190, 850, {size: 76}),
+		L(w0(107, 'laboratory'), s0(108) - 8, 'SAME LAB AS THIS FIRST PLANT', 190, 860, {size: 60, sub: 'SAYS THE GOVERNMENT'}),
 	],
 };
 

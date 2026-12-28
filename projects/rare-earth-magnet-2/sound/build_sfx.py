@@ -39,6 +39,7 @@ rec("s:79-0.27", RING, -15, "the fifth pan rings")
 syn("s:80+3.2", "stamp", -36, "the small dash")
 # the furnace part
 syn("w:91:snaps", "impact_low", -25, "every grain turns at once")
+rec("s:92-0.1", man["crowd"][0], -38, "a stadium rising as the ball goes up, one breath of it (Gemini's idea, cut audit r01)", trim=[13.6, 17.2], to="s:92+3.0", fade_out=1.0)
 syn("s:93+2.4", "furnace_bed", -34, "the furnace: no free recording fitted, so a low synthesized burn", to="s:97-0.3")
 rec("s:97", A + "saw_347446.mp3", -32, "the saw again: cutting is what they do", trim=[33, 40], to="s:98+0.4", fade_out=0.5)
 syn("s:102", "impact_low", -31, "the price of having opened the furnace")

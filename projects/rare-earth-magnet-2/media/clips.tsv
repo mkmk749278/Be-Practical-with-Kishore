@@ -32,8 +32,9 @@ bm_blocks	owned/07_7pcfpgTYsPM.mp4	37.9	40.7	1420:799:480:110	BMAG: sintered blo
 bm_cut	owned/07_7pcfpgTYsPM.mp4	51.4	53.85	1400:788:420:110	BMAG: blocks set for wire cutting, China
 bm_grind	owned/07_7pcfpgTYsPM.mp4	57.0	59.35	1400:788:400:110	BMAG: grinding, China
 hq_press	owned/10_fFj7RXNG4NY.mp4	41.6	45.8	1500:844:200:90	HQ Magnet: pressing in a magnetic field, China
-st_fan	broll/pixabay_39861.mp4	0.4	5.2		Pixabay: a ceiling fan
-st_fan2	broll/pixabay_39861.mp4	6.0	10.8	1500:844:210:180	Pixabay: a ceiling fan, closer
+# st_fan, st_fan2: cut by hand with a white balance (colorchannelmixer rr=1.08 gg=0.97 bb=1.22, saturation 0.62); the raw clip is green
+#st_fan	broll/pixabay_378652.mp4	0.2	5.0		Pixabay: a three-blade ceiling fan
+#st_fan2	broll/pixabay_378652.mp4	2.6	7.4		Pixabay: the same fan, closer
 st_saw	broll/pixabay_97857.mp4	1.0	5.8		Pixabay: a saw going through stone
 st_saw2	broll/pixabay_97857.mp4	8.0	12.8	1440:810:470:100	Pixabay: the saw, closer
 ck_side	owned/01_xv0orNEbLG0.mp4	134.5	136.38	1450:815:235:132	Chetak: a finished scooter leaves the line

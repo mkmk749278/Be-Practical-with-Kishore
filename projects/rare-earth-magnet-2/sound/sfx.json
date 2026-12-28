@@ -110,6 +110,18 @@
    "why": "every grain turns at once"
   },
   {
+   "at": "s:92-0.1",
+   "file": "assets/sfx/crowd_691975.mp3",
+   "gain_db": -38,
+   "why": "a stadium rising as the ball goes up, one breath of it (Gemini's idea, cut audit r01)",
+   "trim": [
+    13.6,
+    17.2
+   ],
+   "to": "s:92+3.0",
+   "fade_out": 1.0
+  },
+  {
    "at": "s:93+2.4",
    "sfx": "furnace_bed",
    "gain_db": -34,

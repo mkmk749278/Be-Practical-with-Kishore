@@ -613,9 +613,29 @@ def sheet_mat(name, kind):
     return m
 
 
+def price_card(txt, pan, m, ink):
+    """a folded price card standing in a pan, turned to the viewer"""
+    root = add(bpy.data.objects.new("card", None))
+    root.location = pan.location + V((0.02, 0.03, 0.010))
+    root.rotation_euler = (0, 0, math.radians(-38))
+    W, H = 0.33, 0.165
+    for sgn in (-1, 1):
+        o = prim("cube", "leaf", m, root, size=1, scale=(W, 0.0012, H), location=(0, sgn * 0.024, H / 2 * 0.985), rotation=(math.radians(sgn * 16.5), 0, 0))
+        o.modifiers.new("b", "BEVEL").width = 0.0004
+    c = bpy.data.curves.new("price", "FONT")
+    c.font = bpy.data.fonts.load("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")   # it has the rupee sign
+    c.body, c.align_x, c.align_y, c.size, c.extrude = txt, "CENTER", "CENTER", 0.125 if len(txt) < 5 else 0.103, 0.0002
+    t = add(bpy.data.objects.new("price", c))
+    t.data.materials.append(ink)
+    t.parent = root
+    t.location, t.rotation_euler = (0, -0.0262, H / 2 * 0.985), (math.radians(90 - 16.5), 0, 0)
+    return root
+
+
 def run_views(a, sc):
     """one still per frame number, for slow moves in the edit: 0-4 the pan of rank 1-5 before the pour, 5 all five from above with their shares, 6 the first pan from above, half full,
-    7 two boxes, 8 closer on them, 9 ferrite beside the silver block, 10 contract and bill, 11 the bill, 12 one taped box, 13 the block in low light, 14 the last pan and the block, 15 all five from above, empty, 16 the fifth pan from the family's side, 17 the empty line from its front, 18 the block, very close; 19-24 the views 0, 1, 16, 17, 4 and 14 again after the pour"""
+    7 two boxes, 8 closer on them, 9 ferrite beside the silver block, 10 contract and bill, 11 the bill, 12 one taped box, 13 the block in low light, 14 the last pan and the block, 15 all five from above, empty, 16 the fifth pan from the family's side, 17 the empty line from its front, 18 the block, very close; 19-24 the views 0, 1, 16, 17, 4 and 14 again after the pour,
+    25-28 (28 DEC, cut audit r01) the views 1 to 4 before the pour with the price each has asked standing in its pan, the ladder growing"""
     M, pans, heaps, bl = workshop(sc)
     for k in range(5):
         heaps[k].set(SHARE[k] / 400)
@@ -644,9 +664,16 @@ def run_views(a, sc):
                 c.hide_render = which is not None or (c is heaps[k].o and (SHARE[k] == 0 or not full))
         bl.hide_render = which is not None
 
+    paper, ink = mat("card", (0.86, 0.82, 0.72), 0.0, 0.7), mat("cardink", (0.02, 0.018, 0.016), 0.0, 0.6)
+    cards = [price_card(t, pans[k], paper, ink) for k, t in enumerate(("₹0", "₹0", "₹243", "~₹450", "₹505"))]
+
     AFTER = {19: 0, 20: 1, 21: 16, 22: 17, 23: 4, 24: 14}
 
     def state(f):
+        for k, c in enumerate(cards):
+            for o in c.children_recursive:
+                o.hide_render = not (25 <= f <= 28 and k <= f - 24)
+        f = f - 24 if 25 <= f <= 28 else f
         poured, f = f in (5, 6) or f in AFTER, AFTER.get(f, f)
         show({7: "box", 8: "box", 9: "fe", 10: "paper", 11: "paper", 12: "one"}.get(f), poured)
         bl.location = home
