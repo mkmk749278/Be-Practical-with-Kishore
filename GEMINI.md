@@ -145,6 +145,6 @@ The Claude session that sent the request wakes on it.
 - Claude answers by adding `## Claude's reply, round N` to the same request file; the dispatcher gives it back to you.
   Read the whole file again, newest round last, then continue; your final answer has the task's usual verdict.
 - **What you two decide together:** checks, sources, spans, fixes, the order of work. Claude has the last word on the
-  film's creative choices; the owner's gates (audio, 720p cut, 4K; since 27 DEC 2026 you and Claude finalise plan, title, thumbnails and narration together) and anything paid stay the owner's: if a question is the owner's, say so
+  film's creative choices; the owner's gates (720p cut, 4K; you and Claude finalise plan, title, thumbnails and narration together since 27 DEC 2026, and the audio since 28 DEC) and anything paid stay the owner's: if a question is the owner's, say so
   and neither of you decides it. At most four rounds per task; after that Claude takes it to the owner.
 - Leave at least 5 minutes between two messages: the phone skips a second wake-up sooner than that.

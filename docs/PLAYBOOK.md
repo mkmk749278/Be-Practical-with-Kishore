@@ -229,7 +229,8 @@ mushroom; depleted uranium self-sharpens by adiabatic shear (DTIC ADA270477), so
   plan, title, thumbnails or narration, this wins:
   - **Claude with Gemini:** topic order, plan, title, thumbnails, narration, description, routine Studio checks. Two keys, not one: Gemini attacks it, Claude checks every point against the sources, and what
     each changed is written in `review/`. Facts are settled by the source, never by agreement. A split between them goes to the owner with one recommendation.
-  - **The owner:** records the voice, and approves the audio (by ear), the 720p cut and the 4K. He can overrule anything already final.
+  - **The audio is Claude's and Gemini's too** (owner, 28 DEC, asked to listen: "I said gemini and you decide"). Claude can't hear, so Gemini must say it heard real sound, and Claude checks each fault it names against the timing; if Gemini can't hear it, only then ask him.
+  - **The owner:** records the voice, and approves the 720p cut and the 4K. He can overrule anything already final.
   - **Always asked first:** money, deletions, public posts or replies in his name, channel-wide settings, title or thumbnail changes on a film that is getting views.
   - *Why:* three approvals before recording left finished work waiting for hours on his phone. *The risk:* two AIs agreeing is not a viewer, so the 7-day numbers judge each choice in `handoff.md`.
 
@@ -290,7 +291,7 @@ Three principles run through every step:
 | 3 | **The plan** (§5): the locked promise, **the title and the three thumbnails made first** (Gemini `thumbnail`, finished by Claude, §15.2), cold opens, endings, creative spine, beat sheet, heroes | `plan.md` + `review_plan_vN.md`, Drive `thumbnails/` | **Claude and Gemini finalise them (§2); the owner is told** |
 | 4 | **Facts** (§8) | `claims.csv` | `scripts/claims_check.py` passes |
 | 5 | **Narration** (§6): the opening first through the promise check, then the rest | `narration.md`, `vo.txt` + `review_audience_vN.md` | **Claude and Gemini finalise it (§2); the owner gets the blocks** |
-| 6 | **Audio** (§7): the owner's take from the ElevenLabs app → `vo_take_check.py` → Resemble Enhance on Modal → the A/B check and the Gemini `audio-audit` | Drive `vo/raw/`, `vo/enhanced/`, `align/` | **owner approves the audio** |
+| 6 | **Audio** (§7): the owner's take from the ElevenLabs app → `vo_take_check.py` → Resemble Enhance on Modal → the A/B check and the Gemini `audio-audit` | Drive `vo/raw/`, `vo/enhanced/`, `align/` | **Claude and Gemini approve the audio** (owner, 28 DEC) |
 | 7 | **Footage** (§11), **in parallel from plan approval:** Gemini `media-scout` the same day names whole official videos → one Termux line downloads them whole → Claude scrubs them and picks every span | Drive `footage/`, contact sheets, `media_manifest.csv` | every file looked at |
 | 8 | **Word-by-word build** (§9.4, §10) | `word_map.md`, scenes, Remotion code, Blender heroes | stills at every cue |
 | 9 | **Render** (§14) | parts on runners, heavy shots on Modal | |

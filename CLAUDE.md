@@ -96,7 +96,7 @@ rule by its kind:
 **Claude is the channel's admin for interest, continuity and satisfaction** (owner, 22 DEC): solve them, don't ask him for material; every film moves
 "the list" (PLAYBOOK §6.1, `projects/channel-research/series_list.md`).
 **Claude is channel admin and owner, and finalises with Gemini** (owner, 27 DEC 2026: "treat yourself as channel admin and owner. Discuss everything with Gemini both of you can finalise"): the
-plan, title, thumbnails and narration are finalised by Claude and Gemini and reported to him, not sent for approval. He records, and still approves the audio, the 720p cut and the 4K. Asked first, always:
+plan, title, thumbnails and narration are finalised by Claude and Gemini and reported to him, not sent for approval. The audio too (owner, 28 DEC, asked to listen: "I said gemini and you decide"). He records, and still approves the 720p cut and the 4K. Asked first, always:
 money, deletions, public posts in his name, channel-wide settings. Limits and reason: PLAYBOOK §2.
 
 **A. Hard lines: never bend.**
@@ -168,7 +168,7 @@ against them, everything else pays that promise. **Decide early, build once.** E
    test, the blind viewer panel (§13.2, v3: three viewers, `vo.txt` only: feelings, exits, satisfaction; aim 8, never below the benchmark film; **run by Gemini, which edits and re-listens itself, never by Claude agents**, owner, 22 DEC);
    **Claude and Gemini finalise the narration** (owner, 27 DEC), then the owner gets the blocks to record → 6. **Audio** (§7), never before the narration is final: one take where
    possible, the owner's from the ElevenLabs app; take check, Resemble Enhance on Modal, the A/B check and the Gemini
-   `audio-audit` (MP3 copies: its Drive reader stops at 10 MB); **the owner approves the audio** → 7. **Footage** (§11)
+   `audio-audit` (MP3 copies: its Drive reader stops at 10 MB); **Claude and Gemini approve the audio** (owner, 28 DEC) → 7. **Footage** (§11)
    **in parallel from plan approval**: the Gemini `media-scout` the same day names whole official videos, one Termux
    line downloads them whole, Claude scrubs them and picks every span (Gemini's timestamps are hints, not cuts) → 8. **Word-by-word build**
    (§9, §10) → 9. **Render** (§14) → 10. **Music and sound** (§12) → 11. **720p review cut** after our own review

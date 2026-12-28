@@ -4,9 +4,9 @@
 
 Shots (60 fps, every frame a pure function of its number):
   line    8 s    the five pans from beside the fifth (frame 0 = the thumbnail), the silver block at our elbow; powder falls into the first three
-  pour    12 s   the set piece: 200, 167 and 133 tonnes fall, front to back; the camera comes back down the line to the two empty pans
-  empty   6 s    the fourth and fifth pans close up, bright and bare, with a small tremble when each is tapped
-  grain   14 s    ten grains side by side across a hair; then a field comes on and every grain turns one way (4 and 70 thousandths of a millimetre, general process)
+  pour    8.5 s  the set piece: 200, 167 and 133 tonnes fall, front to back; the camera comes back down the line to the two empty pans
+  empty   6.2 s   the fourth and fifth pans close up, bright and bare, with a small tremble when each is tapped
+  grain   15.5 s   ten grains side by side across a hair; then a field comes on and every grain turns one way (4 and 70 thousandths of a millimetre, general process)
   furnace 16.5 s  pressed blocks in a vacuum furnace: they glow, shrink unevenly (up to a quarter of their length), they cool to silver; scribed lines show where they ended
 Heaps keep the true shares: 200 : 167 : 133 by volume. A full pan would be 400 (a 1,200-tonne plant), so the first is half full.
 General shapes only, never the real plant. Textures: Poly Haven (CC0). Helpers from tejas_kaveri_hero.py and minesweeper_hero.py.
@@ -267,9 +267,9 @@ def run_pour(a, sc):
 
     def state(f):
         s = f / 60
-        pour_state(heaps, st, s, (0.3, 3.0, 5.6), 2.0)
-        cam = keys(f, (0, V((1.45, -0.98, 1.62))), (150, V((1.35, -0.96, 1.60))), (330, V((0.75, -0.98, 1.60))), (500, V((0.10, -1.02, 1.62))), (720, V((-0.72, -0.92, 1.58))))
-        look = keys(f, (0, V((2.46, 0.02, 0.96))), (150, V((2.40, 0.02, 0.96))), (330, V((1.80, 0.02, 0.96))), (500, V((1.10, 0.02, 0.95))), (720, V((0.28, 0.02, 0.93))))
+        pour_state(heaps, st, s, (0.3, 2.7, 5.2), 2.0)
+        cam = keys(f, (0, V((1.45, -0.98, 1.62))), (140, V((1.35, -0.96, 1.60))), (312, V((0.75, -0.98, 1.60))), (470, V((0.10, -1.02, 1.62))), (660, V((-0.72, -0.92, 1.58))))
+        look = keys(f, (0, V((2.46, 0.02, 0.96))), (140, V((2.40, 0.02, 0.96))), (312, V((1.80, 0.02, 0.96))), (470, V((1.10, 0.02, 0.95))), (660, V((0.28, 0.02, 0.93))))
         camera(sc, cam, look, lens=34, fstop=4.5, focus=(look - cam).length)
     frames(a, sc, state)
 
@@ -282,13 +282,13 @@ def run_empty(a, sc):
 
     def state(f):
         s, t = f / 60, f / 360
-        for k, t0 in ((3, 0.9), (4, 3.6)):
+        for k, t0 in ((3, 1.45), (4, 4.05)):
             d = s - t0
             q = math.exp(-7 * d) * math.sin(d * 95) * 0.0016 if d > 0 else 0.0
             pans[k].location = home[k] + V((0, 0, abs(q)))
             pans[k].rotation_euler = (q * 1.4, q, 0)
         cam = keys(f, (0, V((-0.10, -0.86, 1.52))), (360, V((-0.62, -0.74, 1.46))))
-        look = keys(f, (0, V((0.62, 0.02, 0.93))), (150, V((0.56, 0.02, 0.93))), (300, V((0.04, 0.0, 0.93))), (360, V((0.02, 0.0, 0.93))))
+        look = keys(f, (0, V((0.62, 0.02, 0.93))), (150, V((0.56, 0.02, 0.93))), (238, V((0.04, 0.0, 0.93))), (372, V((0.02, 0.0, 0.93))))
         camera(sc, cam, look, lens=36, fstop=4.0, focus=(look - cam).length)
     frames(a, sc, state)
 
@@ -345,12 +345,12 @@ def run_grain(a, sc):
     def state(f):
         s = f / 60
         for k, (o, q0, q1, d) in enumerate(obs):
-            e = seg(s, 9.0 + d, 9.75 + d)
-            over = 0.10 * math.exp(-4 * max(0, s - 9.75 - d)) * math.sin(9 * max(0, s - 9.75 - d))
+            e = seg(s, 10.4 + d, 11.1 + d)
+            over = 0.10 * math.exp(-4 * max(0, s - 11.1 - d)) * math.sin(9 * max(0, s - 11.1 - d))
             q = q0.slerp(q1, e)
             o.rotation_quaternion = q @ Quaternion((1, 0, 0), over) if e >= 1 else q
-        cam = keys(f, (0, V((2.2, -7.5, 11.5))), (330, V((1.4, -5.6, 10.6))), (520, V((9.0, -11.0, 6.4))), (840, V((10.5, -8.2, 4.6))))
-        look = keys(f, (0, V((0.1, 0.6, 6.6))), (330, V((0.0, 0.1, 6.9))), (520, V((12.6, -1.0, 0.6))), (840, V((13.4, -0.4, 0.5))))
+        cam = keys(f, (0, V((2.2, -7.5, 11.5))), (390, V((1.4, -5.6, 10.6))), (590, V((9.0, -11.0, 6.4))), (920, V((10.5, -8.2, 4.6))))
+        look = keys(f, (0, V((0.1, 0.6, 6.6))), (390, V((0.0, 0.1, 6.9))), (590, V((12.6, -1.0, 0.6))), (920, V((13.4, -0.4, 0.5))))
         camera(sc, cam, look, lens=36, fstop=0.18, focus=(look - cam).length)
         sc.camera.data.clip_end = 400
     frames(a, sc, state)

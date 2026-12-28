@@ -24,7 +24,7 @@ reviews). Every step has a creative question; never stop at the obvious answer. 
    shots on GitHub.
 6. **Audio** (PLAYBOOK §7): recording blocks to the chat → the owner's take from the ElevenLabs app into Drive
    `vo/raw/` (fallback `eleven_tts.py`) → `align_script.py` + `vo_take_check.py` → `modal-enhance.yml` (Resemble) →
-   the A/B check → Gemini `audio-audit` with the MP3 copies. **[owner approves the audio]** Then `vo/timing.json`.
+   the A/B check → Gemini `audio-audit` with the MP3 copies. **[Claude and Gemini approve the audio; owner, 28 DEC 2026]** Then `vo/timing.json`.
 7. **Footage** (`/source-media`): Gemini `media-scout` names whole official videos → one Termux line downloads them
    whole → scrub and pick every span ourselves; Cowork for anything blocked (PLAYBOOK §11.3); contact sheets;
    `media_manifest.csv`.
