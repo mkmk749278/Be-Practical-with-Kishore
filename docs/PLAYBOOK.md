@@ -229,7 +229,7 @@ mushroom; depleted uranium self-sharpens by adiabatic shear (DTIC ADA270477), so
   plan, title, thumbnails or narration, this wins:
   - **Claude with Gemini:** topic order, plan, title, thumbnails, narration, description, routine Studio checks. Two keys, not one: Gemini attacks it, Claude checks every point against the sources, and what
     each changed is written in `review/`. Facts are settled by the source, never by agreement. A split between them goes to the owner with one recommendation.
-  - **The audio is Claude's and Gemini's too** (owner, 28 DEC, asked to listen: "I said gemini and you decide"). Claude can't hear, so Gemini must say it heard real sound, and Claude checks each fault it names against the timing; if Gemini can't hear it, only then ask him.
+  - **The audio is Claude's and Gemini's too** (owner, 28 DEC, asked to listen: "I said gemini and you decide"). Claude can't hear and Gemini may only read a transcript (28 DEC): then the transcript word for word, the alignment and the measurements decide, and he is told in one line what no one heard (names, tone). He is not asked to listen.
   - **The owner:** records the voice, and approves the 720p cut and the 4K. He can overrule anything already final.
   - **Always asked first:** money, deletions, public posts or replies in his name, channel-wide settings, title or thumbnail changes on a film that is getting views.
   - *Why:* three approvals before recording left finished work waiting for hours on his phone. *The risk:* two AIs agreeing is not a viewer, so the 7-day numbers judge each choice in `handoff.md`.
