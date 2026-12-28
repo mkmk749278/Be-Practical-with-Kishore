@@ -15,4 +15,9 @@ Rule: at most 5 s from a news or company film, credited, no logo or ticker in th
 | 06 Republic, 1080p | none | tiny frame inside tickers | not used | |
 
 **Owned from the first magnet film** (Drive `English/rare-earth-magnets/footage/`): 01 Chetak line (S20–26), 02 DAE plant and 05, 06 beach sand (S118–121), 07–10 press and furnace (S93–94), 11 separation (S115).
-**Still missing:** granite quarry and diamond wire (the scout's video no longer exists), a fan factory (video 03, asked again), IREL people at work (their own site opens from here).
+**Still missing:** an Indian granite quarry (the scout's video no longer exists), a fan factory (video 03, asked again), IREL people at work (their own site opens from here).
+
+**Stock, in Drive `footage/stock/`** (Pixabay Content License):
+- `pixabay_39861` a ceiling fan on a light ceiling (Peggy_Marco), 1080p: S16–17 and S141. Not an Indian BLDC fan: generic, so no brand and no claim on it. `pixabay_133872` is the darker spare.
+- `pixabay_97857` a big industrial saw going through stone (diegartenprofis), 1080p: S30 and the match cut at S97–98. Tag ILLUSTRATIVE FOOTAGE.
+- `pixabay_289775`, `289773` a granite quarry in Brazil (AVISOtaON), 4K: S29 only if no Indian quarry is found, tag ILLUSTRATIVE FOOTAGE, BRAZIL.
