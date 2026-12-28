@@ -1,15 +1,12 @@
-# Script alignment: 146 lines, 447.2 s audio
+# Script alignment: 143 lines, 468.8 s audio
 
-137 lines high confidence; 9 to check by ear (speech time far from the line's text length, or a boundary that could sit one pause earlier/later).
+137 lines high confidence; 6 to check by ear (speech time far from the line's text length, or a boundary that could sit one pause earlier/later).
 
 | Line | Start | End | Speech/text | Margin | Text |
 |---|---|---|---|---|---|
-| 7 | 19.05 | 19.66 | 0.51 | 0.407 | They came fifth. |
-| 8 | 20.30 | 20.69 | 1.56 | 0.407 | Last. |
-| 12 | 29.38 | 30.18 | 0.63 | 9.9 | The fourth and the fifth? |
-| 13 | 30.71 | 31.00 | 0.66 | 9.9 | Nothing. |
-| 69 | 203.62 | 205.63 | 0.61 | 0.203 | The fourth, about four hundred and fifty. |
-| 121 | 367.48 | 368.36 | 1.59 | 0.179 | Yes, we do. |
-| 126 | 386.25 | 386.62 | 1.97 | 9.9 | Yes. |
-| 136 | 413.45 | 414.52 | 1.32 | 0.045 | Buying isn't. |
-| 137 | 414.78 | 418.11 | 1.04 | 0.045 | Somebody will buy that first box, or nobody will. |
+| 8 | 22.17 | 22.66 | 1.93 | 1.306 | Last. |
+| 12 | 31.81 | 32.57 | 0.6 | 9.9 | The fourth and the fifth? |
+| 120 | 386.25 | 387.17 | 1.68 | 0.094 | Yes, we do. |
+| 125 | 407.51 | 407.88 | 1.92 | 9.9 | Yes. |
+| 136 | 437.24 | 440.72 | 1.09 | 0.023 | Somebody will buy that first box, or nobody will. |
+| 137 | 441.01 | 443.44 | 0.92 | 0.023 | Subscribe, and we'll come back and tell you which. |
