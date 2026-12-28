@@ -74,11 +74,20 @@
   {
    "track": "A Way Forward",
    "from": "s:129-1",
-   "to": "end",
+   "to": "end+5",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 1.5,
    "why": "two papers, the list, the fan"
+  }
+ ],
+ "rooms": [
+  {
+   "file": "assets/sfx/factory_240895.mp3",
+   "from": "s:71+0.4",
+   "to": "s:80+1.5",
+   "gain_db": -50,
+   "why": "a quiet room under the pour, so the music's absence is a room and not a fault"
   }
  ]
 }
