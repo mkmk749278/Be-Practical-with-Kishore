@@ -9,7 +9,7 @@
 **Next, in order:**
 1. DONE: public, confirmed 1:33 PM IST; comment and sources reply posted (`UgySu3o1v84y209sieR4AaABAg`).
 2. The owner pins the comment, adds the two Test & Compare thumbnails and the end screen (tejas-radar).
-3. Studio checks: 24 h (28 DEC 1:30 PM IST), 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
+3. **24 h check, 28 DEC 1:35 PM IST: 4,221 views**, 13 likes, no viewer comments yet (tejas-radar 5,746, tejas-kaveri 2,849 at 20.5 h). Channel 1,060 subscribers. Retention, traffic and subscribers gained are not in Analytics yet (2-day lag): read 30 DEC. Package frozen. Next: 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
 
 **To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.
 **Other films:** tejas-radar check 26 DEC 11:10 AM IST (a scheduled task of this session), then 30 DEC and 20 JAN; `PI_OkQncOpg` look due 24 DEC; then rare-earth-magnet-2 (open filings M25 to M28, plan v2).
