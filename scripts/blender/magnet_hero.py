@@ -5,7 +5,7 @@
 Shots (60 fps, every frame a pure function of its number):
   line    8 s    the five pans from beside the fifth (frame 0 = the thumbnail), the silver block at our elbow; powder falls into the first three
   pour    8.5 s  the set piece: 200, 167 and 133 tonnes fall, front to back; the camera comes back down the line to the two empty pans
-  empty   6.2 s   the fourth and fifth pans close up, bright and bare, with a small tremble when each is tapped
+  empty   6.2 s   the fourth and fifth pans close up, bright and bare, with a steel scale taps each rim, and it trembles
   grain   15.5 s   ten grains side by side across a hair; then a field comes on and every grain turns one way (4 and 70 thousandths of a millimetre, general process)
   furnace 16.5 s  pressed blocks in a vacuum furnace: they glow, shrink unevenly (up to a quarter of their length), they cool to silver; scribed lines show where they ended
   pull    5 s     (28 DEC) a strap hauls the block up, the steel plate comes with it, it tears free at 4.0 s
@@ -295,14 +295,29 @@ def run_empty(a, sc):
     for k in range(5):
         heaps[k].set(SHARE[k] / 400)
     home = [p.location.copy() for p in pans]
+    # a steel scale taps each empty rim (cut audit r01: the ring was heard, nothing was seen)
+    steel, ink = brushed("scale", (0.74, 0.74, 0.73), 0.24, (120, 4, 4), 0.02), mat("ink", (0.02, 0.02, 0.02), 0.0, 0.6)
+    rule = add(bpy.data.objects.new("rule", None))
+    prim("cube", "blade", steel, rule, size=1, location=(0, -0.36, 0), scale=(0.040, 0.72, 0.0022)).modifiers.new("b", "BEVEL").width = 0.0006
+    for i in range(1, 100):
+        w = 0.018 if i % 10 == 0 else 0.013 if i % 5 == 0 else 0.008
+        prim("cube", "tick", ink, rule, size=1, location=(0.0195 - w / 2, -0.007 * i, 0.00118), scale=(w, 0.0007, 0.0002))
+    TAPS = ((3, 1.45, V((-PW * 0.80, -PD - 0.012, PH + 0.004)), 14), (4, 4.05, V((-PW * 0.30, -PD - 0.012, PH + 0.004)), 4))
 
     def state(f):
         s, t = f / 60, f / 360
-        for k, t0 in ((3, 1.45), (4, 4.05)):
+        rule.location = (0, 0, -5)
+        for k, t0, at, yaw in TAPS:
             d = s - t0
-            q = math.exp(-7 * d) * math.sin(d * 95) * 0.0016 if d > 0 else 0.0
+            q = math.exp(-6 * d) * math.sin(d * 95) * 0.0034 if d > 0 else 0.0
             pans[k].location = home[k] + V((0, 0, abs(q)))
             pans[k].rotation_euler = (q * 1.4, q, 0)
+            if -0.36 < d < 0.50:                          # in from the viewer's side, one knock, back out
+                a = min(1, max(0, (d + 0.36) / 0.24)) if d < 0 else 1 - min(1, max(0, (d - 0.14) / 0.34)) ** 2
+                a = 1 - (1 - a) ** 3 if d < 0 else a
+                lift = 11 * min(1, -d / 0.12) if d < 0 else 6 * min(1, d / 0.10)
+                rule.location = home[k] + at + V((0.0, -0.55 * (1 - a), 0.10 * (1 - a)))
+                rule.rotation_euler = (math.radians(-9 - lift), 0, math.radians(yaw))
         cam = keys(f, (0, V((-0.10, -0.86, 1.52))), (360, V((-0.62, -0.74, 1.46))))
         look = keys(f, (0, V((0.62, 0.02, 0.93))), (150, V((0.56, 0.02, 0.93))), (238, V((0.04, 0.0, 0.93))), (372, V((0.02, 0.0, 0.93))))
         camera(sc, cam, look, lens=36, fstop=4.0, focus=(look - cam).length)
