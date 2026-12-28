@@ -59,3 +59,7 @@ Old films get almost no views now (the last 10 counted days: magnets 170, Arjun 
 
 ## 4. Limits
 Click rate is a lifetime figure and falls as YouTube shows a film more widely, so big and small films don't compare exactly. Analytics runs about two days late. Age data is hidden on small films. Nothing on YouTube was changed for this report.
+
+## 5. Changes made
+- **28 DEC, ~8:00 AM IST, medicines (`O60v1exhwhE`), Kishore's yes on the card:** title "Why India’s Medicines Rely on China (The API Paradox)" → "India Makes the Pills. Why China's Powder?". Before: 121,527 shown, 4.2% clicked, 17,110 views. Thumbnail and description unchanged.
+  YouTube also split the film's one long run-on tag into its 18 parts, set the audio language to US English and translated the new title. The full state before is in `medicines_before.json`. Compare on 4 JAN, only over the days after the change.
