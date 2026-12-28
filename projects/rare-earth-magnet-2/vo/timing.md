@@ -1,23 +1,23 @@
 # VO timing: rare-earth-magnet-2
 
-468.85 s · 143 sentences · 1389 words · 11 chapters
+523.81 s · 168 sentences · 1550 words · 11 chapters
 
 ## Chapters
 - 00:00 First to build, last in line
-- 00:37 The fan above you
-- 01:19 A family that cuts stone
-- 01:47 Which box do you open?
-- 02:34 Why not skip the magnet?
-- 03:10 Standing in the line
-- 04:10 Inside the furnace
-- 05:22 The front of the line
-- 05:56 A quarter of the powder
-- 06:49 Two pieces of paper
-- 07:23 The list
+- 00:47 The magnet in your fan
+- 01:47 A family that cuts stone
+- 02:22 The contest
+- 03:25 Who gets the powder
+- 04:29 Why ask for so much?
+- 04:48 Inside the furnace
+- 05:41 The front of the line
+- 06:19 A quarter of the powder
+- 07:05 Which box do you buy?
+- 07:55 Two pieces of paper
 
 ## Sentences to check (low margin or odd length)
-- 22.17s ratio 1.92 margin 1.378: Last.
-- 386.25s ratio 1.9 margin 0.996: Yes, we do.
-- 407.50s ratio 1.83 margin 9.9: Yes.
-- 447.44s ratio 1.13 margin 0.045: This magnet moves out of can't make yet, and into made, but waiting.
-- 452.64s ratio 1.0 margin 0.045: The Tejas radar is there already, so it won't be lonely.
+- 29.43s ratio 1.82 margin 1.136: Last.
+- 348.72s ratio 2.07 margin 9.9: No.
+- 410.01s ratio 1.81 margin 5.442: Yes, we do.
+- 478.56s ratio 1.04 margin 0.047: First, does company number four or number five sign a long contract fo
+- 484.04s ratio 0.95 margin 0.047: Second, does somebody actually pay for that first box from Hyderabad?

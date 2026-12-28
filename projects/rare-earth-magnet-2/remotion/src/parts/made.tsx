@@ -135,24 +135,21 @@ export const Well: React.FC<{dur: number; well: number; dug: number; last: numbe
 };
 
 /** S138-140: our list, two columns; the magnet's name is wiped on the left and written on the right */
-export const List: React.FC<{dur: number; head: number; wipe: number; write: number; radar: number}> = ({dur, head, wipe, write, radar}) => {
+export const List: React.FC<{dur: number; head: number; wipe: number; write: number}> = ({dur, head, wipe, write}) => {
 	const f = useCurrentFrame();
 	const x = tw(f, wipe, wipe + 30, 0, 1, ez.sweep);
 	return (
 		<Slate dur={dur} from={1.01} to={1.06}>
 			<Tx at={head} x={150} y={210} t="CAN'T MAKE YET" s={82} c={C.chalkDim} />
-			<Tx at={head + 14} x={1010} y={210} t="MADE, BUT WAITING" s={82} c={C.amber} />
+			<Tx at={head + 14} x={1010} y={210} t="BEGINNING TO MAKE" s={74} c={C.amber} />
 			<Ln at={head + 6} d={30} path="M 150 250 H 850" w={6} o={0.7} />
-			<Ln at={head + 20} d={30} c={C.amber} path="M 1010 246 H 1770" w={6} />
+			<Ln at={head + 20} d={30} c={C.amber} path="M 1010 246 H 1800" w={6} />
 			<Ln at={head + 10} d={40} path="M 920 150 V 930" w={5} o={0.45} />
 			<Tx at={4} d={1} x={150} y={430} t="Tejas engine" s={104} />
 			<Tx at={4} d={1} x={150} y={610} t="Minesweeper" s={104} />
 			<Tx at={4} d={1} x={150} y={790} t="Magnet" s={104} off={wipe} />
 			{x > 0 ? <path d="M 140 745 L 560 756 L 150 776 L 560 790" stroke={C.chalkDim} strokeWidth={60} opacity={0.11} pathLength={1} strokeDasharray={`${x} 2`} /> : null}
-			<Tx at={4} d={1} x={1010} y={430} t="Kaveri engine" s={104} />
-			<Tx at={4} d={1} x={1010} y={610} t="Tejas radar" s={104} />
-			<Ln at={radar} d={26} c={C.amber} path="M 1004 642 Q 1260 664 1540 638" w={7} />
-			<Tx at={write} d={34} x={1010} y={790} t="Magnet" s={118} c={C.amber} />
+			<Tx at={write} d={34} x={1010} y={430} t="Magnet" s={130} c={C.amber} />
 		</Slate>
 	);
 };

@@ -2,7 +2,29 @@
  "_why": "Made by sound/build_sfx.py. Real CC0 recordings where the picture shows a real act; synthesized only for low hits. Ids 1-based, film timing.",
  "cues": [
   {
-   "at": "s:1+4.0",
+   "at": "s:1-0.0",
+   "file": "assets/sfx/fan_343793.mp3",
+   "gain_db": -34,
+   "why": "the fan above you",
+   "to": "s:2+0.8",
+   "fade_out": 0.6
+  },
+  {
+   "at": "s:9",
+   "sfx": "impact_low",
+   "gain_db": -31,
+   "why": "Last."
+  },
+  {
+   "at": "s:14-0.1",
+   "file": "assets/sfx/fan_343793.mp3",
+   "gain_db": -38,
+   "why": "the next fan you buy",
+   "to": "s:14+1.8",
+   "fade_out": 0.5
+  },
+  {
+   "at": "w:17:pull+0.1",
    "file": "assets/sfx/clack_594451.mp3",
    "gain_db": -20,
    "why": "the block comes off the plate",
@@ -12,33 +34,13 @@
    ]
   },
   {
-   "at": "s:1+4.0",
+   "at": "w:17:pull+0.1",
    "sfx": "impact_low",
    "gain_db": -27,
    "why": "its weight"
   },
   {
-   "at": "s:8",
-   "sfx": "impact_low",
-   "gain_db": -31,
-   "why": "Last."
-  },
-  {
-   "at": "s:13+0.75",
-   "file": "assets/sfx/tap_405665.mp3",
-   "gain_db": -25,
-   "why": "Nothing: the empty pan, first time"
-  },
-  {
-   "at": "s:16-0.4",
-   "file": "assets/sfx/fan_343793.mp3",
-   "gain_db": -36,
-   "why": "the fan above you",
-   "to": "s:17+1.0",
-   "fade_out": 0.6
-  },
-  {
-   "at": "s:30-0.3",
+   "at": "s:36-0.3",
    "file": "assets/sfx/saw_347446.mp3",
    "gain_db": -35,
    "why": "a saw in stone",
@@ -46,11 +48,17 @@
     7,
     16
    ],
-   "to": "s:31-0.2",
+   "to": "s:37-0.2",
    "fade_out": 0.5
   },
   {
-   "at": "s:71+2.89",
+   "at": "s:57+0.2",
+   "sfx": "stamp",
+   "gain_db": -37,
+   "why": "the price cards"
+  },
+  {
+   "at": "s:78+0.3",
    "file": "assets/sfx/sand_137259.mp3",
    "gain_db": -25,
    "why": "powder into pan 1",
@@ -62,7 +70,7 @@
    "fade_out": 0.7
   },
   {
-   "at": "s:71+5.29",
+   "at": "s:78+2.7",
    "file": "assets/sfx/sand_137259.mp3",
    "gain_db": -25,
    "why": "powder into pan 2",
@@ -74,7 +82,7 @@
    "fade_out": 0.7
   },
   {
-   "at": "s:71+7.79",
+   "at": "s:78+5.2",
    "file": "assets/sfx/sand_137259.mp3",
    "gain_db": -25,
    "why": "powder into pan 3",
@@ -86,31 +94,31 @@
    "fade_out": 0.7
   },
   {
-   "at": "s:76+0.47",
+   "at": "s:81+1.44",
    "file": "assets/sfx/tap_405665.mp3",
    "gain_db": -15,
    "why": "Tap it: the fourth pan rings"
   },
   {
-   "at": "s:79-0.27",
+   "at": "s:81+4.05",
    "file": "assets/sfx/tap_405665.mp3",
    "gain_db": -15,
    "why": "the fifth pan rings"
   },
   {
-   "at": "s:80+3.2",
+   "at": "w:88:dash",
    "sfx": "stamp",
    "gain_db": -36,
    "why": "the small dash"
   },
   {
-   "at": "w:91:snaps",
+   "at": "w:102:snaps",
    "sfx": "impact_low",
    "gain_db": -25,
    "why": "every grain turns at once"
   },
   {
-   "at": "s:92-0.1",
+   "at": "w:102:cricket-0.2",
    "file": "assets/sfx/crowd_691975.mp3",
    "gain_db": -38,
    "why": "a stadium rising as the ball goes up, one breath of it (Gemini's idea, cut audit r01)",
@@ -118,18 +126,18 @@
     13.6,
     17.2
    ],
-   "to": "s:92+3.0",
+   "to": "s:103+0.2",
    "fade_out": 1.0
   },
   {
-   "at": "s:93+2.4",
+   "at": "w:103:baked-0.2",
    "sfx": "furnace_bed",
    "gain_db": -34,
    "why": "the furnace: no free recording fitted, so a low synthesized burn",
-   "to": "s:97-0.3"
+   "to": "s:106-0.3"
   },
   {
-   "at": "s:97",
+   "at": "s:107",
    "file": "assets/sfx/saw_347446.mp3",
    "gain_db": -32,
    "why": "the saw again: cutting is what they do",
@@ -137,47 +145,41 @@
     33,
     40
    ],
-   "to": "s:98+0.4",
+   "to": "s:108+0.4",
    "fade_out": 0.5
   },
   {
-   "at": "s:102",
+   "at": "w:112:price",
    "sfx": "impact_low",
    "gain_db": -31,
    "why": "the price of having opened the furnace"
   },
   {
-   "at": "s:118+0.8",
+   "at": "s:133+0.4",
    "file": "assets/sfx/beach_412308.mp3",
    "gain_db": -37,
    "why": "the beach",
-   "to": "s:120+0.8"
+   "to": "s:135+0.8"
   },
   {
-   "at": "s:127",
+   "at": "s:161",
    "file": "assets/sfx/chalk_178433.mp3",
    "gain_db": -24,
    "why": "chalk on slate",
-   "to": "s:127+3.6"
+   "to": "s:161+3.6"
   },
   {
-   "at": "s:128+1.3",
-   "file": "assets/sfx/tap_405665.mp3",
-   "gain_db": -23,
-   "why": "So will he? The empty ring, third time"
-  },
-  {
-   "at": "w:139:moves",
+   "at": "w:165:beginning",
    "sfx": "stamp",
    "gain_db": -37,
    "why": "the list changes"
   },
   {
-   "at": "s:141-0.1",
+   "at": "s:166-0.1",
    "file": "assets/sfx/fan_343793.mp3",
    "gain_db": -36,
    "why": "the fan at home",
-   "to": "s:141+3.6",
+   "to": "s:166+3.2",
    "fade_out": 0.8
   }
  ]

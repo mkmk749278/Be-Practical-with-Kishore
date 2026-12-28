@@ -6,39 +6,39 @@
  "bus_rms_db": -39.5,
  "duck_hold_s": 0.95,
  "duck_ramp_s": 1.2,
- "_why": "28 DEC: one bed per act, melting over 4 s. No music from the pour to the second Empty (S71-79): the powder and the tap are alone. Ids 1-based, film timing.",
+ "_why": "28 DEC, v6: one bed per act, melting over 4 s. No music from the pour to the second Empty (S78-86): the powder and the tap are alone. Ids 1-based, film timing.",
  "slots": [
   {
    "track": "Investigation",
    "from": 0,
-   "to": "s:30+1",
+   "to": "s:35+1",
    "offset": 0,
    "fade_in": 0.8,
    "fade_out": 5,
-   "why": "the block, the line of pans, the fan: one curious walk; it holds under the first sparse notes of the next piece (cut audit r01: a 0.7 s hole at 1:28)"
+   "why": "your fan, the family that came last, the scooter that slowed: one curious walk"
   },
   {
    "track": "Legacy",
-   "from": "s:27-1",
-   "to": "s:51+3",
+   "from": "s:33-1",
+   "to": "s:57+3",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 4,
-   "why": "the family and the two boxes"
+   "why": "the family, and the contest explained"
   },
   {
    "track": "How It Works",
-   "from": "s:51-1",
-   "to": "s:71+1.2",
+   "from": "s:56-1",
+   "to": "s:77+1.6",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 1.6,
-   "why": "why not ferrite, and the rule of the line; it leaves before the powder falls"
+   "why": "the five answers and the powder; it leaves before the powder falls"
   },
   {
    "track": "The Exhibit",
-   "from": "s:80-0.4",
-   "to": "s:89+3",
+   "from": "s:87-0.4",
+   "to": "s:100+3",
    "offset": 0,
    "fade_in": 2.5,
    "fade_out": 4,
@@ -46,8 +46,8 @@
   },
   {
    "track": "The Shop Floor",
-   "from": "s:89-1",
-   "to": "s:103+2",
+   "from": "s:99-1",
+   "to": "s:113+2",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 3,
@@ -55,37 +55,37 @@
   },
   {
    "track": "The Mechanism",
-   "from": "s:103-1",
-   "to": "s:118+3",
+   "from": "s:113-1",
+   "to": "s:133+3",
    "offset": 0,
    "fade_in": 3,
    "fade_out": 4,
-   "why": "the front of the line, and nobody to blame"
+   "why": "the front of the line, and a quarter of the powder"
   },
   {
    "track": "A Family's Story",
-   "from": "s:118-1",
-   "to": "s:129+3",
+   "from": "s:133-1",
+   "to": "s:155+3",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 4,
-   "why": "our own sand, and the well"
+   "why": "our own sand, and the two boxes"
   },
   {
    "track": "A Way Forward",
-   "from": "s:129-1",
+   "from": "s:155-1",
    "to": "end+5",
    "offset": 0,
    "fade_in": 4,
    "fade_out": 1.5,
-   "why": "two papers, the list, the fan"
+   "why": "two papers, the well, the list, the fan"
   }
  ],
  "rooms": [
   {
    "file": "assets/sfx/factory_240895.mp3",
-   "from": "s:71+0.4",
-   "to": "s:80+1.5",
+   "from": "s:77+0.6",
+   "to": "s:87+1.5",
    "gain_db": -50,
    "why": "a quiet room under the pour, so the music's absence is a room and not a fault"
   }
