@@ -8,7 +8,7 @@ Times are film time with the opened pauses (`vo/timing_film.json`); S = sentence
 | 5–8 | `pans` B: five pans, seen from the fifth | "five groups": a small light on each; "fifth": the light stops on ours; "Last": silence | P |
 | 9–13 | `pans` B goes on | "powder": it falls in the first three; "Nothing": a finger taps, the ring | F |
 | 14 | `pans` B: the block beside the empty pan, slow push | the question sits on the pan | F |
-| 15–16 | Slate: a ceiling fan drawn, then turning; cut to a real BLDC fan motor opened | "remote", "magnets" | L |
+| 15–16 | A real ceiling fan in a bright room, seen from below, starts to turn; cut to a real BLDC fan motor opened | "remote", "magnets" | L |
 | 17–18 | Fan line at a factory (FOOTAGE), scooter behind it | 980 TONNES A YEAR BY 2030; EVs 3,250 | P |
 | 19–24 | Chetak line (FOOTAGE); one scooter frame waits without its motor | JULY 2025; 20,384 → 10,824; "palm": the magnet in a palm | F |
 | 25–26 | The line moves again | AUGUST 2025 | L |
@@ -40,5 +40,7 @@ Times are film time with the opened pauses (`vo/timing_film.json`); S = sentence
 | 139–143 | The list on slate: the magnet's name wiped and written one column over | MADE, BUT WAITING; the Tejas radar | L |
 | 144 | The fan again, now real, slow; then sixty small lights in a plant at night | "sixty people" | F |
 | 145–146 | The silver block on the table, morning light; 5 s for the end screen | sign-off | F |
+
+**First minute (28 DEC, from the channel audit):** 0:00–1:00 stays bright and physical: magnet, pans, fan. No slate, chart, table, list or document before 1:00, and a real sound on every change (the snap, the pour, the tap, the fan). Numbers sit on the object, never on a card. *Why:* the drops on the Kaveri and medicines films came where the screen turned to charts and paper (the cause is Gemini's judgement).
 
 **Check:** real footage carries S3–4, 17–36, 51–56, 82–84, 98, 119–127, 144. That is about 40%; the default is half, so the scout decides whether S44–47 and S130–138 become real hands and paper.
