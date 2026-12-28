@@ -9,6 +9,7 @@ import {ft, hero, lab, mk, photo, rel, shot, view} from './common';
 // The film from the last place in the queue. Ids are the 1-based sentences of word_map.md; every start is a word.
 const KH = 'PHOTO: WIKIMEDIA COMMONS · CC0';
 const KU = 'PHOTO: SWAROOP · WIKIMEDIA COMMONS · CC BY-SA 4.0';
+const KG = 'PHOTO: MEEMOPRASAD · COMMONS · CC BY-SA 3.0';
 const TEN = 'GOVERNMENT TENDER, 20 MAR 2026';
 
 /** a word on the picture: from its word until `to` */
@@ -45,7 +46,7 @@ const A: Part = {
 		...[0, 1, 2, 3, 4].map((k) => L(w0(5, 'five') + k * 9, s0(6) - 8, String(k + 1), [1360, 1015, 778, 648, 518][k], [760, 490, 345, 258, 176][k], {size: [100, 76, 58, 48, 44][k], align: 'center'})),
 		L(w0(7, 'fifth'), s0(9) - 8, '5TH', 960, 760, {size: 110, align: 'center', color: C.amber}),
 		L(w0(11, 'first three'), s0(12), 'KEPT ASIDE FOR THEM', 1180, 80, {size: 50}),
-		L(w0(18, 'nearly'), s0(19) - 8, 'NEARLY 1,000 TONNES A YEAR', 190, 800, {size: 72, sub: 'FANS, BY 2030 · GOVERNMENT ESTIMATE'}),
+		L(w0(18, 'nearly'), s0(19) - 8, 'NEARLY 1,000 TONNES A YEAR', 190, 110, {size: 58, sub: 'FANS, BY 2030 · GOVERNMENT ESTIMATE'}),
 		L(w0(19, 'more'), s0(20) - 8, 'OVER 3 TIMES THAT', 190, 850, {size: 72, sub: 'ELECTRIC VEHICLES'}),
 	],
 };
@@ -125,7 +126,7 @@ const P4: Part = {
 	shots: [
 		view(s0(61), 16, [1.0, 0, 0], [1.1, 0, -10]),
 		shot(s0(62), 'rule1', (dur) => (
-			<Page src="doc_rule.png" dur={dur} go={40} to={[1.75, 950, 490]}>
+			<Page src="doc_rule.png" dur={dur} go={40} to={[1.03, 960, 520]}>
 				<Mark at={rel(w0(62, 'one'), s0(62))} x={182} y={426} w={1700} h={132} d={40} />
 			</Page>
 		), {credit: TEN, tag: 'THE REAL PAGE 51'}),
@@ -189,7 +190,7 @@ const P5: Part = {
 		hero(s0(103), 'front'),
 		view(w0(106, 'plus'), 19, [1.1, 40, 0], [1.02, 0, 0]),
 		view(s0(107), 20, [1.02, 0, 0], [1.1, 30, 0]),
-		ft(w0(107, 'Coal') - 14, 'ci_mine'),
+		photo(w0(107, 'Coal') - 14, 'gevra.jpg', [1.02, 0, 0], [1.08, -30, 0], {credit: KG, tag: 'COAL INDIA · GEVRA MINE, CHHATTISGARH'}),
 		ft(w0(107, 'same'), 'cn_bldg', {from: [1.12, 0, 0], to: [1.02, 0, 0]}),
 	],
 	overlays: [
