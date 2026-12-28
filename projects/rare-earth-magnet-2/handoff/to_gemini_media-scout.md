@@ -2,14 +2,14 @@
 repo: Be-Practical-with-Kishore
 slug: rare-earth-magnet-2
 task_type: media-scout
-created_ist: 2026-12-27 21:11 IST
+created_ist: 2026-12-28 07:15 IST
 return_path: English/rare-earth-magnet-2/handoff/from_gemini_media-scout.md
 ---
 
 # Request for Gemini: media-scout, rare-earth-magnet-2
 
 ## Files in Drive to inspect
-- `plan.md`, attached: the final plan (owner, 27 DEC: you and Claude finalise). `vo.txt`, attached: the words he recorded, about eight minutes. Where the two differ, `vo.txt` wins.
+- `plan.md`, attached: the final plan (owner, 27 DEC: you and Claude finalise). `vo.txt`, attached: the final words, recorded 28 DEC, about eight minutes; this replaces the request of 27 DEC. Where the two differ, `vo.txt` wins.
 - We already own the footage of our first magnet film (Drive `Creator/English/rare-earth-magnets/`): look there first, and don't send the same shots again.
 
 **What we need most, in this order:** 1. the plant at IDA Bollaram near Hyderabad and its inauguration on 14 DEC 2026 (PIB, the Ministry of Heavy Industries, the company, NFTDC) · 2. IREL: beach sand, the refinery, powder being handled, people at

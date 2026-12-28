@@ -1,583 +1,571 @@
 1
-00:00:00,000 --> 00:00:03,171
+00:00:00,000 --> 00:00:03,238
 Try pulling this little silver block off a steel plate.
 
 2
-00:00:03,398 --> 00:00:04,720
+00:00:03,413 --> 00:00:04,812
 You'll need both hands.
 
 3
-00:00:04,936 --> 00:00:10,153
+00:00:05,007 --> 00:00:10,076
 India is only now learning to make it, in its first big plant for this kind of magnet.
 
 4
-00:00:10,345 --> 00:00:13,112
+00:00:10,197 --> 00:00:12,937
 Sixty people near Hyderabad, on trial runs.
 
 5
-00:00:13,266 --> 00:00:16,547
-Meanwhile, five groups have been picked to make a lot more.
+00:00:13,102 --> 00:00:18,510
+Meanwhile, under the government's new magnet plan, five groups have been picked to make a lot more.
 
 6
-00:00:16,825 --> 00:00:18,815
+00:00:18,724 --> 00:00:20,741
 And the people who'd already built a plant?
 
 7
-00:00:19,041 --> 00:00:20,072
+00:00:20,942 --> 00:00:22,008
 They came fifth.
 
 8
-00:00:20,294 --> 00:00:20,964
+00:00:22,167 --> 00:00:22,874
 Last.
 
 9
-00:00:21,196 --> 00:00:23,657
-And in this line, your place matters.
+00:00:23,106 --> 00:00:26,267
+And in this line, your place decides everything.
 
 10
-00:00:23,884 --> 00:00:26,659
-Every one of them needs the same special powder.
+00:00:26,432 --> 00:00:29,006
+Behind every magnet is a special powder.
 
 11
-00:00:26,862 --> 00:00:29,139
+00:00:29,168 --> 00:00:31,630
 The first three have some kept aside for them.
 
 12
-00:00:29,347 --> 00:00:30,377
+00:00:31,803 --> 00:00:32,951
 The fourth and the fifth?
 
 13
-00:00:30,704 --> 00:00:31,237
+00:00:33,161 --> 00:00:33,723
 Nothing.
 
 14
-00:00:31,513 --> 00:00:35,025
-So how do you build first, and still end up standing last?
+00:00:34,035 --> 00:00:37,443
+How do you build first, and still end up standing last?
 
 15
-00:00:35,275 --> 00:00:37,694
-Before you answer, look at the fan above you.
+00:00:37,641 --> 00:00:40,376
+You don't have to guess why this tiny block matters.
 
 16
-00:00:37,885 --> 00:00:42,735
-If it's one of the new ones that came with a remote, it may be turning on magnets like this.
+00:00:40,530 --> 00:00:42,150
+Look at the ceiling fan above you.
 
 17
-00:00:42,957 --> 00:00:48,924
-Within a few years, the government expects fans like yours to need nearly a thousand tonnes of them a year.
+00:00:42,291 --> 00:00:46,827
+If it's one of the new ones with a remote, it may be turning on magnets like this.
 
 18
-00:00:49,132 --> 00:00:51,993
-Electric vehicles will need more than three times that.
+00:00:46,962 --> 00:00:53,041
+Within a few years, the government expects fans like yours to need nearly a thousand tonnes of them a year.
 
 19
-00:00:52,181 --> 00:00:54,837
-And we've already seen what a missing magnet can do.
+00:00:53,177 --> 00:00:56,314
+Electric vehicles will need more than three times that.
 
 20
-00:00:55,308 --> 00:00:56,985
-July, twenty twenty-five.
+00:00:56,442 --> 00:00:59,731
+We've already seen what happens when that magnet goes missing.
 
 21
-00:00:57,265 --> 00:01:04,931
-The Chinese magnets run short, and in one month, Bajaj makes only about half as many Chetak scooters as it did the July before.
+00:00:59,886 --> 00:01:01,435
+July, twenty twenty-five.
 
 22
-00:01:05,139 --> 00:01:08,186
-Suppose one of those was yours, booked and paid for.
+00:01:01,644 --> 00:01:09,083
+Chinese magnets run short, and in one month, Bajaj makes only about half as many Chetak scooters as it did the July before.
 
 23
-00:01:08,460 --> 00:01:09,487
-What's holding it up?
+00:01:09,187 --> 00:01:12,363
+Suppose one of those was yours, booked and paid for.
 
 24
-00:01:09,671 --> 00:01:11,657
-Something that fits in your palm.
+00:01:12,549 --> 00:01:13,547
+What stopped it?
 
 25
-00:01:11,848 --> 00:01:14,126
-By August the line was running again.
+00:01:13,675 --> 00:01:15,459
+Something that fits in your palm.
 
 26
-00:01:14,320 --> 00:01:16,402
-But you don't forget a July like that.
+00:01:15,576 --> 00:01:19,778
+By August the line was running again, but you don't forget a July like that.
 
 27
-00:01:16,621 --> 00:01:20,163
+00:01:19,894 --> 00:01:23,437
 So who looks at that and says, fine, we'll make it ourselves?
 
 28
-00:01:20,462 --> 00:01:22,344
+00:01:23,555 --> 00:01:25,353
 A family that cuts stone.
 
 29
-00:01:22,554 --> 00:01:27,017
+00:01:25,499 --> 00:01:29,774
 Raghava Reddy started with a granite quarry in Hyderabad, in nineteen eighty-one.
 
 30
-00:01:27,153 --> 00:01:30,851
-Then the family learned to make the diamond tools that cut the granite.
+00:01:29,866 --> 00:01:33,613
+Then the family learned to make the diamond tools that cut that granite.
 
 31
-00:01:30,957 --> 00:01:34,955
-And now his daughter, Soumya Kollareddy, runs the magnet company.
+00:01:33,697 --> 00:01:37,333
+Now his daughter, Soumya Kollareddy, runs the magnet company.
 
 32
-00:01:35,127 --> 00:01:36,922
+00:01:37,453 --> 00:01:39,211
 I won't make it prettier than it is.
 
 33
-00:01:37,035 --> 00:01:40,339
+00:01:39,261 --> 00:01:42,342
 The magnets were meant to come by December twenty twenty-five.
 
 34
-00:01:40,595 --> 00:01:45,133
+00:01:42,506 --> 00:01:46,875
 A year later, they're still in trials, with the first sales due in January.
 
 35
-00:01:45,343 --> 00:01:47,362
+00:01:47,011 --> 00:01:49,050
 And do you know what's harder than being late?
 
 36
-00:01:47,476 --> 00:01:52,021
+00:01:49,151 --> 00:01:53,538
 Their magnet will cost twenty-five to thirty percent more than the Chinese one.
 
 37
-00:01:52,236 --> 00:01:53,461
-Now you be the buyer.
+00:01:53,698 --> 00:01:55,642
+Now put yourself in the buyer's chair.
 
 38
-00:01:53,636 --> 00:01:54,781
+00:01:55,788 --> 00:01:56,949
 You make scooters.
 
 39
-00:01:54,923 --> 00:01:58,020
-Two boxes on your desk, same size, same job.
+00:01:57,063 --> 00:02:00,458
+Two boxes sit on your desk, same size, same job.
 
 40
-00:01:58,088 --> 00:02:02,867
-For every hundred rupees in this one, that one asks you for up to thirty more.
+00:02:00,514 --> 00:02:05,579
+For every hundred rupees this box asks for, that one asks for up to thirty more.
 
 41
-00:02:03,047 --> 00:02:04,306
+00:02:05,685 --> 00:02:06,945
 You love your country.
 
 42
-00:02:04,401 --> 00:02:06,261
-You also have a price to match.
+00:02:07,071 --> 00:02:09,633
+You also have a price to beat on the showroom floor.
 
 43
-00:02:06,397 --> 00:02:07,703
+00:02:09,807 --> 00:02:11,110
 Which box do you open?
 
 44
-00:02:07,844 --> 00:02:10,284
-And remember who's selling you the cheaper one.
+00:02:11,281 --> 00:02:13,520
+Remember who's selling you the cheaper one.
 
 45
-00:02:10,461 --> 00:02:17,251
-In twenty twenty-four, if you'd picked up a hundred magnets like this anywhere in the world, about ninety-four came from China.
+00:02:13,632 --> 00:02:19,635
+In twenty twenty-four, about ninety-four of every hundred such magnets in the world were made in China.
 
 46
-00:02:17,356 --> 00:02:19,433
-They've had years to bring the price down.
+00:02:19,731 --> 00:02:21,850
+They've had years to push the price down.
 
 47
-00:02:19,507 --> 00:02:22,159
+00:02:21,929 --> 00:02:24,605
 This family has had a few weeks of trials.
 
 48
-00:02:22,228 --> 00:02:27,458
-So if every buyer says, come back when you're cheaper, they'll never get the chance to become cheaper.
+00:02:24,627 --> 00:02:29,935
+If every buyer says, come back when you're cheaper, they'll never get the chance to become cheaper.
 
 49
-00:02:27,649 --> 00:02:28,554
+00:02:30,147 --> 00:02:31,058
 What would you do?
 
 50
-00:02:28,621 --> 00:02:30,307
-I don't have a neat answer.
+00:02:31,368 --> 00:02:33,778
+Honestly, I don't have a neat answer.
 
 51
-00:02:30,483 --> 00:02:33,724
+00:02:34,143 --> 00:02:37,521
 Maybe you're thinking, why not skip this magnet altogether?
 
 52
-00:02:33,995 --> 00:02:36,904
-It's a fair thought, and Ola Electric has done it.
+00:02:37,771 --> 00:02:40,926
+It's a fair thought, and Ola Electric has tried it.
 
 53
-00:02:37,279 --> 00:02:43,352
-They've built a scooter motor with ferrite, the ordinary black magnet you'll find in an old loudspeaker.
+00:02:41,198 --> 00:02:46,526
+They've built a scooter motor with ferrite, the ordinary black magnet from an old loudspeaker.
 
 54
-00:02:43,459 --> 00:02:47,998
+00:02:46,795 --> 00:02:50,909
 Ola says government tests found it matched the costly kind on power.
 
 55
-00:02:48,168 --> 00:02:49,723
+00:02:51,121 --> 00:02:52,681
 So, problem solved?
 
 56
-00:02:50,047 --> 00:02:50,908
+00:02:52,940 --> 00:02:53,729
 Not quite.
 
 57
-00:02:51,312 --> 00:02:53,426
+00:02:53,927 --> 00:02:56,074
 Ferrite is weaker for its size.
 
 58
-00:02:53,469 --> 00:02:55,234
-Where you have room, good.
+00:02:56,253 --> 00:02:58,200
+Where you have room, it works well.
 
 59
-00:02:55,455 --> 00:03:00,405
+00:02:58,443 --> 00:03:03,344
 Where every gram and every inch counts, you still want the little silver block.
 
 60
-00:03:00,600 --> 00:03:02,925
-So somebody here has to make it.
+00:03:03,629 --> 00:03:10,493
+Which brings us right back to that government line, and why the people who already have a plant are standing at the back of it.
 
 61
-00:03:03,049 --> 00:03:04,721
-Which brings us back to that line.
+00:03:10,763 --> 00:03:12,727
+Come, stand in that line with me.
 
 62
-00:03:04,963 --> 00:03:06,771
-Come, stand in it with me.
+00:03:12,934 --> 00:03:14,720
+The rule is one sentence.
 
 63
-00:03:07,063 --> 00:03:08,251
-There's just one rule.
+00:03:14,861 --> 00:03:19,618
+For every kilo of magnets you sell, the government will pay you a little extra.
 
 64
-00:03:08,498 --> 00:03:12,523
-For every kilo they sell, the government will pay them a little extra.
-
-65
-00:03:12,792 --> 00:03:15,467
+00:03:19,929 --> 00:03:22,616
 Whoever asks for the least stands first.
 
-66
-00:03:15,631 --> 00:03:18,636
+65
+00:03:22,856 --> 00:03:25,754
 The first two are reported to have asked for zero.
 
-67
-00:03:18,786 --> 00:03:19,928
+66
+00:03:25,970 --> 00:03:27,210
 Not one rupee.
 
-68
-00:03:20,220 --> 00:03:23,372
+67
+00:03:27,539 --> 00:03:30,579
 The third, two hundred and forty-three rupees a kilo.
 
-69
-00:03:23,594 --> 00:03:25,874
+68
+00:03:30,840 --> 00:03:33,155
 The fourth, about four hundred and fifty.
 
-70
-00:03:26,102 --> 00:03:27,538
-And the family with the plant?
+69
+00:03:33,379 --> 00:03:35,498
+And the family that already built a plant?
 
-71
-00:03:27,691 --> 00:03:29,036
+70
+00:03:35,728 --> 00:03:37,065
 Five hundred and five.
 
-72
-00:03:29,325 --> 00:03:31,153
-Now watch the powder being poured.
+71
+00:03:37,359 --> 00:03:39,755
+Now watch the special powder being poured out.
 
-73
-00:03:31,330 --> 00:03:33,620
+72
+00:03:39,956 --> 00:03:42,161
 First pan, two hundred tonnes a year.
 
-74
-00:03:33,773 --> 00:03:36,089
+73
+00:03:42,362 --> 00:03:44,723
 Second, one hundred and sixty-seven.
 
-75
-00:03:36,232 --> 00:03:38,297
+74
+00:03:44,874 --> 00:03:46,973
 Third, one hundred and thirty-three.
 
-76
-00:03:38,501 --> 00:03:39,306
+75
+00:03:47,235 --> 00:03:48,059
 Fourth pan.
 
-77
-00:03:39,475 --> 00:03:40,046
+76
+00:03:48,206 --> 00:03:48,811
 Tap it.
 
-78
-00:03:40,312 --> 00:03:40,897
+77
+00:03:49,004 --> 00:03:49,578
 Empty.
 
-79
-00:03:41,054 --> 00:03:41,645
+78
+00:03:49,853 --> 00:03:50,459
 Fifth.
 
-80
-00:03:41,824 --> 00:03:42,432
+79
+00:03:50,648 --> 00:03:51,244
 Empty.
 
-81
-00:03:42,604 --> 00:03:48,380
+80
+00:03:51,487 --> 00:03:57,640
 Open the government's own paper, and in the box where you'd look for their tonnes, there's only a small dash.
 
-82
-00:03:48,493 --> 00:03:51,610
-To be clear, the plant they've already built won't starve.
+81
+00:03:57,867 --> 00:04:01,799
+To be clear, the plant they've already built near Hyderabad won't starve.
 
-83
-00:03:51,804 --> 00:03:55,460
+82
+00:04:02,027 --> 00:04:05,802
 The government says it has supplies secured until twenty twenty-eight.
 
+83
+00:04:05,989 --> 00:04:10,516
+It's their next plant, more than twice as big, that has nothing kept aside.
+
 84
-00:03:55,669 --> 00:04:00,034
-It's their next one, more than twice as big, that has nothing kept aside.
+00:04:10,784 --> 00:04:11,288
+Hold on.
 
 85
-00:04:00,193 --> 00:04:00,809
-But wait.
+00:04:11,565 --> 00:04:15,703
+Why would the people who actually built a plant ask for the most money?
 
 86
-00:04:00,950 --> 00:04:04,579
-Why would the only ones with a plant ask for the most money?
+00:04:15,938 --> 00:04:18,421
+I think it's because they built a plant.
 
 87
-00:04:04,843 --> 00:04:07,443
-I think it's because they had a plant.
-
-88
-00:04:07,565 --> 00:04:10,919
+00:04:18,598 --> 00:04:22,160
 They'd already put two hundred and fifty crore rupees into it.
 
-89
-00:04:11,004 --> 00:04:16,845
+88
+00:04:22,301 --> 00:04:27,999
 And that, says Soumya Kollareddy, gave them a basis to work out what a magnet really costs.
 
+89
+00:04:28,212 --> 00:04:31,050
+Let's open the furnace and see what she's talking about.
+
 90
-00:04:16,933 --> 00:04:20,098
-So let's open the furnace and see what she's talking about.
+00:04:31,260 --> 00:04:37,923
+First, you grind the metal so fine that ten grains, side by side, wouldn't cross a single hair.
 
 91
-00:04:20,217 --> 00:04:26,250
-First, you grind the metal so fine that ten grains, side by side, wouldn't cross one hair.
+00:04:38,106 --> 00:04:43,839
+Then you switch on a strong magnetic field, and every grain snaps to face the same way.
 
 92
-00:04:26,376 --> 00:04:32,028
-Then you switch on a strong magnetic field, and every grain turns to face the same way.
+00:04:44,056 --> 00:04:46,769
+Like a full stadium turning when the ball goes up.
 
 93
-00:04:32,147 --> 00:04:34,449
-Like a full stadium when the ball goes up.
+00:04:46,940 --> 00:04:53,068
+You press that dust hard, and you bake it at over a thousand degrees, with all the air pumped out.
 
 94
-00:04:34,538 --> 00:04:39,432
-You press it, and you bake it at over a thousand degrees, with the air pumped out.
+00:04:53,247 --> 00:04:56,479
+When you open the furnace door, your magnet has shrunk.
 
 95
-00:04:39,570 --> 00:04:42,527
-And when you open the door, your magnet has shrunk.
-
-96
-00:04:42,649 --> 00:04:46,646
+00:04:56,610 --> 00:05:00,435
 Sometimes by a quarter of its length, and not evenly either.
 
+96
+00:05:00,481 --> 00:05:04,291
+Every single piece has to be cut back to exact size.
+
 97
-00:04:46,850 --> 00:04:49,331
-So each piece has to be cut to size.
+00:05:04,367 --> 00:05:07,446
+Cutting something hard, down to the exact size.
 
 98
-00:04:49,485 --> 00:04:52,511
-Cutting something hard, to the exact size.
+00:05:07,569 --> 00:05:09,821
+Who has been doing that since nineteen eighty-one?
 
 99
-00:04:52,670 --> 00:04:55,839
-Now who has been doing that since nineteen eighty-one?
-
-100
-00:04:55,981 --> 00:04:58,225
+00:05:09,916 --> 00:05:12,235
 You won't find any of this on a bid form.
 
-101
-00:04:58,307 --> 00:05:00,672
-You learn it when the first batch comes out.
+100
+00:05:12,267 --> 00:05:16,644
+You only feel the cost when the first batch comes out shrunk and uneven.
 
-102
-00:05:00,804 --> 00:05:03,598
+101
+00:05:16,746 --> 00:05:19,451
 That's how I read those five hundred and five rupees.
 
-103
-00:05:03,722 --> 00:05:06,414
+102
+00:05:19,536 --> 00:05:22,073
 It's the price of having opened the furnace.
 
-104
-00:05:06,414 --> 00:05:09,844
-Now walk to the front of the line, because they have a case too.
+103
+00:05:22,184 --> 00:05:25,769
+Now walk to the front of the line, because the others have a case too.
 
-105
-00:05:10,048 --> 00:05:12,124
+104
+00:05:25,839 --> 00:05:27,884
 Asking for less isn't cheating.
 
-106
-00:05:12,185 --> 00:05:14,041
+105
+00:05:28,008 --> 00:05:29,839
 It's your tax money they're saving.
 
+106
+00:05:29,886 --> 00:05:37,539
+Officials say help from state governments, plus up to a hundred and fifty crore for each plant, made those low bids possible.
+
 107
-00:05:14,211 --> 00:05:21,164
-Officials say help from the states, and up to a hundred and fifty crore for each plant, made those low bids possible.
+00:05:37,592 --> 00:05:44,810
+And second in line is Coal India, working with the same Hyderabad laboratory that the government says is behind the first plant.
 
 108
-00:05:21,324 --> 00:05:27,879
-And second in line is Coal India, with the same Hyderabad laboratory that the government says is behind the first plant.
-
-109
-00:05:28,059 --> 00:05:32,840
+00:05:44,831 --> 00:05:49,399
 So I went looking for somebody to be angry with, and I came back with nobody.
 
-110
-00:05:33,006 --> 00:05:35,204
+109
+00:05:49,484 --> 00:05:51,777
 Just one small line in a rule.
 
-111
-00:05:35,417 --> 00:05:37,449
+110
+00:05:51,853 --> 00:05:53,909
 It counts how little you ask for.
 
-112
-00:05:37,584 --> 00:05:40,281
+111
+00:05:54,007 --> 00:05:56,828
 It gives you nothing extra for having done it before.
 
-113
-00:05:40,450 --> 00:05:45,175
+112
+00:05:56,931 --> 00:06:01,865
 And honestly, you and I wouldn't be talking about that rule if there was enough powder.
 
-114
-00:05:45,315 --> 00:05:46,692
+113
+00:06:01,959 --> 00:06:03,289
 That's the real trouble.
 
-115
-00:05:46,818 --> 00:05:50,340
-All five plants together need about two thousand tonnes a year.
+114
+00:06:03,362 --> 00:06:07,957
+All five plants together need about two thousand tonnes of powder a year.
 
-116
-00:05:50,454 --> 00:05:56,916
+115
+00:06:08,024 --> 00:06:14,814
 We have one refiner, a government company called I-R-E-L, and it can promise them up to five hundred.
 
+116
+00:06:14,892 --> 00:06:15,854
+Just a quarter.
+
 117
-00:05:57,071 --> 00:05:57,798
-A quarter.
+00:06:15,929 --> 00:06:19,169
+Even the pan at the front of the line is only half full.
 
 118
-00:05:57,967 --> 00:06:00,554
-Even the pan in front is only half full.
+00:06:19,287 --> 00:06:22,795
+Wait, don't we have millions of tonnes of this in our beach sand?
 
 119
-00:06:00,710 --> 00:06:04,012
-But don't we have millions of tonnes of this in our beach sand?
+00:06:22,860 --> 00:06:26,177
+You and I have walked on that beach before, in an earlier film.
 
 120
-00:06:04,124 --> 00:06:07,376
-You and I have walked on that beach before, in another film.
-
-121
-00:06:07,480 --> 00:06:08,582
+00:06:26,245 --> 00:06:27,397
 Yes, we do.
 
+121
+00:06:27,435 --> 00:06:33,610
+Only, by the government's own figure, a whole tonne of that sand holds a little over half a kilo.
+
 122
-00:06:08,722 --> 00:06:14,179
-Only, by the government's own figure, a whole tonne of it holds a little over half a kilo.
+00:06:33,644 --> 00:06:42,178
+And when your scooter's motor runs hot, its magnets usually want a pinch of one more metal, dysprosium, which that sand hardly gives us.
 
 123
-00:06:14,319 --> 00:06:21,289
-And a motor that runs hot usually wants a pinch of one more metal, dysprosium, which that sand hardly gives us.
-
-124
-00:06:21,385 --> 00:06:24,892
+00:06:42,207 --> 00:06:45,858
 I-R-E-L has just opened its first real unit for it.
 
-125
-00:06:24,930 --> 00:06:26,116
-So is it moving?
+124
+00:06:45,915 --> 00:06:47,410
+So is India moving?
 
-126
-00:06:26,241 --> 00:06:26,879
+125
+00:06:47,503 --> 00:06:48,095
 Yes.
 
-127
-00:06:26,898 --> 00:06:28,602
+126
+00:06:48,127 --> 00:06:49,769
 Just slower than the plants.
 
-128
-00:06:28,748 --> 00:06:33,618
+127
+00:06:49,840 --> 00:06:54,955
 You know, in any village, the man who digs the well shouldn't be the last one to drink.
 
-129
-00:06:33,737 --> 00:06:34,483
+128
+00:06:55,008 --> 00:06:56,044
 So will he?
 
-130
-00:06:34,633 --> 00:06:37,760
-Forget the speeches, and wait for two pieces of paper.
+129
+00:06:56,115 --> 00:06:59,256
+Forget the speeches, and watch for two pieces of paper.
 
-131
-00:06:37,870 --> 00:06:42,876
+130
+00:06:59,296 --> 00:07:04,412
 One is a long contract for powder, with the name of number four or number five on it.
 
-132
-00:06:42,974 --> 00:06:44,314
+131
+00:07:04,448 --> 00:07:05,934
 The other is a bill.
 
-133
-00:06:44,383 --> 00:06:48,118
-Somebody buying that first box from Hyderabad, at the higher price.
+132
+00:07:05,994 --> 00:07:10,652
+Somebody actually buying that first box from Hyderabad, at the higher price.
 
-134
-00:06:48,191 --> 00:06:51,671
+133
+00:07:10,685 --> 00:07:14,346
 The company says carmakers have already approved its samples.
 
-135
-00:06:51,781 --> 00:06:53,312
-But approving is free.
+134
+00:07:14,390 --> 00:07:15,795
+Approving is free.
 
-136
-00:06:53,444 --> 00:06:54,138
+135
+00:07:15,888 --> 00:07:17,173
 Buying isn't.
 
-137
-00:06:54,142 --> 00:06:56,985
+136
+00:07:17,233 --> 00:07:20,958
 Somebody will buy that first box, or nobody will.
 
-138
-00:06:57,129 --> 00:07:01,074
+137
+00:07:21,006 --> 00:07:23,662
 Subscribe, and we'll come back and tell you which.
 
-139
-00:07:01,152 --> 00:07:04,957
+138
+00:07:23,694 --> 00:07:27,417
 Till then, our list of India's missing parts gets one change.
 
+139
+00:07:27,443 --> 00:07:32,574
+This magnet moves out of can't make yet, and into made, but waiting.
+
 140
-00:07:05,048 --> 00:07:08,801
-A year ago, you'd have found this magnet under can't make yet.
-
-141
-00:07:08,871 --> 00:07:10,624
-Today I'm moving it across.
-
-142
-00:07:10,648 --> 00:07:12,112
-Made, but waiting.
-
-143
-00:07:12,200 --> 00:07:15,614
+00:07:32,637 --> 00:07:36,213
 The Tejas radar is there already, so it won't be lonely.
 
-144
-00:07:15,724 --> 00:07:23,920
-And tonight, when that fan is going round above you, think of sixty people near Hyderabad, trying to get a small silver block exactly right.
+141
+00:07:36,458 --> 00:07:45,058
+And tonight, when that fan turns above you, think of sixty people near Hyderabad, trying to get a small silver block exactly right.
 
-145
-00:07:24,039 --> 00:07:26,023
+142
+00:07:45,343 --> 00:07:47,517
 This is Be Practical with Kishore.
 
-146
-00:07:26,207 --> 00:07:27,130
+143
+00:07:47,813 --> 00:07:48,829
 Stay practical.
