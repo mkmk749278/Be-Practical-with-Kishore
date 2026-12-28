@@ -111,12 +111,16 @@ def lump(x, y, s):
 class Heap:
     """powder in one pan: a cone that slumps against the walls, its volume the share poured so far"""
     N = 72
+    FINE = False  # 28 DEC: seen from above, the 72-step edge showed as a staircase; the fine heap runs under the pan floor instead
 
     def __init__(self, k, m, root):
         self.k, self.now = k, -1.0
+        if self.FINE:
+            self.fine = [((i / 200 - .5) * 2 * (PW - 0.002), (j / 200 - .5) * 2 * (PD - 0.002)) for j in range(201) for i in range(201)]
         hx, hy = PW - 0.022, PD - 0.022
         self.xy = [((i / self.N - .5) * 2 * hx, (j / self.N - .5) * 2 * hy) for j in range(self.N + 1) for i in range(self.N + 1)]
-        self.o = grid("heap", self.N, self.N, lambda u, v: ((u - .5) * 2 * hx, (v - .5) * 2 * hy, 0), m, root)
+        n = 200 if self.FINE else self.N
+        self.o = grid("heap", n, n, lambda u, v: ((u - .5) * 2 * hx, (v - .5) * 2 * hy, 0), m, root)
         self.cell = (2 * hx / self.N) * (2 * hy / self.N)
         self.full = 4 * hx * hy * (PH - 0.012)
 
@@ -136,8 +140,16 @@ class Heap:
         h = self.height(hi)
         self.top = hi
         co = []
-        for (x, y), z in zip(self.xy, h):
-            co += [x, y, 0.0085 + z if z > 0 else 0.002]
+        if self.FINE:
+            for x, y in self.fine:
+                z = 0.0085 + max(-0.0125, hi - 0.52 * math.hypot(x, y * 0.86) + 0.0045 * lump(x, y, self.k * 1.7))
+                q = z  # the wall's inset at this height, so the powder meets the steel and never passes it
+                inset = 0.050 - 0.019 * (q - 0.007) / 0.007 if q < 0.014 else 0.031 - 0.009 * (q - 0.014) / 0.020 if q < 0.034 else 0.022 - 0.021 * min(1, (q - 0.034) / (PH - 0.040))
+                w, d = PW - min(inset, 0.052) + 0.001, PD - min(inset, 0.052) + 0.001
+                co += [max(-w, min(w, x)), max(-d, min(d, y)), z]
+        else:
+            for (x, y), z in zip(self.xy, h):
+                co += [x, y, 0.0085 + z if z > 0 else 0.002]
         self.o.data.vertices.foreach_set("co", co)
         self.o.data.update()
 
@@ -674,6 +686,7 @@ def main():
     p.add_argument("--threads", type=int, default=0)
     p.add_argument("--depth", default="16")
     a = p.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:])
+    Heap.FINE = a.shot in ("views", "front")
     bpy.ops.wm.read_factory_settings(use_empty=True)
     globals()["run_" + a.shot](a, base(a))
 
