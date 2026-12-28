@@ -2,7 +2,7 @@
 repo: Be-Practical-with-Kishore
 slug: rare-earth-magnet-2
 task_type: narration-review
-created_ist: 2026-12-28 16:25 IST
+created_ist: 2026-12-28 16:12 IST (second version, replaces the one of 4:05 PM)
 return_path: English/rare-earth-magnet-2/handoff/from_gemini_narration-review.md
 ---
 
@@ -18,8 +18,12 @@ Give each only `script_B.txt`, a part at a time, once, no going back. Stop them 
 At the end ask: **"Tell your neighbour the whole story in four sentences."** Then: what came last, last in what? Who chose, and by what rule? What did the family lose? What is the real problem?
 **Then the control:** give `script_A.txt` to two other new listeners in the same way. If they follow it easily, your test is too kind, because the owner didn't. Make it harder and run B again.
 
+**The owner wrote again, 4:05 PM: "From the first second itself we need to hold audience. Even after watching half I'm not at all connecting. How can I watch till end."** So clear is only half of it. Also ask each listener:
+after the first sentence, after 10 seconds and after 30 seconds, "do you stay, and what are you waiting to find out?" At every stop after that: "do you care what happens to this family, and what has it to do with your own life?" Mark every place where the answer is "nothing". Two such stops in a row is where he leaves.
+
 ## 2. Then you, the writer (skills `know-us`, `free-creator`)
 Fix every place where even one listener was lost. Order and plainness come first; a clever line that costs clarity goes out. Then make it warm: Kishore as an elder brother over coffee. It speaks to "you" a little less than our gate wants (2.5 in 100 words, we want 3).
+**Write three different openings of about 40 seconds, different in kind, test each on new listeners, and keep the one that holds.** Every two minutes something must be at stake, for the family or for the viewer.
 Look hardest at the first 40 seconds (is it clear what the magnet is, who came last, and last in what?), at how the government's question is explained, and at anything that can go. **About 1,350 to 1,550 words.** Up to three rounds with new listeners; stop when all five can tell the story.
 
 ## 3. Send back

@@ -451,6 +451,12 @@ Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixe
     of the three steepest drops falls at 0:18–0:28, exactly where the voice stepped back (LCH −19 points at 0:21 on
     "You'll remember Kargil, sixteen years earlier", after its promise was paid at 0:16), and a second drop at
     0:44–0:49 where the cold open reset to a place card (Tejas −17 at 0:46).
+- **Clear and connected before clever (owner, 28 DEC 2026: "From the first second it self we need to hold audience… You need concentrate more on this for future videos too").** By 0:30 a stranger can say what
+  the thing is (its plain name), who the film is about, what happened to them and why it touches his life. A result ("they came last") is never told before the contest it belongs to. Order is cause then effect; a side trip that the main point doesn't need goes out;
+  halfway, two or three sentences say where we are; no stretch of two minutes without something at stake for a person in the film or for the viewer.
+  *Why:* the owner, as a fresh listener, left the magnet film's 720p cut in between: "I just don't know what you are actually talking". It said "fifth" at 0:19 and explained the ranking at 3:20, called the magnet "this little block", and took five side trips first.
+  The listener panels had passed it at the script. **So the panel's first test is retelling:** a listener who knows nothing hears each part once and says in one line what it's about, why he is told it and whether he stays; at the end he tells the whole story in four sentences.
+  A retelling that fails sends the script back, whatever the scores, before anything is recorded or built. A known failure (the magnet's v5) goes through as the control: a panel that passes it is too kind.
 - **The promise check** (on the opening, before the rest is written; result at the top of `narration.md`): (1) from the
   title, thumbnail concept and sentence 1 alone, does a stranger know they clicked the right film? (2) is sentence 1
   inside a moment, not a topic statement? (3) does the first frame show the thumbnail's subject? (4) paradox at
