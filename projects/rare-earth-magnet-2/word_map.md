@@ -1,4 +1,4 @@
-# Word map · rare-earth-magnet-2 (28 DEC 2026, as built: 122 shots on take 2, 143 sentences)
+# Word map · rare-earth-magnet-2 (28 DEC 2026, as built: 123 shots on take 2, 143 sentences)
 Film time from `vo/timing_film.json`; made from `remotion/src/scenes/film.tsx` with `shotlist.mjs`, so it is what the film shows. The words each shot carries are in `film.tsx` beside the shot.
 
 | # | Film time | s | S | Picture |
