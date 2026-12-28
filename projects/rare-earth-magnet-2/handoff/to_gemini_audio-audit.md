@@ -22,7 +22,7 @@ Then listen to every file in full against vo.txt (voice: Akash, warm Indian Engl
 4. Delivery: uptalk, vocal fry, robotic or glitchy spots, clicks, loudness or room changes, rushed numbers.
 5. Re-take list (exact sentences, in order of importance) and a keep list (5 best moments).
 
-6. Exact times to check, because no one here can hear: 6:28 to 6:50 ("Wait, don't we have millions of tonnes" to "half a kilo") and 7:43 to 7:50 ("or nobody will. Subscribe, and we'll come back"): are all the words there, in order?
+6. Exact times to check, because no one here can hear: 6:41 to 6:56 ("Wait, don't we have millions of tonnes" to "half a kilo") and 7:43 to 7:50 ("or nobody will. Subscribe, and we'll come back"): are all the words there, in order?
 7. Do the opened pauses feel natural, above all after "Which box do you open?", each "Empty." and "So will he?"
 
 ## And then, as a free creator
