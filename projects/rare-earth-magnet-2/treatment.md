@@ -23,3 +23,6 @@ Powder hissing into steel, then the empty ring. The ring comes three times: at "
 ## Breaks from the defaults, and why
 - **The same table returns five times.** The rule is no clip twice; this is a place, not a clip: each visit is a new shot, nearer the fifth pan, and something on it has changed.
 - **No map.** Everything that matters happens on one table; one satellite view of Bollaram is enough to say it is a real place.
+- **The list is a drawn list on screen (S138–140).** The rule is no lists; this one is the series' own running list, it returns every film and one line moves on it.
+- **What changed in the build (28 DEC):** the opening is one shot, the block tearing free on "both hands"; no gloved hands (a drawn or generated hand would look false). The fan is a real one, not chalk. `rotor` became a still of a ferrite block beside a silver one. Chalk is kept for the well.
+- **No music from the pour to the second "Empty" (S71–79):** the powder and the ring are alone, the only such hole in the film.

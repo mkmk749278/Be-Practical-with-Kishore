@@ -1,0 +1,84 @@
+{
+ "bed_rms_db": -39.5,
+ "duck_db": -7,
+ "voice_filter": "highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,acompressor=threshold=0.09:ratio=2.4:attack=8:release=160:knee=4",
+ "bus_filter": "highpass=f=30,bass=g=4:f=110:w=0.7,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "bus_rms_db": -39.5,
+ "duck_hold_s": 0.95,
+ "duck_ramp_s": 1.2,
+ "_why": "28 DEC: one bed per act, melting over 4 s. No music from the pour to the second Empty (S71-79): the powder and the tap are alone. Ids 1-based, film timing.",
+ "slots": [
+  {
+   "track": "Investigation",
+   "from": 0,
+   "to": "s:27+3",
+   "offset": 0,
+   "fade_in": 0.8,
+   "fade_out": 4,
+   "why": "the block, the line of pans, the fan: one curious walk"
+  },
+  {
+   "track": "Legacy",
+   "from": "s:27-1",
+   "to": "s:51+3",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 4,
+   "why": "the family and the two boxes"
+  },
+  {
+   "track": "How It Works",
+   "from": "s:51-1",
+   "to": "s:71+1.2",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 1.6,
+   "why": "why not ferrite, and the rule of the line; it leaves before the powder falls"
+  },
+  {
+   "track": "The Exhibit",
+   "from": "s:80-0.4",
+   "to": "s:89+3",
+   "offset": 0,
+   "fade_in": 2.5,
+   "fade_out": 4,
+   "why": "the dash on the page, the question"
+  },
+  {
+   "track": "The Shop Floor",
+   "from": "s:89-1",
+   "to": "s:103+2",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 3,
+   "why": "grinding, heat, cutting"
+  },
+  {
+   "track": "The Mechanism",
+   "from": "s:103-1",
+   "to": "s:118+3",
+   "offset": 0,
+   "fade_in": 3,
+   "fade_out": 4,
+   "why": "the front of the line, and nobody to blame"
+  },
+  {
+   "track": "A Family's Story",
+   "from": "s:118-1",
+   "to": "s:129+3",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 4,
+   "why": "our own sand, and the well"
+  },
+  {
+   "track": "A Way Forward",
+   "from": "s:129-1",
+   "to": "end",
+   "offset": 0,
+   "fade_in": 4,
+   "fade_out": 1.5,
+   "why": "two papers, the list, the fan"
+  }
+ ]
+}
