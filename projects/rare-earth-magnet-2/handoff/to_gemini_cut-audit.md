@@ -2,7 +2,7 @@
 repo: Be-Practical-with-Kishore
 slug: rare-earth-magnet-2
 task_type: cut-audit
-created_ist: 2026-12-28 14:05 IST
+created_ist: 2026-12-28 20:10 IST
 return_path: English/rare-earth-magnet-2/handoff/from_gemini_cut-audit.md
 ---
 
@@ -11,18 +11,15 @@ return_path: English/rare-earth-magnet-2/handoff/from_gemini_cut-audit.md
 ## Files in Drive to inspect
 - The review cut in files under 9.5 MB (made with `scripts/cut_for_gemini.sh`, listed at the end of this request):
   `whole_360p.mp4` to watch as the viewer, start to end; the 720p `part_N_from_MMSS.mp4` files to check details (give film
-  time; a part cut mid-sentence is the split, not a fault); `sound_full.mp3` for levels. Full cut: https://drive.google.com/file/d/1R47Y60iAM9vvndl918pFlCT74PWw5ZyO/view
+  time; a part cut mid-sentence is the split, not a fault); `sound_full.mp3` for levels. Full cut: https://drive.google.com/file/d/1MuEUbLqo2ekks5yLZmHVcExWbi2wBX_v/view
 - Narration: the script is `vo.txt` in the film's Drive folder `repo/`
-- `motion_slow.mp4`: twelve of our moves and cuts, eight times slower, with the film time written in the corner.
 
 ## What this cut is
-r01, "India's Big Magnet Plant Came Last. Why?", 8:22. The first full cut. One steel table with five pans is the film's home: each pan is a winner, tonnes are powder, the fifth pan is the Hyderabad family's. The words stay
-(the owner's recording is final); pictures, on-screen text, music, sounds and silences can still change. One fault we know: at 2:20 the label "94 OF EVERY 100" covers some magnets; it moves.
+r04, "India's Big Magnet Plant Came Last. Why?", 9:21. **A new film in story terms:** Kishore watched the earlier cut (r03) as a fresh listener and left midway: he could not tell what it was trying to say. The narration was rewritten in plain order and recorded again (take 3), and every shot was moved to the new words. The words stay; pictures, on-screen text, music, sounds and silences can still change.
 
-**First, show us how you watched and listened** (skill `be-practical-ear-and-eye` §0: download, then `view_file`). Name the second the music stops before the powder falls, and what you hear at 3:57 and 4:00. If you can't hear, say so and judge the picture only.
+**First, show us how you watched and listened** (skill `be-practical-ear-and-eye` §0: download, then `view_file`). Watch `whole_360p.mp4` start to end **before you open `vo.txt` or any earlier review.** If you can't hear, say so and judge the picture only.
 
-**Tell us above all:** (a) where did you want to leave, and where did you lean in? (b) 3:08 to 4:22 and 5:41 to 6:24 are almost all on the table: calm, or too much of the same? (c) do the two taps ("Tap it. Empty. Fifth. Empty.") land?
-(d) after the first minute, could you say in one line why the plant that was built first came fifth? (e) how do the names sound: Kollareddy, dysprosium, I-R-E-L? (f) is Soumya Kollareddy's family told with respect, and is the other side (Coal India, the government) told fairly?
+**Tell us above all, as a stranger of 55 on the family TV:** (a) after 30 seconds, after 2 minutes and at the end, say in one plain sentence what this film is about; (b) every second where you were lost, or a picture did not match what the voice was saying; (c) where you wanted to leave and where you leaned in; (d) is the voice (enhanced since you heard the raw take) natural all through, especially 5:40 to 6:20 and the "Which box do you buy?" passage; (e) do the pours, the two taps on empty pans and the block coming off the plate land on their words; (f) is the family told with respect, and the other companies and the government told fairly?
 
 ## Specific checks requested
 First the skill `be-practical-ear-and-eye`, all passes, before you read the narration: how does it feel in full motion?

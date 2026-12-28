@@ -81,3 +81,7 @@
   The 720p r04 renders on the raw voice's timing (the enhance keeps timing); when the clean voice is in: vo_pauses again, mix, upload `mix/mix.wav`, `remotion-render` with `join_from`. Gemini `audio-audit` of take 3 is out.
 - **28 DEC 7:47 PM IST: Gemini's audio-audit of take 3 (real sound): APPROVED, no re-take**, names and I-R-E-L right; the places it wants more air already have it in `pauses_v3.txt`. Claude agrees: the take is the film's voice.
   r04 picture: run 52306801820 plus blocks from 52311908148 (three stretches given real footage). The final r04 is joined in the session with the enhanced voice's mix.
+- **28 DEC ~8:05 PM IST: r04 720p sent to Kishore for his approval** (Drive `renders/rare-earth-magnet-2_r04_720p.mp4`, id `1MuEUbLqo2ekks5yLZmHVcExWbi2wBX_v`, 560.87 s, -14.1 LUFS, peak -2.4 dBFS):
+  soft-enhanced take 3 (`vo/enhanced/rem3_b01_soft.wav`, A/B check: offset 0 ms, two small sharp "s" spots at 5:44.7 and 7:35.1 of the take), mix `mix/mix.wav`. The same cut is with Gemini (`cut-audit`, PR #88).
+  **CONTINUE HERE:** Gemini's notes -> `review/gemini_cut-audit_check.md` -> fixes; Kishore's yes on the cut -> 4K once -> package (captions must be rebuilt on film timing) -> Private and scheduled.
+- Broken default (kind C): the first frame is a ceiling fan, not the thumbnail's pans. Why: the listener has to start from something in his own home; the old cut lost Kishore by starting inside the tender.
