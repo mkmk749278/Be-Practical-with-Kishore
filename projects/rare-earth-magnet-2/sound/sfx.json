@@ -39,10 +39,15 @@
   },
   {
    "at": "s:30-0.3",
-   "file": "assets/sfx/sand_137259.mp3",
-   "gain_db": -37,
-   "why": "the diamond saw",
-   "to": "s:31-0.2"
+   "file": "assets/sfx/saw_347446.mp3",
+   "gain_db": -35,
+   "why": "a saw in stone",
+   "trim": [
+    7,
+    16
+   ],
+   "to": "s:31-0.2",
+   "fade_out": 0.5
   },
   {
    "at": "s:71+2.89",
@@ -83,13 +88,13 @@
   {
    "at": "s:76+0.47",
    "file": "assets/sfx/tap_405665.mp3",
-   "gain_db": -17,
+   "gain_db": -15,
    "why": "Tap it: the fourth pan rings"
   },
   {
    "at": "s:79-0.27",
    "file": "assets/sfx/tap_405665.mp3",
-   "gain_db": -18,
+   "gain_db": -15,
    "why": "the fifth pan rings"
   },
   {
@@ -106,17 +111,22 @@
   },
   {
    "at": "s:93+2.4",
-   "file": "assets/sfx/sand_137259.mp3",
-   "gain_db": -36,
-   "why": "the furnace",
+   "sfx": "furnace_bed",
+   "gain_db": -34,
+   "why": "the furnace: no free recording fitted, so a low synthesized burn",
    "to": "s:97-0.3"
   },
   {
    "at": "s:97",
-   "file": "assets/sfx/sand_137259.mp3",
-   "gain_db": -34,
+   "file": "assets/sfx/saw_347446.mp3",
+   "gain_db": -32,
    "why": "the saw again: cutting is what they do",
-   "to": "s:98+0.4"
+   "trim": [
+    33,
+    40
+   ],
+   "to": "s:98+0.4",
+   "fade_out": 0.5
   },
   {
    "at": "s:102",
@@ -126,15 +136,15 @@
   },
   {
    "at": "s:118+0.8",
-   "file": "assets/sfx/sand_137259.mp3",
+   "file": "assets/sfx/beach_412308.mp3",
    "gain_db": -37,
    "why": "the beach",
    "to": "s:120+0.8"
   },
   {
    "at": "s:127",
-   "file": "assets/sfx/sand_137259.mp3",
-   "gain_db": -36,
+   "file": "assets/sfx/chalk_178433.mp3",
+   "gain_db": -24,
    "why": "chalk on slate",
    "to": "s:127+3.6"
   },

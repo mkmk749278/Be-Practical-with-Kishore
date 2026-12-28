@@ -44,3 +44,19 @@ quarry_kh,https://commons.wikimedia.org/wiki/File:KhajagudaSheetrockQuarry.jpg,W
 quarry_ku,"https://commons.wikimedia.org/wiki/File:Quarry_in_Kuntloor,_Hyderabad.jpg",Swaroop,"CC BY-SA 4.0, credited on screen","A quarry at Kuntloor, near Hyderabad","S29, S98"
 "doc_table, doc_rule",https://heavyindustries.gov.in/sites/default/files/2026-03/rfprepm.pdf,Ministry of Heavy Industries,"Government document, quoted","Tender pages 36 and 51 (cropped, paper tint added)","S80, S109"
 "hero_*, view_*",scripts/blender/magnet_hero.py,Ours,Own work; Poly Haven CC0 textures,"Blender Cycles table, grains, furnace",whole film
+sfx_tap_405665,https://freesound.org/people/Anthousai/sounds/405665/,Anthousai,CC0 1.0,metal bowl - hit - with wooden spoon 01.wav,sound/sfx.json
+sfx_sand_137259,https://freesound.org/people/xenognosis/sounds/137259/,xenognosis,CC0 1.0,Salt pour.wav,sound/sfx.json
+sfx_clack_594451,https://freesound.org/people/GH0STY_XD/sounds/594451/,GH0STY_XD,CC0 1.0,Putting magnets on a fridge Added a low shelf.wav,sound/sfx.json
+sfx_fan_343793,https://freesound.org/people/zmadyun/sounds/343793/,zmadyun,CC0 1.0,Ceiling Fan .wav,sound/sfx.json
+sfx_factory_240895,https://freesound.org/people/Kostrava/sounds/240895/,Kostrava,CC0 1.0,abandoned warehouse,sound/sfx.json
+sfx_chalk_178433,https://freesound.org/people/digitale.de/sounds/178433/,digitale.de,CC0 1.0,Writing with Chalk / Chalkboard,sound/sfx.json
+sfx_beach_412308,https://freesound.org/people/straget/sounds/412308/,straget,CC0 1.0,Big waves hit land.wav,sound/sfx.json
+sfx_saw_347446,https://freesound.org/people/Kinoton/sounds/347446/,Kinoton,CC0 1.0,Angle grinder on/off grinding,sound/sfx.json
+music_pr01_investigation,our own set (config music catalog),Ours,Generated with Google Lyria 3.5 via the Gemini API (Paid Tier); Google claims no ownership of output; SynthID watermark,Investigation,sound/score.json
+music_bh11_reflective,our own set (config music catalog),Ours,Generated with Google Lyria 3.5 via the Gemini API (Paid Tier); Google claims no ownership of output; SynthID watermark,Legacy,sound/score.json
+music_pr03_curious,our own set (config music catalog),Ours,Generated with Google Lyria 3.5 via the Gemini API (Paid Tier); Google claims no ownership of output; SynthID watermark,How It Works,sound/score.json
+music_fx07_evidence,our own set (config music catalog),Ours,Generated with Google Lyria 3.5 via the Gemini API (Paid Tier); Google claims no ownership of output; SynthID watermark,The Exhibit,sound/score.json
+music_bh09_furnace,our own set (config music catalog),Ours,Generated with Google Lyria 3.5 via the Gemini API (Paid Tier); Google claims no ownership of output; SynthID watermark,The Shop Floor,sound/score.json
+music_fx02_mechanism,our own set (config music catalog),Ours,Generated with Google Lyria 3.5 via the Gemini API (Paid Tier); Google claims no ownership of output; SynthID watermark,The Mechanism,sound/score.json
+music_pr10_human,our own set (config music catalog),Ours,Generated with Google Lyria 3.5 via the Gemini API (Paid Tier); Google claims no ownership of output; SynthID watermark,A Family's Story,sound/score.json
+music_pr04_hopeful,our own set (config music catalog),Ours,Generated with Google Lyria 3.5 via the Gemini API (Paid Tier); Google claims no ownership of output; SynthID watermark,A Way Forward,sound/score.json
