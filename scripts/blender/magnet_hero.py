@@ -587,8 +587,8 @@ def sheet_mat(name, kind):
 
 
 def run_views(a, sc):
-    """one still per frame number, for slow moves in the edit: 0-4 the pan of rank 1-5 with its share, 5 all five from above, 6 the first pan from above,
-    7 two boxes, 8 closer on them, 9 ferrite beside the silver block, 10 contract and bill, 11 the bill, 12 one taped box, 13 the block in low light, 14 the last pan and the block"""
+    """one still per frame number, for slow moves in the edit: 0-4 the pan of rank 1-5 before the pour, 5 all five from above with their shares, 6 the first pan from above, half full,
+    7 two boxes, 8 closer on them, 9 ferrite beside the silver block, 10 contract and bill, 11 the bill, 12 one taped box, 13 the block in low light, 14 the last pan and the block, 15 all five from above, empty, 16 the fifth pan from the family's side, 17 the empty line from its front, 18 the block, very close; 19-24 the views 0, 1, 16, 17, 4 and 14 again after the pour"""
     M, pans, heaps, bl = workshop(sc)
     for k in range(5):
         heaps[k].set(SHARE[k] / 400)
@@ -607,18 +607,21 @@ def run_views(a, sc):
         pp.append(o)
     sets["fe"], sets["paper"] = [fe, nd], pp
 
-    def show(which):
+    def show(which, full=True):
         for n, obs in sets.items():
             for o in obs:
                 for c in [o] + list(o.children_recursive):
                     c.hide_render = n != which
         for k, p in enumerate(pans):
             for c in p.children_recursive:
-                c.hide_render = which is not None or (c is heaps[k].o and SHARE[k] == 0)
+                c.hide_render = which is not None or (c is heaps[k].o and (SHARE[k] == 0 or not full))
         bl.hide_render = which is not None
 
+    AFTER = {19: 0, 20: 1, 21: 16, 22: 17, 23: 4, 24: 14}
+
     def state(f):
-        show({7: "box", 8: "box", 9: "fe", 10: "paper", 11: "paper", 12: "one"}.get(f))
+        poured, f = f in (5, 6) or f in AFTER, AFTER.get(f, f)
+        show({7: "box", 8: "box", 9: "fe", 10: "paper", 11: "paper", 12: "one"}.get(f), poured)
         bl.location = home
         bpy.data.objects["sun"].data.energy = 5.0 if 7 <= f <= 12 else 15.0
         if f <= 4:
@@ -636,6 +639,14 @@ def run_views(a, sc):
             cam, look, lens = V((0.92, -1.10, 1.36)), V((0.92, -0.12, 0.97)), 34
         elif f == 10:
             cam, look, lens = V((0.96, -0.80, 1.74)), V((0.96, -0.12, 0.90)), 34
+        elif f == 15:
+            cam, look, lens = V((1.24, -0.30, 3.05)), V((1.24, 0.03, 0.9)), 21
+        elif f == 16:
+            cam, look, lens = V((-0.95, 0.10, 1.42)), V((0.30, 0.0, 0.93)), 28
+        elif f == 17:
+            cam, look, lens = V((3.45, -0.86, 1.66)), V((1.70, 0.02, 0.92)), 30
+        elif f == 18:
+            cam, look, lens = home + V((-0.16, -0.42, 0.20)), home + V((0.0, 0.0, 0.0)), 50
         elif f == 11:
             cam, look, lens = V((1.18, -0.60, 1.52)), V((1.17, -0.15, 0.90)), 36
         elif f == 12:
