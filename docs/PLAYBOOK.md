@@ -598,7 +598,7 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
 
 - **No audio before the opening has passed the promise check and the owner has approved `narration.md`.**
 - **As few takes as possible** (owner, 2026-11-10): Eleven v4 takes up to 10,000 characters a request, so one take for
-  a narration under 10,000 characters, or two split at a chapter break. *Why:* the whole Matsya narration in one take
+  a narration under 10,000 characters, or two split at a chapter break. **The chat gets the same single block** (28 DEC 2026: the owner was sent six, because `vo_blocks.py` still split at 1,500; its default is now 9,900). *Why:* the whole Matsya narration in one take
   was steady (162–174 wpm by quarter, even pauses) where four joined takes stepped at every join. Only paid-account
   audio is licensed for the channel.
 - **Who records (owner, 2 DEC 2026, standing):** Claude sends the blocks (click-to-copy, voice and settings, `vo_blocks.md`

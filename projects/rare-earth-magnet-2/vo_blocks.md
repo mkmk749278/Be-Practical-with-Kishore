@@ -1,8 +1,8 @@
 # Recording file: India's Big Magnet Plant Came Last. Why?
 
-1550 words · 6 blocks · about 10–11 minutes at 145–155 words a minute.
+1550 words · 1 blocks · about 10–11 minutes at 145–155 words a minute.
 
-**Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/mag3_bNN.mp3` (NN = block number).
+**Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/rem3_bNN.mp3` (NN = block number).
 
 ## Full narration
 
@@ -152,7 +152,7 @@ This is Be Practical with Kishore. Stay practical.
 
 ## Recording blocks (tap to copy)
 
-### Block 1 of 6 · 1457 characters · save as `voice/mag3_b01.mp3`
+### Block 1 of 1 · 8606 characters · save as `voice/rem3_b01.mp3`
 
 ```
 Does your ceiling fan have a remote? Then there may be a small silver magnet turning it. It's called a rare earth magnet.
@@ -178,13 +178,7 @@ And our electric vehicles? They'll need more than three times that.
 What happens to you when those magnets stop coming? We found out in July, twenty twenty-five.
 
 Chinese magnets ran short. That month, Bajaj made only about half as many Chetak scooters as it made the July before.
-```
 
-Listen for: Hyderabad, Bajaj, Chetak. Every word clear, nothing said twice, the last word not cut off.
-
-### Block 2 of 6 · 1370 characters · save as `voice/mag3_b02.mp3`
-
-```
 Imagine you had booked one, paid your money, and waited at the showroom. A whole scooter line slowed down for something that fits in your palm.
 
 By August, Bajaj was back to full speed. But you don't forget a scare like that. India had to make this magnet itself.
@@ -204,13 +198,7 @@ That help has two parts. First, up to a hundred and fifty crore rupees towards b
 So how do you decide who comes first? Every company first passed a technical check. After that, the ranking came down to one question.
 
 How much extra money do you want for every kilo you sell?
-```
 
-Listen for: Bajaj, Reddy, Hyderabad, Soumya, Kollareddy, kilo. Every word clear, nothing said twice, the last word not cut off.
-
-### Block 3 of 6 · 1471 characters · save as `voice/mag3_b03.mp3`
-
-```
 Whoever asked for the least came first. You've used the same rule yourself whenever you gave a job to the lowest quotation.
 
 So here's what each one asked for.
@@ -238,13 +226,7 @@ Fifth. Tap it. Empty.
 Open the government's own paper. Next to number four and number five, in the box for Indian powder, you'll see just a small dash.
 
 Let me be fair here. The plant the family has already built near Hyderabad won't starve. The government says it has supplies secured until twenty twenty-eight.
-```
 
-Listen for: kilo, Hyderabad, I-R-E-L. Every word clear, nothing said twice, the last word not cut off.
-
-### Block 4 of 6 · 1450 characters · save as `voice/mag3_b04.mp3`
-
-```
 It's their next plant, more than twice as big, that has nothing kept aside.
 
 Now ask yourself one question. You built the first big plant. And you know that whoever asks for the least gets the powder. So why ask for five hundred and five rupees?
@@ -268,13 +250,7 @@ You can't feel that cost on a form. You feel it when your first batch comes out 
 Now walk to the front of the line, because you'd want me to be fair to the others too.
 
 Were the first two wrong to ask for zero rupees? No. I don't see a villain in this story.
-```
 
-Listen for: Kollareddy. Every word clear, nothing said twice, the last word not cut off.
-
-### Block 5 of 6 · 1427 characters · save as `voice/mag3_b05.mp3`
-
-```
 When they ask for less, it's your tax money they save. Officials say help from state governments, plus that building money, made low bids possible.
 
 And number two is Coal India, working with the same Hyderabad laboratory that the government says is behind the first plant. These are serious people.
@@ -298,13 +274,7 @@ Getting it out is slow, difficult, and costly. So what do you have? Plants comin
 And there's one more test ahead, and it isn't in the government's hands. It's about price.
 
 The family's first magnets will cost twenty-five to thirty percent more than the Chinese ones.
-```
 
-Listen for: Coal, Hyderabad, kilo. Every word clear, nothing said twice, the last word not cut off.
-
-### Block 6 of 6 · 1421 characters · save as `voice/mag3_b06.mp3`
-
-```
 Put yourself in the buyer's chair for a moment. You make electric scooters. Two boxes sit on your desk, same size, same job.
 
 For every hundred rupees the Chinese box costs, the Hyderabad box costs up to a hundred and thirty.
@@ -330,4 +300,4 @@ Tonight, when that ceiling fan turns above you, think of sixty people near Hyder
 This is Be Practical with Kishore. Stay practical.
 ```
 
-Listen for: Hyderabad, Be, Practical, Kishore. Every word clear, nothing said twice, the last word not cut off.
+Listen for: Hyderabad, Bajaj, Chetak, Reddy, Soumya, Kollareddy, kilo, I-R-E-L, Coal, Be, Practical, Kishore. Every word clear, nothing said twice, the last word not cut off.
