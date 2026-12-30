@@ -21,7 +21,7 @@ Average share still watching:
 
 | Grade | 0:30 | 1:00 | Halfway |
 |---|---|---|---|
-| Clear problem (4 films; minesweeper has no curve yet) | 65% | 51% | 29% |
+| Clear problem (5 films, minesweeper added 30 DEC) | 65% | 49% | 29% |
 | Partly (4) | 65% | 47% | 33% |
 | Mostly clear (12) | 70% | 54% | 36% |
 
@@ -35,3 +35,6 @@ and held only 56% at 0:30. Views do not follow the grade (rare earths, "partly",
 its first real answer, not background. (4) A term, unit or name is explained in the sentence that first uses it. (5) One line
 of story: a side topic that doesn't answer the question goes out. (6) Read aloud without title or picture, a stranger can
 say what the film is about at 0:30 and at the middle.
+
+**Added 30 DEC, minesweeper's first curve (27 DEC viewers):** 69% at 0:30, 42% at 1:00, 27% halfway. The steepest fall, 12 points
+around 0:36, comes just after the narration leaves the Navy for cooking gas and Hormuz. That fits "one line of story", on one film.
