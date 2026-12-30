@@ -441,6 +441,11 @@ Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixe
     of the three steepest drops falls at 0:18–0:28, exactly where the voice stepped back (LCH −19 points at 0:21 on
     "You'll remember Kargil, sixteen years earlier", after its promise was paid at 0:16), and a second drop at
     0:44–0:49 where the cold open reset to a place card (Tejas −17 at 0:46).
+  - **No sideways step before 1:00 either (30 DEC 2026):** the title's question stays on screen and in the voice to 1:00;
+    "why it matters to you" is one line inside it, not a new scene. *Why:* the minesweeper film asked "Where's the
+    ship?" at 0:23, then left it for cooking gas and Hormuz news from 0:25; it went from 69% kept at 0:31 to 43% at 0:49
+    (−26 points; Tejas radar −14 and Kaveri −12 over the same seconds). One film, first-day data, 70% of its views on
+    TV: recheck at 7 days.
 - **The promise check** (on the opening, before the rest is written; result at the top of `narration.md`): (1) from the
   title, thumbnail concept and sentence 1 alone, does a stranger know they clicked the right film? (2) is sentence 1
   inside a moment, not a topic statement? (3) does the first frame show the thumbnail's subject? (4) paradox at
