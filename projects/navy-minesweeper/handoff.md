@@ -8,7 +8,7 @@
 
 **Next, in order:**
 1. DONE: public, confirmed 1:33 PM IST; comment and sources reply posted (`UgySu3o1v84y209sieR4AaABAg`).
-2. The owner pins the comment, adds the two Test & Compare thumbnails and the end screen (tejas-radar).
+2. DONE, seen in Studio 27 DEC: comment pinned, three thumbnails in the test, end screen (Kaveri film, most recent upload, subscribe), Monetisation On.
 3. Studio checks: 24 h (28 DEC 1:30 PM IST), 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
 
 **To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.
@@ -65,3 +65,5 @@
 - **24 DEC ~2:42 PM IST:** Gemini heard and watched r04 ("close to lock"); its fixes are in (`review/gemini_cut-audit_r4_check.md`). r05 720p dispatched; then the owner's approval of the cut.
 - **24 DEC ~3 PM IST:** r05 checked and sent to the owner: https://drive.google.com/file/d/1DnJRDmnO7r8IH0y41-1ekOXDtqpDYJ1Z/view . **Waiting: the owner's approval of the cut**, then 4K once.
 - **27 DEC ~10:15 AM IST:** r05 looked at again shot by shot (two frames of each of the 120): ten small flaws fixed, 4K dispatched.
+- **24 h check, 28 DEC 1:36 PM IST (Studio):** 4.3K views (radar at 24 h: 5,746; Kaveri's first calendar day: 3,039), shown 14.6K times, 3.9% clicked (radar's lifetime rate: 5.3%), average view 2:16 (30%), +5 subscribers (radar: 7 in four days), 13 likes, Browse 97%, no viewer comments yet.
+  Retention, thumbnail test and revenue not in yet. The click rate is the weak point; three thumbnails share it, so the package stays frozen until the test or the 7-day check (3 JAN).
