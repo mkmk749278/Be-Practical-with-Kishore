@@ -15,7 +15,8 @@ const TEN = 'GOVERNMENT TENDER, 20 MAR 2026';
 
 /** a word on the picture: from its word until `to` */
 // 28 DEC (cut audit r01): labels low in the frame sit higher, clear of YouTube's own subtitles
-const up = (y: number, sub?: string) => (y < 740 ? y : y - (sub ? 100 : 70));
+// 31 DEC: labels at the top sit clear of the honesty badge above them
+const up = (y: number, sub?: string) => (y >= 100 && y < 145 ? 145 : y < 740 ? y : y - (sub ? 100 : 70));
 const L = (at: number, to: number, text: string, x: number, y: number, o: {size?: number; sub?: string; color?: string; align?: 'left' | 'center' | 'right'} = {}) =>
 	lab(at, to, `${text}@${at}`, <Label at={at} text={text} x={x} y={up(y, o.sub)} {...o} />);
 
@@ -35,7 +36,7 @@ const A: Part = {
 		ft(w0(6, 'and built'), 'cn_hall'),
 		view(s0(7), 17, [1.06, 0, 10], [1.14, -40, 10]),
 		view(s0(8), 16, [1.02, 0, 0], [1.12, 0, -20]),
-		view(s0(10), 14, [1.02, 0, 0], [1.12, 40, -30]),
+		ft(s0(10), 'cn_soumya', {startAt: 1.4, from: [1.0, 0, 0], to: [1.05, 0, 0]}),
 		view(s0(11), 22, [1.02, 0, 0], [1.1, -20, 0]),
 		view(s0(12), 24, [1.02, 0, 0], [1.14, 40, -30]),
 		ft(s0(13), 'cn_tower'),
@@ -49,6 +50,7 @@ const A: Part = {
 		L(w0(6, 'first big'), s0(7) - 8, "INDIA'S FIRST BIG PLANT", 190, 850, {size: 64}),
 		...[0, 1, 2, 3, 4].map((k) => L(w0(7, 'five') + k * 9, s0(8) - 8, String(k + 1), [1360, 1015, 778, 648, 518][k], [760, 490, 345, 258, 176][k], {size: [100, 76, 58, 48, 44][k], align: 'center'})),
 		L(w0(8, 'fifth'), s0(10) - 8, '5TH', 960, 760, {size: 110, align: 'center', color: C.amber}),
+		L(s0(10) + 14, s0(11) - 8, 'SOUMYA KOLLAREDDY', 190, 850, {size: 60, sub: 'RUNS THE MAGNET COMPANY'}),
 		L(w0(11, 'raw'), s0(12) - 8, 'RAW MATERIAL FOR THE FIRST THREE', 960, 110, {size: 60, align: 'center'}),
 		L(w0(12, 'none'), s0(13) - 8, 'FOR THE FIFTH: NONE', 960, 110, {size: 76, align: 'center', color: C.amber}),
 	],
@@ -68,7 +70,7 @@ const B: Part = {
 		ft(s0(21), 'st_fan2'),
 		ft(s0(22), 'ck_out', {rate: 0.5}),
 		ft(s0(24), 'ck_hall', {startAt: 0.9}),
-		view(s0(26), 12, [1.06, 0, 0], [1.14, -10, -10]),
+		ft(s0(26), 'qi_blocks', {startAt: 0.8, from: [1.08, 0, 0], to: [1.14, 0, 0]}),
 		ft(s0(27), 'ck_line'),
 		ft(w0(27, 'half'), 'ck_seat'),
 		ft(s0(28), 'ck_front', {startAt: 0.6, from: [1.12, 0, 0], to: [1.2, 0, 0]}),
@@ -102,7 +104,7 @@ const P3: Part = {
 		view(s0(41), 12, [1.02, 0, 0], [1.08, 0, 0]),
 		ft(s0(42), 'dd_furn'),
 		ft(s0(43), 'cn_hall', {from: [1.16, 0, 0], to: [1.08, 0, 0]}),
-		view(w0(43, 'nobody') - 8, 18, [1.02, 0, 0], [1.1, 0, -20]),
+		ft(w0(43, 'nobody') - 8, 'cn_floor', {from: [1.0, 0, 0], to: [1.06, 0, 0]}),
 		view(s0(44), 0, [1.02, 0, 0], [1.1, 30, 0]),
 		hero(s0(45), 'line'),
 		ft(s0(47), 'dd_furn', {startAt: 0.6, from: [1.14, 0, 0], to: [1.06, 0, 0]}),
@@ -111,7 +113,7 @@ const P3: Part = {
 		view(s0(50), 17, [1.02, 0, 0], [1.14, -60, -60]),
 		shot(s0(51), 'rule1', (dur) => (
 			<Page src="doc_rule.png" dur={dur} go={40} to={[1.03, 960, 520]}>
-				<Mark at={rel(w0(52, 'one'), s0(51))} x={182} y={426} w={1700} h={132} d={40} />
+				<Mark at={rel(w0(52, 'ranking'), s0(51))} x={182} y={426} w={1700} h={132} d={40} />
 			</Page>
 		), {credit: TEN, tag: 'THE REAL PAGE 51'}),
 		view(s0(53), 18, [1.12, 0, 0], [1.02, 0, 0]),
@@ -158,7 +160,7 @@ const P4: Part = {
 		ft(s0(74), 'ir_gate'),
 		ft(s0(75), 'ir_panel'),
 		view(s0(76), 2, [1.02, 0, 0], [1.1, 20, 0]),
-		view(s0(77), 1, [1.0, 0, 0], [1.04, 0, 0]),
+		view(s0(77), 15, [1.0, 0, 0], [1.05, 0, 0]),
 		hero(s0(78), 'pour', 0.36),
 		hero(s0(81), 'empty', 0.05),
 		shot(s0(87), 'table', (dur) => (
@@ -197,7 +199,7 @@ const P4: Part = {
 // why so much: the furnace. Then the front of the line
 const P5: Part = {
 	shots: [
-		view(s0(93), 14, [1.16, 40, -30], [1.06, 10, -10]),
+		view(s0(93), 24, [1.16, 40, -30], [1.06, 10, -10]),
 		ft(s0(94), 'dd_hall', {from: [1.16, 0, 0], to: [1.06, 0, 0]}),
 		view(s0(95), 22, [1.12, 0, 0], [1.04, 0, 0]),
 		view(s0(96), 24, [1.2, 60, -20], [1.28, 70, -30]),
@@ -260,14 +262,14 @@ const P6: Part = {
 		view(s0(128), 5, [1.06, 0, 0], [1.02, 0, 0]),
 		ft(s0(129), 'ir_press', {tag: 'FILE FOOTAGE · IREL, VISAKHAPATNAM'}),
 		view(s0(131), 19, [1.3, 30, 0], [1.16, 10, 0]),
-		view(s0(132), 0, [1.1, 30, 0], [1.02, 0, 0]),
+		view(s0(132), 22, [1.02, 0, 0], [1.12, -40, -20]),
 		ft(s0(133), 'nm_sea', {from: [1.06, 0, 0], to: [1.12, 0, 0]}),
 		ft(w0(133, 'millions'), 'nm_sand', {tag: 'FROM OUR FIRST MAGNET FILM'}),
 		ft(s0(134), 'nm_load', {tag: 'FROM OUR FIRST MAGNET FILM'}),
 		ft(s0(136), 'nm_dig'),
 		ft(w0(136, 'tonne'), 'nm_heap', {rate: 0.5}),
 		ft(s0(137), 'ir_panel', {from: [1.12, 0, 0], to: [1.04, 0, 0]}),
-		view(s0(138), 3, [1.02, 0, 0], [1.1, 30, 0]),
+		view(s0(138), 5, [1.0, 0, 0], [1.08, 0, 0]),
 	],
 	overlays: [
 		L(w0(125, 'first'), s0(126) - 8, 'IF THEY HAD COME 1ST', 960, 850, {size: 72, align: 'center'}),
@@ -298,7 +300,7 @@ const P7: Part = {
 		ft(s0(152), 'qi_blocks', {from: [1.12, 0, 0], to: [1.04, 0, 0]}),
 		ft(s0(153), 'cn_floor', {from: [1.02, 0, 0], to: [1.08, 0, 0]}),
 		view(s0(154), 7, [1.14, 0, -20], [1.02, 0, 0]),
-		view(w0(154, 'never') - 8, 8, [1.16, 60, 0], [1.24, 60, 0]),
+		ft(w0(154, 'never') - 8, 'dd_furn', {from: [1.04, 0, 0], to: [1.12, 0, 0]}),
 		view(s0(155), 10, [1.02, 0, 0], [1.1, 0, 0]),
 		view(s0(156), 10, [1.3, 190, -40], [1.42, 240, -60]),
 		view(s0(157), 11, [1.02, 0, 0], [1.1, -40, 0]),
