@@ -98,5 +98,5 @@
 - **31 DEC 11:20 AM IST: 4K v2 made and checked** (run 52903937128; Drive `renders/rare-earth-magnet-2_master_4k_v2.mp4`, id `1c6oAe9IZ6gneD_J5jrnixB6TS05l6xia`, 3840×2160 at 60 fps, 33,652 frames, 560.87 s). Against the first 4K, only the six fan spots differ and the sound is bit-identical.
   **CONTINUE HERE:** Kishore's yes on v2 and the slot (asked: 1 JAN 11:00 AM IST) -> fresh facts -> `scripts/yt_upload.py` with v2, Private and scheduled -> Monetisation On -> comment at the slot.
 - **RELEASED 31 DEC, about 3:40 PM IST: `rliMVXIgkXA`** (v2). Kishore: "4pm today", then "4k processing done make public now then". Uploaded 3:33 PM, HD and 4K processed, facts looked up again (nothing changed; sales due January 2027).
-  Monetisation is On with mid-rolls (read in Studio on the desktop, about 3:41 PM IST; ad check running).
-  **CONTINUE HERE:** the comment (`youtube/metadata.json`) goes out only after his yes (`scripts/yt_upload.py ... --comment rliMVXIgkXA`), he pins it; end screen and the two test thumbnails; checks at 24 h (1 JAN), 7 d (7 JAN), 28 d (28 JAN) with the bet's result.
+  Monetisation is On with mid-rolls, ad check finished; end screen saved (Subscribe + `kBSiNkouDUY`, from 9:12): both read back in Studio, 3:50 PM IST.
+  **CONTINUE HERE:** the comment (`youtube/metadata.json`) goes out only after his yes (`scripts/yt_upload.py ... --comment rliMVXIgkXA`), he pins it; he adds the two test thumbnails under Experiments; checks at 24 h (1 JAN), 7 d (7 JAN), 28 d (28 JAN) with the bet's result.
