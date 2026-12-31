@@ -28,10 +28,10 @@ the playbook rule they belong to, with the reason; never a new doc file. `docs/a
 - **Released:** tejas-radar ("India Built a Tejas Radar. Why Fly Israel's?", `xsnK2nqPmI0`, public since 23 DEC 11:00 AM IST; owner approved
   the cut, the 4K and the slot 22 DEC). Comment posted; Studio checks at 24 h, 7 d and 28 d
   (`projects/tejas-radar/handoff.md`). **1,050 subscribers on 22 DEC: past the 1,000 goal.**
-- **Just released:** **navy-minesweeper** ("India's Navy Has 0 Minesweepers. How?"; plan v2, title, thumbnails approved 23 DEC; narration v5, told forward with INS Kozhikode as the clock, recorded by the owner and its soft-enhanced voice chosen by him 24 DEC;
+- **Released:** **navy-minesweeper** ("India's Navy Has 0 Minesweepers. How?"; plan v2, title, thumbnails approved 23 DEC; narration v5, told forward with INS Kozhikode as the clock, recorded by the owner and its soft-enhanced voice chosen by him 24 DEC;
   r05 720p checked 24 DEC; **owner 27 DEC: "render in 4k with refinements"**: ten fixes in, 4K rendered and checked 27 DEC, approved by the owner 27 DEC, uploaded `OZ8KhKBN32I`, public since 27 DEC 1:30 PM IST, 24 h check 28 DEC; start at "CONTINUE HERE" in `projects/navy-minesweeper/handoff.md`; runner-up: Bofors drawings to Dhanush).
-- **Open film: rare-earth-magnet-2** ("India's Big Magnet Plant Came Last. Why?"; owner, 27 DEC: "Ok start next film", then "finalise everything"): plan v3, title and
-  three thumbnails final under the delegation below; narration finalised with Gemini, then the owner records (`projects/rare-earth-magnet-2/handoff.md`).
+- **Just released: rare-earth-magnet-2** ("India's Big Magnet Plant Came Last. Why?", `rliMVXIgkXA`, public since 31 DEC about 3:40 PM IST on the owner's word);
+  Studio checks at 24 h, 7 d and 28 d (`projects/rare-earth-magnet-2/handoff.md`).
 - **The series is LOCKED (owner, 12 DEC): "India's Missing Parts", 10 films** (`projects/channel-research/2026-12-11/slate.md`):
   motherboard → Tejas engine sequel (7–8 min test; moved up 12 DEC for the Kaveri-on-Tejas wave) → rare earth sequel →
   ATAGS barrel → CRGO transformer steel → forged wheel → turbine blade (Republic Day week) → bullet train (once confirmed)
