@@ -8,5 +8,6 @@ list change, a stranger understands it in one line. The words, place and picture
 | Kaveri | L5tZO5guya8 | Made, but waiting | it flies a Tejas (reported target JUN 2028) |
 | Uttam radar | tejas-radar | Made, but waiting | the first new Tejas is delivered with Uttam |
 | Minesweeper (12 ships; the hall in Goa is ready) | navy-minesweeper (in production) | Can't make yet | a contract is signed; the hull material it names decides if Goa's hall is used |
+| Sintered neodymium magnet | rare-earth-magnet-2 (in production) | Made, but waiting | the first box is reported sold, or a long powder contract is signed for the fourth or fifth maker |
 
 Add every later film (rare earth magnet next) when its facts are checked.
