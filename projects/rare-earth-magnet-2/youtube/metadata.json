@@ -1,0 +1,94 @@
+{
+  "title": "India's Big Magnet Plant Came Last. Why?",
+  "title_history": [
+    {
+      "date": "2026-12-27",
+      "title": "India's Big Magnet Plant Came Last. Why?",
+      "why": "finalised by Claude with Gemini under the owner's delegation of 27 DEC"
+    }
+  ],
+  "thumbnails": {
+    "main": "assets/thumbs_final/last-in-line.jpg",
+    "challengers": [
+      "assets/thumbs_final/wheres-the-rest.jpg",
+      "assets/thumbs_final/none-left.jpg"
+    ],
+    "sources": "made by Gemini at the plan, mark removed; the film itself has no AI image"
+  },
+  "description": "India's first big rare earth magnet plant stands near Hyderabad, built by a family that started with a granite quarry. Then the government chose five companies for five new plants, and that family came fifth. Last.\n\nWe follow the magnet from the fan above your head to the furnace, fill five pans with the powder each winner gets, and open the government's own paper to see why building first did not count. Then the hard question: would you pay more for the Hyderabad box?\n\nIllustrations are marked; what is reported or claimed is said to be.\n\n0:00 First to build, last in line\n0:48 The magnet in your fan\n1:51 A family that cuts stone\n2:29 The contest\n3:34 Who gets the powder\n4:45 Why ask for so much?\n5:05 Inside the furnace\n6:01 The front of the line\n6:40 A quarter of the powder\n7:29 Which box do you buy?\n8:23 Two pieces of paper",
+  "chapters": [
+    {
+      "t": "0:00",
+      "name": "First to build, last in line"
+    },
+    {
+      "t": "0:48",
+      "name": "The magnet in your fan"
+    },
+    {
+      "t": "1:51",
+      "name": "A family that cuts stone"
+    },
+    {
+      "t": "2:29",
+      "name": "The contest"
+    },
+    {
+      "t": "3:34",
+      "name": "Who gets the powder"
+    },
+    {
+      "t": "4:45",
+      "name": "Why ask for so much?"
+    },
+    {
+      "t": "5:05",
+      "name": "Inside the furnace"
+    },
+    {
+      "t": "6:01",
+      "name": "The front of the line"
+    },
+    {
+      "t": "6:40",
+      "name": "A quarter of the powder"
+    },
+    {
+      "t": "7:29",
+      "name": "Which box do you buy?"
+    },
+    {
+      "t": "8:23",
+      "name": "Two pieces of paper"
+    }
+  ],
+  "playlist": {
+    "id": "PLYqsLgsTPCfg",
+    "title": "Practical India | Hard Truths, Simply Explained"
+  },
+  "slot_ist": "11:00 AM IST, alone in the feed, once navy-minesweeper has peaked (PLAYBOOK 15.4)",
+  "monetisation": "arrives Off: the owner turns it On before the slot, with mid-roll ads at chapter breaks (the film is 9:21; PLAYBOOK 15.4)",
+  "category_id": "28",
+  "default_language": "en",
+  "default_audio_language": "en",
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "tags": [
+    "rare earth magnet",
+    "rare earth",
+    "India rare earth",
+    "neodymium magnet",
+    "NdFeB",
+    "Hyderabad magnet plant",
+    "Midwest Advanced Materials",
+    "IREL",
+    "Bajaj Chetak",
+    "BLDC fan",
+    "India's Missing Parts",
+    "Be Practical with Kishore"
+  ],
+  "captions": "youtube/captions.en.srt",
+  "end_screen": "our first rare earth magnet film (\"India Has 7M Tons of Rare Earths. Why Can't We Make Magnets?\"), then the playlist; set in Studio (the API cannot)",
+  "pinned_comment": "Thank you for staying till the end.\n\nYou might ask me, Kishore, why not make motors without this magnet at all? People are trying. Ola Electric says government tests found its ferrite motor, with no rare earths, matched rare earth motors in net power. But ferrite is a weaker magnet, so where size and weight matter, the silver one is hard to replace.\n\nOne fact to keep: the plant near Hyderabad runs with sixty people, and its first sales are due in January.\n\nIf you buy motors or magnets for your work, tell me honestly: would you pay up to thirty percent more for the Indian box? And for how long?\n\nWhen somebody pays for that first box, we will come back and tell you. Subscribe, and be here for it.",
+  "pinned_reply": "The sources for this film:\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2349783\nhttps://heavyindustries.gov.in/sites/default/files/2026-03/rfprepm.pdf\nhttps://therida.in/business/indias-rare-earth-magnet-industry-begins-in-hyderabad-can-it-compete-with-china/article12480246315.rida\nhttps://menafn.com/1112063977/Renew-Coal-India-Seek-Lower-Incentives-Under-Centres-%E2%82%B97280-Crore-Rare-Earth-Magnet-Scheme\nhttps://www.autocarpro.in/analysis-report/bajaj-chetak-production-plunges-by-47-in-july-due-to-shortage-of-rare-earth-magnets-128069\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2248182\nhttps://www.energy.gov/sites/default/files/2022-02/Neodymium%20Magnets%20Supply%20Chain%20Report%20-%20Final.pdf\nhttps://nsearchives.nseindia.com/corporate/OLAELECTRIC_06102025113710_Intimation_Press_Release_OEM_Signed.pdf"
+}
