@@ -45,8 +45,15 @@
  "ol_motor": 2.8,
  "ol_work": 2.717,
  "qi_blocks": 3.3,
+ "rk_fan": 3.35,
+ "si_fan": 3.5,
+ "si_slow": 3.0,
  "st_fan": 4.8,
  "st_fan2": 4.8,
  "st_saw": 4.8,
- "st_saw2": 4.8
+ "st_saw2": 4.8,
+ "tc_night": 4.0,
+ "tc_press": 4.4,
+ "tg_fan": 3.383,
+ "tg_remote": 2.883
 }

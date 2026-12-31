@@ -6,6 +6,7 @@ import {Clip, Credit, Honesty, Photo, type Grade} from '../parts/kit';
 const CR: Record<string, string> = {
 	cn_: 'VIDEO: CNBC-TV18', dd_: 'VIDEO: DD NEWS TELANGANA', ff_: 'VIDEO: CIRCUIT DIGEST · VERSA DRIVES, COIMBATORE', ol_: 'VIDEO: OLA ELECTRIC', qi_: 'VIDEO: QIANYI LUO',
 	ck_: 'VIDEO: CHETAK', ir_: 'VIDEO: DEPARTMENT OF ATOMIC ENERGY', nm_: 'VIDEO: THE NEWS MINUTE', bm_: 'VIDEO: BMAG', hq_: 'VIDEO: HQ MAGNET',
+	tg_: 'VIDEO: TECH GUIDE', tc_: 'VIDEO: TECH COUNSEL', si_: 'VIDEO: SAI INFOTECH', rk_: 'VIDEO: RK MIX ENTERTAINMENT',
 };
 export const ILL = 'OUR ILLUSTRATION';
 export const ILLV = 'ILLUSTRATIVE FOOTAGE';

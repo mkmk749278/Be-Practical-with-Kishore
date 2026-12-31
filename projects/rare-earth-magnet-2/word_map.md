@@ -3,10 +3,10 @@ Film time from `vo/timing_film.json`; made from `remotion/src/scenes/film.tsx` w
 
 | # | Film time | s | S | Picture |
 |---|---|---|---|---|
-| 0 | 0:00.0 | 2.30 | 1 | `st_fan` Pixabay: a ceiling fan |
+| 0 | 0:00.0 | 2.30 | 1 | `tg_remote` Tech Guide: a BLDC fan running, its remote in the hand |
 | 1 | 0:02.3 | 3.43 | 2 | `ff_hand` Circuit Digest: magnets going into a fan rotor, Versa Drives, Coimbatore |
 | 2 | 0:05.7 | 2.17 | 3 | `view_18` our table, still view with a slow move |
-| 3 | 0:07.9 | 3.88 | 4 | `st_fan2` Pixabay: a ceiling fan, closer |
+| 3 | 0:07.9 | 3.88 | 4 | `tc_press` Tech Counsel: a thumb on a BLDC fan's remote |
 | 4 | 0:11.8 | 2.12 | 5 | `qi_blocks` Qianyi Luo: magnet blocks on a bench, a factory in China |
 | 5 | 0:13.9 | 4.48 | 6 | `cn_bldg` CNBC-TV18: the magnet plant near Hyderabad, outside |
 | 6 | 0:18.4 | 3.32 | 6 | `cn_hall` CNBC-TV18: the plant hall with its furnaces |
@@ -16,7 +16,7 @@ Film time from `vo/timing_film.json`; made from `remotion/src/scenes/film.tsx` w
 | 10 | 0:33.4 | 4.02 | 11 | `view_22` our table, still view with a slow move |
 | 11 | 0:37.5 | 3.22 | 12 | `view_24` our table, still view with a slow move |
 | 12 | 0:40.7 | 3.15 | 13 | `cn_tower` CNBC-TV18: the plant building |
-| 13 | 0:43.8 | 2.62 | 14 | `st_fan` Pixabay: a ceiling fan |
+| 13 | 0:43.8 | 2.62 | 14 | `si_fan` SAI INFOTECH: a BLDC fan running in a showroom |
 | 14 | 0:46.4 | 2.33 | 14 | `ck_front` Chetak: the finished front |
 | 15 | 0:48.8 | 4.10 | 15 | `speaker.jpg` Wikimedia Commons: the back of a loudspeaker |
 | 16 | 0:52.9 | 1.38 | 16 | `view_9` our table, still view with a slow move |
@@ -26,7 +26,7 @@ Film time from `vo/timing_film.json`; made from `remotion/src/scenes/film.tsx` w
 | 20 | 1:03.1 | 2.82 | 19 | `ff_rotor` Circuit Digest: magnets going into a fan rotor, Versa Drives, Coimbatore |
 | 21 | 1:06.0 | 1.92 | 19 | `ck_side` Chetak: a finished scooter leaves the line |
 | 22 | 1:07.9 | 2.53 | 20 | `view_13` our table, still view with a slow move |
-| 23 | 1:10.4 | 5.80 | 21 | `st_fan2` Pixabay: a ceiling fan, closer |
+| 23 | 1:10.4 | 5.80 | 21 | `rk_fan` RK Mix: a BLDC fan running, then `tg_fan` Tech Guide at "nearly" |
 | 24 | 1:16.2 | 4.43 | 22 | `ck_out` Chetak: a finished scooter comes towards us |
 | 25 | 1:20.7 | 5.67 | 24 | `ck_hall` Chetak: the scooter plant |
 | 26 | 1:26.3 | 1.97 | 26 | `view_12` our table, still view with a slow move |
@@ -74,7 +74,7 @@ Film time from `vo/timing_film.json`; made from `remotion/src/scenes/film.tsx` w
 | 68 | 3:45.2 | 1.33 | 69 | `view_19` our table, still view with a slow move |
 | 69 | 3:46.5 | 1.28 | 70 | `view_19` our table, still view with a slow move |
 | 70 | 3:47.8 | 2.40 | 71 | `view_1` our table, still view with a slow move |
-| 71 | 3:50.2 | 1.17 | 72 | `st_fan` Pixabay: a ceiling fan |
+| 71 | 3:50.2 | 1.17 | 72 | `si_slow` SAI INFOTECH: a BLDC fan turning slowly |
 | 72 | 3:51.3 | 2.22 | 72 | `ck_side` Chetak: a finished scooter leaves the line |
 | 73 | 3:53.6 | 1.50 | 73 | `nm_sea` The News Minute: the coast at Alappad, Kerala |
 | 74 | 3:55.1 | 3.53 | 74 | `ir_gate` DAE film: IREL magnet facility gate, Visakhapatnam |
@@ -152,7 +152,7 @@ Film time from `vo/timing_film.json`; made from `remotion/src/scenes/film.tsx` w
 | 146 | 8:44.1 | 4.90 | 161 | `well` chalk on slate: the village well |
 | 147 | 8:49.0 | 3.95 | 162 | `view_12` our table, still view with a slow move |
 | 148 | 8:53.0 | 10.03 | 163 | `list` the list of India's missing parts |
-| 149 | 9:03.0 | 3.32 | 166 | `st_fan` Pixabay: a ceiling fan |
+| 149 | 9:03.0 | 3.32 | 166 | `tc_night` Tech Counsel: a BLDC fan in a warm-lit room |
 | 150 | 9:06.3 | 1.78 | 166 | `dd_hall` DD News Telangana: people round the machines, inauguration day |
 | 151 | 9:08.1 | 4.68 | 166 | `view_18` our table, still view with a slow move |
 | 152 | 9:12.8 | 8.07 | 167 | `view_24` our table, still view with a slow move |
