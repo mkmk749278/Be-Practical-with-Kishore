@@ -748,7 +748,7 @@ look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets
 - When no real footage exists, **draw what the words say**, never a related filler picture.
 - **The picture is the exact kind of thing the words mean, not its family.** Say what marks it out, then look for that
   mark in the frame (a fan with a remote is a BLDC fan: modern body, remote in the hand). *Why:* the magnet film's 4K
-  showed an old regulator fan six times while the voice spoke of remote fans; four reviews by us and Gemini passed it as
+  showed an old regulator fan six times while the voice spoke of remote fans; our own reviews and Gemini's passed it as
   "a ceiling fan", and the owner caught it (31 DEC 2026).
 - Planned in `word_map.md` (sentence → base shot → word cutaways → idea level), audited by the shot-word audit and the
   sentence pass (§13.1). *Why:* "Pimpri 1954" once sat over a British lab drawing in a master that passed every
