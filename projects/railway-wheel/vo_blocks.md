@@ -1,6 +1,6 @@
 # Recording file: We Built Vande Bharat. Why Import Its Wheels?
 
-1487 words · 1 blocks · about 10–10 minutes at 145–155 words a minute.
+1508 words · 1 blocks · about 10–10 minutes at 145–155 words a minute.
 
 **Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/whl_bNN.mp3` (NN = block number).
 
@@ -96,9 +96,9 @@ Wait. Didn't anybody see this coming?
 
 Somebody did. Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.
 
-Would you like to guess when its first wheels left? October, twenty twenty-two. Nine years later. And nearly eight months after the war had begun.
+Would you like to guess how long that took? In December, twenty twenty-one, the first truck left, with fifty-one wheels for engines. And the first wheels for coaches? October, twenty twenty-two. Nine years after the agreement. And nearly eight months after the war had begun.
 
-It's like buying the umbrella after you've reached home, wet.
+It's like the umbrella that arrives after you've reached home, wet.
 
 Still, the umbrella did come. And it got bigger. In one year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
@@ -138,7 +138,7 @@ This is Be Practical with Kishore. Stay practical.
 
 ## Recording blocks (tap to copy)
 
-### Block 1 of 1 · 8149 characters · save as `voice/whl_b01.mp3`
+### Block 1 of 1 · 8284 characters · save as `voice/whl_b01.mp3`
 
 ```
 You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour. India built this train. But its first wheels came from abroad.
@@ -231,9 +231,9 @@ Wait. Didn't anybody see this coming?
 
 Somebody did. Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.
 
-Would you like to guess when its first wheels left? October, twenty twenty-two. Nine years later. And nearly eight months after the war had begun.
+Would you like to guess how long that took? In December, twenty twenty-one, the first truck left, with fifty-one wheels for engines. And the first wheels for coaches? October, twenty twenty-two. Nine years after the agreement. And nearly eight months after the war had begun.
 
-It's like buying the umbrella after you've reached home, wet.
+It's like the umbrella that arrives after you've reached home, wet.
 
 Still, the umbrella did come. And it got bigger. In one year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
