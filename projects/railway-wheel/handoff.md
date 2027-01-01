@@ -59,3 +59,5 @@ topic filter) pushed.
    wheel from Ukraine (W13, W25) → the Chennai team built the train (W24) → "India makes two lakh wheels a year. Not
    this one." Promise check, then the rest (trial shape §5.1a; Mani's words as quotes, never his voice).
 5. Then Gemini `narration-review` + `fact-check` in one request → the owner approves the narration → recording blocks.
+
+- **1 JAN ~10:35 PM IST, the owner, going to sleep:** "Don't stop any work, both of you continue. I give the audio file in the morning. You complete everything, finalise, collect everything you wanted. Concentrate more on narration. We need more angles to review narration: what we are trying to convey, is it simple and the best way, flow, in every aspect." So: Claude finalises plan, title and narration tonight; he records in the morning. Cut, 4K and upload stay his gates.

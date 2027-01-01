@@ -2,7 +2,10 @@
 
 **Why now:** the Chennai plant started commercial production today (W31). The film moves from "300 trial wheels" to "it has begun: will your train run on it?"
 
-**Title (45 characters; fit check 5 of 6):** `India Built Vande Bharat. Why Not Its Wheels?`
+**FINAL, 1 JAN night (the owner left it to Claude): title `We Built Vande Bharat. Why Import Its Wheels?`** (45 characters, fit check 5 of 6). "Why Not Its Wheels?" was dropped: PTI, JUL 2026, says Raebareli and Durgapur now make some (W46), so it could be untrue.
+**The answer of the film:** nobody builds a plant for 256 wheels; the railways' promise to buy 80,000 a year did it. Idli (poured) and chapati (pressed) carry the engineering. The one-family frame became "your seat" at the start and "look down at the wheels" at the end. Below is the evening's first version.
+
+**First title:** `India Built Vande Bharat. Why Not Its Wheels?`
 - v2's "India Makes 2 Lakh Train Wheels. Not These." hides the subject behind "These", like "Not This Part" (392 views).
 - Second choice: `Vande Bharat Is Indian. Why Not Its Wheels?`
 - **Gate before recording:** a primary source for where the wheels under today's running trains came from. Ukraine is sourced for the first ones (W13, W25). The 39,000 Chinese wheels were NOT for Vande Bharat (W33). If Indian wheels already run under it, the title changes.
