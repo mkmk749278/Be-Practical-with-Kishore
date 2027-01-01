@@ -16,6 +16,9 @@ Files: Drive `English/railway-wheel/footage/`. All are standard YouTube licence:
 | 04_F_ZrMTEvWd8 | Beautiful pressing footage, but a copy of somebody else's film | **do not use**; find the original (SMS group) |
 | 05_OAbVuBdy_eU | borrowed still photos | **do not use** |
 | 02_d7gdUtFvmtc | first Raebareli wheel, upright phone video with a black surround | reserve |
+| 01_QtFbi9Efizs | Durgapur wheel shop, real, but upright, with coloured text and a subscribe sticker over it | crop the middle, 2 to 3 s at most; look for better |
+| 04_-bf64Td_v4o | SMS group: superb close-ups of glowing steel being pressed and rolled, small corner mark; not wheels throughout, not India | texture under "pressed and rolled", labelled ILLUSTRATIVE FOOTAGE |
+| 02_l6kQjQaKdIo | SMS group: giant rings in China, captions | not needed |
+| 03_MGt1QlBMFTI | ANI copy of the ministry's Bengaluru film | same as 01_qmeCVrhBn5M, use that one |
 
-Failed on the phone: QtFbi9Efizs (Durgapur wheel shop), l6kQjQaKdIo (SMS), MGt1QlBMFTI (ANI): queued again.
-Still missing: Durgapur, the Chennai plant today, the Ukraine to Romania trucks and the plane, a crowded station with a Vande Bharat arriving.
+Still missing: a clean Durgapur clip, the Chennai plant today, the Ukraine to Romania trucks and the plane, a crowded station with a Vande Bharat arriving.

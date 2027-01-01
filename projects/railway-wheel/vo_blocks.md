@@ -1,6 +1,6 @@
 # Recording file: We Built Vande Bharat. Why Foreign Wheels?
 
-1551 words · 1 blocks · about 10–11 minutes at 145–155 words a minute.
+1557 words · 1 blocks · about 10–11 minutes at 145–155 words a minute.
 
 **Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/whl_bNN.mp3` (NN = block number).
 
@@ -100,7 +100,7 @@ Would you like to guess how long that took? In December, twenty twenty-one, the 
 
 It's like the umbrella that arrives after you've reached home, wet.
 
-Still, you did get your umbrella. And it got bigger. In one year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
+Still, you did get your umbrella. And in twenty twenty-four, the railways took over the plant themselves. That year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
 And now the good news, which you may not have heard. In June, twenty twenty-five, Durgapur sent out the first Vande Bharat wheels ever made in India. By the end of November last year, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can tell him that it does.
 
@@ -138,7 +138,7 @@ This is Be Practical with Kishore. Stay practical.
 
 ## Recording blocks (tap to copy)
 
-### Block 1 of 1 · 8520 characters · save as `voice/whl_b01.mp3`
+### Block 1 of 1 · 8571 characters · save as `voice/whl_b01.mp3`
 
 ```
 You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour. India built this train. But its first wheels came from abroad.
@@ -235,7 +235,7 @@ Would you like to guess how long that took? In December, twenty twenty-one, the 
 
 It's like the umbrella that arrives after you've reached home, wet.
 
-Still, you did get your umbrella. And it got bigger. In one year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
+Still, you did get your umbrella. And in twenty twenty-four, the railways took over the plant themselves. That year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
 And now the good news, which you may not have heard. In June, twenty twenty-five, Durgapur sent out the first Vande Bharat wheels ever made in India. By the end of November last year, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can tell him that it does.
 
