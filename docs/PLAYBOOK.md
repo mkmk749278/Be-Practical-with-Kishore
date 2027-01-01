@@ -457,6 +457,11 @@ Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixe
   *Why:* the owner, as a fresh listener, left the magnet film's 720p cut in between: "I just don't know what you are actually talking". It said "fifth" at 0:19 and explained the ranking at 3:20, called the magnet "this little block", and took five side trips first.
   The listener panels had passed it at the script. **So the panel's first test is retelling:** a listener who knows nothing hears each part once and says in one line what it's about, why he is told it and whether he stays; at the end he tells the whole story in four sentences.
   A retelling that fails sends the script back, whatever the scores, before anything is recorded or built. A known failure (the magnet's v5) goes through as the control: a panel that passes it is too kind.
+  - **No sideways step before 1:00 either (30 DEC 2026):** the title's question stays on screen and in the voice to 1:00;
+    "why it matters to you" is one line inside it, not a new scene. *Why:* the minesweeper film asked "Where's the
+    ship?" at 0:23, then left it for cooking gas and Hormuz news from 0:25; it went from 69% kept at 0:31 to 43% at 0:49
+    (−26 points; Tejas radar −14 and Kaveri −12 over the same seconds). One film, first-day data, 70% of its views on
+    TV: recheck at 7 days.
 - **The promise check** (on the opening, before the rest is written; result at the top of `narration.md`): (1) from the
   title, thumbnail concept and sentence 1 alone, does a stranger know they clicked the right film? (2) is sentence 1
   inside a moment, not a topic statement? (3) does the first frame show the thumbnail's subject? (4) paradox at
