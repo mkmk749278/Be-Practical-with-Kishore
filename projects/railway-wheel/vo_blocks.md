@@ -1,6 +1,6 @@
 # Recording file: We Built Vande Bharat. Why Foreign Wheels?
 
-1572 words · 1 blocks · about 10–11 minutes at 145–155 words a minute.
+1543 words · 1 blocks · about 10–11 minutes at 145–155 words a minute.
 
 **Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/whl_bNN.mp3` (NN = block number).
 
@@ -84,37 +84,37 @@ Can you see it? Train wheels, going by truck and by plane, to reach a train.
 
 You'll be glad to know they got here. But the train's trial runs had been pushed back by months.
 
-And the trouble didn't stop at Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
+And the trouble didn't stop at Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Because of the war, it couldn't supply.
 
 So India turned to China, for thirty-nine thousand wheels.
 
 Even after that, the foreign bill kept climbing. In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.
 
-Put those pieces together. India was good at pouring wheels, but fast trains needed pressed ones. We bought most of those abroad, and then a war choked the supply.
+So we could pour our own wheels, but we still had to buy the pressed ones.
 
 Wait. Didn't anybody see this coming?
 
 Somebody did. Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.
 
-Would you like to guess how long that took? In December, twenty twenty-one, the first truck left, with fifty-one wheels for engines. And the first wheels for coaches? October, twenty twenty-two. Nine years after the agreement. And nearly eight months after the war had begun.
+Would you like to guess how long that took? The first truck, with wheels for engines, left in December, twenty twenty-one. And the first wheels for your coaches? October, twenty twenty-two. Nine years after the agreement, and months after the war had begun.
 
 It's like the umbrella that arrives after you've reached home, wet.
 
 Still, you did get your umbrella. And in twenty twenty-four, the railways took over the plant themselves. That year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
-Better still, Durgapur stepped up too, and you may not have heard this. In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India. By the end of last November, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can say it already does.
+Better still, Durgapur stepped up too, and you may not have heard this. In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India. By the end of November, twenty twenty-six, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can say it already does.
 
-But before you relax, it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
+But before you relax, it's not enough yet. That same year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
 
-So fewer wheels came out, and the railways went back and imported more.
+So fewer wheels came out. And the railways went back and imported more.
 
-Two small stoves aren't enough for a growing house. One breaks down, and your dinner is late. You need a bigger kitchen.
+Two plants just weren't enough. India needed one more, and a big one.
 
 That brings us to the first of January, twenty twenty-seven. Near Chennai, a new plant announced that it has started commercial production.
 
 It's built to make two lakh twenty-eight thousand pressed wheels a year. The railways had expected to need about two lakh a year by now.
 
-Why would two private companies build something that big? What gave them the courage?
+Why would two private companies build something that big? Would you put your money into it?
 
 Go back to that number. Two hundred and fifty-six.
 
@@ -124,9 +124,9 @@ And I think that's the real answer to our question. India had the steel, and it 
 
 So should we celebrate? A little. A plant that can make two lakh wheels hasn't made them yet.
 
-The railways had been expecting its wheels from last August. But in November, it had made just three hundred trial wheels, and they were still being checked. Before April, the company hopes to supply twenty thousand or more.
+The railways had been expecting its wheels from last August. But in November, it had made just three hundred trial wheels, and they were still being checked.
 
-So keep your eyes on one simple thing. The first report of a wheel from that Chennai plant, running under a train with people in it.
+So if you want to know whether it's working, watch for one simple thing. The first report of a wheel from that Chennai plant, running under a train with people in it.
 
 Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel. Subscribe, and when that wheel starts turning, we'll tell you.
 
@@ -138,7 +138,7 @@ This is Be Practical with Kishore. Stay practical.
 
 ## Recording blocks (tap to copy)
 
-### Block 1 of 1 · 8679 characters · save as `voice/whl_b01.mp3`
+### Block 1 of 1 · 8495 characters · save as `voice/whl_b01.mp3`
 
 ```
 You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour. India built this train. But its first wheels came from abroad.
@@ -219,37 +219,37 @@ Can you see it? Train wheels, going by truck and by plane, to reach a train.
 
 You'll be glad to know they got here. But the train's trial runs had been pushed back by months.
 
-And the trouble didn't stop at Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
+And the trouble didn't stop at Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Because of the war, it couldn't supply.
 
 So India turned to China, for thirty-nine thousand wheels.
 
 Even after that, the foreign bill kept climbing. In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.
 
-Put those pieces together. India was good at pouring wheels, but fast trains needed pressed ones. We bought most of those abroad, and then a war choked the supply.
+So we could pour our own wheels, but we still had to buy the pressed ones.
 
 Wait. Didn't anybody see this coming?
 
 Somebody did. Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.
 
-Would you like to guess how long that took? In December, twenty twenty-one, the first truck left, with fifty-one wheels for engines. And the first wheels for coaches? October, twenty twenty-two. Nine years after the agreement. And nearly eight months after the war had begun.
+Would you like to guess how long that took? The first truck, with wheels for engines, left in December, twenty twenty-one. And the first wheels for your coaches? October, twenty twenty-two. Nine years after the agreement, and months after the war had begun.
 
 It's like the umbrella that arrives after you've reached home, wet.
 
 Still, you did get your umbrella. And in twenty twenty-four, the railways took over the plant themselves. That year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
-Better still, Durgapur stepped up too, and you may not have heard this. In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India. By the end of last November, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can say it already does.
+Better still, Durgapur stepped up too, and you may not have heard this. In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India. By the end of November, twenty twenty-six, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can say it already does.
 
-But before you relax, it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
+But before you relax, it's not enough yet. That same year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
 
-So fewer wheels came out, and the railways went back and imported more.
+So fewer wheels came out. And the railways went back and imported more.
 
-Two small stoves aren't enough for a growing house. One breaks down, and your dinner is late. You need a bigger kitchen.
+Two plants just weren't enough. India needed one more, and a big one.
 
 That brings us to the first of January, twenty twenty-seven. Near Chennai, a new plant announced that it has started commercial production.
 
 It's built to make two lakh twenty-eight thousand pressed wheels a year. The railways had expected to need about two lakh a year by now.
 
-Why would two private companies build something that big? What gave them the courage?
+Why would two private companies build something that big? Would you put your money into it?
 
 Go back to that number. Two hundred and fifty-six.
 
@@ -259,9 +259,9 @@ And I think that's the real answer to our question. India had the steel, and it 
 
 So should we celebrate? A little. A plant that can make two lakh wheels hasn't made them yet.
 
-The railways had been expecting its wheels from last August. But in November, it had made just three hundred trial wheels, and they were still being checked. Before April, the company hopes to supply twenty thousand or more.
+The railways had been expecting its wheels from last August. But in November, it had made just three hundred trial wheels, and they were still being checked.
 
-So keep your eyes on one simple thing. The first report of a wheel from that Chennai plant, running under a train with people in it.
+So if you want to know whether it's working, watch for one simple thing. The first report of a wheel from that Chennai plant, running under a train with people in it.
 
 Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel. Subscribe, and when that wheel starts turning, we'll tell you.
 

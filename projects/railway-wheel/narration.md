@@ -1,5 +1,5 @@
-# Railway wheel: narration v1 (1 JAN 2027, night)
-Text: `vo.txt`. Facts: `claims.csv` (gate passed). Reviews asked from Gemini: the viewer loop and eight more angles.
+# Railway wheel: narration v3, LOCKED (2 JAN 2027, 12:45 AM IST)
+Text: `vo.txt`. Facts: `claims.csv` (gate passed). Reviewed by Gemini twice (`review/gemini_narration-review_v1.md`, `_v2.md`, with our checks): six listeners and eight angles, then a check of the middle.
 
 ## What we want to convey
 India could always make wheels, and it built the train. But nobody builds a pressed-wheel plant until somebody promises
@@ -19,7 +19,7 @@ to keep buying. That promise has been made, and the first plant from it has just
 | The officer's chair | why not try ours faster? | no proof; would you sign? |
 | 256 wheels | why didn't Durgapur make them? | too few for anyone to care |
 | The war | what if the seller can't send? | trucks to Romania, a plane to Chennai |
-| The umbrella | didn't anyone see it? | agreed 2013, first wheels October 2022 |
+| The umbrella | didn't anyone see it? | agreed 2013, first coach wheels October 2022 |
 | Near Chennai | what changed? | a promise to keep buying |
 | The pencil | is it solved? | not yet; what to watch for |
 

@@ -1,6 +1,14 @@
 # Handoff · railway-wheel (started 5 DEC 2026)
 
-## CONTINUE HERE (1 JAN 2027, late evening IST)
+## CONTINUE HERE (2 JAN 2027, 12:45 AM IST)
+
+**Narration v3 is LOCKED** (`vo.txt`; the owner left it to Claude and Gemini, 1 JAN night). **WAITING: his recording**, from `vo_blocks.md`, one block, file `whl_b01.mp3`.
+Title: **We Built Vande Bharat. Why Foreign Wheels?** Thumbnails: MADE WHERE? (main), SAME WHEEL?, ₹900 CR? (`rw_03_v2_clean.jpg`).
+Next: take check, enhance on Modal, Gemini `audio-audit`; word map; storyboard (the notebook with 256, hands with idli and chapati, the coin). Then the 720p cut: his gate.
+Footage still missing: `research/footage_log.md`, last line. Interview transcripts: the phone retries them itself.
+Before the render: fresh facts on W31 and W50 (railway approval, first delivery).
+
+### Earlier tonight
 
 **1 JAN, 11:35 PM IST:** Gemini's second opinion is in and checked (`review/gemini_second-opinion_check.md`). Title now **We Built Vande Bharat. Why Foreign Wheels?**;
 SAIL's 4,720 Vande Bharat wheels are in the script. The narration review still runs on the first text, so **apply its edits by hand to the newer `vo.txt`, never copy its
@@ -12,9 +20,6 @@ carried two Gemini marks). Footage: `research/footage_log.md`.
 fallback only: **do not send it to the owner until the reviews are in, or it is morning.** Footage: 17 videos and 2 transcripts queued on the phone. Two
 jobs queued in the same minute overwrite each other (same file name): wait a minute between them. Before the render, open W35 and W46 in full.
 **Un-parked: picked as the next film** (owner, 1 JAN: "Pick the best content and topic"; why: `projects/channel-research/2027-01-01/report.md`). Plan v3 is at the top of `plan.md`.
-1. **WAITING: the owner on the new title, the changed story and the "₹900 CR?" thumbnail.**
-2. Open first: who made the wheels under today's running Vande Bharats (the title rests on it), W31 BSE filing, W35 (ThePrint, on the phone), W33 Lok Sabha reply, W30, W15.
-3. Gemini `second-opinion` on plan v3, then footage (`review/gemini_media-scout.md`, check licences), then the opening.
 - 1 JAN ~10:30 PM IST: Gemini `research` (Deep Research, 12 questions) sent too, PR #91; both answers are pulled and checked by the session, never by the owner.
 4. Release 11:00 AM IST, alone, once the magnet film has peaked.
 
