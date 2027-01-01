@@ -1,5 +1,12 @@
 # Handoff · railway-wheel (started 5 DEC 2026)
 
+## CONTINUE HERE (1 JAN 2027, late evening IST)
+**Un-parked: picked as the next film** (owner, 1 JAN: "Pick the best content and topic"; why: `projects/channel-research/2027-01-01/report.md`). Plan v3 is at the top of `plan.md`.
+1. **WAITING: the owner on the new title, the changed story and the "₹900 CR?" thumbnail.**
+2. Open first: who made the wheels under today's running Vande Bharats (the title rests on it), W31 BSE filing, W35 (ThePrint, on the phone), W33 Lok Sabha reply, W30, W15.
+3. Gemini `second-opinion` on plan v3, then footage (`review/gemini_media-scout.md`, check licences), then the opening.
+4. Release 11:00 AM IST, alone, once the magnet film has peaked.
+
 **PARKED (owner, 5 DEC, ~9 PM IST):** defence films first until 1,000 subscribers (PLAYBOOK §1.4). Plan v2 stays
 approved; the Gemini media-scout reply is saved but not checked or queued. Resume from "Next" below after the goal.
 

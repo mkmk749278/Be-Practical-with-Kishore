@@ -104,6 +104,7 @@ and what they did better this week, and one upgrade for today.
   only proven reach; viewers leave at 0:18–0:28 when we step back into history; a film peaks on day 1–3, a dud is
   spent by day 4–5; morning slot, alone in the feed; ads and Shorts pollute the signal.
 - **Claude's notes (newest first):**
+  - 1 JAN ~10:30 PM IST: owner: "We are not performing that much why? Pick the best content and topic". Next film: railway-wheel (ACTING, plan v3 waits for him): the Chennai forged-wheel plant started commercial production today; Vande Bharat films by small channels have a middle of 31K views. Why we are smaller: the last films are hardly shared (radar 1, minesweeper 0 shares; medicines 127). rare-earth-magnet-2 WATCHING: 1,094 views after a day, next look 3 JAN. Channel 1,070 subscribers, 2,81,512 views. Lead for Gemini: who made the wheels under the Vande Bharats running today?
   - 31 DEC ~3:40 PM IST: rare-earth-magnet-2 released, `rliMVXIgkXA`, "India's Big Magnet Plant Came Last. Why?" (owner: "make public now"). WATCHING: 24 h look 1 JAN, 7 d 7 JAN, 28 d 28 JAN.
   - 27 DEC ~10:20 AM IST, owner's decision: navy-minesweeper goes to 4K with refinements (ACTING; his approval of the 4K before upload). tejas-radar WATCHING: 10,003 views on day 4, first minute kept 57%, but only 0.7 subscribers
     per 1,000 views; its wave is falling. Electronics (`PI_OkQncOpg`) 383 views on day 8: DONE, no second wave. Channel 1,050 subscribers, 270,719 views.
@@ -140,6 +141,7 @@ and what they did better this week, and one upgrade for today.
   - 23 DEC ~11:05 PM IST (Comments): first 2 comments on the Tejas radar film answered. One blames late engines and no spare test jet, the other says "PPT, design, make, fail, buy abroad". Lead: viewers argue about who is to blame more than about the radar itself.
   - 24 DEC ~7:05 AM IST (Comments): 7 more comments on the Tejas radar film, 4 replies. One viewer says HAL must know Uttam failed and keeps it quiet, and lists every foreign part in the Tejas. Another mixed up the "shield" (jamming electronics) with the radome. Lead: a short on which Tejas parts turned Indian (wing actuators, radome in trials) would answer the parts list we now get on 2 films.
   - 24 DEC ~7:15 PM IST (Comments): 1 new comment on the Tejas radar film ("Fake news. Stop lying! Bharat built the best radar"), answered with the 2025 HAL decision. Lead: a viewer can read the title as "India has no radar"; the answer is that Uttam is named for the next 97 jets.
+  - 1 JAN ~2:40 PM IST (Comments): first comment on the magnet film answered. A regular asks why Indian oxide goes to the lowest subsidy bidders and if the help ends (7 years in the tender). Lead: "who gets the oxide, and for how long" is the question viewers take away.
 
 === PROJECT: Margin of Error ===
 - **Now (12 DEC):** 7 subscribers, 4,852 views, 12 videos (last upload 9 DEC); comment replies started 11 DEC.

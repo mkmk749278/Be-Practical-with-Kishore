@@ -100,3 +100,4 @@
 - **RELEASED 31 DEC, about 3:40 PM IST: `rliMVXIgkXA`** (v2). Kishore: "4pm today", then "4k processing done make public now then". Uploaded 3:33 PM, HD and 4K processed, facts looked up again (nothing changed; sales due January 2027).
   Monetisation is On with mid-rolls, ad check finished; end screen saved (Subscribe + `kBSiNkouDUY`, from 9:12): both read back in Studio, 3:50 PM IST.
   **CONTINUE HERE:** the comment (`youtube/metadata.json`) goes out only after his yes (`scripts/yt_upload.py ... --comment rliMVXIgkXA`), he pins it; he adds the two test thumbnails under Experiments; checks at 24 h (1 JAN), 7 d (7 JAN), 28 d (28 JAN) with the bet's result.
+- **About a day after release, 1 JAN ~10:20 PM IST:** 1,094 views, 6 likes, 2 comments (radar 5,746, minesweeper 4,221 at 24 h). Retention not in Analytics yet. Package untouched; look again 3 and 4 JAN.

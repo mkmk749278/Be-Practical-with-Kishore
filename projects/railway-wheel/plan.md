@@ -1,3 +1,36 @@
+# Plan v3 · railway-wheel (1 JAN 2027): changes over the approved v2 below. WAITING for the owner
+
+**Why now:** the Chennai plant started commercial production today (W31). The film moves from "300 trial wheels" to "it has begun: will your train run on it?"
+
+**Title (45 characters; fit check 5 of 6):** `India Built Vande Bharat. Why Not Its Wheels?`
+- v2's "India Makes 2 Lakh Train Wheels. Not These." hides the subject behind "These", like "Not This Part" (392 views).
+- Second choice: `Vande Bharat Is Indian. Why Not Its Wheels?`
+- **Gate before recording:** a primary source for where the wheels under today's running trains came from. Ukraine is sourced for the first ones (W13, W25). The 39,000 Chinese wheels were NOT for Vande Bharat (W33). If Indian wheels already run under it, the title changes.
+
+**Thumbnails:** main "MADE WHERE?" and challenger "SAME WHEEL?" stay. "₹520 CR?" becomes "₹900 CR?", label "IMPORTS, 2024-25" (W32).
+
+**Length:** 10 to 11 minutes (audit, 27 DEC: under 8:00 did not help).
+
+**The bet:** the whole film is told from one family's seats on one night train. Every chapter starts under their floor and comes back to them. Never done here; why: the films people share are about their own home.
+Default it breaks: a new place for every chapter.
+
+**Plain order, one line of story** (owner, 28 DEC: clear before clever):
+| Time | What the viewer learns | Facts |
+|---|---|---|
+| 0:00 | Your family is asleep on a Vande Bharat at 160 km/h. India built this train. The wheels under it came from abroad. Why? | W13, W24, W25, W29 |
+| 0:30 | What a wheel does: up to 8.5 tonnes each, on a patch like a coin (OUR CALCULATION from 17 t an axle) | W29, W30 open |
+| 1:15 | India does make wheels, lakhs of them, by pouring. Fast trains use pressed ones. The difference, shown | W19, W08, W09 |
+| 3:15 | So was pouring a mistake? No: 1984, and Sudhanshu Mani's case for our wheels | W15 open, W24 to W27 |
+| 4:45 | The bill arrives: war, 128 wheels flown to Chennai, ₹900 crore a year, one main supplier | W03, W13, W32 |
+| 6:30 | India learns to press: Durgapur, then Raebareli, 33,515 to 59,301 wheels; then the gas ran short | W34, W35 open |
+| 8:00 | Chennai starts, 1 JAN 2027: 2,28,000 a year on paper; what must happen before one goes under your train | W16, W31 |
+| 9:30 | Back to the family's seat: what to watch for, the saying, the subscribe line, sign-off | |
+Cut from v2: the withheld-verdict ending, the "same year, two rooms" chapter (one line only), bullet-train wheels, the Jammikunta breakdown (fear on a family train, and its wheel's origin is unknown).
+**First minute:** no date card, no place card, no detour; the wheel is named in sentence two.
+**The list:** "Vande Bharat wheel", column "Made, but waiting", until the first Chennai wheels are reported under a train.
+
+---
+
 # Plan v2 · railway-wheel (5 DEC 2026)
 
 **v2 changes (after Gemini's second opinion, `review/gemini_thumbnail.md`, and Sudhanshu Mani's own blog posts):**
