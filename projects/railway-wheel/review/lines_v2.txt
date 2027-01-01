@@ -1,0 +1,129 @@
+N001 | You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour. India built this train. But its first wheels came from abroad.
+N002 | ---
+N003 | Can't India make a train wheel? It can. One factory in Bengaluru made nearly two lakh of them in a single year.
+N004 | ---
+N005 | Now here's the strange part. The man who led the Vande Bharat team had been the chief mechanical engineer of that very factory. His name is Sudhanshu Mani.
+N006 | ---
+N007 | He knew Indian wheels better than you or I ever will. Still, for his own train, he had to buy foreign ones.
+N008 | ---
+N009 | And when India wanted more of these trains, their wheels got stuck in a war.
+N010 | ---
+N011 | So why couldn't we put our own wheels under our own train? And whose wheels will you be riding on next time?
+N012 | ---
+N013 | Look under your seat first. One wheel down there can carry up to eight and a half tonnes. Think of two grown elephants, standing on a single wheel.
+N014 | ---
+N015 | And where that wheel touches the rail, the patch is only about as big as a coin in your pocket.
+N016 | ---
+N017 | Two elephants, on a coin. And at full speed, the wheel goes round about fifteen times every second.
+N018 | ---
+N019 | So this can't be just any round piece of steel. If a small crack starts inside it, every turn pulls at that crack again.
+N020 | ---
+N021 | Now, there are two ways to make such a wheel. And you know both of them from your own kitchen. Idli, and chapati.
+N022 | ---
+N023 | For an idli, you pour batter into a mould, and let it set. That's how Bengaluru makes a wheel. Old wheels are cut up and melted, and the liquid steel is poured into a mould.
+N024 | ---
+N025 | For a chapati, you take a ball of dough, press it, and roll it out. That's the other kind. A red-hot block of solid steel is pressed and rolled, until it becomes a wheel.
+N026 | ---
+N027 | Now pull them apart with your fingers. The idli breaks all at once. The chapati stretches first, and then it tears slowly.
+N028 | ---
+N029 | Steel isn't food, of course. But a government laboratory in Jamshedpur tested steel from both kinds of wheel, and saw something close to that.
+N030 | ---
+N031 | In the poured steel, the crack ran suddenly. In the pressed steel, it tore slowly.
+N032 | ---
+N033 | Which one would you want under your family? The slow one, of course. Slow gives somebody a chance to find the crack.
+N034 | ---
+N035 | Fast passenger trains around the world run on pressed wheels. Mani says that's partly old habit, and not only engineering. Still, that's how the world does it.
+N036 | ---
+N037 | So is the poured wheel a bad wheel? Not at all. Our goods trains run on it. And if you've taken a local train, or the Kolkata Metro, poured wheels may have carried you too.
+N038 | ---
+N039 | Mani says that factory has supplied more than forty lakh wheels, and except for one or two odd cases, not one of them has failed.
+N040 | ---
+N041 | So he asked a bold question. Why not put our poured wheels under faster passenger coaches?
+N042 | ---
+N043 | The railways did try them, but only till a hundred and ten kilometres an hour. To go faster, somebody senior had to say yes. Nobody did. Mani says they didn't have the courage.
+N044 | ---
+N045 | But sit in that officer's chair for a minute. The file is in front of you. Even Mani agrees, there was no proof of poured wheels under passengers at a hundred and twenty or more.
+N046 | ---
+N047 | If you sign, and you're wrong, people could die. Would you sign?
+N048 | ---
+N049 | I'm not sure I could. And that doesn't make the officer a coward.
+N050 | ---
+N051 | So the fast trains needed the chapati kind. And where could you get those in India? For a long time, there was only one kitchen. The steel plant at Durgapur.
+N052 | ---
+N053 | Durgapur made good pressed wheels. Just not enough of them, and not every new type. So the rest came from other countries. Not for a year or two. For more than fifty years.
+N054 | ---
+N055 | Now you can see the wall that Mani's own team ran into.
+N056 | ---
+N057 | They had about eighteen months to build a completely new train. And for the first two trains, they needed only two hundred and fifty-six wheels.
+N058 | ---
+N059 | Keep that number in your head. Two hundred and fifty-six.
+N060 | ---
+N061 | To you and me, that sounds like plenty. To a big wheel maker, it's too small an order to bother with. And Durgapur, he says, couldn't design and deliver a new wheel in a year.
+N062 | ---
+N063 | So they gave the job to a company in Aurangabad, and that company brought the wheels from the Czech Republic.
+N064 | ---
+N065 | The train ran, and you probably saw the pictures. But did you ever wonder who made the wheels?
+N066 | ---
+N067 | That worked for two trains. But by twenty twenty-two, India wanted dozens more. This time, the wheels were ordered from Ukraine. You can see what's coming.
+N068 | ---
+N069 | And in February, the war began.
+N070 | ---
+N071 | In Chennai, the new train was waiting for its wheels. In Ukraine, a hundred and twenty-eight of its wheels were finished, and couldn't get out.
+N072 | ---
+N073 | So how do you take train wheels out of a war? By road. They were loaded on trucks, and driven across the border into Romania. From there, they were put on a plane to Chennai.
+N074 | ---
+N075 | Can you see it? Train wheels, going by truck and by plane, to reach a train.
+N076 | ---
+N077 | You'll be glad to know they got here. But the train's trial runs had been pushed back by months.
+N078 | ---
+N079 | And the trouble didn't stop at Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
+N080 | ---
+N081 | So India turned to China, for thirty-nine thousand wheels.
+N082 | ---
+N083 | Even after that, the foreign bill kept climbing. In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.
+N084 | ---
+N085 | Put those pieces together. India was good at pouring wheels, but fast trains needed pressed ones. We bought most of those abroad, and then a war choked the supply.
+N086 | ---
+N087 | Wait. Didn't anybody see this coming?
+N088 | ---
+N089 | Somebody did. Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.
+N090 | ---
+N091 | Would you like to guess how long that took? In December, twenty twenty-one, the first truck left, with fifty-one wheels for engines. And the first wheels for coaches? October, twenty twenty-two. Nine years after the agreement. And nearly eight months after the war had begun.
+N092 | ---
+N093 | It's like the umbrella that arrives after you've reached home, wet.
+N094 | ---
+N095 | Still, you did get your umbrella. And in twenty twenty-four, the railways took over the plant themselves. That year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
+N096 | ---
+N097 | Better still, Durgapur stepped up too, and you may not have heard this. In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India. By the end of last November, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can say it already does.
+N098 | ---
+N099 | But before you relax, it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
+N100 | ---
+N101 | So fewer wheels came out, and the railways went back and imported more.
+N102 | ---
+N103 | Two small stoves aren't enough for a growing house. One breaks down, and your dinner is late. You need a bigger kitchen.
+N104 | ---
+N105 | That brings us to the first of January, twenty twenty-seven. Near Chennai, a new plant announced that it has started commercial production.
+N106 | ---
+N107 | It's built to make two lakh twenty-eight thousand pressed wheels a year. The railways had expected to need about two lakh a year by now.
+N108 | ---
+N109 | Why would two private companies build something that big? What gave them the courage?
+N110 | ---
+N111 | Go back to that number. Two hundred and fifty-six.
+N112 | ---
+N113 | Would you build a giant plant for two hundred and fifty-six wheels? Nobody would. This time, the railways promised to keep buying. Eighty thousand wheels a year, for twenty years.
+N114 | ---
+N115 | And I think that's the real answer to our question. India had the steel, and it had the engineers. What a wheel plant also needs is a buyer who says, build it, and I'll be there every year.
+N116 | ---
+N117 | So should we celebrate? A little. A plant that can make two lakh wheels hasn't made them yet.
+N118 | ---
+N119 | The railways had been expecting its wheels from last August. But in November, it had made just three hundred trial wheels, and they were still being checked. Before April, the company hopes to supply twenty thousand or more.
+N120 | ---
+N121 | So keep your eyes on one simple thing. The first report of a wheel from that Chennai plant, running under a train with people in it.
+N122 | ---
+N123 | Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel. Subscribe, and when that wheel starts turning, we'll tell you.
+N124 | ---
+N125 | This channel has a running list of what India still has to buy abroad. I'm not crossing out the train wheel today. But I've picked up the pencil.
+N126 | ---
+N127 | And when a Vande Bharat next comes into your station, everybody will look at its beautiful nose. You look down, at the wheels.
+N128 | ---
+N129 | This is Be Practical with Kishore. Stay practical.

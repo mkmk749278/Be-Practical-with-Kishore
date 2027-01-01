@@ -1,6 +1,6 @@
 # Recording file: We Built Vande Bharat. Why Foreign Wheels?
 
-1557 words · 1 blocks · about 10–11 minutes at 145–155 words a minute.
+1572 words · 1 blocks · about 10–11 minutes at 145–155 words a minute.
 
 **Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/whl_bNN.mp3` (NN = block number).
 
@@ -10,7 +10,7 @@ You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour. Ind
 
 Can't India make a train wheel? It can. One factory in Bengaluru made nearly two lakh of them in a single year.
 
-Now here's the strange part. The man who led the team that built Vande Bharat had been the chief mechanical engineer of that very factory. His name is Sudhanshu Mani.
+Now here's the strange part. The man who led the Vande Bharat team had been the chief mechanical engineer of that very factory. His name is Sudhanshu Mani.
 
 He knew Indian wheels better than you or I ever will. Still, for his own train, he had to buy foreign ones.
 
@@ -40,17 +40,17 @@ In the poured steel, the crack ran suddenly. In the pressed steel, it tore slowl
 
 Which one would you want under your family? The slow one, of course. Slow gives somebody a chance to find the crack.
 
-Fast passenger trains around the world run on pressed wheels. Mani says that's partly history, and not only engineering. But that's how it is.
+Fast passenger trains around the world run on pressed wheels. Mani says that's partly old habit, and not only engineering. Still, that's how the world does it.
 
 So is the poured wheel a bad wheel? Not at all. Our goods trains run on it. And if you've taken a local train, or the Kolkata Metro, poured wheels may have carried you too.
 
-Mani says that factory has supplied more than forty lakh wheels. And except for one or two odd cases, he says, not one of them has failed.
+Mani says that factory has supplied more than forty lakh wheels, and except for one or two odd cases, not one of them has failed.
 
 So he asked a bold question. Why not put our poured wheels under faster passenger coaches?
 
 The railways did try them, but only till a hundred and ten kilometres an hour. To go faster, somebody senior had to say yes. Nobody did. Mani says they didn't have the courage.
 
-But sit in that officer's chair for a minute. The paper is in front of you. By Mani's own account, there was no proof of poured wheels under passengers at a hundred and twenty or more.
+But sit in that officer's chair for a minute. The file is in front of you. Even Mani agrees, there was no proof of poured wheels under passengers at a hundred and twenty or more.
 
 If you sign, and you're wrong, people could die. Would you sign?
 
@@ -66,13 +66,13 @@ They had about eighteen months to build a completely new train. And for the firs
 
 Keep that number in your head. Two hundred and fifty-six.
 
-To you and me, that sounds like plenty. To a big wheel maker, it's hardly worth the trouble. And Durgapur, he says, couldn't design and deliver a new wheel in a year.
+To you and me, that sounds like plenty. To a big wheel maker, it's too small an order to bother with. And Durgapur, he says, couldn't design and deliver a new wheel in a year.
 
 So they gave the job to a company in Aurangabad, and that company brought the wheels from the Czech Republic.
 
 The train ran, and you probably saw the pictures. But did you ever wonder who made the wheels?
 
-Then came twenty twenty-two. Now India wanted dozens more of these trains. This time, the wheels were ordered from Ukraine. You can see what's coming.
+That worked for two trains. But by twenty twenty-two, India wanted dozens more. This time, the wheels were ordered from Ukraine. You can see what's coming.
 
 And in February, the war began.
 
@@ -84,13 +84,13 @@ Can you see it? Train wheels, going by truck and by plane, to reach a train.
 
 You'll be glad to know they got here. But the train's trial runs had been pushed back by months.
 
-And it wasn't only Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
+And the trouble didn't stop at Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
 
 So India turned to China, for thirty-nine thousand wheels.
 
-And the bill kept growing. In twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees. China, Russia, Ukraine.
+Even after that, the foreign bill kept climbing. In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.
 
-Let me join the pieces for you. India was good at pouring wheels. Fast trains needed pressed ones. We bought most of those from other countries, and then a war stopped the truck.
+Put those pieces together. India was good at pouring wheels, but fast trains needed pressed ones. We bought most of those abroad, and then a war choked the supply.
 
 Wait. Didn't anybody see this coming?
 
@@ -102,15 +102,15 @@ It's like the umbrella that arrives after you've reached home, wet.
 
 Still, you did get your umbrella. And in twenty twenty-four, the railways took over the plant themselves. That year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
-And now the good news, which you may not have heard. In June, twenty twenty-five, Durgapur sent out the first Vande Bharat wheels ever made in India. By the end of November last year, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can tell him that it does.
+Better still, Durgapur stepped up too, and you may not have heard this. In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India. By the end of last November, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can say it already does.
 
-But it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
+But before you relax, it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
 
 So fewer wheels came out, and the railways went back and imported more.
 
-If your home has only one stove, what happens the day it breaks? You need a second one.
+Two small stoves aren't enough for a growing house. One breaks down, and your dinner is late. You need a bigger kitchen.
 
-And that brings us to the first day of January, twenty twenty-seven. Near Chennai, a new plant announced that it has started commercial production.
+That brings us to the first of January, twenty twenty-seven. Near Chennai, a new plant announced that it has started commercial production.
 
 It's built to make two lakh twenty-eight thousand pressed wheels a year. The railways had expected to need about two lakh a year by now.
 
@@ -130,7 +130,7 @@ So keep your eyes on one simple thing. The first report of a wheel from that Che
 
 Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel. Subscribe, and when that wheel starts turning, we'll tell you.
 
-You know our running list, of what India still has to buy. I'm not crossing out the wheel today. But I've picked up the pencil.
+This channel has a running list of what India still has to buy abroad. I'm not crossing out the train wheel today. But I've picked up the pencil.
 
 And when a Vande Bharat next comes into your station, everybody will look at its beautiful nose. You look down, at the wheels.
 
@@ -138,14 +138,14 @@ This is Be Practical with Kishore. Stay practical.
 
 ## Recording blocks (tap to copy)
 
-### Block 1 of 1 · 8571 characters · save as `voice/whl_b01.mp3`
+### Block 1 of 1 · 8679 characters · save as `voice/whl_b01.mp3`
 
 ```
 You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour. India built this train. But its first wheels came from abroad.
 
 Can't India make a train wheel? It can. One factory in Bengaluru made nearly two lakh of them in a single year.
 
-Now here's the strange part. The man who led the team that built Vande Bharat had been the chief mechanical engineer of that very factory. His name is Sudhanshu Mani.
+Now here's the strange part. The man who led the Vande Bharat team had been the chief mechanical engineer of that very factory. His name is Sudhanshu Mani.
 
 He knew Indian wheels better than you or I ever will. Still, for his own train, he had to buy foreign ones.
 
@@ -175,17 +175,17 @@ In the poured steel, the crack ran suddenly. In the pressed steel, it tore slowl
 
 Which one would you want under your family? The slow one, of course. Slow gives somebody a chance to find the crack.
 
-Fast passenger trains around the world run on pressed wheels. Mani says that's partly history, and not only engineering. But that's how it is.
+Fast passenger trains around the world run on pressed wheels. Mani says that's partly old habit, and not only engineering. Still, that's how the world does it.
 
 So is the poured wheel a bad wheel? Not at all. Our goods trains run on it. And if you've taken a local train, or the Kolkata Metro, poured wheels may have carried you too.
 
-Mani says that factory has supplied more than forty lakh wheels. And except for one or two odd cases, he says, not one of them has failed.
+Mani says that factory has supplied more than forty lakh wheels, and except for one or two odd cases, not one of them has failed.
 
 So he asked a bold question. Why not put our poured wheels under faster passenger coaches?
 
 The railways did try them, but only till a hundred and ten kilometres an hour. To go faster, somebody senior had to say yes. Nobody did. Mani says they didn't have the courage.
 
-But sit in that officer's chair for a minute. The paper is in front of you. By Mani's own account, there was no proof of poured wheels under passengers at a hundred and twenty or more.
+But sit in that officer's chair for a minute. The file is in front of you. Even Mani agrees, there was no proof of poured wheels under passengers at a hundred and twenty or more.
 
 If you sign, and you're wrong, people could die. Would you sign?
 
@@ -201,13 +201,13 @@ They had about eighteen months to build a completely new train. And for the firs
 
 Keep that number in your head. Two hundred and fifty-six.
 
-To you and me, that sounds like plenty. To a big wheel maker, it's hardly worth the trouble. And Durgapur, he says, couldn't design and deliver a new wheel in a year.
+To you and me, that sounds like plenty. To a big wheel maker, it's too small an order to bother with. And Durgapur, he says, couldn't design and deliver a new wheel in a year.
 
 So they gave the job to a company in Aurangabad, and that company brought the wheels from the Czech Republic.
 
 The train ran, and you probably saw the pictures. But did you ever wonder who made the wheels?
 
-Then came twenty twenty-two. Now India wanted dozens more of these trains. This time, the wheels were ordered from Ukraine. You can see what's coming.
+That worked for two trains. But by twenty twenty-two, India wanted dozens more. This time, the wheels were ordered from Ukraine. You can see what's coming.
 
 And in February, the war began.
 
@@ -219,13 +219,13 @@ Can you see it? Train wheels, going by truck and by plane, to reach a train.
 
 You'll be glad to know they got here. But the train's trial runs had been pushed back by months.
 
-And it wasn't only Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
+And the trouble didn't stop at Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
 
 So India turned to China, for thirty-nine thousand wheels.
 
-And the bill kept growing. In twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees. China, Russia, Ukraine.
+Even after that, the foreign bill kept climbing. In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.
 
-Let me join the pieces for you. India was good at pouring wheels. Fast trains needed pressed ones. We bought most of those from other countries, and then a war stopped the truck.
+Put those pieces together. India was good at pouring wheels, but fast trains needed pressed ones. We bought most of those abroad, and then a war choked the supply.
 
 Wait. Didn't anybody see this coming?
 
@@ -237,15 +237,15 @@ It's like the umbrella that arrives after you've reached home, wet.
 
 Still, you did get your umbrella. And in twenty twenty-four, the railways took over the plant themselves. That year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
-And now the good news, which you may not have heard. In June, twenty twenty-five, Durgapur sent out the first Vande Bharat wheels ever made in India. By the end of November last year, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can tell him that it does.
+Better still, Durgapur stepped up too, and you may not have heard this. In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India. By the end of last November, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can say it already does.
 
-But it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
+But before you relax, it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
 
 So fewer wheels came out, and the railways went back and imported more.
 
-If your home has only one stove, what happens the day it breaks? You need a second one.
+Two small stoves aren't enough for a growing house. One breaks down, and your dinner is late. You need a bigger kitchen.
 
-And that brings us to the first day of January, twenty twenty-seven. Near Chennai, a new plant announced that it has started commercial production.
+That brings us to the first of January, twenty twenty-seven. Near Chennai, a new plant announced that it has started commercial production.
 
 It's built to make two lakh twenty-eight thousand pressed wheels a year. The railways had expected to need about two lakh a year by now.
 
@@ -265,7 +265,7 @@ So keep your eyes on one simple thing. The first report of a wheel from that Che
 
 Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel. Subscribe, and when that wheel starts turning, we'll tell you.
 
-You know our running list, of what India still has to buy. I'm not crossing out the wheel today. But I've picked up the pencil.
+This channel has a running list of what India still has to buy abroad. I'm not crossing out the train wheel today. But I've picked up the pencil.
 
 And when a Vande Bharat next comes into your station, everybody will look at its beautiful nose. You look down, at the wheels.
 
