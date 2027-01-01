@@ -1,6 +1,11 @@
 # Handoff · railway-wheel (started 5 DEC 2026)
 
 ## CONTINUE HERE (1 JAN 2027, late evening IST)
+
+**1 JAN, 10:50 PM IST:** title settled ("We Built Vande Bharat. Why Import Its Wheels?"). Narration v1 is in `vo.txt`, all gates pass, notes in
+`narration.md`. Three Gemini answers are awaited: second-opinion, research, narration-review (viewer loop and eight angles). `vo_blocks.md` is made from v1 as a
+fallback only: **do not send it to the owner until the reviews are in, or it is morning.** Footage: 17 videos and 2 transcripts queued on the phone. Two
+jobs queued in the same minute overwrite each other (same file name): wait a minute between them. Before the render, open W35 and W46 in full.
 **Un-parked: picked as the next film** (owner, 1 JAN: "Pick the best content and topic"; why: `projects/channel-research/2027-01-01/report.md`). Plan v3 is at the top of `plan.md`.
 1. **WAITING: the owner on the new title, the changed story and the "₹900 CR?" thumbnail.**
 2. Open first: who made the wheels under today's running Vande Bharats (the title rests on it), W31 BSE filing, W35 (ThePrint, on the phone), W33 Lok Sabha reply, W30, W15.
