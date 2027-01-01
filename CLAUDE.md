@@ -223,7 +223,7 @@ Starting points, kind C. Break any with a reason in `treatment.md`.
   every review ends with Gemini's own ideas (`free-creator`); the task `creative` is a blank page for it. Use it early (story, script, scenes), not only to check.
 - **The Gemini pool (owner, 22 DEC 2026: "all gemini accounts work together"):** three Geminis share the requests of all his
   projects; a dispatcher in the CAIIB repo gives each request to one of them and moves it on if that one is silent.
-  `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push … --pr <N>` → carry on. **No emails, either way** (an email
+  `scripts/gemini_handoff.sh new <slug> <task>` → fill → `push … --pr <N>` → carry on. **No manual steps for the owner either** (1 JAN 2027): never ask him to run, copy or paste anything between us. **No emails, either way** (an email
   would put a second Gemini on the same job). Each task has its own pair, `to_gemini_<task>.md` / `from_gemini_<task>`, so several
   can be open together; `status <slug>` shows who holds a job. The PR comment wakes the session; one check-in after 40 min
   (`send_later`) in case it is missed → `pull <slug> <task>` → `review/gemini_<task>_check.md` (CONFIRMED / PARTLY / NOT CONFIRMED) → fix.

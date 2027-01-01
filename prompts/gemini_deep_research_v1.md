@@ -1,5 +1,7 @@
 # Gemini Deep Research prompt, v1 (owner, 2026-11-23; PLAYBOOK §4)
 
+**Since 1 JAN 2027 the session sends this through the `research` handoff; the owner never pastes it (PLAYBOOK §4).** Use the text below only as a list of questions.
+
 The owner runs this in Gemini Deep Research on the phone and pastes the result (or its PDF) into the session. It is a
 **wide, fresh sweep for leads**; the session then checks every item against a primary source, and only what holds up
 becomes a `claims.csv` row. Gemini's text is never quoted in a film as fact. Replace the `{…}` fields; the session

@@ -309,9 +309,9 @@ Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-
 ## 4. Research: what everyone says vs what it actually is
 
 `research/landscape.md` has these parts:
-- **Gemini Deep Research as a sweep (owner, 2026-11-23):** at the start of research, and again whenever a gap stays
-  open, the session gives the owner `prompts/gemini_deep_research_v1.md` filled in for the film, as a click-to-copy
-  block. The owner runs it in Gemini and pastes the result back. Its items are **leads, never facts**: each is checked
+- **Gemini Deep Research as a sweep, sent by the session (owner, 1 JAN 2027: "no manual efforts, everything should be seamless automatic between you and Gemini"):**
+  at the start of research, when the research is a month old, and whenever a gap stays open, the session pushes the `research` handoff itself and pulls the answer itself.
+  **Never ask the owner to run, copy or paste anything between Claude and Gemini.** The answer must say whether Deep Research mode really ran. Its items are **leads, never facts**: each is checked
   against the primary source it names, and only what holds up becomes a `claims.csv` row. *Why:* Gemini reads many fresh
   pages fast (it found RAPP-8's clearance and the 74 GW evening ramp), but it states things without the source's exact
   line, and its "Why India's reactors don't need foreign fuel" was false (many run on imported uranium since 2008).
@@ -1113,7 +1113,7 @@ Lyria music are not audits and stay).
 
 | Gate | Task | Replaces |
 |---|---|---|
-| Step 2 research | `research` | the owner pasting the Deep Research sweep (§4) |
+| Step 2 research | `research` | the old way, the owner pasting the sweep (ended 1 JAN 2027, §4) |
 | Step 3, as soon as the concept is written | `thumbnail` | our HTML thumbnail builds: Gemini makes the main and two challengers, Claude removes the mark and finishes them (§15.2) |
 | Plan approved (same day) | `media-scout` | late footage hunting: every beat's real source as **whole official videos**, one Termux line; Claude picks the spans (§11) |
 | Every narration version | `narration-review` | the blind listener packs of §13.2 only (never `narration.md`); our own three agents run the same packs |
