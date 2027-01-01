@@ -6,7 +6,7 @@ India could always make wheels, and it built the train. But nobody builds a pres
 to keep buying. That promise has been made, and the first plant from it has just started.
 
 ## Promise check
-- Title: We Built Vande Bharat. Why Import Its Wheels? Thumbnail: MADE WHERE?
+- Title: We Built Vande Bharat. Why Foreign Wheels? Thumbnail: MADE WHERE?
 - Sentence 1 puts the viewer in the train; "its first wheels came from abroad" confirms the click by 0:10.
 - Paradox near 0:20: the man behind the train had been chief mechanical engineer of the wheel factory. The war by 0:45.
 - Paid at about 8:00: 256 wheels against 80,000 a year for twenty years.
@@ -26,6 +26,6 @@ to keep buying. That promise has been made, and the first plant from it has just
 ## Handle with care
 - The 39,000 Chinese wheels were for ordinary LHB coaches, never Vande Bharat (W33).
 - Import sellers in 2024-25: China and Russia/Ukraine, no share known (W32).
-- Durgapur's June 2025 wheels (W46) and Raebareli's gas shortage (W35) rest on headlines and search extracts: both
-  pages block the cloud. Open them in full, or hear from Gemini, before the render.
+- Raebareli's gas shortage (W35): PTI's page blocks the cloud; Gemini's quote and our extract agree.
+- Durgapur's wheels (W46, W54, W55) are confirmed in SAIL's report and a PIB note: say "supplied", never "fitted".
 - "So few wheels that nobody cares" is Mani's account; "the real answer" is Kishore's opinion and is said as one.

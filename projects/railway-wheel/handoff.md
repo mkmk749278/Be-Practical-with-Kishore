@@ -2,7 +2,12 @@
 
 ## CONTINUE HERE (1 JAN 2027, late evening IST)
 
-**1 JAN, 10:50 PM IST:** title settled ("We Built Vande Bharat. Why Import Its Wheels?"). Narration v1 is in `vo.txt`, all gates pass, notes in
+**1 JAN, 11:35 PM IST:** Gemini's second opinion is in and checked (`review/gemini_second-opinion_check.md`). Title now **We Built Vande Bharat. Why Foreign Wheels?**;
+SAIL's 4,720 Vande Bharat wheels are in the script. The narration review still runs on the first text, so **apply its edits by hand to the newer `vo.txt`, never copy its
+full text over it**: our fixes since are Raebareli's two dates, the Ukraine maker, SAIL's wheels and the August delay. Thumbnail 3 is finished (`rw_03_v2_clean.jpg`; that image
+carried two Gemini marks). Footage: `research/footage_log.md`.
+
+**1 JAN, 10:50 PM IST:** title settled ("We Built Vande Bharat. Why Foreign Wheels?"). Narration v1 is in `vo.txt`, all gates pass, notes in
 `narration.md`. Three Gemini answers are awaited: second-opinion, research, narration-review (viewer loop and eight angles). `vo_blocks.md` is made from v1 as a
 fallback only: **do not send it to the owner until the reviews are in, or it is morning.** Footage: 17 videos and 2 transcripts queued on the phone. Two
 jobs queued in the same minute overwrite each other (same file name): wait a minute between them. Before the render, open W35 and W46 in full.

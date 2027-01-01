@@ -1,6 +1,6 @@
-# Recording file: We Built Vande Bharat. Why Import Its Wheels?
+# Recording file: We Built Vande Bharat. Why Foreign Wheels?
 
-1509 words · 1 blocks · about 10–10 minutes at 145–155 words a minute.
+1551 words · 1 blocks · about 10–11 minutes at 145–155 words a minute.
 
 **Voice:** Akash - Confident and Natural, Eleven v4, Stability Creative (0.0), Similarity 50%, MP3 192 kbps, language auto, MP3 44.1 kHz 128 kbps (owner, 2026-11-03; config/voice.yaml, scripts/eleven_tts.py makes the takes). Paste each block as is; the blank lines are pauses. Save each take as `voice/whl_bNN.mp3` (NN = block number).
 
@@ -84,7 +84,7 @@ Can you see it? Train wheels, going by truck and by plane, to reach a train.
 
 You'll be glad to know they got here. But the train's trial runs had been pushed back by months.
 
-And it wasn't only Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. A big order for those had also gone to Ukraine.
+And it wasn't only Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
 
 So India turned to China, for thirty-nine thousand wheels.
 
@@ -102,7 +102,7 @@ It's like the umbrella that arrives after you've reached home, wet.
 
 Still, you did get your umbrella. And it got bigger. In one year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
-And there's some good news you may not have heard. In June, twenty twenty-five, Durgapur sent out its first wheels made specially for Vande Bharat. So if someone tells you India can't make them, you can tell him that it has.
+And now the good news, which you may not have heard. In June, twenty twenty-five, Durgapur sent out the first Vande Bharat wheels ever made in India. By the end of November last year, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can tell him that it does.
 
 But it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
 
@@ -124,7 +124,7 @@ And I think that's the real answer to our question. India had the steel, and it 
 
 So should we celebrate? A little. A plant that can make two lakh wheels hasn't made them yet.
 
-In November, it had made just three hundred trial wheels, and the railways were still checking them. Before April, the company hopes to supply twenty thousand or more.
+The railways had been expecting its wheels from last August. But in November, it had made just three hundred trial wheels, and they were still being checked. Before April, the company hopes to supply twenty thousand or more.
 
 So keep your eyes on one simple thing. The first report of a wheel from that Chennai plant, running under a train with people in it.
 
@@ -138,7 +138,7 @@ This is Be Practical with Kishore. Stay practical.
 
 ## Recording blocks (tap to copy)
 
-### Block 1 of 1 · 8288 characters · save as `voice/whl_b01.mp3`
+### Block 1 of 1 · 8520 characters · save as `voice/whl_b01.mp3`
 
 ```
 You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour. India built this train. But its first wheels came from abroad.
@@ -219,7 +219,7 @@ Can you see it? Train wheels, going by truck and by plane, to reach a train.
 
 You'll be glad to know they got here. But the train's trial runs had been pushed back by months.
 
-And it wasn't only Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. A big order for those had also gone to Ukraine.
+And it wasn't only Vande Bharat. The ordinary long-distance coach you take to your home town may need pressed wheels too. The railways had picked a maker in Ukraine for thirty thousand of those. Now that maker said, because of the war, we can't supply.
 
 So India turned to China, for thirty-nine thousand wheels.
 
@@ -237,7 +237,7 @@ It's like the umbrella that arrives after you've reached home, wet.
 
 Still, you did get your umbrella. And it got bigger. In one year, it made about thirty-three thousand wheels. The next year, more than fifty-nine thousand.
 
-And there's some good news you may not have heard. In June, twenty twenty-five, Durgapur sent out its first wheels made specially for Vande Bharat. So if someone tells you India can't make them, you can tell him that it has.
+And now the good news, which you may not have heard. In June, twenty twenty-five, Durgapur sent out the first Vande Bharat wheels ever made in India. By the end of November last year, it had supplied more than four thousand seven hundred. So if someone tells you India can't make them, you can tell him that it does.
 
 But it's not enough yet. Last year, the Raebareli plant ran short of gas, and some of its machines broke down. That's from the notes of the railways' own meeting.
 
@@ -259,7 +259,7 @@ And I think that's the real answer to our question. India had the steel, and it 
 
 So should we celebrate? A little. A plant that can make two lakh wheels hasn't made them yet.
 
-In November, it had made just three hundred trial wheels, and the railways were still checking them. Before April, the company hopes to supply twenty thousand or more.
+The railways had been expecting its wheels from last August. But in November, it had made just three hundred trial wheels, and they were still being checked. Before April, the company hopes to supply twenty thousand or more.
 
 So keep your eyes on one simple thing. The first report of a wheel from that Chennai plant, running under a train with people in it.
 
