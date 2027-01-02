@@ -2,7 +2,7 @@
 repo: Be-Practical-with-Kishore
 slug: railway-wheel
 task_type: cut-audit
-created_ist: 2027-01-02 09:45 IST
+created_ist: 2027-01-02 11:25 IST
 return_path: English/railway-wheel/handoff/from_gemini_cut-audit.md
 ---
 
@@ -11,7 +11,7 @@ return_path: English/railway-wheel/handoff/from_gemini_cut-audit.md
 ## Files in Drive to inspect
 - The review cut in files under 9.5 MB (made with `scripts/cut_for_gemini.sh`, listed at the end of this request):
   `whole_360p.mp4` to watch as the viewer, start to end; the 720p `part_N_from_MMSS.mp4` files to check details (give film
-  time; a part cut mid-sentence is the split, not a fault); `sound_full.mp3` for levels. Full cut: CUT_LINK
+  time; a part cut mid-sentence is the split, not a fault); `sound_full.mp3` for levels. Full cut: Drive English/railway-wheel/renders/railway-wheel_r02_720p.mp4
 - Narration: the script is `vo.txt` in the film's Drive folder `repo/`
 
 ## What this cut is
