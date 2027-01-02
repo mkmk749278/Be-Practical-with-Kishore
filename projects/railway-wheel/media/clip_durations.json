@@ -82,6 +82,7 @@
  "qm_gate": 2.6,
  "qm_hot": 1.333,
  "qm_lift": 1.517,
+ "qm_line": 1.733,
  "qm_man": 2.417,
  "qm_mount": 2.4,
  "qm_or": 4.6,
