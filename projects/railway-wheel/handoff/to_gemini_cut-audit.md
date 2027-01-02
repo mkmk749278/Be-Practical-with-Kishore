@@ -15,7 +15,7 @@ return_path: English/railway-wheel/handoff/from_gemini_cut-audit.md
 - Narration: the script is `vo.txt` in the film's Drive folder `repo/`
 
 ## What this cut is
-r01, "We Built Vande Bharat. Why Foreign Wheels?", 9:01. The first full cut: voice, picture, music and sound. The words are recorded and stay; pictures, on-screen text, music, sounds and silences can still change.
+r02, "We Built Vande Bharat. Why Foreign Wheels?", 9:01. The first full cut: voice, picture, music and sound. The words are recorded and stay; pictures, on-screen text, music, sounds and silences can still change.
 
 **First, show us how you watched and listened** (skill `be-practical-ear-and-eye` §0: download, then `view_file`). Watch `whole_360p.mp4` start to end **before you open `vo.txt` or any earlier review.** If you can't hear, say so and judge the picture only.
 
