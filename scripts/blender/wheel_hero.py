@@ -24,6 +24,8 @@ from tejas_kaveri_hero import V, add, camera, frames, mat, prim  # noqa: E402
 from tejas_kaveri_hero import lathe as _lathe  # noqa: E402
 
 R = 0.476
+# shipped with the scene: the Modal image has no system fonts (run 53232819852, 2 JAN). DejaVu Sans Bold, digits and the rupee sign only
+FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "dejavu-bold-rupee.ttf")
 
 
 def lathe(*a):
@@ -108,7 +110,7 @@ def coin(M, loc, rot):
     r = 0.0125
     lathe("edge", [(0.0, 0.0), (0.0, r), (0.0018, r), (0.0018, r * 0.90), (0.0015, r * 0.88), (0.0015, 0.0)], M["coin"], root, 96)
     c = bpy.data.curves.new("n", "FONT")
-    c.font = bpy.data.fonts.load("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
+    c.font = bpy.data.fonts.load(FONT)
     c.body, c.align_x, c.align_y, c.size, c.extrude = "₹5", "CENTER", "CENTER", 0.0105, 0.0002
     t = add(bpy.data.objects.new("n", c), root)
     t.data.materials.append(M["coin"])
