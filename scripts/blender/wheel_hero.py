@@ -3,7 +3,7 @@
   python -I scripts/blender/wheel_hero.py --shot coin --out out --frames 0-599 [--w 1920 --h 1080] [--gpu]
 
 Shots (60 fps, every frame a pure function of its number):
-  coin   10 s   down the face of a standing wheel to the rail; from 4.8 s the wheel lifts and the patch it stood on glows beside a coin
+  coin   10 s   down the face of a standing wheel to the rail; from 3.7 s the wheel lifts and the patch it stood on glows beside a coin; at 8.3 s it comes down again
   spin   13.3 s   the wheel turns at speed beside the camera (slowed on screen: the voice says the true rate); from 7.3 s a small crack near the rim glows once a turn
   crack  15 s   two steel plates with the same notch, pulled apart: the left one runs through at 3.0 s, the right one tears slowly from 4.7 s to 14 s
 Sizes: wheel 952 mm across the tread, rail head 72 mm, coin 25 mm. Helpers from tejas_kaveri_hero.py and minesweeper_hero.py.
@@ -157,14 +157,14 @@ def run_coin(a, sc):
     em = hot.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
 
     def state(f):
-        g = seg(f, 300, 340)
-        wh.location.z = R + 0.30 * seg(f, 290, 400)        # the wheel lifts: what it stood on, beside the coin
+        g = seg(f, 225, 265) * (1 - seg(f, 560, 580))
+        wh.location.z = R + 0.30 * (seg(f, 215, 325) - seg(f, 500, 585))        # the wheel lifts: what it stood on, beside the coin
         em.default_value = 1.5 * g
         (gl.data if hasattr(gl, "data") else gl).energy = 0.0
         p.hide_render = g <= 0
-        t = seg(f, 0, 330)
-        cam = lerp(V((-1.05, -1.55, 0.62)), V((-0.330, -0.190, 0.150)), t) + V((0.045, 0.022, -0.020)) * seg(f, 300, 600)
-        look = lerp(V((0.0, 0.0, 0.40)), V((-0.030, 0.0, 0.010)), t)
+        t = seg(f, 0, 320)
+        cam = lerp(V((-1.05, -1.55, 0.62)), V((-0.330, -0.190, 0.150)), t) + V((0.045, 0.022, -0.020)) * seg(f, 260, 600)
+        look = lerp(V((0.0, 0.0, 0.40)), V((-0.030, 0.0, 0.010)), seg(f, 0, 240))
         camera(sc, cam, look, lens=lerp(36, 78, t), fstop=lerp(5.6, 11.0, t), focus=(look - cam).length)
     frames(a, sc, state)
 
@@ -187,8 +187,8 @@ def run_spin(a, sc):
     sc.render.use_motion_blur, sc.render.motion_blur_shutter = True, 0.5
 
     def spin(f):
-        # one turn in 1.1 s until the crack is named, then slower so it can be seen coming round
-        fast, slow = math.tau / 66, math.tau / 170
+        # one turn in 0.45 s until the crack is named, then slower so it can be seen coming round
+        fast, slow = math.tau / 27, math.tau / 170
         d = max(0.0, min(1.0, (f - 430) / 70))
         return fast * f - (fast - slow) * (max(0, f - 500) + 70 * (d ** 3 - d ** 4 / 2))
 
