@@ -10,7 +10,7 @@ stage is done, the numbers and the reason behind every rule (section numbers bel
 the playbook rule they belong to, with the reason; never a new doc file. `docs/archive/` is history, not instructions.
 
 ## Current work (read first when the owner says "continue")
-- **NOW (1 JAN 2027): next film is railway-wheel**, un-parked: "We Built Vande Bharat. Why Foreign Wheels?"; recorded by the owner 2 JAN; picture, music and sound built, first 720p (r01) rendering 2 JAN (`projects/railway-wheel/handoff.md`; why: `projects/channel-research/2027-01-01/report.md`).
+- **NOW (1 JAN 2027): next film is railway-wheel**, un-parked: "We Built Vande Bharat. Why Foreign Wheels?"; recorded by the owner 2 JAN; picture, music and sound built, 720p cut r03 with the owner for approval since 2 JAN (`projects/railway-wheel/handoff.md`; why: `projects/channel-research/2027-01-01/report.md`).
   **Released 31 DEC:** rare-earth-magnet-2 (`rliMVXIgkXA`, "India's Big Magnet Plant Came Last. Why?"): 1,094 views after a day; checks 7 and 28 JAN. 1,070 subscribers.
 - **Released:** AIP submarines (10 NOV), Matsya 6000 (13 NOV), carrier catapult (17 NOV), Arjun tank (22 NOV,
   `A2mxbj2LoJI`, "Why India's ₹7,500 Cr Arjun Tanks Have No Engine"). The Arjun film was finished after the last
