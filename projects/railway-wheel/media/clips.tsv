@@ -1,0 +1,119 @@
+# name	source (assets/)	start	end	crop	note (each use <= 4.8 s of source)
+pd_press	footage/01_PDH5avkWMyI.mp4	13	17.5		Raebareli: the press and a hot block
+pd_press2	footage/01_PDH5avkWMyI.mp4	18.5	22		Raebareli: the press, pressed disc
+pd_arm	footage/01_PDH5avkWMyI.mp4	33	37.4		Raebareli: the yellow arm carries a glowing wheel
+pd_roll	footage/01_PDH5avkWMyI.mp4	55	59		Raebareli: rolling mill
+pd_roll2	footage/01_PDH5avkWMyI.mp4	68	72.6		Raebareli: the wheel grows on the mill
+pd_roll3	footage/01_PDH5avkWMyI.mp4	80.5	85		Raebareli: rolling, arm comes back
+qm_gate	footage/01_qmeCVrhBn5M.mp4	5.4	8	1020:574:0:134	Bengaluru factory gate
+qm_rows	footage/01_qmeCVrhBn5M.mp4	12.6	15.4	1020:574:0:134	Bengaluru: rows of wheels
+qm_yard	footage/01_qmeCVrhBn5M.mp4	281.6	284.9	1020:574:0:134	Bengaluru: wheel yard
+qm_hot	footage/01_qmeCVrhBn5M.mp4	107.9	109.2	1020:574:0:134	Bengaluru: hot wheel
+qm_turn	footage/01_qmeCVrhBn5M.mp4	142.9	143.9	1020:574:0:134	Bengaluru: wheels turning
+qm_scrap	footage/01_qmeCVrhBn5M.mp4	155.7	158.2	1020:574:0:134	Bengaluru: old wheels in a heap
+qm_scrap2	footage/01_qmeCVrhBn5M.mp4	158.5	160.9	1020:574:0:134	Bengaluru: scrap yard
+qm_red	footage/01_qmeCVrhBn5M.mp4	219.35	220.15	1020:574:0:134	Bengaluru: painted wheelsets
+qm_man	footage/01_qmeCVrhBn5M.mp4	239.3	241.7	1020:574:0:134	Bengaluru: a worker among wheelsets
+qm_lift	footage/01_qmeCVrhBn5M.mp4	251	252.5	1020:574:0:134	Bengaluru: a worker lifts wheels
+qm_or	footage/01_qmeCVrhBn5M.mp4	261.2	265.8	1020:574:0:134	Bengaluru: finished wheels
+qm_air	footage/01_qmeCVrhBn5M.mp4	267	271.5	1020:574:0:134	Bengaluru factory from the air
+qm_truck	footage/01_qmeCVrhBn5M.mp4	300	304.5	1020:574:0:134	Bengaluru: truck with wheelsets
+vb_air	footage/05_0rg1SgcW0vw.mp4	6.5	8.2	1060:596:110:62	Vande Bharat from the air
+vb_rail	footage/05_0rg1SgcW0vw.mp4	33.9	36.1	760:428:280:60	Vande Bharat, straight down the line
+vb_robot	footage/05_0rg1SgcW0vw.mp4	43.1	44.4	1060:596:110:62	building the train: robot
+vb_weld	footage/05_0rg1SgcW0vw.mp4	44.6	45.6	1060:596:110:62	building the train: welders
+vb_read	footage/05_0rg1SgcW0vw.mp4	69.3	70.6	1060:596:110:62	passenger at the window
+vb_side	footage/05_0rg1SgcW0vw.mp4	72.98	74.1	1060:596:110:62	Vande Bharat side on
+vb_body	footage/05_0rg1SgcW0vw.mp4	77.8	79.6	1060:596:110:62	the train body
+vb_fam	footage/05_0rg1SgcW0vw.mp4	79.9	81.3	1060:596:110:62	passengers in their seats
+vb_field	footage/05_0rg1SgcW0vw.mp4	90.8	91.9	1060:596:110:62	Vande Bharat across fields
+vb_pass	footage/05_0rg1SgcW0vw.mp4	94.5	97	1060:596:110:62	Vande Bharat passes
+vb_seats	footage/05_0rg1SgcW0vw.mp4	99.2	102.6	1060:596:110:62	empty seats, the aisle
+vb_man	footage/05_0rg1SgcW0vw.mp4	103	104.1	1060:596:110:62	passenger with a laptop
+vb_air2	footage/05_0rg1SgcW0vw.mp4	106.5	110.9	1060:596:110:62	Vande Bharat past a town
+rb_truck	footage/03_EvHKHTSUiNo.mp4	3.8	6.6	960:540:150:80	Raebareli, DEC 2021: the first truck
+rb_flag	footage/03_EvHKHTSUiNo.mp4	13.8	15.6	960:540:150:80	Raebareli, DEC 2021: flagged off
+rb_garl	footage/03_EvHKHTSUiNo.mp4	183.9	186	960:540:160:40	Raebareli, DEC 2021: the garlanded banner, first lot
+bl_train	footage/08_dU5CAbL5ySo.mp4	2.2	4.4	1680:945:60:65	a goods line, Bihar
+bl_fire	footage/08_dU5CAbL5ySo.mp4	228	232	1680:945:60:65	Bela: furnace crew
+bl_ladle	footage/08_dU5CAbL5ySo.mp4	289	291.5	1680:945:60:65	Bela: the ladle
+bl_pit	footage/08_dU5CAbL5ySo.mp4	363	367	1680:945:60:65	Bela: liquid steel
+bl_mould	footage/08_dU5CAbL5ySo.mp4	406	410	1680:945:60:65	Bela: a mould
+bl_flame	footage/08_dU5CAbL5ySo.mp4	450	454	1680:945:60:65	Bela: a mould, just poured
+bl_cope	footage/08_dU5CAbL5ySo.mp4	493	497.5	1680:945:60:65	Bela: the mould opens
+bl_wheel	footage/08_dU5CAbL5ySo.mp4	537	537.9	1680:945:60:65	Bela: a wheel, still hot
+bl_cool	footage/08_dU5CAbL5ySo.mp4	580	584	1680:945:60:65	Bela: cooled wheel
+bl_fork	footage/08_dU5CAbL5ySo.mp4	624	628	1680:945:60:65	Bela: forklift
+bl_coach	footage/08_dU5CAbL5ySo.mp4	667	668	1680:945:60:65	an ordinary LHB train
+bo_rim	footage/06_iDB_BH-OhiM.mp4	238	242	1600:900:40:170	under a Vande Bharat: the wheel, a hand
+bo_bogie	footage/06_iDB_BH-OhiM.mp4	142.3	143.0	1600:900:40:170	bogie under the coach
+bo_side	footage/06_iDB_BH-OhiM.mp4	151.5	155	1600:900:40:170	axle box and wheel
+vb_girl	footage/05_0rg1SgcW0vw.mp4	104.9	106.1	1060:596:110:62	a girl looks out of the window
+bl_goods	footage/08_dU5CAbL5ySo.mp4	669	670.3	1680:945:60:65	goods wagons pass
+px_eleph	footage/px/pixabay_112696.mp4	0	6	2240:1260:560:420	two wild elephants in a Kerala river
+px_ball	footage/px/pixabay_43653.mp4	0	4.4		a dough ball pressed flat by hand
+px_pin	footage/px/pixabay_182454.mp4	0.8	7.3		dough rolled out with a rolling pin
+px_lhb	footage/px/pixabay_139303.mp4	18	25		a red long-distance coach passing
+px_local	footage/px/pixabay_139303.mp4	37	45		a Mumbai local leaving a platform
+px_station	footage/px/pixabay_145613.mp4	2	10		an Indian station at sunrise, a train at the platform
+px_plat	footage/px/pixabay_145614.mp4	13	22		between two trains, down to the platform
+px_coach	footage/px/pixabay_398004.mp4	0	9		red long-distance coaches leaving a platform
+px_second	footage/px/pixabay_89604.mp4	8	20		second class coaches, passengers at the doors
+px_umb	footage/px/pixabay_134139.mp4	1	11		a person under an umbrella, Indian street in the rain
+st_files	footage/px/pixabay_371018.mp4	0.5	10		a pile of office files growing
+st_write	footage/px/pixabay_87592.mp4	0	12		a hand writing on a paper at a desk
+ic_gate	footage/07_b6T1QEdpC-c.mp4	29.8	32.5		Chennai coach factory from outside
+ic_weld	footage/07_b6T1QEdpC-c.mp4	19.4	22.6		a welder, Chennai coach factory
+ic_bogie	footage/07_b6T1QEdpC-c.mp4	120.6	125.2		a bogie frame without wheels, lifted
+ic_row2	footage/07_b6T1QEdpC-c.mp4	145.2	149.8		welders on a coach roof
+ic_sew	footage/07_b6T1QEdpC-c.mp4	153.8	155.8		women sewing seats
+ic_beam	footage/07_b6T1QEdpC-c.mp4	184.0	188.6		a coach underframe turned by crane
+ic_office	footage/07_b6T1QEdpC-c.mp4	261.0	264.0		an office at the coach factory
+ic_fit	footage/07_b6T1QEdpC-c.mp4	59.9	62.0		two workers fitting under a coach
+ic_mono	footage/07_b6T1QEdpC-c.mp4	102.9	107.7		a worker watching the shop floor
+ic_frame	footage/07_b6T1QEdpC-c.mp4	193.3	196.9		a coach side being made
+dg_fork	footage/01_QtFbi9Efizs.mp4	14.8	19.4	960:540:60:295	Durgapur: a forklift brings a red-hot block
+dg_put	footage/01_QtFbi9Efizs.mp4	19.6	24.2	960:540:60:295	Durgapur: the block goes on the press
+dg_press	footage/01_QtFbi9Efizs.mp4	56	60.7	960:540:60:295	Durgapur press
+dg_hot	footage/01_QtFbi9Efizs.mp4	100	104.7	960:540:60:295	Durgapur press, sparks
+dg_press2	footage/01_QtFbi9Efizs.mp4	120	124.7	960:540:60:295	Durgapur press
+dg_late	footage/01_QtFbi9Efizs.mp4	255	259.7	960:540:60:295	Durgapur: pressed wheel lifted
+ns_steel	footage/07_ONIGzwDhzn0.mp4	48	52.6	1024:576:560:290	Gummidipoondi site, JAN 2025
+ns_walk	footage/07_ONIGzwDhzn0.mp4	57	59.8	1024:576:300:290	the site, people walking
+ns_shake	footage/07_ONIGzwDhzn0.mp4	84	88.6	1024:576:300:300	handshake on site
+fw_press	footage/04_F_ZrMTEvWd8.mp4	136.6	141.3	1256:706:12:7	a foreign forged wheel plant: press
+fw_roll	footage/04_F_ZrMTEvWd8.mp4	203	207.7	1256:706:12:7	ring rolling
+fw_op	footage/04_F_ZrMTEvWd8.mp4	222.8	227.5	1256:706:12:7	an operator
+fw_ring	footage/04_F_ZrMTEvWd8.mp4	268.1	270.8	1256:706:12:7	a new wheel
+fw_stack	footage/04_F_ZrMTEvWd8.mp4	285.0	288.2	1256:706:12:7	hot pieces in a pit
+fw_wheel	footage/04_F_ZrMTEvWd8.mp4	318.7	320.8	1256:706:12:7	a glowing wheel
+fw_punch	footage/04_F_ZrMTEvWd8.mp4	323.5	327.6	1256:706:12:7	a wheel on the stand
+fw_saw	footage/04_F_ZrMTEvWd8.mp4	53.2	57.9	1256:706:12:7	the saw
+ok_stack	footage/09_eGdCYWV2uOg.mp4	0.3	4.2	1010:568:135:0	stacks of finished wheels, a wheel plant (Ukrainian standards on screen later)
+ok_test	footage/09_eGdCYWV2uOg.mp4	138.2	142.9		a finished wheel on the ultrasonic tester
+kt_plate	footage/01_n0uz84kWdGA.mp4	0.6	4.9	1580:889:0:191	idlis on a plate
+kt_tear	footage/01_n0uz84kWdGA.mp4	11.9	16.3	1580:889:0:191	an idli pulled apart by hand
+kt_batter	footage/01_n0uz84kWdGA.mp4	64.5	69.2	1580:889:0:191	idli batter stirred
+kt_pour	footage/01_n0uz84kWdGA.mp4	72.6	77.2	1580:889:0:191	batter put in the mould
+kt_pour2	footage/01_n0uz84kWdGA.mp4	88.3	93	1580:889:0:191	batter poured in the mould
+kt_steam	footage/01_n0uz84kWdGA.mp4	110	114.6	1580:889:0:191	set idlis in the steamer
+kt_done	footage/01_n0uz84kWdGA.mp4	117.5	122	1580:889:0:191	set idlis in the moulds
+hb_puff	footage/01_fJSihFdyQ2U.mp4	161	165.6	1080:607:0:280	phulka puffs on the flame
+hb_tear	footage/01_fJSihFdyQ2U.mp4	113.6	117.9	1080:607:0:240	chapati dough stretched until it tears
+sj_arrive	footage/02_XdT7vZ307B8.mp4	85.4	90.2	1600:900:160:0	Vande Bharat arrives, Sambhajinagar
+sj_stand	footage/02_XdT7vZ307B8.mp4	131	135.7		Vande Bharat at the platform
+sj_wait	footage/02_XdT7vZ307B8.mp4	186.5	191.2		passengers waiting, Sambhajinagar
+qm_turn2	footage/01_qmeCVrhBn5M.mp4	138.9	142.7	1020:574:0:134	Bengaluru: wheels turning in a row
+qm_mount	footage/01_qmeCVrhBn5M.mp4	234.6	237	1020:574:0:134	Bengaluru: two workers fit a wheel on an axle
+qm_pour	footage/01_qmeCVrhBn5M.mp4	104	107.4	1020:574:0:134	Bengaluru: the furnace, the pour
+qm_fork	footage/01_qmeCVrhBn5M.mp4	290.6	294.6	1020:574:0:134	Bengaluru: a loader carries wheels
+qm_axle	footage/01_qmeCVrhBn5M.mp4	195.2	199	1020:574:0:134	Bengaluru: an axle on the lathe
+sj_loco	footage/02_XdT7vZ307B8.mp4	357.5	362.2		Janshatabdi arrives, Sambhajinagar
+sj_red	footage/02_XdT7vZ307B8.mp4	452.5	457.2		a red express at the platform
+sj_walk	footage/02_XdT7vZ307B8.mp4	143	147.7		passengers on the platform beside the Vande Bharat
+ns_site2	footage/07_ONIGzwDhzn0.mp4	51.4	54.2	1024:576:300:290	the site, JAN 2025
+ns_look	footage/07_ONIGzwDhzn0.mp4	75.2	79.2	1024:576:300:290	men looking over the site, JAN 2025
+pd_arm2	footage/01_PDH5avkWMyI.mp4	27.5	31.5		Raebareli: the arm lifts a hot disc
+pd_ring	footage/01_PDH5avkWMyI.mp4	38.5	43		Raebareli: a ring goes on the mill
+dg_put2	footage/01_QtFbi9Efizs.mp4	145.5	150.2	960:540:60:295	Durgapur press, later
+qm_line	footage/01_qmeCVrhBn5M.mp4	237.5	239.2	1020:574:0:134	Bengaluru: wheelsets in a line

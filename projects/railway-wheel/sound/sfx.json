@@ -1,0 +1,152 @@
+{
+ "_why": "Made by sound/build_sfx.py. Ids 1-based, film timing.",
+ "cues": [
+  {
+   "at": 0,
+   "file": "assets/sfx/rail.wav",
+   "gain_db": -26,
+   "why": "under your seat",
+   "to": "s:4-0.1",
+   "fade_out": 0.8
+  },
+  {
+   "at": "s:13",
+   "file": "assets/sfx/rail.wav",
+   "gain_db": -30,
+   "why": "our own train",
+   "trim": [
+    20,
+    30
+   ],
+   "to": "s:16",
+   "fade_out": 1.0
+  },
+  {
+   "at": "w:18:coin",
+   "file": "assets/sfx/tap_405665.mp3",
+   "gain_db": -24,
+   "why": "the coin on the rail"
+  },
+  {
+   "at": "s:19",
+   "sfx": "impact_low",
+   "gain_db": -30,
+   "why": "two elephants come down"
+  },
+  {
+   "at": "w:20:fifteen",
+   "file": "assets/sfx/pulse15.wav",
+   "gain_db": -28,
+   "why": "fifteen ticks a second, for real",
+   "trim": [
+    0,
+    2.6
+   ],
+   "fade_out": 0.9
+  },
+  {
+   "at": "w:26:let",
+   "file": "assets/sfx/steam.wav",
+   "gain_db": -29,
+   "why": "the steamer",
+   "fade_out": 0.8
+  },
+  {
+   "at": "w:28:liquid",
+   "sfx": "furnace_bed",
+   "gain_db": -36,
+   "why": "liquid steel",
+   "to": "s:29-0.2"
+  },
+  {
+   "at": "w:31:pressed",
+   "sfx": "impact_low",
+   "gain_db": -27,
+   "why": "the press comes down"
+  },
+  {
+   "at": "w:37:ran+0.0",
+   "file": "assets/sfx/clack_594451.mp3",
+   "gain_db": -17,
+   "why": "the poured plate snaps",
+   "trim": [
+    0.75,
+    1.15
+   ]
+  },
+  {
+   "at": "w:37:ran+0.0",
+   "sfx": "impact_low",
+   "gain_db": -25,
+   "why": "its weight"
+  },
+  {
+   "at": "w:48:local-0.3",
+   "file": "assets/sfx/rail.wav",
+   "gain_db": -28,
+   "why": "the local you have taken",
+   "trim": [
+    10,
+    15
+   ],
+   "to": "s:49",
+   "fade_out": 0.8
+  },
+  {
+   "at": "s:67+0.2",
+   "sfx": "impact_low",
+   "gain_db": -30,
+   "why": "Durgapur's press"
+  },
+  {
+   "at": "w:74:two",
+   "sfx": "stamp",
+   "gain_db": -37,
+   "why": "256 goes on the page"
+  },
+  {
+   "at": "s:99",
+   "file": "assets/sfx/rail.wav",
+   "gain_db": -29,
+   "why": "the coach to your home town",
+   "trim": [
+    30,
+    36
+   ],
+   "to": "s:100",
+   "fade_out": 0.8
+  },
+  {
+   "at": "s:115",
+   "file": "assets/sfx/rain.wav",
+   "gain_db": -27,
+   "why": "rain on an Indian street",
+   "to": "s:117-0.2",
+   "fade_out": 1.0
+  },
+  {
+   "at": "s:121",
+   "sfx": "impact_low",
+   "gain_db": -30,
+   "why": "Durgapur sends the first"
+  },
+  {
+   "at": "w:142:Eighty",
+   "sfx": "stamp",
+   "gain_db": -37,
+   "why": "eighty thousand, written down"
+  },
+  {
+   "at": "s:158",
+   "file": "assets/sfx/rail_slow.wav",
+   "gain_db": -24,
+   "why": "it comes into your station",
+   "trim": [
+    0,
+    17
+   ],
+   "to": "s:160-0.2",
+   "fade_out": 1.6
+  }
+ ]
+}

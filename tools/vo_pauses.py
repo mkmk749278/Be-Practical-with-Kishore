@@ -83,6 +83,8 @@ def main():
         s["start"], s["end"] = round(shift(s["start"]), 3), round(shift(s["end"]), 3)
         s["f0"], s["f1"] = round(s["start"] * fps), round(s["end"] * fps)
     T["duration"] = round(len(y) / SR, 3)
+    # the film's length moves with the pauses: a stale one cut the sound 32 s short at the join (28 DEC 2026)
+    T["durationInFrames"] = T["renderFrames"] = int(np.ceil(T["duration"] * fps)) + round(T.get("outro", 0) * fps)
     T["pauses"] = [{"after": s, "seconds": sec, "at": round(c / SR, 3)} for c, sec, s in cuts]
     (film / a.timing_out).write_text(json.dumps(T))
     print(f"{o}: {T['duration']} s (take {len(x) / SR:.3f} s)")

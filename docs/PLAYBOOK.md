@@ -14,8 +14,8 @@ Every rule in this file is one of three kinds. Read a rule by its kind before ob
 2. Honesty labels, licences, `media_manifest.csv`, the ≤ 5 s credited excerpt rule (§8, §11).
 3. No realistic or photoreal AI images or video; YouTube's AI answer stays No; no fakes of real people or voices (§8).
 4. Respect for India and every community; tragedies with dignity; never blame our own engineers (§5.1, §8).
-5. The owner's gates and decisions: plan with title and thumbnails, narration, audio, cut; ask before anything paid,
-   outward-facing or destructive; polished only, never a draft to the owner (§2, §3).
+5. The owner's gates and decisions: audio, cut and 4K (plan, title, thumbnails and narration are finalised by Claude
+   with Gemini since 27 DEC 2026, §2); ask before anything paid, outward-facing or destructive; polished only, never a draft to the owner (§2, §3).
 6. Production decisions the owner made: the voice (Akash, `config/voice.yaml`) recorded by the owner in the app and
    enhanced on Modal; banned sounds and tics (`...`, "Hmm", "Haha", spoken labels); English only; the one subscribe
    ask at the end and no mid-film ask; the fixed sign-off; thumbnails from Gemini; Claude uploads; no new Shorts
@@ -225,6 +225,14 @@ mushroom; depleted uranium self-sharpens by adiabatic shear (DTIC ADA270477), so
 ---
 
 ## 2. Working with the owner
+- **Who finalises what (owner, 27 DEC 2026: "treat yourself as channel admin and owner. Discuss everything with Gemini both of you can finalise").** Where an older line here says the owner approves the
+  plan, title, thumbnails or narration, this wins:
+  - **Claude with Gemini:** topic order, plan, title, thumbnails, narration, description, routine Studio checks. Two keys, not one: Gemini attacks it, Claude checks every point against the sources, and what
+    each changed is written in `review/`. Facts are settled by the source, never by agreement. A split between them goes to the owner with one recommendation.
+  - **The audio is Claude's and Gemini's too** (owner, 28 DEC, asked to listen: "I said gemini and you decide"). Claude can't hear and Gemini may only read a transcript (28 DEC): then the transcript word for word, the alignment and the measurements decide, and he is told in one line what no one heard (names, tone). He is not asked to listen.
+  - **The owner:** records the voice, and approves the 720p cut and the 4K. He can overrule anything already final.
+  - **Always asked first:** money, deletions, public posts or replies in his name, channel-wide settings, title or thumbnail changes on a film that is getting views.
+  - *Why:* three approvals before recording left finished work waiting for hours on his phone. *The risk:* two AIs agreeing is not a viewer, so the 7-day numbers judge each choice in `handoff.md`.
 
 - **Phone only.** Kishore works from an Android phone (GitHub app, Claude app, Termux, SSH to a VPS). Every result opens
   on a phone: a Drive link, a JPG contact sheet, a file sent with SendUserFile, a click-to-copy block.
@@ -272,7 +280,7 @@ Three principles run through every step:
   by 0:45, fastest when the opening doesn't match what they clicked.
 - **Title and thumbnail made first, not finished last** (owner, 2 DEC 2026): the three title-and-thumbnail pairs are
   real images from step 3, made by Gemini (`thumbnail` handoff) the day the plan's concept is written and finished by
-  Claude (§15.2); the owner approves the plan with the actual thumbnails in front of him, and the opening, first frame
+  Claude (§15.2); Claude and Gemini finalise the plan with the actual thumbnails in front of them (§2), and the opening, first frame
   and every beat are then built to pay off that picture. Step 14 only refreshes them if a fact or the film changed.
   *Why:* a written concept approved on paper drifted by the time it was built; an image approved first is the promise.
 
@@ -280,10 +288,10 @@ Three principles run through every step:
 |---|---|---|---|
 | 1 | **Topic:** one physical paradox a stranger stops scrolling for; a weekly film passes the 5-point filter (§1.4) | `brief.md` | owner picks |
 | 2 | **Research** (§4) | `research/landscape.md`, draft `claims.csv`, `search_terms.md` | an edge in one sentence, or no film |
-| 3 | **The plan** (§5): the locked promise, **the title and the three thumbnails made first** (Gemini `thumbnail`, finished by Claude, §15.2), cold opens, endings, creative spine, beat sheet, heroes | `plan.md` + `review_plan_vN.md`, Drive `thumbnails/` | **owner approves the plan, the title and the thumbnails** |
+| 3 | **The plan** (§5): the locked promise, **the title and the three thumbnails made first** (Gemini `thumbnail`, finished by Claude, §15.2), cold opens, endings, creative spine, beat sheet, heroes | `plan.md` + `review_plan_vN.md`, Drive `thumbnails/` | **Claude and Gemini finalise them (§2); the owner is told** |
 | 4 | **Facts** (§8) | `claims.csv` | `scripts/claims_check.py` passes |
-| 5 | **Narration** (§6): the opening first through the promise check, then the rest | `narration.md`, `vo.txt` + `review_audience_vN.md` | **owner approves the narration** |
-| 6 | **Audio** (§7): the owner's take from the ElevenLabs app → `vo_take_check.py` → Resemble Enhance on Modal → the A/B check and the Gemini `audio-audit` | Drive `vo/raw/`, `vo/enhanced/`, `align/` | **owner approves the audio** |
+| 5 | **Narration** (§6): the opening first through the promise check, then the rest | `narration.md`, `vo.txt` + `review_audience_vN.md` | **Claude and Gemini finalise it (§2); the owner gets the blocks** |
+| 6 | **Audio** (§7): the owner's take from the ElevenLabs app → `vo_take_check.py` → Resemble Enhance on Modal → the A/B check and the Gemini `audio-audit` | Drive `vo/raw/`, `vo/enhanced/`, `align/` | **Claude and Gemini approve the audio** (owner, 28 DEC) |
 | 7 | **Footage** (§11), **in parallel from plan approval:** Gemini `media-scout` the same day names whole official videos → one Termux line downloads them whole → Claude scrubs them and picks every span | Drive `footage/`, contact sheets, `media_manifest.csv` | every file looked at |
 | 8 | **Word-by-word build** (§9.4, §10) | `word_map.md`, scenes, Remotion code, Blender heroes | stills at every cue |
 | 9 | **Render** (§14) | parts on runners, heavy shots on Modal | |
@@ -301,9 +309,9 @@ Skills that walk through the steps: `/new-documentary`, `/fact-check`, `/source-
 ## 4. Research: what everyone says vs what it actually is
 
 `research/landscape.md` has these parts:
-- **Gemini Deep Research as a sweep (owner, 2026-11-23):** at the start of research, and again whenever a gap stays
-  open, the session gives the owner `prompts/gemini_deep_research_v1.md` filled in for the film, as a click-to-copy
-  block. The owner runs it in Gemini and pastes the result back. Its items are **leads, never facts**: each is checked
+- **Gemini Deep Research as a sweep, sent by the session (owner, 1 JAN 2027: "no manual efforts, everything should be seamless automatic between you and Gemini"):**
+  at the start of research, when the research is a month old, and whenever a gap stays open, the session pushes the `research` handoff itself and pulls the answer itself.
+  **Never ask the owner to run, copy or paste anything between Claude and Gemini.** The answer must say whether Deep Research mode really ran. Its items are **leads, never facts**: each is checked
   against the primary source it names, and only what holds up becomes a `claims.csv` row. *Why:* Gemini reads many fresh
   pages fast (it found RAPP-8's clearance and the 74 GW evening ramp), but it states things without the source's exact
   line, and its "Why India's reactors don't need foreign fuel" was false (many run on imported uranium since 2008).
@@ -424,6 +432,8 @@ Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixe
 - **The topic sets the length,** about 10–16 minutes as a guide; every minute earns its place. **Length test (owner,
   11 DEC 2026):** the next weekly film runs 7–8 minutes, judged on average view and subscribers per 1,000 at 7 days
   against the 9–11 min films. *Why:* average view sat at 2:30–4:15 on every film from 8:38 to 13:07 long.
+  **First reading (27 DEC 2026, Claude as admin):** three short films in, shorter bought no extra minutes (Kaveri 7:55: 3:18 watched; radar 6:07: 2:28; the 8:30–11:30 films: 2:27–4:06), and under 8:00 a film gets no mid-roll ads.
+  So the length is set by the material again, and a film that naturally lands near 7:45 is given its one missing beat to pass 8:00, never padding. About 20 films, a correlation: read again after three more.
 - **The first minute decides the film** (Studio, 2026-10-17): two thirds of the viewers we lose are gone by 0:45; the
   jet-engine curve fell from 47% to 33% across a welcome line, a logo sting and a title card at 0:25–0:45.
   - **0:00–0:08:** a cold open inside a real moment, motion from the first frame, no logo or greeting. The first frame
@@ -441,6 +451,17 @@ Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixe
     of the three steepest drops falls at 0:18–0:28, exactly where the voice stepped back (LCH −19 points at 0:21 on
     "You'll remember Kargil, sixteen years earlier", after its promise was paid at 0:16), and a second drop at
     0:44–0:49 where the cold open reset to a place card (Tejas −17 at 0:46).
+- **Clear and connected before clever (owner, 28 DEC 2026: "From the first second it self we need to hold audience… You need concentrate more on this for future videos too").** By 0:30 a stranger can say what
+  the thing is (its plain name), who the film is about, what happened to them and why it touches his life. A result ("they came last") is never told before the contest it belongs to. Order is cause then effect; a side trip that the main point doesn't need goes out;
+  halfway, two or three sentences say where we are; no stretch of two minutes without something at stake for a person in the film or for the viewer.
+  *Why:* the owner, as a fresh listener, left the magnet film's 720p cut in between: "I just don't know what you are actually talking". It said "fifth" at 0:19 and explained the ranking at 3:20, called the magnet "this little block", and took five side trips first.
+  The listener panels had passed it at the script. **So the panel's first test is retelling:** a listener who knows nothing hears each part once and says in one line what it's about, why he is told it and whether he stays; at the end he tells the whole story in four sentences.
+  A retelling that fails sends the script back, whatever the scores, before anything is recorded or built. A known failure (the magnet's v5) goes through as the control: a panel that passes it is too kind.
+  - **No sideways step before 1:00 either (30 DEC 2026):** the title's question stays on screen and in the voice to 1:00;
+    "why it matters to you" is one line inside it, not a new scene. *Why:* the minesweeper film asked "Where's the
+    ship?" at 0:23, then left it for cooking gas and Hormuz news from 0:25; it went from 69% kept at 0:31 to 43% at 0:49
+    (−26 points; Tejas radar −14 and Kaveri −12 over the same seconds). One film, first-day data, 70% of its views on
+    TV: recheck at 7 days.
 - **The promise check** (on the opening, before the rest is written; result at the top of `narration.md`): (1) from the
   title, thumbnail concept and sentence 1 alone, does a stranger know they clicked the right film? (2) is sentence 1
   inside a moment, not a topic statement? (3) does the first frame show the thumbnail's subject? (4) paradox at
@@ -453,7 +474,8 @@ Only the sign-off ("This is Be Practical with Kishore. Stay practical.") is fixe
   summary; the saying, then **the subscribe line straight after it**; who is solving it and the date to watch; the
   question; the closing line (§1.3). **From the payoff to the sign-off at most 35 s (owner, 11 DEC 2026).** *Why:* about
   half of the viewers still there at 90% leave before the end (kept at the end 0.07–0.23), so the ask came to about one
-  starter in eight; earlier and shorter, more of them hear it. The channel is named only in
+  starter in eight; earlier and shorter, more of them hear it. **Trial, rare-earth-magnet-2 (27 DEC 2026):** the subscribe reason sits at the payoff, before the list and the sign-off (*why:* Kaveri kept 33% at 90 s before the end,
+  27% at 40 s, 14% at 15 s). Judged at 7 days by subscribers per 1,000. The channel is named only in
   the outro; a small logo bug sits in a corner throughout.
 - **Targets:** ≥ 65% still watching at 0:30, 50% at 1:00, relative retention in the first minute ≥ 0.45 (median 0.35
   on 11 DEC 2026), average view ≥ 35%.
@@ -581,7 +603,7 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
 
 - **No audio before the opening has passed the promise check and the owner has approved `narration.md`.**
 - **As few takes as possible** (owner, 2026-11-10): Eleven v4 takes up to 10,000 characters a request, so one take for
-  a narration under 10,000 characters, or two split at a chapter break. *Why:* the whole Matsya narration in one take
+  a narration under 10,000 characters, or two split at a chapter break. **The chat gets the same single block** (28 DEC 2026: the owner was sent six, because `vo_blocks.py` still split at 1,500; its default is now 9,900). *Why:* the whole Matsya narration in one take
   was steady (162–174 wpm by quarter, even pauses) where four joined takes stepped at every join. Only paid-account
   audio is licensed for the channel.
 - **Who records (owner, 2 DEC 2026, standing):** Claude sends the blocks (click-to-copy, voice and settings, `vo_blocks.md`
@@ -615,6 +637,8 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
   takes go to the film's Drive `vo/` and pass the same checks (128 kbps app MP3s are fine).
 - **Every take is checked** with `scripts/vo_take_check.py`: a take longer than its text predicts is a repeat until
   proven otherwise; listen for the block's "listen for" names. **Never splice words into a take;** regenerate the take.
+  **Every flagged name is listened to one by one**; only numbers may be skipped. *Why (railway-wheel, 2 JAN 2027):* the
+  aligner had marked "Kolkata" (the voice said "Calcutta"), but it sat in a list of 90 harmless numbers and Gemini found it.
 - **Join takes with `scripts/vo_rejoin.py`** (lost with `Creator`; rebuild before the next two-take film), never plain
   concatenation: cut the late burst at a take's end, 5 ms fade-ins, room tone shaped to the takes' own pauses (about
   −72 dB) in the gaps, longer gaps where the story turns. *Why:* Matsya's joins clipped the next take's first word and
@@ -729,6 +753,10 @@ look reads as mass-produced, and YouTube's 2025 inauthentic-content rule targets
 2. **The pictures of a sentence together say the whole sentence:** the base shot carries it, word-pictures cut in on
    their words and return to it.
 - When no real footage exists, **draw what the words say**, never a related filler picture.
+- **The picture is the exact kind of thing the words mean, not its family.** Say what marks it out, then look for that
+  mark in the frame (a fan with a remote is a BLDC fan: modern body, remote in the hand). *Why:* the magnet film's 4K
+  showed an old regulator fan six times while the voice spoke of remote fans; our own reviews and Gemini's passed it as
+  "a ceiling fan", and the owner caught it (31 DEC 2026).
 - Planned in `word_map.md` (sentence → base shot → word cutaways → idea level), audited by the shot-word audit and the
   sentence pass (§13.1). *Why:* "Pimpri 1954" once sat over a British lab drawing in a master that passed every
   frame measurement.
@@ -1087,7 +1115,7 @@ Lyria music are not audits and stay).
 
 | Gate | Task | Replaces |
 |---|---|---|
-| Step 2 research | `research` | the owner pasting the Deep Research sweep (§4) |
+| Step 2 research | `research` | the old way, the owner pasting the sweep (ended 1 JAN 2027, §4) |
 | Step 3, as soon as the concept is written | `thumbnail` | our HTML thumbnail builds: Gemini makes the main and two challengers, Claude removes the mark and finishes them (§15.2) |
 | Plan approved (same day) | `media-scout` | late footage hunting: every beat's real source as **whole official videos**, one Termux line; Claude picks the spans (§11) |
 | Every narration version | `narration-review` | the blind listener packs of §13.2 only (never `narration.md`); our own three agents run the same packs |

@@ -8,8 +8,10 @@
 
 **Next, in order:**
 1. DONE: public, confirmed 1:33 PM IST; comment and sources reply posted (`UgySu3o1v84y209sieR4AaABAg`).
-2. The owner pins the comment, adds the two Test & Compare thumbnails and the end screen (tejas-radar).
-3. Studio checks: 24 h (28 DEC 1:30 PM IST), 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
+2. DONE, seen in Studio 27 DEC: comment pinned, three thumbnails in the test, end screen (Kaveri film, most recent upload, subscribe), Monetisation On.
+3. **24 h check, 28 DEC 1:35 PM IST: 4,221 views**, 13 likes, no viewer comments yet (tejas-radar 5,746, tejas-kaveri 2,849 at 20.5 h). Channel 1,060 subscribers. Package frozen.
+   **Day 3 check, 30 DEC 11:20 AM IST: 8,574 views**, 26 likes, no viewer comments. Analytics (first day only): average view 2:17 (31%), kept 69% at 0:30, **41% at 1:00** (radar 56%, Kaveri 56%), 5 subscribers on 4,361 views (1.1 per 1,000; radar 0.7, Kaveri 2.5), 97% from the home feed, TV 70% of views. The cliff is 0:31 to 0:49 (69% to 43%): the voice leaves "Where's the ship?" for cooking gas and Hormuz. After 1:00 it holds steadily. The plan's bet (told backwards) was dropped at v5 (told forward), so it can't be judged.
+   Next: 7 d (3 JAN), 28 d (24 JAN). Freeze title and thumbnail while the wave runs. Then rare-earth-magnet-2.
 
 **To rebuild in a fresh container:** `assets/` is not in git; pull Drive `render-media/`, `vo/` and `mix/` into `assets/` (the render workflow does this itself). Timing is locked in `vo/timing.json` (`vo/lock.json`); stills: `remotion/stills.mjs`; the mix: `scripts/score_mix.py projects/navy-minesweeper`.
 **Other films:** tejas-radar check 26 DEC 11:10 AM IST (a scheduled task of this session), then 30 DEC and 20 JAN; `PI_OkQncOpg` look due 24 DEC; then rare-earth-magnet-2 (open filings M25 to M28, plan v2).
@@ -65,3 +67,6 @@
 - **24 DEC ~2:42 PM IST:** Gemini heard and watched r04 ("close to lock"); its fixes are in (`review/gemini_cut-audit_r4_check.md`). r05 720p dispatched; then the owner's approval of the cut.
 - **24 DEC ~3 PM IST:** r05 checked and sent to the owner: https://drive.google.com/file/d/1DnJRDmnO7r8IH0y41-1ekOXDtqpDYJ1Z/view . **Waiting: the owner's approval of the cut**, then 4K once.
 - **27 DEC ~10:15 AM IST:** r05 looked at again shot by shot (two frames of each of the 120): ten small flaws fixed, 4K dispatched.
+- **24 h check, 28 DEC 1:36 PM IST (Studio):** 4.3K views (radar at 24 h: 5,746; Kaveri's first calendar day: 3,039), shown 14.6K times, 3.9% clicked (radar's lifetime rate: 5.3%), average view 2:16 (30%), +5 subscribers (radar: 7 in four days), 13 likes, Browse 97%, no viewer comments yet.
+  Retention, thumbnail test and revenue not in yet. The click rate is the weak point; three thumbnails share it, so the package stays frozen until the test or the 7-day check (3 JAN).
+- **Day 3 check, 30 DEC 11:15 AM IST:** 8.8K views in Studio, 4,685 of them in the last 48 hours, so the Browse wave is still running (Studio's day-by-day table would not load; whether it is falling is not known). 27.9K impressions, 4.5% clicks (3.9% at 24 h), average view 2:08 (28%), +8 subscribers, ₹85.64 (Monetisation works). Studio puts it above the usual range. Retention (27 DEC viewers only): 69% at 0:30, **42% at 1:00**, 27% halfway. **Steepest fall is 12 points around 0:36, just after the story leaves the Navy for cooking gas and Hormuz**, then more at 0:40 and 0:45: the wandering opening of `channel-research/2026-12-27/narration-clarity.md`. Thumbnail test still running, no winner yet. Title and thumbnail stay frozen. 7-day check goes with the 4 JAN task.

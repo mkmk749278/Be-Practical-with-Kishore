@@ -1,0 +1,87 @@
+{
+  "title": "We Built Vande Bharat. Why Foreign Wheels?",
+  "title_history": [
+    {
+      "date": "2027-01-01",
+      "title": "We Built Vande Bharat. Why Foreign Wheels?",
+      "why": "finalised by Claude with Gemini at the plan"
+    }
+  ],
+  "thumbnails": {
+    "main": "Drive thumbnails/rw_01_main_clean.jpg",
+    "challengers": [
+      "Drive thumbnails/rw_02_clean.jpg",
+      "Drive thumbnails/rw_03_v2_clean.jpg"
+    ],
+    "sources": "made by Gemini at the plan, mark removed; the film itself has no AI image"
+  },
+  "description": "India designed and built the Vande Bharat. But its first wheels came from abroad, even though one factory in Bengaluru makes nearly two lakh train wheels in a year.\n\nThe man who led the team had run the engineering of that very factory. So why couldn't he use its wheels? The answer starts in your kitchen, with an idli and a chapati. It goes through a war in Ukraine, a plant that came nine years late, and a new factory near Chennai that started commercial production on 1 January 2027.\n\nIllustrations are marked; views and claims are given to the people who made them.\n\n0:00 Foreign wheels?\n0:45 Two elephants, one coin\n1:16 Idli and chapati\n2:26 The officer's chair\n3:23 256 wheels\n4:24 Wheels stuck in a war\n5:44 The late umbrella\n7:09 What changed near Chennai\n7:59 Look down",
+  "chapters": [
+    {
+      "t": "0:00",
+      "name": "Foreign wheels?"
+    },
+    {
+      "t": "0:45",
+      "name": "Two elephants, one coin"
+    },
+    {
+      "t": "1:16",
+      "name": "Idli and chapati"
+    },
+    {
+      "t": "2:26",
+      "name": "The officer's chair"
+    },
+    {
+      "t": "3:23",
+      "name": "256 wheels"
+    },
+    {
+      "t": "4:24",
+      "name": "Wheels stuck in a war"
+    },
+    {
+      "t": "5:44",
+      "name": "The late umbrella"
+    },
+    {
+      "t": "7:09",
+      "name": "What changed near Chennai"
+    },
+    {
+      "t": "7:59",
+      "name": "Look down"
+    }
+  ],
+  "playlist": {
+    "id": "PLYqsLgsTPCfg",
+    "title": "Practical India | Hard Truths, Simply Explained"
+  },
+  "slot_ist": "11:00 AM IST, alone in the feed, once rare-earth-magnet-2 has peaked (PLAYBOOK 15.4)",
+  "monetisation": "arrives Off: the owner turns it On before the slot, with mid-roll ads at chapter breaks (the film is 9:01; PLAYBOOK 15.4)",
+  "category_id": "28",
+  "default_language": "en",
+  "default_audio_language": "en",
+  "made_for_kids": false,
+  "contains_synthetic_media": false,
+  "tags": [
+    "Vande Bharat",
+    "Vande Bharat wheels",
+    "Indian Railways",
+    "train wheel",
+    "forged wheel",
+    "Rail Wheel Factory Bengaluru",
+    "Durgapur Steel Plant",
+    "Raebareli wheel plant",
+    "Gummidipoondi",
+    "Sudhanshu Mani",
+    "Train 18",
+    "India's Missing Parts",
+    "Be Practical with Kishore"
+  ],
+  "captions": "youtube/captions.en.srt",
+  "end_screen": "the Tejas engine film (\"Kaveri Is Going Into a Tejas. Can It Fly?\"), then the playlist; set in Studio (the API cannot)",
+  "pinned_comment": "Thank you for staying till the end.\n\nOne thing I didn't want anybody to misunderstand: the poured wheel from Bengaluru is not a bad wheel. Our goods trains run on it every day. The pressed one is for the fast trains.\n\nIf you have worked in the railways, at Yelahanka, Durgapur, Raebareli or the coach factory in Chennai, tell us what you saw. And if you were that officer, with the file in front of you, would you have signed?\n\nWhen the first wheel from the Chennai plant runs under a train with people in it, we'll come back and tell you.",
+  "pinned_reply": "The sources for this film:\nhttps://pib.gov.in/PressReleasePage.aspx?PRID=2053278\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=1907205\nhttps://eprints.nmlindia.org/id/eprint/397/\nhttps://anindecisiveindian.blogspot.com/2022/04/are-there-wheels-within-wheels-in-train.html\nhttps://anindecisiveindian.blogspot.com/2023/10/has-wheel-come-full-circle-or-there.html\nhttps://sansad.in/getFile/loksabhaquestions/annex/179/AU539.pdf?source=pqals\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2357575\nhttps://www.bseindia.com/xml-data/corpfiling/AttachLive/e3b5fd64-a030-4619-8b1c-ac91e10b3ee9.pdf"
+}

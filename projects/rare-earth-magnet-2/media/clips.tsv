@@ -1,0 +1,51 @@
+# name	source (assets/)	start	end	crop	note (each use <= 4.8 s of source)
+cn_bldg	footage/07_xQoRya2tFfE.f616.mp4	129.7	132.1	890:500:100:185	CNBC-TV18: the magnet plant near Hyderabad, outside
+cn_tower	footage/07_xQoRya2tFfE.f616.mp4	133.8	137.4	890:500:100:185	CNBC-TV18: the plant building
+cn_hall	footage/07_xQoRya2tFfE.f616.mp4	193.4	195.6	890:500:100:185	CNBC-TV18: the plant hall with its furnaces
+cn_mach	footage/07_xQoRya2tFfE.f616.mp4	435.0	438.8	760:427:100:265	CNBC-TV18: machines in the plant
+cn_soumya	footage/07_xQoRya2tFfE.f616.mp4	82.6	87.2	920:518:350:185	CNBC-TV18: Soumya Kollareddy, interview
+cn_soumya2	footage/07_xQoRya2tFfE.f616.mp4	88.0	92.6	920:518:350:185	CNBC-TV18: Soumya Kollareddy, interview (later)
+dd_furn	footage/01_AL6fgYMKAuY.mp4	39.8	42.05	980:551:110:5	DD News Telangana: the vacuum furnace at Bollaram
+dd_hall	footage/01_AL6fgYMKAuY.mp4	34.85	37.5	980:551:110:5	DD News Telangana: people round the machines, inauguration day
+ff_rotor	footage/01_SkEQEaCdyFQ.mp4	532.7	536.0	1500:844:300:30	Circuit Digest: magnets going into a fan rotor, Versa Drives, Coimbatore
+ff_hand	footage/01_SkEQEaCdyFQ.mp4	512.2	516.6	1500:844:200:10	Circuit Digest: a fan rotor in the hand
+ff_stator	footage/01_SkEQEaCdyFQ.mp4	14.25	15.5	1540:866:0:60	Circuit Digest: a fan motor on the bench
+ol_work	footage/05_l5-epvU02TE.mp4	42.6	45.3	1180:664:720:10	Ola Electric: engineers at a motor
+ol_motor	footage/05_l5-epvU02TE.mp4	48.6	51.4	1080:608:800:400	Ola Electric: engineers with the ferrite motor
+qi_blocks	footage/02_JdTpOmjb5Xc.mp4	5.3	8.6	1800:1012:40:10	Qianyi Luo: magnet blocks on a bench, a factory in China
+ck_hall	owned/01_xv0orNEbLG0.mp4	36.6	39.4	1450:815:300:132	Chetak: the scooter plant
+ck_robot	owned/01_xv0orNEbLG0.mp4	47.8	50.6	1450:815:300:132	Chetak: a robot at the line
+ck_line	owned/01_xv0orNEbLG0.mp4	56.85	58.95	1450:815:470:132	Chetak: at the line
+ck_woman	owned/01_xv0orNEbLG0.mp4	62.4	65.4	1450:815:300:132	Chetak: a worker checks a part
+ck_motors	owned/01_xv0orNEbLG0.mp4	78.9	82.0	1450:815:200:132	Chetak: motors in a row
+ck_frame	owned/01_xv0orNEbLG0.mp4	109.55	111.45	1450:815:200:132	Chetak: a scooter frame on the line
+ck_seat	owned/01_xv0orNEbLG0.mp4	129.1	131.3	1450:815:250:132	Chetak: a seat goes on
+ck_front	owned/01_xv0orNEbLG0.mp4	131.45	134.35	1450:815:235:132	Chetak: the finished front
+ir_gate	owned/02_-E8U3-4liOI.mp4	125.0	128.5	1360:765:290:0	DAE film: IREL magnet facility gate, Visakhapatnam
+ir_press	owned/02_-E8U3-4liOI.mp4	109.7	112.2		DAE film: machines at IREL Visakhapatnam
+ir_panel	owned/02_-E8U3-4liOI.mp4	130.1	132.8	1400:788:420:0	DAE film: control panel at IREL Visakhapatnam
+nm_sea	owned/06_nXCKJFgsisQ.mp4	35.05	38.8	1400:788:300:40	The News Minute: the coast at Alappad, Kerala
+nm_sand	owned/06_nXCKJFgsisQ.mp4	8.5	9.88	1300:731:450:90	The News Minute: mineral sand at Alappad
+nm_heap	owned/06_nXCKJFgsisQ.mp4	199.45	200.55	1400:788:200:20	The News Minute: beach sand, close
+bm_furn	owned/07_7pcfpgTYsPM.mp4	35.6	37.7	1380:776:500:100	BMAG: a vacuum sintering furnace, China
+bm_blocks	owned/07_7pcfpgTYsPM.mp4	37.9	40.7	1420:799:480:110	BMAG: sintered blocks, China
+bm_cut	owned/07_7pcfpgTYsPM.mp4	51.4	53.85	1400:788:420:110	BMAG: blocks set for wire cutting, China
+bm_grind	owned/07_7pcfpgTYsPM.mp4	57.0	59.35	1400:788:400:110	BMAG: grinding, China
+hq_press	owned/10_fFj7RXNG4NY.mp4	41.6	45.8	1500:844:200:90	HQ Magnet: pressing in a magnetic field, China
+# st_fan, st_fan2: cut by hand with a white balance (colorchannelmixer rr=1.08 gg=0.97 bb=1.22, saturation 0.62); the raw clip is green
+#st_fan	broll/pixabay_378652.mp4	0.2	5.0		Pixabay: a three-blade ceiling fan
+#st_fan2	broll/pixabay_378652.mp4	2.6	7.4		Pixabay: the same fan, closer
+st_saw	broll/pixabay_97857.mp4	1.0	5.8		Pixabay: a saw going through stone
+st_saw2	broll/pixabay_97857.mp4	8.0	12.8	1440:810:470:100	Pixabay: the saw, closer
+ck_side	owned/01_xv0orNEbLG0.mp4	134.5	136.38	1450:815:235:132	Chetak: a finished scooter leaves the line
+ck_out	owned/01_xv0orNEbLG0.mp4	136.5	137.9	1450:815:235:132	Chetak: a finished scooter comes towards us
+nm_dig	owned/06_nXCKJFgsisQ.mp4	198.5	199.35	1400:788:200:20	The News Minute: sand being dug at Alappad
+nm_load	owned/06_nXCKJFgsisQ.mp4	9.98	12.0	1300:731:450:90	The News Minute: a loader at Alappad
+cn_floor	footage/07_xQoRya2tFfE.f616.mp4	464.7	468.5	890:500:100:185	CNBC-TV18: the machine floor from above
+tg_remote	footage/04_T7NqGaRIxZM.mp4	176.45	179.3	1706:960:140:0	Tech Guide: a Crompton BLDC ceiling fan running, its remote in the hand
+tg_fan	footage/04_T7NqGaRIxZM.mp4	146.25	149.6	1706:960:140:0	Tech Guide: a BLDC ceiling fan running
+tc_press	footage/01_k8NpYCLo81g.mp4	55.9	60.3		Tech Counsel: a thumb on the remote of an Atomberg BLDC fan, the fan turning above
+tc_night	footage/01_k8NpYCLo81g.mp4	75.9	79.9		Tech Counsel: an Atomberg BLDC fan turning in a warm-lit room
+si_fan	footage/02_jpZ10wd-cXQ.mp4	40.1	43.6		SAI INFOTECH: a Havells BLDC fan running in a showroom
+si_slow	footage/02_jpZ10wd-cXQ.mp4	165.9	168.9		SAI INFOTECH: a Havells BLDC fan turning slowly
+rk_fan	footage/03_V02O-yku6QE.f617.mp4	92.95	96.3	1720:968:190:0	RK Mix Entertainment: an Orient BLDC ceiling fan running

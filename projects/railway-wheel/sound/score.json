@@ -1,0 +1,21 @@
+{
+ "_why": "2 JAN 2027. Nine tracks, none from the last three films. The music leaves dead at 'Nobody did' (S54) and stays away through the officer's chair (S54-61), and again at 'Wait' (S106-108). Ids 1-based, film timing.",
+ "bed_rms_db": -39.5, "duck_db": -7, "duck_hold_s": 0.95, "duck_ramp_s": 1.2, "bus_rms_db": -39.5,
+ "voice_filter": "highpass=f=75,equalizer=f=220:t=q:w=1:g=1.2,acompressor=threshold=0.09:ratio=2.4:attack=8:release=160:knee=4",
+ "bus_filter": "highpass=f=30,bass=g=4:f=110:w=0.7,equalizer=f=1800:t=q:w=1.2:g=-2.5,acompressor=threshold=0.1:ratio=3:attack=15:release=250:knee=4",
+ "slots": [
+  {"track": "Clockwork Mechanism", "from": 0, "to": "s:24+3", "offset": 0, "fade_in": 1.5, "fade_out": 4, "why": "your seat, the strange part, the coin, the turning wheel"},
+  {"track": "Old Bombay", "from": "s:24-1", "to": "s:36+2", "offset": 0, "fade_in": 4, "fade_out": 4, "why": "your own kitchen"},
+  {"track": "Under Load", "from": "s:36-1", "to": "s:54-0.05", "offset": 0, "fade_in": 4, "fade_out": 0.12, "why": "two steels, a bold question; cut dead at 'Nobody did'"},
+  {"track": "Against the Odds", "from": "s:63-0.5", "to": "s:83+3", "offset": 0, "fade_in": 3, "fade_out": 4, "why": "one kitchen, fifty years, 256 wheels"},
+  {"track": "The Cascade", "from": "s:83-1", "to": "s:106-0.05", "offset": 0, "fade_in": 4, "fade_out": 0.12, "why": "the war, the road, the bill; cut dead at 'Wait'"},
+  {"track": "Ambition", "from": "s:109-0.3", "to": "s:125+3", "offset": 0, "fade_in": 3, "fade_out": 4, "why": "Raebareli, Durgapur: it already does"},
+  {"track": "New India", "from": "s:125-1", "to": "s:146+3", "offset": 0, "fade_in": 4, "fade_out": 4, "why": "the plant near Chennai, the promise"},
+  {"track": "Made in India", "from": "s:146-1", "to": "s:158+2", "offset": 0, "fade_in": 4, "fade_out": 4, "why": "a little celebration, the pencil"},
+  {"track": "Stay Practical", "from": "s:158-1", "to": "end+4", "offset": 0, "fade_in": 4, "fade_out": 1.5, "why": "the platform"}
+ ],
+ "rooms": [
+  {"file": "assets/sfx/factory_240895.mp3", "from": "s:54-0.3", "to": "s:63+1.5", "gain_db": -52, "why": "a room, so the silence is a choice and not a fault"},
+  {"file": "assets/sfx/factory_240895.mp3", "from": "s:106-0.3", "to": "s:109+1.5", "gain_db": -52, "why": "the same room at 'Wait'"}
+ ]
+}

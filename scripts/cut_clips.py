@@ -17,7 +17,8 @@ rows = [l.split("\t") for l in (film / "media/clips.tsv").read_text().splitlines
 
 def cut(r):
     n, s, a, b, c = r[:5]
-    if float(b) - float(a) > 4.81:
+    # the limit is for credited third-party excerpts; footage/px/ holds only Pixabay-licensed stock (PLAYBOOK §11), which has none
+    if float(b) - float(a) > 4.81 and not s.startswith("footage/px/"):
         return f"{n}: over 4.8 s of source"
     pad = f"{r[6]}," if len(r) > 6 and r[6].startswith("decimate") else ""  # the padding's repeated frame judders on a pan (tejas-radar r03)
     vf = pad.replace("=", "=cycle=", 1) + (f"crop={c}," if c else "") + "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=60,format=yuv420p"

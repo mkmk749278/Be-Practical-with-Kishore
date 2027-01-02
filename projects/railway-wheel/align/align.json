@@ -1,0 +1,1612 @@
+[
+ {
+  "line": 1,
+  "start": 0.0,
+  "end": 4.008,
+  "te": "You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour.",
+  "en": "You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour.",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 1.577,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "start": 4.591,
+  "end": 6.001,
+  "te": "India built this train.",
+  "en": "India built this train.",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 1.577,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "start": 6.457,
+  "end": 8.477,
+  "te": "But its first wheels came from abroad.",
+  "en": "But its first wheels came from abroad.",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "start": 9.012,
+  "end": 10.526,
+  "te": "Can't India make a train wheel?",
+  "en": "Can't India make a train wheel?",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 5,
+  "start": 10.934,
+  "end": 11.428,
+  "te": "It can.",
+  "en": "It can.",
+  "speech_vs_text": 1.6,
+  "boundary_margin": 2.675,
+  "confidence": "check"
+ },
+ {
+  "line": 6,
+  "start": 11.839,
+  "end": 16.087,
+  "te": "One factory in Bengaluru made nearly two lakh of them in a single year.",
+  "en": "One factory in Bengaluru made nearly two lakh of them in a single year.",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.949,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "start": 16.524,
+  "end": 17.782,
+  "te": "Now here's the strange part.",
+  "en": "Now here's the strange part.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.949,
+  "confidence": "high"
+ },
+ {
+  "line": 8,
+  "start": 18.114,
+  "end": 23.456,
+  "te": "The man who led the Vande Bharat team had been the chief mechanical engineer of that very factory.",
+  "en": "The man who led the Vande Bharat team had been the chief mechanical engineer of that very factory.",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.443,
+  "confidence": "high"
+ },
+ {
+  "line": 9,
+  "start": 23.892,
+  "end": 25.536,
+  "te": "His name is Sudhanshu Mani.",
+  "en": "His name is Sudhanshu Mani.",
+  "speech_vs_text": 1.21,
+  "boundary_margin": 0.443,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "start": 25.991,
+  "end": 29.154,
+  "te": "He knew Indian wheels better than you or I ever will.",
+  "en": "He knew Indian wheels better than you or I ever will.",
+  "speech_vs_text": 1.22,
+  "boundary_margin": 0.307,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "start": 29.611,
+  "end": 32.654,
+  "te": "Still, for his own train, he had to buy foreign ones.",
+  "en": "Still, for his own train, he had to buy foreign ones.",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.307,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "start": 33.009,
+  "end": 37.164,
+  "te": "And when India wanted more of these trains, their wheels got stuck in a war.",
+  "en": "And when India wanted more of these trains, their wheels got stuck in a war.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.561,
+  "confidence": "high"
+ },
+ {
+  "line": 13,
+  "start": 37.663,
+  "end": 40.831,
+  "te": "So why couldn't we put our own wheels under our own train?",
+  "en": "So why couldn't we put our own wheels under our own train?",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.749,
+  "confidence": "high"
+ },
+ {
+  "line": 14,
+  "start": 41.247,
+  "end": 43.595,
+  "te": "And whose wheels will you be riding on next time?",
+  "en": "And whose wheels will you be riding on next time?",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "start": 43.991,
+  "end": 45.215,
+  "te": "Look under your seat first.",
+  "en": "Look under your seat first.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 1.481,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "start": 45.589,
+  "end": 48.792,
+  "te": "One wheel down there can carry up to eight and a half tonnes.",
+  "en": "One wheel down there can carry up to eight and a half tonnes.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.102,
+  "confidence": "high"
+ },
+ {
+  "line": 17,
+  "start": 49.076,
+  "end": 52.365,
+  "te": "Think of two grown elephants, standing on a single wheel.",
+  "en": "Think of two grown elephants, standing on a single wheel.",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.102,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "start": 52.768,
+  "end": 57.893,
+  "te": "And where that wheel touches the rail, the patch is only about as big as a coin in your pocket.",
+  "en": "And where that wheel touches the rail, the patch is only about as big as a coin in your pocket.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.432,
+  "confidence": "high"
+ },
+ {
+  "line": 19,
+  "start": 58.37,
+  "end": 59.853,
+  "te": "Two elephants, on a coin.",
+  "en": "Two elephants, on a coin.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.368,
+  "confidence": "high"
+ },
+ {
+  "line": 20,
+  "start": 60.284,
+  "end": 64.387,
+  "te": "And at full speed, the wheel goes round about fifteen times every second.",
+  "en": "And at full speed, the wheel goes round about fifteen times every second.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.245,
+  "confidence": "high"
+ },
+ {
+  "line": 21,
+  "start": 64.823,
+  "end": 67.124,
+  "te": "So this can't be just any round piece of steel.",
+  "en": "So this can't be just any round piece of steel.",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.245,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "start": 67.575,
+  "end": 71.935,
+  "te": "If a small crack starts inside it, every turn pulls at that crack again.",
+  "en": "If a small crack starts inside it, every turn pulls at that crack again.",
+  "speech_vs_text": 1.1,
+  "boundary_margin": 0.162,
+  "confidence": "high"
+ },
+ {
+  "line": 23,
+  "start": 72.337,
+  "end": 74.467,
+  "te": "Now, there are two ways to make such a wheel.",
+  "en": "Now, there are two ways to make such a wheel.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.162,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "start": 74.779,
+  "end": 77.114,
+  "te": "And you know both of them from your own kitchen.",
+  "en": "And you know both of them from your own kitchen.",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.31,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "start": 77.532,
+  "end": 78.721,
+  "te": "Idli, and chapati.",
+  "en": "Idli, and chapati.",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.31,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "start": 79.15,
+  "end": 82.274,
+  "te": "For an idli, you pour batter into a mould, and let it set.",
+  "en": "For an idli, you pour batter into a mould, and let it set.",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.488,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "start": 82.784,
+  "end": 84.383,
+  "te": "That's how Bengaluru makes a wheel.",
+  "en": "That's how Bengaluru makes a wheel.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.804,
+  "confidence": "high"
+ },
+ {
+  "line": 28,
+  "start": 84.777,
+  "end": 89.085,
+  "te": "Old wheels are cut up and melted, and the liquid steel is poured into a mould.",
+  "en": "Old wheels are cut up and melted, and the liquid steel is poured into a mould.",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.804,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "start": 89.474,
+  "end": 93.323,
+  "te": "For a chapati, you take a ball of dough, press it, and roll it out.",
+  "en": "For a chapati, you take a ball of dough, press it, and roll it out.",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.376,
+  "confidence": "high"
+ },
+ {
+  "line": 30,
+  "start": 93.624,
+  "end": 94.535,
+  "te": "That's the other kind.",
+  "en": "That's the other kind.",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.376,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "start": 94.929,
+  "end": 99.581,
+  "te": "A red-hot block of solid steel is pressed and rolled, until it becomes a wheel.",
+  "en": "A red-hot block of solid steel is pressed and rolled, until it becomes a wheel.",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.261,
+  "confidence": "high"
+ },
+ {
+  "line": 32,
+  "start": 100.025,
+  "end": 101.643,
+  "te": "Now pull them apart with your fingers.",
+  "en": "Now pull them apart with your fingers.",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.261,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "start": 102.014,
+  "end": 103.733,
+  "te": "The idli breaks all at once.",
+  "en": "The idli breaks all at once.",
+  "speech_vs_text": 1.26,
+  "boundary_margin": 1.274,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "start": 104.123,
+  "end": 107.279,
+  "te": "The chapati stretches first, and then it tears slowly.",
+  "en": "The chapati stretches first, and then it tears slowly.",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.699,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "start": 107.68,
+  "end": 109.233,
+  "te": "Steel isn't food, of course.",
+  "en": "Steel isn't food, of course.",
+  "speech_vs_text": 1.2,
+  "boundary_margin": 0.699,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "start": 109.503,
+  "end": 115.648,
+  "te": "But a government laboratory in Jamshedpur tested steel from both kinds of wheel, and saw something close to that.",
+  "en": "But a government laboratory in Jamshedpur tested steel from both kinds of wheel, and saw something close to that.",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.415,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "start": 115.959,
+  "end": 118.434,
+  "te": "In the poured steel, the crack ran suddenly.",
+  "en": "In the poured steel, the crack ran suddenly.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.415,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "start": 118.815,
+  "end": 121.043,
+  "te": "In the pressed steel, it tore slowly.",
+  "en": "In the pressed steel, it tore slowly.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.288,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "start": 121.425,
+  "end": 123.188,
+  "te": "Which one would you want under your family?",
+  "en": "Which one would you want under your family?",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.288,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "start": 123.56,
+  "end": 124.673,
+  "te": "The slow one, of course.",
+  "en": "The slow one, of course.",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.338,
+  "confidence": "high"
+ },
+ {
+  "line": 41,
+  "start": 124.981,
+  "end": 127.493,
+  "te": "Slow gives somebody a chance to find the crack.",
+  "en": "Slow gives somebody a chance to find the crack.",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.239,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "start": 127.942,
+  "end": 130.86,
+  "te": "Fast passenger trains around the world run on pressed wheels.",
+  "en": "Fast passenger trains around the world run on pressed wheels.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.239,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "start": 131.342,
+  "end": 134.814,
+  "te": "Mani says that's partly old habit, and not only engineering.",
+  "en": "Mani says that's partly old habit, and not only engineering.",
+  "speech_vs_text": 1.09,
+  "boundary_margin": 0.328,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "start": 135.142,
+  "end": 136.834,
+  "te": "Still, that's how the world does it.",
+  "en": "Still, that's how the world does it.",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.222,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "start": 137.242,
+  "end": 139.048,
+  "te": "So is the poured wheel a bad wheel?",
+  "en": "So is the poured wheel a bad wheel?",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.222,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "start": 139.43,
+  "end": 140.004,
+  "te": "Not at all.",
+  "en": "Not at all.",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 2.267,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "start": 140.294,
+  "end": 141.508,
+  "te": "Our goods trains run on it.",
+  "en": "Our goods trains run on it.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 1.999,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "start": 141.924,
+  "end": 146.828,
+  "te": "And if you've taken a local train, or the Kolkata Metro, poured wheels may have carried you too.",
+  "en": "And if you've taken a local train, or the Kolkata Metro, poured wheels may have carried you too.",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.329,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "start": 147.236,
+  "end": 155.288,
+  "te": "Mani says that factory has supplied more than forty lakh wheels, and except for one or two odd cases, not one of them has failed.",
+  "en": "Mani says that factory has supplied more than forty lakh wheels, and except for one or two odd cases, not one of them has failed.",
+  "speech_vs_text": 1.14,
+  "boundary_margin": 0.013,
+  "confidence": "check"
+ },
+ {
+  "line": 50,
+  "start": 155.626,
+  "end": 157.614,
+  "te": "So he asked a bold question.",
+  "en": "So he asked a bold question.",
+  "speech_vs_text": 1.25,
+  "boundary_margin": 0.013,
+  "confidence": "check"
+ },
+ {
+  "line": 51,
+  "start": 158.013,
+  "end": 161.213,
+  "te": "Why not put our poured wheels under faster passenger coaches?",
+  "en": "Why not put our poured wheels under faster passenger coaches?",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.351,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "start": 161.627,
+  "end": 165.72,
+  "te": "The railways did try them, but only till a hundred and ten kilometres an hour.",
+  "en": "The railways did try them, but only till a hundred and ten kilometres an hour.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.147,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "start": 166.118,
+  "end": 169.293,
+  "te": "To go faster, somebody senior had to say yes.",
+  "en": "To go faster, somebody senior had to say yes.",
+  "speech_vs_text": 1.34,
+  "boundary_margin": 0.147,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "start": 169.747,
+  "end": 170.396,
+  "te": "Nobody did.",
+  "en": "Nobody did.",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.709,
+  "confidence": "high"
+ },
+ {
+  "line": 55,
+  "start": 170.85,
+  "end": 172.803,
+  "te": "Mani says they didn't have the courage.",
+  "en": "Mani says they didn't have the courage.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.109,
+  "confidence": "high"
+ },
+ {
+  "line": 56,
+  "start": 173.227,
+  "end": 175.511,
+  "te": "But sit in that officer's chair for a minute.",
+  "en": "But sit in that officer's chair for a minute.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.109,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "start": 175.89,
+  "end": 177.038,
+  "te": "The file is in front of you.",
+  "en": "The file is in front of you.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.297,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "start": 177.401,
+  "end": 182.676,
+  "te": "Even Mani agrees, there was no proof of poured wheels under passengers at a hundred and twenty or more.",
+  "en": "Even Mani agrees, there was no proof of poured wheels under passengers at a hundred and twenty or more.",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.297,
+  "confidence": "high"
+ },
+ {
+  "line": 59,
+  "start": 183.068,
+  "end": 185.965,
+  "te": "If you sign, and you're wrong, people could die.",
+  "en": "If you sign, and you're wrong, people could die.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.322,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "start": 186.39,
+  "end": 186.988,
+  "te": "Would you sign?",
+  "en": "Would you sign?",
+  "speech_vs_text": 0.81,
+  "boundary_margin": 0.485,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "start": 187.44,
+  "end": 188.389,
+  "te": "I'm not sure I could.",
+  "en": "I'm not sure I could.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "start": 188.782,
+  "end": 190.636,
+  "te": "And that doesn't make the officer a coward.",
+  "en": "And that doesn't make the officer a coward.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "start": 190.999,
+  "end": 193.64,
+  "te": "So the fast trains needed the chapati kind.",
+  "en": "So the fast trains needed the chapati kind.",
+  "speech_vs_text": 1.22,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "start": 194.096,
+  "end": 195.507,
+  "te": "And where could you get those in India?",
+  "en": "And where could you get those in India?",
+  "speech_vs_text": 0.74,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "start": 195.916,
+  "end": 198.167,
+  "te": "For a long time, there was only one kitchen.",
+  "en": "For a long time, there was only one kitchen.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 66,
+  "start": 198.582,
+  "end": 200.242,
+  "te": "The steel plant at Durgapur.",
+  "en": "The steel plant at Durgapur.",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "start": 200.647,
+  "end": 202.451,
+  "te": "Durgapur made good pressed wheels.",
+  "en": "Durgapur made good pressed wheels.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.605,
+  "confidence": "high"
+ },
+ {
+  "line": 68,
+  "start": 202.873,
+  "end": 205.607,
+  "te": "Just not enough of them, and not every new type.",
+  "en": "Just not enough of them, and not every new type.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.605,
+  "confidence": "high"
+ },
+ {
+  "line": 69,
+  "start": 205.966,
+  "end": 207.705,
+  "te": "So the rest came from other countries.",
+  "en": "So the rest came from other countries.",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.678,
+  "confidence": "high"
+ },
+ {
+  "line": 70,
+  "start": 208.188,
+  "end": 209.337,
+  "te": "Not for a year or two.",
+  "en": "Not for a year or two.",
+  "speech_vs_text": 1.16,
+  "boundary_margin": 0.371,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "start": 209.758,
+  "end": 211.399,
+  "te": "For more than fifty years.",
+  "en": "For more than fifty years.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.371,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "start": 211.794,
+  "end": 214.597,
+  "te": "Now you can see the wall that Mani's own team ran into.",
+  "en": "Now you can see the wall that Mani's own team ran into.",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.61,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "start": 214.991,
+  "end": 218.443,
+  "te": "They had about eighteen months to build a completely new train.",
+  "en": "They had about eighteen months to build a completely new train.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.447,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "start": 218.796,
+  "end": 223.107,
+  "te": "And for the first two trains, they needed only two hundred and fifty-six wheels.",
+  "en": "And for the first two trains, they needed only two hundred and fifty-six wheels.",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.171,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "start": 223.471,
+  "end": 224.515,
+  "te": "Keep that number in your head.",
+  "en": "Keep that number in your head.",
+  "speech_vs_text": 0.7,
+  "boundary_margin": 0.171,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "start": 224.995,
+  "end": 226.773,
+  "te": "Two hundred and fifty-six.",
+  "en": "Two hundred and fifty-six.",
+  "speech_vs_text": 1.12,
+  "boundary_margin": 0.136,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "start": 227.151,
+  "end": 229.131,
+  "te": "To you and me, that sounds like plenty.",
+  "en": "To you and me, that sounds like plenty.",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.136,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "start": 229.525,
+  "end": 232.789,
+  "te": "To a big wheel maker, it's too small an order to bother with.",
+  "en": "To a big wheel maker, it's too small an order to bother with.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.265,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "start": 233.258,
+  "end": 237.502,
+  "te": "And Durgapur, he says, couldn't design and deliver a new wheel in a year.",
+  "en": "And Durgapur, he says, couldn't design and deliver a new wheel in a year.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.365,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "start": 237.87,
+  "end": 243.434,
+  "te": "So they gave the job to a company in Aurangabad, and that company brought the wheels from the Czech Republic.",
+  "en": "So they gave the job to a company in Aurangabad, and that company brought the wheels from the Czech Republic.",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.469,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "start": 243.87,
+  "end": 246.233,
+  "te": "The train ran, and you probably saw the pictures.",
+  "en": "The train ran, and you probably saw the pictures.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.469,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "start": 246.751,
+  "end": 248.941,
+  "te": "But did you ever wonder who made the wheels?",
+  "en": "But did you ever wonder who made the wheels?",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.584,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "start": 249.376,
+  "end": 250.833,
+  "te": "That worked for two trains.",
+  "en": "That worked for two trains.",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.407,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "start": 251.115,
+  "end": 254.125,
+  "te": "But by twenty twenty-two, India wanted dozens more.",
+  "en": "But by twenty twenty-two, India wanted dozens more.",
+  "speech_vs_text": 1.08,
+  "boundary_margin": 0.407,
+  "confidence": "high"
+ },
+ {
+  "line": 85,
+  "start": 254.503,
+  "end": 256.803,
+  "te": "This time, the wheels were ordered from Ukraine.",
+  "en": "This time, the wheels were ordered from Ukraine.",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.613,
+  "confidence": "high"
+ },
+ {
+  "line": 86,
+  "start": 257.229,
+  "end": 258.218,
+  "te": "You can see what's coming.",
+  "en": "You can see what's coming.",
+  "speech_vs_text": 0.8,
+  "boundary_margin": 0.588,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "start": 258.611,
+  "end": 260.444,
+  "te": "And in February, the war began.",
+  "en": "And in February, the war began.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.438,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "start": 260.849,
+  "end": 263.691,
+  "te": "In Chennai, the new train was waiting for its wheels.",
+  "en": "In Chennai, the new train was waiting for its wheels.",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.271,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "start": 264.05,
+  "end": 268.992,
+  "te": "In Ukraine, a hundred and twenty-eight of its wheels were finished, and couldn't get out.",
+  "en": "In Ukraine, a hundred and twenty-eight of its wheels were finished, and couldn't get out.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.258,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "start": 269.325,
+  "end": 271.833,
+  "te": "So how do you take train wheels out of a war?",
+  "en": "So how do you take train wheels out of a war?",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.258,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "start": 272.24,
+  "end": 272.761,
+  "te": "By road.",
+  "en": "By road.",
+  "speech_vs_text": 1.4,
+  "boundary_margin": 2.025,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "start": 273.142,
+  "end": 276.763,
+  "te": "They were loaded on trucks, and driven across the border into Romania.",
+  "en": "They were loaded on trucks, and driven across the border into Romania.",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.263,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "start": 277.181,
+  "end": 279.455,
+  "te": "From there, they were put on a plane to Chennai.",
+  "en": "From there, they were put on a plane to Chennai.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.263,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "start": 279.885,
+  "end": 280.362,
+  "te": "Can you see it?",
+  "en": "Can you see it?",
+  "speech_vs_text": 0.7,
+  "boundary_margin": 0.226,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "start": 280.797,
+  "end": 284.875,
+  "te": "Train wheels, going by truck and by plane, to reach a train.",
+  "en": "Train wheels, going by truck and by plane, to reach a train.",
+  "speech_vs_text": 1.17,
+  "boundary_margin": 0.192,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "start": 285.298,
+  "end": 286.82,
+  "te": "You'll be glad to know they got here.",
+  "en": "You'll be glad to know they got here.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.192,
+  "confidence": "high"
+ },
+ {
+  "line": 97,
+  "start": 287.23,
+  "end": 290.253,
+  "te": "But the train's trial runs had been pushed back by months.",
+  "en": "But the train's trial runs had been pushed back by months.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.195,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "start": 290.622,
+  "end": 292.438,
+  "te": "And the trouble didn't stop at Vande Bharat.",
+  "en": "And the trouble didn't stop at Vande Bharat.",
+  "speech_vs_text": 0.84,
+  "boundary_margin": 0.195,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "start": 292.895,
+  "end": 297.328,
+  "te": "The ordinary long-distance coach you take to your home town may need pressed wheels too.",
+  "en": "The ordinary long-distance coach you take to your home town may need pressed wheels too.",
+  "speech_vs_text": 0.96,
+  "boundary_margin": 0.382,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "start": 297.672,
+  "end": 301.565,
+  "te": "The railways had picked a maker in Ukraine for thirty thousand of those.",
+  "en": "The railways had picked a maker in Ukraine for thirty thousand of those.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.382,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "start": 301.967,
+  "end": 303.842,
+  "te": "Because of the war, it couldn't supply.",
+  "en": "Because of the war, it couldn't supply.",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.477,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "start": 304.387,
+  "end": 307.753,
+  "te": "So India turned to China, for thirty-nine thousand wheels.",
+  "en": "So India turned to China, for thirty-nine thousand wheels.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.445,
+  "confidence": "high"
+ },
+ {
+  "line": 103,
+  "start": 308.227,
+  "end": 310.956,
+  "te": "Even after that, the foreign bill kept climbing.",
+  "en": "Even after that, the foreign bill kept climbing.",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.285,
+  "confidence": "high"
+ },
+ {
+  "line": 104,
+  "start": 311.395,
+  "end": 319.725,
+  "te": "In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.",
+  "en": "In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.202,
+  "confidence": "high"
+ },
+ {
+  "line": 105,
+  "start": 320.182,
+  "end": 323.947,
+  "te": "So we could pour our own wheels, but we still had to buy the pressed ones.",
+  "en": "So we could pour our own wheels, but we still had to buy the pressed ones.",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.202,
+  "confidence": "high"
+ },
+ {
+  "line": 106,
+  "start": 324.556,
+  "end": 324.804,
+  "te": "Wait.",
+  "en": "Wait.",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 2.727,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "start": 325.323,
+  "end": 326.82,
+  "te": "Didn't anybody see this coming?",
+  "en": "Didn't anybody see this coming?",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "start": 327.316,
+  "end": 328.083,
+  "te": "Somebody did.",
+  "en": "Somebody did.",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 2.723,
+  "confidence": "high"
+ },
+ {
+  "line": 109,
+  "start": 328.452,
+  "end": 334.643,
+  "te": "Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.",
+  "en": "Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 1.129,
+  "confidence": "high"
+ },
+ {
+  "line": 110,
+  "start": 335.106,
+  "end": 336.848,
+  "te": "Would you like to guess how long that took?",
+  "en": "Would you like to guess how long that took?",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.283,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "start": 337.228,
+  "end": 341.89,
+  "te": "The first truck, with wheels for engines, left in December, twenty twenty-one.",
+  "en": "The first truck, with wheels for engines, left in December, twenty twenty-one.",
+  "speech_vs_text": 1.13,
+  "boundary_margin": 0.283,
+  "confidence": "high"
+ },
+ {
+  "line": 112,
+  "start": 342.234,
+  "end": 343.832,
+  "te": "And the first wheels for your coaches?",
+  "en": "And the first wheels for your coaches?",
+  "speech_vs_text": 0.83,
+  "boundary_margin": 0.934,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "start": 344.217,
+  "end": 345.89,
+  "te": "October, twenty twenty-two.",
+  "en": "October, twenty twenty-two.",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.268,
+  "confidence": "high"
+ },
+ {
+  "line": 114,
+  "start": 346.282,
+  "end": 349.926,
+  "te": "Nine years after the agreement, and months after the war had begun.",
+  "en": "Nine years after the agreement, and months after the war had begun.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.268,
+  "confidence": "high"
+ },
+ {
+  "line": 115,
+  "start": 350.279,
+  "end": 353.723,
+  "te": "It's like the umbrella that arrives after you've reached home, wet.",
+  "en": "It's like the umbrella that arrives after you've reached home, wet.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.05,
+  "confidence": "high"
+ },
+ {
+  "line": 116,
+  "start": 354.072,
+  "end": 355.79,
+  "te": "Still, you did get your umbrella.",
+  "en": "Still, you did get your umbrella.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.05,
+  "confidence": "high"
+ },
+ {
+  "line": 117,
+  "start": 356.12,
+  "end": 359.498,
+  "te": "And in twenty twenty-four, the railways took over the plant themselves.",
+  "en": "And in twenty twenty-four, the railways took over the plant themselves.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.778,
+  "confidence": "high"
+ },
+ {
+  "line": 118,
+  "start": 359.937,
+  "end": 362.599,
+  "te": "That year, it made about thirty-three thousand wheels.",
+  "en": "That year, it made about thirty-three thousand wheels.",
+  "speech_vs_text": 0.98,
+  "boundary_margin": 0.102,
+  "confidence": "high"
+ },
+ {
+  "line": 119,
+  "start": 362.932,
+  "end": 365.349,
+  "te": "The next year, more than fifty-nine thousand.",
+  "en": "The next year, more than fifty-nine thousand.",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.102,
+  "confidence": "high"
+ },
+ {
+  "line": 120,
+  "start": 365.697,
+  "end": 369.358,
+  "te": "Better still, Durgapur stepped up too, and you may not have heard this.",
+  "en": "Better still, Durgapur stepped up too, and you may not have heard this.",
+  "speech_vs_text": 0.93,
+  "boundary_margin": 0.231,
+  "confidence": "high"
+ },
+ {
+  "line": 121,
+  "start": 369.655,
+  "end": 375.035,
+  "te": "In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India.",
+  "en": "In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India.",
+  "speech_vs_text": 1.11,
+  "boundary_margin": 0.177,
+  "confidence": "high"
+ },
+ {
+  "line": 122,
+  "start": 375.289,
+  "end": 380.214,
+  "te": "By the end of November, twenty twenty-six, it had supplied more than four thousand seven hundred.",
+  "en": "By the end of November, twenty twenty-six, it had supplied more than four thousand seven hundred.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.177,
+  "confidence": "high"
+ },
+ {
+  "line": 123,
+  "start": 380.542,
+  "end": 384.91,
+  "te": "So if someone tells you India can't make them, you can say it already does.",
+  "en": "So if someone tells you India can't make them, you can say it already does.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.242,
+  "confidence": "high"
+ },
+ {
+  "line": 124,
+  "start": 385.275,
+  "end": 387.634,
+  "te": "But before you relax, it's not enough yet.",
+  "en": "But before you relax, it's not enough yet.",
+  "speech_vs_text": 1.07,
+  "boundary_margin": 0.242,
+  "confidence": "high"
+ },
+ {
+  "line": 125,
+  "start": 387.904,
+  "end": 392.914,
+  "te": "That same year, the Raebareli plant ran short of gas, and some of its machines broke down.",
+  "en": "That same year, the Raebareli plant ran short of gas, and some of its machines broke down.",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 0.356,
+  "confidence": "high"
+ },
+ {
+  "line": 126,
+  "start": 393.253,
+  "end": 395.375,
+  "te": "That's from the notes of the railways' own meeting.",
+  "en": "That's from the notes of the railways' own meeting.",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 0.412,
+  "confidence": "high"
+ },
+ {
+  "line": 127,
+  "start": 395.667,
+  "end": 396.965,
+  "te": "So fewer wheels came out.",
+  "en": "So fewer wheels came out.",
+  "speech_vs_text": 1.05,
+  "boundary_margin": 1.179,
+  "confidence": "high"
+ },
+ {
+  "line": 128,
+  "start": 397.24,
+  "end": 399.709,
+  "te": "And the railways went back and imported more.",
+  "en": "And the railways went back and imported more.",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 129,
+  "start": 400.093,
+  "end": 401.559,
+  "te": "Two plants just weren't enough.",
+  "en": "Two plants just weren't enough.",
+  "speech_vs_text": 0.95,
+  "boundary_margin": 0.427,
+  "confidence": "high"
+ },
+ {
+  "line": 130,
+  "start": 402.043,
+  "end": 404.413,
+  "te": "India needed one more, and a big one.",
+  "en": "India needed one more, and a big one.",
+  "speech_vs_text": 1.15,
+  "boundary_margin": 0.096,
+  "confidence": "high"
+ },
+ {
+  "line": 131,
+  "start": 404.741,
+  "end": 407.889,
+  "te": "That brings us to the first of January, twenty twenty-seven.",
+  "en": "That brings us to the first of January, twenty twenty-seven.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.079,
+  "confidence": "high"
+ },
+ {
+  "line": 132,
+  "start": 408.163,
+  "end": 412.009,
+  "te": "Near Chennai, a new plant announced that it has started commercial production.",
+  "en": "Near Chennai, a new plant announced that it has started commercial production.",
+  "speech_vs_text": 0.87,
+  "boundary_margin": 0.079,
+  "confidence": "high"
+ },
+ {
+  "line": 133,
+  "start": 412.32,
+  "end": 415.912,
+  "te": "It's built to make two lakh twenty-eight thousand pressed wheels a year.",
+  "en": "It's built to make two lakh twenty-eight thousand pressed wheels a year.",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.15,
+  "confidence": "high"
+ },
+ {
+  "line": 134,
+  "start": 416.229,
+  "end": 419.27,
+  "te": "The railways had expected to need about two lakh a year by now.",
+  "en": "The railways had expected to need about two lakh a year by now.",
+  "speech_vs_text": 0.92,
+  "boundary_margin": 0.141,
+  "confidence": "high"
+ },
+ {
+  "line": 135,
+  "start": 419.617,
+  "end": 422.439,
+  "te": "Why would two private companies build something that big?",
+  "en": "Why would two private companies build something that big?",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.141,
+  "confidence": "high"
+ },
+ {
+  "line": 136,
+  "start": 422.842,
+  "end": 424.058,
+  "te": "Would you put your money into it?",
+  "en": "Would you put your money into it?",
+  "speech_vs_text": 0.76,
+  "boundary_margin": 3.283,
+  "confidence": "high"
+ },
+ {
+  "line": 137,
+  "start": 424.406,
+  "end": 425.353,
+  "te": "Go back to that number.",
+  "en": "Go back to that number.",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.701,
+  "confidence": "high"
+ },
+ {
+  "line": 138,
+  "start": 425.728,
+  "end": 427.191,
+  "te": "Two hundred and fifty-six.",
+  "en": "Two hundred and fifty-six.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.271,
+  "confidence": "high"
+ },
+ {
+  "line": 139,
+  "start": 427.523,
+  "end": 430.507,
+  "te": "Would you build a giant plant for two hundred and fifty-six wheels?",
+  "en": "Would you build a giant plant for two hundred and fifty-six wheels?",
+  "speech_vs_text": 0.89,
+  "boundary_margin": 0.271,
+  "confidence": "high"
+ },
+ {
+  "line": 140,
+  "start": 430.839,
+  "end": 431.513,
+  "te": "Nobody would.",
+  "en": "Nobody would.",
+  "speech_vs_text": 0.99,
+  "boundary_margin": 0.498,
+  "confidence": "high"
+ },
+ {
+  "line": 141,
+  "start": 431.826,
+  "end": 434.339,
+  "te": "This time, the railways promised to keep buying.",
+  "en": "This time, the railways promised to keep buying.",
+  "speech_vs_text": 0.97,
+  "boundary_margin": 0.498,
+  "confidence": "high"
+ },
+ {
+  "line": 142,
+  "start": 434.636,
+  "end": 437.473,
+  "te": "Eighty thousand wheels a year, for twenty years.",
+  "en": "Eighty thousand wheels a year, for twenty years.",
+  "speech_vs_text": 1.0,
+  "boundary_margin": 0.251,
+  "confidence": "high"
+ },
+ {
+  "line": 143,
+  "start": 437.825,
+  "end": 440.073,
+  "te": "And I think that's the real answer to our question.",
+  "en": "And I think that's the real answer to our question.",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.251,
+  "confidence": "high"
+ },
+ {
+  "line": 144,
+  "start": 440.419,
+  "end": 443.09,
+  "te": "India had the steel, and it had the engineers.",
+  "en": "India had the steel, and it had the engineers.",
+  "speech_vs_text": 1.06,
+  "boundary_margin": 0.494,
+  "confidence": "high"
+ },
+ {
+  "line": 145,
+  "start": 443.444,
+  "end": 449.191,
+  "te": "What a wheel plant also needs is a buyer who says, build it, and I'll be there every year.",
+  "en": "What a wheel plant also needs is a buyer who says, build it, and I'll be there every year.",
+  "speech_vs_text": 1.19,
+  "boundary_margin": 0.274,
+  "confidence": "high"
+ },
+ {
+  "line": 146,
+  "start": 449.723,
+  "end": 450.951,
+  "te": "So should we celebrate?",
+  "en": "So should we celebrate?",
+  "speech_vs_text": 0.88,
+  "boundary_margin": 0.274,
+  "confidence": "high"
+ },
+ {
+  "line": 147,
+  "start": 451.448,
+  "end": 451.814,
+  "te": "A little.",
+  "en": "A little.",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.765,
+  "confidence": "high"
+ },
+ {
+  "line": 148,
+  "start": 452.305,
+  "end": 455.685,
+  "te": "A plant that can make two lakh wheels hasn't made them yet.",
+  "en": "A plant that can make two lakh wheels hasn't made them yet.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.248,
+  "confidence": "high"
+ },
+ {
+  "line": 149,
+  "start": 456.075,
+  "end": 459.036,
+  "te": "The railways had been expecting its wheels from last August.",
+  "en": "The railways had been expecting its wheels from last August.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.101,
+  "confidence": "high"
+ },
+ {
+  "line": 150,
+  "start": 459.316,
+  "end": 464.374,
+  "te": "But in November, it had made just three hundred trial wheels, and they were still being checked.",
+  "en": "But in November, it had made just three hundred trial wheels, and they were still being checked.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.101,
+  "confidence": "high"
+ },
+ {
+  "line": 151,
+  "start": 464.698,
+  "end": 468.18,
+  "te": "So if you want to know whether it's working, watch for one simple thing.",
+  "en": "So if you want to know whether it's working, watch for one simple thing.",
+  "speech_vs_text": 0.9,
+  "boundary_margin": 0.114,
+  "confidence": "high"
+ },
+ {
+  "line": 152,
+  "start": 468.687,
+  "end": 474.031,
+  "te": "The first report of a wheel from that Chennai plant, running under a train with people in it.",
+  "en": "The first report of a wheel from that Chennai plant, running under a train with people in it.",
+  "speech_vs_text": 1.01,
+  "boundary_margin": 0.141,
+  "confidence": "high"
+ },
+ {
+  "line": 153,
+  "start": 474.359,
+  "end": 480.358,
+  "te": "Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel.",
+  "en": "Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel.",
+  "speech_vs_text": 0.94,
+  "boundary_margin": 0.141,
+  "confidence": "high"
+ },
+ {
+  "line": 154,
+  "start": 480.916,
+  "end": 484.12,
+  "te": "Subscribe, and when that wheel starts turning, we'll tell you.",
+  "en": "Subscribe, and when that wheel starts turning, we'll tell you.",
+  "speech_vs_text": 0.91,
+  "boundary_margin": 0.269,
+  "confidence": "high"
+ },
+ {
+  "line": 155,
+  "start": 484.492,
+  "end": 488.058,
+  "te": "This channel has a running list of what India still has to buy abroad.",
+  "en": "This channel has a running list of what India still has to buy abroad.",
+  "speech_vs_text": 1.03,
+  "boundary_margin": 0.269,
+  "confidence": "high"
+ },
+ {
+  "line": 156,
+  "start": 488.496,
+  "end": 490.29,
+  "te": "I'm not crossing out the train wheel today.",
+  "en": "I'm not crossing out the train wheel today.",
+  "speech_vs_text": 0.85,
+  "boundary_margin": 0.249,
+  "confidence": "high"
+ },
+ {
+  "line": 157,
+  "start": 490.689,
+  "end": 491.824,
+  "te": "But I've picked up the pencil.",
+  "en": "But I've picked up the pencil.",
+  "speech_vs_text": 0.68,
+  "boundary_margin": 0.249,
+  "confidence": "check"
+ },
+ {
+  "line": 158,
+  "start": 492.211,
+  "end": 497.653,
+  "te": "And when a Vande Bharat next comes into your station, everybody will look at its beautiful nose.",
+  "en": "And when a Vande Bharat next comes into your station, everybody will look at its beautiful nose.",
+  "speech_vs_text": 1.02,
+  "boundary_margin": 0.203,
+  "confidence": "high"
+ },
+ {
+  "line": 159,
+  "start": 498.077,
+  "end": 499.652,
+  "te": "You look down, at the wheels.",
+  "en": "You look down, at the wheels.",
+  "speech_vs_text": 0.73,
+  "boundary_margin": 0.203,
+  "confidence": "high"
+ },
+ {
+  "line": 160,
+  "start": 500.269,
+  "end": 502.077,
+  "te": "This is Be Practical with Kishore.",
+  "en": "This is Be Practical with Kishore.",
+  "speech_vs_text": 1.04,
+  "boundary_margin": 0.548,
+  "confidence": "high"
+ },
+ {
+  "line": 161,
+  "start": 502.567,
+  "end": 503.261,
+  "te": "Stay practical.",
+  "en": "Stay practical.",
+  "speech_vs_text": 0.86,
+  "boundary_margin": 9.9,
+  "confidence": "high"
+ }
+]

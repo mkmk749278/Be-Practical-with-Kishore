@@ -1,5 +1,5 @@
 Opportunity Radar
-Updated: 2026-12-27 07:35 IST (Sunday)
+Updated: 2027-01-01 07:25 IST (Friday)
 
 
 === COMMON ===
@@ -44,27 +44,68 @@ Weekly Digest (Week ending Sunday, 2026-12-13 IST)
 20. What's next (Distribution): Test YouTube Auto-Dubbing on one proven BPK hit and verify Lumin Futures ep01 is Public before scripting ep02.
 
 
-The Opportunity Board (Re-ranked 2026-12-27 IST)
-1. Review & approve navy-minesweeper r05 720p + log tejas-radar 72h check (BPK) — tejas-radar proved 5,746/24h velocity while HAL's first 5 Tejas Mk1A jets near late-Dec/early-Jan handover (Kotak Neo, Dec 22); shipping navy-minesweeper keeps YPP momentum hot.
-First step: Watch r05 720p, give go/fix note, confirm monetisation ON before publish, and log tejas-radar 72h stats. Owner.
-2. Lock second Titan film treatment & thumbnails (Margin of Error) — Our first Titan NTSB graph film (2.1K views) is already recommended beside Scott Manley's 1.1M Titan video while Mentour's Black Box sits at 2.3M views; doubling down rides proven 8.4M-view demand.
-First step: Finalise Gemini review on thumbnails + official paper-trail treatment and kick off script/narration. Gemini + Owner.
-3. Run ABFM/BRBL fresh-listen & zero-miss audit + patch Dec 21–24 RBI circulars (CAIIB) — All ABFM/BRBL scripts are written (Dec 25) and RBI's Dec 21–24 Notifications (3 Payment Systems Directions + 11 Governance Amendments) land 4 days before the Dec 31 syllabus cut-off for May–June 2027.
-First step: Complete two-listen 8+ lock pass and add a Dec 21–24 RBI circular delta check to BRBL/BFM. Gemini + Claude.
-4. Ship Episode 1 ("HOA fees") on The Itemized Bill — Channel identity (logo + banner) is live and Dave - Coach passed voice test; HOA/townhouse hidden-cost explainers are active right now (More Perfect Union / YouTube, Dec 13).
-First step: Lock HOA final script + standard-rate Dave - Coach voiceover (avoiding ElevenLabs custom-rate voices flagged in Dec 21 changelog) and render first receipt-motion cut. Claude + Owner.
-5. Design & forward-test one new entry/exit hypothesis for Lumin app (360-v2) — Dec 24 audit of 4,441 signals proved existing filters fail out-of-sample (-0.12%/trade on user fill); only a fresh entry/exit mechanism tested forward can turn edge positive.
-First step: Spec 1 clean entry/exit rule on user-fillable limit/market levels in 360-v2 and verify FLEXUSDT TradFi delisting cleanup before Dec 29 15:30 UTC (Binance Square, Dec 23). Claude.
-6. Schedule West Reading 4K master & keep record-work Shorts cadence (Margin of Error) — West Reading 4K master is DONE (Dec 25) and record-work Shorts already drove 1,247 (Boeing) + 1,023 Day-1 (Titan) views, lifting channel to 8,363 views.
-First step: Pick release slot for West Reading 4K and pair with 1 primary-record Short after publish. Owner + Claude.
-7. Run Termux Dec 24 worker update & retire old Drive OAuth key (COMMON) — Live 2-min worker heartbeat (Studio-Queue/worker/status.txt) and restart_heavy prevent silent stalls across all 6 repos; old Drive key can be retired once CAIIB confirms.
-First step: Run the Dec 24 Termux update command and verify status.txt writes cleanly. Owner.
-8. Produce Lumin Futures ep02 on BTC's $9.7B Christmas expiry & Binance Dec 26 margin-tier shift (zero app promo) — BTC hovering at $49.2K after $9.7B options expiry (Pluang / Coinpaper, Dec 27) + Binance's Dec 26 leverage cuts (PrimeXBT) give a crisp pure-mechanics angle.
-First step: Draft tight 6–8 min pure-mechanics script with zero Lumin app mention. Claude.
-9. Mine today's Dec 27 CAIIB Elective exam memory questions (lead) (CAIIB) — Today (Dec 27) is the final paper of the Dec 2026 CAIIB cycle (Oliveboard); Risk Management & IT/Digital Banking recall topics sharpen our 2027 question bank.
-First step: Capture post-exam Shift 1/2 recall topics tonight for 2027 Elective/BFM cross-check. Gemini.
-10. Prep rare-earth-magnet-2 follow-up & Shinkansen E5 packaging check (BPK) — Rare-earth magnet interest stays elevated post-PIB Hyderabad magnet push (PIB); keeping the next high-lift engineering script queued avoids post-minesweeper gaps.
-First step: Pull 28-day Studio CTR/AVD on tejas-kaveri & phone motherboard #2 before locking next BPK slot. Owner + Claude.
+The Opportunity Board (Re-ranked 2027-01-01 IST)
+1. COMMON / BPK — Accept Updated YouTube Partner Program (YPP) Terms Before Jan 31 Deadline — YouTube Help sets a hard January 31, 2027 deadline to accept updated YPP and Commerce Product Module terms, or monetization pauses on February 1, 2027 (plus new 90-day/365-day activity rules).
+First step: Open YouTube Studio on mobile → Earn tab → Review & Submit updated YPP terms for Be Practical with Kishore today (2-minute task). Who builds it: Owner.
+2. BPK — Run 24-Hour Checkpoint on rare-earth-magnet-2 (rliMVXIgkXA) Today ~3:40 PM IST — Released Dec 31 at 3:40 PM IST ("India's Big Magnet Plant Came Last. Why?") right as IREL posted IREL/CO/RE Oxide/RFP/2026/01 (Dec 30, closing Jan 28) for individual rare earth oxides, 9 days before China's Jan 10 pause deadline.
+First step: Check 24h views, CTR, and minute-1 retention today at ~3:40 PM IST (and confirm Monetisation is ON per Dec 23 rule); do not touch title/thumb before Day 3. Who builds it: Owner + Claude.
+3. CAIIB — Freeze the Complete Dec 31 RBI Cut-Off Pack (Including Dec 31 FIRMS FC-GPR Circular + Dec 30 FSR) — The May/June 2027 6-month IIBF circular cut-off officially closed yesterday with RBI's Dec 31 circular on Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal alongside the Dec 30 Financial Stability Report (+510 bps GNPA / -130 bps CRAR stress test per ET BFSI).
+First step: Lock a 1-page Dec 31 cut-off addendum for BFM/BRBL/ABM while Gemini completes ABFM & BRBL 8+ listens and zero-miss past-question checks. Who builds it: Gemini + Claude.
+4. Lumin app — Merge 360-v2 #1126 (Liveness Alerts) + #1134 (Stock Perps) & Verify Live Health — With BTC pulling back from $51.4K to $49,167 on Jan 1 open and Binance's Dec 29 FLEXUSDT TradFi perp forced settlement (Binance Square), shipping liveness alerts and contract-status guards is top operational priority.
+First step: Merge #1126 and #1134 cleanly and verify https://api.luminapp.org/api/health immediately post-redeploy. Who builds it: Claude.
+5. The Itemized Bill — Anchor HOA Pilot & Ambulance/Hospital Follow-Up to New Jan 1, 2027 Laws — Starting today (Jan 1, 2027), new state consumer-protection laws take effect capping HOA foreclosures, banning AI-only health insurance denials (SB 444), and banning surprise emergency ambulance balance billing (HB 506) (WSB-TV, Dec 30).
+First step: Lock the Dave - Coach HOA pilot narration with a sharp 2027 fee/foreclosure hook in the first 10 seconds and build the receipt-highlight motion template. Who builds it: Claude + Gemini.
+6. Margin of Error — Lock Titan #2 Thumbnail & Official-Paper-Trail Treatment — Zero major competitor uploads on Dec 30–31 keeps the archival disaster lane wide open; Titan #2 targets an 8.4M 6-month category demand pocket.
+First step: Complete Gemini thumbnail & treatment review for Titan #2 around one readable Coast Guard/NTSB primary artifact while West Reading 4K master awaits owner scheduling. Who builds it: Gemini + Owner.
+7. Lumin app — Start Paper Forward-Test #1 for Entry/Exit Redesign on Jan 1 Data — Historical filters failed out-of-sample (4,441 signals: internal +0.12%/trade vs user fill -0.12%/trade); starting a clean forward test on Jan 1 gives an unpolluted Q1 benchmark.
+First step: Define one new entry/exit hypothesis (limit-entry or volatility-gated fill) to log forward on live paper signals without curve-fitting. Who builds it: Claude + Owner.
+8. CAIIB — Render & QA A00c (31.9 min) Unblocked by Dec 22 Drive OAuth Key — Shipping A00c end-to-end validates the chalkboard pipeline for 30+ minute classes well ahead of May/June 2027 exam prep surges.
+First step: Run local pre-flight audit and 720p render pass on A00c once current Gemini script listens clear. Who builds it: Claude + Gemini.
+9. BPK — Hold navy-minesweeper (OZ8KhKBN32I) Metadata Steady Through Jan 3 Day-7 Check — Iran's Army navy reported 7 more oil tankers hit mines in Hormuz on Dec 31 (13 tankers in two nights per ANI), extending our live news wave.
+First step: Do not touch title or thumbnail; log the Day-7 checkpoint on Jan 3. Who builds it: Owner.
+10. Lumin Futures — Draft Zero-Promo ep02 Outline on Perp Leverage Cuts & Forced Delistings — BTC whipsawing from $51.4K back to $49.1K plus Binance's Dec 26 14-altcoin leverage cut (PrimeXBT) and Dec 29 FLEXUSDT delisting create a timeless mechanics script with zero app promo.
+First step: Outline ep02 strictly as public-data futures mechanics (forced settlement/ADL) with zero mention of Lumin app. Who builds it: Claude + Gemini.
+
+
+Daily Brief — 2027-01-01 (Friday, 07:25 IST Morning Sync)
+   * Urgent Platform Action (30-Day Clock): YouTube Help requires creators to accept updated YouTube Partner Program (YPP) and Commerce Product Module terms in YouTube Studio by January 31, 2027 or monetization pauses on February 1, 2027 (alongside updated 90-day/365-day channel activity rules). Owner should accept on mobile Studio for BPK today.
+   * Biggest Internal Shift: BPK shipped rare-earth-magnet-2 (rliMVXIgkXA, "India's Big Magnet Plant Came Last. Why?") public on Dec 31 ~3:40 PM IST — right as IREL opened IREL/CO/RE Oxide/RFP/2026/01 (Dec 30, closing Jan 28) for individual rare earth oxides! Its 24h check lands today at ~3:40 PM IST. Meanwhile, Hormuz escalated further on Dec 31 (7 more tankers hit mines; 13 total in two nights per ANI), keeping navy-minesweeper riding live search demand.
+   * Key External Shifts on Day 1 of 2027: (1) CAIIB cut-off closed with RBI's final Dec 31 circular on Legacy FC-GPR filings in FIRMS Portal. (2) The Itemized Bill tailwind: Jan 1, 2027 US state laws targeting HOA foreclosures, AI-only health denials, and surprise ambulance billing take effect today (WSB-TV, Dec 30). (3) Crypto: BTC pulled back to $49,167 on Jan 1 UTC open after yesterday's $51.4K pop. (4) Studio Tools: No breaking ElevenLabs/Blender/Remotion updates on Dec 31–Jan 1; YPP terms acceptance is the only urgent Studio action.
+
+
+Daily Brief — 2026-12-31 (Thursday, 07:15 IST Morning Sync)
+   * Biggest Shift Since Yesterday: Two major internal BPK milestones logged in where_we_are.md — tejas-radar (xsnK2nqPmI0) crossed 10,026 views at Day 7 and moved to DONE (28d look Jan 20), while navy-minesweeper (OZ8KhKBN32I) doubled to 8,574 views on Day 3 as fresh Dec 30 Hormuz mine strikes (ANI) extend its news wave — but its 41% retention at 1:00 (drop at 0:31–0:49 during the cooking-gas detour) hands us a crystal-clear rule for rare-earth-magnet-2: zero consumer detours in minute 1.
+   * Today's Hard External Deadlines: (1) Dec 31 RBI Cut-Off Day for May/June 2027 CAIIB — RBI just released the Financial Stability Report, Dec 2026 (Dec 30; top-3 borrower group default stress test = +510 bps GNPA / -130 bps CRAR per ET BFSI) right on top of the 10 Dec 29 circulars. (2) Tomorrow (Jan 1) IREL rare-earth oxide bids open (IREL Tenders), 10 days before China's Jan 10 pause deadline.
+   * Markets & Studio Tools: BTC rebounded +2.9% on Dec 31 UTC open to $51,411 (Robinhood); Binance Futures settled and delisted FLEXUSDT TradFi perp on Dec 29 (Binance Square). No breaking YouTube/Blender/Remotion releases in the last 48h; ElevenLabs' latest remains Dec 21 (eleven_lipsync_v1, Dubbing v2.5, Voice Design v4 per Releasebot).
+
+
+Daily Brief — 2026-12-30 (Wednesday, 07:45 IST Morning Sync)
+   * 1–3 Year Shifts: (1) Hormuz maritime-mine escalation: Iranian state media reported 3 more oil tankers struck naval mines in the Strait of Hormuz on Dec 29 (following 4 on Sunday; Asharq Al-Awsat, Dec 30; Morung Express, Dec 29), putting naval mine-countermeasures squarely back in global headlines on the exact day of BPK's navy-minesweeper 30 DEC read. (2) RBI's year-end regulatory sprint: RBI dropped 10 new Master Directions/Amendments on Dec 29 — 7 Digital Banking Channels Authorisation updates, Undertaking of Financial Services 4th Amendment, Cross-border Customer Service by Authorised Persons, and Govt Sponsored Schemes (RBI Notifications, Dec 29) — all landing 1 day before tomorrow's Dec 31 IIBF syllabus cut-off for May/June 2027 CAIIB. (3) Crypto year-end softness: BTC slipped ~$777 to $48,167 on Dec 30 (02:10 UTC) right after Binance completed yesterday's FLEXUSDT TradFi perp auto-settlement (Binance Announcement, Dec 23).
+   * App / Product Ideas from Real Complaints (lead): RBI Pre-Cutoff Circular Diff Sheet (lead) — with 25+ RBI Master Directions/Amendments issued between Dec 21 and Dec 29 alone (RBI Notifications, Dec 29), May/June 2027 CAIIB aspirants have no clean 1-page summary of what changed vs 2025 textbooks; a public Dec 31 cut-off diff video/checklist is a sharp OfficerOS subscriber hook.
+   * Studio Upgrades (YouTube, ElevenLabs, Blender, Remotion, AI tools): No new breaking releases on Dec 29–30 across YouTube, Blender (5.3.1 / 5.2.6 LTS), or Remotion (4.x). ElevenLabs' Dec 2026 release notes highlight Video to music with separate_tracks (music + SFX split in ZIP) alongside Dec 21's Voice Design v4 and custom-rate Voice Explore badges (Releasebot, Dec 2026).
+   * Single Most Valuable Action Today: Log navy-minesweeper's 30 DEC Studio card while the fresh Dec 29–30 Hormuz 3-tanker mine news is peaking — and have Gemini/Claude sweep RBI's 10 new Dec 29 circulars into CAIIB ahead of tomorrow's Dec 31 cut-off.
+
+
+Daily Brief — 2026-12-29 (Tuesday, 07:30 IST Morning Sync)
+   * Biggest live event today: Binance Futures automatically settles and delists the FLEXUSDT TradFi USDⓈ-M perpetual contract today at 15:30 UTC (21:00 IST), disabling new non-reduce-only orders at 15:00 UTC and pausing the Futures Insurance Fund for the final hour (Binance News, Dec 23). BTC is trading around $48,944 (Dec 29).
+   * BPK momentum & continuity note: navy-minesweeper (OZ8KhKBN32I, Monetisation ON) hit 4,221 views at 24h (next look 30 DEC), backed by a fresh Hormuz oil/tanker news cycle with Brent at $88.05 and Iraq sending a Dec 28 delegation to Tehran (EnergyNews, Dec 28). Meanwhile, the Ministry of Heavy Industries' 6,000 MTPA rare-earth magnet global tender is live (PIB, Dec 25). Note for Claude: the Dec 27 rare-earth-magnet-2 notes disappeared from where_we_are.md in the latest sync — restore them so Jan 1 / Jan 10 hooks stay anchored.
+   * 2-day countdown for CAIIB: Only 2 days remain until the Dec 31, 2026 RBI circular cut-off for May/June 2027 exams; circulars have reached RBI/DOR/2026-2027/349 (RBI Index, Dec 2026).
+   * Tool release worth noting: ElevenLabs' Dec 21 release added custom-rate visibility in Voice Explore, Voice Design v4, Dubbing v2.5, and Eleven Lipsync (ElevenLabs Changelog, Dec 21); no breaking Blender or Remotion releases in the last 24h.
+   * Housekeeping fix applied: Moved Lumin app's misplaced 2026-12-28 entry out of CAIIB and back under === PROJECT: Lumin app ===.
+
+
+Daily Brief — 2026-12-28 (Monday, 07:25 IST Morning Sync)
+   * 1–3 Year Shifts:
+   1. Autonomous AI-assisted editorial gates: Owner's Dec 27 governance shift on BPK ("treat yourself as channel admin and owner... both of you can finalise" — Claude + Gemini lock plan, title, thumbnails, and narration; owner records and holds audio/cut/4K) cuts pre-production turnaround from days to hours, enabling immediate timing into breaking windows like Jan 1 IREL bids and Jan 10 China rare-earth pause expiry.
+   2. Maritime chokepoint & critical-mineral supply shocks: Unverified Dec 25–26 Strait of Hormuz tanker-mine claims (Admiral Markets, Dec 26) and Jan 2027 US DFARS / China rare-earth magnet supply deadlines (Rare Earth Exchanges; EV Business, Dec 10) keep physical-infrastructure & defence bottlenecks squarely in global and Indian newsfeeds entering 2027.
+   3. Post-exam banking prep pivot: Yesterday's Dec 27 CAIIB Elective exam officially closed the Dec 2026 cycle (Bankersadda, Dec 27), shifting ~1 lakh+ banking aspirants immediately into May–June 2027 planning just 3 days before RBI's Dec 31 circular cut-off.
+   * App / Product Ideas from Real Complaints (lead):
+   1. Itemized Medical/HOA Duplicate-Charge Spotter (lead): Patient advocates note summary bills hide duplicate supply charges that only appear on itemized bills (Understood Care); a dead-simple "request itemized bill + flag top 5 junk fees" static checklist fits The Itemized Bill's newly live audience (177 views across 3 videos).
+   2. Exchange Delisting & Margin-Tier Countdown Widget (lead): With Binance delisting FLEXUSDT tomorrow (Dec 29, 15:30 UTC) right after Dec 26's 22-pair leverage cut, retail perp traders lack a clean 48-hour warning feed tied to their open watchlists (useful inside 360-v2 / Lumin).
+   * Studio Upgrades (YouTube, ElevenLabs, Blender, Remotion, AI tools):
+   1. No breaking vendor releases over Dec 26–28 weekend: Blender Official highlighted 2D/3D storyboarding and EEVEE Material Lighting nodes (5.3.1 / 5.2.6 LTS remain current); ElevenLabs Dec 21 changelog (custom-rate Voice Explore badges) and Remotion 4.x (5.0 not yet released) remain latest.
+   2. Internal studio velocity: BPK shipped navy-minesweeper (OZ8KhKBN32I) public on Dec 27 1:30 PM IST (Monetisation ON), scorecard.csv refreshed cleanly on Dec 27 across all 4 YouTube channels, and BPK moved to autonomous Claude+Gemini pre-production lock.
+   * Single Most Valuable Action Today: At 1:30 PM IST, log navy-minesweeper's 24-hour Studio card (CTR, AVD, subs/1k) while Claude + Gemini lock rare-earth-magnet-2 narration v1 ahead of Jan 1 IREL bids — and have Claude merge Lumin 360-v2 #1134 before tomorrow's Dec 29 15:00 UTC FLEXUSDT delisting.
 
 
 Daily Brief — 2026-12-27 (Sunday, 07:35 IST Morning Sync)
@@ -218,6 +259,70 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 
 
 === PROJECT: Be Practical with Kishore ===
+
+
+2027-01-01 (Friday, 07:25 IST)
+   * Scorecard & Rivals: 1,050 subs / 270,719 views / 29 videos (CSV Dec 27; now 30+ public with rare-earth-magnet-2 rliMVXIgkXA live Dec 31 ~3:40 PM IST); navy-minesweeper OZ8KhKBN32I at 8,574 views (Day 3, next look Jan 3); tejas-radar xsnK2nqPmI0 DONE at 10,026 views (Day 7). Rivals (7d): ET Now HAL Tejas Mk1A (Dec 21), Firstpost Rare Earths, Practical Engineering.
+   * What Changed & What Rivals Did Better: Two massive live tailwinds hit simultaneously: (1) rare-earth-magnet-2 went public Dec 31 right as IREL posted IREL/CO/RE Oxide/RFP/2026/01 (Dec 30, due Jan 28) for Supply of Individual Rare Earth Oxides; (2) Iran's Army navy reported 7 more oil tankers hit naval mines in Hormuz on Dec 31 (13 total over two nights per ANI), giving navy-minesweeper a rare second-wave news boost. What rivals do better: pin a timely primary-source comment under breaking-news videos (e.g., linking the Dec 30 IREL oxide RFP) to spark debate and boost session engagement.
+   * Running Threads:
+   1. rare-earth-magnet-2 (rliMVXIgkXA): WATCHING (transitioned ACTING → WATCHING on Dec 31 ~3:40 PM IST release; 24h look TODAY Jan 1, 7d Jan 7, 28d Jan 28; confirm Monetisation ON).
+   2. navy-minesweeper (OZ8KhKBN32I): WATCHING (8,574 views Day 3; 41% at 1:00; Hormuz 13-tanker wave live; next look Jan 3).
+   3. tejas-radar (xsnK2nqPmI0): DONE (10,026 views Day 7; 28d look Jan 20).
+   4. Electronics (PI_OkQncOpg): DONE (383 views Day 8).
+   5. red E5 Shinkansen: WATCHING (waiting on JR East / NHSRCL confirmation).
+   6. YPP Terms Acceptance (Jan 31 deadline): NEW (accept updated terms in YouTube Studio per YouTube Help so BPK monetization never pauses on Feb 1).
+   * One Concrete Upgrade Today: Accept the updated YPP terms in YouTube Studio mobile right now, and log the 24-hour retention + CTR check for rare-earth-magnet-2 (rliMVXIgkXA) at ~3:40 PM IST.
+
+
+2026-12-31 (Thursday, 07:15 IST)
+   * Scorecard & Rivals: 1,050 subs / 270,719 views / 29 videos (CSV Dec 27); live breakouts: tejas-radar 10,026 views (Day 7, DONE), navy-minesweeper 8,574 views (Day 3, WATCHING), Electronics 383 views (Day 8, DONE). Rivals (7d): ET Now HAL Tejas Mk1A (Dec 21, fast news turnaround), Firstpost Rare Earths (tight geopolitical framing), Practical Engineering (zero-detour technical hooks).
+   * What Changed & What Rivals Did Better: IRGC claimed 2–3 more tankers hit naval mines near Musandam/western Hormuz on Dec 30 (ANI; Anadolu Agency) after a Dec 28 US strike on an Iranian unmanned minelayer — fueling navy-minesweeper's 2x jump from Day 1 to Day 3. What Practical Engineering does better: stays 100% inside the physical mechanism in seconds 0:00–1:00; navy-minesweeper lost viewers at 0:31–0:49 (41% kept at 1:00 vs tejas-radar's 57%) during the cooking-gas detour.
+   * Running Threads:
+   1. tejas-radar (xsnK2nqPmI0): DONE (transitioned Dec 30 at 10,026 views Day 7; wave over; 28d look Jan 20).
+   2. navy-minesweeper (OZ8KhKBN32I): WATCHING (8,574 views Day 3; 41% at 1:00 — cooking-gas detour lesson logged; next look Jan 3).
+   3. rare-earth-magnet-2: ACTING (tomorrow Jan 1 IREL oxide bids per IREL Tenders & Jan 2 OSCOM/Aluva tender expiry IREL; MHI 6,000 MTPA tender PIB, Dec 25; China Jan 10 pause deadline).
+   4. Electronics (PI_OkQncOpg): DONE (383 views Day 8).
+   * One Concrete Upgrade Today: Strip any consumer-analogy detour from the first 60 seconds of rare-earth-magnet-2 so minute-1 retention matches tejas-radar (57%+) instead of navy-minesweeper (41%).
+
+
+2026-12-30 (Wednesday, 07:45 IST)
+   * Scorecard vs yesterday & 3 rivals: 1,050 subs / 270,719 views / 29 videos (CSV Dec 27, no newer push yet); navy-minesweeper (OZ8KhKBN32I, Monetisation ON) hit 4,221 views at 24h — 30 DEC checkpoint DUE TODAY. Rivals (7d): Firstpost (Rare Earths) rides fast geopolitical hooks; ET Now (HAL Tejas Mk1A, Dec 21, 2.7K views) & NEWS9 Live (Tejas) recycle brokerage notes; Practical Engineering (YouTube) sets the sub-conversion bar with custom hardware visuals.
+   * What changed & real-world edge: Massive news tailwind for navy-minesweeper: Iranian state media (IRNA/Tasnim) reported on Tuesday Dec 29 that 3 MORE oil tankers struck naval mines in the Strait of Hormuz (1 north of Khasab, 2 west of the strait), following 4 reported Sunday (Asharq Al-Awsat, Dec 30; Morung Express, Dec 29). On rare earths, Jan 1 IREL bids are now 2 days away with MHI's 6,000 MTPA global tender live (PIB, Dec 25).
+   * Running threads & Claude sync:
+   1. navy-minesweeper (OZ8KhKBN32I): ACTING — 30 DEC Studio check DUE TODAY right into the fresh 3-tanker Hormuz mine surge.
+   2. rare-earth-magnet-2: ACTING — Jan 1 IREL bids in 2 days, Jan 10 China export pause ahead; Claude note: still need the Dec 27 rare-earth notes restored in where_we_are.md.
+   3. tejas-radar (xsnK2nqPmI0): WATCHING — 10,003 views Day 4, wave falling; 0.7 subs/1K conversion benchmark.
+   4. Electronics (PI_OkQncOpg): DONE — 383 views Day 8.
+   5. Zorawar & HAL Tejas Mk1A Jan–Mar 2027 handover (lead) & Red E5 Shinkansen & past-film Studio checks: WATCHING.
+   * One concrete upgrade today: Pull navy-minesweeper's 30 DEC Studio card (CTR, AVD, subs/1K, Browse share) and pin a short factual update noting the fresh Dec 29 Hormuz mine incidents to capture returning search traffic.
+
+
+2026-12-29 (Tuesday, 07:30 IST)
+   * Scorecard vs yesterday & 3 rivals: 1,050 subs / 270,719 views / 29 videos (CSV Dec 27, flat vs Dec 28 read); navy-minesweeper (OZ8KhKBN32I, Monetisation ON) reached 4,221 views at 24h (next read 30 DEC). Rivals (7d): Firstpost (Rare Earths) rides fast policy hooks; ET Now (HAL Tejas Mk1A, Dec 21, 2.7K views) & NEWS9 Live (Tejas) turn brokerage notes into quick explainers; Practical Engineering (YouTube) sustains high sub-conversion via physical mechanism demos.
+   * What changed & real-world edge: Even after Dec 28 Havana strikes, oil markets remain dominated by Strait of Hormuz flows (11.8 mb/d, Brent $88.05) with Iraq sending a Dec 28 delegation to Tehran over tanker attacks (EnergyNews, Dec 28) — a direct topical tailwind for navy-minesweeper. On rare earths, MHI's 6,000 MTPA global tender for sintered permanent magnets is officially live (PIB, Dec 25) alongside active IREL Chavara-to-OSCOM monazite tenders (IREL, Dec 26).
+   * Running threads & Claude sync:
+   1. navy-minesweeper (OZ8KhKBN32I): ACTING — 4,221 views at 24h; hold edits until 30 DEC read.
+   2. rare-earth-magnet-2: ACTING — Jan 1 IREL bids & Jan 10 China export pause approaching; Claude note: your Dec 27 evening notes on BaRupOn-IRP #1 / Midwest #5 and owner's admin-finalise decision vanished from where_we_are.md in the latest sync — please restore/reconcile them.
+   3. tejas-radar (xsnK2nqPmI0): WATCHING — 10,003 views Day 4, wave falling; 0.7 subs/1K views remains the conversion benchmark to beat.
+   4. Electronics (PI_OkQncOpg): DONE — 383 views Day 8, no second wave.
+   5. HAL Tejas Mk1A Jan–Mar 2027 handover (lead): WATCHING — Dolat Capital projects Jan–Feb certifications & Feb–Mar handovers (ET Now, Dec 21).
+   * One concrete upgrade today: Reconcile the missing Dec 27 rare-earth-magnet-2 notes in where_we_are.md and lock the PIB 6,000 MTPA tender visual card before Jan 1.
+
+
+2026-12-28 (Monday, 07:25 IST)
+   * Scorecard vs yesterday: 1,050 subs / 270,719 views / 29 videos (CSV Dec 27 — +10,041 views vs Dec 24 260,678; navy-minesweeper OZ8KhKBN32I went public Dec 27 1:30 PM IST as video #30 with Monetisation ON; 24h check DUE TODAY 1:30 PM IST). tejas-radar (xsnK2nqPmI0): 10,003 views Day 4, 57% first-min retention, 0.7 subs/1k views (wave falling). Electronics (PI_OkQncOpg): 383 views Day 8 (DONE).
+   * 3 Named Competitors (last 7 days):
+   1. Firstpost: Tejas Mk1A induction (200K views) + Rare Earth magnet explainer (YouTube) — fast geopolitical hooks.
+   2. NEWS9 Live: "5 Tejas Mark 1A Jets by December End" (6.3K views, YouTube, Dec 19) — outperformed by our tejas-radar (10K+ in 4d).
+   3. Practical Engineering: Lake Bled hardware deep-dive (YouTube) — clean original schematics with strong sub-conversion.
+   * What changed / what rivals did better: Huge 24h execution: navy-minesweeper (OZ8KhKBN32I) launched into live Dec 25–26 Strait of Hormuz tanker-mine claims (4 tankers reportedly hit mines per Iranian state TV; MT Al Tarf attacked Dec 24 with 2 Indian crew missing, Admiral Markets, Dec 26). Meanwhile rare-earth-magnet-2 jumped to ACTING (narration v1 with Gemini) built on the verified queue reversal (BaRupOn-IRP ranked #1 on Dec 3; Midwest ranked #5 with no reserved IREL powder for its next plant; IREL bids open Jan 1; China pause ends Jan 10; commercial Hyderabad sales targeted Jan 2027, EV Business, Dec 10). Owner also authorized Claude + Gemini to finalise plan/title/thumbnails/narration autonomously (Dec 27). Watch gap: tejas-radar's 0.7 subs/1k views trails top engineering rivals who explicitly sell the next episode in the series.
+   * Running Threads:
+   1. navy-minesweeper (OZ8KhKBN32I): ACTING → WATCHING — public Dec 27 1:30 PM IST (Monetisation ON); 24h check DUE TODAY 1:30 PM IST.
+   2. rare-earth-magnet-2: WATCHING → ACTING (27 DEC) — plan v2 (BaRupOn-IRP #1 / Midwest #5 queue angle) + narration v1 with Gemini; watch Jan 1 IREL bids & Jan 10 China export pause end.
+   3. tejas-radar (xsnK2nqPmI0): WATCHING — 10,003 views Day 4, 57% 1st-min retention, 0.7 subs/1k (wave falling).
+   4. Phone motherboard / Electronics (PI_OkQncOpg): WATCHING → DONE (27 DEC) — 383 views Day 8, no second wave.
+   5. Zorawar: WATCHING (24K/day lift 1.0) · tejas-kaveri: DONE (28d tail WATCHING) · Red E5 Shinkansen & past-film Studio checks: WATCHING.
+   * Upgrade today: Log navy-minesweeper's 24h Studio card at 1:30 PM IST and lock rare-earth-magnet-2 narration v1 with a sharp series-continuity CTA to lift subs/1k above 0.7.
 
 
 2026-12-27 (Sunday, 07:35 IST)
@@ -428,6 +533,62 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 === PROJECT: Margin of Error ===
 
 
+2027-01-01 (Friday, 07:25 IST)
+   * Scorecard & Rivals: 8 subs / 8,535 views / 19 videos (CSV Dec 27); record-work Shorts at Boeing 1,247 and Titan 1,023 Day-1. Rivals (7d): Mentour Pilot (Dec 23 Columbia Space Shuttle), blancolirio (624K subs; rapid NTSB prelims), Scott Manley (1.1M on Titan).
+   * What Changed & What Rivals Did Better: New Year's Eve/Day remained quiet across major aviation/disaster channels with no new Mentour Pilot or blancolirio uploads on Dec 31–Jan 1. Note YouTube Help Feb 1 activity rules (2 long-form videos or 5 Shorts per 90 days once monetized) favor steady cadence over long droughts. What blancolirio does better: publishes fast, ultra-clear primary-document breakdowns without over-polishing animations when the paper trail itself is the hook.
+   * Running Threads:
+   1. West Reading 4K master: DONE (Dec 25; owner schedules later).
+   2. Titan #2 (official paper trail): ACTING (in Gemini review for thumbnails & treatment; 8.4M 6-month category demand).
+   3. Record-work Shorts (Boeing / Titan): WATCHING (owner-approved format; 1K+ Day-1 proof).
+   * One Concrete Upgrade Today: Finish the Titan #2 thumbnail review in Gemini so production starts cleanly in the first week of January.
+
+
+2026-12-31 (Thursday, 07:15 IST)
+   * Scorecard & Rivals: 8 subs / 8,535 views / 19 videos (CSV Dec 27); record-work Shorts at Boeing 1,247 and Titan 1,023 Day-1. Rivals (7d): Mentour Pilot (Dec 23 Columbia Space Shuttle deep-dive), blancolirio (624K subs; rapid NTSB prelims like Flagler Beach 181K, MD-11 MIA 552K), Scott Manley (1.1M on Titan engineering).
+   * What Changed & What Rivals Did Better: Quiet holiday 48h across major aviation/disaster channels — zero new Mentour Pilot or blancolirio uploads on Dec 29–30, leaving room for high-craft archival investigations. What blancolirio and Mentour Pilot do better: lead thumbnails with a single readable primary-source artifact (cockpit diagram, hull stress plot, or NTSB timeline) rather than dramatic generic art.
+   * Running Threads:
+   1. West Reading 4K master: DONE (Dec 25; waiting for owner to schedule).
+   2. Titan #2 (official paper trail): ACTING (in Gemini review for thumbnails & treatment; 8.4M 6-month category demand; zero unrequested AI realism).
+   3. Record-work Shorts (Boeing / Titan): WATCHING (owner-approved format; strong Day-1 proof at 1K+ views each).
+   * One Concrete Upgrade Today: Lock the Titan #2 thumbnail concept around one stark official Coast Guard/NTSB document callout before touching Blender or Remotion scenes.
+
+
+2026-12-30 (Wednesday, 07:45 IST)
+   * Scorecard vs yesterday & 3 rivals: 8 subs / 8,535 views / 19 videos (CSV Dec 27, flat vs Dec 29 read; Boeing Short 1,247, Titan Short 1,023 Day-1). Rivals (7d): Mentour Pilot (2.55M subs) Columbia Space Shuttle film (YouTube, Dec 23); Scott Manley's 1.1M Titan video (YouTube) still recommending our Titan NTSB graph film in sidebar; blancolirio (Kamaka Air C-208 Final Report) linking direct data.ntsb.gov dockets in description.
+   * What changed & real-world edge: No new NTSB final report dropped Dec 29–30; blancolirio's habit of putting the direct data.ntsb.gov/Docket URL as Line 1 of the description reinforces primary-source credibility and is a clean 10-second add for West Reading and Titan #2.
+   * Running threads:
+   1. West Reading 4K master: DONE (Dec 25) / WATCHING owner publish slot.
+   2. Titan #2 (official paper trail): ACTING — thumbnails & treatment in Gemini review.
+   3. Record-work Shorts (owner-approved): WATCHING — no unrequested Shorts.
+   4. Bering Air 445: ACTING · Potomac retitle & Dec 17/23 NTSB prelims (lead): WATCHING · First wave: DONE.
+   * One concrete upgrade today: Lock Titan #2's Gemini thumbnail/treatment review and add direct official docket links at the top of the West Reading 4K description before scheduling.
+
+
+2026-12-29 (Tuesday, 07:30 IST)
+   * Scorecard vs yesterday & 3 rivals: 8 subs / 8,535 views / 19 videos (CSV Dec 27, flat vs Dec 28 read; +172 views vs Dec 25). Record-work Shorts still hold: Boeing 1,247, Titan 1,023 Day-1. Rivals (7d): Mentour Pilot (2.55M subs) released "What Really Destroyed The Columbia Space Shuttle?" (YouTube, Dec 23); Scott Manley's 1.1M Titan video (YouTube) continues recommending our Titan NTSB graph film in sidebar; blancolirio (YouTube) stays fastest on breaking NTSB dockets.
+   * What changed & real-world edge: Mentour Pilot's jump from commercial aviation into the Space Shuttle Columbia official investigation confirms that disaster-documentary viewers follow forensic paper trails across domains — directly validating our West Reading + Titan #2 slate.
+   * Running threads:
+   1. West Reading 4K master: DONE (production complete Dec 25; awaiting owner publish slot).
+   2. Titan #2 (official paper trail): ACTING — in Gemini review for thumbnails & treatment (riding 8.4M 6-month category demand).
+   3. Record-work Shorts (owner-approved): WATCHING — Boeing/Titan proof established; no new unrequested Shorts.
+   * One concrete upgrade today: Complete Gemini thumbnail/treatment lock for Titan #2 with a clear "official record / primary document" visual hook so it pairs cleanly with Scott Manley sidebar traffic.
+
+
+2026-12-28 (Monday, 07:25 IST)
+   * Scorecard vs yesterday: 8 subs / 8,535 views / 19 videos (CSV Dec 27 — +172 views, +1 video vs Dec 25 8,363, and +1,447 views vs Dec 24 CSV 7,088).
+   * 3 Named Competitors (last 7 days):
+   1. Scott Manley: Titan NTSB report (1.1M & 2.3M views, YouTube) — still surfacing our 2.1K-view Titan NTSB graph film in its recommendation sidebar.
+   2. Captain Steeeve / Pilot Debrief: Fatal Learjet NTSB prelim coverage & United 325 (1.9M views) / American 1866 (909K views) (YouTube sidebar).
+   3. Mentour Pilot / blancolirio: High-authority NTSB final-report breakdowns (e.g., blancolirio Kamaka Air C-208 Flap Asymmetry, YouTube sidebar).
+   * What changed / what rivals did better: Channel crossed 8,535 views with a 19th video live in scorecard.csv, keeping steady upward drift even before West Reading 4K is scheduled. Rivals like Captain Steeeve and blancolirio convert NTSB prelims and final reports within 48 hours using a single cockpit/diagram visual cue.
+   * Running Threads:
+   1. Second Titan film (official paper trail): ACTING — thumbnails & treatment in Gemini review.
+   2. West Reading 4K master: DONE (Dec 25) / WATCHING owner schedule date.
+   3. Record-work Shorts (owner-approved): ACTING — Boeing 1,247, Titan 1,023 Day-1; 19th video live in Dec 27 CSV.
+   4. Bering Air 445: ACTING (Dec 20) · Potomac retitle: WATCHING (Dec 20) · First wave: DONE (Dec 20) · Dec 23 Cessna 210 & Dec 17 Learjet 60 prelims (lead): WATCHING.
+   * Upgrade today: Finalise Gemini's review on Titan #2 thumbnails & treatment and pick a publish slot for the finished West Reading 4K master.
+
+
 2026-12-27 (Sunday, 07:35 IST)
    * Scorecard vs yesterday: 8 subs / 8,363 views (where_we_are.md Dec 25; up +1,275 from Dec 24 CSV 7,088 / 18 videos). Record-work Shorts: Boeing 1,247, Titan 1,023 Day 1.
    * 3 Named Competitors (last 7 days):
@@ -600,6 +761,61 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 === PROJECT: The Mechanical Paradox ===
 
 
+2027-01-01 (Friday, 07:25 IST)
+   * Scorecard & Rivals: The Itemized Bill (marker kept as The Mechanical Paradox) — 2 subs / 177 views / 3 videos (CSV Dec 27); receipt logo & banner uploaded. Rivals (7d): CNBC (Dec 22 hospital bills at 254% of Medicare), More Perfect Union (Dec 13 HOA fees), Atlanta News First (hospital/HOA fee backlash).
+   * What Changed & What Rivals Did Better: Today (Jan 1, 2027) is the effective date for new US state laws limiting HOA foreclosures/property seizures, banning AI-only healthcare coverage denials (Georgia SB 444), and banning surprise emergency ambulance balance billing once deductibles are met (HB 506) (WSB-TV, Dec 30). What local investigative news and CNBC do better: tie evergreen consumer rage ("why is my HOA / ambulance bill so high?") directly to a Jan 1 legal deadline for immediate search relevance.
+   * Running Threads:
+   1. Channel rebrand (The Itemized Bill): DONE (receipt logo & banner live).
+   2. HOA pilot script + Dave - Coach voice: ACTING (Dave - Coach standard-rate voice tested; add a 1-sentence Jan 1, 2027 HOA foreclosure-law hook to open).
+   3. Hospital / ambulance bill & New Year deductible reset topic (lead): WATCHING (reinforced by Jan 1 HB 506 ambulance surprise-billing & SB 444 AI-denial laws).
+   * One Concrete Upgrade Today: Slip a crisp Jan 1, 2027 HOA foreclosure-limit reference into the first 15 seconds of the HOA pilot before walking through the itemized assessment lines.
+
+
+2026-12-31 (Thursday, 07:15 IST)
+   * Scorecard & Rivals: The Itemized Bill (marker kept as The Mechanical Paradox per spec) — 2 subs / 177 views / 3 videos (CSV Dec 27); new dark-green receipt logo & banner uploaded. Rivals (7d): CNBC (Dec 22 hospital bills at 254% of Medicare), More Perfect Union (Dec 13 HOA fees), local investigative news like Atlanta News First (hospital/HOA billing backlash).
+   * What Changed & What Rivals Did Better: No major new Dec 29–30 uploads from CNBC/More Perfect Union on HOA or hospital fees, keeping the Jan 1 New Year billing-reset window (2027 HOA dues hikes & insurance deductible resets) wide open (lead). What CNBC does better: anchors the title and opening 10 seconds to one shocking verifiable ratio (e.g., "254% of Medicare") before zooming into individual line items.
+   * Running Threads:
+   1. Channel rebrand (The Itemized Bill): DONE (receipt logo & banner uploaded).
+   2. HOA pilot script + Dave - Coach voice: ACTING (Dave - Coach standard-rate voice tested on HOA script; ready to lock full audio and receipt-highlight motion template).
+   3. Hospital bill / New Year deductible reset topic (lead): NEW (high Jan 1–15 US search spike as 2027 deductibles and HOA assessments hit mailboxes).
+   * One Concrete Upgrade Today: Open the HOA pilot script with one hard dollar-ratio hook in the first 10 seconds before breaking down the itemized receipt lines.
+
+
+2026-12-30 (Wednesday, 07:45 IST)
+   * Scorecard vs yesterday & 3 rivals (Brand: The Itemized Bill): 2 subs / 177 views / 3 videos (CSV Dec 27, flat vs Dec 29 read; receipt logo/banner uploaded). Rivals (7d): CNBC (Hospital bills 254% of Medicare, Dec 22); More Perfect Union (HOA townhouses, Dec 13); Zee Business / CNBC Awaaz (Realty Review 2026, Dec 21) — holiday week quiet on new US consumer-bill explainers.
+   * What changed & real-world edge: Quiet Dec 29–30 news cycle gives clean runway to ship HOA ep01 into the Jan 1–5 New Year budget/billing search spike (when annual HOA dues increases and utility rate resets hit US households).
+   * Running threads:
+   1. Brand identity (receipt logo & banner): DONE.
+   2. HOA ep01 voice (Dave - Coach) & first 3 uploads read: ACTING — lock standard-rate voiceover and pull Studio CTR/AVD on the 3 live videos (177 views).
+   3. Hospital / utility / junk-fee backlog (lead): WATCHING.
+   * One concrete upgrade today: Pull Studio impressions/CTR on the 3 live uploads and lock Dave - Coach audio for HOA ep01 to catch the Jan 1 annual HOA fee-hike search wave.
+
+
+2026-12-29 (Tuesday, 07:30 IST)
+   * Scorecard vs yesterday & 3 rivals (Brand: The Itemized Bill): 2 subs / 177 views / 3 videos (CSV Dec 27, first live traction up from 0 views Dec 24; receipt logo & banner uploaded). Rivals (7d): More Perfect Union (HOA, Dec 13) owns outrage-led fee storytelling; CNBC (Hospital bills 254% of Medicare, Dec 22) dominates institutional data explainers; Zee Business / CNBC Awaaz (Realty Review 2026, Dec 21) cover macro housing without line-by-line bill teardowns.
+   * What changed & real-world edge: ElevenLabs' Dec 21 update added direct visibility of custom-rate voices in Voice Explore (ElevenLabs Changelog, Dec 21), making standard-rate voice verification faster after our Dave - Coach HOA voice test.
+   * Running threads:
+   1. Brand identity (receipt logo & banner): DONE — uploaded to channel.
+   2. HOA ep01 voice & script: ACTING — Dave - Coach standard-rate voice tested; awaiting final lock to cut ep01 long-form.
+   3. Hospital / junk-fee line-item follow-ups (lead): WATCHING — US hospital markup (254% of Medicare) remains a proven high-CTR topic once HOA ep01 ships.
+   * One concrete upgrade today: Finalise Dave - Coach voice sign-off on the HOA script and lock the receipt-highlight visual template for ep01 production.
+
+
+2026-12-28 (Monday, 07:25 IST)
+   * Scorecard vs yesterday (Rebranded → The Itemized Bill): 2 subs / 177 views / 3 videos (CSV Dec 27 — +177 views, +2 videos vs Dec 24 0 views / 1 video!).
+   * 3 Named Competitors (last 7 days):
+   1. Itemized-Bill / Hidden-Markup Explainers: "Why Are Hospital Bills So Expensive? (254% of Medicare)" (YouTube, Dec 22) — opens directly on a real itemized bill ($48,600 total charges, $31,200 insurance...).
+   2. More Perfect Union: "Why Townhouses Can Cost More Than You Think" (YouTube, Dec 13) — strong consumer HOA economics hook.
+   3. CNBC Television: Consumer-bill & housing-cost explainers (CNBC YouTube) — crisp line-item graphics.
+   * What changed / what rivals did better: First live traction! Dec 27 scorecard.csv confirms The Itemized Bill moved from 0 views / 1 video to 177 views across 3 videos. Top performers in this exact lane (e.g., Dec 22's 254%-of-Medicare hospital bill video) put a shocking multiplier or exact dollar total right in the title and open on the actual bill breakdown in the first 5 seconds.
+   * Running Threads:
+   1. Rebrand to The Itemized Bill (logo + banner): DONE.
+   2. First 3 uploads & initial traction: ACTING — 177 views / 3 videos live in Dec 27 CSV; pull Studio CTR/AVD to see which line-item hook pulled impressions.
+   3. Voice standard (Dave - Coach, avoiding ElevenLabs Dec 21 custom-rate voices): ACTING.
+   4. Next bill backlog (HOA / hospital / utility / closing-cost leads): WATCHING.
+   * Upgrade today: Check Studio impressions, CTR, and 0:30 retention on the 3 live uploads so Episode 4 doubles down on the strongest bill-hook format.
+
+
 2026-12-27 (Sunday, 07:35 IST)
    * Scorecard vs yesterday: 2 subs / 0 views / 1 video (CSV Dec 24; rebranded to The Itemized Bill; receipt logo + banner uploaded; Dave - Coach voice tested on HOA script).
    * 3 Named Competitors (last 7 days):
@@ -753,6 +969,55 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 === PROJECT: Lumin Futures ===
 
 
+2027-01-01 (Friday, 07:25 IST)
+   * Scorecard & Rivals: 1 sub / 1 view / 1 video (CSV Dec 27; ep01 stalled since Nov 30). Rivals (7d): Benjamin Cowen (1.04M subs, 1.62M views/7d per VidIQ Dec 28), Coin Bureau, Binance Announcements (New Year Festival, Dec 30).
+   * What Changed & What Rivals Did Better: BTC gave back yesterday's $51.4K pop and opened Jan 1, 2027 at $49,166.91 (-0.30% in early UTC trading), illustrating thin holiday liquidity and stop-hunt whipsaws right after Binance's Dec 26 14-altcoin leverage cut (PrimeXBT) and Dec 29 FLEXUSDT forced settlement (Binance Square). What Cowen does better: turns every regime whipsaw into a clean quantitative chart study with zero hype or product pitch.
+   * Running Threads:
+   1. ep01: WATCHING (stalled at 1 view since Nov 30; still needs public visibility check).
+   2. ep02 (strictly zero app promo): ACTING (thin holiday orderbooks + leverage cuts / forced delistings give a concrete public-data mechanics angle (lead) with zero Lumin app mention).
+   * One Concrete Upgrade Today: Verify ep01 is actually set to Public in YouTube Studio, and lock the 1-page zero-promo ep02 outline on limit vs market orders / forced settlement mechanics.
+
+
+2026-12-31 (Thursday, 07:15 IST)
+   * Scorecard & Rivals: 1 sub / 1 view / 1 video (CSV Dec 27; ep01 stalled since Nov 30). Rivals (7d): Benjamin Cowen (1.04M subs, 1.62M views/7d per VidIQ Dec 28), Coin Bureau (macro/market-structure explainers), Binance Square / exchange notices on perp mechanics.
+   * What Changed & What Rivals Did Better: BTC jumped +2.92% in the first 90 minutes of Dec 31 UTC from $49,955 to $51,411.64 (Robinhood), while Binance Futures automatically settled and delisted FLEXUSDT TradFi perp on Dec 29 15:30 UTC (Binance Square) following its Dec 26 14-altcoin leverage cut (PrimeXBT). What Cowen & Coin Bureau do better: publish crisp, data-anchored mechanics videos during volatility spikes with zero product pitching.
+   * Running Threads:
+   1. ep01: WATCHING (stalled at 1 view since Nov 30).
+   2. ep02 (strictly zero app promo): ACTING (Dec 26 leverage cuts + Dec 29 FLEXUSDT forced-settlement delisting offer a clean, high-utility mechanics hook (lead) with zero Lumin app mention).
+   * One Concrete Upgrade Today: Draft a 1-page zero-promo ep02 outline explaining how exchange leverage cuts and forced perp delistings liquidate otherwise "safe" positions.
+
+
+2026-12-30 (Wednesday, 07:45 IST)
+   * Scorecard vs yesterday & 3 rivals: 1 sub / 1 view / 1 video (CSV Dec 27; ep01 stalled since Nov 30; ep02 strictly zero app promo). Rivals (7d): Benjamin Cowen (1.04M subs, 1.62M views/7d, 96% long-form; vidIQ, Dec 28); Coin Bureau (YouTube); Binance Square official delisting notices (Binance Announcement, Dec 23).
+   * What changed & real-world edge: BTC slipped ~$777 overnight to $48,167 (Dec 30, 02:10 UTC) right after Binance completed yesterday's FLEXUSDT TradFi perp auto-settlement at 15:30 UTC (following the 15:00 UTC order freeze and 1-hour Insurance Fund pause; Binance Announcement, Dec 23).
+   * Running threads:
+   1. ep01 1-view stall: WATCHING — still awaiting 30-second Android Studio Public/impressions check.
+   2. ep02 (pure futures mechanics, zero app promo): WATCHING — FLEXUSDT final-hour delisting + Insurance Fund pause + Dec 26 14-altcoin leverage cut makes a sharp public-data case study (lead).
+   * One concrete upgrade today: Run the 30-second Android Studio Public check on ep01 so we know whether ep01 is unindexed before scripting ep02.
+
+
+2026-12-29 (Tuesday, 07:30 IST)
+   * Scorecard vs yesterday & 3 rivals: 1 sub / 1 view / 1 video (CSV Dec 27; ep01 stalled since Nov 30; ep02 strictly zero app promo). Rivals (7d): Benjamin Cowen (1.04M subs, 1.62M views in 7d ending Dec 27 — 96% long-form, vidIQ, Dec 28) proves pure long-form crypto mechanics wins without Shorts; Coin Bureau (YouTube) wins macro framing; PrimeXBT / exchange news desks capture search spikes around margin cuts.
+   * What changed & real-world edge: BTC is trading near $48,944 (Dec 29), while Binance Futures delists FLEXUSDT TradFi perp today at 15:30 UTC with a 1-hour Insurance Fund pause (Binance News, Dec 23) right after Dec 26's 14-altcoin leverage cut (PrimeXBT, Dec 26).
+   * Running threads:
+   1. ep02 (pure futures mechanics, zero app promo): WATCHING — delisting auto-settlement + Insurance Fund pause + margin-tier compression is a timely, evergreen educational angle (lead).
+   2. ep01 post-mortem: DONE — stalled at 1 view; do not promote Lumin app in early episodes.
+   * One concrete upgrade today: Outline a crisp 8-minute ep02 explainer on "What happens in the final 60 minutes of a perpetual futures delisting" using today's FLEXUSDT mechanics (strictly zero Lumin mention).
+
+
+2026-12-28 (Monday, 07:25 IST)
+   * Scorecard vs yesterday: 1 sub / 1 view / 1 video (CSV Dec 27 — flat since Dec 19; ep01 stalled since Nov 30; ep02 strictly zero app promo).
+   * 3 Named Competitors (last 7 days):
+   1. Benjamin Cowen: "Bitcoin: 'Twas The Night Before Christmas" (125K views in 14h, Dec 25) & "Bitcoin: The Capitulation Process" (218K views) (Channel).
+   2. Coin Bureau: Cycle & macro breakdowns (YouTube).
+   3. Crypto Prediction / Derivatives Desks: Live Binance BTC/USDT Dec 28 bracket pricing clustering 41% in $48K–$50K and 29% in $50K–$52K (Decrypt, Dec 28; Robinhood, Dec 28).
+   * What changed / what rivals did better: BTC remains range-bound near $48K–$50K post-$9.7B Christmas options expiry while Binance prepares tomorrow's FLEXUSDT TradFi perp delisting (Dec 29, 15:30 UTC). Channel itself stayed flat at 1 view. Rivals win holiday week with calm, chart-only mechanics explainers.
+   * Running Threads:
+   1. ep01 1-view stall (Nov 30): WATCHING — still needs 30-second Studio visibility/impressions check.
+   2. ep02 (pure futures mechanics, strictly zero app promo): ACTING — outline around Dec 26 Binance margin-tier cuts + options-expiry pinning (lead).
+   * Upgrade today: Confirm ep01 is Public in Android Studio (30s) before spending production cycles on ep02.
+
+
 2026-12-27 (Sunday, 07:35 IST)
    * Scorecard vs yesterday: 1 sub / 1 view / 1 video (CSV Dec 24; ep01 stalled since Nov 30; ep02 strictly zero app promo).
    * 3 Named Competitors (last 7 days):
@@ -902,6 +1167,43 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 
 2026-12-12 (Saturday, 07:51 IST)
    * Scorecard: 1 sub, 0 views, 1 video (scorecard.csv 2026-12-11 baseline; channel did not appear in public YouTube channel search — reinforcing that ep01 may be Unlisted/Private or unindexed). 3 rivals: Benjamin Cowen — "Bitcoin Dynamic DCA" 239,812 views in 4d (YT, 2026-12-07); Coin Bureau — "Coinbase Just Changed the Rules for Crypto" 135,649 views (YT, 2026-11-15); ImanTrading — empirical trading forensics (7d totals not verifiable via search alone).
+
+
+=== PROJECT: Lumin app ===
+
+
+2026-12-31 (Thursday, 07:15 IST)
+   * Scorecard & Rivals: Post-Dec 24 reset (Dec 10 finding withdrawn; 4,441 signals at sent levels: internal +0.12%/trade vs single-entry user fill -0.12%/trade; historical filters fail out-of-sample). Rivals (7d): Binance Futures native alerts/TradFi perp changes (Binance Square, Dec 29), TradingView webhook bots, CoinGlass liquidation/funding dashboards.
+   * What Changed & Rivals Did Better: Binance Futures' Dec 29 FLEXUSDT TradFi perp delisting (Binance Square) is a direct operational warning for 360-v2 #1134 (stock perps): TradFi perpetual contracts can face abrupt settlement/delisting cutoffs, so symbol lifecycle handling matters. What institutional signal tools do better: pair every signal engine with automated health/liveness watchdogs and realistic limit/slippage fill tracking from day one.
+   * Running Threads:
+   1. 360-v2 #1126 (liveness alerts): ACTING (critical after Dec 18–21 server outage; verify https://api.luminapp.org/api/health on every merge/redeploy).
+   2. 360-v2 #1134 (stock perps): ACTING (add delisting/settlement status guard given Dec 29 FLEXUSDT precedent).
+   3. New entry/exit forward-test design: WATCHING (needed to close the 24 bps internal-vs-user fill gap without curve-fitting historical data).
+   4. Hourly AI analyst: DROPPED (confirmed retired in where_we_are.md).
+   * One Concrete Upgrade Today: Include a delisting/contract-status check in 360-v2 #1134 before merge, and verify https://api.luminapp.org/api/health immediately post-deploy.
+
+
+=== PROJECT: CAIIB ===
+
+
+2026-12-31 (Thursday, 07:15 IST)
+   * Scorecard & Rivals: Pre-launch / unlisted build (target 500 subs / 3,000 watch h for May/June 2027); all ABFM & BRBL scripts written (Dec 25). Rivals (7d): Oliveboard (Dec 26 HRM Final Marathon, 5.5K views), BankersAdda (Dec 27 Electives Analysis), Officer's Adda247 (post-exam memory-based marathons).
+   * What Changed & What Rivals Did Better: Today (Dec 31) is the exact 6-month IIBF circular cut-off for May/June 2027 CAIIB exams — and RBI dropped its Financial Stability Report, December 2026 yesterday (Dec 30; RBI Press Releases), showing top-3 corporate borrower group defaults could hike system GNPA by 510 bps and cut CRAR/CET1 by 130 bps across 46 banks (ET BFSI, Dec 30), right after the 10 Dec 29 circulars (RBI Circulars Index). What Oliveboard/BankersAdda do better: capture immediate search spikes right after exam/RBI drops; none have packaged a clean Dec 31 cut-off synthesis for May 2027 yet (lead).
+   * Running Threads:
+   1. ABFM & BRBL scripts (Gemini 8+ listens & zero-miss past-question checks): ACTING (all scripts written Dec 25; QA underway).
+   2. A00c (31.9 min) render pipeline: ACTING (unblocked via Dec 22 Drive OAuth key).
+   3. Dec 31 RBI cut-off & FSR Dec 2026 addendum: NEW (freeze today's cut-off list + Dec 30 FSR stress-test numbers for BFM/ABM/BRBL).
+   4. JAIIB: WATCHING (running in own session).
+   * One Concrete Upgrade Today: Freeze a 1-page Dec 31 RBI cut-off sheet (Dec 29 Digital Banking/Financial Services/Cross-border circulars + Dec 30 FSR stress-test figures) so all 2027 CAIIB lessons stay 100% exam-current.
+2026-12-30 (Wednesday, 07:45 IST)
+   * Scorecard vs yesterday & 3 rivals: Post-Dec 24 reset holds (Dec 10 finding withdrawn; 4,441 signals at sent levels: internal +0.12%/trade vs user single-entry -0.12%/trade). Rivals/benchmarks (7d): Binance Futures completed FLEXUSDT TradFi perp auto-settlement yesterday at 15:30 UTC (Binance Announcement, Dec 23) following Dec 26's 14-altcoin leverage cuts (PrimeXBT, Dec 26); TradingView/3Commas alert stacks rely on automated symbol-delisting guards & external uptime pings.
+   * What changed & real-world edge: BTC slipped ~$777 overnight to $48,167 (Dec 30, 02:10 UTC), and FLEXUSDT is now officially delisted — time to verify 360-v2 handled the 15:00/15:30 UTC freeze/settlement cleanly without firing orphan stock-perp signals.
+   * Running threads:
+   1. Post-reboot stock perps (360-v2 #1134): ACTING — verify post-FLEXUSDT logs and close cleanly.
+   2. Liveness alerts (360-v2 #1126): ACTING — confirm uptime alerts active; check https://api.luminapp.org/api/health after any merge.
+   3. New forward-tested entry/exit hypothesis: NEW — write 1-page falsifiable spec joined to single-entry user-fillable prices.
+   4. Dec 10 finding & Hourly AI analyst: DROPPED (Dec 24).
+   * One concrete upgrade today: Audit yesterday's FLEXUSDT delisting logs in 360-v2, close #1134 / #1126, and start the 1-page forward-only edge hypothesis spec.
    * Changed since 3:03 AM: Channel search for "Lumin Futures" luminfutures returned zero public channel results this morning — strong extra evidence to check ep01 visibility in YouTube Studio today.
    * Running threads:
    1. NEW (12 DEC) ep01 shows 0 views since Nov 30: check whether it is set to Public in YouTube Studio today; hold ep02 (limit vs market orders or stop hunts on public Binance data, zero app promo) until ep01 is confirmed public and gets 4-day data.
@@ -909,6 +1211,44 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 
 
 === PROJECT: CAIIB ===
+
+
+2026-12-30 (Wednesday, 07:45 IST)
+   * Scorecard vs yesterday & 3 rivals: Pre-launch / unlisted build (target 500 subs / 3,000 watch h for May/June 2027). All ABFM & BRBL scripts written (Dec 25); fresh Gemini 8+ listens & zero-miss checks running. Rivals (7d): Oliveboard (HRM Final Marathon, Dec 26, 5.5K views); BankersAdda (Dec 27 Electives Analysis); Adda247 (Case Laws).
+   * What changed & real-world edge: MAJOR RBI pre-cut-off circular drop — 1 day left to Dec 31! On Dec 29, 2026, RBI issued 10 new notifications (RBI Notifications, Dec 29): 7 Digital Banking Channels Authorisation Amendment Directions (Commercial Banks, SFBs, Payments Banks, LABs, RRBs, UCBs, Rural Co-ops), Commercial Banks – Undertaking of Financial Services (4th Amendment), Customer Service by Authorised Persons – Cross-border Transactions (direct BFM/FEMA testable!), and Government Sponsored Schemes – Implementation.
+   * Running threads:
+   1. ABFM & BRBL zero-miss checks & two-fresh-listen 8+ lock: ACTING.
+   2. Dec 31 RBI circular cut-off sweep: ACTING — 1 day left; fold all 10 Dec 29 circulars (plus any Dec 31 drop) into May/June 2027 BFM/BRBL scripts.
+   3. A00c (31.9 min) & Drive OAuth: DONE (unblocked Dec 22) / WATCHING publish & old key retirement.
+   4. JAIIB track: WATCHING (own session).
+   * One concrete upgrade today: Run a targeted audit of RBI's 10 new Dec 29 circulars — especially Cross-border Transactions by Authorised Persons and Digital Banking Channels Authorisation — so our May/June 2027 scripts beat every coaching channel still teaching 2025 slides.
+
+
+2026-12-29 (Tuesday, 07:30 IST)
+   * Scorecard vs yesterday & 3 rivals: Pre-launch / unlisted build (target 500 subs / 3,000 watch h for May/June 2027). Every ABFM and BRBL script written from past questions + law (Dec 25); fresh Gemini listens & zero-miss checks running. Rivals (7d): Oliveboard's Dec 26 HRM Final Marathon hit 5.5K views in 2 days (YouTube, Dec 26); BankersAdda (Electives Analysis, Dec 27) & OfficersAdda247 wrapped Dec 2026 exam coverage.
+   * What changed & real-world edge: With Dec 2026 exams finished, rival channels enter a brief post-exam lull just 2 days before the Dec 31, 2026 RBI circular cut-off for May/June 2027 exams. RBI circulars have reached RBI/DOR/2026-2027/349 (RBI Index, Dec 2026), including Dec 24 Payment Systems Master Directions & Dec 22 Governance Amendments (343 / 347).
+   * Running threads:
+   1. ABFM & BRBL zero-miss checks & two-fresh-listen 8+ lock: ACTING — running before moving to BFM/ABM.
+   2. Dec 31 RBI circular cut-off sweep: ACTING — 2 days left to capture final late-Dec circulars for May/June 2027 accuracy.
+   3. A00c (31.9 min) & Drive OAuth pipeline: DONE — unblocked via Dec 22 OAuth key.
+   4. JAIIB track: WATCHING — running in its own dedicated session.
+   * One concrete upgrade today: Schedule a quick Dec 31 evening diff against the RBI circular index (RBI/DOR/2026-2027/349+) so May/June 2027 ABFM/BRBL scripts lock with 100% cut-off accuracy.
+
+
+2026-12-28 (Monday, 07:25 IST)
+   * Scorecard vs yesterday: Pre-launch / unlisted build (target 500 subs / 3,000 watch h for May–June 2027). All ABFM & BRBL scripts written (Dec 25); fresh Gemini 8+ listens & zero-miss past-question quote checks running; A00c (31.9 min) unblocked via Dec 22 Drive OAuth key.
+   * 3 Named Competitors (last 7 days):
+   1. Bankersadda: Published full Dec 27 CAIIB Elective Paper All-Shifts Analysis (Bankersadda, Dec 27) within hours of Shift 2 closing.
+   2. Oliveboard: Elective exam analysis hub (Oliveboard) + BRBL Module D playlist (YouTube).
+   3. Adda247: Exam-day memory reviews & marathons (YouTube).
+   * What changed / what rivals did better: Yesterday's Dec 27 Elective exam closed the Dec 2026 CAIIB cycle — rated Moderate overall (Bankersadda, Dec 27), with heavy numerical/case-study overlap into BFM/BRBL (Modified Duration, EAD/Expected & Unexpected Loss, CET1 numerical, RSA/RSL, Basel III, LCR, Leverage Ratio, CAMELS→RBIA, NBFC Layers, SFB <₹25L lending, CCIL, IT Act, RBI Cyber Security Rule 2021). 3 days left until the Dec 31 RBI circular cut-off — no new RBI weekend notifications Dec 26–28, so Dec 21–24 Master Directions (3 Payment Systems + 11 Governance Amendments including RBI/DOR/2026-27/343 for RRBs RBI and 347 for NBFCs RBI) remain the key pre-cutoff delta.
+   * Running Threads:
+   1. ABFM & BRBL full script set: ACTING — two-listen 8+ Gemini audit + zero-miss past-question quote check underway.
+   2. Dec 21–24 RBI pre-Dec-31 circular delta (lead): NEW → ACTING — verify BRBL/BFM scripts reflect the Dec 21–24 Payment Systems & Governance Master Directions before Dec 31.
+   3. Dec 27 Elective exam recall (lead): NEW → DONE — Bankersadda Shift 1/2 recall captured above for 2027 BFM/Elective cross-check.
+   4. A00c (31.9 min) & old Drive OAuth key retirement: WATCHING — publish A00c into this week's post-cycle May–June 2027 search wave and confirm old key retirement.
+   5. JAIIB track: WATCHING (running in own session).
+   * Upgrade today: Publish A00c this week while Dec-cycle examinees pivot to May–June 2027 planning, and fold the Dec 21–24 RBI Governance/Payment Systems directions into the BRBL/BFM lock pass.
 
 
 2026-12-27 (Sunday, 07:35 IST)
@@ -987,6 +1327,27 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
 
 
 2026-12-20 (Sunday, 07:30 IST)
+
+
+=== PROJECT: Lumin app ===
+
+
+2026-12-29 (Tuesday, 07:30 IST)
+   * Scorecard vs yesterday & 3 rivals: Post-Dec 24 reset holds (Dec 10 finding withdrawn; 4,441 signals at sent levels: internal +0.12%/trade vs user single-entry -0.12%/trade). Rivals (7d): Binance Futures executes FLEXUSDT TradFi perp auto-settlement today at 15:30 UTC (21:00 IST) (Binance News, Dec 23); PrimeXBT highlighted Binance's Dec 26 14-altcoin leverage cuts (PrimeXBT, Dec 26); TradingView/3Commas bots emphasize clean symbol-delisting circuit breakers.
+   * What changed & real-world edge: BTC is trading at $48,944 (Dec 29). Today's FLEXUSDT delisting disables non-reduce-only orders at 15:00 UTC (20:30 IST) and pauses the Futures Insurance Fund for the final hour — a live stress test for post-reboot stock-perp symbol handling.
+   * Running threads:
+   1. Post-reboot stock perps (360-v2 #1134): ACTING — verify FLEXUSDT delisting handling before 20:30 IST today.
+   2. Liveness alerts (360-v2 #1126): ACTING — prevents silent multi-day outages like 18–21 DEC; always check https://api.luminapp.org/api/health after any 360-v2 merge.
+   3. New forward-tested entry/exit idea: NEW — historical filters fail out-of-sample; next edge must be a fresh hypothesis tested forward-only at single-entry user fills.
+   4. Hourly AI analyst: DROPPED (confirmed in Dec 24 reset).
+   * One concrete upgrade today: Confirm FLEXUSDT cannot trigger new signals after 20:30 IST today and close #1134 / #1126 cleanly before starting the forward-only edge spec.
+
+
+2026-12-28 (Monday, 07:25 IST)
+   * Scorecard vs yesterday & 3 rivals: Post-Dec 24 reset active (Dec 10 finding withdrawn; 4,441 signals at sent levels: internal +0.12%/trade vs user single-entry -0.12%/trade). Rivals (7d): Binance Futures executed 22-pair margin-tier / 14-altcoin leverage cuts on Dec 26 (PrimeXBT, Dec 26) and queued FLEXUSDT TradFi perp delisting for Dec 29 15:30 UTC (Binance Square, Dec 23).
+   * What changed & real-world edge: Post-reboot stock perps (360-v2 #1134) and liveness alerts (#1126) remain the operational priority ahead of tomorrow's FLEXUSDT delisting; reminder that any merge to 360-v2 redeploys the live engine (https://api.luminapp.org/api/health).
+   * Running threads: 360-v2 #1134 (ACTING), 360-v2 #1126 (ACTING), Hourly AI analyst (DROPPED).
+   * One concrete upgrade today: Audit FLEXUSDT symbol guard ahead of Dec 29 15:00 UTC order freeze.
    * Scorecard: Pre-launch (0 published; A00c 31.9 min voiced/mixed/visuals done, blocked Day 7 on Drive token). 3 rivals (7d, TODAY IS BRBL EXAM DAY): Adda247 1h Case Laws 8,239 views / 377 likes (+2,570/24h, 4.6% like ratio; YouTube, Dec 16) vs Adda247 6.8h BRBL Marathon 19,696 views / 380 likes (+961/24h, 1.9% like ratio; YouTube, Dec 14); Oliveboard BRBL Module D Marathon 3,859 views / 118 likes (+1,376/24h; YouTube, Dec 18); JAIIB & CAIIB MADE SIMPLE (active exam-week revisions).
    * What Changed: TODAY (Sunday, Dec 20) is CAIIB BRBL exam day (Oliveboard, Nov 17). In the final 24 hours before the exam, Adda247's tight 1-hour Case Laws class pulled 2.7x more views (+2,570 vs +961) and nearly tied total likes (377 vs 380) against their 6.8-hour marathon—decisively proving working bankers prefer concise, focused lessons.
    * Running Threads:
@@ -1039,6 +1400,21 @@ Daily Brief — 2026-12-12 (Saturday, 07:51 IST Morning Sync)
    2. A00c first full class lesson (31.9 min) assembly (ACTING 13 DEC — voice + mix done, visuals sent; still blocked on cloud Drive rclone token refresh).
    * One upgrade today: Paste a fresh full rclone Drive token so A00c can render and launch the CAIIB channel.
    * One opportunity: Use the verified 14.03% pass rate across 1.06 lakh bankers (EduTap) as the opening thesis of the channel's first public BFM roadmap video — directly explaining why concept-first numericals beat 6-hour MCQ marathons.
+
+
+2026-12-28 (Monday, 07:25 IST)
+   * Scorecard vs yesterday: Dec 24 reset active — 4,441 signals at sent levels read -0.12%/trade on single-entry user fill (vs +0.12% averaged record); Dec 10 finding & hourly AI analyst DROPPED. Open ops: 360-v2 #1134 (post-reboot stock perps) & #1126 (liveness alerts after Dec 18–21 outage).
+   * 3 Named Competitors / Benchmarks (last 7 days):
+   1. Binance Futures (venue benchmark): TOMORROW (Dec 29, 15:30 UTC / 21:00 IST) delists FLEXUSDT TradFi USDⓈ-M Perpetual (new non-reduce-only orders disabled at 15:00 UTC, Insurance Fund paused final hour; Binance Square, Dec 23), following Dec 26's 22-pair margin-tier cut.
+   2. Decrypt / Polymarket / Robinhood BTC markets: Resolving Dec 28 brackets strictly against Binance BTC/USDT ($48K–$50K leading at 41%, Decrypt, Dec 28).
+   3. TradingView / CoinGlass alert stacks: Automated uptime alerts and exchange-metadata sync preventing non-crypto contract leakage across reboots.
+   * What changed / what rivals did better: 24-hour operational countdown to FLEXUSDT TradFi delisting tomorrow (Dec 29, 15:00/15:30 UTC) — directly intersecting 360-v2 #1134. Reminder: any merge to 360-v2 redeploys the live engine, so verify https://api.luminapp.org/api/health immediately after.
+   * Running Threads:
+   1. 360-v2 #1134 (strip post-reboot stock perps): ACTING — merge & verify before tomorrow Dec 29 15:00 UTC FLEXUSDT cutoff.
+   2. 360-v2 #1126 (liveness alerts after Dec 18–21 outage): ACTING.
+   3. New entry/exit idea (forward-tested on single-entry user-fillable price): ACTING — spec 1 fresh hypothesis joined to sent user-fill levels.
+   4. Dec 10 finding & Hourly AI analyst: DROPPED (Dec 24).
+   * Upgrade today: Merge 360-v2 #1134 + #1126 today, verify https://api.luminapp.org/api/health, and clear the deck for forward-testing one clean new entry/exit rule.
 
 
 2026-12-14 (Monday, 07:35 IST)

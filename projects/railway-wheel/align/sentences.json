@@ -1,0 +1,1129 @@
+[
+ {
+  "line": 1,
+  "en": "You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour.",
+  "start": 0.0,
+  "end": 4.008,
+  "confidence": "high"
+ },
+ {
+  "line": 2,
+  "en": "India built this train.",
+  "start": 4.591,
+  "end": 6.001,
+  "confidence": "high"
+ },
+ {
+  "line": 3,
+  "en": "But its first wheels came from abroad.",
+  "start": 6.457,
+  "end": 8.477,
+  "confidence": "high"
+ },
+ {
+  "line": 4,
+  "en": "Can't India make a train wheel?",
+  "start": 9.012,
+  "end": 10.526,
+  "confidence": "high"
+ },
+ {
+  "line": 5,
+  "en": "It can.",
+  "start": 10.934,
+  "end": 11.428,
+  "confidence": "check"
+ },
+ {
+  "line": 6,
+  "en": "One factory in Bengaluru made nearly two lakh of them in a single year.",
+  "start": 11.839,
+  "end": 16.087,
+  "confidence": "high"
+ },
+ {
+  "line": 7,
+  "en": "Now here's the strange part.",
+  "start": 16.524,
+  "end": 17.782,
+  "confidence": "high"
+ },
+ {
+  "line": 8,
+  "en": "The man who led the Vande Bharat team had been the chief mechanical engineer of that very factory.",
+  "start": 18.114,
+  "end": 23.456,
+  "confidence": "high"
+ },
+ {
+  "line": 9,
+  "en": "His name is Sudhanshu Mani.",
+  "start": 23.892,
+  "end": 25.536,
+  "confidence": "high"
+ },
+ {
+  "line": 10,
+  "en": "He knew Indian wheels better than you or I ever will.",
+  "start": 25.991,
+  "end": 29.154,
+  "confidence": "high"
+ },
+ {
+  "line": 11,
+  "en": "Still, for his own train, he had to buy foreign ones.",
+  "start": 29.611,
+  "end": 32.654,
+  "confidence": "high"
+ },
+ {
+  "line": 12,
+  "en": "And when India wanted more of these trains, their wheels got stuck in a war.",
+  "start": 33.009,
+  "end": 37.164,
+  "confidence": "high"
+ },
+ {
+  "line": 13,
+  "en": "So why couldn't we put our own wheels under our own train?",
+  "start": 37.663,
+  "end": 40.831,
+  "confidence": "high"
+ },
+ {
+  "line": 14,
+  "en": "And whose wheels will you be riding on next time?",
+  "start": 41.247,
+  "end": 43.595,
+  "confidence": "high"
+ },
+ {
+  "line": 15,
+  "en": "Look under your seat first.",
+  "start": 43.991,
+  "end": 45.215,
+  "confidence": "high"
+ },
+ {
+  "line": 16,
+  "en": "One wheel down there can carry up to eight and a half tonnes.",
+  "start": 45.589,
+  "end": 48.792,
+  "confidence": "high"
+ },
+ {
+  "line": 17,
+  "en": "Think of two grown elephants, standing on a single wheel.",
+  "start": 49.076,
+  "end": 52.365,
+  "confidence": "high"
+ },
+ {
+  "line": 18,
+  "en": "And where that wheel touches the rail, the patch is only about as big as a coin in your pocket.",
+  "start": 52.768,
+  "end": 57.893,
+  "confidence": "high"
+ },
+ {
+  "line": 19,
+  "en": "Two elephants, on a coin.",
+  "start": 58.37,
+  "end": 59.853,
+  "confidence": "high"
+ },
+ {
+  "line": 20,
+  "en": "And at full speed, the wheel goes round about fifteen times every second.",
+  "start": 60.284,
+  "end": 64.387,
+  "confidence": "high"
+ },
+ {
+  "line": 21,
+  "en": "So this can't be just any round piece of steel.",
+  "start": 64.823,
+  "end": 67.124,
+  "confidence": "high"
+ },
+ {
+  "line": 22,
+  "en": "If a small crack starts inside it, every turn pulls at that crack again.",
+  "start": 67.575,
+  "end": 71.935,
+  "confidence": "high"
+ },
+ {
+  "line": 23,
+  "en": "Now, there are two ways to make such a wheel.",
+  "start": 72.337,
+  "end": 74.467,
+  "confidence": "high"
+ },
+ {
+  "line": 24,
+  "en": "And you know both of them from your own kitchen.",
+  "start": 74.779,
+  "end": 77.114,
+  "confidence": "high"
+ },
+ {
+  "line": 25,
+  "en": "Idli, and chapati.",
+  "start": 77.532,
+  "end": 78.721,
+  "confidence": "high"
+ },
+ {
+  "line": 26,
+  "en": "For an idli, you pour batter into a mould, and let it set.",
+  "start": 79.15,
+  "end": 82.274,
+  "confidence": "high"
+ },
+ {
+  "line": 27,
+  "en": "That's how Bengaluru makes a wheel.",
+  "start": 82.784,
+  "end": 84.383,
+  "confidence": "high"
+ },
+ {
+  "line": 28,
+  "en": "Old wheels are cut up and melted, and the liquid steel is poured into a mould.",
+  "start": 84.777,
+  "end": 89.085,
+  "confidence": "high"
+ },
+ {
+  "line": 29,
+  "en": "For a chapati, you take a ball of dough, press it, and roll it out.",
+  "start": 89.474,
+  "end": 93.323,
+  "confidence": "high"
+ },
+ {
+  "line": 30,
+  "en": "That's the other kind.",
+  "start": 93.624,
+  "end": 94.535,
+  "confidence": "high"
+ },
+ {
+  "line": 31,
+  "en": "A red-hot block of solid steel is pressed and rolled, until it becomes a wheel.",
+  "start": 94.929,
+  "end": 99.581,
+  "confidence": "high"
+ },
+ {
+  "line": 32,
+  "en": "Now pull them apart with your fingers.",
+  "start": 100.025,
+  "end": 101.643,
+  "confidence": "high"
+ },
+ {
+  "line": 33,
+  "en": "The idli breaks all at once.",
+  "start": 102.014,
+  "end": 103.733,
+  "confidence": "high"
+ },
+ {
+  "line": 34,
+  "en": "The chapati stretches first, and then it tears slowly.",
+  "start": 104.123,
+  "end": 107.279,
+  "confidence": "high"
+ },
+ {
+  "line": 35,
+  "en": "Steel isn't food, of course.",
+  "start": 107.68,
+  "end": 109.233,
+  "confidence": "high"
+ },
+ {
+  "line": 36,
+  "en": "But a government laboratory in Jamshedpur tested steel from both kinds of wheel, and saw something close to that.",
+  "start": 109.503,
+  "end": 115.648,
+  "confidence": "high"
+ },
+ {
+  "line": 37,
+  "en": "In the poured steel, the crack ran suddenly.",
+  "start": 115.959,
+  "end": 118.434,
+  "confidence": "high"
+ },
+ {
+  "line": 38,
+  "en": "In the pressed steel, it tore slowly.",
+  "start": 118.815,
+  "end": 121.043,
+  "confidence": "high"
+ },
+ {
+  "line": 39,
+  "en": "Which one would you want under your family?",
+  "start": 121.425,
+  "end": 123.188,
+  "confidence": "high"
+ },
+ {
+  "line": 40,
+  "en": "The slow one, of course.",
+  "start": 123.56,
+  "end": 124.673,
+  "confidence": "high"
+ },
+ {
+  "line": 41,
+  "en": "Slow gives somebody a chance to find the crack.",
+  "start": 124.981,
+  "end": 127.493,
+  "confidence": "high"
+ },
+ {
+  "line": 42,
+  "en": "Fast passenger trains around the world run on pressed wheels.",
+  "start": 127.942,
+  "end": 130.86,
+  "confidence": "high"
+ },
+ {
+  "line": 43,
+  "en": "Mani says that's partly old habit, and not only engineering.",
+  "start": 131.342,
+  "end": 134.814,
+  "confidence": "high"
+ },
+ {
+  "line": 44,
+  "en": "Still, that's how the world does it.",
+  "start": 135.142,
+  "end": 136.834,
+  "confidence": "high"
+ },
+ {
+  "line": 45,
+  "en": "So is the poured wheel a bad wheel?",
+  "start": 137.242,
+  "end": 139.048,
+  "confidence": "high"
+ },
+ {
+  "line": 46,
+  "en": "Not at all.",
+  "start": 139.43,
+  "end": 140.004,
+  "confidence": "high"
+ },
+ {
+  "line": 47,
+  "en": "Our goods trains run on it.",
+  "start": 140.294,
+  "end": 141.508,
+  "confidence": "high"
+ },
+ {
+  "line": 48,
+  "en": "And if you've taken a local train, or the Kolkata Metro, poured wheels may have carried you too.",
+  "start": 141.924,
+  "end": 146.828,
+  "confidence": "high"
+ },
+ {
+  "line": 49,
+  "en": "Mani says that factory has supplied more than forty lakh wheels, and except for one or two odd cases, not one of them has failed.",
+  "start": 147.236,
+  "end": 155.288,
+  "confidence": "check"
+ },
+ {
+  "line": 50,
+  "en": "So he asked a bold question.",
+  "start": 155.626,
+  "end": 157.614,
+  "confidence": "check"
+ },
+ {
+  "line": 51,
+  "en": "Why not put our poured wheels under faster passenger coaches?",
+  "start": 158.013,
+  "end": 161.213,
+  "confidence": "high"
+ },
+ {
+  "line": 52,
+  "en": "The railways did try them, but only till a hundred and ten kilometres an hour.",
+  "start": 161.627,
+  "end": 165.72,
+  "confidence": "high"
+ },
+ {
+  "line": 53,
+  "en": "To go faster, somebody senior had to say yes.",
+  "start": 166.118,
+  "end": 169.293,
+  "confidence": "high"
+ },
+ {
+  "line": 54,
+  "en": "Nobody did.",
+  "start": 169.747,
+  "end": 170.396,
+  "confidence": "high"
+ },
+ {
+  "line": 55,
+  "en": "Mani says they didn't have the courage.",
+  "start": 170.85,
+  "end": 172.803,
+  "confidence": "high"
+ },
+ {
+  "line": 56,
+  "en": "But sit in that officer's chair for a minute.",
+  "start": 173.227,
+  "end": 175.511,
+  "confidence": "high"
+ },
+ {
+  "line": 57,
+  "en": "The file is in front of you.",
+  "start": 175.89,
+  "end": 177.038,
+  "confidence": "high"
+ },
+ {
+  "line": 58,
+  "en": "Even Mani agrees, there was no proof of poured wheels under passengers at a hundred and twenty or more.",
+  "start": 177.401,
+  "end": 182.676,
+  "confidence": "high"
+ },
+ {
+  "line": 59,
+  "en": "If you sign, and you're wrong, people could die.",
+  "start": 183.068,
+  "end": 185.965,
+  "confidence": "high"
+ },
+ {
+  "line": 60,
+  "en": "Would you sign?",
+  "start": 186.39,
+  "end": 186.988,
+  "confidence": "high"
+ },
+ {
+  "line": 61,
+  "en": "I'm not sure I could.",
+  "start": 187.44,
+  "end": 188.389,
+  "confidence": "high"
+ },
+ {
+  "line": 62,
+  "en": "And that doesn't make the officer a coward.",
+  "start": 188.782,
+  "end": 190.636,
+  "confidence": "high"
+ },
+ {
+  "line": 63,
+  "en": "So the fast trains needed the chapati kind.",
+  "start": 190.999,
+  "end": 193.64,
+  "confidence": "high"
+ },
+ {
+  "line": 64,
+  "en": "And where could you get those in India?",
+  "start": 194.096,
+  "end": 195.507,
+  "confidence": "high"
+ },
+ {
+  "line": 65,
+  "en": "For a long time, there was only one kitchen.",
+  "start": 195.916,
+  "end": 198.167,
+  "confidence": "high"
+ },
+ {
+  "line": 66,
+  "en": "The steel plant at Durgapur.",
+  "start": 198.582,
+  "end": 200.242,
+  "confidence": "high"
+ },
+ {
+  "line": 67,
+  "en": "Durgapur made good pressed wheels.",
+  "start": 200.647,
+  "end": 202.451,
+  "confidence": "high"
+ },
+ {
+  "line": 68,
+  "en": "Just not enough of them, and not every new type.",
+  "start": 202.873,
+  "end": 205.607,
+  "confidence": "high"
+ },
+ {
+  "line": 69,
+  "en": "So the rest came from other countries.",
+  "start": 205.966,
+  "end": 207.705,
+  "confidence": "high"
+ },
+ {
+  "line": 70,
+  "en": "Not for a year or two.",
+  "start": 208.188,
+  "end": 209.337,
+  "confidence": "high"
+ },
+ {
+  "line": 71,
+  "en": "For more than fifty years.",
+  "start": 209.758,
+  "end": 211.399,
+  "confidence": "high"
+ },
+ {
+  "line": 72,
+  "en": "Now you can see the wall that Mani's own team ran into.",
+  "start": 211.794,
+  "end": 214.597,
+  "confidence": "high"
+ },
+ {
+  "line": 73,
+  "en": "They had about eighteen months to build a completely new train.",
+  "start": 214.991,
+  "end": 218.443,
+  "confidence": "high"
+ },
+ {
+  "line": 74,
+  "en": "And for the first two trains, they needed only two hundred and fifty-six wheels.",
+  "start": 218.796,
+  "end": 223.107,
+  "confidence": "high"
+ },
+ {
+  "line": 75,
+  "en": "Keep that number in your head.",
+  "start": 223.471,
+  "end": 224.515,
+  "confidence": "high"
+ },
+ {
+  "line": 76,
+  "en": "Two hundred and fifty-six.",
+  "start": 224.995,
+  "end": 226.773,
+  "confidence": "high"
+ },
+ {
+  "line": 77,
+  "en": "To you and me, that sounds like plenty.",
+  "start": 227.151,
+  "end": 229.131,
+  "confidence": "high"
+ },
+ {
+  "line": 78,
+  "en": "To a big wheel maker, it's too small an order to bother with.",
+  "start": 229.525,
+  "end": 232.789,
+  "confidence": "high"
+ },
+ {
+  "line": 79,
+  "en": "And Durgapur, he says, couldn't design and deliver a new wheel in a year.",
+  "start": 233.258,
+  "end": 237.502,
+  "confidence": "high"
+ },
+ {
+  "line": 80,
+  "en": "So they gave the job to a company in Aurangabad, and that company brought the wheels from the Czech Republic.",
+  "start": 237.87,
+  "end": 243.434,
+  "confidence": "high"
+ },
+ {
+  "line": 81,
+  "en": "The train ran, and you probably saw the pictures.",
+  "start": 243.87,
+  "end": 246.233,
+  "confidence": "high"
+ },
+ {
+  "line": 82,
+  "en": "But did you ever wonder who made the wheels?",
+  "start": 246.751,
+  "end": 248.941,
+  "confidence": "high"
+ },
+ {
+  "line": 83,
+  "en": "That worked for two trains.",
+  "start": 249.376,
+  "end": 250.833,
+  "confidence": "high"
+ },
+ {
+  "line": 84,
+  "en": "But by twenty twenty-two, India wanted dozens more.",
+  "start": 251.115,
+  "end": 254.125,
+  "confidence": "high"
+ },
+ {
+  "line": 85,
+  "en": "This time, the wheels were ordered from Ukraine.",
+  "start": 254.503,
+  "end": 256.803,
+  "confidence": "high"
+ },
+ {
+  "line": 86,
+  "en": "You can see what's coming.",
+  "start": 257.229,
+  "end": 258.218,
+  "confidence": "high"
+ },
+ {
+  "line": 87,
+  "en": "And in February, the war began.",
+  "start": 258.611,
+  "end": 260.444,
+  "confidence": "high"
+ },
+ {
+  "line": 88,
+  "en": "In Chennai, the new train was waiting for its wheels.",
+  "start": 260.849,
+  "end": 263.691,
+  "confidence": "high"
+ },
+ {
+  "line": 89,
+  "en": "In Ukraine, a hundred and twenty-eight of its wheels were finished, and couldn't get out.",
+  "start": 264.05,
+  "end": 268.992,
+  "confidence": "high"
+ },
+ {
+  "line": 90,
+  "en": "So how do you take train wheels out of a war?",
+  "start": 269.325,
+  "end": 271.833,
+  "confidence": "high"
+ },
+ {
+  "line": 91,
+  "en": "By road.",
+  "start": 272.24,
+  "end": 272.761,
+  "confidence": "high"
+ },
+ {
+  "line": 92,
+  "en": "They were loaded on trucks, and driven across the border into Romania.",
+  "start": 273.142,
+  "end": 276.763,
+  "confidence": "high"
+ },
+ {
+  "line": 93,
+  "en": "From there, they were put on a plane to Chennai.",
+  "start": 277.181,
+  "end": 279.455,
+  "confidence": "high"
+ },
+ {
+  "line": 94,
+  "en": "Can you see it?",
+  "start": 279.885,
+  "end": 280.362,
+  "confidence": "high"
+ },
+ {
+  "line": 95,
+  "en": "Train wheels, going by truck and by plane, to reach a train.",
+  "start": 280.797,
+  "end": 284.875,
+  "confidence": "high"
+ },
+ {
+  "line": 96,
+  "en": "You'll be glad to know they got here.",
+  "start": 285.298,
+  "end": 286.82,
+  "confidence": "high"
+ },
+ {
+  "line": 97,
+  "en": "But the train's trial runs had been pushed back by months.",
+  "start": 287.23,
+  "end": 290.253,
+  "confidence": "high"
+ },
+ {
+  "line": 98,
+  "en": "And the trouble didn't stop at Vande Bharat.",
+  "start": 290.622,
+  "end": 292.438,
+  "confidence": "high"
+ },
+ {
+  "line": 99,
+  "en": "The ordinary long-distance coach you take to your home town may need pressed wheels too.",
+  "start": 292.895,
+  "end": 297.328,
+  "confidence": "high"
+ },
+ {
+  "line": 100,
+  "en": "The railways had picked a maker in Ukraine for thirty thousand of those.",
+  "start": 297.672,
+  "end": 301.565,
+  "confidence": "high"
+ },
+ {
+  "line": 101,
+  "en": "Because of the war, it couldn't supply.",
+  "start": 301.967,
+  "end": 303.842,
+  "confidence": "high"
+ },
+ {
+  "line": 102,
+  "en": "So India turned to China, for thirty-nine thousand wheels.",
+  "start": 304.387,
+  "end": 307.753,
+  "confidence": "high"
+ },
+ {
+  "line": 103,
+  "en": "Even after that, the foreign bill kept climbing.",
+  "start": 308.227,
+  "end": 310.956,
+  "confidence": "high"
+ },
+ {
+  "line": 104,
+  "en": "In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.",
+  "start": 311.395,
+  "end": 319.725,
+  "confidence": "high"
+ },
+ {
+  "line": 105,
+  "en": "So we could pour our own wheels, but we still had to buy the pressed ones.",
+  "start": 320.182,
+  "end": 323.947,
+  "confidence": "high"
+ },
+ {
+  "line": 106,
+  "en": "Wait.",
+  "start": 324.556,
+  "end": 324.804,
+  "confidence": "high"
+ },
+ {
+  "line": 107,
+  "en": "Didn't anybody see this coming?",
+  "start": 325.323,
+  "end": 326.82,
+  "confidence": "high"
+ },
+ {
+  "line": 108,
+  "en": "Somebody did.",
+  "start": 327.316,
+  "end": 328.083,
+  "confidence": "high"
+ },
+ {
+  "line": 109,
+  "en": "Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.",
+  "start": 328.452,
+  "end": 334.643,
+  "confidence": "high"
+ },
+ {
+  "line": 110,
+  "en": "Would you like to guess how long that took?",
+  "start": 335.106,
+  "end": 336.848,
+  "confidence": "high"
+ },
+ {
+  "line": 111,
+  "en": "The first truck, with wheels for engines, left in December, twenty twenty-one.",
+  "start": 337.228,
+  "end": 341.89,
+  "confidence": "high"
+ },
+ {
+  "line": 112,
+  "en": "And the first wheels for your coaches?",
+  "start": 342.234,
+  "end": 343.832,
+  "confidence": "high"
+ },
+ {
+  "line": 113,
+  "en": "October, twenty twenty-two.",
+  "start": 344.217,
+  "end": 345.89,
+  "confidence": "high"
+ },
+ {
+  "line": 114,
+  "en": "Nine years after the agreement, and months after the war had begun.",
+  "start": 346.282,
+  "end": 349.926,
+  "confidence": "high"
+ },
+ {
+  "line": 115,
+  "en": "It's like the umbrella that arrives after you've reached home, wet.",
+  "start": 350.279,
+  "end": 353.723,
+  "confidence": "high"
+ },
+ {
+  "line": 116,
+  "en": "Still, you did get your umbrella.",
+  "start": 354.072,
+  "end": 355.79,
+  "confidence": "high"
+ },
+ {
+  "line": 117,
+  "en": "And in twenty twenty-four, the railways took over the plant themselves.",
+  "start": 356.12,
+  "end": 359.498,
+  "confidence": "high"
+ },
+ {
+  "line": 118,
+  "en": "That year, it made about thirty-three thousand wheels.",
+  "start": 359.937,
+  "end": 362.599,
+  "confidence": "high"
+ },
+ {
+  "line": 119,
+  "en": "The next year, more than fifty-nine thousand.",
+  "start": 362.932,
+  "end": 365.349,
+  "confidence": "high"
+ },
+ {
+  "line": 120,
+  "en": "Better still, Durgapur stepped up too, and you may not have heard this.",
+  "start": 365.697,
+  "end": 369.358,
+  "confidence": "high"
+ },
+ {
+  "line": 121,
+  "en": "In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India.",
+  "start": 369.655,
+  "end": 375.035,
+  "confidence": "high"
+ },
+ {
+  "line": 122,
+  "en": "By the end of November, twenty twenty-six, it had supplied more than four thousand seven hundred.",
+  "start": 375.289,
+  "end": 380.214,
+  "confidence": "high"
+ },
+ {
+  "line": 123,
+  "en": "So if someone tells you India can't make them, you can say it already does.",
+  "start": 380.542,
+  "end": 384.91,
+  "confidence": "high"
+ },
+ {
+  "line": 124,
+  "en": "But before you relax, it's not enough yet.",
+  "start": 385.275,
+  "end": 387.634,
+  "confidence": "high"
+ },
+ {
+  "line": 125,
+  "en": "That same year, the Raebareli plant ran short of gas, and some of its machines broke down.",
+  "start": 387.904,
+  "end": 392.914,
+  "confidence": "high"
+ },
+ {
+  "line": 126,
+  "en": "That's from the notes of the railways' own meeting.",
+  "start": 393.253,
+  "end": 395.375,
+  "confidence": "high"
+ },
+ {
+  "line": 127,
+  "en": "So fewer wheels came out.",
+  "start": 395.667,
+  "end": 396.965,
+  "confidence": "high"
+ },
+ {
+  "line": 128,
+  "en": "And the railways went back and imported more.",
+  "start": 397.24,
+  "end": 399.709,
+  "confidence": "high"
+ },
+ {
+  "line": 129,
+  "en": "Two plants just weren't enough.",
+  "start": 400.093,
+  "end": 401.559,
+  "confidence": "high"
+ },
+ {
+  "line": 130,
+  "en": "India needed one more, and a big one.",
+  "start": 402.043,
+  "end": 404.413,
+  "confidence": "high"
+ },
+ {
+  "line": 131,
+  "en": "That brings us to the first of January, twenty twenty-seven.",
+  "start": 404.741,
+  "end": 407.889,
+  "confidence": "high"
+ },
+ {
+  "line": 132,
+  "en": "Near Chennai, a new plant announced that it has started commercial production.",
+  "start": 408.163,
+  "end": 412.009,
+  "confidence": "high"
+ },
+ {
+  "line": 133,
+  "en": "It's built to make two lakh twenty-eight thousand pressed wheels a year.",
+  "start": 412.32,
+  "end": 415.912,
+  "confidence": "high"
+ },
+ {
+  "line": 134,
+  "en": "The railways had expected to need about two lakh a year by now.",
+  "start": 416.229,
+  "end": 419.27,
+  "confidence": "high"
+ },
+ {
+  "line": 135,
+  "en": "Why would two private companies build something that big?",
+  "start": 419.617,
+  "end": 422.439,
+  "confidence": "high"
+ },
+ {
+  "line": 136,
+  "en": "Would you put your money into it?",
+  "start": 422.842,
+  "end": 424.058,
+  "confidence": "high"
+ },
+ {
+  "line": 137,
+  "en": "Go back to that number.",
+  "start": 424.406,
+  "end": 425.353,
+  "confidence": "high"
+ },
+ {
+  "line": 138,
+  "en": "Two hundred and fifty-six.",
+  "start": 425.728,
+  "end": 427.191,
+  "confidence": "high"
+ },
+ {
+  "line": 139,
+  "en": "Would you build a giant plant for two hundred and fifty-six wheels?",
+  "start": 427.523,
+  "end": 430.507,
+  "confidence": "high"
+ },
+ {
+  "line": 140,
+  "en": "Nobody would.",
+  "start": 430.839,
+  "end": 431.513,
+  "confidence": "high"
+ },
+ {
+  "line": 141,
+  "en": "This time, the railways promised to keep buying.",
+  "start": 431.826,
+  "end": 434.339,
+  "confidence": "high"
+ },
+ {
+  "line": 142,
+  "en": "Eighty thousand wheels a year, for twenty years.",
+  "start": 434.636,
+  "end": 437.473,
+  "confidence": "high"
+ },
+ {
+  "line": 143,
+  "en": "And I think that's the real answer to our question.",
+  "start": 437.825,
+  "end": 440.073,
+  "confidence": "high"
+ },
+ {
+  "line": 144,
+  "en": "India had the steel, and it had the engineers.",
+  "start": 440.419,
+  "end": 443.09,
+  "confidence": "high"
+ },
+ {
+  "line": 145,
+  "en": "What a wheel plant also needs is a buyer who says, build it, and I'll be there every year.",
+  "start": 443.444,
+  "end": 449.191,
+  "confidence": "high"
+ },
+ {
+  "line": 146,
+  "en": "So should we celebrate?",
+  "start": 449.723,
+  "end": 450.951,
+  "confidence": "high"
+ },
+ {
+  "line": 147,
+  "en": "A little.",
+  "start": 451.448,
+  "end": 451.814,
+  "confidence": "high"
+ },
+ {
+  "line": 148,
+  "en": "A plant that can make two lakh wheels hasn't made them yet.",
+  "start": 452.305,
+  "end": 455.685,
+  "confidence": "high"
+ },
+ {
+  "line": 149,
+  "en": "The railways had been expecting its wheels from last August.",
+  "start": 456.075,
+  "end": 459.036,
+  "confidence": "high"
+ },
+ {
+  "line": 150,
+  "en": "But in November, it had made just three hundred trial wheels, and they were still being checked.",
+  "start": 459.316,
+  "end": 464.374,
+  "confidence": "high"
+ },
+ {
+  "line": 151,
+  "en": "So if you want to know whether it's working, watch for one simple thing.",
+  "start": 464.698,
+  "end": 468.18,
+  "confidence": "high"
+ },
+ {
+  "line": 152,
+  "en": "The first report of a wheel from that Chennai plant, running under a train with people in it.",
+  "start": 468.687,
+  "end": 474.031,
+  "confidence": "high"
+ },
+ {
+  "line": 153,
+  "en": "Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel.",
+  "start": 474.359,
+  "end": 480.358,
+  "confidence": "high"
+ },
+ {
+  "line": 154,
+  "en": "Subscribe, and when that wheel starts turning, we'll tell you.",
+  "start": 480.916,
+  "end": 484.12,
+  "confidence": "high"
+ },
+ {
+  "line": 155,
+  "en": "This channel has a running list of what India still has to buy abroad.",
+  "start": 484.492,
+  "end": 488.058,
+  "confidence": "high"
+ },
+ {
+  "line": 156,
+  "en": "I'm not crossing out the train wheel today.",
+  "start": 488.496,
+  "end": 490.29,
+  "confidence": "high"
+ },
+ {
+  "line": 157,
+  "en": "But I've picked up the pencil.",
+  "start": 490.689,
+  "end": 491.824,
+  "confidence": "check"
+ },
+ {
+  "line": 158,
+  "en": "And when a Vande Bharat next comes into your station, everybody will look at its beautiful nose.",
+  "start": 492.211,
+  "end": 497.653,
+  "confidence": "high"
+ },
+ {
+  "line": 159,
+  "en": "You look down, at the wheels.",
+  "start": 498.077,
+  "end": 499.652,
+  "confidence": "high"
+ },
+ {
+  "line": 160,
+  "en": "This is Be Practical with Kishore.",
+  "start": 500.269,
+  "end": 502.077,
+  "confidence": "high"
+ },
+ {
+  "line": 161,
+  "en": "Stay practical.",
+  "start": 502.567,
+  "end": 503.261,
+  "confidence": "high"
+ }
+]
