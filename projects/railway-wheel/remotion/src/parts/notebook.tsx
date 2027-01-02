@@ -1,6 +1,8 @@
 import React from 'react';
 import {AbsoluteFill, random, useCurrentFrame} from 'remotion';
+import {geoInterpolate, geoMercator, geoPath} from 'd3-geo';
 import {F} from '../theme';
+import {LAND} from './journeyGeo';
 import {ez, tw} from './kit';
 
 // One pencil, one ruled page: the film's only home for numbers (treatment.md). Everything is a function of the frame;
@@ -138,6 +140,60 @@ export const PageList: React.FC<{dur: number; head: number; not: number; pick: n
 			<Stroke at={head + 40} d={26} path="M224 262 C 520 250, 860 272, 1180 256" w={7} />
 			{items.map((t, k) => <Write key={t} at={head + 50 + k * 12} d={24} x={270} y={432 + k * 170 + (k === 3 ? 14 : 0)} t={t} s={k === 3 ? 190 : 138} w={900} o={k === 3 ? 1 : 0.72} />)}
 			<Pencil x={x} y={y} lift={f < pick ? 54 : tw(f, pick + 10, pick + 50, 54, 14)} o={tw(f, not, not + 14, 0, 1)} />
+		</Sheet>
+	);
+};
+
+type LL = [number, number];
+// The film never says which town or airport, so the page names only the two countries and Chennai; the line shows the order.
+const ROAD: LL[] = [[34.6, 48.5], [31.2, 48.9], [28.4, 48.6], [26.1, 47.9], [26.3, 46.2], [26.1, 44.6]];
+const MAA: LL = [80.17, 12.98];
+const along = (pts: LL[], k: number): LL[] => {
+	const n = (pts.length - 1) * k;
+	const i = Math.min(pts.length - 2, Math.floor(n));
+	return [...pts.slice(0, i + 1), geoInterpolate(pts[i], pts[i + 1])(n - i) as LL];
+};
+const AIR: LL[] = Array.from({length: 61}, (_, i) => geoInterpolate(ROAD[ROAD.length - 1], MAA)(i / 60) as LL);
+
+/** 2022: 128 wheels by road into Romania, then by air to Chennai. The pencil draws the road, the page pulls back, the
+ *  pencil flies. India in its official boundary. */
+export const PageJourney: React.FC<{dur: number; road: number; border: number; air: number; land: number}> = ({dur, road, border, air, land}) => {
+	const f = useCurrentFrame();
+	const z = tw(f, air - 40, air + 70, 0, 1, ez.cam);
+	const proj = geoMercator().scale(Math.exp(Math.log(3300) + (Math.log(980) - Math.log(3300)) * z)).center([31.5 + (55 - 31.5) * z, 47.0 + (35 - 47.0) * z]).translate([960, 540]).clipExtent([[-160, -160], [2080, 1240]]);
+	const path = geoPath(proj);
+	const kr = f < border ? tw(f, road, border, 0, 0.6, ez.sweep) : tw(f, border, air - 30, 0.6, 1, ez.sweep);
+	const ka = tw(f, air + 20, land, 0, 1, ez.sweep);
+	const line = (pts: LL[]) => path({type: 'LineString', coordinates: pts}) ?? '';
+	const flown = along(AIR, ka);
+	const r = along(ROAD, kr);
+	const tip = proj(ka > 0 ? flown[flown.length - 1] : r[r.length - 1]) ?? [960, 540];
+	const at = (ll: LL): [number, number] => (proj(ll) ?? [0, 0]) as [number, number];
+	const [ux, uy] = at([24.4, 50.1]);
+	const [rx, ry] = at([23.1, 45.6]);
+	const [ix, iy] = at([75.6, 23.2]);
+	const [mx, my] = at(MAA);
+	const s = 1 - 0.5 * z;
+	return (
+		<Sheet dur={dur} from={1.0} to={1.03}>
+			<g>
+				{LAND.features.map((c, i) => {
+					const d = path(c);
+					if (!d) return null;
+					const iso = c.properties.iso;
+					const hot = iso === 'UKR' || iso === 'ROU' || iso === 'IND';
+					return <path key={i} d={d} fill={hot ? 'rgba(52,52,58,0.13)' : 'none'} stroke={LEAD} strokeWidth={hot ? 5 : 2.4} strokeLinejoin="round" opacity={hot ? 0.95 : 0.34} />;
+				})}
+			</g>
+			<path d={line(r)} fill="none" stroke="#b5322b" strokeWidth={11} strokeLinecap="round" strokeLinejoin="round" opacity={kr > 0 ? 0.92 : 0} />
+			<path d={line(flown)} fill="none" stroke="#b5322b" strokeWidth={9} strokeLinecap="round" strokeDasharray="26 22" opacity={ka > 0 ? 0.92 : 0} />
+			<circle cx={at(ROAD[0])[0]} cy={at(ROAD[0])[1]} r={15} fill="#b5322b" opacity={tw(f, road - 16, road, 0, 1)} />
+			<circle cx={mx} cy={my} r={tw(f, land - 4, land + 14, 0, 17)} fill="#b5322b" />
+			<text x={ux} y={uy} fontFamily={F.hand} fontWeight={700} fontSize={160 * s} fill={LEAD} filter="url(#lead)">Ukraine</text>
+			<text x={rx} y={ry} textAnchor="middle" fontFamily={F.hand} fontWeight={700} fontSize={124 * s} fill={LEAD} opacity={tw(f, border - 20, border + 16, 0, 1)} filter="url(#lead)">Romania</text>
+			<text x={ix} y={iy} textAnchor="middle" fontFamily={F.hand} fontWeight={700} fontSize={120} fill={LEAD} opacity={tw(f, air + 30, air + 64, 0, 1)} filter="url(#lead)">India</text>
+			<Write at={land} d={30} x={mx + 20} y={my + 18} t="Chennai" s={64} w={180} c="#b5322b" />
+			<Pencil x={tip[0]} y={tip[1]} lift={f < road - 4 ? 50 : f > land + 4 ? tw(f, land + 4, land + 40, 4, 60) : f > air - 30 && f < air + 20 ? 26 : 2} />
 		</Sheet>
 	);
 };

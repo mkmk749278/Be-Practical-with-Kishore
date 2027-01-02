@@ -49,5 +49,6 @@
  "vb_robot": 1.333,
  "vb_seats": 3.4,
  "vb_side": 1.133,
- "vb_weld": 1.0
+ "vb_weld": 1.0,
+ "hero_crack": 15.0
 }

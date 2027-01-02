@@ -1,7 +1,7 @@
 import React from 'react';
 import type {Part} from '../Film';
 import {Label} from '../parts/kit';
-import {Page256, PageList, PageYears} from '../parts/notebook';
+import {Page256, PageJourney, PageList, PageYears} from '../parts/notebook';
 import {C} from '../theme';
 import {s0, w0} from '../timing';
 import {ft, hero, lab, mk, rel} from './common';
@@ -9,7 +9,7 @@ import {ft, hero, lab, mk, rel} from './common';
 // railway-wheel, 2 JAN 2027. Ids are the 1-based sentences of vo/timing_film.json; every start is a word.
 // GAPS still without their own picture (the scout, 2 JAN): S12 war, S17 elephants, S24-26 and S29, S32-34 kitchen, S36 Jamshedpur,
 // S42-44 fast trains abroad, S48 local train and metro, S53-61 the officer's chair, S64-71 Durgapur, S80 Aurangabad and the Czech maker,
-// S84-98 the journey, S100-104 imports, S115-116 the umbrella, S121-123 Durgapur, S124-129 Raebareli stops, S131-136 and S146-152 Chennai, S158-161 the platform.
+// S84-89 Ukraine, S98 the coach, S100-104 imports, S115-116 the umbrella, S121-123 Durgapur, S124-129 Raebareli stops, S131-136 and S146-152 Chennai, S158-161 the platform.
 
 /** a word on the picture, from its word until `to`; low in the frame but clear of YouTube's own subtitles */
 const L = (at: number, to: number, text: string, o: {size?: number; sub?: string; color?: string; x?: number; y?: number; align?: 'left' | 'center' | 'right'} = {}) =>
@@ -100,6 +100,8 @@ const D: Part = {
 // the coach you take home, the late umbrella, the promise, the pencil
 const E: Part = {
 	shots: [
+		mk(s0(90), 'journey', () => <PageJourney dur={s0(97) - s0(90)} road={rel(s0(91), s0(90))} border={rel(w0(92, 'border'), s0(90))} air={rel(w0(93, 'plane') - 50, s0(90))} land={rel(w0(95, 'plane') + 30, s0(90))} />),
+		ft(s0(97), 'vb_side'),
 		ft(s0(99), 'vb_read'),
 		ft(s0(105), 'bl_cope', {tag: 'BELA, BIHAR'}),
 		ft(w0(105, 'still') - 10, 'pd_roll3', {from: [1.15, 40, 0], to: [1.3, 100, -40]}),
@@ -112,6 +114,7 @@ const E: Part = {
 		mk(s0(155), 'list', () => <PageList dur={s0(158) - s0(155)} head={12} not={rel(s0(156), s0(155))} pick={rel(w0(157, 'picked'), s0(155))} />, {tag: ''}),
 	],
 	overlays: [
+		L(s0(97), s0(98) - 8, 'TRIAL RUNS: MAY TO AUGUST 2022', {size: 64}),
 		L(w0(111, 'left'), s0(112) - 8, 'DECEMBER 2021', {size: 84, sub: 'ENGINE WHEELS'}),
 		L(w0(114, 'Nine') + 4, s0(115) - 8, '9 YEARS', {size: 110, color: C.amber}),
 		L(w0(118, 'thirty'), s0(119) - 8, '33,515 WHEELS', {size: 84, sub: '2024-25'}),
