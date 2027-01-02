@@ -5,7 +5,7 @@ import {Clip, Credit, Honesty, Photo, type Grade} from '../parts/kit';
 // Shot-list helpers. Every shot starts on its word (timing.ts); tags and credits ride outside the camera move.
 const CR: Record<string, string> = {
 	pd_: 'VIDEO: TECHNICAL SEARCH 2000 · RAEBARELI', qm_: 'VIDEO: MINISTRY OF RAILWAYS', vb_: 'VIDEO: MINISTRY OF RAILWAYS', rb_: 'VIDEO: VIZAG STEEL FAMILY',
-	bl_: 'VIDEO: MR INFORMATIVE', kt_: 'VIDEO: NISHA THAJU', bo_: 'VIDEO: TRAINSET ENGINEERS', px_: 'VIDEO: PIXABAY', st_: 'VIDEO: PIXABAY', ic_: 'VIDEO: MINISTRY OF RAILWAYS', dg_: 'VIDEO: ARIYEN TECHNICAL WORLD',
+	bl_: 'VIDEO: MR INFORMATIVE', kt_: 'VIDEO: NISHA THAJU', hb_: 'VIDEO: HEBBARS KITCHEN', sj_: 'VIDEO: CENTRAL RAILWAYS RAILFAN', bo_: 'VIDEO: TRAINSET ENGINEERS', px_: 'VIDEO: PIXABAY', st_: 'VIDEO: PIXABAY', ic_: 'VIDEO: MINISTRY OF RAILWAYS', dg_: 'VIDEO: ARIYEN TECHNICAL WORLD',
 	ns_: 'VIDEO: NEWS STATION', fw_: 'VIDEO: GROWING KNOWLEDGE', ok_: 'VIDEO: OKONDT GROUP',
 };
 export const ILL = 'OUR ILLUSTRATION';
