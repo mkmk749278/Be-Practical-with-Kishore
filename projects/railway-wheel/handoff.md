@@ -15,7 +15,8 @@
 - Footage batch 3 (9:00 AM): Durgapur press, Chennai coach factory, Gummidipoondi site (JAN 2025), a foreign wheel plant and a wheel tester, all from videos already in Drive `footage/`; placed and looked at. Kitchen and platform videos queued on the phone (`20270102_0847`). 11-second cooking Shorts on YouTube look AI-made: never use them.
 - Sound (9:05 AM): `sound/score.json` (nine tracks, none from the last three films; cut dead at S54 and S106), `sound/build_sfx.py`, own rail sounds `sound/make_rail.py` (needs numpy+scipy). Rebuild: `python scripts/score_mix.py projects/railway-wheel --timing vo/timing_film.json --voice assets/vo/whl_film.wav`. Mix in Drive `mix/mix.wav`, -14.1 LUFS, -2.5 dBTP.
 - **9:45 AM: picture complete, 129 shots, none freezes** (the clip lengths were checked against every shot). Kitchen: Nisha Thaju (idli), Hebbars Kitchen (phulka, dough torn at S34). Station: a Vande Bharat arrives on "beautiful nose" (S158), waiting passengers at "Wait" (S106). Gemini's `media-scout` answered and checked (`review/gemini_media-scout_check.md`).
-- NEXT: `render-media/clips` and `vo-render` to Drive, then `remotion-render` comp `wheel`, 2/3, name `railway-wheel_r01_720p.mp4`; own review; Gemini `cut-audit`; Kishore.
+- **9:30 AM:** `remotion-render` run 53245158073 started (r01, all 18 blocks). `youtube/` (title, description, chapters, subtitles, pinned comment) written. Gemini's `cut-audit` request is ready: fill CUT_LINK, attach the `cut_for_gemini.sh` files, push.
+- DONE: `render-media/clips` and `vo-render` to Drive, then `remotion-render` comp `wheel`, 2/3, name `railway-wheel_r01_720p.mp4`; own review; Gemini `cut-audit`; Kishore.
 - Gemini `media-scout` out on PR #91 for the seven footage gaps.
 
 ## Earlier (2 JAN 2027, 12:45 AM IST)
