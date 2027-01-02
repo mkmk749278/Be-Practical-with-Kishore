@@ -7,9 +7,10 @@ import {s0, w0} from '../timing';
 import {ft, hero, lab, mk, rel} from './common';
 
 // railway-wheel, 2 JAN 2027. Ids are the 1-based sentences of vo/timing_film.json; every start is a word.
-// GAPS still without their own picture (the scout, 2 JAN): S12 war, S17 elephants, S24-26 and S29, S32-34 kitchen, S36 Jamshedpur,
-// S42-44 fast trains abroad, S48 local train and metro, S53-61 the officer's chair, S64-71 Durgapur, S80 Aurangabad and the Czech maker,
-// S84-89 Ukraine, S98 the coach, S100-104 imports, S115-116 the umbrella, S121-123 Durgapur, S124-129 Raebareli stops, S131-136 and S146-152 Chennai, S158-161 the platform.
+// GAPS still without their own picture (scout, 2 JAN): S12 war, S24-26 and S32-34 kitchen (idli; both pulled apart), S36 Jamshedpur,
+// S42-44 fast trains abroad, S64-71 Durgapur, S80 Aurangabad and the Czech maker, S84-89 Ukraine, S100-104 imports,
+// S121-123 Durgapur, S124-129 Raebareli stops, S131-136 and S146-152 Chennai, S158-161 a Vande Bharat's wheels at a platform.
+// px_station plays twice (S98, S153): give S98 its own picture if the scout brings one.
 
 /** a word on the picture, from its word until `to`; low in the frame but clear of YouTube's own subtitles */
 const L = (at: number, to: number, text: string, o: {size?: number; sub?: string; color?: string; x?: number; y?: number; align?: 'left' | 'center' | 'right'} = {}) =>
@@ -50,6 +51,7 @@ const A: Part = {
 // the coin, the turning, idli and chapati, two steels
 const B: Part = {
 	shots: [
+		ft(w0(17, 'two') - 10, 'px_eleph', {from: [1, 0, 0], to: [1.08, -20, 0]}),
 		hero(w0(18, 'only') - 240, 'coin'),
 		hero(s0(20), 'spin'),
 		ft(s0(23), 'qm_hot'),
@@ -57,6 +59,8 @@ const B: Part = {
 		ft(s0(28), 'qm_scrap'),
 		ft(w0(28, 'and the') - 8, 'bl_pit', {tag: 'BELA, BIHAR'}),
 		ft(w0(28, 'poured') - 8, 'bl_flame', {tag: 'BELA, BIHAR'}),
+		ft(s0(29), 'px_ball'),
+		ft(w0(29, 'roll') - 20, 'px_pin'),
 		ft(s0(30), 'pd_arm', {startAt: 0.1}),
 		ft(s0(31), 'pd_press', {from: [1.15, -60, 0], to: [1.32, -160, 0]}),
 		ft(w0(31, 'rolled'), 'pd_roll2', {from: [1.2, 60, -40], to: [1.5, 200, -110]}),
@@ -80,10 +84,14 @@ const D: Part = {
 	shots: [
 		ft(s0(45), 'qm_lift'),
 		ft(s0(47), 'bl_goods'),
+		ft(w0(48, 'local') - 20, 'px_local'),
 		ft(s0(49), 'qm_truck'),
 		ft(w0(49, 'and except'), 'qm_red', {rate: 0.5}),
 		ft(s0(52), 'bl_train'),
 		ft(w0(52, 'only'), 'bl_coach'),
+		ft(s0(53), 'st_files'),
+		ft(s0(57), 'st_write'),
+		ft(s0(60), 'st_write', {startAt: 6, from: [1.5, 120, -60], to: [1.75, 190, -90]}),
 		ft(s0(63), 'pd_press2', {from: [1.2, -80, 0], to: [1.3, -120, 0]}),
 		ft(s0(72), 'vb_side'),
 		mk(at256, 'page256', () => <Page256 dur={s0(79) - at256} write={rel(w0(74, 'two hundred'), at256)} keep={rel(s0(75), at256)} again={rel(s0(76), at256)} />, {tag: ''}),
@@ -102,16 +110,23 @@ const E: Part = {
 	shots: [
 		mk(s0(90), 'journey', () => <PageJourney dur={s0(97) - s0(90)} road={rel(s0(91), s0(90))} border={rel(w0(92, 'border'), s0(90))} air={rel(w0(93, 'plane') - 50, s0(90))} land={rel(w0(95, 'plane') + 30, s0(90))} />),
 		ft(s0(97), 'vb_side'),
-		ft(s0(99), 'vb_read'),
+		ft(s0(98), 'px_station'),
+		ft(s0(99), 'px_second'),
+		ft(s0(102), 'px_lhb'),
+		ft(s0(103), 'px_coach'),
 		ft(s0(105), 'bl_cope', {tag: 'BELA, BIHAR'}),
 		ft(w0(105, 'still') - 10, 'pd_roll3', {from: [1.15, 40, 0], to: [1.3, 100, -40]}),
 		ft(s0(111), 'rb_truck'),
 		ft(w0(111, 'left'), 'rb_flag'),
+		ft(s0(112), 'px_coach', {startAt: 2}),
 		ft(s0(114), 'rb_garl'),
+		ft(s0(115), 'px_umb', {to: [1.06, 0, 0]}),
 		ft(s0(118), 'pd_roll', {from: [1.1, 30, 0], to: [1.3, 120, -40]}),
 		mk(s0(137), 'years', () => <PageYears dur={s0(144) - s0(137)} back={0} promise={rel(s0(141), s0(137))} eighty={rel(s0(142), s0(137))} twenty={rel(w0(142, 'for'), s0(137))} />, {tag: ''}),
 		ft(s0(144), 'qm_scrap2'),
+		ft(s0(153), 'px_station', {startAt: 0.5, to: [1.08, 0, 0]}),
 		mk(s0(155), 'list', () => <PageList dur={s0(158) - s0(155)} head={12} not={rel(s0(156), s0(155))} pick={rel(w0(157, 'picked'), s0(155))} />, {tag: ''}),
+		ft(s0(158), 'px_plat'),
 	],
 	overlays: [
 		L(s0(97), s0(98) - 8, 'TRIAL RUNS: MAY TO AUGUST 2022', {size: 64}),
