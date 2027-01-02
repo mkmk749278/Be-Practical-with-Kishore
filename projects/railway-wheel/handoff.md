@@ -7,6 +7,7 @@
 - Gemini `audio-audit` out on PR #91 (7:14 AM): the audio is approved only once it answers.
 - Our hero shots: `scripts/blender/wheel_hero.py` (coin 600 frames, spin 800, crack 900), stills looked at. Place them: coin starts film frame 3200, spin 3791, crack so that its 3.0 s falls on "ran" (7400). Bench 6.0 s a frame on an L4: 2,300 frames, about US$3.50, inside the month's free credit. Full renders sent 2 JAN 7:35 AM IST (crack 900, coin 600, spin 800) to Drive `renders/clips/`.
 - `remotion/` set up from the magnet film (composition `wheel`); the three notebook scenes (`src/parts/notebook.tsx`) are built and looked at. `src/scenes/film.tsx` holds only our made shots so far: real footage goes in next.
+- Footage batch 1: 51 clean clips cut and checked at both ends (`media/clips.tsv`; rebuild with `scripts/cut_clips.py projects/railway-wheel` after pulling Drive `footage/`).
 - Gemini `media-scout` out on PR #91 for the seven footage gaps.
 
 ## Earlier (2 JAN 2027, 12:45 AM IST)
