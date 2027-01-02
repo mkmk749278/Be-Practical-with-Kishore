@@ -637,6 +637,8 @@ or "so", or "and then"? Would a teacher or news reader say it so? Can it go with
   takes go to the film's Drive `vo/` and pass the same checks (128 kbps app MP3s are fine).
 - **Every take is checked** with `scripts/vo_take_check.py`: a take longer than its text predicts is a repeat until
   proven otherwise; listen for the block's "listen for" names. **Never splice words into a take;** regenerate the take.
+  **Every flagged name is listened to one by one**; only numbers may be skipped. *Why (railway-wheel, 2 JAN 2027):* the
+  aligner had marked "Kolkata" (the voice said "Calcutta"), but it sat in a list of 90 harmless numbers and Gemini found it.
 - **Join takes with `scripts/vo_rejoin.py`** (lost with `Creator`; rebuild before the next two-take film), never plain
   concatenation: cut the late burst at a take's end, 5 ms fade-ins, room tone shaped to the takes' own pauses (about
   −72 dB) in the gaps, longer gaps where the story turns. *Why:* Matsya's joins clipped the next take's first word and
