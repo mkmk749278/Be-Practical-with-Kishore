@@ -12,6 +12,7 @@
 - `crack` master rendered, checked and placed (`assets/media/clips/hero_crack.mp4`, from Drive `renders/clips/crack_modal_master.mp4`; 15 s). The Ukraine to Chennai trip (S90-96) is drawn: `PageJourney` in the pencil notebook, boundaries from our India-view data.
 - `spin` master rendered, checked and placed (`hero_spin.mp4`, 800 frames, covers S20-22). `coin` too (`hero_coin.mp4`, 600 frames, S18-19): all three heroes are done.
 - Footage batch 2: 11 Pixabay clips (elephants, dough, Mumbai local, coaches, station, umbrella, office files) cut, placed and looked at; originals in Drive `footage/px/`; licences in `media_manifest.csv`. No idli on Pixabay; Wikimedia Commons answered 429, try it again slowly.
+- Footage batch 3 (9:00 AM): Durgapur press, Chennai coach factory, Gummidipoondi site (JAN 2025), a foreign wheel plant and a wheel tester, all from videos already in Drive `footage/`; placed and looked at. Kitchen and platform videos queued on the phone (`20270102_0847`). 11-second cooking Shorts on YouTube look AI-made: never use them.
 - Gemini `media-scout` out on PR #91 for the seven footage gaps.
 
 ## Earlier (2 JAN 2027, 12:45 AM IST)
