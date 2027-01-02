@@ -1,6 +1,12 @@
 # Handoff · railway-wheel (started 5 DEC 2026)
 
-## CONTINUE HERE (2 JAN 2027, 12:45 AM IST)
+## CONTINUE HERE (2 JAN 2027, 7:10 AM IST)
+- **The owner's take is in** (Drive `vo/raw/whl_b01.mp3`, 8:23, one take). Speech recogniser against `vo.txt`: every sentence there, no skipped, repeated or added words; take check OK. Pronunciation still needs Gemini's ear.
+- Timing locked on the raw take (`vo/timing.json`, 161 sentences). Sentence numbers in `treatment.md` and `vo/pauses_v1.txt` (+33.8 s of silence, film voice about 8:57) follow it.
+- Soft enhance running on Modal (run 53229917681). NEXT: `vo_ab_check.py`, fill and push `audio-audit` with MP3 copies, then `tools/vo_pauses.py`, `vo_words_refine.py`, word map, build.
+- Gemini `media-scout` out on PR #91 for the seven footage gaps.
+
+## Earlier (2 JAN 2027, 12:45 AM IST)
 
 **Narration v3 is LOCKED** (`vo.txt`; the owner left it to Claude and Gemini, 1 JAN night). **WAITING: his recording**, from `vo_blocks.md`, one block, file `whl_b01.mp3`.
 Title: **We Built Vande Bharat. Why Foreign Wheels?** Thumbnails: MADE WHERE? (main), SAME WHEEL?, ₹900 CR? (`rw_03_v2_clean.jpg`).
