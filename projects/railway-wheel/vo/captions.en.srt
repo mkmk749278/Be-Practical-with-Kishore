@@ -1,643 +1,643 @@
 1
-00:00:00,000 --> 00:00:04,254
+00:00:00,000 --> 00:00:04,258
 You're sitting in a Vande Bharat, at a hundred and sixty kilometres an hour.
 
 2
-00:00:04,591 --> 00:00:06,206
+00:00:04,590 --> 00:00:06,208
 India built this train.
 
 3
-00:00:06,455 --> 00:00:08,762
+00:00:06,453 --> 00:00:08,764
 But its first wheels came from abroad.
 
 4
-00:00:09,010 --> 00:00:10,738
+00:00:09,009 --> 00:00:10,739
 Can't India make a train wheel?
 
 5
-00:00:10,932 --> 00:00:11,663
+00:00:10,933 --> 00:00:11,671
 It can.
 
 6
-00:00:11,835 --> 00:00:16,292
+00:00:11,835 --> 00:00:16,290
 One factory in Bengaluru made nearly two lakh of them in a single year.
 
 7
-00:00:16,524 --> 00:00:17,984
+00:00:16,522 --> 00:00:17,985
 Now here's the strange part.
 
 8
-00:00:18,112 --> 00:00:23,671
+00:00:18,112 --> 00:00:23,693
 The man who led the Vande Bharat team had been the chief mechanical engineer of that very factory.
 
 9
-00:00:23,890 --> 00:00:25,765
+00:00:23,890 --> 00:00:25,774
 His name is Sudhanshu Mani.
 
 10
-00:00:25,962 --> 00:00:29,407
+00:00:25,959 --> 00:00:29,411
 He knew Indian wheels better than you or I ever will.
 
 11
-00:00:29,599 --> 00:00:32,873
+00:00:29,594 --> 00:00:32,887
 Still, for his own train, he had to buy foreign ones.
 
 12
-00:00:33,009 --> 00:00:37,366
+00:00:33,010 --> 00:00:37,367
 And when India wanted more of these trains, their wheels got stuck in a war.
 
 13
-00:00:37,658 --> 00:00:41,034
+00:00:37,654 --> 00:00:41,036
 So why couldn't we put our own wheels under our own train?
 
 14
-00:00:41,246 --> 00:00:43,805
+00:00:41,246 --> 00:00:43,821
 And whose wheels will you be riding on next time?
 
 15
-00:00:43,990 --> 00:00:45,469
+00:00:43,987 --> 00:00:45,473
 Look under your seat first.
 
 16
-00:00:45,588 --> 00:00:49,001
+00:00:45,584 --> 00:00:49,007
 One wheel down there can carry up to eight and a half tonnes.
 
 17
-00:00:49,076 --> 00:00:52,612
+00:00:49,074 --> 00:00:52,618
 Think of two grown elephants, standing on a single wheel.
 
 18
-00:00:52,767 --> 00:00:58,202
+00:00:52,769 --> 00:00:58,203
 And where that wheel touches the rail, the patch is only about as big as a coin in your pocket.
 
 19
-00:00:58,369 --> 00:01:00,100
+00:00:58,365 --> 00:01:00,137
 Two elephants, on a coin.
 
 20
-00:01:00,283 --> 00:01:04,669
+00:01:00,281 --> 00:01:04,738
 And at full speed, the wheel goes round about fifteen times every second.
 
 21
-00:01:04,816 --> 00:01:07,390
+00:01:04,813 --> 00:01:07,418
 So this can't be just any round piece of steel.
 
 22
-00:01:07,572 --> 00:01:12,137
+00:01:07,568 --> 00:01:12,152
 If a small crack starts inside it, every turn pulls at that crack again.
 
 23
-00:01:12,335 --> 00:01:14,668
+00:01:12,334 --> 00:01:14,698
 Now, there are two ways to make such a wheel.
 
 24
-00:01:14,778 --> 00:01:17,345
+00:01:14,776 --> 00:01:17,348
 And you know both of them from your own kitchen.
 
 25
-00:01:17,531 --> 00:01:18,935
+00:01:17,524 --> 00:01:18,965
 Idli, and chapati.
 
 26
-00:01:19,132 --> 00:01:22,587
+00:01:19,138 --> 00:01:22,587
 For an idli, you pour batter into a mould, and let it set.
 
 27
-00:01:22,712 --> 00:01:24,615
+00:01:22,703 --> 00:01:24,650
 That's how Bengaluru makes a wheel.
 
 28
-00:01:24,776 --> 00:01:29,286
+00:01:24,776 --> 00:01:29,288
 Old wheels are cut up and melted, and the liquid steel is poured into a mould.
 
 29
-00:01:29,452 --> 00:01:33,523
+00:01:29,461 --> 00:01:33,525
 For a chapati, you take a ball of dough, press it, and roll it out.
 
 30
-00:01:33,622 --> 00:01:34,856
+00:01:33,620 --> 00:01:34,855
 That's the other kind.
 
 31
-00:01:34,928 --> 00:01:39,860
+00:01:34,926 --> 00:01:39,874
 A red-hot block of solid steel is pressed and rolled, until it becomes a wheel.
 
 32
-00:01:40,025 --> 00:01:41,873
+00:01:40,023 --> 00:01:41,891
 Now pull them apart with your fingers.
 
 33
-00:01:42,014 --> 00:01:43,960
+00:01:42,008 --> 00:01:43,967
 The idli breaks all at once.
 
 34
-00:01:44,123 --> 00:01:47,513
+00:01:44,119 --> 00:01:47,518
 The chapati stretches first, and then it tears slowly.
 
 35
-00:01:47,675 --> 00:01:49,459
+00:01:47,673 --> 00:01:49,468
 Steel isn't food, of course.
 
 36
-00:01:49,502 --> 00:01:55,848
+00:01:49,501 --> 00:01:55,849
 But a government laboratory in Jamshedpur tested steel from both kinds of wheel, and saw something close to that.
 
 37
-00:01:55,958 --> 00:01:58,637
+00:01:55,956 --> 00:01:58,689
 In the poured steel, the crack ran suddenly.
 
 38
-00:01:58,814 --> 00:02:01,275
+00:01:58,812 --> 00:02:01,289
 In the pressed steel, it tore slowly.
 
 39
-00:02:01,420 --> 00:02:03,403
+00:02:01,419 --> 00:02:03,435
 Which one would you want under your family?
 
 40
-00:02:03,559 --> 00:02:04,893
+00:02:03,557 --> 00:02:04,911
 The slow one, of course.
 
 41
-00:02:04,975 --> 00:02:07,693
+00:02:04,976 --> 00:02:07,813
 Slow gives somebody a chance to find the crack.
 
 42
-00:02:07,919 --> 00:02:11,234
+00:02:07,928 --> 00:02:11,252
 Fast passenger trains around the world run on pressed wheels.
 
 43
-00:02:11,339 --> 00:02:15,034
+00:02:11,338 --> 00:02:15,049
 Mani says that's partly old habit, and not only engineering.
 
 44
-00:02:15,135 --> 00:02:17,146
+00:02:15,131 --> 00:02:17,149
 Still, that's how the world does it.
 
 45
-00:02:17,230 --> 00:02:19,256
+00:02:17,223 --> 00:02:19,258
 So is the poured wheel a bad wheel?
 
 46
-00:02:19,429 --> 00:02:20,217
+00:02:19,426 --> 00:02:20,233
 Not at all.
 
 47
-00:02:20,294 --> 00:02:21,812
+00:02:20,293 --> 00:02:21,811
 Our goods trains run on it.
 
 48
-00:02:21,924 --> 00:02:27,036
+00:02:21,925 --> 00:02:27,046
 And if you've taken a local train, or the Kolkata Metro, poured wheels may have carried you too.
 
 49
-00:02:27,234 --> 00:02:35,489
+00:02:27,235 --> 00:02:35,491
 Mani says that factory has supplied more than forty lakh wheels, and except for one or two odd cases, not one of them has failed.
 
 50
-00:02:35,619 --> 00:02:37,854
+00:02:35,615 --> 00:02:37,859
 So he asked a bold question.
 
 51
-00:02:38,011 --> 00:02:41,447
+00:02:38,008 --> 00:02:41,472
 Why not put our poured wheels under faster passenger coaches?
 
 52
-00:02:41,625 --> 00:02:45,946
+00:02:41,623 --> 00:02:45,945
 The railways did try them, but only till a hundred and ten kilometres an hour.
 
 53
-00:02:46,118 --> 00:02:49,517
+00:02:46,117 --> 00:02:49,519
 To go faster, somebody senior had to say yes.
 
 54
-00:02:49,741 --> 00:02:50,597
+00:02:49,740 --> 00:02:50,604
 Nobody did.
 
 55
-00:02:50,848 --> 00:02:53,043
+00:02:50,848 --> 00:02:53,077
 Mani says they didn't have the courage.
 
 56
-00:02:53,223 --> 00:02:55,711
+00:02:53,220 --> 00:02:55,714
 But sit in that officer's chair for a minute.
 
 57
-00:02:55,887 --> 00:02:57,258
+00:02:55,887 --> 00:02:57,298
 The file is in front of you.
 
 58
-00:02:57,399 --> 00:03:02,901
+00:02:57,398 --> 00:03:02,902
 Even Mani agrees, there was no proof of poured wheels under passengers at a hundred and twenty or more.
 
 59
-00:03:03,067 --> 00:03:06,196
+00:03:03,064 --> 00:03:06,203
 If you sign, and you're wrong, people could die.
 
 60
-00:03:06,389 --> 00:03:07,195
+00:03:06,387 --> 00:03:07,200
 Would you sign?
 
 61
-00:03:07,434 --> 00:03:08,589
+00:03:07,430 --> 00:03:08,589
 I'm not sure I could.
 
 62
-00:03:08,770 --> 00:03:10,837
+00:03:08,768 --> 00:03:10,837
 And that doesn't make the officer a coward.
 
 63
-00:03:10,988 --> 00:03:13,918
+00:03:10,989 --> 00:03:13,917
 So the fast trains needed the chapati kind.
 
 64
-00:03:14,091 --> 00:03:15,718
+00:03:14,086 --> 00:03:15,731
 And where could you get those in India?
 
 65
-00:03:15,903 --> 00:03:18,386
+00:03:15,905 --> 00:03:18,422
 For a long time, there was only one kitchen.
 
 66
-00:03:18,582 --> 00:03:20,443
+00:03:18,579 --> 00:03:20,444
 The steel plant at Durgapur.
 
 67
-00:03:20,642 --> 00:03:22,679
+00:03:20,641 --> 00:03:22,699
 Durgapur made good pressed wheels.
 
 68
-00:03:22,873 --> 00:03:25,816
+00:03:22,838 --> 00:03:25,807
 Just not enough of them, and not every new type.
 
 69
-00:03:25,959 --> 00:03:28,036
+00:03:25,957 --> 00:03:28,051
 So the rest came from other countries.
 
 70
-00:03:28,187 --> 00:03:29,554
+00:03:28,185 --> 00:03:29,562
 Not for a year or two.
 
 71
-00:03:29,696 --> 00:03:31,633
+00:03:29,696 --> 00:03:31,654
 For more than fifty years.
 
 72
-00:03:31,792 --> 00:03:34,832
+00:03:31,789 --> 00:03:34,852
 Now you can see the wall that Mani's own team ran into.
 
 73
-00:03:34,988 --> 00:03:38,676
+00:03:34,985 --> 00:03:38,686
 They had about eighteen months to build a completely new train.
 
 74
-00:03:38,795 --> 00:03:43,342
+00:03:38,796 --> 00:03:43,353
 And for the first two trains, they needed only two hundred and fifty-six wheels.
 
 75
-00:03:43,471 --> 00:03:44,806
+00:03:43,472 --> 00:03:44,808
 Keep that number in your head.
 
 76
-00:03:44,995 --> 00:03:46,993
+00:03:44,989 --> 00:03:47,002
 Two hundred and fifty-six.
 
 77
-00:03:47,151 --> 00:03:49,333
+00:03:47,151 --> 00:03:49,372
 To you and me, that sounds like plenty.
 
 78
-00:03:49,525 --> 00:03:53,085
+00:03:49,522 --> 00:03:53,096
 To a big wheel maker, it's too small an order to bother with.
 
 79
-00:03:53,257 --> 00:03:57,707
+00:03:53,257 --> 00:03:57,710
 And Durgapur, he says, couldn't design and deliver a new wheel in a year.
 
 80
-00:03:57,861 --> 00:04:03,751
+00:03:57,859 --> 00:04:03,764
 So they gave the job to a company in Aurangabad, and that company brought the wheels from the Czech Republic.
 
 81
-00:04:03,868 --> 00:04:06,556
+00:04:03,867 --> 00:04:06,567
 The train ran, and you probably saw the pictures.
 
 82
-00:04:06,750 --> 00:04:09,159
+00:04:06,750 --> 00:04:09,201
 But did you ever wonder who made the wheels?
 
 83
-00:04:09,372 --> 00:04:11,053
+00:04:09,371 --> 00:04:11,075
 That worked for two trains.
 
 84
-00:04:11,103 --> 00:04:14,351
+00:04:11,097 --> 00:04:14,353
 But by twenty twenty-two, India wanted dozens more.
 
 85
-00:04:14,502 --> 00:04:17,044
+00:04:14,497 --> 00:04:17,060
 This time, the wheels were ordered from Ukraine.
 
 86
-00:04:17,227 --> 00:04:18,444
+00:04:17,227 --> 00:04:18,440
 You can see what's coming.
 
 87
-00:04:18,608 --> 00:04:20,681
+00:04:18,608 --> 00:04:20,689
 And in February, the war began.
 
 88
-00:04:20,848 --> 00:04:23,919
+00:04:20,846 --> 00:04:23,932
 In Chennai, the new train was waiting for its wheels.
 
 89
-00:04:24,048 --> 00:04:29,192
+00:04:24,045 --> 00:04:29,193
 In Ukraine, a hundred and twenty-eight of its wheels were finished, and couldn't get out.
 
 90
-00:04:29,320 --> 00:04:32,047
+00:04:29,320 --> 00:04:32,046
 So how do you take train wheels out of a war?
 
 91
-00:04:32,234 --> 00:04:32,961
+00:04:32,234 --> 00:04:32,962
 By road.
 
 92
-00:04:33,141 --> 00:04:36,988
+00:04:33,140 --> 00:04:36,985
 They were loaded on trucks, and driven across the border into Romania.
 
 93
-00:04:37,136 --> 00:04:39,691
+00:04:37,148 --> 00:04:39,714
 From there, they were put on a plane to Chennai.
 
 94
-00:04:39,865 --> 00:04:40,648
+00:04:39,861 --> 00:04:40,663
 Can you see it?
 
 95
-00:04:40,797 --> 00:04:45,124
+00:04:40,790 --> 00:04:45,151
 Train wheels, going by truck and by plane, to reach a train.
 
 96
-00:04:45,296 --> 00:04:47,038
+00:04:45,296 --> 00:04:47,059
 You'll be glad to know they got here.
 
 97
-00:04:47,229 --> 00:04:50,474
+00:04:47,226 --> 00:04:50,494
 But the train's trial runs had been pushed back by months.
 
 98
-00:04:50,621 --> 00:04:52,766
+00:04:50,618 --> 00:04:52,767
 And the trouble didn't stop at Vande Bharat.
 
 99
-00:04:52,890 --> 00:04:57,535
+00:04:52,890 --> 00:04:57,538
 The ordinary long-distance coach you take to your home town may need pressed wheels too.
 
 100
-00:04:57,670 --> 00:05:01,791
+00:04:57,671 --> 00:05:01,798
 The railways had picked a maker in Ukraine for thirty thousand of those.
 
 101
-00:05:01,963 --> 00:05:04,044
+00:05:01,962 --> 00:05:04,045
 Because of the war, it couldn't supply.
 
 102
-00:05:04,383 --> 00:05:07,982
+00:05:04,380 --> 00:05:08,004
 So India turned to China, for thirty-nine thousand wheels.
 
 103
-00:05:08,225 --> 00:05:11,173
+00:05:08,225 --> 00:05:11,180
 Even after that, the foreign bill kept climbing.
 
 104
-00:05:11,391 --> 00:05:19,961
+00:05:11,392 --> 00:05:19,972
 In the year twenty twenty-four to twenty-five, we imported wheels worth about nine hundred crore rupees, from China, Russia and Ukraine.
 
 105
-00:05:20,178 --> 00:05:24,262
+00:05:20,177 --> 00:05:24,281
 So we could pour our own wheels, but we still had to buy the pressed ones.
 
 106
-00:05:24,554 --> 00:05:25,006
+00:05:24,550 --> 00:05:25,010
 Wait.
 
 107
-00:05:25,306 --> 00:05:27,024
+00:05:25,305 --> 00:05:27,025
 Didn't anybody see this coming?
 
 108
-00:05:27,306 --> 00:05:28,284
+00:05:27,307 --> 00:05:28,284
 Somebody did.
 
 109
-00:05:28,450 --> 00:05:34,883
+00:05:28,447 --> 00:05:34,918
 Back in twenty thirteen, the railways agreed to have a big pressed-wheel plant built at Raebareli, in Uttar Pradesh.
 
 110
-00:05:35,106 --> 00:05:37,049
+00:05:35,105 --> 00:05:37,048
 Would you like to guess how long that took?
 
 111
-00:05:37,226 --> 00:05:42,113
+00:05:37,222 --> 00:05:42,166
 The first truck, with wheels for engines, left in December, twenty twenty-one.
 
 112
-00:05:42,233 --> 00:05:44,048
+00:05:42,233 --> 00:05:44,050
 And the first wheels for your coaches?
 
 113
-00:05:44,217 --> 00:05:46,121
+00:05:44,214 --> 00:05:46,141
 October, twenty twenty-two.
 
 114
-00:05:46,276 --> 00:05:50,158
+00:05:46,276 --> 00:05:50,169
 Nine years after the agreement, and months after the war had begun.
 
 115
-00:05:50,277 --> 00:05:53,927
+00:05:50,275 --> 00:05:53,929
 It's like the umbrella that arrives after you've reached home, wet.
 
 116
-00:05:54,063 --> 00:05:56,003
+00:05:54,056 --> 00:05:56,017
 Still, you did get your umbrella.
 
 117
-00:05:56,118 --> 00:05:59,876
+00:05:56,115 --> 00:05:59,889
 And in twenty twenty-four, the railways took over the plant themselves.
 
 118
-00:05:59,934 --> 00:06:02,833
+00:05:59,933 --> 00:06:02,848
 That year, it made about thirty-three thousand wheels.
 
 119
-00:06:02,912 --> 00:06:05,601
+00:06:02,899 --> 00:06:05,603
 The next year, more than fifty-nine thousand.
 
 120
-00:06:05,692 --> 00:06:09,593
+00:06:05,691 --> 00:06:09,610
 Better still, Durgapur stepped up too, and you may not have heard this.
 
 121
-00:06:09,654 --> 00:06:15,238
+00:06:09,651 --> 00:06:15,240
 In June, twenty twenty-five, it sent out the first Vande Bharat wheels ever made in India.
 
 122
-00:06:15,289 --> 00:06:20,509
+00:06:15,287 --> 00:06:20,509
 By the end of November, twenty twenty-six, it had supplied more than four thousand seven hundred.
 
 123
-00:06:20,535 --> 00:06:25,194
+00:06:20,531 --> 00:06:25,214
 So if someone tells you India can't make them, you can say it already does.
 
 124
-00:06:25,273 --> 00:06:27,836
+00:06:25,272 --> 00:06:27,839
 But before you relax, it's not enough yet.
 
 125
-00:06:27,903 --> 00:06:33,168
+00:06:27,899 --> 00:06:33,180
 That same year, the Raebareli plant ran short of gas, and some of its machines broke down.
 
 126
-00:06:33,253 --> 00:06:35,618
+00:06:33,249 --> 00:06:35,620
 That's from the notes of the railways' own meeting.
 
 127
-00:06:35,664 --> 00:06:37,166
+00:06:35,658 --> 00:06:37,170
 So fewer wheels came out.
 
 128
-00:06:37,233 --> 00:06:39,939
+00:06:37,238 --> 00:06:39,945
 And the railways went back and imported more.
 
 129
-00:06:40,093 --> 00:06:41,760
+00:06:40,086 --> 00:06:41,763
 Two plants just weren't enough.
 
 130
-00:06:42,039 --> 00:06:44,636
+00:06:42,024 --> 00:06:44,656
 India needed one more, and a big one.
 
 131
-00:06:44,738 --> 00:06:48,091
+00:06:44,737 --> 00:06:48,134
 That brings us to the first of January, twenty twenty-seven.
 
 132
-00:06:48,162 --> 00:06:52,261
+00:06:48,160 --> 00:06:52,292
 Near Chennai, a new plant announced that it has started commercial production.
 
 133
-00:06:52,314 --> 00:06:56,127
+00:06:52,318 --> 00:06:56,136
 It's built to make two lakh twenty-eight thousand pressed wheels a year.
 
 134
-00:06:56,229 --> 00:06:59,514
+00:06:56,225 --> 00:06:59,525
 The railways had expected to need about two lakh a year by now.
 
 135
-00:06:59,612 --> 00:07:02,676
+00:06:59,611 --> 00:07:02,732
 Why would two private companies build something that big?
 
 136
-00:07:02,837 --> 00:07:04,345
+00:07:02,835 --> 00:07:04,345
 Would you put your money into it?
 
 137
-00:07:04,403 --> 00:07:05,555
+00:07:04,401 --> 00:07:05,581
 Go back to that number.
 
 138
-00:07:05,728 --> 00:07:07,433
+00:07:05,726 --> 00:07:07,435
 Two hundred and fifty-six.
 
 139
-00:07:07,519 --> 00:07:10,733
+00:07:07,517 --> 00:07:10,751
 Would you build a giant plant for two hundred and fifty-six wheels?
 
 140
-00:07:10,834 --> 00:07:11,801
+00:07:10,828 --> 00:07:11,800
 Nobody would.
 
 141
-00:07:11,825 --> 00:07:14,561
+00:07:11,821 --> 00:07:14,571
 This time, the railways promised to keep buying.
 
 142
-00:07:14,629 --> 00:07:17,713
+00:07:14,624 --> 00:07:17,731
 Eighty thousand wheels a year, for twenty years.
 
 143
-00:07:17,823 --> 00:07:20,334
+00:07:17,824 --> 00:07:20,376
 And I think that's the real answer to our question.
 
 144
-00:07:20,411 --> 00:07:23,379
+00:07:20,413 --> 00:07:23,403
 India had the steel, and it had the engineers.
 
 145
-00:07:23,442 --> 00:07:29,395
+00:07:23,441 --> 00:07:29,451
 What a wheel plant also needs is a buyer who says, build it, and I'll be there every year.
 
 146
-00:07:29,712 --> 00:07:31,154
+00:07:29,704 --> 00:07:31,153
 So should we celebrate?
 
 147
-00:07:31,445 --> 00:07:32,017
+00:07:31,449 --> 00:07:32,034
 A little.
 
 148
-00:07:32,302 --> 00:07:35,888
+00:07:32,297 --> 00:07:35,887
 A plant that can make two lakh wheels hasn't made them yet.
 
 149
-00:07:36,074 --> 00:07:39,239
+00:07:36,072 --> 00:07:39,243
 The railways had been expecting its wheels from last August.
 
 150
-00:07:39,315 --> 00:07:44,577
+00:07:39,311 --> 00:07:44,579
 But in November, it had made just three hundred trial wheels, and they were still being checked.
 
 151
-00:07:44,693 --> 00:07:48,406
+00:07:44,693 --> 00:07:48,440
 So if you want to know whether it's working, watch for one simple thing.
 
 152
-00:07:48,682 --> 00:07:54,234
+00:07:48,676 --> 00:07:54,237
 The first report of a wheel from that Chennai plant, running under a train with people in it.
 
 153
-00:07:54,357 --> 00:08:00,621
+00:07:54,356 --> 00:08:00,665
 Because you can build the finest train in the world, and still be left standing at the station, waiting for a wheel.
 
 154
-00:08:00,907 --> 00:08:04,357
+00:08:00,907 --> 00:08:04,359
 Subscribe, and when that wheel starts turning, we'll tell you.
 
 155
-00:08:04,492 --> 00:08:08,338
+00:08:04,489 --> 00:08:08,340
 This channel has a running list of what India still has to buy abroad.
 
 156
-00:08:08,495 --> 00:08:10,515
+00:08:08,494 --> 00:08:10,520
 I'm not crossing out the train wheel today.
 
 157
-00:08:10,684 --> 00:08:12,111
+00:08:10,666 --> 00:08:12,115
 But I've picked up the pencil.
 
 158
-00:08:12,211 --> 00:08:17,875
+00:08:12,214 --> 00:08:17,897
 And when a Vande Bharat next comes into your station, everybody will look at its beautiful nose.
 
 159
-00:08:18,075 --> 00:08:20,056
+00:08:18,070 --> 00:08:20,088
 You look down, at the wheels.
 
 160
-00:08:20,266 --> 00:08:22,301
+00:08:20,264 --> 00:08:22,307
 This is Be Practical with Kishore.
 
 161
-00:08:22,555 --> 00:08:23,484
+00:08:22,548 --> 00:08:23,484
 Stay practical.

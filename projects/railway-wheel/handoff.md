@@ -3,7 +3,9 @@
 ## CONTINUE HERE (2 JAN 2027, 7:10 AM IST)
 - **The owner's take is in** (Drive `vo/raw/whl_b01.mp3`, 8:23, one take). Speech recogniser against `vo.txt`: every sentence there, no skipped, repeated or added words; take check OK. Pronunciation still needs Gemini's ear.
 - Timing locked on the raw take (`vo/timing.json`, 161 sentences). Sentence numbers in `treatment.md` and `vo/pauses_v1.txt` (+33.8 s of silence, film voice about 8:57) follow it.
-- Soft enhance running on Modal (run 53229917681). NEXT: `vo_ab_check.py`, fill and push `audio-audit` with MP3 copies, then `tools/vo_pauses.py`, `vo_words_refine.py`, word map, build.
+- Soft enhance done (A/B: 0 windows over 8 dB, timing unchanged, words rechecked). Film voice `assets/vo/whl_film.wav` 8:57 with the pauses, timings `vo/timing_film.json` (93% of words on the heard word). Both files are rebuilt with `vo_lock.py`, `vo_words_refine.py`, `vo_pauses.py` (pauses in `vo/pauses_v1.txt`).
+- Gemini `audio-audit` out on PR #91 (7:14 AM): the audio is approved only once it answers.
+- Our hero shots: `scripts/blender/wheel_hero.py` (coin 600 frames, spin 800, crack 900), stills looked at. Place them: coin starts film frame 3200, spin 3791, crack so that its 3.0 s falls on "ran" (7400). NEXT: Modal bench and cost, then the full renders.
 - Gemini `media-scout` out on PR #91 for the seven footage gaps.
 
 ## Earlier (2 JAN 2027, 12:45 AM IST)

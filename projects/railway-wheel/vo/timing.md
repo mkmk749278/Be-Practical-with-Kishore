@@ -14,6 +14,6 @@
 - 07:29 Look down
 
 ## Sentences to check (low margin or odd length)
-- 10.93s ratio 1.65 margin 2.682: It can.
-- 147.23s ratio 1.11 margin 0.014: Mani says that factory has supplied more than forty lakh wheels, and e
-- 155.62s ratio 1.25 margin 0.014: So he asked a bold question.
+- 10.93s ratio 1.66 margin 2.694: It can.
+- 147.24s ratio 1.1 margin 0.013: Mani says that factory has supplied more than forty lakh wheels, and e
+- 155.62s ratio 1.24 margin 0.013: So he asked a bold question.
