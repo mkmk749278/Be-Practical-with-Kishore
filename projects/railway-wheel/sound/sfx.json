@@ -4,7 +4,7 @@
   {
    "at": 0,
    "file": "assets/sfx/rail.wav",
-   "gain_db": -33,
+   "gain_db": -26,
    "why": "under your seat",
    "to": "s:4-0.1",
    "fade_out": 0.8
@@ -12,7 +12,7 @@
   {
    "at": "s:13",
    "file": "assets/sfx/rail.wav",
-   "gain_db": -37,
+   "gain_db": -30,
    "why": "our own train",
    "trim": [
     20,
@@ -47,7 +47,7 @@
   {
    "at": "w:26:let",
    "file": "assets/sfx/steam.wav",
-   "gain_db": -36,
+   "gain_db": -29,
    "why": "the steamer",
    "fade_out": 0.8
   },
@@ -83,7 +83,7 @@
   {
    "at": "w:48:local-0.3",
    "file": "assets/sfx/rail.wav",
-   "gain_db": -35,
+   "gain_db": -28,
    "why": "the local you have taken",
    "trim": [
     10,
@@ -107,7 +107,7 @@
   {
    "at": "s:99",
    "file": "assets/sfx/rail.wav",
-   "gain_db": -36,
+   "gain_db": -29,
    "why": "the coach to your home town",
    "trim": [
     30,
@@ -119,7 +119,7 @@
   {
    "at": "s:115",
    "file": "assets/sfx/rain.wav",
-   "gain_db": -34,
+   "gain_db": -27,
    "why": "rain on an Indian street",
    "to": "s:117-0.2",
    "fade_out": 1.0
@@ -139,7 +139,7 @@
   {
    "at": "s:158",
    "file": "assets/sfx/rail.wav",
-   "gain_db": -31,
+   "gain_db": -24,
    "why": "it comes into your station",
    "trim": [
     40,

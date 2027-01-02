@@ -13,6 +13,8 @@
 - `spin` master rendered, checked and placed (`hero_spin.mp4`, 800 frames, covers S20-22). `coin` too (`hero_coin.mp4`, 600 frames, S18-19): all three heroes are done.
 - Footage batch 2: 11 Pixabay clips (elephants, dough, Mumbai local, coaches, station, umbrella, office files) cut, placed and looked at; originals in Drive `footage/px/`; licences in `media_manifest.csv`. No idli on Pixabay; Wikimedia Commons answered 429, try it again slowly.
 - Footage batch 3 (9:00 AM): Durgapur press, Chennai coach factory, Gummidipoondi site (JAN 2025), a foreign wheel plant and a wheel tester, all from videos already in Drive `footage/`; placed and looked at. Kitchen and platform videos queued on the phone (`20270102_0847`). 11-second cooking Shorts on YouTube look AI-made: never use them.
+- Sound (9:05 AM): `sound/score.json` (nine tracks, none from the last three films; cut dead at S54 and S106), `sound/build_sfx.py`, own rail sounds `sound/make_rail.py` (needs numpy+scipy). Rebuild: `python scripts/score_mix.py projects/railway-wheel --timing vo/timing_film.json --voice assets/vo/whl_film.wav`. Mix in Drive `mix/mix.wav`, -14.1 LUFS, -2.5 dBTP.
+- Phone queue `20270102_0854`: Hebbars phulka, Madras Samayal chapati, Sambhajinagar station (Vande Bharat) for S34 and S158-161.
 - Gemini `media-scout` out on PR #91 for the seven footage gaps.
 
 ## Earlier (2 JAN 2027, 12:45 AM IST)
