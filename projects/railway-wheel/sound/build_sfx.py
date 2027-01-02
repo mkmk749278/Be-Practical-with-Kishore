@@ -47,6 +47,6 @@ rec("s:115", "rain.wav", -27, "rain on an Indian street", to="s:117-0.2", fade_o
 syn("s:121", "impact_low", -30, "Durgapur sends the first")
 syn("w:142:Eighty", "stamp", -37, "eighty thousand, written down")
 # the platform: the rail comes back, slower in the ear because the music is thin
-rec("s:158", "rail.wav", -24, "it comes into your station", trim=[40, 57], to="s:160-0.2", fade_out=1.6)
+rec("s:158", "rail_slow.wav", -24, "it comes into your station", trim=[0, 17], to="s:160-0.2", fade_out=1.6)
 Path("sound/sfx.json").write_text(json.dumps({"_why": "Made by sound/build_sfx.py. Ids 1-based, film timing.", "cues": C}, indent=1, ensure_ascii=False) + "\n")
 print(len(C), "cues")

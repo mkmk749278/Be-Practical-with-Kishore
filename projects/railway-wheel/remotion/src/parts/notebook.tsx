@@ -101,8 +101,59 @@ export const Page256: React.FC<{dur: number; write: number; keep: number; again:
 	);
 };
 
+// one turn and a little more round the 256, by hand
+const RING = 'M' + Array.from({length: 49}, (_, k) => { const a = -2.3 + (k / 48) * 6.5; return `${(405 + Math.cos(a) * (240 + k * 0.25)).toFixed(1)} ${(556 + Math.sin(a) * 120).toFixed(1)}`; }).join(' L');
+
+/** a bar shaded in pencil, its length true to scale: 2,00,000 wheels = 1,180 px */
+const Bar: React.FC<{at: number; d: number; y: number; n: number}> = ({at, d, y, n}) => {
+	const w = (n / 200000) * 1180;
+	const teeth = Math.round(w / 17);
+	const zig = `M220 ${y + 74}` + Array.from({length: teeth}, (_, k) => ` L${(220 + ((k + 1) * w) / teeth).toFixed(1)} ${y + (k % 2 ? 72 : 4) + 5 * random(`b${y}${k}`)}`).join('');
+	return <><Stroke at={at} d={d} path={zig} w={9} /><Stroke at={at} d={d} path={`M216 ${y} L${220 + w} ${y + 2}`} w={6} /><Stroke at={at} d={d} path={`M216 ${y + 80} L${220 + w} ${y + 78}`} w={6} /></>;
+};
+
+/** what the new plant is built to make, above what the railways expected to need; both bars to one scale */
+export const PageNeed: React.FC<{dur: number; make: number; need: number}> = ({dur, make, need}) => {
+	const f = useCurrentFrame();
+	const second = f >= need - 30;
+	const at = second ? need : make;
+	const k = tw(f, at, at + 90, 0, 1, ez.sweep);
+	const x = f < at ? tw(f, at - 30, at, second ? 1560 : 420, 220, ez.cam) : 220 + k * (second ? 1180 : 1345);
+	const y = (second ? 800 : 390) + 38 + Math.sin(f * 0.7) * 30 * (k > 0 && k < 1 ? 1 : 0);
+	return (
+		<Sheet dur={dur} from={1.0} to={1.06}>
+			<Write at={make} d={60} x={220} y={222} t="2,28,000 a year" s={170} w={1100} />
+			<Write at={make + 30} d={40} x={224} y={345} t="the new plant is built to make" s={92} w={1100} o={0.9} />
+			<Bar at={make} d={90} y={390} n={228000} />
+			<Write at={need} d={60} x={220} y={648} t="about 2,00,000 a year" s={150} w={1300} />
+			<Write at={need + 30} d={40} x={224} y={758} t="the railways expected to need" s={92} w={1100} o={0.9} />
+			<Bar at={need} d={90} y={800} n={200000} />
+			<Pencil x={x} y={y} lift={k > 0 && k < 1 ? 0 : 30} />
+		</Sheet>
+	);
+};
+
+/** the same bar, and under it the trial wheels to the same scale: 300 is a single pencil mark */
+export const PageTrial: React.FC<{dur: number; trial: number}> = ({dur, trial}) => {
+	const f = useCurrentFrame();
+	const k = tw(f, trial + 34, trial + 84, 0, 1, ez.sweep);
+	const x = f < trial ? tw(f, 0, trial, 1500, 226, ez.cam) : f < trial + 34 ? 226 : 300 + k * 760;
+	const y = f < trial ? tw(f, 0, trial, 480, 660, ez.cam) : f < trial + 34 ? tw(f, trial, trial + 16, 650, 740) : 735 + Math.sin(f * 0.7) * 30 * (k > 0 && k < 1 ? 1 : 0);
+	return (
+		<Sheet dur={dur} from={1.0} to={1.1} ox="20% 65%">
+			<Write at={-200} d={1} x={220} y={222} t="2,28,000 a year" s={170} w={1100} />
+			<Write at={-200} d={1} x={224} y={345} t="built to make" s={92} w={900} o={0.9} />
+			<Bar at={-200} d={1} y={390} n={228000} />
+			<Stroke at={trial} d={16} path="M224 650 C 227 680, 222 712, 226 740" w={11} />
+			<Write at={trial + 34} d={50} x={290} y={750} t="300 trial wheels" s={170} w={1100} />
+			<Write at={trial + 74} d={36} x={296} y={872} t="by November 2026" s={92} w={800} o={0.9} />
+			<Pencil x={x} y={y} lift={(f >= trial && f < trial + 16) || (k > 0 && k < 1) ? 0 : 30} />
+		</Sheet>
+	);
+};
+
 /** the answer: 256 beside eighty thousand, twenty times; twenty rows of pencil strokes, one for each year */
-export const PageYears: React.FC<{dur: number; back: number; promise: number; eighty: number; twenty: number}> = ({dur, back, promise, eighty, twenty}) => {
+export const PageYears: React.FC<{dur: number; back: number; ring: number; promise: number; eighty: number; twenty: number}> = ({dur, back, ring, promise, eighty, twenty}) => {
 	const f = useCurrentFrame();
 	const n = 20;
 	const step = Math.max(3, (dur - twenty - 40) / n);
@@ -111,10 +162,14 @@ export const PageYears: React.FC<{dur: number; back: number; promise: number; ei
 	const cell = (k: number): [number, number] => [890 + (k % 4) * 232, 430 + Math.floor(k / 4) * 129];
 	const [cx, cy] = cell(row);
 	const writing = f >= eighty && f < eighty + 50;
-	const px = f < eighty ? tw(f, promise, eighty, 560, 880, ez.cam) : writing ? tw(f, eighty, eighty + 50, 880, 1700, ez.sweep) : f < twenty ? tw(f, eighty + 50, twenty, 1700, 890, ez.cam) : cx + (done - row) * 190;
-	const py = f < eighty ? tw(f, promise, eighty, 660, 250, ez.cam) : writing ? 250 + Math.sin(f * 0.7) * 34 : f < twenty ? tw(f, eighty + 50, twenty, 250, 410, ez.cam) : cy - 18;
+	const rk = tw(f, ring, ring + 70, 0, 1, ez.sweep);
+	const ra = -2.3 + rk * 6.5;
+	const ringing = ring > 0 && f < ring + 90;
+	const px = ringing ? 405 + Math.cos(ra) * 240 : f < eighty ? tw(f, promise, eighty, 560, 880, ez.cam) : writing ? tw(f, eighty, eighty + 50, 880, 1700, ez.sweep) : f < twenty ? tw(f, eighty + 50, twenty, 1700, 890, ez.cam) : cx + (done - row) * 190;
+	const py = ringing ? 556 + Math.sin(ra) * 120 : f < eighty ? tw(f, promise, eighty, 660, 250, ez.cam) : writing ? 250 + Math.sin(f * 0.7) * 34 : f < twenty ? tw(f, eighty + 50, twenty, 250, 410, ez.cam) : cy - 18;
 	return (
-		<Sheet dur={dur} from={1.0} to={1.04}>
+		<Sheet dur={dur} from={1.0} to={1.08}>
+			<Stroke at={ring} d={70} path={RING} w={9} />
 			<Write at={back} d={1} x={230} y={640} t="256" s={250} w={380} />
 			<Write at={back} d={1} x={236} y={745} t="for two trains" s={96} w={440} o={0.9} />
 			<line x1="750" x2="750" y1="150" y2="1000" stroke={LEAD} strokeWidth={5} opacity={tw(f, promise, promise + 30, 0, 0.55)} filter="url(#lead)" />
@@ -123,7 +178,7 @@ export const PageYears: React.FC<{dur: number; back: number; promise: number; ei
 				const [x, y] = cell(k);
 				return <Write key={k} at={twenty + k * step} d={Math.max(3, step * 0.85)} x={x} y={y} t="80,000" s={84} w={225} o={0.72 + 0.28 * random(`y${k}`)} />;
 			})}
-			<Pencil x={px} y={py} lift={f < promise ? 46 : f > dur - 36 ? tw(f, dur - 36, dur - 10, 0, 50) : writing || f >= twenty ? 0 : 30} />
+			<Pencil x={px} y={py} lift={ringing && f >= ring ? 0 : f < promise ? 46 : f > dur - 36 ? tw(f, dur - 36, dur - 10, 0, 50) : writing || f >= twenty ? 0 : 30} />
 		</Sheet>
 	);
 };
@@ -174,6 +229,9 @@ export const PageJourney: React.FC<{dur: number; road: number; border: number; a
 	const [ix, iy] = at([75.6, 23.2]);
 	const [mx, my] = at(MAA);
 	const s = 1 - 0.5 * z;
+	const [qx, qy] = at(ROAD[0]);
+	const nk = tw(f, 16, 76, 0, 1, ez.sweep);
+	const note = f < road - 24;
 	return (
 		<Sheet dur={dur} from={1.0} to={1.03}>
 			<g>
@@ -193,7 +251,8 @@ export const PageJourney: React.FC<{dur: number; road: number; border: number; a
 			<text x={rx} y={ry} textAnchor="middle" fontFamily={F.hand} fontWeight={700} fontSize={124 * s} fill={LEAD} opacity={tw(f, border - 20, border + 16, 0, 1)} filter="url(#lead)">Romania</text>
 			<text x={ix} y={iy} textAnchor="middle" fontFamily={F.hand} fontWeight={700} fontSize={120} fill={LEAD} opacity={tw(f, air + 30, air + 64, 0, 1)} filter="url(#lead)">India</text>
 			<Write at={land} d={30} x={mx + 20} y={my + 18} t="Chennai" s={64} w={180} c="#b5322b" />
-			<Pencil x={tip[0]} y={tip[1]} lift={f < road - 4 ? 50 : f > land + 4 ? tw(f, land + 4, land + 40, 4, 60) : f > air - 30 && f < air + 20 ? 26 : 2} />
+			<g opacity={tw(f, air - 60, air - 34, 1, 0)}><Write at={16} d={60} x={qx - 220} y={qy + 450} t="128 wheels" s={130} w={560} c="#b5322b" /></g>
+			<Pencil x={note ? tw(f, 86, road - 24, qx - 220 + nk * 520, qx, ez.cam) : tip[0]} y={note ? tw(f, 86, road - 24, qy + 435 + Math.sin(f * 0.7) * 26 * (nk > 0 && nk < 1 ? 1 : 0), qy, ez.cam) : tip[1]} lift={note && nk > 0 && nk < 1 ? 0 : f < road - 4 ? 50 : f > land + 4 ? tw(f, land + 4, land + 40, 4, 60) : f > air - 30 && f < air + 20 ? 26 : 2} />
 		</Sheet>
 	);
 };

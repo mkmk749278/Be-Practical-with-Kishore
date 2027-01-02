@@ -190,7 +190,7 @@ export const Atmos: React.FC = () => {
 
 /** honesty tag, top-left: OUR ILLUSTRATION / OUR CALCULATION / FILE FOOTAGE */
 export const Honesty: React.FC<{text: string}> = ({text}) => (
-	<div style={{position: 'absolute', left: 190, top: 56, fontFamily: F.label, fontWeight: 700, fontSize: 30, letterSpacing: 2, color: C.dim, background: 'rgba(28,21,14,0.80)', padding: '6px 14px'}}>{text}</div>
+	<div style={{position: 'absolute', left: 190, top: 56, fontFamily: F.label, fontWeight: 700, fontSize: 38, letterSpacing: 1.5, color: C.ink, background: 'rgba(28,21,14,0.86)', padding: '6px 14px'}}>{text}</div>
 );
 
 /** source credit, top-right */

@@ -36,7 +36,7 @@ t = 0.1
 while t < D - 0.8:
     for dt, v in ((0, 1.0), (0.13, 0.86), (0.40, 0.72), (0.53, 0.62)):
         k = int((t + dt + g.normal(0, 0.004)) * SR); c = clack(v * g.uniform(0.88, 1.05)); e = min(len(x), k + len(c)); x[k:e] += c[: e - k]
-    t += 1.28
+    t += 1.28 * g.uniform(0.93, 1.07)  # joints are never evenly spaced (Gemini heard a metronome in r02)
 rum = band(g.standard_normal(len(x)), 35, 190) * (1 + 0.25 * np.sin(2 * np.pi * 0.21 * np.arange(len(x)) / SR))
 air = band(g.standard_normal(len(x)), 300, 1500)
 save("rail.wav", 0.5 * x / np.abs(x).max() + 0.022 * rum / np.std(rum) + 0.003 * air / np.std(air))
@@ -52,3 +52,14 @@ for _ in range(900):
     i = g.integers(0, 10 * SR - 900); u = np.arange(900) / SR; r[i:i + 900] += g.uniform(.5, 2.4) * np.sin(2 * np.pi * g.uniform(1500, 4200) * u) * np.exp(-u * 260)
 save("rain.wav", r, 0.4)
 save("steam.wav", band(g.standard_normal(5 * SR), 2500, 9000) * np.hanning(5 * SR) ** 0.5, 0.3)
+
+# a train coming into a platform: the joints come slower, the motors wind down
+n = 18 * SR; u = np.arange(n) / SR; s = np.zeros(n); t = 0.1; gap = 0.95
+while t < 16.5:
+    for dt, v in ((0, 1.0), (0.10 * gap / 0.95, 0.86), (0.31 * gap, 0.72), (0.41 * gap, 0.62)):
+        k = int((t + dt + g.normal(0, 0.006)) * SR); c = clack(v * g.uniform(0.75, 1.05)); e = min(n, k + len(c)); s[k:e] += c[: e - k]
+    t += gap * g.uniform(0.94, 1.06); gap *= 1.07
+fr = 90 + 330 * np.exp(-u / 7); ph = 2 * np.pi * np.cumsum(fr) / SR
+hum = (np.sin(ph) + 0.4 * np.sin(2 * ph + 0.4) + 0.15 * np.sin(3.01 * ph)) * np.linspace(1, 0.25, n) * (1 + 0.1 * np.sin(2 * np.pi * 3.1 * u))
+rum2 = band(g.standard_normal(n), 35, 160) * np.linspace(1, 0.3, n)
+save("rail_slow.wav", 0.5 * s / np.abs(s).max() + 0.018 * hum + 0.02 * rum2 / np.std(rum2))

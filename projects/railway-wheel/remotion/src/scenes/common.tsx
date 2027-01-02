@@ -10,7 +10,7 @@ const CR: Record<string, string> = {
 };
 export const ILL = 'OUR ILLUSTRATION';
 export const ILLV = 'ILLUSTRATIVE FOOTAGE';
-const TAG: Record<string, string> = {st_: ILLV, he_: ILL, fw_: ILLV, ok_: ILLV, dg_: 'DURGAPUR STEEL PLANT', ns_: 'THE SITE NEAR CHENNAI, JANUARY 2025', ic_: 'INTEGRAL COACH FACTORY, CHENNAI'};
+const TAG: Record<string, string> = {rb_: "VIZAG STEEL'S PLANT AT RAEBARELI", st_: ILLV, he_: ILL, fw_: ILLV, ok_: ILLV, dg_: 'DURGAPUR STEEL PLANT', ns_: 'THE SITE NEAR CHENNAI, JANUARY 2025', ic_: 'INTEGRAL COACH FACTORY, CHENNAI'};
 
 type Move = [number, number, number];
 type Opts = {tag?: string; credit?: string; hard?: boolean};

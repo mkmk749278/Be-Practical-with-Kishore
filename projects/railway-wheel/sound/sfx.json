@@ -138,12 +138,12 @@
   },
   {
    "at": "s:158",
-   "file": "assets/sfx/rail.wav",
+   "file": "assets/sfx/rail_slow.wav",
    "gain_db": -24,
    "why": "it comes into your station",
    "trim": [
-    40,
-    57
+    0,
+    17
    ],
    "to": "s:160-0.2",
    "fade_out": 1.6

@@ -1,7 +1,7 @@
 import React from 'react';
 import type {Part} from '../Film';
 import {Label} from '../parts/kit';
-import {Page256, PageJourney, PageList, PageYears} from '../parts/notebook';
+import {Page256, PageJourney, PageList, PageYears, PageNeed, PageTrial} from '../parts/notebook';
 import {C} from '../theme';
 import {s0, w0} from '../timing';
 import {ft, hero, lab, mk, rel} from './common';
@@ -68,7 +68,7 @@ const B: Part = {
 		ft(s0(31), 'pd_press', {from: [1.15, -60, 0], to: [1.32, -160, 0]}),
 		ft(w0(31, 'rolled'), 'pd_roll2', {from: [1.2, 60, -40], to: [1.5, 200, -110]}),
 		ft(s0(32), 'kt_tear', {startAt: 0, rate: 1}),
-		ft(s0(34), 'hb_tear', {startAt: 1}),
+		ft(s0(34), 'hb_tear', {startAt: 0.75, rate: 1}),
 		ft(s0(35), 'bl_cool', {tag: 'BELA, BIHAR'}),
 		ft(s0(36), 'fw_punch', {rate: 0.8}),
 		hero(w0(37, 'ran') - 180, 'crack'),
@@ -173,21 +173,20 @@ const E: Part = {
 		ft(s0(129), 'pd_arm2'),
 		ft(s0(131), 'ns_steel'),
 		ft(s0(132), 'ns_site2'),
-		ft(s0(133), 'ns_walk'),
-		ft(s0(134), 'px_second', {startAt: 5}),
+		mk(s0(133), 'need', () => <PageNeed dur={s0(135) - s0(133)} make={rel(w0(133, 'two') - 20, s0(133))} need={rel(w0(134, 'two') - 30, s0(133))} />, {tag: ''}),
 		ft(s0(135), 'ns_shake'),
-		mk(s0(137), 'years', () => <PageYears dur={s0(139) - s0(137)} back={0} promise={9000} eighty={9200} twenty={9400} />, {tag: ''}),
+		mk(s0(137), 'years', () => <PageYears dur={s0(139) - s0(137)} back={0} ring={rel(s0(138) + 8, s0(137))} promise={9000} eighty={9200} twenty={9400} />, {tag: ''}),
 		ft(s0(139), 'qm_air', {tag: 'RAIL WHEEL FACTORY, BENGALURU'}),
-		mk(s0(141), 'years2', () => <PageYears dur={s0(144) - s0(141)} back={-200} promise={0} eighty={rel(s0(142), s0(141))} twenty={rel(w0(142, 'for'), s0(141))} />, {tag: ''}),
+		mk(s0(141), 'years2', () => <PageYears dur={s0(144) - s0(141)} back={-200} ring={-200} promise={0} eighty={rel(s0(142), s0(141))} twenty={rel(w0(142, 'for'), s0(141))} />, {tag: ''}),
 		ft(s0(144), 'qm_scrap2'),
 		ft(w0(144, 'and it') - 6, 'qm_mount'),
-		ft(w0(145, 'buyer'), 'px_lhb', {startAt: 1}),
+		ft(w0(145, 'buyer'), 'sj_loco', {startAt: 0.4}),
 		ft(s0(146), 'vb_man', {then: ['vb_read']}),
-		ft(s0(148), 'ns_site2'),
-		ft(s0(149), 'ns_steel', {startAt: 1, from: [1.2, 0, 0], to: [1.3, 60, 0]}),
-		ft(s0(150), 'ok_test'),
-		ft(s0(151), 'sj_stand'),
-		ft(s0(152), 'px_second', {startAt: 7}),
+		ft(s0(148), 'ns_steel', {startAt: 1, from: [1.2, 0, 0], to: [1.3, 60, 0]}),
+		ft(s0(149), 'ic_fit'),
+		mk(s0(150), 'trial', () => <PageTrial dur={s0(151) - s0(150)} trial={rel(w0(150, 'three') - 8, s0(150))} />, {tag: ''}),
+		ft(s0(151), 'bo_side'),
+		ft(s0(152), 'sj_red', {then: ['sj_stand']}),
 		ft(s0(153), 'px_station', {startAt: 0.5, to: [1.08, 0, 0]}),
 		hero(s0(154), 'spin'),
 		mk(s0(155), 'list', () => <PageList dur={s0(158) - s0(155)} head={12} not={rel(s0(156), s0(155))} pick={rel(w0(157, 'picked'), s0(155))} />, {tag: ''}),
@@ -199,8 +198,6 @@ const E: Part = {
 		L(w0(104, 'nine') - 6, s0(105) - 8, '₹900 CRORE OF WHEELS', {size: 84, sub: 'IMPORTED IN 2024-25'}),
 		L(w0(121, 'June'), s0(122) - 8, 'JUNE 2025: FIRST SUPPLIED', {size: 64, sub: 'VANDE BHARAT WHEELS FROM DURGAPUR'}),
 		L(w0(122, 'four'), s0(123) - 8, 'MORE THAN 4,700 SUPPLIED', {size: 64, sub: 'BY END NOVEMBER 2026'}),
-		L(w0(133, 'two'), s0(134) - 8, '2,28,000 WHEELS A YEAR', {size: 76, sub: 'BUILT TO MAKE'}),
-		L(w0(150, 'three'), s0(151) - 8, '300 TRIAL WHEELS', {size: 76, sub: 'NOVEMBER 2026'}),
 		L(s0(97), s0(98) - 8, 'TRIAL RUNS: MAY TO AUGUST 2022', {size: 64}),
 		L(w0(109, 'twenty'), s0(110) - 8, '2013: AGREED', {size: 84, sub: 'A PRESSED-WHEEL PLANT AT RAEBARELI'}),
 		L(w0(111, 'left'), s0(112) - 8, 'DECEMBER 2021', {size: 84, sub: 'ENGINE WHEELS'}),

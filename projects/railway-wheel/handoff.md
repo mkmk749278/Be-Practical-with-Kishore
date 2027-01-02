@@ -17,7 +17,8 @@
 - **9:45 AM: picture complete, 129 shots, none freezes** (the clip lengths were checked against every shot). Kitchen: Nisha Thaju (idli), Hebbars Kitchen (phulka, dough torn at S34). Station: a Vande Bharat arrives on "beautiful nose" (S158), waiting passengers at "Wait" (S106). Gemini's `media-scout` answered and checked (`review/gemini_media-scout_check.md`).
 - **10:35 AM: r01 rendered** (run 53245158073, 541.3 s, -14.1 LUFS) and watched by us. Changed for r02: one shot at 1:16 (was three cuts in 2 s), passengers under "people could die", real stacks of wheels at 4:00, the Raebareli arm at 6:18, the page split at 7:34, the wheel tester under "300 trial wheels", no cropped heads at 8:02.
 - **Audio APPROVED** by Claude and Gemini after the "Calcutta Metro" slip was lifted out (`vo/lift_kolkata.py`, `review/gemini_audio-audit_check.md`); new mix in Drive.
-- **r02 made and checked** (run 53252174777; 541.3 s, -14.1 LUFS) -> `renders/railway-wheel_r02_720p.mp4`; Gemini's `cut-audit` sent 11:25 AM IST. NEXT: its answer, fixes, Kishore. Old steps: `cut_check.py`, look, `cut_for_gemini.sh`, fill CUT_LINK in `handoff/to_gemini_cut-audit.md` and push it, fixes, then the cut goes to Kishore.
+- **r02 made, checked, audited by Gemini** (`review/gemini_cut-audit_check.md`: 7 of 9 points taken).
+- **r03 is rendering in full** (bigger tags on every shot) -> `renders/railway-wheel_r03_720p.mp4`. NEXT: `cut_check.py`, look at the whole cut, then the 720p goes to Kishore for approval; 4K only after his yes.
 - DONE: `render-media/clips` and `vo-render` to Drive, then `remotion-render` comp `wheel`, 2/3, name `railway-wheel_r01_720p.mp4`; own review; Gemini `cut-audit`; Kishore.
 - Gemini `media-scout` out on PR #91 for the seven footage gaps.
 
