@@ -51,5 +51,6 @@
  "vb_side": 1.133,
  "vb_weld": 1.0,
  "hero_crack": 15.0,
- "hero_spin": 13.333
+ "hero_spin": 13.333,
+ "hero_coin": 10.0
 }

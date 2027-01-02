@@ -10,7 +10,7 @@
 - Footage batch 1: 51 clean clips cut and checked at both ends (`media/clips.tsv`; rebuild with `scripts/cut_clips.py projects/railway-wheel` after pulling Drive `footage/`).
 - `src/scenes/film.tsx`: about 50 shots placed on their words and looked at; the GAPS comment at its top lists the sentences still without a picture. A gap shows the shot before it, held: fill every gap before the 720p render.
 - `crack` master rendered, checked and placed (`assets/media/clips/hero_crack.mp4`, from Drive `renders/clips/crack_modal_master.mp4`; 15 s). The Ukraine to Chennai trip (S90-96) is drawn: `PageJourney` in the pencil notebook, boundaries from our India-view data.
-- `spin` master rendered, checked and placed (`hero_spin.mp4`, 800 frames, covers S20-22). Only `coin` is still rendering (run 53234040258).
+- `spin` master rendered, checked and placed (`hero_spin.mp4`, 800 frames, covers S20-22). `coin` too (`hero_coin.mp4`, 600 frames, S18-19): all three heroes are done.
 - Gemini `media-scout` out on PR #91 for the seven footage gaps.
 
 ## Earlier (2 JAN 2027, 12:45 AM IST)
