@@ -5,7 +5,8 @@
 - Timing locked on the raw take (`vo/timing.json`, 161 sentences). Sentence numbers in `treatment.md` and `vo/pauses_v1.txt` (+33.8 s of silence, film voice about 8:57) follow it.
 - Soft enhance done (A/B: 0 windows over 8 dB, timing unchanged, words rechecked). Film voice `assets/vo/whl_film.wav` 8:57 with the pauses, timings `vo/timing_film.json` (93% of words on the heard word). Both files are rebuilt with `vo_lock.py`, `vo_words_refine.py`, `vo_pauses.py` (pauses in `vo/pauses_v1.txt`).
 - Gemini `audio-audit` out on PR #91 (7:14 AM): the audio is approved only once it answers.
-- Our hero shots: `scripts/blender/wheel_hero.py` (coin 600 frames, spin 800, crack 900), stills looked at. Place them: coin starts film frame 3200, spin 3791, crack so that its 3.0 s falls on "ran" (7400). NEXT: Modal bench and cost, then the full renders.
+- Our hero shots: `scripts/blender/wheel_hero.py` (coin 600 frames, spin 800, crack 900), stills looked at. Place them: coin starts film frame 3200, spin 3791, crack so that its 3.0 s falls on "ran" (7400). Bench: run 53232249697. NEXT: its cost, then the full renders.
+- `remotion/` set up from the magnet film (composition `wheel`); the three notebook scenes (`src/parts/notebook.tsx`) are built and looked at. `src/scenes/film.tsx` holds only our made shots so far: real footage goes in next.
 - Gemini `media-scout` out on PR #91 for the seven footage gaps.
 
 ## Earlier (2 JAN 2027, 12:45 AM IST)
