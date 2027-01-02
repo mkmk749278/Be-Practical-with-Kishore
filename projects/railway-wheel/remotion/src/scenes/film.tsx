@@ -68,7 +68,7 @@ const B: Part = {
 		ft(s0(30), 'pd_arm', {startAt: 0.1}),
 		ft(s0(31), 'pd_press', {from: [1.15, -60, 0], to: [1.32, -160, 0]}),
 		ft(w0(31, 'rolled'), 'pd_roll2', {from: [1.2, 60, -40], to: [1.5, 200, -110]}),
-		ft(s0(32), 'kt_tear', {startAt: 1.15}),
+		ft(s0(32), 'kt_tear', {startAt: 0, rate: 1}),
 		ft(s0(35), 'bl_cool', {tag: 'BELA, BIHAR'}),
 		hero(w0(37, 'ran') - 180, 'crack'),
 		ft(s0(39), 'vb_man'),
