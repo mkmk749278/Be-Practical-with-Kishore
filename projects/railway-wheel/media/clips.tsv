@@ -91,3 +91,10 @@ fw_punch	footage/04_F_ZrMTEvWd8.mp4	323.5	327.6	1256:706:12:7	a wheel on the sta
 fw_saw	footage/04_F_ZrMTEvWd8.mp4	53.2	57.9	1256:706:12:7	the saw
 ok_stack	footage/09_eGdCYWV2uOg.mp4	0.3	4.2	1010:568:135:0	stacks of finished wheels, a wheel plant (Ukrainian standards on screen later)
 ok_test	footage/09_eGdCYWV2uOg.mp4	138.2	142.9		a finished wheel on the ultrasonic tester
+kt_plate	footage/01_n0uz84kWdGA.mp4	0.6	4.9	1580:889:0:191	idlis on a plate
+kt_tear	footage/01_n0uz84kWdGA.mp4	9.2	13.9	1580:889:0:191	an idli pulled apart by hand
+kt_batter	footage/01_n0uz84kWdGA.mp4	64.5	69.2	1580:889:0:191	idli batter stirred
+kt_pour	footage/01_n0uz84kWdGA.mp4	72.6	77.2	1580:889:0:191	batter put in the mould
+kt_pour2	footage/01_n0uz84kWdGA.mp4	88.3	93	1580:889:0:191	batter poured in the mould
+kt_steam	footage/01_n0uz84kWdGA.mp4	110	114.6	1580:889:0:191	set idlis in the steamer
+kt_done	footage/01_n0uz84kWdGA.mp4	117.5	122	1580:889:0:191	set idlis in the moulds
